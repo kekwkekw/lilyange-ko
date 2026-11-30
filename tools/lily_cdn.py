@@ -28,6 +28,11 @@ def norm(path):return path.removeprefix('$.').replace('[]','[*]')
 def file_ref(root,rel):
     p=safe(root,rel);return {'path':rel,'sha256':digest(p.read_bytes()),'bytes':p.stat().st_size}
 
+def fingerprint_inputs(root,paths):
+    # Path ordering itself is case-insensitive on Windows, unlike POSIX.
+    pairs=[[p.relative_to(root).as_posix(),digest(p.read_bytes())] for p in paths]
+    return digest(sorted(pairs,key=lambda pair:pair[0]))
+
 def protected(text):
     return {'variables':re.findall(r'\{[^{}]*\}|__[A-Z]\d+__|%(?:\d+\$)?[sdif]',text),
             'tags':re.findall(r'</?[A-Za-z][^>]*>',text),
@@ -239,7 +244,7 @@ def compile_cdn(root,out):
     inputs=[root/'authoring/manifest.json',root/'bindings/runtime.json',root/'bindings/scenarios.json',root/'bindings/runtime_layout.json',root/'authoring/ko/ui/patterns.json',root/'policy/HOLD_POLICY_FROZEN.md']+[root/p for p in config['files']]+[root/b['authoring_file'] for b in read(root/'bindings/scenarios.json').values()]
     inputs.extend(root/f'authoring/ko/reference/{name}.jsonl' for name in manifest.get('reference_texts',{}))
     inputs.extend(p for p in (root/'policy').rglob('*') if p.is_file() and p not in inputs)
-    manifest['authoring']={'schema':1,'input_digest':digest([[p.relative_to(root).as_posix(),digest(p.read_bytes())] for p in sorted(inputs)]),'entries':len(entries),'bindings':len(read(root/'bindings/runtime.json')['bindings']),'runtime_contract':1}
+    manifest['authoring']={'schema':1,'input_digest':fingerprint_inputs(root,inputs),'entries':len(entries),'bindings':len(read(root/'bindings/runtime.json')['bindings']),'runtime_contract':1}
     write(out/'manifest.json',manifest)
     return {'ok':True,'entries':len(entries),'used_entries':len(used),'scenario_scripts':len(index),'manifest_sha256':digest((out/'manifest.json').read_bytes())}
 

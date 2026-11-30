@@ -19,6 +19,10 @@ class AuthoringTest(unittest.TestCase):
   c.write(self.root/'bindings/runtime_layout.json',{'assets':[],'base_manifest':{'core':core,'stats':{}}})
   c.write(self.root/'policy/field_roles.json',[['/character_ability_info','ult_list[*].ability_set1.name','skills'],['/character_book_index','characters_book[*].ult_group.ability_set1.name','skills']])
  def tearDown(self):self.tmp.cleanup()
+ def test_platform_independent_mixed_case_fingerprint(self):
+  upper=self.root/'HOLD.md';lower=self.root/'field.json';upper.write_bytes(b'A');lower.write_bytes(b'B')
+  expected=c.digest([['HOLD.md',c.digest(b'A')],['field.json',c.digest(b'B')]])
+  self.assertEqual(c.fingerprint_inputs(self.root,[lower,upper]),expected)
  def test_single_edit_propagates_and_build_is_deterministic(self):
   d=c.read(self.root/self.rel);d['entries'][0]['translation_ko']='추가 공격';c.write(self.root/self.rel,d)
   a=self.base/'a';b=self.base/'b';c.compile_cdn(self.root,a);c.compile_cdn(self.root,b)
