@@ -10,9 +10,10 @@ Codex first draft and ChatGPT Pro review were integrated under the user's approv
 
 ## Published data
 
-UI 12,214; names 728; API pairs 38,677 across 16 endpoints; scenario fragments 100,907 in 1,152 scripts.
-Compared with the local Stage 4 baseline: +9,093 UI, +145 names, +16,164 API pairs, +1,198 scenario fragments.
+UI 12,214; names 728; API pairs 38,677 across 16 endpoints; scenario fragments 100,750 in 1,152 scripts.
+Compared with the local Stage 4 baseline: +9,093 UI, +145 names, +16,164 API pairs, +1,041 net scenario fragments.
 All 3,121 baseline UI entries, 583 names, 22,513 API pairs, and 99,709 scenario translations are preserved. Script 10102 has 176 deterministic position relocations supported by unique current raw guards; its translations are unchanged.
+The first import added 1,186 positions. Alignment filled 12 more positions and coalesced 157 overlapping candidate positions while retaining the existing guarded translations. Net positions added: 1,186 + 12 - 157 = 1,041.
 
 `translations/ko/reference/news.jsonl` and `community.jsonl` contain hash-keyed translated reference text. They are not automatically connected to invented API paths. No original game binaries or source-Japanese scenario plaintext were added.
 
