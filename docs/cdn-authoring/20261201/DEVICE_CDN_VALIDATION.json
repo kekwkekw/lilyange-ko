@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "model": "SM-A908N",
+  "cdn_base_url": "https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main",
+  "manifest_sha256": "b1622f69f476135495aed0985b48855725a3cf8a49522fbbd04b2ab8909b3130",
+  "dll_sha256": "ab1134f21ed006fb6a61921730b8647df132bd99ba84c5e2e3720dddec127bdd",
+  "core_files": [
+    {
+      "path": "translations/ko/ui.json",
+      "sha256": "8d1e8892d2180e63cef53fa0845658bc55caa2ea47c9963db59dda71ba746784"
+    },
+    {
+      "path": "translations/ko/names.json",
+      "sha256": "5fa43710df478989461baf16190e19e03c8dbd012d57e79bc527fe93dbc8658c"
+    },
+    {
+      "path": "translations/ko/api_dict.json",
+      "sha256": "521134d0e79ee8cab6d4b8385cfbc881ff483e17abc32b03e10975f8ba21d9bb"
+    },
+    {
+      "path": "translations/ko/api_templates.json",
+      "sha256": "2dd2060748ca7cb99e298a4352d262286aa6ef76d9251cbd3547468ce95ec163"
+    },
+    {
+      "path": "translations/ko/scenario_index.json",
+      "sha256": "197d717962fd5cf38f1965ef418ba6c007c29a41d1316e03b55757c993ca9b2b"
+    }
+  ],
+  "observed_log_lines": [
+    "[00:39:49] [LilyMod] [LilytransStore] Loaded core from '/storage/emulated/0/Android/data/jp.co.fanzagames.lilyange.mod/files/MelonLoader/UserData/LilyMod/cache': ui=12214, names=257, scenarios=1152, apiDict=16, apiTpl=3, apiCross=8857, wildcardRoots=1",
+    "[00:39:50] [LilyMod] [LILY] Initialization complete (v0.5.2).",
+    "[00:39:50] [LilyMod] [LilytransStore] CDN sync complete (https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main): downloaded=0, tracked=8"
+  ],
+  "observed_api_translation_lines": [
+    "[00:44:35] [LilyMod] [LILY-API #1] Translated endpoint '/home_index' (433385 -> 425646 chars)",
+    "[00:44:44] [LilyMod] [LILY-API #2] Translated endpoint '/loginpass_index' (28653 -> 28121 chars)",
+    "[00:46:41] [LilyMod] [LILY-API #3] Translated endpoint '/character_book_index' (4881343 -> 4624653 chars)",
+    "[00:47:06] [LilyMod] [LILY-API #4] Translated endpoint '/mission_index' (37788 -> 37280 chars)",
+    "[00:48:47] [LilyMod] [LILY-API #5] Translated endpoint '/character_book_index' (4881343 -> 4624653 chars)",
+    "[00:50:09] [LilyMod] [LILY-API #6] Translated endpoint '/equipment_book_index' (73262 -> 69470 chars)"
+  ],
+  "visual_checks": {
+    "home": true,
+    "character_book_names": true,
+    "apollo_name_and_profile": true,
+    "equipment_book_leaf_name_and_description": true,
+    "all_skill_screens_opened": false,
+    "all_104_equipment_screens_opened": false
+  },
+  "local_evidence": [
+    {
+      "file": "home_loaded.png",
+      "sha256": "6d37ed605abb1e479455d708f642d60f30ebec903cf7ff8e7c2d227d3932bcae"
+    },
+    {
+      "file": "character_book_ready.png",
+      "sha256": "18b462a2779353db9833baeeb22c30342d614bd33147f77ff91649f70b5c7499"
+    },
+    {
+      "file": "apollo_ready.png",
+      "sha256": "e704e0724734a3cf94f95df3c5f1d57fcd7fbaa63410120e7622745145ad4ebc"
+    },
+    {
+      "file": "equipment_book.png",
+      "sha256": "71b1939c30648e23ea15bf3f56bc4cbcea4d93e01b8cd168fed5cff1e8b8004e"
+    }
+  ]
+}
