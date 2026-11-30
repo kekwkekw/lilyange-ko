@@ -63,7 +63,9 @@ API 사전은 38,677 → 42,161개, 전체 runtime binding은 51,148 → 54,632�
 
 검사 수치: [ROUTE_VALIDATION.json](ROUTE_VALIDATION.json), [IDEMPOTENCE.json](IDEMPOTENCE.json).
 
-공개 CDN 및 A90의 배포 후 결과는 별도 `DEPLOYMENT_VALIDATION.json`에 기록한다.
+공개 CDN 배포 후 검증도 완료했다. A90의 기존 LilyMod 0.5.2를 교체하거나 번역 파일을 수동으로 복사하지 않고 앱을 재실행했다. 변경된 API 사전 1개가 자동 다운로드됐고, manifest 및 핵심 캐시 파일 5종의 해시가 공개 배포본과 일치했다. 이후 `/home_index` 처리 로그와 루미나(단장)의 한국어 홈 대사를 실제 화면에서 확인했다. 이전 화면에서 일본어였던 동일 대사가 위의 기존 한국어 번역으로 표시됐다.
+
+기존 OpenVPN은 첫 세 번 `AUTH_FAILED`로 종료됐고 네 번째 연결에 성공했다. 게임 로그인 및 홈 진입까지 완료했으며, 게임 상태를 바꾸는 전투·구매는 수행하지 않았다. 전체 캡처·계정 화면은 공개하지 않고, 검증 값과 화면 파일의 해시만 [DEPLOYMENT_VALIDATION.json](DEPLOYMENT_VALIDATION.json)에 기록했다.
 
 ## 아직 남은 텍스트
 

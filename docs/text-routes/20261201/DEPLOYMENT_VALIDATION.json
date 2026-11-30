@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "deployment_commit": "36c592553265e925856971064e3bb632f6e68f85",
+  "checked_date_kst": "2026-12-01",
+  "public_cdn": {
+    "ok": true,
+    "manifest_sha256": "acae9e44de9f5dfa4d301ca50724cdf0dee0c2bfaef06308e5b95da45be9345b",
+    "api_dict_sha256": "07ccfaa698bbe29a83c179ada4d5ba8879c4a5e3e0e80122f1a372ffc14a7055",
+    "normal_public_url_without_cachebuster": true
+  },
+  "ci": {
+    "head_sha": "36c592553265e925856971064e3bb632f6e68f85",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/kekwkekw/lilyange-ko/actions/runs/46459338296"
+  },
+  "device": {
+    "ok": true,
+    "model": "SM-A908N",
+    "cdn_base_url": "https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main",
+    "manifest_sha256": "acae9e44de9f5dfa4d301ca50724cdf0dee0c2bfaef06308e5b95da45be9345b",
+    "dll_sha256": "ab1134f21ed006fb6a61921730b8647df132bd99ba84c5e2e3720dddec127bdd",
+    "core_files": [
+      {
+        "path": "translations/ko/ui.json",
+        "sha256": "8d1e8892d2180e63cef53fa0845658bc55caa2ea47c9963db59dda71ba746784"
+      },
+      {
+        "path": "translations/ko/names.json",
+        "sha256": "5fa43710df478989461baf16190e19e03c8dbd012d57e79bc527fe93dbc8658c"
+      },
+      {
+        "path": "translations/ko/api_dict.json",
+        "sha256": "07ccfaa698bbe29a83c179ada4d5ba8879c4a5e3e0e80122f1a372ffc14a7055"
+      },
+      {
+        "path": "translations/ko/api_templates.json",
+        "sha256": "2dd2060748ca7cb99e298a4352d262286aa6ef76d9251cbd3547468ce95ec163"
+      },
+      {
+        "path": "translations/ko/scenario_index.json",
+        "sha256": "197d717962fd5cf38f1965ef418ba6c007c29a41d1316e03b55757c993ca9b2b"
+      }
+    ],
+    "observed_log_lines": [
+      "[01:14:12] [LilyMod] [LilytransStore] Loaded core from '/storage/emulated/0/Android/data/jp.co.fanzagames.lilyange.mod/files/MelonLoader/UserData/LilyMod/cache': ui=12214, names=257, scenarios=1152, apiDict=16, apiTpl=3, apiCross=8857, wildcardRoots=1",
+      "[01:14:14] [LilyMod] [LILY] Initialization complete (v0.5.2).",
+      "[01:14:14] [LilyMod] [LilytransStore] Loaded core from '/storage/emulated/0/Android/data/jp.co.fanzagames.lilyange.mod/files/MelonLoader/UserData/LilyMod/cache': ui=12214, names=257, scenarios=1152, apiDict=16, apiTpl=3, apiCross=8991, wildcardRoots=1",
+      "[01:14:14] [LilyMod] [LilytransStore] CDN sync complete (https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main): downloaded=1, tracked=8",
+      "[01:14:15] [LilyMod] [LilytransStore] Loaded core from '/storage/emulated/0/Android/data/jp.co.fanzagames.lilyange.mod/files/MelonLoader/UserData/LilyMod/cache': ui=12214, names=257, scenarios=1152, apiDict=16, apiTpl=3, apiCross=8991, wildcardRoots=1"
+    ]
+  },
+  "automatic_api_download_count": 1,
+  "manual_dictionary_copy": false,
+  "dll_replaced": false,
+  "vpn_attempts": 4,
+  "vpn_final_status": "connected",
+  "home_api_log": [
+    "[01:22:12] [LilyMod] [LILY-API #1] Translated endpoint '/home_index' (433280 -> 394591 chars)"
+  ],
+  "home_visual": {
+    "verified": true,
+    "character": "루미나(단장)",
+    "translation_ko": "어디 가는 거야? 괜찮다면, 나도 따라가도…… 될까?",
+    "before_screenshot_sha256": "804d17f536d52015c48cfe22972a42272b18b150c43682fbc20d29e9923d2e5b",
+    "after_screenshot_sha256": "b84ba3d02264eb46633a0c2dec43b25f84da0cb8bb1634d345ad812c30b4735f",
+    "public_screenshot_included": false
+  },
+  "original_uncommitted_files_preserved": 6
+}
