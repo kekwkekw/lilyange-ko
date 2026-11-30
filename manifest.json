@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "game": "lilyange",
-  "generated_at": "2026-11-26T12:12:01Z",
+  "generated_at": "2026-11-30T07:45:41Z",
   "registry_freeze_id": "FRIDA_REV2_20261126_FINAL88868_PLUS_R2_INCREMENTAL",
   "stats": {
-    "scenario_scripts": 1136,
-    "scenario_fragments": 99709,
+    "scenario_scripts": 1152,
+    "scenario_fragments": 100750,
     "scenario_promotion": {
       "stage50_1_base": 86192,
       "final_new_promoted": 2745,
@@ -19,26 +19,26 @@
       "r2_excluded_skipped": 238,
       "r2_player_token_normalized": 822
     },
-    "ui_entries": 2562,
+    "ui_entries": 12214,
     "ui_extra_static_merged": 740,
     "ui_r2_merged": 4,
     "ui_r2_choices_merged": 21,
     "ui_scoped_entries": 53,
-    "names_entries": 547,
-    "api_dict_endpoints": 11,
-    "api_dict_entries": 5190,
+    "names_entries": 728,
+    "api_dict_endpoints": 16,
+    "api_dict_entries": 38677,
     "api_templates_entries": 4
   },
   "core": {
     "scenario_index": {
       "path": "translations/ko/scenario_index.json",
-      "sha256": "307b70091692f78b70f58810c85b51876d1e343cf39bf57bea74149c63ca3283",
-      "bytes": 197089
+      "sha256": "ef96fe2f4828db6308c9d6b96c7941b106590801b82920a6dcecb95d26af36e8",
+      "bytes": 199866
     },
     "ui": {
       "path": "translations/ko/ui.json",
-      "sha256": "638ef07f2d021002f6b6ea075d0055ebd30b636f9c37b7101f4368f778298017",
-      "bytes": 257219
+      "sha256": "8d1e8892d2180e63cef53fa0845658bc55caa2ea47c9963db59dda71ba746784",
+      "bytes": 3348718
     },
     "ui_scoped": {
       "path": "translations/ko/ui_scoped.json",
@@ -47,13 +47,13 @@
     },
     "names": {
       "path": "translations/ko/names.json",
-      "sha256": "de374ec119e84a57fcb9804034a3206c06e44a17b8bb45bec3496ec6bcceb3e0",
-      "bytes": 34430
+      "sha256": "114f94b2ea33de780eaf3b0a8283374e96443c668cd4339bcc827153065f1f67",
+      "bytes": 41693
     },
     "api_dict": {
       "path": "translations/ko/api_dict.json",
-      "sha256": "0d16844764628caa16e821a80d2015dc7c9511967d36967dd777b66f89f8ce29",
-      "bytes": 811775
+      "sha256": "521134d0e79ee8cab6d4b8385cfbc881ff483e17abc32b03e10975f8ba21d9bb",
+      "bytes": 9217969
     },
     "api_templates": {
       "path": "translations/ko/api_templates.json",
@@ -71,5 +71,55 @@
     "sha256": "9db318b65ee9c575a43e7efd273dbdd1afef26e467eea3e1073a50e1a6595f6d",
     "bytes": 6192764,
     "license": "OFL-1.1"
+  },
+  "stage4": {
+    "base_manifest_sha256": "414d299bd2a348fe0d48e6a7312091808aedbc2000a01db3d22fd703b286af8e",
+    "master_manifest_sha256": "3d796281e58a493cc12bac6688ccc7ef96b8101fbfdd9710577cdad7b0731467",
+    "patch_sha256": "b163854c96b8d94bd2165c2fc0a25b2dc334a12741bf57e100ec23e1146b92dd",
+    "counts": {
+      "existing_target_records": 10255,
+      "normalized_exact_records": 54,
+      "api_pairs_added": 8609,
+      "numeric_template_records": 421,
+      "birthday_format_records": 101,
+      "supplement_records": 12,
+      "name_composition_records": 20,
+      "name_from_variant_records": 5,
+      "equipment_suffix_records": 16,
+      "ui_pairs_added": 430,
+      "name_pairs_added": 31
+    }
+  },
+  "stage_b": {
+    "input_result_sha256": "60bdf9609be6809667541e730715806fa9a388418c4cf8649b48690911e45ca8",
+    "base_manifest_sha256": "32e1a985486bf6fc28ac345e650b693a78f241e0841c9e9bd7f7cf90d40ba534",
+    "hold_policy_sha256": "bd2a8ae7c07000ddad460c367368e21117d8075085aa8ffdf031d97fff437459",
+    "project_provisional_units": 191,
+    "withheld_units": 55,
+    "counts": {
+      "api_added": 16164,
+      "existing_equal": 332540,
+      "ui_added": 9093,
+      "names_added": 145,
+      "scenario_fragments_added": 1186,
+      "scenario_existing_preserved": 221
+    },
+    "scenario_position_alignment": {
+      "approved_fragments_relocated": 176,
+      "newly_filled_positions": 12,
+      "unresolved": 0
+    }
+  },
+  "reference_texts": {
+    "news": {
+      "path": "translations/ko/reference/news.jsonl",
+      "sha256": "43b475a27a043d95f045d2aae543d38be0b12e97b72ebbf498a8174894315318",
+      "bytes": 2398924
+    },
+    "community": {
+      "path": "translations/ko/reference/community.jsonl",
+      "sha256": "6b9cd4665afcebcdfa634f3621abbae62457465f1e1ae2d2f37945918fcfedc7",
+      "bytes": 222788
+    }
   }
 }

@@ -1,0 +1,5 @@
+# CDN manifests verify exact artifact bytes on every platform.
+manifest.json -text
+translations/ko/** -text
+docs/translation-review/20261130/AUTHORITY_FREEZE.json -text whitespace=cr-at-eol
+docs/translation-review/20261130/HOLD_POLICY_FROZEN.md -text
