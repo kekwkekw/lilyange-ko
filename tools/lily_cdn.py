@@ -201,6 +201,13 @@ def load_authoring(root):
             entries[e['entry_id']]=(rel,e)
     return config,entries
 
+def withheld_sources(root):
+    """Do not expand previously withheld review units onto additional paths."""
+    units=Path(root)/'review/withheld_units.jsonl';decisions=Path(root)/'review/source_decisions.jsonl'
+    if not units.exists() or not decisions.exists():return set()
+    ids={r['id'] for r in rows(units)}
+    return {r['source_sha256'] for r in rows(decisions) if ids.intersection(r.get('unit_ids',[]))}
+
 def compile_cdn(root,out):
     root=Path(root).resolve();out=Path(out).resolve()
     if out.exists():raise ValueError('Output must be a new directory')
@@ -253,7 +260,7 @@ def ingest(root,master,out,apply_reuse=False):
     root=Path(root);out=Path(out);config,entries=load_authoring(root);records=verified_master(master)
     schema=defaultdict(set)
     for ep,p,cat in read(root/'policy/field_roles.json'):schema[(ep,norm(p))].add(cat)
-    bindings=read(root/'bindings/runtime.json');present=set();lookup=defaultdict(list)
+    bindings=read(root/'bindings/runtime.json');present=set();lookup=defaultdict(list);withheld=withheld_sources(root)
     for rel,e in entries.values():lookup[e['source_sha256']].append((rel,e))
     for b in bindings['bindings']:
         rel,e=entries[b['entry_id']]
@@ -265,7 +272,7 @@ def ingest(root,master,out,apply_reuse=False):
         ep=r.get('endpoint','');path=norm(r.get('path_pattern',''));sid=digest(r['source_jp'].encode());key=(ep,path,sid)
         if not ep or not path or key in present or key in seen:continue
         seen.add(key);domain=domain_for(ep,path,[r]);role=field_role(path)
-        options=[(rel,e) for rel,e in lookup[sid] if e['field_role']==role and f'/{domain}/' in rel and e['publication']=='publish' and e['review_status'] in ('accepted','project_provisional','published_baseline')]
+        options=[(rel,e) for rel,e in lookup[sid] if sid not in withheld and e['field_role']==role and f'/{domain}/' in rel and e['publication']=='publish' and e['review_status'] in ('accepted','project_provisional','published_baseline')]
         if (ep,path) in schema and r['category'] in schema[(ep,path)] and options and len({e['translation_ko'] for _,e in options})==1:
             rel,e=sorted(options,key=lambda x:x[1]['entry_id'])[0];additions.append({'kind':'api','endpoint':ep,'path':path,'entry_id':e['entry_id'],'authoring_file':rel,'evidence_level':'observed_raw','observation_ref':r['record_id']})
         else:pending.append({'record_id':r['record_id'],'entity_id':r['entity_id'],'category':r['category'],'endpoint':ep,'path':path,'source_jp':r['source_jp'],'source_sha256':sid,'reason':'new_schema' if (ep,path) not in schema else 'translation_or_context_review'})

@@ -3,6 +3,7 @@ import copy,json,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 import lily_cdn as c
+from connect_existing_translations import connect
 
 class AuthoringTest(unittest.TestCase):
  def setUp(self):
@@ -23,6 +24,27 @@ class AuthoringTest(unittest.TestCase):
   upper=self.root/'HOLD.md';lower=self.root/'field.json';upper.write_bytes(b'A');lower.write_bytes(b'B')
   expected=c.digest([['HOLD.md',c.digest(b'A')],['field.json',c.digest(b'B')]])
   self.assertEqual(c.fingerprint_inputs(self.root,[lower,upper]),expected)
+
+ def prepare_display_route(self):
+  c.write(self.root/'policy/display_routes.json',{'routes':[{'id':'home_voice','source':{'categories':['character_voice_lines'],'domains':['abilities'],'roles':['effect_name'],'endpoint':'/character_book_index','info_types':[10002]},'targets':[{'endpoint':'/home_index','path':'home_canvas.home_chara[*].text.{info_type}'}]}]})
+  o={'record_id':'observed','category':'character_voice_lines','entity_id':'character:1/info:10','endpoint':'/character_book_index','info_type':10002,'source_jp':self.entry['source_jp']}
+  c.jsonlines(self.root/'catalog/observations.jsonl',[o,dict(o,record_id='wrong_code',info_type=10003),dict(o,record_id='wrong_endpoint',endpoint='/user_state')])
+ def test_display_route_is_scoped_and_idempotent(self):
+  self.prepare_display_route();result=connect(self.root,self.base/'routes',True)
+  self.assertEqual(result['new_bindings'],1)
+  c.compile_cdn(self.root,self.base/'out');api=c.read(self.base/'out/translations/ko/api_dict.json')
+  self.assertEqual(api['/home_index'],{'home_canvas.home_chara[*].text.10002':{'追撃':'추격'}})
+  self.assertEqual(connect(self.root,self.base/'again',True)['new_bindings'],0)
+ def test_withheld_source_cannot_expand_even_from_baseline(self):
+  self.prepare_display_route()
+  e=copy.deepcopy(self.entry);e['review_status']='published_baseline';c.write(self.root/self.rel,{'entries':[e]})
+  c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'held-unit'}]);c.jsonlines(self.root/'review/source_decisions.jsonl',[{'source_sha256':self.entry['source_sha256'],'unit_ids':['held-unit']}])
+  result=connect(self.root,self.base/'routes',True)
+  self.assertEqual(result['new_bindings'],0);self.assertEqual(result['pending_reasons'],{'withheld_source':1})
+ def test_conflicting_display_translations_are_not_selected_by_order(self):
+  self.prepare_display_route();e=copy.deepcopy(self.entry);e.update(entry_id='two',translation_ko='다른 의미')
+  c.write(self.root/self.rel,{'entries':[self.entry,e]});result=connect(self.root,self.base/'routes')
+  self.assertEqual(result['new_bindings'],0);self.assertEqual(result['pending_reasons'],{'context_conflict':1})
  def test_single_edit_propagates_and_build_is_deterministic(self):
   d=c.read(self.root/self.rel);d['entries'][0]['translation_ko']='추가 공격';c.write(self.root/self.rel,d)
   a=self.base/'a';b=self.base/'b';c.compile_cdn(self.root,a);c.compile_cdn(self.root,b)

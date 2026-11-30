@@ -1,0 +1,386 @@
+{
+  "schema": 1,
+  "review_date_kst": "2026-12-01",
+  "scope": "Exact existing translations on observed display fields; no global text fallback expansion",
+  "evidence": {
+    "home_original_capture_sha256": "4bf852995164643468ca03d8f6d5f50f372b281f6637925e899a46022184bb83",
+    "home_display_fixture_sha256": "0c660948101a9db7964ac5fffbadc50f1feba83f42906ab56866e1158bf544bb",
+    "observed_home_voice_codes": [
+      10002,
+      10003,
+      10004,
+      10005,
+      10006,
+      10019
+    ],
+    "home_list_shapes": {
+      "home_chara": 1,
+      "random_candidate_list": 156
+    }
+  },
+  "routes": [
+    {
+      "id": "home_voice_by_info_type",
+      "source": {
+        "categories": [
+          "character_voice_lines"
+        ],
+        "domains": [
+          "character_info",
+          "quests"
+        ],
+        "roles": [
+          "text",
+          "word"
+        ],
+        "info_types": [
+          10002,
+          10003,
+          10004,
+          10005,
+          10006,
+          10019
+        ]
+      },
+      "targets": [
+        {
+          "endpoint": "/home_index",
+          "path": "home_canvas.home_chara[*].text.{info_type}"
+        },
+        {
+          "endpoint": "/home_index",
+          "path": "home_canvas.random_candidate_list[*].text.{info_type}"
+        }
+      ]
+    },
+    {
+      "id": "home_character_names",
+      "source": {
+        "categories": [
+          "character_names"
+        ],
+        "domains": [
+          "characters"
+        ],
+        "roles": [
+          "name",
+          "chara_name"
+        ],
+        "endpoint": "/character_book_index"
+      },
+      "targets": [
+        {
+          "endpoint": "/home_index",
+          "path": "home_canvas.home_chara[*].name"
+        },
+        {
+          "endpoint": "/home_index",
+          "path": "home_canvas.random_candidate_list[*].name"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_2",
+      "source": {
+        "categories": [
+          "items"
+        ],
+        "domains": [
+          "items",
+          "equipment",
+          "characters",
+          "home"
+        ],
+        "roles": [
+          "name",
+          "item_name",
+          "chara_name"
+        ],
+        "endpoint": "/random_box_content",
+        "path": "rate_list[*].item_name"
+      },
+      "targets": [
+        {
+          "endpoint": "/random_box_content",
+          "path": "rate_list[*].item_name"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_3",
+      "source": {
+        "categories": [
+          "items"
+        ],
+        "domains": [
+          "items"
+        ],
+        "roles": [
+          "description",
+          "item_description"
+        ],
+        "endpoint": "/random_box_content",
+        "path": "rate_list[*].description"
+      },
+      "targets": [
+        {
+          "endpoint": "/random_box_content",
+          "path": "rate_list[*].description"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_4",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "static_ui",
+          "guide",
+          "legacy",
+          "items",
+          "quests"
+        ],
+        "roles": [
+          "display_text",
+          "text",
+          "item_name",
+          "name"
+        ],
+        "endpoint": "/guide_index",
+        "path": "guideDataList[*].data[*].text"
+      },
+      "targets": [
+        {
+          "endpoint": "/guide_index",
+          "path": "guideDataList[*].data[*].text"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_5",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "static_ui",
+          "guide"
+        ],
+        "roles": [
+          "display_text",
+          "title"
+        ],
+        "endpoint": "/guide_index",
+        "path": "guideDataList[*].title"
+      },
+      "targets": [
+        {
+          "endpoint": "/guide_index",
+          "path": "guideDataList[*].title"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_6",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "static_ui",
+          "shop"
+        ],
+        "roles": [
+          "display_text",
+          "name"
+        ],
+        "endpoint": "/shop_index",
+        "path": "shop_canvas.shop_list2[*].name"
+      },
+      "targets": [
+        {
+          "endpoint": "/shop_index",
+          "path": "shop_canvas.shop_list2[*].name"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_7",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "static_ui",
+          "shop"
+        ],
+        "roles": [
+          "display_text",
+          "notice_text"
+        ],
+        "endpoint": "/shop_index",
+        "path": "shop_canvas.shop_list2[*].m_shop_item[*].notice_text"
+      },
+      "targets": [
+        {
+          "endpoint": "/shop_index",
+          "path": "shop_canvas.shop_list2[*].m_shop_item[*].notice_text"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_8",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "static_ui",
+          "missions"
+        ],
+        "roles": [
+          "display_text",
+          "chara_tuto_word"
+        ],
+        "endpoint": "/mission_index",
+        "path": "chara_tuto_word"
+      },
+      "targets": [
+        {
+          "endpoint": "/mission_index",
+          "path": "chara_tuto_word"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_9",
+      "source": {
+        "categories": [
+          "character_voice_lines"
+        ],
+        "domains": [
+          "character_info",
+          "quests"
+        ],
+        "roles": [
+          "text",
+          "word"
+        ],
+        "endpoint": "/character_book_index",
+        "path": "characters_book[*].character_info[*].text"
+      },
+      "targets": [
+        {
+          "endpoint": "/character_book_index",
+          "path": "characters_book[*].character_info[*].text"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_10",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "items",
+          "loginpass",
+          "shop",
+          "quests"
+        ],
+        "roles": [
+          "name",
+          "item_name"
+        ],
+        "endpoint": "/shop_index",
+        "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name"
+      },
+      "targets": [
+        {
+          "endpoint": "/shop_index",
+          "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_11",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "items",
+          "loginpass",
+          "shop",
+          "quests"
+        ],
+        "roles": [
+          "description",
+          "item_description"
+        ],
+        "endpoint": "/shop_index",
+        "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description"
+      },
+      "targets": [
+        {
+          "endpoint": "/shop_index",
+          "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_12",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "items",
+          "loginpass",
+          "shop",
+          "quests"
+        ],
+        "roles": [
+          "name",
+          "item_name"
+        ],
+        "endpoint": "/loginpass_index",
+        "path": "loginpass_list[*].shop_data.m_shop_item_set[*].name"
+      },
+      "targets": [
+        {
+          "endpoint": "/loginpass_index",
+          "path": "loginpass_list[*].shop_data.m_shop_item_set[*].name"
+        }
+      ]
+    },
+    {
+      "id": "observed_alias_13",
+      "source": {
+        "categories": [
+          "live_ui"
+        ],
+        "domains": [
+          "items",
+          "loginpass",
+          "shop",
+          "quests"
+        ],
+        "roles": [
+          "description",
+          "item_description"
+        ],
+        "endpoint": "/loginpass_index",
+        "path": "loginpass_list[*].shop_data.m_shop_item_set[*].description"
+      },
+      "targets": [
+        {
+          "endpoint": "/loginpass_index",
+          "path": "loginpass_list[*].shop_data.m_shop_item_set[*].description"
+        }
+      ]
+    }
+  ]
+}

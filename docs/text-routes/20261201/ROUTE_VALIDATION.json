@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "new_api_bindings": 3484,
+  "new_bindings_by_endpoint": {
+    "/home_index": 3222,
+    "/loginpass_index": 11,
+    "/mission_index": 4,
+    "/character_book_index": 1,
+    "/random_box_content": 120,
+    "/guide_index": 23,
+    "/shop_index": 103
+  },
+  "unique_sources_reconnected": 1820,
+  "old_api_pairs_preserved": 38677,
+  "new_api_pairs": 42161,
+  "runtime_bindings": 54632,
+  "changed_cdn_files": [
+    "manifest.json",
+    "translations/ko/api_dict.json"
+  ],
+  "real_response_fixtures": 12,
+  "negative_scope_fixtures": 2,
+  "runtime_newly_translated_fields": {
+    "/character_book_index": 1,
+    "/home_index": 863,
+    "/loginpass_index": 7,
+    "/mission_index": 200,
+    "/shop_index": 204
+  },
+  "home_fixture": {
+    "voice_values": 863,
+    "nonempty_voice_values": 863,
+    "translated_before": 0,
+    "translated_after": 863,
+    "nonempty_unchanged": 0
+  },
+  "string_fields_checked": 14671,
+  "nonstring_fields_preserved": 71228,
+  "previously_translated_fields_preserved": 10414,
+  "scenario_cases_passed": 100593,
+  "scenario_changed_source_rejected": 100593,
+  "apollo_name_profile_skills": true,
+  "equipment_entries": 104,
+  "translations_modified": 0,
+  "new_bindings_to_withheld_sources": 0,
+  "remaining_delta_observations": 263,
+  "remaining_delta_with_exact_authoring_source": 0,
+  "remaining_delta_kana_observations": 22,
+  "remaining_delta_kana_unique_sources": 21,
+  "manifest_sha256": "acae9e44de9f5dfa4d301ca50724cdf0dee0c2bfaef06308e5b95da45be9345b",
+  "api_dict_sha256": "07ccfaa698bbe29a83c179ada4d5ba8879c4a5e3e0e80122f1a372ffc14a7055"
+}

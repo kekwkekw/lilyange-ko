@@ -47,6 +47,17 @@ python -m unittest discover -s tools -p test_lily_cdn.py -v
 
 새 원문·새 경로·문맥 충돌은 `pending.jsonl`, 시나리오 위치·해시 불일치는 `scenario_pending.jsonl`로 분리됩니다. `--apply-reuse`는 새 번역을 만들거나 유보 결정을 해제하지 않습니다. 일괄 번역·검수 결과를 정본에 반영하면 연결된 배포 경로가 함께 생성됩니다.
 
+홈 대사처럼 같은 문자열이 다른 데이터 모양으로 표시되는 경우는 `policy/display_routes.json`에 확인된 경로 관계를 기록합니다. 예를 들어 도감의 `info_type`을 홈 응답의 `text.<음성 코드>`에 연결합니다. 위 crawler adapter는 이 규칙도 함께 적용하며 결과를 `display_routes/`와 최상위 `report.json`에 기록합니다. 전체 문구가 같고 게시 가능한 번역이 하나로 합의할 때만 연결하며, 유보 원문·문맥 충돌은 자동 확장하지 않습니다. 새 경로를 임의 추측하거나 홈 대사를 전역 UI 사전에 넣지 않습니다.
+
+수집 없이 기존 catalog만 다시 연결하려면 다음 명령을 사용합니다.
+
+```powershell
+python tools/connect_existing_translations.py --root . --out <route-review>
+python tools/connect_existing_translations.py --root . --out <route-apply> --apply
+```
+
+2026-12-01 홈 대사·이름 및 상점 등 3,484개 연결 보완 내용은 [텍스트 경로 보완 기록](docs/text-routes/20261201/RESULT_KO.md)을 참고하세요.
+
 앱은 기존 `api_dict`, `api_templates`, `ui`, `names`, 시나리오 인덱스·샤드를 계속 읽습니다. `names`의 비캐릭터 471개는 해당 정본·UI·API에 보존했습니다. `ui_static_ko.json`의 740개는 UI와 같아 중복 파일을 제거했습니다. `ui_scoped.json`은 구버전 다운로드 호환용 빈 객체이며 문맥 증거는 `review/ui_variants.json`에 보존합니다. 기존 모드에도 scoped 문맥 선택 기능은 없었고, 0.5.2부터 다운로드도 생략합니다.
 
 상세 계약·한계·검증은 [구조 개편 기록](docs/cdn-authoring/20261201/IMPLEMENTATION_KO.md)을 참고하세요.
