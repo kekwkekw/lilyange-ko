@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "21e05065d776f90991c43c80ae3411d15df2c3904ab7cb1e66fc589b0fc4b75c",
+      "source_jp": "真夏の突貫採掘",
+      "source_sha256": "6de599f2321f91437255528f7969e50f22d655925dd7add8c978a6b6c857bde3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11091/level:1/ability_name",
+        "ability:11091/level:2/ability_name",
+        "ability:11091/level:3/ability_name",
+        "ability:11091/level:4/ability_name",
+        "ability:11091/level:5/ability_name",
+        "ability:11091/level:6/ability_name"
+      ],
+      "translation_ko": "한여름의 돌격 채굴",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6de599f2321f91437255528f7969e50f22d655925dd7add8c978a6b6c857bde3"
+      ],
+      "observation_refs": [
+        "054a2c8c641e26ff042efe92aebf5842236a93a07d244f77fc481f25b5737e34",
+        "56bf06d1fbb23c23c2ed74da709f62bf0567be0367dd5a71cf47b55f4838a752",
+        "8e50125440b7557db6fdc93e73c218015c281763133dfe0fbad9720fdb0cfce3",
+        "8e6cd0ed166d348efe3c81230995f426715fc8e1c4bb4adf81c91f34f767b774",
+        "d0e4c1d30d2ee14a272e1eadf4ea0208df87108de761250480b9b6c67af6776b",
+        "e2af37e698e58550e2d31a477e453e1d0f789fde2948e0723bc93b544fca4fcc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "68fc5030c2cfec33a5eb18843f5e995be40e21b9bfab3afe82fc22a13e94e566",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに敵に自身の体力が減少した割合×攻撃×500％分の通常追加ダメージ、自身の体力を与えたダメージ140％分回復。\n[クールタイム：25ターン]",
+      "source_sha256": "2ad2a48e574a33fec73bc06e76d85f470ca27751e5e6245d0806e5d55e043758",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11091/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해를 준다. 또한 적에게 자신의 체력 감소 비율×공격력×500%만큼 일반 추가 피해를 주고, 자신의 체력을 가한 피해의 140%만큼 회복한다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f8a6badf4675165c550fe6708ade1c396cdbc8a1bdf2564671ddd252d2b3a635"
+      ],
+      "observation_refs": [
+        "4a72b1b497f5e9b3a80f8a72934e1a590abe0ad1e7b8f8003bd9522021d2a64f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "500",
+          "140",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5d0968d553c099ecd0647c0dbe860faf8c441f8c974fe54fd03519c2040d79e4",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに敵に自身の体力が減少した割合×攻撃×600％分の通常追加ダメージ、自身の体力を与えたダメージ160％分回復。\n[クールタイム：25ターン]",
+      "source_sha256": "2eba14e1a778d91ef39334dd6508ba7d79dbd10f63a208b7f4ad65f26884c09b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11091/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해를 준다. 또한 적에게 자신의 체력 감소 비율×공격력×600%만큼 일반 추가 피해를 주고, 자신의 체력을 가한 피해의 160%만큼 회복한다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f8a6badf4675165c550fe6708ade1c396cdbc8a1bdf2564671ddd252d2b3a635"
+      ],
+      "observation_refs": [
+        "736d7c2649b99b33f155c1d28b3b5b4e6e76fc5c7fad12f4bd95737d57278b0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "600",
+          "160",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d38089bdc0c3df0e1aae1bcfdbf31f1948eab73c15b8b8d7f2c2779b532b04ca",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに敵に自身の体力が減少した割合×攻撃×800％分の通常追加ダメージ、自身の体力を与えたダメージ200％分回復。\n[クールタイム：25ターン]",
+      "source_sha256": "9642f9576c7f65bbcc440f41eedbddf0571ef2bc78c5b91eea30cd6702115208",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11091/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해를 준다. 또한 적에게 자신의 체력 감소 비율×공격력×800%만큼 일반 추가 피해를 주고, 자신의 체력을 가한 피해의 200%만큼 회복한다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f8a6badf4675165c550fe6708ade1c396cdbc8a1bdf2564671ddd252d2b3a635"
+      ],
+      "observation_refs": [
+        "796e7a373bf9aa6cdccd70f06cdfd7e50b947af960507e9e1a8a4e20447eb7fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "800",
+          "200",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f06fc03874c8ceff9f51c34e1a39e17c7d6135c52130a885a5f47ac9006341db",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに敵に自身の体力が減少した割合×攻撃×450％分の通常追加ダメージ、自身の体力を与えたダメージ120％分回復。\n[クールタイム：25ターン]",
+      "source_sha256": "12f81696299c492fc7955f33493d5599c5e4dfeed0ff7edf4bc80006d680f947",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11091/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해를 준다. 또한 적에게 자신의 체력 감소 비율×공격력×450%만큼 일반 추가 피해를 주고, 자신의 체력을 가한 피해의 120%만큼 회복한다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f8a6badf4675165c550fe6708ade1c396cdbc8a1bdf2564671ddd252d2b3a635"
+      ],
+      "observation_refs": [
+        "9a7740a3900494f5de3d19d7b7fb06369720d8d268476d865961936cee966c92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "450",
+          "120",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba4bf8bae50f1b36eb175f5fe74baaa7bf947210de911cff4fa41f569ecbec5b",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに敵に自身の体力が減少した割合×攻撃×700％分の通常追加ダメージ、自身の体力を与えたダメージ180％分回復。\n[クールタイム：25ターン]",
+      "source_sha256": "b3dbc4914276b7d1b1677c7958fbccd11e7e92985ab17e2e84d6eda3f56318e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11091/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해를 준다. 또한 적에게 자신의 체력 감소 비율×공격력×700%만큼 일반 추가 피해를 주고, 자신의 체력을 가한 피해의 180%만큼 회복한다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f8a6badf4675165c550fe6708ade1c396cdbc8a1bdf2564671ddd252d2b3a635"
+      ],
+      "observation_refs": [
+        "b428812db20f07bf214c4cdcf604b4427e15f4b489a8abd936202112f0ed1ac1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "700",
+          "180",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "08c5676193224211707e3fc07bbaee250cfb081dd57cb9ab5082eb8e31097e85",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに敵に自身の体力が減少した割合×攻撃×400％分の通常追加ダメージ、自身の体力を与えたダメージ100％分回復。\n[クールタイム：25ターン]",
+      "source_sha256": "7d4035b5c4d870671c8556841a5a7c7b725d16dea7c42119caf3eeb702d242f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11091/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해를 준다. 또한 적에게 자신의 체력 감소 비율×공격력×400%만큼 일반 추가 피해를 주고, 자신의 체력을 가한 피해의 100%만큼 회복한다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f8a6badf4675165c550fe6708ade1c396cdbc8a1bdf2564671ddd252d2b3a635"
+      ],
+      "observation_refs": [
+        "cceaccd05db8e30262e6703741f9063d8693e9e72ed6e77b5c0833253895fbf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "400",
+          "100",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

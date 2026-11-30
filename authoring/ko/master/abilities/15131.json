@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "dd12bbd52ac6ce8067730cfd6734b4289fd57746181fcbc72378425b4e524407",
+      "source_jp": "リビング・クーラー",
+      "source_sha256": "85d1c47274b9ff60f4c54acfab396761407f81d6b8f62acef97a54e8a2154cd3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15131/level:1/ability_name",
+        "ability:15131/level:2/ability_name",
+        "ability:15131/level:3/ability_name",
+        "ability:15131/level:4/ability_name",
+        "ability:15131/level:5/ability_name",
+        "ability:15131/level:6/ability_name"
+      ],
+      "translation_ko": "리빙 쿨러",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85d1c47274b9ff60f4c54acfab396761407f81d6b8f62acef97a54e8a2154cd3"
+      ],
+      "observation_refs": [
+        "2b7ac74279121aa87ccabfaffe75630e32e51af9f1bb9b220b3f3180954f20c9",
+        "4bde46a316459310ded14ce77e3b7bc1e70f89a08e496955464c1b35af9725ac",
+        "64a38959e878e745ad06845d9cbcaad9e8585926abea614bc0a8b6c4d584b4a7",
+        "6d015f8088ad03387eb4b585acf3739bd83891918ff546c6ab95d1f333586944",
+        "b09fd6cf6094b453d2c97b7dd815d0aedc8426e82128d62013373f3cf16d49c4",
+        "f6b36bfb4147552d9f27fd0059c5b2d9606f197e9ed28abfcf248d9b1286766d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8048819fb5e8257e2c2c91a79ea839c755a0fdb9b2937505ecdf8d0433aa45cf",
+      "source_jp": "ルナストライク前、味方ディフェンダーの防御+50％。2ターン継続。\n敵に自身の攻撃150%分のダメージ。\nルナストライク後、自身の防御90％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+4。\n[クールタイム：45ターン]",
+      "source_sha256": "5d4c104ff4c39116282154d75659c631053f8ba3196ead9acc56e9942898aa33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15131/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군 디펜더의 방어력+50％. 2턴 지속.\n적에게 자신의 공격력 150%만큼의 피해.\n루나 스트라이크 후, 자신의 방어력 90％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+4.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb1d8efbebfb018cbf7575f1149e355a951d9e3404e4a3f7033cc082aa4855e"
+      ],
+      "observation_refs": [
+        "20380e7da74d94f7a02fb27578e2677116cbb85ce4a7dcde6eaa2a1dc378eb95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "150",
+          "90",
+          "2",
+          "4",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "36a28f7a660776135206c8b0cfbbd020d3b2c625c34f60137ca98f48f2b66efc",
+      "source_jp": "ルナストライク前、味方ディフェンダーの防御+70％。2ターン継続。\n敵に自身の攻撃170%分のダメージ。\nルナストライク後、自身の防御120％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+4。\n[クールタイム：45ターン]",
+      "source_sha256": "e061096ea62f5eb0398442180292489f80f5ed56a51d812e9a010bfa9b1a881e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15131/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군 디펜더의 방어력+70％. 2턴 지속.\n적에게 자신의 공격력 170%만큼의 피해.\n루나 스트라이크 후, 자신의 방어력 120％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+4.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb1d8efbebfb018cbf7575f1149e355a951d9e3404e4a3f7033cc082aa4855e"
+      ],
+      "observation_refs": [
+        "61c46acf4cd6b3335333dcb74bfe3eaf7fe3eea782df428e2f5d120dde2ce33c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "2",
+          "170",
+          "120",
+          "2",
+          "4",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a645f778119a1c4d9038ef5f29ec6d1e7115bf0cca9478460df6afe39447df08",
+      "source_jp": "ルナストライク前、味方ディフェンダーの防御+400％。4ターン継続。\n敵に自身の攻撃200%分のダメージ。\nルナストライク後、自身の防御180％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+4。\n[クールタイム：45ターン]",
+      "source_sha256": "9b90cc7835aac0edad332c43b5fbeeac51de4244932f927ff5c3274234cc4bef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15131/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군 디펜더의 방어력+400％. 4턴 지속.\n적에게 자신의 공격력 200%만큼의 피해.\n루나 스트라이크 후, 자신의 방어력 180％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+4.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb1d8efbebfb018cbf7575f1149e355a951d9e3404e4a3f7033cc082aa4855e"
+      ],
+      "observation_refs": [
+        "bf7eecca0161693e1b9139a1cd52586a843c01339bb8d73dad4746da1d168280"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "4",
+          "200",
+          "180",
+          "2",
+          "4",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e97849d27c042d964b4c8e9fe936da8a08c1c60aab5c2df3d795ee1eb1571cc7",
+      "source_jp": "ルナストライク前、味方ディフェンダーの防御+90％。3ターン継続。\n敵に自身の攻撃190%分のダメージ。\nルナストライク後、自身の防御160％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+4。\n[クールタイム：45ターン]",
+      "source_sha256": "141f52d89973b18253024a422ab91ece58449ad29233fd8609bbd410d32976e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15131/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군 디펜더의 방어력+90％. 3턴 지속.\n적에게 자신의 공격력 190%만큼의 피해.\n루나 스트라이크 후, 자신의 방어력 160％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+4.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb1d8efbebfb018cbf7575f1149e355a951d9e3404e4a3f7033cc082aa4855e"
+      ],
+      "observation_refs": [
+        "7c812dd7b6e3c4a56d2568195d7dd7b1dbc43062bf1e8c67c1651d5a224329ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "3",
+          "190",
+          "160",
+          "2",
+          "4",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e95e70a91cfbeb990be0ab924644df8e631db27bbbd49f38278d99946f97588",
+      "source_jp": "ルナストライク前、味方ディフェンダーの防御+60％。2ターン継続。\n敵に自身の攻撃160%分のダメージ。\nルナストライク後、自身の防御100％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+4。\n[クールタイム：45ターン]",
+      "source_sha256": "a06f1389a3eda45afc9913e466e3a868594e72cc0ef37ae685230dbee9a0072c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15131/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군 디펜더의 방어력+60％. 2턴 지속.\n적에게 자신의 공격력 160%만큼의 피해.\n루나 스트라이크 후, 자신의 방어력 100％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+4.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb1d8efbebfb018cbf7575f1149e355a951d9e3404e4a3f7033cc082aa4855e"
+      ],
+      "observation_refs": [
+        "8f43f619d29e2caea0771ab0e715a075ba28d185483af68b06b86850c4b9c9db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "2",
+          "160",
+          "100",
+          "2",
+          "4",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c852c584d3e7a937e7c274ead07ee479cb13140c958b09f11e13f6d3e1654d65",
+      "source_jp": "ルナストライク前、味方ディフェンダーの防御+80％。3ターン継続。\n敵に自身の攻撃180%分のダメージ。\nルナストライク後、自身の防御140％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+4。\n[クールタイム：45ターン]",
+      "source_sha256": "119d7c7720c4e78252d02eb8f50a3ff437a668059e92ff89efa4ea4ac773b423",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15131/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군 디펜더의 방어력+80％. 3턴 지속.\n적에게 자신의 공격력 180%만큼의 피해.\n루나 스트라이크 후, 자신의 방어력 140％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+4.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb1d8efbebfb018cbf7575f1149e355a951d9e3404e4a3f7033cc082aa4855e"
+      ],
+      "observation_refs": [
+        "b49728f547554eae1116fab30f4ea6ff758298a4900f1292c1b63e17f9c11702"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "3",
+          "180",
+          "140",
+          "2",
+          "4",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

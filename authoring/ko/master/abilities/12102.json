@@ -1,0 +1,807 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "289bb412a3bdb48df170d8bfb9e731c250520838f4b0c15f4354e72e65252f8b",
+      "source_jp": "リードレンディア",
+      "source_sha256": "fca151a570b6ea2fe007b5e1192142d0b997cc98d72c4fc48f68214bb51dacf4",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12102/level:1/ability_name",
+        "ability:12102/level:10/ability_name",
+        "ability:12102/level:2/ability_name",
+        "ability:12102/level:3/ability_name",
+        "ability:12102/level:4/ability_name",
+        "ability:12102/level:5/ability_name",
+        "ability:12102/level:6/ability_name",
+        "ability:12102/level:7/ability_name",
+        "ability:12102/level:8/ability_name",
+        "ability:12102/level:9/ability_name"
+      ],
+      "translation_ko": "리드렌디아",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fca151a570b6ea2fe007b5e1192142d0b997cc98d72c4fc48f68214bb51dacf4"
+      ],
+      "observation_refs": [
+        "08d8e0f07f3dc5b9f5d29a062a14290400de3753a1d67a4197c4d302c2a575e0",
+        "1741442e734b953266b6a4349e787713f63f28889966fd7d526ae0d8dad7bc27",
+        "43500eaba433d0038d709420cfdc8bb210dd5bae2fdd16f4459fd330b1ad3746",
+        "44f9175d799caf729427d549955dda8cb6fa22102dd84b1eb63e7474b6c951d9",
+        "6ae4cfb8eaae501f4948e229956633173aec9c90097fbe702a5771cdce62745f",
+        "6b7871b4ae45925fc342a27ca870cd5f998f9da0ab27c0a4613414371d2fce73",
+        "ab514777d207e9956f085327516262b8d15135f8e09bd3fab93a9672701dc721",
+        "cc2cd518f4a2c6ee8c558ae4d323f87140e95ff4dc48d6c0b68f9f659a162a4e",
+        "d598142503889201c7008ef211cb2647f9c294fc7cfa7e2f708d3011ac7b365e",
+        "e57321c590d76185b2a0df9b69d87cc9b0ce001fe506439efdedc4628fb0fb16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2fb8cd02fcc1a9e49079c0375c44cf64a69912b63d9b440d370c4c9b4812be93",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの19.5％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力26％分のバリア、12ターン継続。",
+      "source_sha256": "297197568f1d5be83d1cf8d3b149e7f1d4e532c61a77dece2ca5c1d8395db012",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 19.5％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 26％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "33fd18c0f3d2ab3070b9031ff5ec0fde86444569de458cd276a55d236d97ae04"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "19.5",
+          "30",
+          "26",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2b511bf9bf0079230359139f73b8ff1fa62f1350136ffec2839f35c7349cfacf",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの18％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力24％分のバリア、12ターン継続。",
+      "source_sha256": "c759c7233b462acc7749972e139c8998635b69bb7c99130f3bff9a34c2604486",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 18％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 24％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "35b5c619499134464209e7e63078b4bb89fc112655aaf3785f3b22d3ce23b5ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "18",
+          "30",
+          "24",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b08363016c074dc415595169c87f1579a234761f060c18d635a35cc77438d96",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの21％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力28％分のバリア、12ターン継続。",
+      "source_sha256": "f3fd37ac429cffbccb91330bf965ff6a753f8bbf116a9d7faa8e120c92ec0e4f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 21％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 28％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "3775e8830937cd0cfe50c35611577a9b293299e4a6eded9187ca30c216429fbb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "21",
+          "30",
+          "28",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d6e5e51ddd99258a8fe15ca91976b938e650ebacbeb229d8f9993bd660fc5d7",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの26％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力34％分のバリア、12ターン継続。",
+      "source_sha256": "7f6cab0e9b1a25d4ac523ffa85af0538a3b9a9370a2e0e545bfedde190d7070f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:8/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 26％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 34％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "5c01ff83ce66e1c2fb874c194b12aa51cb90a4384961bc28a83ff6f8e0a81281"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "26",
+          "30",
+          "34",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd8766b02cdece367ffb45dd22ad200fca855b166523e9fea4ba3b977a055b30",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの16.5％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力22％分のバリア、12ターン継続。",
+      "source_sha256": "4bf2ba5a08273af309917398e94a69c53764130b389419dae98e873e411992f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 16.5％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 22％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "6351e352f10f6f8df22f63495aef8e1046d84f4f31648e78734ec14a756a0068"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "16.5",
+          "30",
+          "22",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "164cc4a41bd2c2edfd95537dff61162d12327424c2fb98618abb3df4a43cd464",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの24％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力32％分のバリア、12ターン継続。",
+      "source_sha256": "4aca3366b4d25e31bc7de2b37431297827312c7eb7e803d82756d129d0cfdef4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:7/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 24％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 32％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "67640119e9253a5eda369930bf00a9fa17b06e4245507cc56af2f34c5fb0eca3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "24",
+          "30",
+          "32",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9573d0d696dac1a81ae7d2beee580710c9051548b352525a9786af3e1f470b51",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの30％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力40％分のバリア、12ターン継続。",
+      "source_sha256": "1c61d9f61cbcfbd91bb9842d12c97ef257424b3f551ffdb1acb6605febaf54f9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:10/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 30％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 40％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "c6ec24dfb6b19e718079b18ae774b87c4aba7ac1a2f272ff5219057dd63739c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "30",
+          "30",
+          "40",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "652d6f41351c8096f75521e83ee3743c76d03b488e5d4c2804173edc70710f2c",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの15％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力20％分のバリア、12ターン継続。",
+      "source_sha256": "a0c6904c340833f2fa8aa0429ddfb916b3c851f45d9bb7fcdf83edc5cfa7aca1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 15％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 20％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "9d0146805e2979b865272eb38b9ed998c604b7a3082e27a0517efd16ac196b8e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "15",
+          "30",
+          "20",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "615f7b85efbb9766e8fbcec499c5c7d6f2208ad10bce34c7f7174a32dac5315e",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの22.5％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力30％分のバリア、12ターン継続。",
+      "source_sha256": "ca1298e49c35bcc40414db8bdf1f390a31586f505b1acb5562023fbae738f985",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 22.5％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 30％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "c2045b2cfb985b68934fbfa099bb0310399761bb522803a207abfea16c6a6376"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "22.5",
+          "30",
+          "30",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "594d4a456f700c1541f52f581d6696bf996c3ed10c6c84395eec79288c9f404a",
+      "source_jp": "自身のクラスに加え、マジシャンとしても扱う。\n戦闘開始前、自身に挑発、10ターン継続。自身に被ダメージ時に受けたダメージの28％分の体力を回復する効果を付与、30ターン継続。味方のアシスターに自身の最大体力37％分のバリア、12ターン継続。",
+      "source_sha256": "04b4a6cdc5dd3a65c317f29d78ebbb65c309d95678c4a449dd812762b581aaa0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:9/effect_description"
+      ],
+      "translation_ko": "자신의 클래스에 더해 매지션으로도 취급된다.\n전투 시작 전, 자신에게 도발을 부여하며, 10턴 동안 지속된다. 자신에게 피해를 받을 때 받은 피해의 28％만큼 체력을 회복하는 효과를 부여하며, 30턴 동안 지속된다. 아군 어시스터에게 자신의 최대 체력 37％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "42f669ddc1a3170cf28822ecd1c6a5fdb7efac48e2d9b2b86cd9514870eb4e81"
+      ],
+      "observation_refs": [
+        "fdf323048b8c92f6b1450523db329222eb39cb5d6db767e90453f3f8d9058994"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "28",
+          "30",
+          "37",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "693b7bea04ab92bdc9f634eb0ee8aff098b4412062545fe7385d4ae21a28d860",
+      "source_jp": "通常行動後、自身に挑発、6ターン継続。被ダメージ時に攻撃してきた敵とその上下左右に自身の防御6％分の寒気効果を6ターンの間付与する状態にする、12ターン継続。",
+      "source_sha256": "7cb44d17ff7c32a1e7ba6204a4cfe21bad9e0643fb97f47252c722881789b4a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:7/effect_description",
+        "ability:12102/level:8/effect_description",
+        "ability:12102/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발을 부여한다. 6턴 지속. 피해를 받을 때 공격한 적과 그 상하좌우에 자신의 방어력 6%만큼의 한기 효과를 6턴 동안 부여하는 상태가 된다. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85f81cc05bdadc879e33f71adc298a30a5ca6815d8ace04c5c778a9ac718acc9"
+      ],
+      "observation_refs": [
+        "08fa32c896dbbb9ee3f2e6e9976f95daa28a219e3a782be7fd0cc52a4edfb927",
+        "39af3850260ecbbdfbc428a3d5c4299bbfd18bec22d9fdafc83e5e996b32634a",
+        "6c3ffce23f259784a42962d83d2a8bfafd819da199a22bd1b694ad45b295558a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6",
+          "6",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ab1f8339c28defce4099503460e633d747829e2a1e51eae81cf4ca7d74efaf2d",
+      "source_jp": "通常行動後、自身に挑発、6ターン継続。被ダメージ時に攻撃してきた敵とその上下左右に自身の防御2％分の寒気効果を6ターンの間付与する状態にする、12ターン継続。",
+      "source_sha256": "cec9f702a52a2bebbea0c47830f52bc510580523378b327dc2895662d622b986",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:1/effect_description",
+        "ability:12102/level:2/effect_description",
+        "ability:12102/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발을 부여한다. 6턴 지속. 피해를 받을 때 공격한 적과 그 상하좌우에 자신의 방어력 2%만큼의 한기 효과를 6턴 동안 부여하는 상태가 된다. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85f81cc05bdadc879e33f71adc298a30a5ca6815d8ace04c5c778a9ac718acc9"
+      ],
+      "observation_refs": [
+        "1434766a434d06550b891749e1743ec19089e8c38ec91b6bc35f834c833bb378",
+        "565420830114940ce08c40fd7755a9a6bcf4d8b7a29d223013cbce3e093af462",
+        "9136dbecbb6bb5dd5e195257c74a7c0f1e5eff233bd3d590d9f89ac59fb02140"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "2",
+          "6",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d6270018083481d1fb27b778021e6ab00d895edbfd7711c36dbfc9b14eac3f7e",
+      "source_jp": "通常行動後、自身に挑発、6ターン継続。被ダメージ時に攻撃してきた敵とその上下左右に自身の防御8％分の寒気効果を6ターンの間付与する状態にする、12ターン継続。",
+      "source_sha256": "55fbb6e8802e3a21008bd470361e21758c949dcf4ff09670c452c54bc9e3717e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발을 부여한다. 6턴 지속. 피해를 받을 때 공격한 적과 그 상하좌우에 자신의 방어력 8%만큼의 한기 효과를 6턴 동안 부여하는 상태가 된다. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85f81cc05bdadc879e33f71adc298a30a5ca6815d8ace04c5c778a9ac718acc9"
+      ],
+      "observation_refs": [
+        "778adcf8523f054452f30f254f8d6d5bf980ff0bd5b39bb471ace8348e6fb343"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8",
+          "6",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bc894caa646726f3506f69f80ec9b317d51cd1f21174542cd900951f984941c6",
+      "source_jp": "通常行動後、自身に挑発、6ターン継続。被ダメージ時に攻撃してきた敵とその上下左右に自身の防御4％分の寒気効果を6ターンの間付与する状態にする、12ターン継続。",
+      "source_sha256": "37cea661bedfb28438a9fe19abe1b172a707442fd08fa673b87fab31a9c30844",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:4/effect_description",
+        "ability:12102/level:5/effect_description",
+        "ability:12102/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발을 부여한다. 6턴 지속. 피해를 받을 때 공격한 적과 그 상하좌우에 자신의 방어력 4%만큼의 한기 효과를 6턴 동안 부여하는 상태가 된다. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85f81cc05bdadc879e33f71adc298a30a5ca6815d8ace04c5c778a9ac718acc9"
+      ],
+      "observation_refs": [
+        "7d7eb76f3c3dee3bba8dbf74d449baacc414a748db42bb447d6a17a3ab22bbeb",
+        "c4f3c49ea48307d0fcba7d009d4f65f56c228a78eec08d54b13843cdfcb71875",
+        "fe1613fba733ea108af3eca639671f556a348c4e8db66c48cac59bd7fda26d4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "4",
+          "6",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "00367d68e765c192d238394fc3d542bfd03bc7133fa51b4f0f4b0ae511b388cb",
+      "source_jp": "寒気反撃＋",
+      "source_sha256": "a5d6d704f1e03e0e98166d108865ccacc10cdebc2718d2a061ec6a99efefd194",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12102/level:1/effect_name",
+        "ability:12102/level:10/effect_name",
+        "ability:12102/level:2/effect_name",
+        "ability:12102/level:3/effect_name",
+        "ability:12102/level:4/effect_name",
+        "ability:12102/level:5/effect_name",
+        "ability:12102/level:6/effect_name",
+        "ability:12102/level:7/effect_name",
+        "ability:12102/level:8/effect_name",
+        "ability:12102/level:9/effect_name"
+      ],
+      "translation_ko": "한기 반격＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a5d6d704f1e03e0e98166d108865ccacc10cdebc2718d2a061ec6a99efefd194"
+      ],
+      "observation_refs": [
+        "638a88ad570a376541c59f86d531455fdb5102ca022d16280e1c40ce08a0e0d3",
+        "804d0b13a8ad00657c1c7c99ef2723e31a695cc09eb5f02aea404318fef0a0d4",
+        "975c6361429ba63d6d66ce9d3c6f71fd9b3ba8641d2139f3105d0592fb02a304",
+        "b5177aec2735e7d63202eaf40f2fc724c767e1a0e9b8aa9993e07412eb8f067c",
+        "c204d32586deb7d96c708ed59f09e3a9d5966f499dc7a496b5a32ff71ba13502",
+        "cc588f13d2e3a3ed7e79eca282517ed7438e257aaca6b7377aae1f7bf36252e6",
+        "d7e02913703ee277f46f0c1e454beffe337e030c24bb7dde561a64805f23dd09",
+        "e431a281db072ffb79b4f82d584510f2189fb90958f526e9bb58b24c4db2784f",
+        "e693bf8493513495be672ed84a331d056296570811d50d22de6e900ca57e4c74",
+        "ed4886073dda112de0e5d2e1bfee3476de0ea9fa9b4e00b68da6fe94db837550"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e0a59cc572ab6954416ce2474fb1178c4528e2139b1ac5f4b4436f31d25fc24d",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×16％分の通常追加ダメージ×2回。",
+      "source_sha256": "573f61be9465c7746b4952a7b64c6e0f850b9f0579e87da53d119ab939ecdd8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×16%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "04080414e5dda60c28309a251b66f559184d1617b414942b426f865a3f6dd5ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "81fc8dafc29d52f47997ae1fdb9bf5dd1e647c56344da0713024860cb944250a",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×13％分の通常追加ダメージ×2回。",
+      "source_sha256": "4f3f4995441c24e8ce0fff0e9bb0879915f8e34e33c7b5a127d8f6f3d7943986",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×13%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "0a49d7e8e24e9f579346ce1956c5308e2f1645830a689cde4366d028dbca875d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5dd348f1471829cb815506d4cfabe1e539695bb22a0ec9286c3562cb7d0f0096",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×22％分の通常追加ダメージ×2回。",
+      "source_sha256": "fb697a0967b9ba4921a781b233700042abd00ff0ffa88ba1009065446a5de140",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×22%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "1c3396bed40a1bd2eb47c8462430d37f9322a8934cad52cdd87e941365b116e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3b7de4e060c3dcbf994ddb120a0203bf581147fd726fc3b918c0e59d3541956",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×25％分の通常追加ダメージ×2回。",
+      "source_sha256": "ba6985e83475f755a9a690dff518e2816ab546ea75f021469d8d4a8c6ae9d835",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×25%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "227349b2314c8df1e0e9d886db260d69682dc7af5dae2fd6d8ee6c2e7f44ae35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb8d1e371d6ba63455471d3fe619633b7314ee9c01e356b98eb63ef61e0f1182",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×17.5％分の通常追加ダメージ×2回。",
+      "source_sha256": "1f647e1b560a58ae63c7c2e00acdf9bb0e966f587d189beea9afa2d62cfbe745",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×17.5%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "2ded0cc7344cd9eb7bed2125a7dda10632ce68fbb1c30d8beceaddd32008670b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a2008de4d2b802666fb8e6220b561e99ce31f1048ecd260e89ccaca85f2da835",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×11.5％分の通常追加ダメージ×2回。",
+      "source_sha256": "4c42577357a44698f2f61199ea3063e964dd3baea33ee41d44404261ca2c0473",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×11.5%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "3f58f1e04bcb86a56408723adae176b30afe77f58a1d6620dc83131b353b132b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8e5e85afa89f4cd5e9a70ce2227be0b0faf32fbf9927b57cd2cce29ea8000491",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×14.5％分の通常追加ダメージ×2回。",
+      "source_sha256": "a284c984b4cf2792f3e53cd6d603f1a36ea4b9a2bff82dbd08b896c6d8233a46",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×14.5%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "478940f9972c909144a2c2370e5c197a114dd668b291fa3aaf12ba9a30ef46fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "37cdc38220e6799ed99af7ca3fa7c0867e2b3a85c016d23da71220b5d26d1e52",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×20.5％分の通常追加ダメージ×2回。",
+      "source_sha256": "cfe658b83ce2d7917f300df2bcaf71831906807cdf0c81a2dbf5d226fb26e4a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×20.5%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "6722d752db2d9653602112dbae7ef409422ca8219c6a3e9eaae9d1c190156196"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c92b54b0226047d665caa5162f8fb002d6d908ef17569c0f30ba63793da48d3",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×23.5％分の通常追加ダメージ×2回。",
+      "source_sha256": "5fbaf3925e5d6e1d7dea16beba717c56bd1600404e9de5f1907e2e45b616c893",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×23.5%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "de0ebc3ddf7d0b714636bf045e2699926b95f0cf8f245e54bb3248a95f8bf1e3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "62dbade32b2419798be73a0209b11a98fa52657db82c022fb54abdbe562169f6",
+      "source_jp": "通常行動後、敵に自身の防御×味方のアシスターの数×19％分の通常追加ダメージ×2回。",
+      "source_sha256": "93ab492f9d481c051bf9777068ceb45bca43c0eebee65f46374afc9b4473b9a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12102/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 방어력×아군 어시스터 수×19%만큼의 일반 추가 피해를 2회 가한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "471bf900bffd8ddd8ae80078b3063f2508774efc0973289221e91fd73fbaea7d"
+      ],
+      "observation_refs": [
+        "eebdaf7cdec2ccb02ed19ac86548d01631f7d0ebe195352d6a7a1652f54c39c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

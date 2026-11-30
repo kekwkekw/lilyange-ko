@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8a6f4d8dd4c50b3e223f5d2e6bd3847499e45dc6f6f9c6672672d5521064ce3c",
+      "source_jp": "デコレートスラッシュ",
+      "source_sha256": "e10fc31d19d11806fd22d715d482d87a89e0807821496d7e8016b66a3f15c821",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12221/level:1/ability_name",
+        "ability:12221/level:2/ability_name",
+        "ability:12221/level:3/ability_name",
+        "ability:12221/level:4/ability_name",
+        "ability:12221/level:5/ability_name",
+        "ability:12221/level:6/ability_name"
+      ],
+      "translation_ko": "데코레이트 슬래시",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e10fc31d19d11806fd22d715d482d87a89e0807821496d7e8016b66a3f15c821"
+      ],
+      "observation_refs": [
+        "3307642cffd18ad92be4a438f776c7d877c8e63cea0fc18602c753932e390d63",
+        "3c318c2fdd415225aa8cae4a810c844f78eac5f99177e3a4a868f696d40e33f8",
+        "3fb526e1b66d70820fdea71f839c152a1cb3b9ce9faec97f9b1d53b01594dfb4",
+        "43c204bc325a32a1a5a922741c496c8f64625d757a7f153f0c87f56a2ce87dbc",
+        "ae56c9413236de39b8f2999ee812e441cceffc9dc1b074b96c398cbf8ae45073",
+        "d24ad06f5542ab5bc20b2eb680aca6bdf2f0f7cba79f3dd7c8b05e56335927db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bcc241452e7fe967dfe463243b018be2fe72441d71b5b87cb16496e5b8d7636f",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに自身と周囲の味方の体力30％回復。対象に自身の攻撃×自身の残体力割合×140％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。\n[クールタイム：18ターン]",
+      "source_sha256": "8050ffd710ae9e8699bb8dcf5e3a1029015bcd5897faba1c866d2efa127dc042",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12221/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해를 준다. 또한 자신과 주변 아군의 체력을 30% 회복. 대상에게 자신의 공격 × 자신의 남은 체력 비율 × 140%만큼의 일반 추가 피해를 주며, 대상이 스트라이커인 경우 효과량 3배.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "745c0dd837a95870e97d81026ff4aff36b348319ef8990af6c870b9ef48667f1"
+      ],
+      "observation_refs": [
+        "1fa194aca47eebab1c02024738d0ab7ffc1bb23d1a9f8fd334a647c7295c9c8a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "30",
+          "140",
+          "3",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d05ae3adbf194a9ff6cbfec5c1aa4460161d5deb735ef47157ce9769b05e408a",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに自身と周囲の味方の体力15％回復。対象に自身の攻撃×自身の残体力割合×90％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。\n[クールタイム：18ターン]",
+      "source_sha256": "7d98eb82161286a237d8331e2412590540ff92714db19d0f68f64d22595f5e09",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12221/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해를 준다. 또한 자신과 주변 아군의 체력을 15% 회복. 대상에게 자신의 공격 × 자신의 남은 체력 비율 × 90%만큼의 일반 추가 피해를 주며, 대상이 스트라이커인 경우 효과량 3배.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "745c0dd837a95870e97d81026ff4aff36b348319ef8990af6c870b9ef48667f1"
+      ],
+      "observation_refs": [
+        "2cc9b95f62558bcc1cd3117c77e85c3b78da3be9cae3b11d9d2c527e746cf293"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "15",
+          "90",
+          "3",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "53a7971815bc3cd599d1be213bcf8174e76d8903ee29da9354f1db4283faef8d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに自身と周囲の味方の体力27％回復。対象に自身の攻撃×自身の残体力割合×130％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。\n[クールタイム：18ターン]",
+      "source_sha256": "4d5ff96af41c3a977442d53cb42a79fcca5fbc96cd871da49aab018163823eac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12221/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해를 준다. 또한 자신과 주변 아군의 체력을 27% 회복. 대상에게 자신의 공격 × 자신의 남은 체력 비율 × 130%만큼의 일반 추가 피해를 주며, 대상이 스트라이커인 경우 효과량 3배.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "745c0dd837a95870e97d81026ff4aff36b348319ef8990af6c870b9ef48667f1"
+      ],
+      "observation_refs": [
+        "403a32f9c7dfb27e0fba5f725a6d3c40dbbbbe676aa359635886b11afac2b01b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "27",
+          "130",
+          "3",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f835e18456e160b134715690720235a6b5f2c9bc338fe23f87542d4008e211f1",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに自身と周囲の味方の体力24％回復。対象に自身の攻撃×自身の残体力割合×120％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。\n[クールタイム：18ターン]",
+      "source_sha256": "c1388fa2859e6c847a373e51d10ff48af38e784a3d3580b41a012bfd8eafdb9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12221/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해를 준다. 또한 자신과 주변 아군의 체력을 24% 회복. 대상에게 자신의 공격 × 자신의 남은 체력 비율 × 120%만큼의 일반 추가 피해를 주며, 대상이 스트라이커인 경우 효과량 3배.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "745c0dd837a95870e97d81026ff4aff36b348319ef8990af6c870b9ef48667f1"
+      ],
+      "observation_refs": [
+        "40faca56b2a0916cddea3c4a4a4953c850b62e11abb9852356635035a97901b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "24",
+          "120",
+          "3",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ecdc282695b8542fe1fc86aa93c1d1ffe5c7e7f12c684435b2d27d93867ece4",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに自身と周囲の味方の体力18％回復。対象に自身の攻撃×自身の残体力割合×100％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。\n[クールタイム：18ターン]",
+      "source_sha256": "da7044ce98bbcfb06a74adfabf84430f21205ec25e6f9a9b2b0303b82c678c4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12221/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해를 준다. 또한 자신과 주변 아군의 체력을 18% 회복. 대상에게 자신의 공격 × 자신의 남은 체력 비율 × 100%만큼의 일반 추가 피해를 주며, 대상이 스트라이커인 경우 효과량 3배.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "745c0dd837a95870e97d81026ff4aff36b348319ef8990af6c870b9ef48667f1"
+      ],
+      "observation_refs": [
+        "aac866f06de8815db3d5404fa81eed54457de36c2b8d04eaf2839068ac50bcb8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "18",
+          "100",
+          "3",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c86df650bbc3941f204903baf7b5eb530f0a51b3bb69afde3f525acce510f3f1",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに自身と周囲の味方の体力21％回復。対象に自身の攻撃×自身の残体力割合×110％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。\n[クールタイム：18ターン]",
+      "source_sha256": "85613ad4c78feb8a248796b6d5f4d179dec19c7eaf853b912830ab7f5fe076a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12221/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해를 준다. 또한 자신과 주변 아군의 체력을 21% 회복. 대상에게 자신의 공격 × 자신의 남은 체력 비율 × 110%만큼의 일반 추가 피해를 주며, 대상이 스트라이커인 경우 효과량 3배.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "745c0dd837a95870e97d81026ff4aff36b348319ef8990af6c870b9ef48667f1"
+      ],
+      "observation_refs": [
+        "ac702b7b03306906c1cb7caa873f5c0a2a38cbef065b30073af6837d2fdb6ae3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "21",
+          "110",
+          "3",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

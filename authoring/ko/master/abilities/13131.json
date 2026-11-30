@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "afaeeb4afc0ead2563ae5aa32cc07ff6596628ecdff0fec2efb9ed8770b614a8",
+      "source_jp": "ソル・アーマー",
+      "source_sha256": "f680f43064b018952a13c08ec837d54a64c931697b76fb3e6481ff914036defa",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13131/level:1/ability_name",
+        "ability:13131/level:2/ability_name",
+        "ability:13131/level:3/ability_name",
+        "ability:13131/level:4/ability_name",
+        "ability:13131/level:5/ability_name",
+        "ability:13131/level:6/ability_name"
+      ],
+      "translation_ko": "솔 아머",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f680f43064b018952a13c08ec837d54a64c931697b76fb3e6481ff914036defa"
+      ],
+      "observation_refs": [
+        "4e00c0459327a1900a8692b0e2790a78c12b5d60d35364fe1757f5299968a83e",
+        "56f9287950a1b62aa034b76883b3f0cc020c7fed0ded22c401e4db90d8e18e9f",
+        "802302c9a4af78fe948455721edb44d23523e0968663e7b3754649c20d89f642",
+        "82e748b750fd08fdab748f8dcae78420119fa2f87c71ea081b3d5125a5d9030a",
+        "dbadd0324e437f3ef5aee7633375bea3673e35e6e99c470b894b6be78787a193",
+        "f91195168660b2afb94ce49c3f785ea00107368e65ec6edbee274c0a9831d6b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "808a042b16d9cf29ad8920636d4446394e366fa330356d4ca6d5a953a6e2e6ff",
+      "source_jp": "支援対象の防御+35％、会心率+12.5％。対象がストライカーの場合は効果量が3倍。\n12ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "9388c3e1623132c813203f1e9da15978e5146146ca00a1052f2663201ae08893",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13131/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+35％, 치명률+12.5％. 대상이 스트라이커인 경우 효과량이 3배.\n12턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2cec900dc0f82b97710032ecc146b7bdc777ab41aba2f985ca50a54d58874dca"
+      ],
+      "observation_refs": [
+        "44b2194893ab15d1532338806d3d3c726c390a31182cf22d9858beeed49517f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "12.5",
+          "3",
+          "12",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d575f8af5f21b72211f1fa6b261acc77cfd08322dc7e63efdd9ccc9f353e6b81",
+      "source_jp": "支援対象の防御+32.5％、会心率+10％。対象がストライカーの場合は効果量が3倍。\n10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "3b4f9537a0563bc630e762ab7017818155fc9b22e42ab0d92dd4f3affb4c39f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13131/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+32.5％, 치명률+10％. 대상이 스트라이커인 경우 효과량이 3배.\n10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2cec900dc0f82b97710032ecc146b7bdc777ab41aba2f985ca50a54d58874dca"
+      ],
+      "observation_refs": [
+        "53c485471850038cd2c404e2f52aae571b22c1f63c6e8de00b38ef15145e9b8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "10",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a527832a175492039cb5b753e781a730d4324d402d3f69716c3721b627660544",
+      "source_jp": "支援対象の防御+20％、会心率+7.5％。対象がストライカーの場合は効果量が3倍。\n7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6765d7ba4ef86e20bcb86d4ef4c4a82f69bf60ea6f917f40b985d9d9549c7f83",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13131/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+20％, 치명률+7.5％. 대상이 스트라이커인 경우 효과량이 3배.\n7턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2cec900dc0f82b97710032ecc146b7bdc777ab41aba2f985ca50a54d58874dca"
+      ],
+      "observation_refs": [
+        "5982bc4b2f3f0ef88da6a96be04a1b13988148cdc8445eda1e6a815ca80837c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "7.5",
+          "3",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "344b76cb4ed5174ea1ee9792acbb8ca0c0db4d9c23529db17729800cb16acaf4",
+      "source_jp": "支援対象の防御+25％、会心率+8.5％。対象がストライカーの場合は効果量が3倍。\n8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "51e9115a0968b31b1c1b1d36abde7d0b821874430882238cdcc1b0ab810fb054",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13131/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+25％, 치명률+8.5％. 대상이 스트라이커인 경우 효과량이 3배.\n8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2cec900dc0f82b97710032ecc146b7bdc777ab41aba2f985ca50a54d58874dca"
+      ],
+      "observation_refs": [
+        "6049a7c3d1ca648df6e02fdf9d383c1fbe700eb92d856486e1ec5735d6ade491"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "8.5",
+          "3",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "15e5c083b982bbc003ee7d7e99e07a518e271770c3fe63e5856ad7b98e4daf71",
+      "source_jp": "支援対象の防御+30％、会心率+9.5％。対象がストライカーの場合は効果量が3倍。\n9ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "d19e0655a2d98f89371a10a957a71323849f65644686fca43e5989c82045b842",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13131/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+30％, 치명률+9.5％. 대상이 스트라이커인 경우 효과량이 3배.\n9턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2cec900dc0f82b97710032ecc146b7bdc777ab41aba2f985ca50a54d58874dca"
+      ],
+      "observation_refs": [
+        "ed8df19a72bfcd9b078c64fe0f3e90c629af6f307c2577265ae748a166b4d794"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "9.5",
+          "3",
+          "9",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f6490ccf30e235fd34894f2594390b7dfd51ca7d99dcee75fd2d62ba438dc89",
+      "source_jp": "支援対象の防御+40％、会心率+15％。対象がストライカーの場合は効果量が3倍。\n14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "fd77729fc396d3235819046822fecdf4887be38729d02a8abf1819b7fef5c797",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13131/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+40％, 치명률+15％. 대상이 스트라이커인 경우 효과량이 3배.\n14턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2cec900dc0f82b97710032ecc146b7bdc777ab41aba2f985ca50a54d58874dca"
+      ],
+      "observation_refs": [
+        "f6ce248900a6f9aacc6ee2e4609d7405ca7c7631a3609db1e8db91eae7c43438"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "15",
+          "3",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

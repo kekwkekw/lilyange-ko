@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "706f57a38250bfc923b25fa66f3e4fbe9e54d0ffcf988caff805bb7a11fbccbe",
+      "source_jp": "尼天野干の舞",
+      "source_sha256": "6847b79e7d7abd160745feb9f8f7f90457eac86bb9f9cf8bb69a44385f782d6e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15151/level:1/ability_name",
+        "ability:15151/level:2/ability_name",
+        "ability:15151/level:3/ability_name",
+        "ability:15151/level:4/ability_name",
+        "ability:15151/level:5/ability_name",
+        "ability:15151/level:6/ability_name"
+      ],
+      "translation_ko": "아마텐 야칸의 춤",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "6847b79e7d7abd160745feb9f8f7f90457eac86bb9f9cf8bb69a44385f782d6e"
+      ],
+      "observation_refs": [
+        "1c8841023870f6e15c6bfcc282c66f2b6cfa44e27ddb04f8485db27b27604b18",
+        "70efa22bc71cab94d16d4bd9a87e9b116f0ead5040c2accf872ffe9da8acddaa",
+        "867fc8f1466d22a6d5b9535f4727643609e77f1fca8f500265e07c53399f96a6",
+        "8c2600b4ac471bebb8c2dba573b1f85b842d0a37e00f8c931d531b64b70a88c6",
+        "c660b3e121f40abda88d6956a6b9101b430d0e16a04142a42fd9addd307553ae",
+        "f60dbc74e3d02592155bc54dd99f109a3afdd3166753e30bf7bcbdf73a4aeb16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f526d075ca3c0212784854a73882ea5a33911a91daa60d2f6a4f82df72d570ab",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・対象の防御×70％分の火傷を付与。\n※この火傷は対象の防御を無視してダメージを与える。\n・敵シューターの回避-40％。 どちらも10ターン継続。\n[クールタイム：33ターン]",
+      "source_sha256": "597a518aee4e26c414841505c724a452bd7d77c31c0a12df735173097c7f9494",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15151/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 대상에게 다음 효과 발동.\n・대상의 방어력×70％만큼의 화상을 부여.\n※이 화상은 대상의 방어력을 무시하고 피해를 준다.\n・적 슈터의 회피-40％. 둘 다 10턴 지속.\n[쿨타임: 33턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0723b71ceaa6df721086991008b53faf2692da5e3e7c26073651134c1d6a71cc"
+      ],
+      "observation_refs": [
+        "1fb2fc7871777b5a225ec8098eedfecb8711115a753faf11b26de552c09c2746"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "70",
+          "40",
+          "10",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b0bc9ca4687f7d210072731866793bba19a81aa121157dc2dace44060d44b05b",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・対象の防御×40％分の火傷を付与。\n※この火傷は対象の防御を無視してダメージを与える。\n・敵シューターの回避-22.5％。 どちらも6ターン継続。\n[クールタイム：33ターン]\n",
+      "source_sha256": "78110e50ed6c5fdcdadebf5f2307b209b7d56f000c2e2a978455180302d63601",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15151/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 대상에게 다음 효과 발동.\n・대상의 방어력×40％만큼의 화상을 부여.\n※이 화상은 대상의 방어력을 무시하고 피해를 준다.\n・적 슈터의 회피-22.5％. 둘 다 6턴 지속.\n[쿨타임: 33턴]\n",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "661aa50b20105b4fc69cdbf0eeb0c7ec865a42d493b440e7dccee3521a54529d"
+      ],
+      "observation_refs": [
+        "3b77676068eec16e5e156a002d01ccdfdfb0764e2eb787be45e1d6ad9fa730c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "40",
+          "22.5",
+          "6",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4208396b73783bb50ede942fe518d777abc8e3a031dfe34d99971e91b6b6fef2",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・対象の防御×35％分の火傷を付与。\n※この火傷は対象の防御を無視してダメージを与える。\n・敵シューターの回避-20％。 どちらも5ターン継続。\n[クールタイム：33ターン]",
+      "source_sha256": "3a9f796a96b8e1fe22f07f1fdb62a3ac524943ce12415f3de801c38ce59fd3e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15151/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 대상에게 다음 효과 발동.\n・대상의 방어력×35％만큼의 화상을 부여.\n※이 화상은 대상의 방어력을 무시하고 피해를 준다.\n・적 슈터의 회피-20％. 둘 다 5턴 지속.\n[쿨타임: 33턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0723b71ceaa6df721086991008b53faf2692da5e3e7c26073651134c1d6a71cc"
+      ],
+      "observation_refs": [
+        "3c1493020248abca3b51765a9796868a77a69d2e8113083065fc45306ce6763f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "35",
+          "20",
+          "5",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "05912e181a9a62ac6dd2757761d661cc1cd1c8141aacc63a1cf416f523fa914a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・対象の防御×45％分の火傷を付与。\n※この火傷は対象の防御を無視してダメージを与える。\n・敵シューターの回避-25％。 どちらも7ターン継続。\n[クールタイム：33ターン]",
+      "source_sha256": "8457f72f0399033ca1bf79f750aafb9d75abc2ae659e05bacbf602b47b77ea6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15151/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 대상에게 다음 효과 발동.\n・대상의 방어력×45％만큼의 화상을 부여.\n※이 화상은 대상의 방어력을 무시하고 피해를 준다.\n・적 슈터의 회피-25％. 둘 다 7턴 지속.\n[쿨타임: 33턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0723b71ceaa6df721086991008b53faf2692da5e3e7c26073651134c1d6a71cc"
+      ],
+      "observation_refs": [
+        "68caa54eb0f5eb303aa102586f554fb588a36f22c01e60cf4aab795f111e7adb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "45",
+          "25",
+          "7",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3a297dcc4b4ed6f7f315ec333fc5b9e72705012bdd64f3fdf33c1db11c3f5e2a",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・対象の防御×50％分の火傷を付与。\n※この火傷は対象の防御を無視してダメージを与える。\n・敵シューターの回避-30％。 どちらも8ターン継続。\n[クールタイム：33ターン]",
+      "source_sha256": "6968d6d33b7be475ae6efd5a0c73c489416df6e709d12f6e26b42b492bcb47c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15151/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 대상에게 다음 효과 발동.\n・대상의 방어력×50％만큼의 화상을 부여.\n※이 화상은 대상의 방어력을 무시하고 피해를 준다.\n・적 슈터의 회피-30％. 둘 다 8턴 지속.\n[쿨타임: 33턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0723b71ceaa6df721086991008b53faf2692da5e3e7c26073651134c1d6a71cc"
+      ],
+      "observation_refs": [
+        "6ed08678ce54a4df614357cb7dc684b0f49e8bac345ab90ac75b25240e2dedee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "30",
+          "8",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ef5b153ac29d5168a748b0cd49949cab055a88877fdb859ff6ff63ee2fa9189d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・対象の防御×60％分の火傷を付与。\n※この火傷は対象の防御を無視してダメージを与える。\n・敵シューターの回避-35％。 どちらも9ターン継続。\n[クールタイム：33ターン]",
+      "source_sha256": "56abc1c44aed48e566ddc71ccaf953a9680d5e3aea4998e6f66fbaca34706666",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15151/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 대상에게 다음 효과 발동.\n・대상의 방어력×60％만큼의 화상을 부여.\n※이 화상은 대상의 방어력을 무시하고 피해를 준다.\n・적 슈터의 회피-35％. 둘 다 9턴 지속.\n[쿨타임: 33턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0723b71ceaa6df721086991008b53faf2692da5e3e7c26073651134c1d6a71cc"
+      ],
+      "observation_refs": [
+        "e97d7a15898309f24839c8179c45d72c851676952d590ccf56b7fee9b743d4da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "60",
+          "35",
+          "9",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

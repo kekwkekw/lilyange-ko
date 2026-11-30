@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "464f7054abe3159535359f2d8ee918b7719373640c7c5e6b2f72102e02dd99c1",
+      "source_jp": "レディアントオブリージュ",
+      "source_sha256": "bd9485a14b59ac9c054530491d38ef614fabeda7ce4a2f068b0c6db627d0b46b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16031/level:1/ability_name",
+        "ability:16031/level:2/ability_name",
+        "ability:16031/level:3/ability_name",
+        "ability:16031/level:4/ability_name",
+        "ability:16031/level:5/ability_name",
+        "ability:16031/level:6/ability_name"
+      ],
+      "translation_ko": "레디언트 오블리주",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd9485a14b59ac9c054530491d38ef614fabeda7ce4a2f068b0c6db627d0b46b"
+      ],
+      "observation_refs": [
+        "1b20f813ec0ca180a4e89c6df3da5c40ca80e3c34729945b95d9a2ff3aa9698a",
+        "4da20ed1b13d38af2a69b742e53b8e63b5317cd8779165d5531e01a5ec1cb3f1",
+        "5211127d5831c0d891a41fceca9671c05f290e4ae6931a191c3724e14160b836",
+        "72979e1f1faa75049b6483edcf7b9992810f3310a47a5525c8c9fcf398e1bd11",
+        "8c343c710318ad0bb2b62bafbd81f792283d920faf4370dd0dad368eb602cf40",
+        "98d5b481295398dbdc542d5923b37f2ed6f66f6615c04f384592fd97228d09a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5d1c3b3708087317d3410a60a6aa50ad9e8fad1fc45b10d0af20a5ffd081fbeb",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・攻撃対象に自身の攻撃×700%の追加ダメージ\n・自身に自身の最大体力×20%分の追加ダメージ\n・自身に回復禁止を付与。20ターン継続。解除不可\n[クールタイム：1ターン]",
+      "source_sha256": "bffab19ca4a79e66e19f4ac0ab7f874527e02f2d8e355b5eac273f5a678fdedd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16031/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・공격 대상에게 자신의 공격력×700%의 추가 피해\n・자신에게 자신의 최대 체력×20%만큼의 추가 피해\n・자신에게 회복 금지를 부여. 20턴 지속. 해제 불가\n[쿨타임: 1턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b8d060a39ba07baa8d735d0903f010dbe0cd94c871a4c152ab539c76fb85566"
+      ],
+      "observation_refs": [
+        "02a7bdf7d6664beee6a0c361d06b31bec92557696106e8a46c79a53b61296044"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "700",
+          "20",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf70246839b950345940858c84d6a3ef44ec22451ae01e726ec1092c3c548fe1",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・攻撃対象に自身の攻撃×500%の追加ダメージ\n・自身に自身の最大体力×20%分の追加ダメージ\n・自身に回復禁止を付与。20ターン継続。解除不可\n[クールタイム：1ターン]",
+      "source_sha256": "dd46184d726e1a55753fdd4b06158eb5f853cdd7eb50966b43d513ef834d39aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16031/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・공격 대상에게 자신의 공격력×500%의 추가 피해\n・자신에게 자신의 최대 체력×20%만큼의 추가 피해\n・자신에게 회복 금지를 부여. 20턴 지속. 해제 불가\n[쿨타임: 1턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b8d060a39ba07baa8d735d0903f010dbe0cd94c871a4c152ab539c76fb85566"
+      ],
+      "observation_refs": [
+        "2ca706e93aa2eb99e1c2c9684fb8f08ce1f0eee74488063da4a6a8922f9ba9fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "500",
+          "20",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0e873e107a8a1e58cda8ae372354394a9b56f31bdf4a72a9c531d98d6ba4901b",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・攻撃対象に自身の攻撃×400%の追加ダメージ\n・自身に自身の最大体力×20%分の追加ダメージ\n・自身に回復禁止を付与。20ターン継続。解除不可\n[クールタイム：1ターン]",
+      "source_sha256": "bfb55c51657abc4452342ff4022da7ab2eee25b5d8b9bb75e759ea735711596b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16031/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・공격 대상에게 자신의 공격력×400%의 추가 피해\n・자신에게 자신의 최대 체력×20%만큼의 추가 피해\n・자신에게 회복 금지를 부여. 20턴 지속. 해제 불가\n[쿨타임: 1턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b8d060a39ba07baa8d735d0903f010dbe0cd94c871a4c152ab539c76fb85566"
+      ],
+      "observation_refs": [
+        "2f6ac9937912ba674e608d033b1562a753d5bd4acbf6704acc97fb615ea5cc0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "400",
+          "20",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "db974b3f08b3f7edd41336a42ad4efe151c243468442508a18d6e7c77cfc39cf",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・攻撃対象に自身の攻撃×600%の追加ダメージ\n・自身に自身の最大体力×20%分の追加ダメージ\n・自身に回復禁止を付与。20ターン継続。解除不可\n[クールタイム：1ターン]",
+      "source_sha256": "78d89fd2a958884b40074125ec95a244a6b39904bec497a1d6b06d237d01dfe6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16031/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・공격 대상에게 자신의 공격력×600%의 추가 피해\n・자신에게 자신의 최대 체력×20%만큼의 추가 피해\n・자신에게 회복 금지를 부여. 20턴 지속. 해제 불가\n[쿨타임: 1턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b8d060a39ba07baa8d735d0903f010dbe0cd94c871a4c152ab539c76fb85566"
+      ],
+      "observation_refs": [
+        "70d1517d8516ec4be26692cd618c01409ee55a71221a822236f4e2b0624d5d7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "600",
+          "20",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a512ba1530f659b7e76503c6b523df981db058e7f75d349adedfcc7eaaef161",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・攻撃対象に自身の攻撃×800%の追加ダメージ\n・自身に自身の最大体力×20%分の追加ダメージ\n・自身に回復禁止を付与。20ターン継続。解除不可\n[クールタイム：1ターン]",
+      "source_sha256": "6845d159dec8c60f96b55fb5a52add3b09621c3c63923bb23871895db3eb86df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16031/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・공격 대상에게 자신의 공격력×800%의 추가 피해\n・자신에게 자신의 최대 체력×20%만큼의 추가 피해\n・자신에게 회복 금지를 부여. 20턴 지속. 해제 불가\n[쿨타임: 1턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b8d060a39ba07baa8d735d0903f010dbe0cd94c871a4c152ab539c76fb85566"
+      ],
+      "observation_refs": [
+        "d7c9d2f0c1e135fb3581efa1b38a2e8712537b9471be50dd32a87b14e9bcfa41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "800",
+          "20",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "213a7ad421e19cf87acb8a9f10b8d8f32a1dfada16df1dd93f830bdabc76d3a4",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・攻撃対象に自身の攻撃×300%の追加ダメージ\n・自身に自身の最大体力×20%分の追加ダメージ\n・自身に回復禁止を付与。20ターン継続。解除不可\n[クールタイム：1ターン]",
+      "source_sha256": "13dacb2ce04252da306516b96fbab688da155003579da0e038e2e60de5422912",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16031/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・공격 대상에게 자신의 공격력×300%의 추가 피해\n・자신에게 자신의 최대 체력×20%만큼의 추가 피해\n・자신에게 회복 금지를 부여. 20턴 지속. 해제 불가\n[쿨타임: 1턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b8d060a39ba07baa8d735d0903f010dbe0cd94c871a4c152ab539c76fb85566"
+      ],
+      "observation_refs": [
+        "f23408d6d87391ef14cea49e58f7a348e20c32bf7ab77e6e5f22e3f75f4ef373"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "300",
+          "20",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,521 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "4ede8c9be8ae49d188c6c797bfd6cf4f7539117396a28a158731cdc8cfadcd7e",
+      "source_jp": "純真な次期当主",
+      "source_sha256": "a334249e32e9136113141299a23f56981f08b529c72ec51fe85d3ce8f95f177c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10402/level:1/ability_name",
+        "ability:10402/level:10/ability_name",
+        "ability:10402/level:2/ability_name",
+        "ability:10402/level:3/ability_name",
+        "ability:10402/level:4/ability_name",
+        "ability:10402/level:5/ability_name",
+        "ability:10402/level:6/ability_name",
+        "ability:10402/level:7/ability_name",
+        "ability:10402/level:8/ability_name",
+        "ability:10402/level:9/ability_name"
+      ],
+      "translation_ko": "순진무구한 차기 당주",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a334249e32e9136113141299a23f56981f08b529c72ec51fe85d3ce8f95f177c"
+      ],
+      "observation_refs": [
+        "015c80dc3a663f055e358352ba3e0ce8ab9540091e88878d42c6e65a2fe4d5d7",
+        "07e143875d3bc49fb9c9dec9939c9a7334cd9990ff8e4e15c9cf6f41bee2b998",
+        "2b72e58f070f32170b097c18b15f5d3f509f916ef66e2dd7f9770765684f1a0f",
+        "2b969c4e73c9935bb8c90e2338684f5261e993862f03f053ef8f7f80ef6ce1c0",
+        "4937891a7d31864213bf27ad28dbbbf68bb5cd1a003489cebc3804dbcfcb0cc0",
+        "6fd091989cf67ee845c9baeefc694280c1e43b1d43b39c63fc2dc2af0dac3afc",
+        "7e5b2ab7b33bcb437ce5203ee88df63443e2dd1efca073e437eb8740de9712dd",
+        "b721da6de8d7c18551fd970eff548fba6c9dda752ec946f861795f7ef5980f8a",
+        "e4b1055a2014e7f5407b95ad29c947829c90c51cb21980a72c6102f0ad18d790",
+        "f5fc64bd214706d9c4d66ec89885e0ab2e90c0292199ad51e36210c823d6b9d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "267be57f16d14aa417e4e013dca1dc81f4e42f713e1a7a431a18c7929bba6bee",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-18％、30ターン継続。",
+      "source_sha256": "feed265eeab4c10979f59152e42b4d2293d8c4985aa05dd83f044b0dffa1a25c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -18％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "457aacc0714dd4ddf408f60df5ef3112a664d1d8480f2254ef1420ef218c0558"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "18",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fd1424cd836ea36cf4243f29f27994e3c442dc78010c4895bc5d26e365b9b3c8",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-13％、30ターン継続。",
+      "source_sha256": "9c2aa1bae8ed5386f1af9ac150d32dc5e17c22d52bbcb1f6c74dbcea03893d06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -13％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "5581fbe0e48becea6a11f160d0205afc4e2db1f849401d383fb8d4bd76000701"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "13",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6b1cf6a24c36e44e5ad94b0bcefa42694a068a61ceaae7cd5c0a5ddc9812c194",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-12％、30ターン継続。",
+      "source_sha256": "5b1331bfbb7df8f2c2d7a0dca005a75d871c39b2aafe4cb41ea618bb929506cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -12％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "599e140627063e1d536a866149ef54c43f8ea41cd9a1375076e654342cd5a9c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "12",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "372979023205ebde4816cf3f7dc8acd18c7dca5d36bcb5bd371f80beb9e4efad",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-11％、30ターン継続。",
+      "source_sha256": "77ebcfe3e0fa0a29dfdf300d707f57cfab92f91a46e23f3d77b19824741ce983",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -11％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "5caf9ffe1d8548a186daac980d411e810748d168e01ab57e94c6d03e54086e55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "11",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "140d929d684c5f1d2e4c6d4ee9ba580ad22946dfb18750aaffd6ab66a86f40a7",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-14％、30ターン継続。",
+      "source_sha256": "57b38d17948b3d1b3fa337345426add5dca845ab52ea8cb8731bcbd3ee6bdc05",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -14％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "6b80c52ef0a038571b641031dd376f846036b6ac2480f8a848109cc1d0cde4c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "14",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a0dcb3df9c31bf4bc6f64ef836f3c2728ac9dc9eec247717e9e52dbfb431cce1",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-16％、30ターン継続。",
+      "source_sha256": "de1ca1c0943d52d3cd70b10f5671710a5bc6ae3f5fb9a9aa7cf47d37639bd50b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -16％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "8f040afcb0666ea8aa1877527abcf54f2e6446bca9cc4a7646c29f8f50293372"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "16",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "93dd72825b7220b3c9931f04cbbf6cf48540d66ce95a5f7968b62d84faac5844",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-9％、30ターン継続。",
+      "source_sha256": "f1c57a0f3c856d86bb38e53e2875c4d70413fef06089893a784f540276195bc2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -9％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "92e35316318892f48955ee8f2c45efd52a47fc6375a5a3eb98222a605c0b731b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "9",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d0c9f86a11d7ce46423ba41414319cae6be844ee7ee7bbad4145b94dc8572f6",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-15％、30ターン継続。",
+      "source_sha256": "c0e95a1a259c01f7b4607e9089be8a79a7c88b6f34a18a302d08f38a2f2ff9b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -15％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "966de56cdf8029469bc7654433d22fda42388e6604b997dd0305e1cb1db96d17"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "43496362598f250818293391e02428261ed64551f515dbcd200064fb77c5202e",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-10％、30ターン継続。",
+      "source_sha256": "f037029f644be83791c3c1285daa5d197c92adfdfa526993fca71276ccedc572",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -10％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "9f17d7ec45e91f6feb7005105547d5a923cc051b4f13495d06c5feddae0159ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "10",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21e965991f262e0d9443e54f351d64f7869af1adba0e133459cba63af2410ef9",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。さらに敵の全マジシャンの攻撃-17％、30ターン継続。",
+      "source_sha256": "5f04ded08497cd5686bd0ad2c848bde083014d33cbdf4ef0a0416f92a23ad980",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속. 추가로 모든 적 매지션의 공격력 -17％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e847131d9cb636f3ba6a9121fe9df112a26ac62eb17e55e51db78e87019690c0"
+      ],
+      "observation_refs": [
+        "b9b679704a6258fa8dbed9396bd98088fa2bf6efc028475f5fdc4518a5964d85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "17",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8a0c793c058c775b02990c7af1c5045c729d4db98c451d4aaaec872c8cac8228",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、32ターン継続。",
+      "source_sha256": "6c363271f266c3cd6c4a9a3353ce21e25fd204421921bc42d573543a1d3342b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:1/effect_description",
+        "ability:10402/level:10/effect_description",
+        "ability:10402/level:2/effect_description",
+        "ability:10402/level:3/effect_description",
+        "ability:10402/level:4/effect_description",
+        "ability:10402/level:5/effect_description",
+        "ability:10402/level:6/effect_description",
+        "ability:10402/level:7/effect_description",
+        "ability:10402/level:8/effect_description",
+        "ability:10402/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과 부여, 32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58f53cd269e755089d95f6e50e0894d397501d8054b56567a4fead7750af43f6"
+      ],
+      "observation_refs": [
+        "21e339a3e9bf5ed5de3d29c971fb8b0b3f60f4bf337c5a3f6389d62121f94386",
+        "6118175ad22f8a5a86c17b6ceccc2e278d6427be9be337ec9f7cfbdec4ed3103",
+        "789d97b6bc1bbdbb949e493c65651d8fad1d21c21814c06cba0b60d013770201",
+        "90e17992314b199623ee95a9795b46dfc72917aa13961ed5051c007ae6b52a3f",
+        "9ea2bc2cb38ec6b902aa721330f25ff625c1a651fc9e343400123f32d8a65c92",
+        "bf586e0c99e35344f46ffdbda2644c627934625cbb42a048437ed1a128bba194",
+        "c794a245e90d2dd74512aa31155f9931e4d69bab45a436a510b1387393ec7ff6",
+        "cbfe88a8b5b6838eb1c9e8674c04cf266bc7a1024c5a0c0601f8e3c1168adadc",
+        "e07f244f1f72ecb766616615e5c7b8248d0a6cf9bd14f5e1ec27bf69b7c4b4ad",
+        "ef3a33c08e36411a0f74b5fb7da65125e2b452bb1890a8d6b1ffa0065bd02005"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7683ccb1f577100b4afbfe67cb128ed7bf249c4dd314621cbb0fd4888524abd1",
+      "source_jp": "通常行動後、敵に対象の現在体力8％分の直接追加ダメージ。さらに52％の回復妨害効果、8ターン継続。",
+      "source_sha256": "25a1c9b73fe3a0b5ca804070b37925a9886cc18e5fc2daa2048a4ebd3a8c84e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:5/effect_description",
+        "ability:10402/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 현재 체력 8%만큼 직접 추가 피해. 추가로 52%의 회복 방해 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "603d8203b358cdafe3287316518d80f102014923e603a135ba799b9b477da815"
+      ],
+      "observation_refs": [
+        "008f28e0355e76010e90c917e606bf4b4b4a1439f5c612ec49ea0aca61ba5fe9",
+        "ffe83e96aea18871125cf7eb3e54b892b8489ffde2bc92e5c818daf0fdf127e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "52",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8ea252f28ffa5ece4662c12df5231a7def3db7df6cd2d7d10be095f3fc2d59f8",
+      "source_jp": "通常行動後、敵に対象の現在体力12％分の直接追加ダメージ。さらに72％の回復妨害効果、8ターン継続。",
+      "source_sha256": "421150323ce1f0195145d56560c82a22ecb9fbb585232538b249bbd0f261af86",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 현재 체력 12%만큼 직접 추가 피해. 추가로 72%의 회복 방해 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "603d8203b358cdafe3287316518d80f102014923e603a135ba799b9b477da815"
+      ],
+      "observation_refs": [
+        "b5527fa65b4e38c6cad02bc695c12d1a5e397952bfa5889a5ee46093702dd502"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "72",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12da31362b792a79209a44d778a0bbff95a7ee59447810811dd623426312e350",
+      "source_jp": "通常行動後、敵に対象の現在体力7％分の直接追加ダメージ。さらに41％の回復妨害効果、8ターン継続。",
+      "source_sha256": "4a15ea553c46ce2448091ea0c197de0f7b892911dd3ea1b1fd25738a0b0312bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:3/effect_description",
+        "ability:10402/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 현재 체력 7%만큼 직접 추가 피해. 추가로 41%의 회복 방해 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "603d8203b358cdafe3287316518d80f102014923e603a135ba799b9b477da815"
+      ],
+      "observation_refs": [
+        "34725d06df59eb8d75f3bdb3ea75c64fbb7cc0639151d7f3722bd147555a6c40",
+        "f82295ade97c5934fc46c1dd544fb6c37018db113042edcd3fb928cc5da08318"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "41",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4c1ea4d2160e2a10067a6294b0892a0d22bf563b181d734535d5821ccda45e8",
+      "source_jp": "通常行動後、敵に対象の現在体力10％分の直接追加ダメージ。さらに62％の回復妨害効果、8ターン継続。",
+      "source_sha256": "5d1ad801ac1d9da1b7dcbe5f382aef1ff3c6dbc7572083e2caf1066fc49bc3c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:7/effect_description",
+        "ability:10402/level:8/effect_description",
+        "ability:10402/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 현재 체력 10%만큼 직접 추가 피해. 추가로 62%의 회복 방해 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "603d8203b358cdafe3287316518d80f102014923e603a135ba799b9b477da815"
+      ],
+      "observation_refs": [
+        "84ad2542e4190322e319f7d1bdf88c4f89911026d4bf7c6db8b0c2adf5a4969c",
+        "c6dd621fbb6f79cd663383e514bb577e2bfaca1363706d1a59eb1ea00fa28422",
+        "e384ae808f046f352723a3318ac24007c68438d7d2d22967b12188af9f302200"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "62",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2c1576d99bdd2a5d542a87446c7d2461c17195c3111fc678703bcfee1792ba99",
+      "source_jp": "通常行動後、敵に対象の現在体力6％分の直接追加ダメージ。さらに30％の回復妨害効果、8ターン継続。",
+      "source_sha256": "183361e29967ba0b32aa708b62cab85fb8283d6feff955b10231b2725cec445a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10402/level:1/effect_description",
+        "ability:10402/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 현재 체력 6%만큼 직접 추가 피해. 추가로 30%의 회복 방해 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "603d8203b358cdafe3287316518d80f102014923e603a135ba799b9b477da815"
+      ],
+      "observation_refs": [
+        "b7d268c2d4f617c68f0ae69def361535fa4ba4565e42412f8331505ebe7aaef6",
+        "cc1f72eeeb610d739065f3e2682fe0f32bb8b2fe255665a564d40768a5c154f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "30",
+          "8"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

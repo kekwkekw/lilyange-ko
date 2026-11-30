@@ -1,0 +1,835 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "77bab4acccbdedcbcc6bd6d649a78930e0781c43c0a55843a4f34bbf18dbfaf7",
+      "source_jp": "大自然の寵児",
+      "source_sha256": "a53f37449863c363eee0556025ad01a853ed86474933213bfaafcb59c5152c35",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14162/level:1/ability_name",
+        "ability:14162/level:10/ability_name",
+        "ability:14162/level:2/ability_name",
+        "ability:14162/level:3/ability_name",
+        "ability:14162/level:4/ability_name",
+        "ability:14162/level:5/ability_name",
+        "ability:14162/level:6/ability_name",
+        "ability:14162/level:7/ability_name",
+        "ability:14162/level:8/ability_name",
+        "ability:14162/level:9/ability_name"
+      ],
+      "translation_ko": "대자연의 총아",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a53f37449863c363eee0556025ad01a853ed86474933213bfaafcb59c5152c35"
+      ],
+      "observation_refs": [
+        "0fd9609ead587db4453d89d0fe9d5f434813aadb734f1307a9b32558d51165d5",
+        "1538c0a4c7d9f382845787b477d444d71360b1136d53d47199b2f3fcfcf6dfe5",
+        "2047870a533bb38113a5ef395c650aadbfec4f0031b5c1347cbbb4830f4466fb",
+        "45f4d3985e39fe4cf36b6b0415c758c6058c052f7cbe71b4a18b495cc24233f9",
+        "574a5f78993eae234ae9ae48426db0074a1af9f083157b02e7ceb124d9e7735b",
+        "6838ce518c1569fc3138fbbcf229aa18e8d1bbc1ce74cc417b136c48b4153dfd",
+        "c42c9522e2c91c7e27a8d3f886292c8d25619d89bce7ce4d6513d810a782f1a4",
+        "e2c9a0d3ee554acbb545b34a5adad56ec41a57b61f81ce44c444130a7c9d2757",
+        "e7be99f9cfc7eaf600e580e933337b9eaa28d0aa0c045fc68ce316d215e8c306",
+        "fb8e9b1f748e23ec312fb6756c4c6288682c69f6217b0a4f2546b907c5c1c400"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a3a9677c5d50f45fc21edadd34fb0e277951ce0bcd86b3e6d0335a2cee5c72a0",
+      "source_jp": "戦闘開始前、自身以外にアシスターが編成されていない場合、\n敵全体に幻覚を付与。15ターン継続。",
+      "source_sha256": "6307b38cf76e2e9afc2880cd418c2116e238bd069edcdf1d3daa0b52ed68e9a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:1/effect_description",
+        "ability:14162/level:10/effect_description",
+        "ability:14162/level:2/effect_description",
+        "ability:14162/level:3/effect_description",
+        "ability:14162/level:4/effect_description",
+        "ability:14162/level:5/effect_description",
+        "ability:14162/level:6/effect_description",
+        "ability:14162/level:7/effect_description",
+        "ability:14162/level:8/effect_description",
+        "ability:14162/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신 이외의 어시스터가 편성되어 있지 않을 경우,\n적 전체에게 환각을 부여. 15턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "adebaa57e32d206071083035668a308df606d891fe2743651bda553a31bcec5a"
+      ],
+      "observation_refs": [
+        "117562fecf27f6851b282ddd391d7f3a0f95afc497553bf351d0e444632ca4d5",
+        "406d4572ea6123c982a1bed77630c14c63b406c5ebbc3429343419b7e2d02842",
+        "43a09f2b483e89da31f178678e3279dd88b63077dc7d474a88df3b8d6d21fdd9",
+        "45a8c3083ebfdc15957eb24369e5489675d11a8b59732e8e009396d867277218",
+        "61ef01af6c74fe459938f79aeed637dd010deb2e9eb86fac15836d6a085c095f",
+        "71c639653fcca29da8afb53da64bc48abcf917be3ecd35bff19f408948b75305",
+        "9619ffce44eff15a46e8beac690a7b5072c5cc19649cd75a6b0ad08c1f98898e",
+        "ab0e8a4211df8cd5304a45e266b92628b5bc6399c71e50f0e616737c43e66219",
+        "bb5d0cc46ccb64857f685503688164a97b5dfe67994a1c93f236f34b5948e6ba",
+        "cc85be3a8b8a8ae9533ff87fc24313aae433b510d07d1db0b6e4ddf4798648d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b27aa1eb8bd9dff6df1affe6da49d4a03448d33fcba405435af71144c5830948",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃60%のバリアを付与する。6ターン継続。",
+      "source_sha256": "c2f766ea65db5e6037dc591c21895484e211cc1e127ca578a0ef68fc00af9088",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 60%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "025aa4a8113f1579df661593a809602cf6ff5c13b41a7d1fb5650f716d0a407b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "60",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d105dda620fbb9d52bb1e28a47f16f762e2ef2667299b73c3ca0ed20bc9604b6",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃40%のバリアを付与する。6ターン継続。",
+      "source_sha256": "0d6c3187e2151a058c969817bf73ca29d43668ed87a41bd07f3e1e7b6ab3ed82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 40%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "2cf2f7aa0a63ee17c4252f0928f81bbbaf3f157f73ffcdffbf2ca6f393aed82a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "40",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a3f20f72c2c242666174ba1bfdbd68d2fb75d4aac8b1f3029946bf98dca4421",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃20%のバリアを付与する。6ターン継続。",
+      "source_sha256": "c19780a9e557ffbdce8b3973d3b5a0e04c8cede9a8e9dafc52c947b03d3e2003",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 20%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "34d8e73719747a5670c7cfd31561d876cdf1aa355173d41d6c18424b8f4b5341"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "20",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84ce6021a7566c38253c398183a27fe6ddd0f93bce0fec76b7b0755e02e5684d",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃90%のバリアを付与する。6ターン継続。",
+      "source_sha256": "ddfa5abc656830082c810b29354dc4cfe7f210dfc243af89df8f00f56647e551",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 90%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "3c0170c502d768b0a513bb29314b8ea03514d99733539b6c9e250e58a0181583"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "90",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a949acb5db8019d95889077aea87cce8bfea82feac4a3bc305211d023e839bb8",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃100%のバリアを付与する。6ターン継続。",
+      "source_sha256": "1a30057ae4c198e086949a40ceda77066542a9619427cc3d4e91b1d850b897d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 100%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "628708f9cec79db3b7a71c5a718d8cf1dc075a223b5e20ca2c95fc27057ea982"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "100",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cdfebaa00e880b1fd0746d8a8b2def2c3ae7f13857e9e430e75737ca2be614a5",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃10%のバリアを付与する。6ターン継続。",
+      "source_sha256": "b0100e858bbe3ce257dae5cbf12918458bcbfcc836ba5a47d66c93552473c953",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 10%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "8f0dea2eefb52e291829ebc8c5a7ae15eb23c61ab0d7191480a80a817f9699cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "10",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9e6e8d3c2fd6dac22d533070e838a1ca66bae652bb425a757699481d0979cdd5",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃80%のバリアを付与する。6ターン継続。",
+      "source_sha256": "ab9e4e7fc0c773d672a87b893bad5d9a959cda8297a6c10e089a8c4ae9f89443",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 80%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "919eb3026c976ec8b0cd2d43b703407f3d26af525d23413fba2d0c554a15828d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "80",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "967772125a8155017d96f3bd2a8001491036815326606b4b052022b9ab157dec",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃50%のバリアを付与する。6ターン継続。",
+      "source_sha256": "df0ba1333645a68b5d3a0a240d6dbbe8d687b2da5695385e34912a2e2270e384",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 50%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "9a6d035210206ee9bd52d9f0cdab53a79e5a57b83b2513486906ef5e85183304"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "50",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "875c992f99f51ecc59f2750aee73a9fd6c91712e64a15c8177719407af4a4862",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃70%のバリアを付与する。6ターン継続。",
+      "source_sha256": "5135bdf71e2559387394a9abcacbd579a4e0c12d92a4db604f6ce13a7a83e524",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 70%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "9cbb9f68c03a6ef9a15a0113b09d047a2568ae7fa1aecda25631e5681825c77d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "70",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "58328b643e611f0eb5ce0b51a23673927a79193d7f846d0bf9fab168a434b8d2",
+      "source_jp": "通常行動前、支援対象の行動妨害を1つ解除する。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の行動妨害をさらに2つ解除する。\n・支援範囲の継続被害を1つ解除する\n・支援対象に自身の攻撃30%のバリアを付与する。6ターン継続。",
+      "source_sha256": "7d5ac48e90ca617e21a83e315fbf3250605dd845244d1abd7e0b5c95a71b9bae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 지원 대상의 행동 방해를 1개 해제한다.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 행동 방해를 추가로 2개 해제한다.\n・지원 범위의 지속 피해를 1개 해제한다\n・지원 대상에게 자신의 공격력 30%만큼의 보호막을 부여한다. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d380684f59cd9589764cbc3d9251fca78a7bcd7f311890ca1f719b639d2f0f1"
+      ],
+      "observation_refs": [
+        "e676a07bd315d109f60098927dc303540ee3f5a65f8f0d56547a6f9e3b06e145"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "2",
+          "1",
+          "30",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b55ba78bec99fdf4e81fa3eab6db07f7eaddadf6c7501078b0073409079d5ab",
+      "source_jp": "行動妨害解除+",
+      "source_sha256": "3db764f407a34edb01331b1560b7f797a16b08fd5375ab9a1e5de07583fa4c73",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14162/level:1/effect_name",
+        "ability:14162/level:10/effect_name",
+        "ability:14162/level:2/effect_name",
+        "ability:14162/level:3/effect_name",
+        "ability:14162/level:4/effect_name",
+        "ability:14162/level:5/effect_name",
+        "ability:14162/level:6/effect_name",
+        "ability:14162/level:7/effect_name",
+        "ability:14162/level:8/effect_name",
+        "ability:14162/level:9/effect_name"
+      ],
+      "translation_ko": "행동 방해 해제+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3db764f407a34edb01331b1560b7f797a16b08fd5375ab9a1e5de07583fa4c73"
+      ],
+      "observation_refs": [
+        "2d4b615a2573b7e169c5bea96c4bf7f550aa187f5960dfd46b9b01092ed99e4f",
+        "329729ab74c3f8d72884aa7b6fbfef619620ea04e011733261766c087c215538",
+        "4ba2db227f790d00e510d2c3636c845cafe05666391bbcb9885c07c44181b7a9",
+        "4facb7b40211d0067802273b669aa5504b1934eedefdd542ded115835f010556",
+        "5edd5c63b0b25c248aac4c66e71b0760ef3a6e6625f20cc1c95f1a1004a21c6a",
+        "81037f44acde5466e56ba717d158df0a5f830b13d85166c50fe3033aa6966641",
+        "927e004fed580a5812dd295bc3a04b9d57c9be8557a752bab56951d8831d2370",
+        "c9fd337d434dfe4f8a050b328c552ef7679ce86839dd1849946b556a1a7dd76a",
+        "d14f9a66e3758e9d47ebba2feeb81f973abe9f276413a24ac9cc03ce7e3d422d",
+        "fabcc380d4fa17519b9d33f8a2493ef7e84b4904274238e54ded3624dc05551f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a4246837095c965f5e8606a11be6ef8aefefd79b026654bb828ba6dc01b6deca",
+      "source_jp": "通常行動後、支援対象の攻撃を60%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "3b8d234f14f180c9807dcf99b08d45bacbc3e09f5056088128a63c4ba20f4e99",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 60% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "0261c866e52ac71bd4a6ba161c6e3e2c1b569fc0fdba0eff4d18e68e900c3250"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee162ad55d33e6f11c0e2f24dd375dbe96ef3321f9663b4cae8c7b304dcadc8e",
+      "source_jp": "通常行動後、支援対象の攻撃を85%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "58569ec0555766127d90297b40aea99da11a4e6f44205eec1b9dc82466c667ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 85% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "067a8ddebb62141f23737434b8492aef35c19eb34ae66de4018a0a04367e3f51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f7cb7637439c7df266d23bc8414cf8a949c5da7d89b2d826713605d97fa4a2a9",
+      "source_jp": "通常行動後、支援対象の攻撃を75%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "8db360792c94d57eee081a953f075d8d9e5a94110143d9ffb52ef535a15b4f42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 75% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "2f4dddc3f5ed9ae9a9dfe7dda55d50e5bec43a06b8a81c331090c167e9378f4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d7f72f5fe647f012c8ec7c56ba6b7d3651057014a9aa3cb53c2f84472c2300a7",
+      "source_jp": "通常行動後、支援対象の攻撃を95%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "f739fefbd950aed653bebe6bcde21ebfd4e95d15c97aedac983d132978293ef2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 95% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "39890f95520d5ae3fb34fb4c68a4e364ced1e4ab4d7d43516f2f9cbfb06a0a9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "880099cccda7f3cf5ffa656f739a301fd78efe881d513e41dbc1e02866b3101a",
+      "source_jp": "通常行動後、支援対象の攻撃を80%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "b566cdaa523d8cfe1ced477f2b2c92e80d763dfe4d093d1aba43cf45bea9d0c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 80% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "420d4a27b59e9e578b8d2c11809239c8fa18b781e990343d0d3f26a4d0ddcf63"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "00ba03039dd016996aac245ac351c2ec97814a40ee6b8b6176fbaf71da7ed58b",
+      "source_jp": "通常行動後、支援対象の攻撃を70%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "02ccb404121b67525d274eb4e7d629273a2b348153f239b1cb1ccbff887aa055",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 70% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "8a350f9b913998a4e6f0bb510fe12a9dd36e611ebb6229c2bb8734b799066b8a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d02fc82612bfc6437661d7b5d59897fbc4cabdf4512e4e57dc1d93a6da5fed4",
+      "source_jp": "通常行動後、支援対象の攻撃を55%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "35da91f0b54cd540c9e94a89f3407057e7bb36a41fe67b883c89092bceec25a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 55% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "8ab5906b4fa1de65929ddb5635694fe3a921245546fca4825de72589423e2ebc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2cf09001fd8dce4cc1d4658753d0fa8fa9c91510fe243c26a397e5cfb7521b8",
+      "source_jp": "通常行動後, 支援対象の攻撃を90%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "cda84842a7586de11e034cbc71ffbb026693fb84af76b2423e9df8ad104ec958",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 90% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b6aabe2e64cfd30dc3b779f296da57177c11381b52e2d38ddf2b3d1ab9009f41"
+      ],
+      "observation_refs": [
+        "995d908feda2e21e045a103f7141d60a92d7c93e875c735fcd4811a3857eb96b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2cda8969e1ee4709f7f036d5e0b8cf6209d01907e602626786d73d8f1e2b4b9a",
+      "source_jp": "通常行動後、支援対象の攻撃を100%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "d289f0c11587dedec7983fcb8026a211cdd6bdae0997ce39ec0297068a701d84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 100% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "fee1d323a9d2ed781df5355f4c5d9e1d2094c2680d4dcf5e8661a6a06c1a286a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3295574fe9be69445e3a55ad1a47eefd15ab2ee8dbe252d8a69f95c43e2191a1",
+      "source_jp": "通常行動後、支援対象の攻撃を65%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象のルナストライクのクールタイムを味方の生存人数×1ターン短縮。\n・支援対象の能力弱化を1つ解除する。",
+      "source_sha256": "872d0bf4f66a26498e33e5960178c60add1b917a023d0777db74263ad14789e5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14162/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 공격력을 65% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 루나 스트라이크 쿨타임을 아군 생존 인원수×1턴 단축.\n・지원 대상의 능력 약화를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69216fab0489f27ad2615f5585ca282dfddd95bc8969dbdacd7fc8cb73f7d985"
+      ],
+      "observation_refs": [
+        "f1514720ebef09d02491d867f149dd2df548d99a35679130032b4833fb5c990a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "15",
+          "5",
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

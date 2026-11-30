@@ -1,0 +1,1069 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "582e56585c266bf6f3fd4565c8c611ff44949fb37f8a8d9833a889883031433d",
+      "source_jp": "亜音速飛行",
+      "source_sha256": "e150f8dd5b089350c0ac5d73e0429873faee1f7a9b149a0f1923ad70a72f1049",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14142/level:1/ability_name",
+        "ability:14142/level:10/ability_name",
+        "ability:14142/level:2/ability_name",
+        "ability:14142/level:3/ability_name",
+        "ability:14142/level:4/ability_name",
+        "ability:14142/level:5/ability_name",
+        "ability:14142/level:6/ability_name",
+        "ability:14142/level:7/ability_name",
+        "ability:14142/level:8/ability_name",
+        "ability:14142/level:9/ability_name"
+      ],
+      "translation_ko": "아음속 비행",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e150f8dd5b089350c0ac5d73e0429873faee1f7a9b149a0f1923ad70a72f1049"
+      ],
+      "observation_refs": [
+        "0cf07ece3e1c3ded6a0ce4ef6bd3f3dc2a5bf973ee4c44a642fd850d3b5e5b02",
+        "1a96eab5bba7661b839d922d68b2f94ad0e18b60740f95d6a2a817d07a086c63",
+        "4355a5a408df98359cbb72557d9cfa612ae21164dd46ba850bd1cf14633dd203",
+        "53cc909e8f3f6bf0e9173d3d3b8a7c8180b9d413921a8a87cca178b9bd15b74c",
+        "6fd2c3dea88df8fd19e742cf1d581281cbb87b4ce6325c15506143fe7b8af702",
+        "9b69e126c4939281b8be70d1e8aa0e67a45e3bac62d403f1813201ef216c85a3",
+        "b2cdc10b27b2a1ce7da255bedd4b71ea22e30b9f21d99ca9553e8977f9b45707",
+        "bee3fcdac811139de2331cd95bd206dcf54cb40db6f73afffe1a78ada9d576a5",
+        "d0b1e360dd1da72d638394af2a1b7d152e42c1a0101afa98aa3b4c0bbb82811b",
+        "e814f8a6f4f02e0f35e72a7fd9308e0fe32e4f6f82ca9a349f6a2b939c0cc390"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f73aac50d082e2410ae14e337372b62bde455f43ba5be8a83df4cec3cfa0b500",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+7％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "9c07997f2abc05333237d567cdfbe23821f8b0cd205dba75adc4c39412c4f1ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +7％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "0668d05fa17e598dfd0b6f3fab0d4526d7f89c5c8e2f8b9561a7a9759c80ebe4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "7",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d670966677fef162d37b58f6403855ccc12f29cf7c16b32441c7256648c5903",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+4.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "374820eb7aa69fb170057b5e3f7e57a208fc50c252a6aac9a0d2f10cb90509ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +4.5％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "0bcc3da0323b27f9ee2c9fa90442673cb9f9cd1cd2ebad68f5a944f994765f77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "4.5",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "11ad21d2c8d70b6290d66a4901e9271502d2370f284b7ea51e48d536d4ef7378",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+6％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "5266364b0a3b6dad66c93301208aeaea92b06950d1f43c2e8d1abd0b8850d9b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +6％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "2f02e56398937936f05a8e69e433ae113ca95439d06d4b63d3c3c230b6b9ae9d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "6",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2634f9b4f34bdc90be7047fdd355e1ad4ac24b2244b23ef2c30453fb1af41fd1",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+3％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "4556c4b4d8784887394a5f90810fb136ca589aecc1b8bb0308eef9fea67ff8bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +3％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "371d4db634bce06743c98a154132ee15a93ae6d06ca2bf80d6cf3de373cc403c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "3",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b03dba39ac6b09dcb2e240a68ca14f853047abe525a820c887fd463b137ce8e0",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+5.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "d02a305f0ce306210c0480af59c21652ede02ad390119232a7526d9982983f1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +5.5％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "45d0097d932e12304685f2c8fb2bd966e031e655215a7a5f548c7e7e695db8a0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "5.5",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9704bfcc3b538f7d35f4c73008eca0a72f31da81280ce828d880a2e8019addac",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+8％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "487a2e6810a93a17ef26a4dec169d036dcba34d407f83399dfb58ac22edf2dbe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +8％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "75a8e05dc840ad1557ad1c81e94a5acec8e244d1a221972d9be1ed98392db963"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "8",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e19fcbfa72c2bd87ea275915808cca3aa578fd31533defb506a005ba99d7ccda",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+3.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "231ce901287e7ce5147587c18439d824abab2a878df957954eea11b2ac743a35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +3.5％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "76260a72ba862bf14aab010a7adeda7c715bb8ce342044e9b7bb0448b63d0d34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "3.5",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ad790a2686e5cc4d1e6a30a141a3a8b7bf7416696dbb267718b02d7540b6357",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+6.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "437fc15469e51a43d88f65fa627555cbb28a12c2e5a0e6727fbb03a93a286394",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +6.5％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "ba8c19c9f61f2a510859df9ac36d17ba37dffed4f20dadb5ffd873cc6e5734ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "6.5",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab89e1c25f6eda524ab6f54aba1485c46307cd07c020abd33078e03c02ef9df1",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "f230f736737b595d85c1f34d4be2938fa547ca970229a6629005618c5b5a28f9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +5％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "c5012dd083a79f9e776fcffe629f194937f89564175e9c3a36f216fd32ae1f0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "130a0dbdac5799fdba5f81e83897cb50d8a8a367510d550de00a1872cb82fa8a",
+      "source_jp": "戦闘開始前、敵マジシャンに攻撃強化禁止を付与。14ターン継続。\n(優先度+1)\n味方全体の攻撃耐性+4％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "03e4273412d1151af0bd48b46988296dfb876e98b3a5b63e33431c06c319a159",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 매지션에게 공격 강화 금지를 부여. 14턴 지속.\n(우선도+1)\n아군 전체의 공격 내성 +4％, 100턴 지속. 자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f9eae13fcf5f917d450502310222ae2d3c5365780138c92e151c7f46b5d40d0"
+      ],
+      "observation_refs": [
+        "e64cfa7615e780139eb41f5a6c12a23b3326040d2289363a7ef9ae428d74fbf5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4639daf4b5640ae7c57ff84d38d9d7e411faab14e06840d5f8791be9b00de21",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×3％分の寒気を付与。7ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。5ターン継続。",
+      "source_sha256": "e6ddc1e90c04817f42ad63b9f362ad4ab92115f400b39c7b01736f747dc8a74e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×3％만큼의 한기를 부여. 7턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "2bea7862bb9fcea37652a5942d0c23945e4e4bb8748520a8cf4d39044c528c0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3",
+          "7",
+          "2",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52c4e420b355caa1730badbebf3d8433b8fe9582e400053b656ee4c9502f8211",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×4.5％分の寒気を付与。10ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。6ターン継続。",
+      "source_sha256": "4d9c480825409e62b0a9966c518adcf34445a30fd2ba5d55cea73fa36f2d50dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×4.5％만큼의 한기를 부여. 10턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "319a4fa6dd21cddd497936c7b41e2c5040913580934c0cc697b3d7ed8860a1e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "4.5",
+          "10",
+          "2",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "79f271406aadf97c55a1c927734f23fdf3169fbdebf9ae02b6e9f37039f92c08",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×4％分の寒気を付与。9ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。6ターン継続。",
+      "source_sha256": "c50a953fba41412032af7e11be988777d052843ddc48307a830ca28d277f796f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×4％만큼의 한기를 부여. 9턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "45dc3287630e8753142cc3ca4553f08cac30201b5a78b871e2e65699193bcb3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "4",
+          "9",
+          "2",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "34f30c97f94d287850d9f7936024ec04ae4c6ff8f386d69f543a01a899707910",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×6％分の寒気を付与。13ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。7ターン継続。",
+      "source_sha256": "f1402852bc82ce0fa5406ebe9abdcf5fe166186e75742ec9f1f4efe1f32698f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×6％만큼의 한기를 부여. 13턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "4e0bb05568c4881a6fd4d78d42a3f0ac9c4f541a4f4e4d306a13ee87db535396"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6",
+          "13",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "29464da186cca81c9ee5effc4d7405aa6263b2dfe58752d7612b95153228d18d",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×5.5％分の寒気を付与。12ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。6ターン継続。",
+      "source_sha256": "b08701ac9744ad18d413be0155750836a4c8463489541c95d43179defba86429",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×5.5％만큼의 한기를 부여. 12턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "6090870995d41731c3bdea37308eb9b1e18532600e1dd15434760ffea8eeeb06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "5.5",
+          "12",
+          "2",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0817e837abdf090735bbba598ce63fb8620a1fc28cd08bbd35583a860656912d",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×7％分の寒気を付与。14ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。7ターン継続。",
+      "source_sha256": "e4407a06f1777b9574d6d7ed098d8b4c6b99205c0053b7678aa79d3a993bee82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×7％만큼의 한기를 부여. 14턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "a7a3df5e5788dd3a625704512d4e96c2b1c4efa8ce944fd6d7a08cdf2de701c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7",
+          "14",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e87600f1bbe34da58d89b493acbbdcc1bab5f144d42f1e494eea34b46e47dc6",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×5％分の寒気を付与。11ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。6ターン継続。",
+      "source_sha256": "7f2a9ba85be5d65c97012a4d9025c74029b7046fbdf3f4f7ccf25d1c08ba04de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×5％만큼의 한기를 부여. 11턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "91e7a789f7ce5c802cdf5bc927419a3fb62dfe2ea4fe3af409093bfb3005a7ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "5",
+          "11",
+          "2",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8be10320009d8d0ab6de1485eedfcd4bbc3e459a0808184d8b48e6a5c4d69272",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×2％分の寒気を付与。5ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。5ターン継続。",
+      "source_sha256": "e7f3f6a84da8fa42c865f432116343e72acbb064fdbf024fdebbaeb2e639b70b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×2％만큼의 한기를 부여. 5턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "af8d1b21a58d6d878f4ad7a349813372a5cf8451b0c76cd4edd72721ae9450fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "2",
+          "5",
+          "2",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "45156f58dca7215187eddab8ab020faf1543aa05e14ac6bcbc9f91280f444d1c",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×2.5％分の寒気を付与。6ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。5ターン継続。",
+      "source_sha256": "c512514dc0710a8a170c994f90c8b9fa64cef0ef76944aacf0a791c49882b1b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×2.5％만큼의 한기를 부여. 6턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "b561cc53839058eaf32f4c3ecf4669a8a1453326b9a9ad04f9318eb27ec8304b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "2.5",
+          "6",
+          "2",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae2fc04396b93cb676dab0bb832193b747a3267e749460a11c6ce9b1888d15cf",
+      "source_jp": "通常行動前、味方全体の能力弱化効果を各3個ずつ解除。\n通常行動後、攻撃対象に自身の攻撃×3.5％分の寒気を付与。8ターン継続。\n敵の人数が2人以下の場合はさらに凍結を付与。5ターン継続。",
+      "source_sha256": "49d19308bd7d00478430865494b5334772bc471c2759f99d99b1fa0cc136642b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 아군 전체의 능력 약화 효과를 각각 3개씩 해제.\n통상 행동 후, 공격 대상에게 자신의 공격×3.5％만큼의 한기를 부여. 8턴 지속.\n적의 수가 2명 이하인 경우 추가로 빙결을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8f0fcfda9374580b0285acaa9ee8c1d56c95a0337e378ac1992640e76a568663"
+      ],
+      "observation_refs": [
+        "f6087b62e98e8f0c0174513e19f289c440eb50af0260dd23496df3bee22a765f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3.5",
+          "8",
+          "2",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "586ce3859e68d55346930b19bb5b39a2bdd3288e6a6fbf9d9eec979db6ad22d9",
+      "source_jp": "能力弱化解除+",
+      "source_sha256": "7b790b8bbdd16712304659e36e950b5637297e9064acf3153783dba181fc931a",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14142/level:1/effect_name",
+        "ability:14142/level:10/effect_name",
+        "ability:14142/level:2/effect_name",
+        "ability:14142/level:3/effect_name",
+        "ability:14142/level:4/effect_name",
+        "ability:14142/level:5/effect_name",
+        "ability:14142/level:6/effect_name",
+        "ability:14142/level:7/effect_name",
+        "ability:14142/level:8/effect_name",
+        "ability:14142/level:9/effect_name"
+      ],
+      "translation_ko": "능력 약화 해제+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b790b8bbdd16712304659e36e950b5637297e9064acf3153783dba181fc931a"
+      ],
+      "observation_refs": [
+        "279d3b91566d8d1ada4694e979cb6a3a78f91508d244aee95f462c059981b19e",
+        "2e4fe1fff79be676a564fdab16de5b58fb65f426c1afa393b44e28adcd8dc4ec",
+        "2e8b152abccf35f99751956eda6889bf1b523a7e3d2406d6073a85780c9383f8",
+        "2f1361404b614d81a4f34517726472401b350b0116dac300e9b1201f88ba9a26",
+        "510a80529cfc4d11e847592b314fbdca6402f9b621a2cbe4e19862a5e8580767",
+        "648b6557573689b0b66e7ca315ae6d21332e4f90beda48d9e0709b22210e78a9",
+        "72af2d981f5d1adcd21c54cb68fb46c6b2410cdc2a941debaad4ce308bb98f55",
+        "ace2076e9ce4a23da7228540902850dca922ba577a095511a52ffb6f07b8e5dd",
+        "b15bcd5b6878bfce54a89a39d78cbee098b7b21acd4487190b94692c32355906",
+        "fb8497e5499037904e9de060dd13c6c039188d9916376940c263768cb5aa7f28"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "97aa94a0299eebdad7d8ec1f0800006e8c9e4451736ee40c7b13b278253ed6a9",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×50％分のバリアを付与。7ターン継続。\nさらに、自身の攻撃×100％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "01a7cd82fb124de98a26ef81d919436b667ad5642be1974787093ef30d917da8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×50％만큼의 보호막을 부여. 7턴 지속.\n추가로 자신의 공격×100％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "e70ea7b7d7bfde825b133ae457aaebb80ca57f2d4f0a2b0f767c4c4dbd6013e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "7",
+          "100",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b361d867b256fe25972efb9ce4426250d92de8f12628ede69716f657b604d3c8",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×30％分のバリアを付与。5ターン継続。\nさらに、自身の攻撃×60％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "405d34791771d0059e2b9d8311e92ffec224376fb50aa276cd95733dbefee26a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×30％만큼의 보호막을 부여. 5턴 지속.\n추가로 자신의 공격×60％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "2c030123dec6eb5376118aad14be52737916dc2b8dfa3b8c0e4abce1dded6c60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "5",
+          "60",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1cbe5e5ef8fbea5395f0deaa6cf7883342d93ce07ef1146d88f26bdfbbd600fd",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×35％分のバリアを付与。6ターン継続。\nさらに、自身の攻撃×70％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "962eab420a4fb12ad701f6154991480a64df8e2348e5627edd91e98d1312a021",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×35％만큼의 보호막을 부여. 6턴 지속.\n추가로 자신의 공격×70％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "328c39cd82bde44e2526f61e5de602c388c044debba1abe52ec1720c5d5ae552"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "6",
+          "70",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8257139133f0701393fc6be3210a616471105c7feefd2add65e3d5636103de6d",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×40％分のバリアを付与。6ターン継続。\nさらに、自身の攻撃×80％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "9789f6f1ab932bd40141c74e270c19d64e5961859d97f0453ea5a601123165ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×40％만큼의 보호막을 부여. 6턴 지속.\n추가로 자신의 공격×80％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "51797fdc5dbd761f5982c269e77b7d7e808c58e5599da231114a364cf51e04c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "6",
+          "80",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0610bde71344ebf9e22354f5366f783ca9d03d9d2be1955b20c9f17791531a73",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×45％分のバリアを付与。7ターン継続。\nさらに、自身の攻撃×90％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "615e8800dbdd2c4a9a27657b601d78d6cd33605e8c9207b54b3cfebd99c2741a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×45％만큼의 보호막을 부여. 7턴 지속.\n추가로 자신의 공격×90％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "7495b2eebd4331e594ce9dcd1521a548e5ef27a11e9f3d224c8d9f1b95a06cfc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "7",
+          "90",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "811b618ea65aca58b797a32b6d201570472e4f1bbdb957a5eb2848346ab80a5c",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×33％分のバリアを付与。5ターン継続。\nさらに、自身の攻撃×65％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "5203eff55fd6eeecd09cdd31e6344cf797b10e76aab4a9059ee9a5531a8c6f9d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×33％만큼의 보호막을 부여. 5턴 지속.\n추가로 자신의 공격×65％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "761e901a8d15f036d154dc2d7b77df2b12eb7890731050cda2d7a61aac3d25d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "33",
+          "5",
+          "65",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3305991220e3be80d08e17e53bd35b5680e369be3dae39c62fc5ce5bcd4fc202",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×43％分のバリアを付与。6ターン継続。\nさらに、自身の攻撃×85％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "8d31a755b3223fdef4bf3932b1c1681b7acc9841859b062624310f20883f42f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×43％만큼의 보호막을 부여. 6턴 지속.\n추가로 자신의 공격×85％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "7a7f74687ac946cc41be34a055f6ebf771da4465d91dea2baf7fd54a4fe655cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "43",
+          "6",
+          "85",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "42e9cfbb04fee8436ba4b0104bdf3e506626a7011d51afcc94c3a3e322178c1e",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×28％分のバリアを付与。5ターン継続。\nさらに、自身の攻撃×55％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "51d33543425e130f5a4782b6310e111fd272ff0a2ba172b206956564b7450e4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×28％만큼의 보호막을 부여. 5턴 지속.\n추가로 자신의 공격×55％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "ba4cd70c04a16129abb947767fd9e22f80b40dc6a0baab254d9c3b6f18db8530"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "5",
+          "55",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0d652483fbeeaf87fc57b360e2b3be936ede7dbb09a9003c024d119985804347",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×25％分のバリアを付与。5ターン継続。\nさらに、自身の攻撃×50％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "7f19549a365c59e5db1e19f191c146fa987682e28e9ae71885264d7216c63387",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×25％만큼의 보호막을 부여. 5턴 지속.\n추가로 자신의 공격×50％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "c120f534ba5a4a33c51d9cf3828c353940e3a9a89d15b4be49e1fd5d4ac7ad92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "5",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d95a2e113fd18cb6adc85bcc5e76148ddb558dbdc02005fced6142220310234e",
+      "source_jp": "通常行動後、自身に高速詠唱が付与されていた場合、\n味方全体に自身の現状体力×38％分のバリアを付与。6ターン継続。\nさらに、自身の攻撃×75％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "211c0706c007a237e8276003a0706202e03717f353d42d6d7607f77ec9a96bef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14142/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신에게 고속 영창이 부여되어 있던 경우,\n아군 전체에게 자신의 현재 체력×38％만큼의 보호막을 부여. 6턴 지속.\n추가로 자신의 공격×75％만큼의 관통 추가 피해×2.\n※관통 피해: 대상의 방어를 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86f55258e9e6a57e38ba8fb48e66481ee05df1b0fd905717124090edc5876a3b"
+      ],
+      "observation_refs": [
+        "cb6d0ef7f7c657f20ab462dd9682f4e7b7d05a8c04e80c1f8cdb70bdb3c324aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "6",
+          "75",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

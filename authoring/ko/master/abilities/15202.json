@@ -1,0 +1,808 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c182e6d83c432cddfb175ccf9c81b9d8ff2054406bca65e7dd822593bbedb41f",
+      "source_jp": "泳げなくたって困らないし！",
+      "source_sha256": "7fa1e048ee04cfa0c85419c11c223921b93eafc76eb869b3d8d5c9465163fc62",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15202/level:1/ability_name",
+        "ability:15202/level:10/ability_name",
+        "ability:15202/level:2/ability_name",
+        "ability:15202/level:3/ability_name",
+        "ability:15202/level:4/ability_name",
+        "ability:15202/level:5/ability_name",
+        "ability:15202/level:6/ability_name",
+        "ability:15202/level:7/ability_name",
+        "ability:15202/level:8/ability_name",
+        "ability:15202/level:9/ability_name"
+      ],
+      "translation_ko": "수영 못 해도 문제없거든!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7fa1e048ee04cfa0c85419c11c223921b93eafc76eb869b3d8d5c9465163fc62"
+      ],
+      "observation_refs": [
+        "00fb80fede70820fbb6cb85efc5a49c35a654f1dfe059bd0c2ba2a31ad15709b",
+        "14cd26b9eb67e570f5088794aae4e8a17514c3a571f6838c5db58697e80602f9",
+        "153cde421681c2c6ba17a41ddbef2199bf09c872ee68152e086c5c9e5a359b8e",
+        "998cd61f120f2bca05ee021af0c24f643bea1276a9e5ee9d364c3bf603a8c793",
+        "b1938670f34a1849d81cc7fe8257d340987e58d726bdf629bdf6560987ae27e9",
+        "d8a4387bdaf281eb195b3d0f8be37f717c5ffc4d3240242096f59f1b83ede891",
+        "d91ad2f7b6bab8a021219e5bb802b1d9e4168b4f7ceb91f60ded79d7362e5f12",
+        "dde640f6afe009dd20df48697b9754186536002923adf2b668dbdeba4e502115",
+        "e1e39aca9770a5475f88cdb75d6ce45efa81abcb862d90e4296606d8211dcb0b",
+        "e92b8b2d35358388a869c08c33754f825ea53732e3eecc742e45904aac020e3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "de2d1340772036b0f3a34ae9c70549cbebc39bb4232ce84e9a239c4ae29244e4",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+30％、会心率+14％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+19％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "e63f5801da21840290f3b3e1c93f192778e29d4557e31ce797b41bfd534209a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +30％, 치명률 +14％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +19％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "20d47a8e5e681c77d68e28d3ddb03b65b9c244c1cedfadabf8798f797ebdd431"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "30",
+          "14",
+          "14",
+          "2",
+          "19",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c7b3047741df91e913fd1acec1ca2c737a33f3c169c53312aeea4ddca97b84c0",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+35％、会心率+16％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+21％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。\r",
+      "source_sha256": "32f835d33f3d98a28f85e52383a2918a58258d4194c755485ad3be0971d1caae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +35％, 치명률 +16％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +21％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.\r",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b0a1e971400acc283c6f0ec1496d582f65879f91ef2e7b482a0aba31dd516a9"
+      ],
+      "observation_refs": [
+        "27c37c8c4ac224db0176ed9725ccaf4aa8c06bc87ed6c2a92a09fe031ce19355"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "35",
+          "16",
+          "14",
+          "2",
+          "21",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\r"
+        ]
+      }
+    },
+    {
+      "entry_id": "12bfa826d8a3aa5c5264798a525abd85d07546b07ee304426ed5baa2ce6ac779",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+25％、会心率+12％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+17％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "0c09eba718f7e6ff2a424f666597f8fa0a1e9c23ffc08ab9fc0f1457d27324a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +25％, 치명률 +12％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +17％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "5617f64e79dbbdbec6746cd2db4b008dd16a30489fdff8b3919296f614e18bcb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "25",
+          "12",
+          "14",
+          "2",
+          "17",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6153cc923c5ca874860dce6f8f61e17f0906cdd3bba5d84cb63f5c3ead25d54c",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+40％、会心率+18％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+23％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "c1c4789b3aaafcb340974dc39c575aff2c2e532fcd52673671bf37289a6ebe04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +40％, 치명률 +18％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +23％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "561efa7ad71b789c7479fb760cef20a72ace3da6628972aa9750eafdcfbbf686"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "18",
+          "14",
+          "2",
+          "23",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df92b5739f51cc87e838f361710d9a4850d875770c9313ddd365b29dad751d04",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+21％、会心率+8％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+12％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "92f33ac34c004ae32d30d42db4a65b537945d2491aff0d4fcaf920e39b0ee3c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +21％, 치명률 +8％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +12％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "61116cf033b302ee903a7ecf380b2e28e565a9493622b5631b10cd808705dff4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "21",
+          "8",
+          "14",
+          "2",
+          "12",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4d1fb1dd57b75b8ebe2e690f97549ff0891b1b102db6efdede8b7a30f68809d",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+50％、会心率+20％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+25％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "08d8f36585e4d66591be76e43a5f1a4586d4863e60ad9b162fd517c77ec7b292",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +50％, 치명률 +20％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +25％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "7b5e66df03f8607f26af063d27c7a3386551dd4401795b01e5d66515ef014395"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "50",
+          "20",
+          "14",
+          "2",
+          "25",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f53cefff5fcb3e235b34c8b8adbb976591f9cf4d260400a71be9bd1afd421836",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+19％、会心率+7％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+10％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "2a9fef2fc6c3dad893234122ce2288b0cfdbbe44948b66f9af67a77bf52f92b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +19％, 치명률 +7％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +10％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "96e7316bd11c592bd8a7d9d69b272913cbd79196a6dceec7d1abe03cea785af5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "19",
+          "7",
+          "14",
+          "2",
+          "10",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06910d9b9833f2638b2325980367d0fdb70b179fc1902dc7f96c0cb40d20d6e3",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+15％、会心率+5％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+8％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "51eaa0e2011466f84ffcc6a12b2834b6bd9a9b147524dde22370b6455059d3fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +15％, 치명률 +5％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +8％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "9ffc9df8a47a53cf24c9a4de218f673258d8a85510401cfe2391c9db0db86f90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "15",
+          "5",
+          "14",
+          "2",
+          "8",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d86794bf1d818632845a6e8e71906e64da6952681ee4add8279939d94df205b0",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+17％、会心率+6％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+9％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "277c32162c7cf6fc0373fcf5f72974e2571e93d6272108b8ed5086821fc59a41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +17％, 치명률 +6％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +9％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "d433525e6d4937fd581036bb4076d0ba01a3183acb0562a9f81ea15487701440"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "17",
+          "6",
+          "14",
+          "2",
+          "9",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "83169c78a83731b5b376bb3596c54f068dfcc5cd9290a9c017638fd98ce6aeb3",
+      "source_jp": "戦闘開始前、味方のアシスターの数に応じて下記の効果を付与。\n・3人以下の場合、自身の攻撃+23％、会心率+10％。14ターン継続。\n・さらに2人以下の場合、味方全体の攻撃+15％。14ターン継続。\n・さらに1人以下の場合、自身と味方のマジシャンに高速詠唱を付与。14ターン継続。",
+      "source_sha256": "b3ece9eb21100c466e05464b7d692490fba9a8e42014d4711e7e3ca59000a517",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 어시스터 수에 따라 아래 효과를 부여.\n・3명 이하인 경우, 자신의 공격력 +23％, 치명률 +10％. 14턴 지속.\n・추가로 2명 이하인 경우, 아군 전체의 공격력 +15％. 14턴 지속.\n・추가로 1명 이하인 경우, 자신과 아군 매지션에게 고속 영창을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85e4cf67bd4d6f2a581fc652ae6512f9a29bf144bccdd9c337b29cfaab567a0c"
+      ],
+      "observation_refs": [
+        "f9be396f14b3f98c12fa454cd771bd2d235cccf05e83086fd176aeb96d67459c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "23",
+          "10",
+          "14",
+          "2",
+          "15",
+          "14",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c0a33a533665a02d6fa1b2207fbdc171cd21ed96bb90a16d319e6ed816de179c",
+      "source_jp": "通常行動前、自身に高速詠唱が付与されていた場合、\n攻撃対象の防御強化効果を解除。",
+      "source_sha256": "bde0afd0df58d04355907d7da1c00f2b870420bf87b2077bbe97cb69e3d51e21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:1/effect_description",
+        "ability:15202/level:10/effect_description",
+        "ability:15202/level:2/effect_description",
+        "ability:15202/level:3/effect_description",
+        "ability:15202/level:4/effect_description",
+        "ability:15202/level:5/effect_description",
+        "ability:15202/level:6/effect_description",
+        "ability:15202/level:7/effect_description",
+        "ability:15202/level:8/effect_description",
+        "ability:15202/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신에게 고속 영창이 부여되어 있던 경우,\n공격 대상의 방어 강화 효과를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bde0afd0df58d04355907d7da1c00f2b870420bf87b2077bbe97cb69e3d51e21"
+      ],
+      "observation_refs": [
+        "2123fb4194fff2d28caa8807378c506483cfaea23be3ac7170c0de501f58517f",
+        "473dac0cb121cb361c277afa3238f92153939ac819d9c3f68df35c04b50c5c27",
+        "5bfa6dea06a5915b9b06fb0436b46406232f215a8f87b0b01304d7c8ce69f7d1",
+        "99e5cd3b572b5b6f7bc89533db1f7563ef4a9fd7d7418223f0252be435558caf",
+        "b6352a9052754fc596193f456aad371ca2ea41a391e43ce1d8807a99b1df0557",
+        "c402d03345f273359d00177acc90261f7001609e86b114e7be3b7c15d2c32c52",
+        "d2693cafa51549a77adb211a2af20772342e35f52cc26da69adf947ebbf52664",
+        "e53373776013017aa132347abb5c3cfd44b31017d746c7fda0f5d15b63938f5e",
+        "f4607c7285ef9db3a8873b0181370cd6f3b9d330e9860ff451972a56ec532e54",
+        "feedcc7ed9a9756d5b83058d4b98656245b87913fa7ebf9e5fa2b1463c704bdf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77b381a9ebb95bf9f01a09d3ebf3ec7aae47a19575525ba899ec20ec87aeafdb",
+      "source_jp": "防御強化解除",
+      "source_sha256": "60ec62f04c8ac30e5164cf30def203640e955f0e7b5f7ee208ed822a084b0f77",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15202/level:1/effect_name",
+        "ability:15202/level:10/effect_name",
+        "ability:15202/level:2/effect_name",
+        "ability:15202/level:3/effect_name",
+        "ability:15202/level:4/effect_name",
+        "ability:15202/level:5/effect_name",
+        "ability:15202/level:6/effect_name",
+        "ability:15202/level:7/effect_name",
+        "ability:15202/level:8/effect_name",
+        "ability:15202/level:9/effect_name"
+      ],
+      "translation_ko": "방어 강화 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60ec62f04c8ac30e5164cf30def203640e955f0e7b5f7ee208ed822a084b0f77"
+      ],
+      "observation_refs": [
+        "45c2f339bb2d30120a2e6eebe13346302127470987f6359ebac2e22717b88a9b",
+        "4ec496a13159a421cc1bee1e3202932c0c38a360b63798ee2b339e73380c9309",
+        "5532e0c1d3d216b4195bf5cc2dfe4011c3f9c784217c13d91819f84a5a24e4fe",
+        "60a336f7848adaaff891ef2e93a3d78163b08b5d5bb5f34a53ab493ea64a4947",
+        "680083c50b66975e72a5902f276ef60b489a9f3c08507cd0f028eddf8acf0eb8",
+        "7abefa2efd7ab98566dd2362bbbbec5c55d9a2755f57feb67a405218dc08c622",
+        "9edcea24816367acf17d89ef40a5174cfc4790592ac549e8ac4008c6e4834d79",
+        "c622479a70c1675a469aca49b666e06f0a14c4679994c276c9405dd94d363ae0",
+        "c7601ef96b07934f086ae21ab936566ec9643427e704d08058ff66ca4ce474c0",
+        "f3a0e9e1165f588a53ecc1362ab0e4aabefecccb39661c25edd6ce0a614883d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4faa5ad117cde83518d3b8dd8d216fcc5a818bfba6ef87cfaf2e2dd7fada1e5b",
+      "source_jp": "通常行動後、対象に自身の攻撃45％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。\r",
+      "source_sha256": "b16ef1202594fc048fe445ec58597dbb9a7b647281e515ecbe172e11197b3554",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 45％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.\r",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1e15770155bf85099d774560ba3d0bda15f04bb056692127cc63aa39df384bd6"
+      ],
+      "observation_refs": [
+        "03f333a233d2e0a34c32ef68a4e3187b9d564532f450fda76e05c8203f9df575"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\r"
+        ]
+      }
+    },
+    {
+      "entry_id": "d148bd31ce006ed5452a8d1f2a89f0785988441fe6cffc4f0c6d9a39658a9c88",
+      "source_jp": "通常行動後、対象に自身の攻撃38％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。",
+      "source_sha256": "049b4284c118c1377ae9d6f2be1bc738de81a1504bd27937ba8f7faab9a72089",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 38％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd6a5a39fd6cb571bc3d8b5fe4190e5ebb4c3ae3fbfe21f6efd2a425934788d3"
+      ],
+      "observation_refs": [
+        "1b1e519230b07c0f8802bda0af1f6d72021e21c2da6e2995a14406d42cb7c252"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97443ef00665490d0364f1305a18d1cf7bc477523cce5a8ebc40164594075a39",
+      "source_jp": "通常行動後、対象に自身の攻撃65％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。",
+      "source_sha256": "6693842f8b7abf7013ab9755dfc6156bc281a8dacf54547c0960d71f766a5834",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 65％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd6a5a39fd6cb571bc3d8b5fe4190e5ebb4c3ae3fbfe21f6efd2a425934788d3"
+      ],
+      "observation_refs": [
+        "b4fc20ceb368452feacc591bf3fb3374aae6b309aeae0655076a6e4d32d4f42c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "848fd794fb0c0960d525061715b4155e5eaa89c6e26726d74b45ac9a6bbea0fa",
+      "source_jp": "通常行動後、対象に自身の攻撃55％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。",
+      "source_sha256": "b1f50d22be7f7380ba1decb732370a8991c5f4f24ef855deaf43d9eb624f473e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 55％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd6a5a39fd6cb571bc3d8b5fe4190e5ebb4c3ae3fbfe21f6efd2a425934788d3"
+      ],
+      "observation_refs": [
+        "4e9c6f3b3c97a75dfa7a779f575c10be6767b2fe9d4be12605618e5a2863e86a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a4b988a3d716818aeffeb34404dc49dfca9edc91c736ce5875421b25bb8f53f1",
+      "source_jp": "通常行動後、対象に自身の攻撃30％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。",
+      "source_sha256": "caa2af8f27416988950a0750347b3c6a8a04c1926a02c89e32d978652ee0f96e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 30％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd6a5a39fd6cb571bc3d8b5fe4190e5ebb4c3ae3fbfe21f6efd2a425934788d3"
+      ],
+      "observation_refs": [
+        "5627bddfb611e00dd0bde078eb74266401658520fbcd46b72e6c281100ef0211"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9870cc2993cceb1e16aec79369a744736a8d6120a609dae7179ddd2d3ab153d",
+      "source_jp": "通常行動後、対象に自身の攻撃40％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。\n",
+      "source_sha256": "7fc3f0e0c25af78d0524024adea643ef7ff06b2e72ebf49ad81b7c356f402eb3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 40％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.\n",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ebc7e0d0c24910d4161f9e3b5a047c23c624084f9811058ba20bd45f9182246"
+      ],
+      "observation_refs": [
+        "5dda459591c39e82587db6aa4818a33121f887d8cd033acd0e0a0806f9c5752e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9485639b900f6c6f41d42ec82742c0700a39d992286a8b840c42bfe9ab97f2bf",
+      "source_jp": "通常行動後、対象に自身の攻撃50％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。\n",
+      "source_sha256": "baa2a5a10e5dd574089016ba472818f15a3df7f712dcb7804306c052e0a8cc7a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 50％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.\n",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ebc7e0d0c24910d4161f9e3b5a047c23c624084f9811058ba20bd45f9182246"
+      ],
+      "observation_refs": [
+        "670d5d135bfd1d8eb3e06e61533d995e8db9ec4da080355ad3323199f43cc378"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4d014ecdbd4196a0a9591f5310505be78b1a80479753d9d3f7b63d3b9f785997",
+      "source_jp": "通常行動後、対象に自身の攻撃32％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。",
+      "source_sha256": "fefec64d2df5787b07ee5db83efcd47a71df19e3bdd66f421a7a525f4359c90f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 32％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd6a5a39fd6cb571bc3d8b5fe4190e5ebb4c3ae3fbfe21f6efd2a425934788d3"
+      ],
+      "observation_refs": [
+        "77f643e28adedbac13fe57ef234f914d25047586b73d839db6f9337e40dd6880"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "648f2ff2db692a0d4717bfd0769b74f602b754fb0bc92d73b896026f2d01d9ee",
+      "source_jp": "通常行動後、対象に自身の攻撃60％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。",
+      "source_sha256": "9bfc2a63d71fd4c986fcd10021819c468f052331ad9859554eb2583743afbf30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 60％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd6a5a39fd6cb571bc3d8b5fe4190e5ebb4c3ae3fbfe21f6efd2a425934788d3"
+      ],
+      "observation_refs": [
+        "ca12f651aadd8adaf795e527e214ec55d68cd2df98ece6762a97abfe37789da3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb34edcb2f006f6975f21f3aa225e07ea173293522ec31cd3b2db182a545a4d4",
+      "source_jp": "通常行動後、対象に自身の攻撃35％分の通常追加ダメージ。\n自身が会心強化状態の場合、追加ダメージの回数5倍。\n",
+      "source_sha256": "92a383fa9c0dbfd8acee1981a556cd7e9fdb5d7e5f5a6686939369253207b9ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15202/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 35％만큼의 일반 추가 피해.\n자신이 치명 강화 상태인 경우, 추가 피해 횟수가 5배.\n",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ebc7e0d0c24910d4161f9e3b5a047c23c624084f9811058ba20bd45f9182246"
+      ],
+      "observation_refs": [
+        "d9d2360f884c4152b94c211f02cb62113c9cbf7737cc7ce6de4887fa93bba5a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

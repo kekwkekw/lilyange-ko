@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "15c963373cdc1af6fd5ff198e37ce022a2b4c9e4e3861becab06ee2afd46815f",
+      "source_jp": "フレア・プロテクション",
+      "source_sha256": "45d04f8e5b4e21a0fe38ea03f69c5873dcffb555b95bdf7adaf7e06b0de16571",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13211/level:1/ability_name",
+        "ability:13211/level:2/ability_name",
+        "ability:13211/level:3/ability_name",
+        "ability:13211/level:4/ability_name",
+        "ability:13211/level:5/ability_name",
+        "ability:13211/level:6/ability_name"
+      ],
+      "translation_ko": "플레어 프로텍션",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "45d04f8e5b4e21a0fe38ea03f69c5873dcffb555b95bdf7adaf7e06b0de16571"
+      ],
+      "observation_refs": [
+        "22c61e0e11922096327cb75be7fa879bbdcf2c4a24c5c23026f2b9ba8096c2ea",
+        "2c4c4b4697ffd8bd67518f9088196a21e5a8eb7c2caecdf7b1949336537b1e8b",
+        "3062d5587f7118cda9b5b8044395623216ec2084855839c24ad0cda2954092a4",
+        "3df32a25320f36a64942f45654e59cec266f48a0163724ebe929a390bb08a0c7",
+        "a4e1a5074d88081112a89659edbc70028bb8d000c47ee1edb4df5918ad30ca01",
+        "bdc18c9f5f02608e88fd0752d509d02d897bba9f11d3fa5562909be2f5cad50a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44c00c0f5e7d5c8dae8d62a8cf03e72e95a86098f7b59c27abea249f663dce8a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n敵全体に自身の攻撃7％分の火傷を付与。4ターン継続。\n対象の現在体力が55％以下の場合、気絶を付与。5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "d658e4c2f5bbc102de38ba079375ac6c80e0061ae5f6ef5952ce70a92b69faca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13211/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n적 전체에게 자신의 공격력 7％만큼의 화상을 부여. 4턴 지속.\n대상의 현재 체력이 55％ 이하일 경우, 기절을 부여. 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44441994f289111926e66f2628bbc56b6644274eb011346426eddf473767e563"
+      ],
+      "observation_refs": [
+        "0b8c6473a542304f57e0072906361e1d2ad9ccc06721bf6cc83d7e1f39c3e02f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "7",
+          "4",
+          "55",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "17e33cc4deb23aa6047654935653f521e01e31f29e0cfb2eac50fb063f986cd0",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n敵全体に自身の攻撃7％分の火傷を付与。5ターン継続。\n対象の現在体力が60％以下の場合、気絶を付与。5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "81508008c259282b58682a90a53fb985765f53faae6f1b11fb34862233f93d9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13211/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n적 전체에게 자신의 공격력 7％만큼의 화상을 부여. 5턴 지속.\n대상의 현재 체력이 60％ 이하일 경우, 기절을 부여. 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44441994f289111926e66f2628bbc56b6644274eb011346426eddf473767e563"
+      ],
+      "observation_refs": [
+        "3c21c7c6d5c1295c88705aad67b9f49ff2c0e0357634a7c301f9a5fe0f0dbd78"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "7",
+          "5",
+          "60",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1c5946972785070872e71f613d07825680b80990281909e01ff4882da4f556b6",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n敵全体に自身の攻撃7％分の火傷を付与。7ターン継続。\n対象の現在体力が70％以下の場合、気絶を付与。5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "f54bca6e37f314c44ba3436ee4a6555441e1de7c9e8d9d2cdf1246de1ed2fcc7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13211/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n적 전체에게 자신의 공격력 7％만큼의 화상을 부여. 7턴 지속.\n대상의 현재 체력이 70％ 이하일 경우, 기절을 부여. 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44441994f289111926e66f2628bbc56b6644274eb011346426eddf473767e563"
+      ],
+      "observation_refs": [
+        "6062affd2af9eca50ae4749c5b9573148e4481bd496c809f22b5c25123395a57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "7",
+          "7",
+          "70",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4389d878acbb231d7619f41873d61bd8386de5b252c0152a0e9fef9db8e6a01",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n敵全体に自身の攻撃7％分の火傷を付与。3ターン継続。\n対象の現在体力が50％以下の場合、気絶を付与。5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "98e00193f03ac49605cd949696e5329ddb234e96bd2430a0cb95d2990bf0cd1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13211/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n적 전체에게 자신의 공격력 7％만큼의 화상을 부여. 3턴 지속.\n대상의 현재 체력이 50％ 이하일 경우, 기절을 부여. 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44441994f289111926e66f2628bbc56b6644274eb011346426eddf473767e563"
+      ],
+      "observation_refs": [
+        "6d768d5494391d8e4c0e864f073a8868fed22091cb95c48ec6b568f614c5f16a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "7",
+          "3",
+          "50",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52b623fd01c484b46d6d9df9524cbe83a76cb36874cce339aad6a7f1ab25c057",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n敵全体に自身の攻撃7％分の火傷を付与。6ターン継続。\n対象の現在体力が65％以下の場合、気絶を付与。5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "a4e8b4fbf589b10e09e767669e1ae1833c5af97515ae634c6f020020d8f3f489",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13211/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n적 전체에게 자신의 공격력 7％만큼의 화상을 부여. 6턴 지속.\n대상의 현재 체력이 65％ 이하일 경우, 기절을 부여. 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44441994f289111926e66f2628bbc56b6644274eb011346426eddf473767e563"
+      ],
+      "observation_refs": [
+        "837ff331f5a1e7c417be27a97885ff3b248043c36a99f232a1495129979cd5fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "7",
+          "6",
+          "65",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9184212a4d658de43adfdde562fe213314e634e65452c2b5f8a9ff627d197047",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n敵全体に自身の攻撃7％分の火傷を付与。2ターン継続。\n対象の現在体力が45％以下の場合、気絶を付与。5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "66395680d6fd74f856fc7129e97f37b60ab90ab24be64613094492bc43a71d5b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13211/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n적 전체에게 자신의 공격력 7％만큼의 화상을 부여. 2턴 지속.\n대상의 현재 체력이 45％ 이하일 경우, 기절을 부여. 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44441994f289111926e66f2628bbc56b6644274eb011346426eddf473767e563"
+      ],
+      "observation_refs": [
+        "898a4c0fbaf43d540eda9827e35188712619f5898f46eddc71758ba05f072593"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "7",
+          "2",
+          "45",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

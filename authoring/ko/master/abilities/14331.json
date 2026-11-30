@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6858344821447a368b2a2194c707beb1e8ea8193e04cdc63895a45a3feb0377d",
+      "source_jp": "非推奨：暴徒鎮圧プログラム",
+      "source_sha256": "9d98b052c6f451db666ad7e9ecef271eec6d1b438e682ded352d88a31e6e652d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14331/level:1/ability_name",
+        "ability:14331/level:2/ability_name",
+        "ability:14331/level:3/ability_name",
+        "ability:14331/level:4/ability_name",
+        "ability:14331/level:5/ability_name",
+        "ability:14331/level:6/ability_name"
+      ],
+      "translation_ko": "비권장: 폭도 진압 프로그램",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d98b052c6f451db666ad7e9ecef271eec6d1b438e682ded352d88a31e6e652d"
+      ],
+      "observation_refs": [
+        "1b949dd37afb3ff11b100cfcf2154f7e901b8476f404b2ba803e10210ed2b95f",
+        "39423ce664313d17f8ee23fc9961426d984d0ed5f70580be571a4f0f8b73b2d6",
+        "6235daa19207898b5edbc73a32d5fb05d3554ad3f449ae1e1dbe89063343f2f8",
+        "86431a8b17ddd9193b81edbefa3f07b960f8e25d3bb1a43fa86f03d95ff5ba79",
+        "a7f57c8ebf184d354a56faaa7097161d8bf2be0cb0e7e6e376c2d0b84f965cb9",
+        "e3e0f7af2a6212229d4aa8e40e928301fc6716846606e164c7098fa60d8979b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "70543e85c692628593fd282fc2423c95614d9af01ba1e840f0e9be449b7850fc",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・攻撃対象に対象の攻撃×75％分の固定追加ダメージ。\n・自身を「オーバークロック」状態にする。20ターン継続。\n　(2回まで発動)\n※「オーバークロック」状態：防御+75％、回避+15％。解除不可。\n[クールタイム：50ターン]",
+      "source_sha256": "928553773c42eda6a3a32c7faab1d5db466d364da8db0145486194ea980c1998",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14331/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・공격 대상에게 대상의 공격력×75%만큼 고정 추가 피해.\n・자신을 「오버클럭」 상태로 만든다. 20턴 지속.\n　(2회까지 발동)\n※「오버클럭」 상태: 방어력 +75%, 회피 +15%. 해제 불가.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b07250103fb6d8d6e9fa31312050ebcfab475f273fb124955c40455179a52594"
+      ],
+      "observation_refs": [
+        "198f4d275c4b460376691c4d6cb2e7aed11b021acd9bf7fc63a1941d31aaf7c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "75",
+          "20",
+          "2",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b8d85a37c3b0f85a0a6874021707671f567dca4ba00b6568d427a630270b0b2d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・攻撃対象に対象の攻撃×60％分の固定追加ダメージ。\n・自身を「オーバークロック」状態にする。20ターン継続。\n　(2回まで発動)\n※「オーバークロック」状態：防御+75％、回避+15％。解除不可。\n[クールタイム：50ターン]",
+      "source_sha256": "9aa2509c79912e48cfbdedae44b0b6ec04b9ce0b2bfe538beeb4edfedfa25130",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14331/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・공격 대상에게 대상의 공격력×60%만큼 고정 추가 피해.\n・자신을 「오버클럭」 상태로 만든다. 20턴 지속.\n　(2회까지 발동)\n※「오버클럭」 상태: 방어력 +75%, 회피 +15%. 해제 불가.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b07250103fb6d8d6e9fa31312050ebcfab475f273fb124955c40455179a52594"
+      ],
+      "observation_refs": [
+        "20e4cc859a0f1e80a13187532c4069aab93d53fc56637a8ce4bc0df578ff0428"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "60",
+          "20",
+          "2",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b96a41eca10d4286a871c3622927ad200e393ec9f765dc1ce378f0f59dac8d94",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・攻撃対象に対象の攻撃×40％分の固定追加ダメージ。\n・自身を「オーバークロック」状態にする。20ターン継続。\n　(2回まで発動)\n※「オーバークロック」状態：防御+75％、回避+15％。解除不可。\n[クールタイム：50ターン]",
+      "source_sha256": "5a17a03d70ff7865525d916033a5fb1d777aec22c1cac54072e953231c785077",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14331/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・공격 대상에게 대상의 공격력×40%만큼 고정 추가 피해.\n・자신을 「오버클럭」 상태로 만든다. 20턴 지속.\n　(2회까지 발동)\n※「오버클럭」 상태: 방어력 +75%, 회피 +15%. 해제 불가.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b07250103fb6d8d6e9fa31312050ebcfab475f273fb124955c40455179a52594"
+      ],
+      "observation_refs": [
+        "2954556aa79929d855ae08626a831816643979162824f0a749716930905be3be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "40",
+          "20",
+          "2",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "88b313a439ebc2eba9dae00f72742753ea63bf0be3876a11765c0fba1f9be44a",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・攻撃対象に対象の攻撃×35％分の固定追加ダメージ。\n・自身を「オーバークロック」状態にする。20ターン継続。\n　(2回まで発動)\n※「オーバークロック」状態：防御+75％、回避+15％。解除不可。\n[クールタイム：50ターン]",
+      "source_sha256": "eefcac5f04e7bea4c6d041386f22d90041c83b0eb3be4a102283c736adac2992",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14331/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・공격 대상에게 대상의 공격력×35%만큼 고정 추가 피해.\n・자신을 「오버클럭」 상태로 만든다. 20턴 지속.\n　(2회까지 발동)\n※「오버클럭」 상태: 방어력 +75%, 회피 +15%. 해제 불가.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b07250103fb6d8d6e9fa31312050ebcfab475f273fb124955c40455179a52594"
+      ],
+      "observation_refs": [
+        "2f90155df1e91e3e54790de88c9550aa0f03cbc4bf2bcdcc4e35f470d77402f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "35",
+          "20",
+          "2",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fdddfac89cf80257b1cbdceaf9ddf78b09c77318c22d6723a5b28d95b5ec3349",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・攻撃対象に対象の攻撃×30％分の固定追加ダメージ。\n・自身を「オーバークロック」状態にする。20ターン継続。\n　(2回まで発動)\n※「オーバークロック」状態：防御+75％、回避+15％。解除不可。\n[クールタイム：50ターン]",
+      "source_sha256": "8e4cf76244077d51c51e7f06c1dd27d28bacb24b89096929f93f63a2cd018bea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14331/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・공격 대상에게 대상의 공격력×30%만큼 고정 추가 피해.\n・자신을 「오버클럭」 상태로 만든다. 20턴 지속.\n　(2회까지 발동)\n※「오버클럭」 상태: 방어력 +75%, 회피 +15%. 해제 불가.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b07250103fb6d8d6e9fa31312050ebcfab475f273fb124955c40455179a52594"
+      ],
+      "observation_refs": [
+        "44b311fa59705f1f1902b4b0d0501f109635fc8f3c0a995507c4900cae412e8b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "20",
+          "2",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f79975d890ec28de52b715a99111e1e3b4df1fdb578d655533f74659909ef8e",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・攻撃対象に対象の攻撃×50％分の固定追加ダメージ。\n・自身を「オーバークロック」状態にする。20ターン継続。\n　(2回まで発動)\n※「オーバークロック」状態：防御+75％、回避+15％。解除不可。\n[クールタイム：50ターン]",
+      "source_sha256": "3d6c83c8482ca8bc763e2e0156d55893f473cdca2082603dbd8d883d761151f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14331/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・공격 대상에게 대상의 공격력×50%만큼 고정 추가 피해.\n・자신을 「오버클럭」 상태로 만든다. 20턴 지속.\n　(2회까지 발동)\n※「오버클럭」 상태: 방어력 +75%, 회피 +15%. 해제 불가.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b07250103fb6d8d6e9fa31312050ebcfab475f273fb124955c40455179a52594"
+      ],
+      "observation_refs": [
+        "fac4ccdd71c1ca99f878a83fdc56563627ee93dde46db666f6814d8091f2378c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "20",
+          "2",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

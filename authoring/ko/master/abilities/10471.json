@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c1eb2227dde3eac25d371651c7bf6ca2a3e3aea9d86aeb657e10ace8bdace809",
+      "source_jp": "虹絢燈",
+      "source_sha256": "fabfff7ecd72034c07e25bf4f719c318551919cf80364a6550b3565709f07416",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10471/level:1/ability_name",
+        "ability:10471/level:2/ability_name",
+        "ability:10471/level:3/ability_name",
+        "ability:10471/level:4/ability_name",
+        "ability:10471/level:5/ability_name",
+        "ability:10471/level:6/ability_name"
+      ],
+      "translation_ko": "무지개빛 등불",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "16cba4521827604467e15627212885ba5f43658d00bdece327b8fc814fce45fb",
+        "1e15ae5479437a186cdc0642bdeb6ce13216f2f59150462f23f65e1d39486795",
+        "2270cba3c7f7cbfadf93ca50963a90f2771360fdfd6589e1ba583921be69566a",
+        "55b1286ae41ee62c024a7f6421bc90d8f58839d441c82de9012190ca3cf3b69e",
+        "603821c29bb5eafb33bfb4f5661df3b326ca7fcdca33db18c0e21b4876b0501a",
+        "77894fc1ca6fe1ef3c1cf0092cba1e06c882db1fb36d0c71cc285dd717bfd39e",
+        "bca9ea7f340724bfba936b969ad9ed5b70e85d81e5b977f836aa25bfea9ffbe0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c412dd6aa3856bccd605413b4a12d46abee756feaee3613a71b682c04706de97",
+      "source_jp": "虹絢燈",
+      "source_sha256": "fabfff7ecd72034c07e25bf4f719c318551919cf80364a6550b3565709f07416",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10471/level:1/ability_name",
+        "ability:10471/level:2/ability_name",
+        "ability:10471/level:3/ability_name",
+        "ability:10471/level:4/ability_name",
+        "ability:10471/level:5/ability_name",
+        "ability:10471/level:6/ability_name"
+      ],
+      "translation_ko": "무지개빛 등불",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "16cba4521827604467e15627212885ba5f43658d00bdece327b8fc814fce45fb",
+        "1e15ae5479437a186cdc0642bdeb6ce13216f2f59150462f23f65e1d39486795",
+        "2270cba3c7f7cbfadf93ca50963a90f2771360fdfd6589e1ba583921be69566a",
+        "55b1286ae41ee62c024a7f6421bc90d8f58839d441c82de9012190ca3cf3b69e",
+        "603821c29bb5eafb33bfb4f5661df3b326ca7fcdca33db18c0e21b4876b0501a",
+        "77894fc1ca6fe1ef3c1cf0092cba1e06c882db1fb36d0c71cc285dd717bfd39e",
+        "bca9ea7f340724bfba936b969ad9ed5b70e85d81e5b977f836aa25bfea9ffbe0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "79bb5d989aac14c448d03ef891ebb18e05c4ccba8e6351250258a24455a142b0",
+      "source_jp": "自身に挑発を付与し、自身の周囲の味方に対象の体力15％分の継続回復、防御+70％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "02fe55649aef856f5f598e12224f724f6978cb2b793e771979695675ef56cbe7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10471/level:6/effect_description"
+      ],
+      "translation_ko": "자신에게 도발을 부여하고, 자신 주변의 아군에게 대상 체력 15%만큼의 지속 회복과 방어력 +70%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b9b1f25b83197556a2aff6bbbe7ca8defd3897346cabb7bf948a5a1583faca4"
+      ],
+      "observation_refs": [
+        "c3514bf6db9136ff9864a6f0193ee0960ff424ddfb822b9f818781d171a71b58"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "70",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ce6c2a65eedefff983e66c99da3c1a24584f4876e1582c9552969521883a7b2",
+      "source_jp": "自身に挑発を付与し、自身の周囲の味方に対象の体力8％分の継続回復、防御+40％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "eaec0934404914fbcc44f3017e72b47942baee64e5193d87d18396de2c4a93b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10471/level:1/effect_description"
+      ],
+      "translation_ko": "자신에게 도발을 부여하고, 자신 주변의 아군에게 대상 체력 8%만큼의 지속 회복과 방어력 +40%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b9b1f25b83197556a2aff6bbbe7ca8defd3897346cabb7bf948a5a1583faca4"
+      ],
+      "observation_refs": [
+        "588b71dbc2a163d79606d3d853f9b94cb2a9ce4624a36bf37b89300042d9eb8b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "40",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "077a6d81f86795872f3ddb22e0af2319e803b6236b1f9cdb47e21cd1de520e38",
+      "source_jp": "自身に挑発を付与し、自身の周囲の味方に対象の体力11％分の継続回復、防御+55％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "5f8fa8f7011a5da601da096e15d3ec5d34639f4becce04df7f39e6d35716ddfd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10471/level:4/effect_description"
+      ],
+      "translation_ko": "자신에게 도발을 부여하고, 자신 주변의 아군에게 대상 체력 11%만큼의 지속 회복과 방어력 +55%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b9b1f25b83197556a2aff6bbbe7ca8defd3897346cabb7bf948a5a1583faca4"
+      ],
+      "observation_refs": [
+        "74f9932521f565d3baac84ab9b556ccb3715985f5e2634ce4b982929165d57ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "55",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9173cbc9c6841b12a5abbb274edfb1f47499b1a30d2994de140fc7bd7267eae2",
+      "source_jp": "自身に挑発を付与し、自身の周囲の味方に対象の体力9％分の継続回復、防御+45％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "80eedf4627e60e11263f59d11c8bddf8bdc4112b1d1366c35a7ad2a47a300b3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10471/level:2/effect_description"
+      ],
+      "translation_ko": "자신에게 도발을 부여하고, 자신 주변의 아군에게 대상 체력 9%만큼의 지속 회복과 방어력 +45%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b9b1f25b83197556a2aff6bbbe7ca8defd3897346cabb7bf948a5a1583faca4"
+      ],
+      "observation_refs": [
+        "7b2da86e314829fc2c4b452a2ac7d1162e2cd430eeca8d843bb17df6489a143d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "45",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "729cdc9a11307b5de230ca7df98d990b3eb5cbee53d26e091f2fe958240398a7",
+      "source_jp": "自身に挑発を付与し、自身の周囲の味方に対象の体力13％分の継続回復、防御+60％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "784ad5b39fbf0924acdd12d2634e1069fa04a0bb37b861f8d3309aa24e75c1a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10471/level:5/effect_description"
+      ],
+      "translation_ko": "자신에게 도발을 부여하고, 자신 주변의 아군에게 대상 체력 13%만큼의 지속 회복과 방어력 +60%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b9b1f25b83197556a2aff6bbbe7ca8defd3897346cabb7bf948a5a1583faca4"
+      ],
+      "observation_refs": [
+        "b6cb9618e5766a150ebb5555c7632625385b349383c7f273c8bcd7751b58b205"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "60",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "362f07cdb6d3752d57c66bca57d175dd685a47f2f44d0661e8b48ee3365e841f",
+      "source_jp": "自身に挑発を付与し、自身の周囲の味方に対象の体力10％分の継続回復、防御+50％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "1d0ca4e4b7f1ae544bd65381b705ac2e5f0d64749683aecded91c8819be3116a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10471/level:3/effect_description"
+      ],
+      "translation_ko": "자신에게 도발을 부여하고, 자신 주변의 아군에게 대상 체력 10%만큼의 지속 회복과 방어력 +50%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b9b1f25b83197556a2aff6bbbe7ca8defd3897346cabb7bf948a5a1583faca4"
+      ],
+      "observation_refs": [
+        "d8364c2e4008464339e089f7b29013248b749147970617dfe905c460d5106bd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "50",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

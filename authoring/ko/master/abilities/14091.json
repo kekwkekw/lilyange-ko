@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "87c9281509d770fad93c4d83db56947d04a0192b7a219be166ff3b0b68168d70",
+      "source_jp": "星夜の剣",
+      "source_sha256": "b48a58a2d8fb83bf3fb9813aadfe804c21164aa15711dad35f75730bfedb5223",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14091/level:1/ability_name",
+        "ability:14091/level:2/ability_name",
+        "ability:14091/level:3/ability_name",
+        "ability:14091/level:4/ability_name",
+        "ability:14091/level:5/ability_name",
+        "ability:14091/level:6/ability_name"
+      ],
+      "translation_ko": "별밤의 검",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b48a58a2d8fb83bf3fb9813aadfe804c21164aa15711dad35f75730bfedb5223"
+      ],
+      "observation_refs": [
+        "0280bfbb4c0b1d3e0f9e5bcc846e3a9b2314f35d4f77e06ed3f11b3db6bdedc6",
+        "1e4928b77a227a2fe7483aeacaeb1e174a3e5d2ed85350349f6484257565b77c",
+        "2b4f71012ff107f1d7d8e17c3a9af3b06af7107af3ca1510254ffbaf497412ec",
+        "bd3b08d360fc6d4838aaedff6a5c76601c3485403ae2aaa902b2169aab61818b",
+        "bf27e64789305368942f1357004673bd67df8205bf64d085ef12c95537ddbe55",
+        "e2d23e645d33ce70979efd31fcb1edbe5f5eb108e07938334cc565ca08f5f22f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25c3818b65620694a6aa5cd54a4baad78d26c6ccf1507002e1a5a3ff86f7fb9a",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の攻撃100%分の追加ダメージ×3回。\nメイン攻撃対象に星痕が付与されていた場合、追加攻撃回数+2。\n[クールタイム：40ターン]",
+      "source_sha256": "34c38c9e66eb58a343b0acfc392ad0156ab6981150cd601f3929dbb147966bb6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14091/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 100%만큼의 추가 피해×3회.\n주 공격 대상에게 성흔이 부여되어 있을 경우, 추가 공격 횟수 +2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d144f7e0b99ea9efdf006c1ed4c5d968ad23cd8fcef0c9261cee1aa81f09f58f"
+      ],
+      "observation_refs": [
+        "1c41777c97e9c3255798c5422b884fd07c8490122108b0c82c1b6e4608a9a9df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "3",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d111de6e6026286a04e46cf9ed1d7b4a2cb813e58cd96c49be4a43c4701197c",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の攻撃140%分の追加ダメージ×3回。\nメイン攻撃対象に星痕が付与されていた場合、追加攻撃回数+2。\n[クールタイム：40ターン]",
+      "source_sha256": "cd66a86f5383c76a41f9f818938365c122670e35c6e9a29f37f410818f60cc2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14091/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 140%만큼의 추가 피해×3회.\n주 공격 대상에게 성흔이 부여되어 있을 경우, 추가 공격 횟수 +2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d144f7e0b99ea9efdf006c1ed4c5d968ad23cd8fcef0c9261cee1aa81f09f58f"
+      ],
+      "observation_refs": [
+        "ba7eeb888f217dd2dee4226f34f99b19f5e4fdb20268143d9cd0e31c42dc898b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "3",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f6bb026176f0359bd12364fef438ef1c66cdaba539d3587ccbfb267a941991a",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の攻撃150%分の追加ダメージ×3回。\nメイン攻撃対象に星痕が付与されていた場合、追加攻撃回数+2。\n[クールタイム：40ターン]",
+      "source_sha256": "d9239503631083353e024cba677378875fcf7ccecbcce843170898ca3baf1290",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14091/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 150%만큼의 추가 피해×3회.\n주 공격 대상에게 성흔이 부여되어 있을 경우, 추가 공격 횟수 +2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d144f7e0b99ea9efdf006c1ed4c5d968ad23cd8fcef0c9261cee1aa81f09f58f"
+      ],
+      "observation_refs": [
+        "d5860c3562e13575d6ff60b81214c088f4cb407d3e7f1065b1b4b50127ae64c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "3",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f44dd04fe0f4529134bb6d17cf41f30eb687af68c14b4ddfd4728c7e599bbd24",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の攻撃130%分の追加ダメージ×3回。\nメイン攻撃対象に星痕が付与されていた場合、追加攻撃回数+2。\n[クールタイム：40ターン]",
+      "source_sha256": "ec72b2730d6f59626173d72c3f74db6a46b169cd3f3a58a074be2b772e21fc98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14091/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 130%만큼의 추가 피해×3회.\n주 공격 대상에게 성흔이 부여되어 있을 경우, 추가 공격 횟수 +2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d144f7e0b99ea9efdf006c1ed4c5d968ad23cd8fcef0c9261cee1aa81f09f58f"
+      ],
+      "observation_refs": [
+        "e146a73455fe7dc7b32dc94de61990a2604751779d049539486fdcff1055aec5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "130",
+          "3",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "51f0818dec30d6a82d526d813b2c6e28610d72feae2e45604c1e2a12b0a5c20a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の攻撃120%分の追加ダメージ×3回。\nメイン攻撃対象に星痕が付与されていた場合、追加攻撃回数+2。\n[クールタイム：40ターン]",
+      "source_sha256": "59be0c467454beccf0d6a9f32396e461d8c4b147d1e8626c4eb3fef90c9d5afb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14091/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 120%만큼의 추가 피해×3회.\n주 공격 대상에게 성흔이 부여되어 있을 경우, 추가 공격 횟수 +2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d144f7e0b99ea9efdf006c1ed4c5d968ad23cd8fcef0c9261cee1aa81f09f58f"
+      ],
+      "observation_refs": [
+        "eebb98703e81478cc7931c430d43ca1f5653f7a17e9d2598b5fcb9195e8835d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "120",
+          "3",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d62e5f5ecd18e65ea211737e0f8e5561a4cbf17b4c9cb585a347da934d1e081a",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の攻撃110%分の追加ダメージ×3回。\nメイン攻撃対象に星痕が付与されていた場合、追加攻撃回数+2。\n[クールタイム：40ターン]",
+      "source_sha256": "e91993894469769e7699ff0ec1aa8b773a4abee3aec79d5d6105780d25ad4a4a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14091/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 110%만큼의 추가 피해×3회.\n주 공격 대상에게 성흔이 부여되어 있을 경우, 추가 공격 횟수 +2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d144f7e0b99ea9efdf006c1ed4c5d968ad23cd8fcef0c9261cee1aa81f09f58f"
+      ],
+      "observation_refs": [
+        "f8a4d8fdc08911b77914f1bc6c36bb8b028d5eef551c73b220a65ad131986362"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "110",
+          "3",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

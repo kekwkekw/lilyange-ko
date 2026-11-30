@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3d79d3541e4fef5b6e6414b94809f23ae310b43b9de653cb07402b3112204eab",
+      "source_jp": "叩くなら熱いうちに",
+      "source_sha256": "865f11218359e08e2ae5a0da0a53407e1374ec78447d07b84e231ee167256732",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10031/level:1/ability_name",
+        "ability:10031/level:2/ability_name",
+        "ability:10031/level:3/ability_name",
+        "ability:10031/level:4/ability_name",
+        "ability:10031/level:5/ability_name",
+        "ability:10031/level:6/ability_name"
+      ],
+      "translation_ko": "두드리려면 뜨거울 때",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2743d7a11964d2f573120601019581595388c7c5e4696c46809d5dfc3cc99361",
+        "32592d2d39037ae7a7d0d196cf9bc047548cc0383242f0720dae1b47dcf95b0f",
+        "46d1ca628d47c75c90dd33b41d34ec489146d2ca45f9d7275d3089b824141023",
+        "9a03a9e26b6b7cfcc21ed5d8b8b81cdc0370804aabb803c5f8b22cf1e1934d98",
+        "be7b9a9c32741350ae03cf06481fb0a61b2b682023f59cd34702f1861ee9993f",
+        "de4e2ec833501a5ea98e2dda293b2d969357d9568cf86c468ef1d4df24480cb8",
+        "df538791c92cee7c42a8d7344eb711752f28ccd89c8c5c6b4fbaa8efff3ad9f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aeec99115bb18614a3f2dbf20f2809b9af27c4fd3beb9bd1b0f35fa5a08e3192",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃25％分の通常追加ダメージ、自身の攻撃15％分の火傷効果、3ターン継続。この追加ダメージは対象が火傷状態の時、与えるダメージが2倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "26a1131553d814b5bff6dd85c5036adef2b1e3406a0b1efd6fba6218967921ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10031/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 공격 25% 일반추가피해와 공격 15% 화상, 3턴 지속. 대상이 화상이면 추가피해 2배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "37609659a988a60e6b3b35894e3a5d3f14bc411711db3af511a903a25b811ee9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "15",
+          "3",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "704b269ab755a538455b5921c29f0c269e21dbeccda78127cdd77edad6b361e3",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃25％分の通常追加ダメージ、自身の攻撃16％分の火傷効果、3ターン継続。この追加ダメージは対象が火傷状態の時、与えるダメージが2倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "bde44ad55a140d4269deb98f762134e327b6cd491c5b94950ce0cc67afc2cb6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10031/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 공격 25% 일반추가피해와 공격 16% 화상, 3턴 지속. 대상이 화상이면 추가피해 2배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7d84c4145531acea86737b5fb0ebc432ed31f46085135d2cc35933f7320e3b02"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "25",
+          "16",
+          "3",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9356dfab34ef2c9da839cb255a389fac8ac56801a02923de2a8a62b99ccf5f46",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃25％分の通常追加ダメージ、自身の攻撃19％分の火傷効果、3ターン継続。この追加ダメージは対象が火傷状態の時、与えるダメージが2倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "c5975e4d74d4b61c949d21f86026c9a0e99ec68d62eb65bbb862942b7c5e2804",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10031/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 공격 25% 일반추가피해와 공격 19% 화상, 3턴 지속. 대상이 화상이면 추가피해 2배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "18103989e1415d41fe3981842118f51dc372a3e61f9742e544c33d8f4fb1837b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "25",
+          "19",
+          "3",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab5bd2bc8c3da9b376e65a3993fed0b6fb8cb57bdaf1d3ddedd73fb8ea44f138",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃25％分の通常追加ダメージ、自身の攻撃18％分の火傷効果、3ターン継続。この追加ダメージは対象が火傷状態の時、与えるダメージが2倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "f67ceb8a6dbbf9382cf7435b9fe0178cd216ade8a8792dc37947e6a15f8e2f04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10031/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 공격 25% 일반추가피해와 공격 18% 화상, 3턴 지속. 대상이 화상이면 추가피해 2배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "461faa3a133744c44e9facf78880a91252cd27003a2bec0407f10d3e04e64fa6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "25",
+          "18",
+          "3",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e002188f37a13501ca7e9afe0e6ec474e2349a896aabaf1edd7b373fe4ef3b03",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃25％分の通常追加ダメージ、自身の攻撃20％分の火傷効果、3ターン継続。この追加ダメージは対象が火傷状態の時、与えるダメージが2倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "0be533a883114ca7c28196896294245a032f4a1b1e07dd83d90023ceabc90db0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10031/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 공격 25% 일반추가피해와 공격 20% 화상, 3턴 지속. 대상이 화상이면 추가피해 2배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5a090ce9344967cfa723bd88c522bc73fa048eb2fbb2c7855e2cb5eccb04dd50",
+        "7240dfd6f34556f8779fcc3f4393036e4c5e6f42fa4525160b2339c3b96f5b04"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "25",
+          "20",
+          "3",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ee8a30f71901fdda9a8aef8c11f2131711243987a0c69cd5a2eaf7837dcbe45",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃25％分の通常追加ダメージ、自身の攻撃17％分の火傷効果、3ターン継続。この追加ダメージは対象が火傷状態の時、与えるダメージが2倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "183e498c45256bd89007d5cd3aacea9f7ccd2667aef34aa241208a8f5f42d07c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10031/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 공격 25% 일반추가피해와 공격 17% 화상, 3턴 지속. 대상이 화상이면 추가피해 2배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f45ff6aac76a543cb3e49bd040889c2bb15db075e86196c5c31244af1a0e15c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "25",
+          "17",
+          "3",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b3036c2656f6dd3156fa45af153fa9deb2b8861836fe73081dd4e0834b59063d",
+      "source_jp": "叩くなら熱いうちに",
+      "source_sha256": "865f11218359e08e2ae5a0da0a53407e1374ec78447d07b84e231ee167256732",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10031/level:1/ability_name",
+        "ability:10031/level:2/ability_name",
+        "ability:10031/level:3/ability_name",
+        "ability:10031/level:4/ability_name",
+        "ability:10031/level:5/ability_name",
+        "ability:10031/level:6/ability_name"
+      ],
+      "translation_ko": "두드리려면 뜨거울 때",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2743d7a11964d2f573120601019581595388c7c5e4696c46809d5dfc3cc99361",
+        "32592d2d39037ae7a7d0d196cf9bc047548cc0383242f0720dae1b47dcf95b0f",
+        "46d1ca628d47c75c90dd33b41d34ec489146d2ca45f9d7275d3089b824141023",
+        "9a03a9e26b6b7cfcc21ed5d8b8b81cdc0370804aabb803c5f8b22cf1e1934d98",
+        "be7b9a9c32741350ae03cf06481fb0a61b2b682023f59cd34702f1861ee9993f",
+        "de4e2ec833501a5ea98e2dda293b2d969357d9568cf86c468ef1d4df24480cb8",
+        "df538791c92cee7c42a8d7344eb711752f28ccd89c8c5c6b4fbaa8efff3ad9f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "4be961e198b76c450f29c3057ee76acea19a31a9fe8de10d8e2686afb8db7066",
+      "source_jp": "アペイロンの天秤",
+      "source_sha256": "b15e6da6d4d2a79555dafcb7b0780291ca520c10c70e722731573c8913d5faa2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13171/level:1/ability_name",
+        "ability:13171/level:2/ability_name",
+        "ability:13171/level:3/ability_name",
+        "ability:13171/level:4/ability_name",
+        "ability:13171/level:5/ability_name",
+        "ability:13171/level:6/ability_name"
+      ],
+      "translation_ko": "아페이론의 천칭",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b15e6da6d4d2a79555dafcb7b0780291ca520c10c70e722731573c8913d5faa2"
+      ],
+      "observation_refs": [
+        "1f81a4430144050324f85c877e2e223197f34276a19699bf853d5c80dd9440f2",
+        "33e20ef5f76e5203479b4a57e77596b5c1037381f5ceca11a9e90becc9514fb8",
+        "4cab9094f2240737fcd4be574b47ed3910969d8b1c1f69b5ee169ed74c4a51da",
+        "6ea6da28483fc7195154024977ebc97686160b3827dbb49e80a6103da037d4ce",
+        "879f2314a5f37a06b22930bb054de37119c834da98da6724fdb37f3bfd6f14fb",
+        "ebe5c836f452237f09d2b92ffea7085cfb65f8c33b4a246091a04369ead2c656"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7bec38128af77d3ec8a52cbbb590cc3e8fa375b87022831b21661f87e9d0b711",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身を除く味方全体に自身の体力25％分のバリアを付与。10ターン継続。\n与えたダメージの12.5％を自身を除く味方全体を回復。\n自身の体力が100％の場合、自身の攻撃80％の追加ダメージ×3回。\n[クールタイム：35ターン]",
+      "source_sha256": "8b86c0605c11a099ba9b808641782885a5f0bd70818a33b22214b94e7c1ec623",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13171/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해.\n루나 스트라이크 후, 자신을 제외한 모든 아군에게 자신의 체력 25％만큼 보호막을 부여. 10턴 동안 지속.\n자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 12.5％만큼 회복.\n자신의 체력이 100％인 경우, 자신의 공격력 80％만큼 추가 피해×3회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f16afc8c4af8bc2a70d008f243d722bd8a357d5e60cce52824d3582199759aaf"
+      ],
+      "observation_refs": [
+        "176f6faa9e765b57c6be25a9e60fa65a83452e258c21d0c086095a0b34651fd0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "25",
+          "10",
+          "12.5",
+          "100",
+          "80",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d7c675ca19b10ee0519d454150031024622d7c5fc9fbef1ec3bd2461c0a20957",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身を除く味方全体に自身の体力35％分のバリアを付与。12ターン継続。\n与えたダメージの20％を自身を除く味方全体を回復。\n自身の体力が100％の場合、自身の攻撃100％の追加ダメージ×3回。\n[クールタイム：35ターン]",
+      "source_sha256": "c884b09809d17803ea0f54c89ad0a314daff96030e1c1418e6116a6f10b77129",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13171/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해.\n루나 스트라이크 후, 자신을 제외한 모든 아군에게 자신의 체력 35％만큼 보호막을 부여. 12턴 동안 지속.\n자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 20％만큼 회복.\n자신의 체력이 100％인 경우, 자신의 공격력 100％만큼 추가 피해×3회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f16afc8c4af8bc2a70d008f243d722bd8a357d5e60cce52824d3582199759aaf"
+      ],
+      "observation_refs": [
+        "1c3d1a1a8d4a00c9c797e815aa228c0b53113d1178ef175a9c53b66e2b58ba9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "35",
+          "12",
+          "20",
+          "100",
+          "100",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0199b50775429d77b96443b0f83affee55e1b1d5017f550d8320dc61b3a84a88",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身を除く味方全体に自身の体力30％分のバリアを付与。11ターン継続。\n与えたダメージの15％を自身を除く味方全体を回復。\n自身の体力が100％の場合、自身の攻撃90％の追加ダメージ×3回。\n[クールタイム：35ターン]",
+      "source_sha256": "e48c250381b625a60696adf8ce32fb8ee456b2262780be782ef7eaae1ad87e21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13171/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해.\n루나 스트라이크 후, 자신을 제외한 모든 아군에게 자신의 체력 30％만큼 보호막을 부여. 11턴 동안 지속.\n자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 15％만큼 회복.\n자신의 체력이 100％인 경우, 자신의 공격력 90％만큼 추가 피해×3회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f16afc8c4af8bc2a70d008f243d722bd8a357d5e60cce52824d3582199759aaf"
+      ],
+      "observation_refs": [
+        "398aa55dab147e5e71d208875b417707d4748fe11498842bf0e12075d05298eb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "30",
+          "11",
+          "15",
+          "100",
+          "90",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9724b05d463195e3955d0f337b86867834bf6224433561767315317cb3f96b60",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身を除く味方全体に自身の体力20％分のバリアを付与。9ターン継続。\n与えたダメージの10％を自身を除く味方全体を回復。\n自身の体力が100％の場合、自身の攻撃60％の追加ダメージ×3回。\n[クールタイム：35ターン]",
+      "source_sha256": "e37904119c24b0e6c94b68f908f994a52ba7dac5a71a50c4d2ea96cda7ab3bb3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13171/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해.\n루나 스트라이크 후, 자신을 제외한 모든 아군에게 자신의 체력 20％만큼 보호막을 부여. 9턴 동안 지속.\n자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 10％만큼 회복.\n자신의 체력이 100％인 경우, 자신의 공격력 60％만큼 추가 피해×3회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f16afc8c4af8bc2a70d008f243d722bd8a357d5e60cce52824d3582199759aaf"
+      ],
+      "observation_refs": [
+        "8effdec87551fcaf269a59d3fa83cb1394ccdfafebc7b8b9fe999de02a1153c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "9",
+          "10",
+          "100",
+          "60",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "894b0e19bb723aee24afd966c4229f88cfee671b6eb60cb2ae3dfe456a1c67a9",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身を除く味方全体に自身の体力45％分のバリアを付与。14ターン継続。\n与えたダメージの30％を自身を除く味方全体を回復。\n自身の体力が100％の場合、自身の攻撃120％の追加ダメージ×3回。\n[クールタイム：35ターン]",
+      "source_sha256": "da9dce3c68711990fa62de9d8e14dc3b7df8752aa5e7b339bb0bf77ba845f1ad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13171/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해.\n루나 스트라이크 후, 자신을 제외한 모든 아군에게 자신의 체력 45％만큼 보호막을 부여. 14턴 동안 지속.\n자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 30％만큼 회복.\n자신의 체력이 100％인 경우, 자신의 공격력 120％만큼 추가 피해×3회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f16afc8c4af8bc2a70d008f243d722bd8a357d5e60cce52824d3582199759aaf"
+      ],
+      "observation_refs": [
+        "94433e3589b2d1a6fd8522ba1bab159b8617e7ea1330c9f23300cdba94feb3c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "45",
+          "14",
+          "30",
+          "100",
+          "120",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "41e9950f4ef474f9a97772e80192301c9aba6f79a65d7abfe6e53740b5caaa5a",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身を除く味方全体に自身の体力40％分のバリアを付与。13ターン継続。\n与えたダメージの25％を自身を除く味方全体を回復。\n自身の体力が100％の場合、自身の攻撃110％の追加ダメージ×3回。\n[クールタイム：35ターン]",
+      "source_sha256": "b7008e60f0abc254dc43c95ae7d2e55feb5d49a28dcaf969e77a98dbca30a3cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13171/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해.\n루나 스트라이크 후, 자신을 제외한 모든 아군에게 자신의 체력 40％만큼 보호막을 부여. 13턴 동안 지속.\n자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 25％만큼 회복.\n자신의 체력이 100％인 경우, 자신의 공격력 110％만큼 추가 피해×3회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f16afc8c4af8bc2a70d008f243d722bd8a357d5e60cce52824d3582199759aaf"
+      ],
+      "observation_refs": [
+        "aefc994193f39b3649bdb47b266904409488d516c1e2dfd0ce331a049e36ccd2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "40",
+          "13",
+          "25",
+          "100",
+          "110",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

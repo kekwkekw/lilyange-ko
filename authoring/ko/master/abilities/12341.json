@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7cdfb2009f42e3b165123bc6ba43123a89ad71dac3034196b2bc511e65359ae0",
+      "source_jp": "ソウルグラスプ",
+      "source_sha256": "e3c8a0a1cf45c1f291292784a61bbad804085f46f91d134b2eea9d2ccb0efc6f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12341/level:1/ability_name",
+        "ability:12341/level:2/ability_name",
+        "ability:12341/level:3/ability_name",
+        "ability:12341/level:4/ability_name",
+        "ability:12341/level:5/ability_name",
+        "ability:12341/level:6/ability_name"
+      ],
+      "translation_ko": "소울 그래스프",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "126a81c4e63b208cb01c2ad8510ba786052e8dd3344c0500b6b767e95f72105a",
+        "28108f8e71384f6446c7a17d1795ed6b20a12f9879387c0c7f3a045f7da4cdce",
+        "58a3bbce741dcec06fa3a673208cdd1d42080c8112dfffe0e1028ca65355f16a",
+        "9eb5d1b62eab92738392597f33ebaa73e54bd6eda416a8be074b681f960d5cb0",
+        "a3c99ff8574dd1db364cbd1ffc54a1310ede97ce2d0d6b2e7253e0c9602c4bad",
+        "bf3a380d9eb2d7f1b91f69d67eea5222153345012e817665c6c29c8f4af093db",
+        "cd41b2a73059a85e468015ad34e92c63868531e27221a79568914323d36b5ff4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41907e0a192a64f817f54aeba0c7faf1000aea8deda6edcddca283017c44f7d9",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃34％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+3回\n現在体力割合13％以下：追加ダメージの回数さらに+6回\n[クールタイム：20ターン]",
+      "source_sha256": "e43de934958f1a1614b9df49997efa6a3d200bbebabfc1b35471cc712249d3c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12341/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 대상에게 공격 34% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +3회\n현재 체력 13% 이하:추가 +6회\n[재사용대기:20턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "bb95d9f7074734b68d6e2cd9a5ddb69c34fec65a4258bc26a14c596a147f80f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "34",
+          "50",
+          "1",
+          "25",
+          "3",
+          "13",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ffff12f5a1f63ff3830fd2bfcd5acda90743f0a6731c78002f5e29fefd189e8",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃30％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+3回\n現在体力割合13％以下：追加ダメージの回数さらに+6回\n[クールタイム：20ターン]",
+      "source_sha256": "ebcbd19c0e813822c39ea4d3f17b8da915160877c296c9016ed65dc885a92472",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12341/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 대상에게 공격 30% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +3회\n현재 체력 13% 이하:추가 +6회\n[재사용대기:20턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c58ab153c16f28f31c667dcb2fd8f67504770e64884eff0ec7459681b2a6ed83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "50",
+          "1",
+          "25",
+          "3",
+          "13",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eb3035a2217020d21132a1bf7c8bb8bc511f1590d1beaae37a2be8a8171d1267",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃46％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+3回\n現在体力割合13％以下：追加ダメージの回数さらに+6回\n[クールタイム：20ターン]",
+      "source_sha256": "e3369430d82c142d3dd523b2aad76669a135e39573e71cfd42889deb05c77d35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12341/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 대상에게 공격 46% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +3회\n현재 체력 13% 이하:추가 +6회\n[재사용대기:20턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "244fce72519e07c701d5f233ea1194524ec6494b0e9c079a26cca565c6c63af8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "46",
+          "50",
+          "1",
+          "25",
+          "3",
+          "13",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4b8d33f6fa24c06f648424abdfa06edaf84175b4ad403d880af377dfd89905af",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃42％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+3回\n現在体力割合13％以下：追加ダメージの回数さらに+6回\n[クールタイム：20ターン]",
+      "source_sha256": "666d8cb9fcb953ca7f178a21ffc57684dbb0cc57884db4df59725514beefcb43",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12341/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 대상에게 공격 42% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +3회\n현재 체력 13% 이하:추가 +6회\n[재사용대기:20턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "496205c9c3d0665b4d6707d00daa5e0be7661db286e568f1d5b5d74c09ca0f08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "42",
+          "50",
+          "1",
+          "25",
+          "3",
+          "13",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7b9982ddba0776d3622aee456390569fe0d29d1a25210a9fdd9564261229854e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃50％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+3回\n現在体力割合13％以下：追加ダメージの回数さらに+6回\n[クールタイム：20ターン]",
+      "source_sha256": "1fa90d772d9a04fc6003fb41aca658c18d8ef326eaa6f1fe1c3517fe0e11e057",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12341/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 대상에게 공격 50% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +3회\n현재 체력 13% 이하:추가 +6회\n[재사용대기:20턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "80a4848acd2e86b23cec1e8d7d0f546fa0afc2922ad7493c416c0bb9af2ecdc1",
+        "8ff2d3b3836530c92066c5b23bbad2eb73b3e93dad533b7551315403f900bf13"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "50",
+          "1",
+          "25",
+          "3",
+          "13",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24763e6fdc0554ae563605e3a08dc738b1e31b305d117b53acd674f709665dee",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃38％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+3回\n現在体力割合13％以下：追加ダメージの回数さらに+6回\n[クールタイム：20ターン]",
+      "source_sha256": "95c5890f4f582229b0040fbe53320b89e6cde4617025df653122acce32124d09",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12341/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 대상에게 공격 38% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +3회\n현재 체력 13% 이하:추가 +6회\n[재사용대기:20턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f55df3eae435209fb436b5d07cecb331b55d3884331c461768a5509dc8f08a85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "38",
+          "50",
+          "1",
+          "25",
+          "3",
+          "13",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0bb52b43ed1bee3541460582b13460b2efeef8f1feaca1c706c1f254d67ec62",
+      "source_jp": "ソウルグラスプ",
+      "source_sha256": "e3c8a0a1cf45c1f291292784a61bbad804085f46f91d134b2eea9d2ccb0efc6f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12341/level:1/ability_name",
+        "ability:12341/level:2/ability_name",
+        "ability:12341/level:3/ability_name",
+        "ability:12341/level:4/ability_name",
+        "ability:12341/level:5/ability_name",
+        "ability:12341/level:6/ability_name"
+      ],
+      "translation_ko": "소울 그래스프",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "126a81c4e63b208cb01c2ad8510ba786052e8dd3344c0500b6b767e95f72105a",
+        "28108f8e71384f6446c7a17d1795ed6b20a12f9879387c0c7f3a045f7da4cdce",
+        "58a3bbce741dcec06fa3a673208cdd1d42080c8112dfffe0e1028ca65355f16a",
+        "9eb5d1b62eab92738392597f33ebaa73e54bd6eda416a8be074b681f960d5cb0",
+        "a3c99ff8574dd1db364cbd1ffc54a1310ede97ce2d0d6b2e7253e0c9602c4bad",
+        "bf3a380d9eb2d7f1b91f69d67eea5222153345012e817665c6c29c8f4af093db",
+        "cd41b2a73059a85e468015ad34e92c63868531e27221a79568914323d36b5ff4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

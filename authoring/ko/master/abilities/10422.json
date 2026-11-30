@@ -1,0 +1,394 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7f5a3f13c5070285c44526e4af0227e1dcc5bb8acebc4a369300e19c4ccec039",
+      "source_jp": "気絶",
+      "source_sha256": "7034956b65424c2e80c214fdf62a64d7ca8da832eae75cba055c69bb6e4ba9fa",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10422/level:1/effect_name",
+        "ability:10422/level:2/effect_name",
+        "ability:10422/level:3/effect_name",
+        "ability:10422/level:4/effect_name",
+        "ability:10422/level:5/effect_name",
+        "ability:10422/level:6/effect_name",
+        "ability:10422/level:7/effect_name",
+        "ability:10422/level:8/effect_name",
+        "ability:10422/level:9/effect_name"
+      ],
+      "translation_ko": "기절",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "07e4f124b5593d2a00f4574892ec9824231e138d784e1bab67977c652bdb6637",
+        "0cc0325a5b951ed298a27c819d3154948c245096a823a0effc35f270808a1843",
+        "22ff60e4d958d918583255d37f33ff599553aee172cd7a753b7866a3d8c578a3",
+        "947c54dd28a5c74dd80d3459f0d7cadabc0440943359ff401806b0f4f0cd54a2",
+        "9b969d607dc0fa6b4c308032d662b07a8d56e74b6072a0940eebd26a649f0aca",
+        "9f3483384e072d48421f89ca0d0dc2b1ad69ce0723fc89a61c0e771832ee64c9",
+        "ae2c7a8ae48bb4debe34c37c7869a73ffd44ad16a9b15f047aab14b9f24633d5",
+        "bc7b7902bf0063d2e90255cc6be8d1519923b870b3523060a224e0ad0e11bf25",
+        "ece7bfe179e55e458e89d4ecc36a21658aea2c2a1909be4ea02068c45375592f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c51550cae8914fe846898db26eb097377e6dc79646f65fd331d6919ab8d21149",
+      "source_jp": "通常行動後、敵の防御-15％、8ターン継続。",
+      "source_sha256": "6148db21cded37ba05d096f13f06ba74aba7150ea637830b1ff20287c0dda8d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:8/effect_description",
+        "ability:10422/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-15%, 8턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0618218f4b42ce343c83e357e868a2155dee8f577589ab1fc32290b9d1f5254c",
+        "2e94fb070f31d2306d8213968e87fb680c83ed39796cf25bd83cd2b33925ac55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0dce23ea51af1b1c31f0780e2ed5291622aac5b709b75f955374ff3818672a88",
+      "source_jp": "通常行動後、敵の防御-9％、8ターン継続。",
+      "source_sha256": "bbc09409f5f1678550854be8c70ff7f3ad8700dd85489e5365ef39ede3f1612e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:2/effect_description",
+        "ability:10422/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-9%, 8턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0d0e83ad9877c9cda3120b7373b3e92e39278b03200cfd5c107fbc6061a5ab78",
+        "fd5067defbd5e59c28646db52e84c164622d0733f3ee294c3ac77397b7ecb8bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b9b9e31c7bc982fdf169ed697860b8425fe45a4775109a3d97b1139ba3beb6c7",
+      "source_jp": "通常行動後、敵に気絶効果、2ターン継続。",
+      "source_sha256": "0893912bd0224438031b621e615d5c4dc4ae32325c69f65e8674fcdc3c0b6a77",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:1/effect_description",
+        "ability:10422/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 기절, 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1b368bf957d0860899bf6269af6774ab15bd989737a7d95cad99605ea974e466",
+        "3ced040c9120387588234587a277bbeae28b69cef6d3e7e8e796883d2b7434e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4d20ca142a29c7d744c2e02434133752b298fd65bfa703ee335eccb8799fd55d",
+      "source_jp": "通常行動後、敵の防御-13％、8ターン継続。",
+      "source_sha256": "20681149d57d9acfb66d63ab017840bd4541d830c408d7aa24d6e276e10d2fdf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:6/effect_description",
+        "ability:10422/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-13%, 8턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3dbafa823ffc69ab8007426194e5592a21968ba2e61e861ee2080cc08a28d90a",
+        "da26c390561407742732811729c4cb89a0408de19d7792652f62964b96d23a22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8eacd63379844d8355728c234255bfa57313e0448c57c63d9ff45a9b8d55f1c5",
+      "source_jp": "通常行動後、敵の防御-11％、8ターン継続。",
+      "source_sha256": "f2491b3a172261432aac77e13525d5d22d52b04f84428c2233b2d7a05cab32e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:4/effect_description",
+        "ability:10422/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-11%, 8턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4e082b56884c5718bf05eecc22e5403eadac1f2e22a885e9deb643beb86a4f00",
+        "d51e0f45f14287c1da988767d410a2171df524cfe7d1cbd53d95a261961111c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "62c1841d099cae48091bba19219573a5410576ca0f73cb603e9c92c7c16a8f20",
+      "source_jp": "気絶",
+      "source_sha256": "7034956b65424c2e80c214fdf62a64d7ca8da832eae75cba055c69bb6e4ba9fa",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10422/level:1/effect_name",
+        "ability:10422/level:2/effect_name",
+        "ability:10422/level:3/effect_name",
+        "ability:10422/level:4/effect_name",
+        "ability:10422/level:5/effect_name",
+        "ability:10422/level:6/effect_name",
+        "ability:10422/level:7/effect_name",
+        "ability:10422/level:8/effect_name",
+        "ability:10422/level:9/effect_name"
+      ],
+      "translation_ko": "기절",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "07e4f124b5593d2a00f4574892ec9824231e138d784e1bab67977c652bdb6637",
+        "0cc0325a5b951ed298a27c819d3154948c245096a823a0effc35f270808a1843",
+        "22ff60e4d958d918583255d37f33ff599553aee172cd7a753b7866a3d8c578a3",
+        "947c54dd28a5c74dd80d3459f0d7cadabc0440943359ff401806b0f4f0cd54a2",
+        "9b969d607dc0fa6b4c308032d662b07a8d56e74b6072a0940eebd26a649f0aca",
+        "9f3483384e072d48421f89ca0d0dc2b1ad69ce0723fc89a61c0e771832ee64c9",
+        "ae2c7a8ae48bb4debe34c37c7869a73ffd44ad16a9b15f047aab14b9f24633d5",
+        "bc7b7902bf0063d2e90255cc6be8d1519923b870b3523060a224e0ad0e11bf25",
+        "ece7bfe179e55e458e89d4ecc36a21658aea2c2a1909be4ea02068c45375592f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3107e6df76d3f4eebd67b7ee9523b0d0dbb7adcf287e71dd506a9e2e322a8e30",
+      "source_jp": "わらわが艦長じゃ！",
+      "source_sha256": "7a0aba58d7aa5ea0bbe3b7336db881c1bb2dcd8c2dad2cebf434c141cbca6b10",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10422/level:1/ability_name",
+        "ability:10422/level:10/ability_name",
+        "ability:10422/level:2/ability_name",
+        "ability:10422/level:3/ability_name",
+        "ability:10422/level:4/ability_name",
+        "ability:10422/level:5/ability_name",
+        "ability:10422/level:6/ability_name",
+        "ability:10422/level:7/ability_name",
+        "ability:10422/level:8/ability_name",
+        "ability:10422/level:9/ability_name"
+      ],
+      "translation_ko": "짐이 함장이니라!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a0aba58d7aa5ea0bbe3b7336db881c1bb2dcd8c2dad2cebf434c141cbca6b10"
+      ],
+      "observation_refs": [
+        "03c97a789f5a033221b9b663fa73e3104fbaec438de5879a4ca96365699d231f",
+        "1974d20e63894ca86787c4a904605e4f44787bf553b3d58a0251a90359f667d8",
+        "28bc1e986d461cc332d3a5ec9c4d66988c4ccac536b4f6224ed000cb3cfef434",
+        "5fb381e5f4095f38455d166a76f936d187770ee204e3176be71c8d22cb4527c2",
+        "6c5b7c71140d319c4cd971717acc3f7690b14723b69fdfb3798d8e722ed938d8",
+        "7e3f2679c0141149d9404efeda191e34cd9e82deffbd7c60d6339a4c4e9a83f6",
+        "8a1507cb21bcf26a2e111569d76849f6ac1391cfe0c55ae1f0000c3fb8977d75",
+        "a40577bb4deacd5f0efcfb052af80a3f94c03ebde16e4c7dc6e2e97574c2bf05",
+        "c85e8626b520c644975592cfcf559aeeccf75ed397f8f71222548c0c01ce91f0",
+        "eeb460bb0e8364c08f19154321bcce76b3dfdb735dd8ecac9923e36faefff09f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0cba641a45a7ec03e4fc4abbaebd8278104b7522b84a6603b0b4d2a0c8e8091e",
+      "source_jp": "通常行動後、敵の防御-15％、攻撃耐性-5％、8ターン継続。",
+      "source_sha256": "f932113d215f4fd824b3dd63ad04601e8930cdc1cd2b060504fbebf7a75490a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 방어력 -15％, 공격 내성 -5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e91199886d1e1da99aecf1e58af47c862aed7d4acf0910ee03c75f897a166dec"
+      ],
+      "observation_refs": [
+        "6759d1ed30397fb5bf5cee91d130b00e53e448b546ba372253bb91c1c47a7f77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4176dc446554a84fe597e468c7b965a9d62a8a5dcce804ed4961376686f8cad",
+      "source_jp": "通常行動後、敵に気絶効果、6ターン継続。さらにその敵の能力強化効果を1つ解除。",
+      "source_sha256": "95ad7bb9b866c88d69873f1b37e89818ecefe070b06e5e77bf6b319f8df6396a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 6턴 지속. 추가로 해당 적의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a52ce3b5d776598d6e5a08571d8bd900310bcdea8311255ddb5fb3c54d9603d1"
+      ],
+      "observation_refs": [
+        "09097cf223f0577c962b7dd9722a6feb2f67688cb778d1ffde4d13af7ac548fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9d46ac68e191aecfbcae3b22f105e1beaa19001deb6b6a3febe6d1613de9af7e",
+      "source_jp": "気絶＋",
+      "source_sha256": "e34a967605ad990f11557ac8ba51902573dfdc03802f2ceb66221c88be6883a7",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10422/level:10/effect_name"
+      ],
+      "translation_ko": "기절＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e34a967605ad990f11557ac8ba51902573dfdc03802f2ceb66221c88be6883a7"
+      ],
+      "observation_refs": [
+        "92157d76821dbf59cd3aed106d7f14ee8ebc43f7b08417ead48573a03ae9b89a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d29f750591822e3eb84c1ccddced4006d92bb8bcb107542aa1968dd35ffd7d62",
+      "source_jp": "戦闘開始前、敵全体の防御-3％、30ターン継続。",
+      "source_sha256": "174a11c7acf7d64a7007b5e9a7c29b0c778d092466f4d8f758bbc95e3ca035f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:3/effect_description",
+        "ability:10422/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -3％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "76f26b3e3572b84dcbda5d404f750761423a2fe770b153f9cf36165809c7632f",
+        "d5578fdedf11a4a671b4085d0bb6154486f7ed7821728eae5d034e217b019c23"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4fa881fa6390d4ebaee1217f216b0ceaccf414886c8e3cb072e69a84bc3121d1",
+      "source_jp": "戦闘開始前、敵全体の防御-2.5％、30ターン継続。",
+      "source_sha256": "dce4557593de61a875077cf7b11e7c7a32e5413630aad1cd0eceecbb3d8a9a98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10422/level:1/effect_description",
+        "ability:10422/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -2.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "995977745b6829a37cd9a8cd5235c4b221f4d221a8f9148aafd4fb50f1214635",
+        "b2de087a1dd4e6411c22e59cb20403c4ccc699fd3b1f67c364cc2f4983ef2d40"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

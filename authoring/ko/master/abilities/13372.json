@@ -1,0 +1,784 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "37c5c00399991a2a37e2e57990af3e8de82768c0603a07c69eafcd7ea88d450c",
+      "source_jp": "被ダメージ上限+",
+      "source_sha256": "41d8f93ed1ce2c0a980f802a691cd4682bd173b12d681808a96f349791b6df38",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13372/level:1/effect_name",
+        "ability:13372/level:10/effect_name",
+        "ability:13372/level:2/effect_name",
+        "ability:13372/level:3/effect_name",
+        "ability:13372/level:4/effect_name",
+        "ability:13372/level:5/effect_name",
+        "ability:13372/level:6/effect_name",
+        "ability:13372/level:7/effect_name",
+        "ability:13372/level:8/effect_name",
+        "ability:13372/level:9/effect_name"
+      ],
+      "translation_ko": "받는 피해 상한+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "03651d1cd5f58711ecd79fe7edf607748c5978deb4685e1ef0b3a1742619be2d",
+        "28fe84a7de3532d698d3b251f38a21945b8533df549ae6c05a952cf71ab4d6a6",
+        "42e6ea726e384fa6014319ebe5116a702ae49304bb47e77a3359c159a5edee2d",
+        "57dff3a4b1a697c82436c43c96646791b79e63e59ff799597e6c4e76363b3818",
+        "897fdd11aee669c9f54f5c42545fadff0a255c497b82af7576c01c188934c620",
+        "8a6136bbbbf14ed32c78babe09b96ab1aed3fe6767689587d17ac1e05360eb59",
+        "98602180070f27449a48dfbe93e6b379ce2b171a9088cde08d5475ca7dc28840",
+        "9aa4baaf89b51cbc15ab1910ea63d592fb74b572c0ab0cd4376efb7ca2bc0aa7",
+        "ca4aff547f2ddc1a85eec003c688642ea62df7decff44b5e42f3f1d944b7d28a",
+        "d184c13a47cc6d78b9e2042641ffef2432df0d7810e588e4b75b63eb059c69da",
+        "fef2a0b6746d7a18ecb2dcaf01c6f0ad5776ebedf13ce64e2e5a91a41bef345a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5342dd8118bf1805646a65495734540c6a61e8cc2812b5121e3efb91a412c42b",
+      "source_jp": "ロイヤルトリアンフ",
+      "source_sha256": "b04e7f22ceb6e26b858d207cc767be32c8788e448ebe8c8e6e3af7d54b4bb69c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13372/level:1/ability_name",
+        "ability:13372/level:10/ability_name",
+        "ability:13372/level:2/ability_name",
+        "ability:13372/level:3/ability_name",
+        "ability:13372/level:4/ability_name",
+        "ability:13372/level:5/ability_name",
+        "ability:13372/level:6/ability_name",
+        "ability:13372/level:7/ability_name",
+        "ability:13372/level:8/ability_name",
+        "ability:13372/level:9/ability_name"
+      ],
+      "translation_ko": "로열 트라이엄프",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "29a60afe881692dfbfcc298891bd7219e391f69a259737636ff406948c6285e4",
+        "2b9972cfb68e9d9b4b7e8f5130cfa1bad3e8b327f3a45dda2d99bdb3b348489a",
+        "2f4986c3a1f11726d429ea233c136a7f9ec39916c57f6ee2de71c2115f24f4e0",
+        "388d07ff1e6e64deb1ba368368c8a86818380545bc6d83ee92c8eccdc329d728",
+        "3f026a725c31ab9a554f40209c04b5e0977987cd400bba0d00dc5319868dffd2",
+        "64a0a360892ad6a68162db7bb7174b28066a7ca85f6e9d3118f94728d19e4f59",
+        "ddf756b33296e654f97f71204b17bdd83455889bbabc4688cc1fe1926419d440",
+        "e25853234764f3a223a3497a9b5dc5c1cc18ab0fd887c36b5e7c68671fa4a173",
+        "f07abd6bf11829034dab592fa3068180e172ca29fd9378c6645c2dd6e24369fe",
+        "f83463c51653ec4fd74a47c6843b0667a0b9430517b993a4a4f5c4b248137514",
+        "fa1fe47aa4d5ec6b9c778c8293f9637e9197ff9e14a5c85bddbec3e238d2699c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ecc0ebd306897690264f98ebe2ad7a1e183d81eb3e5e53f360b75ea66f3d70ce",
+      "source_jp": "戦闘開始前、クラスに応じて下記の効果をそれぞれの味方に付与。\nディフェンダー：被ダメージ上限を対象の最大体力の25％に固定。\n　　　　　　　　7ターン継続。\nストライカー：2連強撃を付与。32ターン継続。\nシューター：ルナストライクのクールタイムを25ターン短縮。\nマジシャン：高速詠唱を付与。14ターン継続。",
+      "source_sha256": "975f485d190b5ee16c63057cb1de71ef6e1f20b0abbe8bba90bb1220e7125bb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:1/effect_description",
+        "ability:13372/level:10/effect_description",
+        "ability:13372/level:2/effect_description",
+        "ability:13372/level:3/effect_description",
+        "ability:13372/level:4/effect_description",
+        "ability:13372/level:5/effect_description",
+        "ability:13372/level:6/effect_description",
+        "ability:13372/level:7/effect_description",
+        "ability:13372/level:8/effect_description",
+        "ability:13372/level:9/effect_description"
+      ],
+      "translation_ko": "전투 전 클래스별로 아래 효과를 각 아군에게 부여.\n디펜더:받는피해상한을 대상 최대 체력 25%로 고정, 7턴 지속.\n스트라이커:2연강격, 32턴 지속.\n슈터:루나스트라이크 재사용대기 25턴 단축.\n매지션:고속영창, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2a4632d2637a225e8029823833f6150ec46310c137c45ea2887a0572ee974216",
+        "3ae95085586a090b9172c0e4253a39e2511b2fa417513b5ce4d3ff3e7ee1cb6d",
+        "967624a815f697f28c5ffbe33c40bea2bdd0d4f17ce292cdf478ca47b9927c72",
+        "99fd0bda76702a9d75c7d66badb98b59dccdecf57d0270066c982e0baf35b5e6",
+        "9d074a46744bc1e70f576e54e1c716b284cda738a4eb652b800e8ef8ffb79533",
+        "9e29965a5ae564ba72ad3914cefe91f9613d605433a7adc4f9a142933140a565",
+        "a67df33aa29787836d30cc3f927330101e02c9fe17e58c1fb4c720cdca092fe8",
+        "b3bf1313619c7667c80d5c3fc6cac030900c20142d2301d2ae8f83bf80971aa2",
+        "c7540ffad77a38c5c19ae06c76eef54203dbdba3cf0464258665e61b242b840a",
+        "cdd2433d87cf67848e30dc2d1e0e1155aebdd7a7cc8caf1e1eb9ee53ac8947d1",
+        "f0eb6202d5f07584915bb88bd79d882c6cae6214cde14973564d2d683f417c80"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "7",
+          "2",
+          "32",
+          "25",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "103af516cedbb3c8bdfe17381bfef5be8336b5ae2e8b495b60f1d362785729d6",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃30％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "6e9ba2573ac4480e6519de587849ad8913e94f6b323cb4450350621f419ae968",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 30% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "41f3f18d57a4e4d512bb4235cb3085fb7e9971ae12750fb8d3db53adc47ecfc5",
+        "88b46b7d49e65f815528451b6bba9b2c6434748b27ece2de94aca2c84a94ee4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81dc3260e1a3d5e15e2ce920701eb7374c12f9d47dd725c3da31151d6dd3a115",
+      "source_jp": "ラウンド開始前、固定値1000×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "61aa8c43ff33eda838d44a1e7f39792b184d44c09b78a7c2e402becde2baa91a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 1000×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "47c968812e6c321ead54d824f0c58cad1538184a6c30018b339756af28de7fc9",
+        "fcfe979880395b5edd5e3ccd1705369eb7c0928eabccc905eb55996c7b8a9c32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1000",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "41400ffd1df98c4a91be5b55fa034169770b494d1bab093a795e1ebdac7b3331",
+      "source_jp": "ラウンド開始前、固定値900×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "f0acb509494bc8381e81a77471260935fa28659ac6c49fb1a08f3bce79b97413",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 900×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "041af26db9c5fd232c3d4b23ed891520c9934151163f6741392a6b4183aebfa8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "900",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "835c18701ac79e032207af027df7f151067a4ffc6e637c64da73d555ce529900",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃20％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "c22bf8f3fc823477d568d01ff6d807f350ef5db6648485ac3f2e4e81479aac5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 20% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "49ebfc9460175e40a2284a4f47d2e71c9dd85422cfedea7c0396afae6991b693"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "20",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9ad537bd7349602493882ab12b4e4b761024175d428d2058fe70db916ebc8f1b",
+      "source_jp": "ラウンド開始前、固定値500×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "225080186d3f4d33aac414ca41bcd39ef39673e0afb3bed163a79b3d72e87d9f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 500×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4a47755f36bce4575a853bfa8e40596a5ca254828d88db326b78e90931314e5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "500",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a068d55f39cc660e06cdc64bbcba2c08749833a025fdd7f2c0d2b60152693be8",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃23％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "fcf3e70e8d549de0d5085b104f8abb3ea6fbf14a21af0154f6652332b35f22a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 23% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4b260754090c5dc6e7b59908cd7d1382d33e3f2657376c5dd7dacacbbad6500d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "23",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06104a15367d54ce174c43ce1af9112e07bb492921a98623a6c6204d7fb5af1c",
+      "source_jp": "ラウンド開始前、固定値850×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "3daab7be0864019bf6a2929719dcb5c7daadd518c57f511a248a998e3fd1898e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 850×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5b36b0cdf01ca35836ac13b9f8ba8d8df9f7d6902ca1c2f44a76fb6fec818500"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "850",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d31babf1a7f223954d1ad2d7a4d2dbcfd6f414500e5dc9b094a308e1499bf35b",
+      "source_jp": "ラウンド開始前、固定値800×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "a130cb2d0d20173a16e3915e98853167716394d5dae8774d74c5eded49538cef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 800×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "752bdf5ca9f9895abb176515e6233c2fc596f98192490296081be91bc19a9bf5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "800",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3ca6201e978c19275e03e10fa2ee2b2dcaa81ea37ffd6fb173ceeadcb329ee1c",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃22％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "180407cc59d6baba318b5051bdf73511fc1c33913c7724818b9881c38553ee2e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 22% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8d125651072f0c49b7a9f2f92073930aa047c893f513fe216c5eca39f8f176e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "22",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d84dbd60b566f4df3127f852aaf264a3f5c9fdb863905154618a3f3257b812f1",
+      "source_jp": "ラウンド開始前、固定値750×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "0932295bec1b5532b655de620d2c991a88deec6031720ce6b5700b9ba34bcdc2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 750×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8d8194e2d19719c79f5c5ed29fac848e6048e835e4fe312ea1997a5da5ddaeac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7a79e23c34ddb7e36df47cf28ab7d8d4c7699fdcdb29432e36d8920fe9f323e3",
+      "source_jp": "ラウンド開始前、固定値700×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "a0119ec91cb8fcfd1d7d0c28590ab604638e14eff8ca4d64474da2bae5074208",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 700×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "912467177b4cb774d3f57b09ddc35c16f8b20c965199f1559856679860469af2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "700",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bbc491cc898853d4bf2ccda4a26286dbc8a1cb8acb60c23d5648b8a33c3103c4",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃24％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "0ae9b15b8943005561011fb227f8b5b03ae3f599c53b4bd3abf003a7c56d1e28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 24% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9947027b7bd4a04ba5d1c092b98542a2a5bb1f81fc1b72431450498cb98eb14d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "24",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "445d87895555c5cceea6a64934d92436c697f102426b3e43903edb9876a3f085",
+      "source_jp": "ラウンド開始前、固定値650×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "218df610615ea01ac0feec0be12fc647b293df2fdea5812c04fc5972ee9df48e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 650×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ad973fc27fa17626085156a47b6059a23fc2977c8bee361be6b9d03430fe023b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "650",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b121cbf846037272e697870460b53fbd8128b33473dd0530edc0c285e2bad17",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃28％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "ae1a78cb6913bffa37b05db15fb35134083e0df2c7e2f929aeead8c81e370a61",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 28% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b7aabaca305e2c130f4fca7badbdca52b3ba4d7dc46de36b86162282464c87f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "28",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10c5f3e481aa373ef75ef9b706f7cb359db791eb17bb97c8590ba1da2b2ae559",
+      "source_jp": "ラウンド開始前、固定値600×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "5d21cf4accdec0848b6a964c3b8afde48204dca744f142739b83a30ceeda46cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 600×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c2a7224daa8c6c4cc32d4eb6ccfe1b127373f660ea80e4c33cf635000e2eb784"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "600",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ccf7eff21dff353571b92531ac558fb9988b0f0b9cd65c608cdad5bd4403f1ba",
+      "source_jp": "ラウンド開始前、固定値550×味方の数攻撃がアップ。14ターン継続。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "18c5beb7850ff715e335af51e35f1d1b56a48b017120ea5c84b33931ef9b4261",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 전 고정치 550×아군 수만큼 공격 증가, 14턴 지속.\n※라운드 전환 시 효과를 강제로 다시 적용.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d5d18398173ef77aa6024630acee49b7c0f9ae4b23915ee9526a2b65e2c0b7fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "550",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0469e3b3c40b2f296b20ed0a56a95b7b5c3834eb2a37c414403e7502da6960d3",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃21％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "f91ca08c032ced9fb6ed883a6ad3f349c0323830f3cd52ff9d2754cb688ae073",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 21% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d9f0fa7970d63e41d8fe50144ec0f26ee106c4ba01105499979fd3b435bd04b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "21",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7aa65b95b7cb14614bb5b288c94a54717acacbbd54dd060501d6fcfe7a6db2a1",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃25％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "2ab13694b58e06a0c3054b17860ee3faa7eff8f0de0c63be5c3925ec6c6a209e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 25% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ed53fb55391d6b87534d2e7cfece15faedd70635f139e469f6c40c4c66154739"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "25",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02f89b8f76d5553d96aabd3db2129695ae2d53217049b45ae7f3d37494101d49",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃27％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "5f5106f390690b61265404c05792d082d2898a5829b0ae87291f81da8ecc87a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 27% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f1bc750e1be3ecb7e475532d3d08c7ad34e50724b8499aab85693fa661cb51fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "27",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ddcfbcdf1b9ec0f567b35c1f1c5a9b4dc807566540b9e4c6c0908b176e34bf98",
+      "source_jp": "通常行動前、味方全体に無敵効果。1ターン継続。\n通常行動後、味方の数×自身の攻撃26％分の貫通追加ダメージ×2。\n※貫通ダメージ：対象の防御を無視して攻撃する。",
+      "source_sha256": "47b803aae487cff03426932f21d61db672c7aee4bbf1985d8572431b44e20999",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13372/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아군 전체 무적, 1턴 지속.\n일반 행동 후 아군 수×자신 공격 26% 관통추가피해×2.\n※관통피해:대상 방어를 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f749207c73bd1143e835a12bc4422d330ab39d0c22e7917693f86c5fd23ba346"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "26",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f82fe4eb59e7fdf486d33c84d1900aef162f6dde805fc49f945be3b5a6e4e246",
+      "source_jp": "被ダメージ上限+",
+      "source_sha256": "41d8f93ed1ce2c0a980f802a691cd4682bd173b12d681808a96f349791b6df38",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13372/level:1/effect_name",
+        "ability:13372/level:10/effect_name",
+        "ability:13372/level:2/effect_name",
+        "ability:13372/level:3/effect_name",
+        "ability:13372/level:4/effect_name",
+        "ability:13372/level:5/effect_name",
+        "ability:13372/level:6/effect_name",
+        "ability:13372/level:7/effect_name",
+        "ability:13372/level:8/effect_name",
+        "ability:13372/level:9/effect_name"
+      ],
+      "translation_ko": "받는 피해 상한+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "03651d1cd5f58711ecd79fe7edf607748c5978deb4685e1ef0b3a1742619be2d",
+        "28fe84a7de3532d698d3b251f38a21945b8533df549ae6c05a952cf71ab4d6a6",
+        "42e6ea726e384fa6014319ebe5116a702ae49304bb47e77a3359c159a5edee2d",
+        "57dff3a4b1a697c82436c43c96646791b79e63e59ff799597e6c4e76363b3818",
+        "897fdd11aee669c9f54f5c42545fadff0a255c497b82af7576c01c188934c620",
+        "8a6136bbbbf14ed32c78babe09b96ab1aed3fe6767689587d17ac1e05360eb59",
+        "98602180070f27449a48dfbe93e6b379ce2b171a9088cde08d5475ca7dc28840",
+        "9aa4baaf89b51cbc15ab1910ea63d592fb74b572c0ab0cd4376efb7ca2bc0aa7",
+        "ca4aff547f2ddc1a85eec003c688642ea62df7decff44b5e42f3f1d944b7d28a",
+        "d184c13a47cc6d78b9e2042641ffef2432df0d7810e588e4b75b63eb059c69da",
+        "fef2a0b6746d7a18ecb2dcaf01c6f0ad5776ebedf13ce64e2e5a91a41bef345a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "48d9723d95d31e79629de80218a421b45a75798e2f59fe093a5afdd25bc40556",
+      "source_jp": "ロイヤルトリアンフ",
+      "source_sha256": "b04e7f22ceb6e26b858d207cc767be32c8788e448ebe8c8e6e3af7d54b4bb69c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13372/level:1/ability_name",
+        "ability:13372/level:10/ability_name",
+        "ability:13372/level:2/ability_name",
+        "ability:13372/level:3/ability_name",
+        "ability:13372/level:4/ability_name",
+        "ability:13372/level:5/ability_name",
+        "ability:13372/level:6/ability_name",
+        "ability:13372/level:7/ability_name",
+        "ability:13372/level:8/ability_name",
+        "ability:13372/level:9/ability_name"
+      ],
+      "translation_ko": "로열 트라이엄프",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "29a60afe881692dfbfcc298891bd7219e391f69a259737636ff406948c6285e4",
+        "2b9972cfb68e9d9b4b7e8f5130cfa1bad3e8b327f3a45dda2d99bdb3b348489a",
+        "2f4986c3a1f11726d429ea233c136a7f9ec39916c57f6ee2de71c2115f24f4e0",
+        "388d07ff1e6e64deb1ba368368c8a86818380545bc6d83ee92c8eccdc329d728",
+        "3f026a725c31ab9a554f40209c04b5e0977987cd400bba0d00dc5319868dffd2",
+        "64a0a360892ad6a68162db7bb7174b28066a7ca85f6e9d3118f94728d19e4f59",
+        "ddf756b33296e654f97f71204b17bdd83455889bbabc4688cc1fe1926419d440",
+        "e25853234764f3a223a3497a9b5dc5c1cc18ab0fd887c36b5e7c68671fa4a173",
+        "f07abd6bf11829034dab592fa3068180e172ca29fd9378c6645c2dd6e24369fe",
+        "f83463c51653ec4fd74a47c6843b0667a0b9430517b993a4a4f5c4b248137514",
+        "fa1fe47aa4d5ec6b9c778c8293f9637e9197ff9e14a5c85bddbec3e238d2699c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

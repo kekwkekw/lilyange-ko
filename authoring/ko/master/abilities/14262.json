@@ -1,0 +1,776 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "37d435dcf0203e4c99cf0a5cebcac5231c97c24ceaa70f7ad25a16c3e81b7147",
+      "source_jp": "兎姿の幻術師",
+      "source_sha256": "68d1fa3b77c3388b1c28bda273fa0cf9640ad1a9fd72e9c4d613ae815ea55d81",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14262/level:1/ability_name",
+        "ability:14262/level:10/ability_name",
+        "ability:14262/level:2/ability_name",
+        "ability:14262/level:3/ability_name",
+        "ability:14262/level:4/ability_name",
+        "ability:14262/level:5/ability_name",
+        "ability:14262/level:6/ability_name",
+        "ability:14262/level:7/ability_name",
+        "ability:14262/level:8/ability_name",
+        "ability:14262/level:9/ability_name"
+      ],
+      "translation_ko": "토끼 모습의 환술사",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d1fa3b77c3388b1c28bda273fa0cf9640ad1a9fd72e9c4d613ae815ea55d81"
+      ],
+      "observation_refs": [
+        "1600778073890c33aebd8a77e494f45e967d5594908107a582ebd465c1825166",
+        "54d54cefa7eb30dbb35b40d9fedeeb07f4abe4f726ae3cf55ded31b49a2f604e",
+        "6a849410fc066e2b17df0bc2ebde88eb1c847c1873066c4d9ce1da2bf2d13bbb",
+        "76a6e1e6f83507ebb0fa36bfd63548a6bb9e2ae6d8e5fc96c7c224f9e9a5a6f2",
+        "7cd77ba836380402a996ab1232b337ba4c7c4c27ca791b24689812945a9be41d",
+        "aefb18823459cd699a9ba7d1b09c04148f4e1595dcc08738bf247e4879c6c3c5",
+        "dc82a4205e357c90e946855f7be90197f3216ff60517a189ddd6c498e6d3bf38",
+        "dfb1fd694f822a37bb800592b9550873ba10ec25e889912a54a22c71731d7c9d",
+        "e9da5952d4433c62db13cae573297cd5785fc1b894b46bbe862798c604c52bea",
+        "f3c348954611b2f5ac0de9d6d12213cf3d6d55152f07edfbb321adaf76500bba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4bfc2cd78f6857b65fb84f3f998e7d53ac39a304fc540772e879e8d804bf5ff5",
+      "source_jp": "戦闘開始前、自身に以下の2つの効果を付与。\n・5連撃。永続。\n・自身の攻撃-70%。永続。",
+      "source_sha256": "3a0b282483a99f54f88aaf8d4208262afd36ae704457cba8a673a5e650fba424",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:1/effect_description",
+        "ability:14262/level:10/effect_description",
+        "ability:14262/level:2/effect_description",
+        "ability:14262/level:3/effect_description",
+        "ability:14262/level:4/effect_description",
+        "ability:14262/level:5/effect_description",
+        "ability:14262/level:6/effect_description",
+        "ability:14262/level:7/effect_description",
+        "ability:14262/level:8/effect_description",
+        "ability:14262/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 아래 2개의 효과를 부여.\n・5연격. 영구 지속.\n・자신의 공격력-70%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a1a76a03876cda1c1f6e844f403bfba201b6d0c5b0df1c50b295aa360d7203b"
+      ],
+      "observation_refs": [
+        "1aa9d19bf8a2a0aca08027efb9f26b24b1d6453afac6e8d9768a37a6dea73876",
+        "26afdf244170d8d8bb74c6500cddbe12acdb7de48b968a1365e3139dd00340a6",
+        "27800a9df4078674e774b27150740bbd4be1303bb10162f6f7357e057234d6cc",
+        "35b53c261ba905bb85a60a61b9bb2b5491ec489e640c9637dc022ee1f437e441",
+        "64c00445442d2d2af39006d7c3206856efba0faadfe702bbe54322ec5db25318",
+        "79fc11432f1f57737ed2bcadb8a79c5b34ddd477f7ca7389267cd9941d32e6c5",
+        "92a2378f2f9b52503a985b37f0d238c98e997a842bd33a7a48ac8a8c3c555454",
+        "9a8544b943c81581091eef4c7c40d3c4d4074eb0364be72f4a6e32fde21c3e0b",
+        "a4fc5716fdbb4b3fa0830bedeeecb86698796f9c5fefc30d00e0c6c8748764c9",
+        "a5eba0108bc712eb13270a50a5963182195fc955e43d4384323d6bbc062a2f36"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57946c3add3587373a1653cba889e30a14265c5f5611c427dbc95492647c2d06",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-4%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃115%の\n追加ダメージ×5。",
+      "source_sha256": "5c9541b6549503dbca04943492b3be864a50985fa8589853af406b2454b08343",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-4%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 115%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "35ebb80b43c10df687f4b67fa9854bf1f7b9eddbbc9b776b5d9891c2f531d428"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "20",
+          "25",
+          "115",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf05b7580e7f6c900338cde04abc3e1fc2eb7dda0432740d646fe449c68fc993",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-3%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃110%の\n追加ダメージ×5。",
+      "source_sha256": "c32dbed8fe621aaa66d42f2bf5b9dcbdb3b597c581a0fb249d4046cec3b46c57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-3%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 110%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "4c1b21dd4391235c161ed5b67d7e37e64068284f5ccfaf576ff0b9519cc82d82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "20",
+          "25",
+          "110",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7dce0095069a8bd7c3aa051b3fbff2b9459b1726f393f526e0cb42272871af12",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-8%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃135%の\n追加ダメージ×5。",
+      "source_sha256": "58883072da5cf53bb939ffd064921e77ffbae836bbb9b34ad1701b7e74fe82f8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-8%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 135%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "4c7bf4ade28c3b0d60d85bb9fc8ee9cf1cbde636459ca2d8b9875ad5e7cdb4d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "20",
+          "25",
+          "135",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e53744bd3e5179915efb157a36cb9549dd22c6a2d9b74a02a7ea877a52ea5ae5",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-2%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃105%の\n追加ダメージ×5。",
+      "source_sha256": "848d513239ff302fa1d38a1351353446a57406242a9715a2cc4b39a927f83804",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-2%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 105%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "86afd70edc1d7037f6452dbdfe453d5c9f9a3eba6d9a852875d1a03bbadb8b34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "20",
+          "25",
+          "105",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f92a9504f56ab063a1b9c709140879b408502325d168f311407b273876f2d7b7",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-9%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃140%の\n追加ダメージ×5。",
+      "source_sha256": "22b4b54570fbf1d531c3ceb1c756903b315e2f37b50b205a1eb8b039fc05289c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-9%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 140%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "9f0bc882b29459f84fac79145a18ba09ef9354310c4cd172207852e0e94f0734"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "20",
+          "25",
+          "140",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "47f8a5d60b80010a6d86939372627c6328d3bf48af0ce7ec2bac238ab8781d48",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-5%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃120%の\n追加ダメージ×5。",
+      "source_sha256": "c94d27cdb6b660677efaaca29bff6a5ba1f51b184cfaf08b3bd0746c15724083",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-5%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 120%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "9fd13b0c6dd26455323d58624542a4125f0e05c0ed824d07b822022cbff5e20f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "20",
+          "25",
+          "120",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1e89eaeed26641f62a0b03550e0129d2059997cf99fea15603fbaf102a9b061",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-6%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃125%の\n追加ダメージ×5。",
+      "source_sha256": "457c5a148238467989f72a0b9a4ca063969634bd120242cb0fc178fe99f00735",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-6%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 125%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "b50a557fbe148ff9c263373cb1262910dfd6fec992e7adde8188cfe1de2bac0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "20",
+          "25",
+          "125",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de2de6313e5b89e55631974d57591ff657d76c7405520c678a3110c01580c8bf",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-10%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃150%の\n追加ダメージ×5。",
+      "source_sha256": "b18e90f5131093d674da8ca9b2fce934dc8457d3f6541d9978d005e324b577a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-10%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 150%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "e1b1e57942e689755950c8554b6a28e0a24f382c118d4c0b52961e46fb160963"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20",
+          "25",
+          "150",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cac33ba1f39b2c5300b3fc1a10219a1dd6b9611ba563e460d1d88499cedd8293",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-7%。20ターン継続。\n通常行動後،攻撃対象の攻撃耐性が25%以下の時、自身の攻撃130%の\n追加ダメージ×5。",
+      "source_sha256": "02651d1bab1116c28cc4b318e0498311f387bc93393dd673e5e2985bd6409c07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-7%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 130%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "73374e6d10d0afe0166f26f46465c412583c1e54351acf5224b1d375a461ba0e"
+      ],
+      "observation_refs": [
+        "e105f2d913ab93a71da78f9563ca2ac0e4260aae8306ba35908cf55ccd18987e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "20",
+          "25",
+          "130",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8fadced6ad9fe4e1de8621db458019a964d8939ecef567a5e09a136d5619328b",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-1%。20ターン継続。\n通常行動後、攻撃対象の攻撃耐性が25%以下の時、自身の攻撃100%の\n追加ダメージ×5。",
+      "source_sha256": "62ac27745c96545adf8c8474832a0e7b73130826b0121d6b6f1062e6eece4d4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-1%. 20턴 지속.\n일반 행동 후, 공격 대상의 공격 내성이 25% 이하일 때, 자신의 공격력 100%만큼의\n추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60650322844f7186f25c5977546c4e88a5f02aa10ed5427474ca5d27848c3d4d"
+      ],
+      "observation_refs": [
+        "faa5fdb2a6506382658d8d2a660efcd101924a3c8d14376f62c6fdb54e5c96cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "20",
+          "25",
+          "100",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a251e34a28d4c2bcdea4c850558a2d47bb6348515318879f6ad61d4ad6bfdbbb",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+55%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+15%。\n　12ターン継続。重複可。",
+      "source_sha256": "ff05b18bdda7fa79d11c07ef59e0700da1df445424432f7447289258775154ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+55%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+15%.\n　12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbd6f973f5d13398a3c05460002510d86ee9cedb04e293786afc977671f1ec5d"
+      ],
+      "observation_refs": [
+        "00e7b561dfecbd35ab0734eeb7480e3ef88f2cd15ea88fc3f886976f609807c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "55",
+          "12",
+          "1",
+          "15",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e785a797e925a4fd488acdb87351d56a1dabc9928b859c45820e6bd298fb61cb",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+60%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+20%。\n12ターン継続。重複可。",
+      "source_sha256": "0c64d6751c504fbf35232c509c6979b76818820bec024e30a048ccaf5fc2284b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+60%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+20%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "284623bf61a1e6a3a82b418f133aa08e10bf9e7ccdcbaa1e17d83410f33d9aed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "60",
+          "12",
+          "1",
+          "20",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5aeedc40f9d9061034b53aa079e39d44579bf380cc846f7b951c99c230e6ed62",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+65%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+25%。\n12ターン継続。重複可。",
+      "source_sha256": "7d3fdf0e310c81fb56b80bfcb00b8d2802c686a23dafc8b88953c3ad186262a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+65%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+25%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "4a9740ad9691e9967d4362f7ce7ada69bda1e98a6503f427e4b24e31a0744374"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "65",
+          "12",
+          "1",
+          "25",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf88717170f26a99404e64eb3ad9fd927872e2860390f9026ec820865d253dc8",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+50%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+10%。\n　12ターン継続。重複可。",
+      "source_sha256": "c3c0c167bef9b4739c32189c3c71102eee12f6a96472ea2c963c5c546352baa5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+50%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+10%.\n　12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbd6f973f5d13398a3c05460002510d86ee9cedb04e293786afc977671f1ec5d"
+      ],
+      "observation_refs": [
+        "55c3c1db8ffefc6c250f229af623423e959d84e8e6e81296a176316832a94a68"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "50",
+          "12",
+          "1",
+          "10",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f5ff77a7e63402d709e79395ad9b6576ee8b9111e32d810df1569bcd8cf4c19e",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+100%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+60%。\n12ターン継続。重複可。",
+      "source_sha256": "494973d33aea4caadb924194f54db6a157c43497a9dd098a18be2a4fe96f4844",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+100%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+60%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "79940188fe6f381ab4ab4b21470b83de252dbbe0234f521190de4ebf6a7d6220"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "100",
+          "12",
+          "1",
+          "60",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cdaec7a55220932e33ac19cf26097e1f7434e1a31c8436e2bab25105e4011d58",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+90%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+50%。\n12ターン継続。重複可。",
+      "source_sha256": "1834444b933bee7d4db6bf0ed1730669239672a0b170d842a6cd7a2fa7dacd8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+90%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+50%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "c1a36604533cc81e42397f90c9c89c5faf8502a84f0e1d738099a8b56b7669c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "90",
+          "12",
+          "1",
+          "50",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f8ad8bbe1ae408f32b74d79a1cda1d622a3611f8c36e731a454e0326b6091f0e",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+75%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+35%。\n12ターン継続。重複可。",
+      "source_sha256": "5c410d70b034f6c2a06d835f383dda900e113c7fb09190d1ec5fd87815cf0d8b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+75%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+35%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "d3911397188b61ec8b230733fe1d772b8b62559b146fd2d9d0dbfce713c04994"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "75",
+          "12",
+          "1",
+          "35",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "938f6e2ac2dcdbc7d8890de0899b4b38a99f6ea3718547525d294377731930a5",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+80%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+40%。\n12ターン継続。重複可。",
+      "source_sha256": "e798bd616775561cf731b083b2e5acb2bffde14644b539d3003832f2e7b5b9d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+80%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+40%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "dbc95deba53d948e5edec725f3430eb378b842b13407aaa94713929c9e2aaa9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "80",
+          "12",
+          "1",
+          "40",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bae95e552638ff7448b1e5a7cdb48fe0f44da3c8f875cd25bdf8fd7c6301046b",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+70%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+30%。\n12ターン継続。重複可。",
+      "source_sha256": "18c3ddcc100695a02d77df47c0c8b16cf9612bc2d81bdfe9014484e1c2936929",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+70%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+30%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "eef9652253f90dff224fb39bcb51dd4cafad81bc1b516799fa101d2eff49c35a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "70",
+          "12",
+          "1",
+          "30",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e300a31d18cb8485bb0034cf18fa4d10b70eca3fcc454f7fec3eaefcc8111057",
+      "source_jp": "ラウンド開始前、敵の生存数に応じて下記を発動。\n・3体以下の場合、自身の攻撃+85%。12ターン継続。重複可。\n・1体の場合、上記に加え自身の会心ダメージ+45%。\n12ターン継続。重複可。",
+      "source_sha256": "352ecb1cd02b972e046029c0a5747ee1fb1e2ce5528efa474d9bc5a3d05b49ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14262/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 적의 수에 따라 아래 효과 발동.\n・3명 이하인 경우, 자신의 공격력+85%. 12턴 지속. 중첩 가능.\n・1명인 경우, 위 효과에 더해 자신의 치명타 피해+45%.\n12턴 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "144d02a13b2042613f57df550828223158bde46fbd0574edd5a61576d15e171b"
+      ],
+      "observation_refs": [
+        "fd9e40b34ec3b7795ddaa7bdab17f39a6af8a90a451149398b95bcf5336b1838"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "85",
+          "12",
+          "1",
+          "45",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

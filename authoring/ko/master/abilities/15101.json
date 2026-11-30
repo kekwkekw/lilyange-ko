@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "163a6c89031f09643a393027e4c8fa3ad5fd5fe72ca1e056f4d4e268df4818be",
+      "source_jp": "みらーりんぐきゃっと",
+      "source_sha256": "23821b9e57ef1223a415b1bc3d4b16f83b06501ce4cf97bd0befdf76332209c7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15101/level:1/ability_name",
+        "ability:15101/level:2/ability_name",
+        "ability:15101/level:3/ability_name",
+        "ability:15101/level:4/ability_name",
+        "ability:15101/level:5/ability_name",
+        "ability:15101/level:6/ability_name"
+      ],
+      "translation_ko": "미러링 캣",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1ae3f8d4b1df02a808f3c24f316f1e0b63b0debbf88905e9ac6e04e18094bec5",
+        "5102c30736f8b0bc44294f4439b0e06f5fd9f17fdcea2227b08e63ac59fcc9af",
+        "9300d1cbaa918ef1321cc1f4296bf8d38b16642d47125e42e7c7209071495f69",
+        "96fcad5fcc40136a083828092c5f9cf81fef1f55aa1498e142e5d7e5c6798404",
+        "a880ac10f1ca55bddb09b943e20512351c72ff9c0f57112b035b6643a2668793",
+        "a9a5042da658a051fd03fd136db3609d441deb239570ed5d8e45e6208172863e",
+        "ce3a0770542b28e37bd476a718e2b399722eb94caad163505b9fcff9403532c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54304893fb2bf8f2f12db6343f6a2bee611c7c1f4fc6c63b3cf6cb69026b06a5",
+      "source_jp": "バフ解除+",
+      "source_sha256": "6e5f0e97d0a30ba7a42cff5edc96f3382d6eefd105f23aceaeef699c5ee7057a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15101/level:1/effect_name",
+        "ability:15101/level:2/effect_name",
+        "ability:15101/level:3/effect_name",
+        "ability:15101/level:4/effect_name",
+        "ability:15101/level:5/effect_name",
+        "ability:15101/level:6/effect_name"
+      ],
+      "translation_ko": "버프 해제+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2051eb4c0288c23113f803102488f2da086b93b9091920c8dedcafb920c994b9",
+        "80d1b883f77540a6d69bc909b4758f9c16c1ce6cf9fe833b3469a572594c056d",
+        "a79ae063d2bbfcbf35ef24af15f0ca2a2701eaba6e34e0f5b94bd8ba5c03c467",
+        "a7e50b7708518cb1a8f21b777a650437e3e9380ba5fa693801b807f582371754",
+        "bfbcff59e8f5bdc513c2d67eeecd29a07fac741d3d324cf0af1a01e51807284d",
+        "d2bdb8a10cbde805c9a6d32ec244046dd9d35c8ef2e2464167f88375504ffd7a",
+        "f2669fb310f01fa810931123370c3d4fb67dc32427192e10b1a16fd39992e1d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76b85d6a63691d086636e3870bbda02d2bb4d9ccaad7bf854a9a2e78ccf61d32",
+      "source_jp": "ルナストライク前、対象のバフを1個解除。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・「猫鏡」が付与されている味方に自身の攻撃30％分のバリアを付与。\n　7ターン継続。\n・「猫鏡」が付与されている敵に自身の攻撃60％分の追加ダメージ。\n　さらに自身の攻撃60％分の追加貫通ダメージ。\n[クールタイム：45ターン]",
+      "source_sha256": "9d48e073dd0784eb5b0f0461921947bbeaa32dfd11df1ca351d2a785e182d0fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15101/level:2/effect_description"
+      ],
+      "translation_ko": "루나스트라이크 전 대상 버프 1개 해제.\n적에게 자신 공격 160% 피해.\n루나스트라이크 후 아래 효과 발동.\n・「냥경」 아군에게 자신 공격 30% 보호막, 7턴 지속.\n・「냥경」 적에게 자신 공격 60% 추가피해와 공격 60% 관통추가피해.\n[재사용대기:45턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "055fdb5b939155e999916cdbad5135127ab1d7b7ca6b532b924e44a562994400"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "160",
+          "30",
+          "7",
+          "60",
+          "60",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "792fc5541bde1027d4867812fa201b7e3c71243b54859cae817c59ff42f07c95",
+      "source_jp": "ルナストライク前、対象のバフを1個解除。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・「猫鏡」が付与されている味方に自身の攻撃25％分のバリアを付与。\n　7ターン継続。\n・「猫鏡」が付与されている敵に自身の攻撃50％分の追加ダメージ。\n　さらに自身の攻撃50％分の追加貫通ダメージ。\n[クールタイム：45ターン]",
+      "source_sha256": "ebbd08712dbdff9466e7e6a689047e9b53ecc94745c16f2bfea6aaf74c55f565",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15101/level:1/effect_description"
+      ],
+      "translation_ko": "루나스트라이크 전 대상 버프 1개 해제.\n적에게 자신 공격 150% 피해.\n루나스트라이크 후 아래 효과 발동.\n・「냥경」 아군에게 자신 공격 25% 보호막, 7턴 지속.\n・「냥경」 적에게 자신 공격 50% 추가피해와 공격 50% 관통추가피해.\n[재사용대기:45턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e13d5715d487fc1ee1a5ad18b6310879a9a7bdff3ef8b9eaa1f8440168784b4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "150",
+          "25",
+          "7",
+          "50",
+          "50",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "37458f5323242aa83957c0c159768c77655e3663eef5eedccb09adfa14899bb9",
+      "source_jp": "ルナストライク前、対象のバフを4個解除。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・「猫鏡」が付与されている味方に自身の攻撃50％分のバリアを付与。\n　7ターン継続。\n・「猫鏡」が付与されている敵に自身の攻撃100％分の追加ダメージ。\n　さらに自身の攻撃100％分の追加貫通ダメージ。\n[クールタイム：45ターン]",
+      "source_sha256": "21235c931157e9c1bbadeb11ac8bed2560fb0877255b92c96c837d7fef82fa74",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15101/level:6/effect_description"
+      ],
+      "translation_ko": "루나스트라이크 전 대상 버프 4개 해제.\n적에게 자신 공격 200% 피해.\n루나스트라이크 후 아래 효과 발동.\n・「냥경」 아군에게 자신 공격 50% 보호막, 7턴 지속.\n・「냥경」 적에게 자신 공격 100% 추가피해와 공격 100% 관통추가피해.\n[재사용대기:45턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5011a677f8a6ce9a73905496222c3c5867b9fb00eeea83ccd6c788f3a2cf46c8",
+        "7258140a3ab695aa8e9730d87058b9f8a48cdc0d276e01fc9da3805c06eefe32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "200",
+          "50",
+          "7",
+          "100",
+          "100",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14d9ac916f633b2358333c0766b8d19f7b25f21a8485da85b8329fa4e3b56c8e",
+      "source_jp": "ルナストライク前、対象のバフを3個解除。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・「猫鏡」が付与されている味方に自身の攻撃45％分のバリアを付与。\n　7ターン継続。\n・「猫鏡」が付与されている敵に自身の攻撃90％分の追加ダメージ。\n　さらに自身の攻撃90％分の追加貫通ダメージ。\n[クールタイム：45ターン]",
+      "source_sha256": "449b325655ff4aae52580d30dc627cfc32165261d9cbd2c6ebae0e9bd2b26e10",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15101/level:5/effect_description"
+      ],
+      "translation_ko": "루나스트라이크 전 대상 버프 3개 해제.\n적에게 자신 공격 190% 피해.\n루나스트라이크 후 아래 효과 발동.\n・「냥경」 아군에게 자신 공격 45% 보호막, 7턴 지속.\n・「냥경」 적에게 자신 공격 90% 추가피해와 공격 90% 관통추가피해.\n[재사용대기:45턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ac88241eb89f6f1000a956e82a5582f1ddd0f26facba4729af7d500feda539a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "190",
+          "45",
+          "7",
+          "90",
+          "90",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c7f4280c3dcb542a29060c330579f3b845e9f5b91a365584c678b571f0428625",
+      "source_jp": "ルナストライク前、対象のバフを2個解除。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・「猫鏡」が付与されている味方に自身の攻撃35％分のバリアを付与。\n　7ターン継続。\n・「猫鏡」が付与されている敵に自身の攻撃70％分の追加ダメージ。\n　さらに自身の攻撃70％分の追加貫通ダメージ。\n[クールタイム：45ターン]",
+      "source_sha256": "807ab3647c6196ea92c1edb6f9c11eb2eadc2ffbcf30ba7d0a056aa66d08d80c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15101/level:3/effect_description"
+      ],
+      "translation_ko": "루나스트라이크 전 대상 버프 2개 해제.\n적에게 자신 공격 170% 피해.\n루나스트라이크 후 아래 효과 발동.\n・「냥경」 아군에게 자신 공격 35% 보호막, 7턴 지속.\n・「냥경」 적에게 자신 공격 70% 추가피해와 공격 70% 관통추가피해.\n[재사용대기:45턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "dfae77e17b00714addd572fd4398e667e623efe250b8d7926384454c2fa7c5f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "170",
+          "35",
+          "7",
+          "70",
+          "70",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fa7d82f2e778fe31ede07188674b149c4dd759a498ab5ce17e89a1fe3adcc91f",
+      "source_jp": "ルナストライク前、対象のバフを2個解除。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・「猫鏡」が付与されている味方に自身の攻撃40％分のバリアを付与。\n　7ターン継続。\n・「猫鏡」が付与されている敵に自身の攻撃80％分の追加ダメージ。\n　さらに自身の攻撃80％分の追加貫通ダメージ。\n[クールタイム：45ターン]",
+      "source_sha256": "9e970676d6022e6c1aa2efd5bbb8738635145b8323d2c200f080b0a2cb6225b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15101/level:4/effect_description"
+      ],
+      "translation_ko": "루나스트라이크 전 대상 버프 2개 해제.\n적에게 자신 공격 180% 피해.\n루나스트라이크 후 아래 효과 발동.\n・「냥경」 아군에게 자신 공격 40% 보호막, 7턴 지속.\n・「냥경」 적에게 자신 공격 80% 추가피해와 공격 80% 관통추가피해.\n[재사용대기:45턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ec0657c07955c7540f47dcba9d1ee8a476b0cce0b516160ba2527ab761b6af69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "180",
+          "40",
+          "7",
+          "80",
+          "80",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "29613ef404dac910d63416155ab6bd0c22a7780bc45f37507e6dea1216600f70",
+      "source_jp": "みらーりんぐきゃっと",
+      "source_sha256": "23821b9e57ef1223a415b1bc3d4b16f83b06501ce4cf97bd0befdf76332209c7",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15101/level:1/ability_name",
+        "ability:15101/level:2/ability_name",
+        "ability:15101/level:3/ability_name",
+        "ability:15101/level:4/ability_name",
+        "ability:15101/level:5/ability_name",
+        "ability:15101/level:6/ability_name"
+      ],
+      "translation_ko": "미러링 캣",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1ae3f8d4b1df02a808f3c24f316f1e0b63b0debbf88905e9ac6e04e18094bec5",
+        "5102c30736f8b0bc44294f4439b0e06f5fd9f17fdcea2227b08e63ac59fcc9af",
+        "9300d1cbaa918ef1321cc1f4296bf8d38b16642d47125e42e7c7209071495f69",
+        "96fcad5fcc40136a083828092c5f9cf81fef1f55aa1498e142e5d7e5c6798404",
+        "a880ac10f1ca55bddb09b943e20512351c72ff9c0f57112b035b6643a2668793",
+        "a9a5042da658a051fd03fd136db3609d441deb239570ed5d8e45e6208172863e",
+        "ce3a0770542b28e37bd476a718e2b399722eb94caad163505b9fcff9403532c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "941d1b7b104b516f82c18a20ef42ba669dac628bdbab73a35446710c61269796",
+      "source_jp": "バフ解除+",
+      "source_sha256": "6e5f0e97d0a30ba7a42cff5edc96f3382d6eefd105f23aceaeef699c5ee7057a",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15101/level:1/effect_name",
+        "ability:15101/level:2/effect_name",
+        "ability:15101/level:3/effect_name",
+        "ability:15101/level:4/effect_name",
+        "ability:15101/level:5/effect_name",
+        "ability:15101/level:6/effect_name"
+      ],
+      "translation_ko": "버프 해제+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2051eb4c0288c23113f803102488f2da086b93b9091920c8dedcafb920c994b9",
+        "80d1b883f77540a6d69bc909b4758f9c16c1ce6cf9fe833b3469a572594c056d",
+        "a79ae063d2bbfcbf35ef24af15f0ca2a2701eaba6e34e0f5b94bd8ba5c03c467",
+        "a7e50b7708518cb1a8f21b777a650437e3e9380ba5fa693801b807f582371754",
+        "bfbcff59e8f5bdc513c2d67eeecd29a07fac741d3d324cf0af1a01e51807284d",
+        "d2bdb8a10cbde805c9a6d32ec244046dd9d35c8ef2e2464167f88375504ffd7a",
+        "f2669fb310f01fa810931123370c3d4fb67dc32427192e10b1a16fd39992e1d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

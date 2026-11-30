@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2c99fd14774fcee14168671e397ff3c213a3131114d9861e327d5dc1a65087b0",
+      "source_jp": "ウールーストライク",
+      "source_sha256": "46abb87c73b3f096f51f3b385b2800e11b336ce609707b90d3890de144044778",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12251/level:1/ability_name",
+        "ability:12251/level:2/ability_name",
+        "ability:12251/level:3/ability_name",
+        "ability:12251/level:4/ability_name",
+        "ability:12251/level:5/ability_name",
+        "ability:12251/level:6/ability_name"
+      ],
+      "translation_ko": "우루 스트라이크",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "46abb87c73b3f096f51f3b385b2800e11b336ce609707b90d3890de144044778"
+      ],
+      "observation_refs": [
+        "1ca4f7b64e020291ff0e5f59135a71201a3562aa09f640231a557b5453d83d89",
+        "2cf2bd65a554175ba20defa859f2b990e1e24edf815b2906989e1640d4ef815c",
+        "3ec83bb4de6139a82d3c686c08aac6261a64c6f4b05a3a20339782b531d5d16e",
+        "68e3356a320376d009983ef786ef407b81a99211c47d38904b5c2aae02e47c63",
+        "6bf29e6ec1a21087203b6175ffc2fc89f0870d3f2d4d9a27ac7be7a0f0a8cd4a",
+        "f7151375dd38bdfc37ec16bcb1836fa9733b3fade9eef4332d2a16871155c190"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e303ae0b7f54369c1f783a027e2bdbe26ba1dc5ef4148af03c57d35c3e2e6310",
+      "source_jp": "敵の防御を64％ダウンし、自身の攻撃180％分のダメージ。さらに対象に拘束効果、10ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "c2fc0d551ba4ae67565515e2468b8c9927af69cf54676dd0b5760a6645ef036c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12251/level:4/effect_description"
+      ],
+      "translation_ko": "적의 방어를 64% 감소시키고, 자신의 공격 180%만큼의 피해를 준다. 또한 대상에게 구속 효과를 부여하며, 10턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a2bf445614d34941b2fd4c5e68850fcf05de9a4a3ccc8d14503d6bac661ea4e2"
+      ],
+      "observation_refs": [
+        "4e67090ee1775ee27e7de329850062f307b52ebaaf6fe37310efcb9ef788a046"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "64",
+          "180",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e66beb62af16d890277491269113b8b0280dc030c8f450e30a050b7247382b66",
+      "source_jp": "敵の防御を40％ダウンし、自身の攻撃150％分のダメージ。さらに対象に拘束効果、10ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "b2e063b7cecf38b7e63d671c090d625f2f4d25f34dda726dcff031f5e4f8b031",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12251/level:1/effect_description"
+      ],
+      "translation_ko": "적의 방어를 40% 감소시키고, 자신의 공격 150%만큼의 피해를 준다. 또한 대상에게 구속 효과를 부여하며, 10턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a2bf445614d34941b2fd4c5e68850fcf05de9a4a3ccc8d14503d6bac661ea4e2"
+      ],
+      "observation_refs": [
+        "5340951864bcc65fb2d3e6ce6843ec9bcd884f65e5d7f8544a02e9415ab75e9f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "150",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "904fe2c6d2ba3de6d82a542201faaaf1826f6e18a947f97ca2551eaa5ab33f92",
+      "source_jp": "敵の防御を80％ダウンし、自身の攻撃200％分のダメージ。さらに対象に拘束効果、10ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "36d017fc62119f3aac85e71a615b63e365954242410178e81712039517855cd3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12251/level:6/effect_description"
+      ],
+      "translation_ko": "적의 방어를 80% 감소시키고, 자신의 공격 200%만큼의 피해를 준다. 또한 대상에게 구속 효과를 부여하며, 10턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a2bf445614d34941b2fd4c5e68850fcf05de9a4a3ccc8d14503d6bac661ea4e2"
+      ],
+      "observation_refs": [
+        "9bb280eda87c5c607aec27798bba409a8361136b46ed7cec64a33e6acfc0d9e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "200",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a2c276d2e52ac716a866a2817869509b603b7778cc60becd26b5d43868e0574a",
+      "source_jp": "敵の防御を56％ダウンし、自身の攻撃170％分のダメージ。さらに対象に拘束効果、10ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "dbb1dfdd70f29faedd38195d504853f1953f05cdd7bd2b8e7f4b6defe96492c7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12251/level:3/effect_description"
+      ],
+      "translation_ko": "적의 방어를 56% 감소시키고, 자신의 공격 170%만큼의 피해를 준다. 또한 대상에게 구속 효과를 부여하며, 10턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a2bf445614d34941b2fd4c5e68850fcf05de9a4a3ccc8d14503d6bac661ea4e2"
+      ],
+      "observation_refs": [
+        "895a2fd93b289475aff01fd924eb4e60dab053e560c930f5755e71bd61b6c62d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "56",
+          "170",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d18f09aa2bae205008e20642aef766a465b64f4ac1db4672c65300e316d7334",
+      "source_jp": "敵の防御を48％ダウンし、自身の攻撃160％分のダメージ。さらに対象に拘束効果、10ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "e2cef704d36f249dbe88c35e55b2656e2d5fcc41bc4e08b77edafd8aa2a002ad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12251/level:2/effect_description"
+      ],
+      "translation_ko": "적의 방어를 48% 감소시키고, 자신의 공격 160%만큼의 피해를 준다. 또한 대상에게 구속 효과를 부여하며, 10턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a2bf445614d34941b2fd4c5e68850fcf05de9a4a3ccc8d14503d6bac661ea4e2"
+      ],
+      "observation_refs": [
+        "9a6464075dd48d7e229b859c6b6170f16c4f42921883940ff6594e6262383507"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "160",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b1b22ad1e15c13492a4118052374845527d66ecdc45737877be8953048a01ef2",
+      "source_jp": "敵の防御を72％ダウンし、自身の攻撃190％分のダメージ。さらに対象に拘束効果、10ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "b5d5f4c181ab326e50f0e0a819d29f28bf0932fa7a8ae1d5b8f0bd85471192f9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12251/level:5/effect_description"
+      ],
+      "translation_ko": "적의 방어를 72% 감소시키고, 자신의 공격 190%만큼의 피해를 준다. 또한 대상에게 구속 효과를 부여하며, 10턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a2bf445614d34941b2fd4c5e68850fcf05de9a4a3ccc8d14503d6bac661ea4e2"
+      ],
+      "observation_refs": [
+        "e6ad326129a3c59e6debb2e1d9e5d80ebb9c0fa4bfc7a96190c514b853ff4556"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "72",
+          "190",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

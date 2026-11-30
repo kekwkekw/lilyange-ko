@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0018da0ccbdc69ee01e1dc158ecfbad9b318eab1ada36ca68ac0c411047edcee",
+      "source_jp": "火花から星",
+      "source_sha256": "8cce928b7cdc26428af6cf91375cc9fde92565c81c04498beb20c0703d6d9f8c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10052/level:1/ability_name",
+        "ability:10052/level:10/ability_name",
+        "ability:10052/level:2/ability_name",
+        "ability:10052/level:3/ability_name",
+        "ability:10052/level:4/ability_name",
+        "ability:10052/level:5/ability_name",
+        "ability:10052/level:6/ability_name",
+        "ability:10052/level:7/ability_name",
+        "ability:10052/level:8/ability_name",
+        "ability:10052/level:9/ability_name"
+      ],
+      "translation_ko": "불꽃에서 별로",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "25fb49a77c1c41ca6ca9b41eed1181a52b83451610df0a9b16a54b8d36420be1",
+        "2e5a49e0acf13fcbeafa35799196e0429266af1109eba07991fee315f8ee34ce",
+        "2ec17da5bef1122a69522a8bf1aa77ec990809255ebe6b8c381a5701e384dba9",
+        "4940ed946ea5e08d39f7d05f77551e8e4f475685295312660ce71d0433ee5a33",
+        "58a135b4407d72b135015212989a3eb5203c4cbdddfc9661f08e58d9eeebb855",
+        "8f31ba10718b447925458bd806e53366ab55d7bb442e69980a2442a1ed581744",
+        "9ca1d41477c52538214fc208785691c3fa50761648f27c1bca62590a75e985ce",
+        "9e7ef9db16f4bb8a03a4e240fb6ee7215993de584a1e1ccf8ab3cceb51c7c7ef",
+        "c431eab7a371ea96e2b4efde7f61f99dde6c158dcb65e58ff3802e2611f744ec",
+        "cba7e9628a17d5008b2afd73c779b9d3d4e3ae9095a405b5e0b9909d6ae65040",
+        "f02896319a8a09b30544d0bc0a2a6e77a24f0d302afef277004bf2831c785152"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2c3b89976372aa0d22cbd23c4070f28f54a85950a6c4de7111fd30ffdaf9ed69",
+      "source_jp": "戦闘開始前、味方のマジシャンの数×1.5％分、自身の攻撃アップ、25ターン継続。",
+      "source_sha256": "d950ac255dac06703af5dbd27f6cca0e9e2bd15cae627d741199afe487f74230",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:1/effect_description",
+        "ability:10052/level:2/effect_description"
+      ],
+      "translation_ko": "전투 전 아군 매지션 수×1.5%만큼 자신 공격 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3606b5751454a0b6e14b04c0139e81e554786baa9ec6cddd8ae67c9efbc6bc2c",
+        "8f20083cfeda1e73c840194a7c2ac9eb1c9307d1ff9a61b7c008078152bbccbb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "23c317ad3ac257e9efdbb6887ee6a1d9abdcb75185c425712f880b6a495e5ddb",
+      "source_jp": "通常行動後、敵に自身の攻撃13％分の通常追加ダメージ×3回。",
+      "source_sha256": "dc2c743deed85c1343a363d2232f39ad2e144faa211fc763cbfa4a5c6b7864c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 13% 일반추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c07f20fa548cc3073c40ae57d32a34fedc961cee69afde1249608a7bf63a5710"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c98e8c294f42a66011dd27dc54c9188314a48de392ce7646288d75f62451b4a0",
+      "source_jp": "戦闘開始前、味方のマジシャンの数×2.4％分、自身の攻撃アップ、25ターン継続。",
+      "source_sha256": "ee57e0fe2aff1f16ed61a0dbc7eb9ff691250ff8324fab7181b36efb9bd9a559",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:6/effect_description",
+        "ability:10052/level:7/effect_description"
+      ],
+      "translation_ko": "전투 전 아군 매지션 수×2.4%만큼 자신 공격 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "08403d9313d7f77fc72bf2d99d5370ecb577e8e4add7e9d5c3b862f78e76ae85",
+        "557c7d0ff74a65e6602b3036c8f1570618dc3332ffdb2761af1d9cdb3ece87a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f876537cd0f077c7f6c052e0e889a9b57440c8889fae834d82e91f910dc9d41b",
+      "source_jp": "戦闘開始前、味方のマジシャンの数×3％分、自身の攻撃アップ、25ターン継続。",
+      "source_sha256": "6923a7fd531a73ebfc83890c5c0ce32c3090e56ff939f5325a9b87024cf4471a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:10/effect_description"
+      ],
+      "translation_ko": "전투 전 아군 매지션 수×3%만큼 자신 공격 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "447810bbc07813013bd60aeeb719503f8e1187d25936e8701e5a4d5a08f71bb2",
+        "d8737db74ded5889b9ba56a9180db9999f5c9d7db69b99e6c68e1f12aa52eaf6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c6f1f7f92b7792021db9aeb17eaa88193d861462fdfba0b87ad5d11672116451",
+      "source_jp": "戦闘開始前、味方のマジシャンの数×1.8％分、自身の攻撃アップ、25ターン継続。",
+      "source_sha256": "b86a3a0d3dc0a7038c11b83694bd5ee0ee21084c07d3394bcce198ffe2a2908d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:3/effect_description",
+        "ability:10052/level:4/effect_description"
+      ],
+      "translation_ko": "전투 전 아군 매지션 수×1.8%만큼 자신 공격 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5715b4ecf5d8d05661fbba669a6a38469d436b21bd56d01fd571e93697b0c888",
+        "8e9be1c8fa13a917018349ebbae923a27b9a01b56d3821b7d856945a8a10b9ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.8",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "28eb9e60d679eb37e8a7b477987e0a5ad4b25ca265f9ce544ec486fd2bdbe457",
+      "source_jp": "戦闘開始前、味方のマジシャンの数×2.7％分、自身の攻撃アップ、25ターン継続。",
+      "source_sha256": "5ac9e85d818dd5c136ef5c2cb5a42062b00672d7e59f44dbbd40c1e47ff57fb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:8/effect_description",
+        "ability:10052/level:9/effect_description"
+      ],
+      "translation_ko": "전투 전 아군 매지션 수×2.7%만큼 자신 공격 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "62dc06acbf83b3f96ec6fa47d941aede83026b9474ff45e313c6367eaaab18d1",
+        "972ae4bfd8288e50ede313a810a22772dccb3aab73b5c88dad515f9d8d6152d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.7",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3e148410aa55cb5153ca7805d68cfb771aa52a2dbbef8d52a5b2810e6d708a11",
+      "source_jp": "戦闘開始前、味方のマジシャンの数×2.1％分、自身の攻撃アップ、25ターン継続。",
+      "source_sha256": "eabde636390da07ec0b84b86dbb285b323847cb27f32640b3b1d61e05f7e5ed5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:5/effect_description"
+      ],
+      "translation_ko": "전투 전 아군 매지션 수×2.1%만큼 자신 공격 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6ce4999394b8ad12357424e2eee6e3cf84de3e8599b6ce1c5fc78611e540cf6e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.1",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f2922bb2a5fe390df7932d7d0dcb994bde8fddc65190a88b8c4f1dfa4a857f85",
+      "source_jp": "火花から星",
+      "source_sha256": "8cce928b7cdc26428af6cf91375cc9fde92565c81c04498beb20c0703d6d9f8c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10052/level:1/ability_name",
+        "ability:10052/level:10/ability_name",
+        "ability:10052/level:2/ability_name",
+        "ability:10052/level:3/ability_name",
+        "ability:10052/level:4/ability_name",
+        "ability:10052/level:5/ability_name",
+        "ability:10052/level:6/ability_name",
+        "ability:10052/level:7/ability_name",
+        "ability:10052/level:8/ability_name",
+        "ability:10052/level:9/ability_name"
+      ],
+      "translation_ko": "불꽃에서 별로",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "25fb49a77c1c41ca6ca9b41eed1181a52b83451610df0a9b16a54b8d36420be1",
+        "2e5a49e0acf13fcbeafa35799196e0429266af1109eba07991fee315f8ee34ce",
+        "2ec17da5bef1122a69522a8bf1aa77ec990809255ebe6b8c381a5701e384dba9",
+        "4940ed946ea5e08d39f7d05f77551e8e4f475685295312660ce71d0433ee5a33",
+        "58a135b4407d72b135015212989a3eb5203c4cbdddfc9661f08e58d9eeebb855",
+        "8f31ba10718b447925458bd806e53366ab55d7bb442e69980a2442a1ed581744",
+        "9ca1d41477c52538214fc208785691c3fa50761648f27c1bca62590a75e985ce",
+        "9e7ef9db16f4bb8a03a4e240fb6ee7215993de584a1e1ccf8ab3cceb51c7c7ef",
+        "c431eab7a371ea96e2b4efde7f61f99dde6c158dcb65e58ff3802e2611f744ec",
+        "cba7e9628a17d5008b2afd73c779b9d3d4e3ae9095a405b5e0b9909d6ae65040",
+        "f02896319a8a09b30544d0bc0a2a6e77a24f0d302afef277004bf2831c785152"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2cd4a240d606aa6688fb6cd26e2e5ef173cf4e8a3c87cf05ffac741fa9d91f79",
+      "source_jp": "通常行動後、敵に自身の攻撃×25％分の通常追加ダメージ×3回。さらにその敵に気絶効果、4ターン継続。",
+      "source_sha256": "88c8b8c36524e0271197f5afc93b31dfec6cf5eaf11400cf027d88e7d5f9128a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:10/effect_description",
+        "ability:10052/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×25％만큼의 일반 추가 피해×3회. 추가로 해당 적에게 기절 효과, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3596c1e3c8ac5ee82317a7bfb1c01d6264b96e01d06d6cb2976dd8f894844fe5"
+      ],
+      "observation_refs": [
+        "2834314a47d386ee9888f5dadf595fad3a337ddfca6ca33a22b18e2813fa1ab9",
+        "35b6db3a51446d3b0d6f940b4437d3592023f2c3904119e6f94dc30117a810a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "355b888443ec8674f1bb78259ac7e829417843fa9cb72ef956cbeae8b7cb13d9",
+      "source_jp": "通常行動後、敵に自身の攻撃×19％分の通常追加ダメージ×3回。さらにその敵に気絶効果、4ターン継続。",
+      "source_sha256": "5e82ee3c43a3ae84ccb0013fa41b2c1c3a0614cf0b0a8938446a968437a72330",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:5/effect_description",
+        "ability:10052/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×19％만큼의 일반 추가 피해×3회. 추가로 해당 적에게 기절 효과, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3596c1e3c8ac5ee82317a7bfb1c01d6264b96e01d06d6cb2976dd8f894844fe5"
+      ],
+      "observation_refs": [
+        "56b70534fb6457494ed16de59f57d16ca8195aa380469a3076db947aa1b1418e",
+        "b6a1eeb788fd8a5be29c2fe308309b81a47de86bfa0f1e644230025254560469"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a01231a6b53b597c107f072d9b87bb2b8c24fdccbce13cb41c578b12e3edb41",
+      "source_jp": "通常行動後、敵に自身の攻撃×21％分の通常追加ダメージ×3回。さらにその敵に気絶効果、4ターン継続。",
+      "source_sha256": "eeda19c9fd18d8c6d926ad9cc9a8a5a8733fcb39318908cbc64b00906561f451",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×21％만큼의 일반 추가 피해×3회. 추가로 해당 적에게 기절 효과, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3596c1e3c8ac5ee82317a7bfb1c01d6264b96e01d06d6cb2976dd8f894844fe5"
+      ],
+      "observation_refs": [
+        "5e0a1d972dd706578b045c7ca2e29064409423bfbed2e7c7117ae5e9665e4915"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e27905af73a56d381a228ae706c51ac0206378701fbdd363c453c41b515b6c1",
+      "source_jp": "通常行動後、敵に自身の攻撃×23％分の通常追加ダメージ×3回。さらにその敵に気絶効果、4ターン継続。",
+      "source_sha256": "e2c59ed2329a299be5cef0003ba0c144684a3dad2f51c39c7d311a73ba19ffcf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×23％만큼의 일반 추가 피해×3회. 추가로 해당 적에게 기절 효과, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3596c1e3c8ac5ee82317a7bfb1c01d6264b96e01d06d6cb2976dd8f894844fe5"
+      ],
+      "observation_refs": [
+        "925bf66ebcdc55d4d1c8853f710fac124620626b37ace422c63d8ea16c36850b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "149533b5eb265a33dc23a4ac519f5475bbea15e97a6c3ff8be31c94b386ef89f",
+      "source_jp": "通常行動後、敵に自身の攻撃×17％分の通常追加ダメージ×3回。さらにその敵に気絶効果、4ターン継続。",
+      "source_sha256": "5d01ef6ef881246953fdd423acebab2abc6b51879c93c1021b31f5e5c38388c9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10052/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×17％만큼의 일반 추가 피해×3회. 추가로 해당 적에게 기절 효과, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3596c1e3c8ac5ee82317a7bfb1c01d6264b96e01d06d6cb2976dd8f894844fe5"
+      ],
+      "observation_refs": [
+        "951abb9fc9d062030486133391204a588ffdd0c177262df6a8f63ee3d54d09db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d0d3ff86060c0467295f66ca803c0464168b86adfe655888513d3e179f1bbaff",
+      "source_jp": "エーブレスクラウド",
+      "source_sha256": "be96bc852589cee2d0a7de171b235f2c4065848fa696b56eb2b4bec324c5686f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12211/level:1/ability_name",
+        "ability:12211/level:2/ability_name",
+        "ability:12211/level:3/ability_name",
+        "ability:12211/level:4/ability_name",
+        "ability:12211/level:5/ability_name",
+        "ability:12211/level:6/ability_name"
+      ],
+      "translation_ko": "에이브레스 클라우드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "be96bc852589cee2d0a7de171b235f2c4065848fa696b56eb2b4bec324c5686f"
+      ],
+      "observation_refs": [
+        "23832262665e6ac44900b9e77d7ee03dc3875e4989cd9495a37a3f97eb05e618",
+        "558aa4b2be1f92cd921658272f24a96ff2a04a32002b139f3f38de4856ee0acd",
+        "621ac303e7c2d4aa7f6a1a1ea8b7054e0a88f598cf468c04b74bfca1c12a4821",
+        "7217f59efbb1a42babc693da8714c90814923e7f7165d4a4c00157a7636c5247",
+        "9e2d8ba120799f3167b222d54367db75190bc3206177a42aa501cccc5a1c76ae",
+        "fb3dca85e89810820e3d6a651fd67556e2b34a54914f009141cfbf7d987a706d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "af805166882c05a2cc4b5f02ba217a3aa9782f463e1d0e8efe5f00fbe7c69abc",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに自身に挑発効果、防御+40％、12ターン継続。対象に気絶効果、6ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "64dabba30041cc407367437c5ac2e223d46dcd1527572c262a6f190bb0478cd8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12211/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 자신에게 도발 효과와 방어력+40％ 부여, 12턴 지속. 대상에게 기절 효과 부여, 6턴 지속.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93b08d4e54c6a983768e2824154b247d4243d964e881c897c4c8c3a2d9276516"
+      ],
+      "observation_refs": [
+        "d72fc3e01c03acd3086e37ef34884b8b266e4923e11bd5048c949cc7358c4982"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "40",
+          "12",
+          "6",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a991416b08afbad2c66b8e34951876f4adfb3c2efa652d118f61664c875ce191",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに自身に挑発効果、防御+24％、12ターン継続。対象に気絶効果、2ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "39263e9fac9bbd89fc080726e477bc42af6960bee5b28cfce7f6b8e748b365af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12211/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 자신에게 도발 효과와 방어력+24％ 부여, 12턴 지속. 대상에게 기절 효과 부여, 2턴 지속.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93b08d4e54c6a983768e2824154b247d4243d964e881c897c4c8c3a2d9276516"
+      ],
+      "observation_refs": [
+        "48d6565c789e59017bd53651cdf6994921983cd7a2da57a5dc85552b64e4dd39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "24",
+          "12",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a180b80f97e6a09d0b95c4c1dbd96d7918ee38bbb9cbecb4d374dad231e7cbc",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに自身に挑発効果、防御+32％、12ターン継続。対象に気絶効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "15923a153c18381cac7abd86dade0af947f9f209b7ba44b84c703ee5033b0526",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12211/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 자신에게 도발 효과와 방어력+32％ 부여, 12턴 지속. 대상에게 기절 효과 부여, 4턴 지속.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93b08d4e54c6a983768e2824154b247d4243d964e881c897c4c8c3a2d9276516"
+      ],
+      "observation_refs": [
+        "4ca43a18d4602dc381782e1ac978e00480c93e95faf4e9fcb167988384a949c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "32",
+          "12",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae024978e4b7c9f881f2842b62b9379c4fe97d4a1ddc64af9bc726bf3f8be18b",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに自身に挑発効果、防御+20％、12ターン継続。対象に気絶効果、2ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "686bacf2a9652af317425217bb9dcf20967776ca85c398a711d84cc7c8372d6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12211/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 자신에게 도발 효과와 방어력+20％ 부여, 12턴 지속. 대상에게 기절 효과 부여, 2턴 지속.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93b08d4e54c6a983768e2824154b247d4243d964e881c897c4c8c3a2d9276516"
+      ],
+      "observation_refs": [
+        "724a1952100a4e21f9356ba9a82592cc8e71e72d0d55a08f9a65ad354e601d44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "12",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d45679eca2c50f506c603e072479e131a384402eaec477a30d7477d1b68778b",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに自身に挑発効果、防御+36％、12ターン継続。対象に気絶効果、5ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "516e19a7c5103c14a3dc22abbbc154cb57485da163f43f8658a8c680d45b43f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12211/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 자신에게 도발 효과와 방어력+36％ 부여, 12턴 지속. 대상에게 기절 효과 부여, 5턴 지속.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93b08d4e54c6a983768e2824154b247d4243d964e881c897c4c8c3a2d9276516"
+      ],
+      "observation_refs": [
+        "af5c514cbd2ebaa4b787c5d32a8ab7f32f502697f6748041c1f396fc7694849d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "36",
+          "12",
+          "5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "87aeb7e7c61ce217392204d9399a78dd54fcdcbc17147316bca2005cac55ba0f",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに自身に挑発効果、防御+28％、12ターン継続。対象に気絶効果、3ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "56bee993520d17423ac7184f29020e08d957ac3c3c438c831f744531c7ca1196",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12211/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 자신에게 도발 효과와 방어력+28％ 부여, 12턴 지속. 대상에게 기절 효과 부여, 3턴 지속.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93b08d4e54c6a983768e2824154b247d4243d964e881c897c4c8c3a2d9276516"
+      ],
+      "observation_refs": [
+        "b2dca16e6d42a5c8db497cca94efb09ff6f867c105f4bfc9eed91ff88ec38c54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "28",
+          "12",
+          "3",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "95f94df4677b3bcb6d1ea9552808afa247ffe3e1c0b69ffb23cb57e70d137f88",
+      "source_jp": "ファーストゴート",
+      "source_sha256": "8cce7c46c264cab97c6cc631698f5713900b94b8e7de48efed42aeae842d2166",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14101/level:1/ability_name",
+        "ability:14101/level:2/ability_name",
+        "ability:14101/level:3/ability_name",
+        "ability:14101/level:4/ability_name",
+        "ability:14101/level:5/ability_name",
+        "ability:14101/level:6/ability_name"
+      ],
+      "translation_ko": "퍼스트 고트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8cce7c46c264cab97c6cc631698f5713900b94b8e7de48efed42aeae842d2166"
+      ],
+      "observation_refs": [
+        "47d77fba98e6dea43b73f4789ddced6871adce94c0be2bcb37c1fbf60eda0582",
+        "4ca405684a33919b076131e18762a9b4d3140e5171406e75ac9f4e14b5c39e43",
+        "6804ddf32db05bae94472ba3af97875548df0c06915948e8900192dbaade3a31",
+        "8191e2f88a2044da0b046a9fc75493467879df83fe1e70f7a894261c6523d852",
+        "f07cc7ee96400b3674cca0766ffe35bc3a4109d3622576dfcbac91454cdb192e",
+        "fbe1c0365705d455206bf0df2bfef8e6adcaa4f58ce7a2d12dc749fbf80ef063"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2803232b984a87ed7a4a3a675b911e5c07d736620528396807f5e872e94d391e",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n攻撃対象の現状体力が50％以上の場合、自身の攻撃500％分の追加ダメージ。\n[クールタイム：150ターン]",
+      "source_sha256": "bb03b907a02af3ee51799c5351942b4b10848be4cff3574cf0b7fa8930b98e1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14101/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이상일 경우, 자신의 공격력 500％만큼의 추가 피해.\n[쿨타임: 150턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "752aa80f7fb4ae2442ccfef09759955950ac6701122062eb59118445e758912d"
+      ],
+      "observation_refs": [
+        "2d6841568b94b1d2dd9ae780f515f15454d3dfbb39c45c8f2c55d975ee6ad591"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "500",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3fe9712f12d9e6e29043c28d49049560d5936186c9ce068d10c1bfc1bdf391a8",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n攻撃対象の現状体力が50％以上の場合、自身の攻撃900％分の追加ダメージ。\n[クールタイム：150ターン]",
+      "source_sha256": "356e44e32645e2a02d3672abbd084e43fffe0368165cb8580310d13380b0a025",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14101/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이상일 경우, 자신의 공격력 900％만큼의 추가 피해.\n[쿨타임: 150턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "752aa80f7fb4ae2442ccfef09759955950ac6701122062eb59118445e758912d"
+      ],
+      "observation_refs": [
+        "6ffa3e7f3577ce8811627d0056fea0410bda029a57db1f5564a78be747cd7824"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "900",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "37cd8dfbdebfe73d00629f46e4c0e51b2cd6f1f31c9a26b5b2f5823951b94c1e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n攻撃対象の現状体力が50％以上の場合、自身の攻撃1000％分の追加ダメージ。\n[クールタイム：150ターン]",
+      "source_sha256": "ec8126a7f6ac5c7452e409f84cbe0172caff4d8311c0bdd806209ecc3476c812",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14101/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이상일 경우, 자신의 공격력 1000％만큼의 추가 피해.\n[쿨타임: 150턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "752aa80f7fb4ae2442ccfef09759955950ac6701122062eb59118445e758912d"
+      ],
+      "observation_refs": [
+        "7d2170acaa60a54bb54221a341dd7c16c053b603a3634e8d9eafeca18f054aa8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "1000",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8f96d8dc576f024290a44045861c9ec10d828bdf8c81257496a7652163753233",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n攻撃対象の現状体力が50％以上の場合、自身の攻撃700％分の追加ダメージ。\n[クールタイム：150ターン]",
+      "source_sha256": "3c9488db8c565736d39a6ec564bf2fc73b788d7618d4832f5cf9dd6ed9109aeb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14101/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이상일 경우, 자신의 공격력 700％만큼의 추가 피해.\n[쿨타임: 150턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "752aa80f7fb4ae2442ccfef09759955950ac6701122062eb59118445e758912d"
+      ],
+      "observation_refs": [
+        "c0e760758a028266a2f32ed0501af477fcbdb0e9298357de6c2b100a599d5572"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "50",
+          "700",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f1274183d66ca97d83e6ef13895690897287ff78cea8ffd03cb6337c369b970f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n攻撃対象の現状体力が50％以上の場合、自身の攻撃800％分の追加ダメージ。\n[クールタイム：150ターン]",
+      "source_sha256": "93c7315b6aed54b2dad649021f41000163a8ad9e1cf9cec4782dcbbd44b4aa6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14101/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이상일 경우, 자신의 공격력 800％만큼의 추가 피해.\n[쿨타임: 150턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "752aa80f7fb4ae2442ccfef09759955950ac6701122062eb59118445e758912d"
+      ],
+      "observation_refs": [
+        "f2ded879c4c245e9c6b2ece99e9a100dcb02dfbbf82b6df7c32199c57a2f04d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "800",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "41cbbaf340ab278a60d92fe75702bdce5c241486118abb8254fd2caa11a71262",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n攻撃対象の現状体力が50％以上の場合、自身の攻撃600％分の追加ダメージ。\n[クールタイム：150ターン]",
+      "source_sha256": "774161e7442f6c429643c9369e092a952a554cbedd6d8163da107f73553fcf1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14101/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이상일 경우, 자신의 공격력 600％만큼의 추가 피해.\n[쿨타임: 150턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "752aa80f7fb4ae2442ccfef09759955950ac6701122062eb59118445e758912d"
+      ],
+      "observation_refs": [
+        "fe8e6774e526e88c590b1a9b394db0d11134ed31eaafd2a1c0f6ae12f5dbb871"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "50",
+          "600",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

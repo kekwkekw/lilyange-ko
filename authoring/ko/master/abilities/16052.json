@@ -1,0 +1,705 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0dfeec6564ca7b84f71f961359ed8496d1fd38948567e5060af19b6647211084",
+      "source_jp": "駿馬眩刃",
+      "source_sha256": "cebe7198abff853736ceb0b288bffc78115195487c1a906443657b0c61465a27",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16052/level:1/ability_name",
+        "ability:16052/level:10/ability_name",
+        "ability:16052/level:2/ability_name",
+        "ability:16052/level:3/ability_name",
+        "ability:16052/level:4/ability_name",
+        "ability:16052/level:5/ability_name",
+        "ability:16052/level:6/ability_name",
+        "ability:16052/level:7/ability_name",
+        "ability:16052/level:8/ability_name",
+        "ability:16052/level:9/ability_name"
+      ],
+      "translation_ko": "준마현인",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cebe7198abff853736ceb0b288bffc78115195487c1a906443657b0c61465a27"
+      ],
+      "observation_refs": [
+        "013f5aaad11c7a1a075bea42399d681fb4563f89c2eb4260e08716b0c4369e10",
+        "13a9463da331af48c55ff6b299eabd434fe56e358b73792056869ffe7b1758b1",
+        "1caa1e39438f30242c5d3340f9d5300aea2095d8a7030275ddf9d79f713d8969",
+        "2ed529d7988f5366a709727a204c169bef52317ebdac5fae345771e3d0017bac",
+        "332f4f494e946a995e0333493c2c206d9450f3956d2aa5c2e2cd408b5a21e9b9",
+        "39e73268013d04377b6226cc5992571d27123ca925a5caa0577bc45caf0498d6",
+        "781d9f1c153d046ab55db39309ac02cdb7128a999cdc405b4ddc211ddc95321b",
+        "a98b1cba88164519b3a98c7b7e8ce2296d1c020b6c6ac092a64f253545398e22",
+        "c715e7177c1de510d3c99d1eafea152ca32ca4e97944b8b15c1e5861d601c278",
+        "c9fb9170f67f4822294461a46e1ce9902d8cff3eef968fd5f830bf7791ec7854"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6535b76d72045fe93294fd912d70e0118a6c96a786984b2d3cc2d6006f89e0a9",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に3連撃を付与。永続\n・自身に3連強撃を付与。永続",
+      "source_sha256": "919b434e68163d7cfdc6615698af56dea087a2c5559ffdbd8c9008a450cbeb01",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:1/effect_description",
+        "ability:16052/level:10/effect_description",
+        "ability:16052/level:2/effect_description",
+        "ability:16052/level:3/effect_description",
+        "ability:16052/level:4/effect_description",
+        "ability:16052/level:5/effect_description",
+        "ability:16052/level:6/effect_description",
+        "ability:16052/level:7/effect_description",
+        "ability:16052/level:8/effect_description",
+        "ability:16052/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 3연격을 부여. 영구 지속\n・자신에게 3연강격을 부여. 영구 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d6a66537b0a14628fbe778bf23ac917a93c26997aa49d6072b9db5ad1961d88f"
+      ],
+      "observation_refs": [
+        "128aa5c7881393553fe191387403c084b25b6b3491af07456fb7f7a1436f7d7f",
+        "4aef1810df39061511527af56bc198278082506cfcaf8b65b777add587254d8f",
+        "50ca7ae51572890944548a8666606bece51e4fb73226c0281000416e9e933d11",
+        "5504389e8a635b31e1460b88ddaad7c884adbc02fd3d95f8f70121b7e26caaf2",
+        "78f9fc3eb4e594f566cd4940a17e1fab342a1e97cb8b117c19f70b0f6afdf534",
+        "85fc61cb7f53b10424a29e0551913afc2677e3bdf9e323f130770f658cda16eb",
+        "ab4f59c76213da6effb27a275df3cc821548b573e05ebae87d5f8664c2057677",
+        "b1ac54466fd0876758c5ebaf74d6ab9203542a353e101a52868d0dc936e07d27",
+        "ce8d667a04e52982030cdbcdcdaa8a0420a780922698fc4674a37a4c21a6c359",
+        "e04f5d9b2107c30a84cb67fdd78c0ccec93e6d10488628308a02382145239480"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98424f5afacc96d6e15f2a252c78e05159956683c6ab8a70a908b7cb08026f24",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを30ターン短縮。",
+      "source_sha256": "3e574ad2634d7f0c2b2ff165d69969d5b74be8e45e4a92786c14f2542f75599c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 30턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "33cf782ae35efb976f91101d2b78a9b2e0e0693a54806b3b55df4e9994106957"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6274b6771b3e45d44dadf34a352b6cb7d6cef7b626483d89eb66f6c8ea455c6",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを5ターン短縮。",
+      "source_sha256": "747c3ef35439b20c2485fdc5f3f852d81b5bde74937cec40f3fcc5e5c9d95826",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 5턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "39b6e8f5b28149a3d006bf1f37e6c18dabd44ac9cab31418a6861deabfd608d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8a58e33ce7272cc11cfceadc21a35483b78e82fc937b175d8890d47c10d63f28",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを20ターン短縮。",
+      "source_sha256": "fe3f56ac0add989dbd11d60b5669366bf40dae514d0e1033e2ad4dd358c51270",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 20턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "3cf87e4d3f89c5b476adf385d36c884bdf3a69b9a57a0cc76477c6925a909bf9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bc8e57fcf7adec2ce34063d9c881923a9f8368158ccc94e4f4460475ad1cd0f5",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを25ターン短縮。",
+      "source_sha256": "5325d103db2a2024277ef454dc21946edcd7230305b679273929d170dcd15332",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 25턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "523e68b405c38df81c7b0b104a79b7eb2a4e46d024749cf5657a40e11368685e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "522d6a2b852b71a80d1e0c12cd12ad3ddf23abfdc93e4c15601e30080eb68c9b",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを40ターン短縮。",
+      "source_sha256": "59cd3d566b3a1d7ac327edc4d429fe48f476c8762c66d0e512f0b879b4a2b112",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 40턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "5463b4777f321e55c460daeddbfc608a7a08e872627c7288344dea3fb41963cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "99614cc2faa475c0529a9cc18200770990c62f04f0ecc9afeb644a21e6a6f613",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを35ターン短縮。",
+      "source_sha256": "729f352239306f328266086828b540b1de42b77a3cdbd2a71329aa0bfec9e0dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 35턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "69d25a5033f0665fffb7c5ac99a07ce0831a0aafbcf2485b4fa3cddf986c75d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "33683bfcd3a0664fd8651f34a0e2cb143743168786df1063470ead2200bfbe2c",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを50ターン短縮。",
+      "source_sha256": "fd11b9fa23024e01d19ff26f921b406dbc132d619a34b1ae7e3f182b521c825c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 50턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "b2bbe9724d71ef67cf63128fdc200ecb735c562abbc7cf2d4412eb845b99c513"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b63cf9139c1bc9185a1bb7cea36d9325d01452812cf59d0074d8beeb69b06675",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを10ターン短縮。",
+      "source_sha256": "d996cba79b63127b5bac773cff99444fd6dd672864bee57f03b5a60e5a74e551",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 10턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "a26fe46a4d4e396869fe992cca745aba804a74a7021b651f4e9ebe850ee5bf11"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0ba042b670ab5d876f48b39b133bf3cd203fea0c5f446160f403cdadaa49b619",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを45ターン短縮。",
+      "source_sha256": "073ee094858a9318bc3d0ebb90524577b77cbd12e36fa0481efde41b0529b15e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 45턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "a318bac43e88da7594f4556ea14e7221a40095fd42803bc25eb7f6bf0c71df94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "98c46b9993c09e96f96f7da8c331ceaf9bd4100fbb189857352fdc33259241d2",
+      "source_jp": "ラウンド開始時、自身のルナストライクのクールタイムを15ターン短縮。",
+      "source_sha256": "45bf7cecf4be60fa81be504da3462c0b5f2d0d18331ca6a264fdda1353fdb8dd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 루나 스트라이크 쿨타임을 15턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7eb92eb0f660a4910c8626a503f4d2f69f2fee03cbf3f9d7b67ee1895ab2cbe8"
+      ],
+      "observation_refs": [
+        "b811a8fd866819f0760b7c1d616f76631df2f5d0a7360705aa88dc47263b3098"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54d18f215607dc56459df8eac66fcd8f0e70c15717a3d0392a2381225029db62",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-50%。1ターン継続\n・攻撃対象の攻撃耐性-50%。1ターン継続\n・攻撃対象の会心耐性-50%。1ターン継続",
+      "source_sha256": "d47b45a5838a596c7fd5571689e68801521637f189b3c8f08d51b30be19aa952",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -50%. 1턴 동안 지속\n・공격 대상의 공격 내성 -50%. 1턴 동안 지속\n・공격 대상의 치명 내성 -50%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "12bbee41db52c34a6ea995077aaf4086becc2c673539644a2c2efdca90f6719c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1",
+          "50",
+          "1",
+          "50",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dff70f8b8bf09b07861ea6ed5de7c33cfbd2ac42637c8d9c1e651acaf015057c",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-48%。1ターン継続\n・攻撃対象の攻撃耐性-48%。1ターン継続\n・攻撃対象の会心耐性-48%。1ターン継続",
+      "source_sha256": "9529baa3204e08ab2956b357b26ff7c64e087e619edd65b9af6a4bb89fa95a4a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -48%. 1턴 동안 지속\n・공격 대상의 공격 내성 -48%. 1턴 동안 지속\n・공격 대상의 치명 내성 -48%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "25346872c40089f3f6107750f4b258789bef5a121cd89f99a925eab8b5e8b305"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "1",
+          "48",
+          "1",
+          "48",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ab64b126da256f5ee7251d1b8d65f01c9b7c34176dfc9ca15636ca7964d3209",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-40%。1ターン継続\n・攻撃対象の攻撃耐性-40%。1ターン継続\n・攻撃対象の会心耐性-40%。1ターン継続",
+      "source_sha256": "4c3dec46f6b460fb8b331514eb6d57b3ae2f50b5e887bc9af0407053d2ab7c7c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -40%. 1턴 동안 지속\n・공격 대상의 공격 내성 -40%. 1턴 동안 지속\n・공격 대상의 치명 내성 -40%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "39aaab46e677452a1261e330fe2f2490b71595eac8749e680678409496dea5fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "1",
+          "40",
+          "1",
+          "40",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5dce3221c3c77cec5be4657bc5469fa55ed5679854554afcfcaeff8e3a0afa4d",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-42%。1ターン継続\n・攻撃対象の攻撃耐性-42%。1ターン継続\n・攻撃対象の会心耐性-42%。1ターン継続",
+      "source_sha256": "afcdffa74cae74037f0425b38adc1d93f586cbab3192a9fb337a267b25612f32",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -42%. 1턴 동안 지속\n・공격 대상의 공격 내성 -42%. 1턴 동안 지속\n・공격 대상의 치명 내성 -42%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "5b7f19671ab937288741cdf3fdd3bee6d6f90308a4f738ab586dc27d7bd7cdcf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "1",
+          "42",
+          "1",
+          "42",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc738764591e50f595fdfc0197beea0b93d61a6bf2112c706820b12ac5c08967",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-38%。1ターン継続\n・攻撃対象の攻撃耐性-38%。1ターン継続\n・攻撃対象の会心耐性-38%。1ターン継続",
+      "source_sha256": "8d597b2f75ca6abbe91247251de90ec8570d397b0bc8fef60e955c3fb16cfbe9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -38%. 1턴 동안 지속\n・공격 대상의 공격 내성 -38%. 1턴 동안 지속\n・공격 대상의 치명 내성 -38%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "650cd40ecadbef617eb1995de81269aa137cc61d658b2068c868c0550f876cf5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "1",
+          "38",
+          "1",
+          "38",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b7af307c875866df28a1eabd96a89f5e04740a45c2a911fe8c98f44f917ef68",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-44%。1ターン継続\n・攻撃対象の攻撃耐性-44%。1ターン継続\n・攻撃対象の会心耐性-44%。1ターン継続",
+      "source_sha256": "579fde6a6421a723238d500684bc9e57c87ae8cc4f9494cb393709fe4bdb5eb9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -44%. 1턴 동안 지속\n・공격 대상의 공격 내성 -44%. 1턴 동안 지속\n・공격 대상의 치명 내성 -44%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "68abfd80430fab965647590914d883b430a5b88856ba39c7ac0ffd94448daaeb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "1",
+          "44",
+          "1",
+          "44",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7e27aee9ca81a6cb9d7e3e4d56b261574527a10efc1341ff471d22c9cae9bf24",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-34%。1ターン継続\n・攻撃対象の攻撃耐性-34%。1ターン継続\n・攻撃対象の会心耐性-34%。1ターン継続",
+      "source_sha256": "0c2afda40550679d1d2bfda7bb8d3b11495863eba82d91249c5970ac081fa762",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -34%. 1턴 동안 지속\n・공격 대상의 공격 내성 -34%. 1턴 동안 지속\n・공격 대상의 치명 내성 -34%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "b60efd95808ff70bc54155d1e4c7661d4cd8acb84105169cbf034a8bf4224029"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "1",
+          "34",
+          "1",
+          "34",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3e6a52444366962b8b01c252028b4e00b4acd7b8799177772ff85ffc9e4ceb3",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-32%。1ターン継続\n・攻撃対象の攻撃耐性-32%。1ターン継続\n・攻撃対象の会心耐性-32%。1ターン継続",
+      "source_sha256": "87eb2fa4add5576b30c5702bbde67e3702400d7c90e238b072a92bd2c62df1af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -32%. 1턴 동안 지속\n・공격 대상의 공격 내성 -32%. 1턴 동안 지속\n・공격 대상의 치명 내성 -32%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "c8eb4047a8d8833d86a961d08f16d95849a939b4e1e972a90eb8ae55a7d1593c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "1",
+          "32",
+          "1",
+          "32",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0fa70a123090d180911e090184354614d024f8a3616dc4f2f03ea264e7fceb4b",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-46%。1ターン継続\n・攻撃対象の攻撃耐性-46%。1ターン継続\n・攻撃対象の会心耐性-46%。1ターン継続",
+      "source_sha256": "990806e5d8d76fa3010161f54c082f9d78778c7a49523c3fc584e95a5c1ad6ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -46%. 1턴 동안 지속\n・공격 대상의 공격 내성 -46%. 1턴 동안 지속\n・공격 대상의 치명 내성 -46%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "d7674f7d2ca129905a2c8b7ff21c7f34e83741699598a8288649c86c4696eba7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "1",
+          "46",
+          "1",
+          "46",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a08c7a3459c985ef8e2b31187528b82c96e52b9bb9f8ae58c83f7b403f69eee0",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・攻撃対象の防御-36%。1ターン継続\n・攻撃対象の攻撃耐性-36%。1ターン継続\n・攻撃対象の会心耐性-36%。1ターン継続",
+      "source_sha256": "b0baacc4d747e64b69131997ebb631d8f85249ace4927bdef048eac1cd7e2d30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16052/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -36%. 1턴 동안 지속\n・공격 대상의 공격 내성 -36%. 1턴 동안 지속\n・공격 대상의 치명 내성 -36%. 1턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe51b79f0baa34cc803bb08a4fd31f682e8b1b7a3e42abfd12dd834f52d645bd"
+      ],
+      "observation_refs": [
+        "ddc16c8b58c07c897c86b083b75e6cd3377441c43af4dc4cb8a099b3704d998e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "1",
+          "36",
+          "1",
+          "36",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

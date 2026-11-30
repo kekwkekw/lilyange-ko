@@ -1,0 +1,631 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ce969c003e4103ea20ac9cef4ba354e807b15be9fedfe428edb8b2afce426f2c",
+      "source_jp": "戦闘開始前、自身に2連撃効果、永続。",
+      "source_sha256": "58c18ec8be0c7197a09b1086234876b883104fbd6a3b0db61a2ef0ecb8d364f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:1/effect_description",
+        "ability:11182/level:10/effect_description",
+        "ability:11182/level:2/effect_description",
+        "ability:11182/level:3/effect_description",
+        "ability:11182/level:4/effect_description",
+        "ability:11182/level:5/effect_description",
+        "ability:11182/level:6/effect_description",
+        "ability:11182/level:7/effect_description",
+        "ability:11182/level:8/effect_description",
+        "ability:11182/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dcfd03b327a7de488bb4b3c7d202773d211af4084a60c947c48defc94fe8c46c"
+      ],
+      "observation_refs": [
+        "0c769c6d929d9f03d949bc1322309335eecea32848fb4817a2d81912cc618dba",
+        "21a8eac49dd3719349c321e9e84ed639259ff4398e8d3e66605ceaa13ee82bd7",
+        "71f39ddcd76284ae62944f877f6c9251e3dcecf453f5eb71c9191e7acc72fa46",
+        "8282ed3aad9d909bc2dbbb4912b3cab846498db19ca6381ed34a92d712d645b6",
+        "879599396651a2f4ee6755bcd3ee1c50c7c02c1415bd15d99e8a3e8e6877e381",
+        "a0fd8839c9cd525b543009759b1e8ffe27fced44e1f48df2eab2c466bf6246fe",
+        "ae309674c64eb7b22f9e93aa63cb0d84d623a46b7d342572f749d8dff0153a4f",
+        "afb111bc17621f3253ad6581e36d905727892bb86360b420ec7b4b2f9e54dc65",
+        "c70baf3786c70f699224fd8cacb7523569c945e75ff86a7405de403a56829075",
+        "fb364acd3dbd9094ea888c222d7535b8a4efadecb5799bb92d74a2ed601588d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bd14e2a0e4003d4bfdd2451beff035e36dc6603d477f265ace601d6c82c62abe",
+      "source_jp": "通常行動後、敵に自身の攻撃7％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、3ターン継続。",
+      "source_sha256": "4379054694d17a2e8da398b5dd47d31bfb030e541a619319ecc4433b55c1b812",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 7％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "1793f011509f72be8be90023916d6d522359353adf64322ae9dd06aa6d47f36a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "6",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2ac1ed24411997e3d89e625e6441fe88157fbda6e6b02c1ce2b4a8f82ec79139",
+      "source_jp": "通常行動後、敵に自身の攻撃9％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、4ターン継続。",
+      "source_sha256": "3d0490804e6775057effc0459e51e2f1d5a931a38c4bce671f735c4373170006",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 9％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "3a58df136369e81a2ca9f9d9f8e28e06e73dc929d5838828f116aff793c1c04e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "6",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6916371f7052209106c047cb815a0c91e94262411d55038bfe9680641a546a68",
+      "source_jp": "通常行動後、敵に自身の攻撃10％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、6ターン継続。",
+      "source_sha256": "6e9d579bade86b1aecc2bd1bfae87f7b0ef2e13deb88f965c0489c579a3412ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 10％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "6da8f712530b6ce2fc2ed578e6b4d62c8590334beeba14aa21d8135585ef289f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c7c71d2565e9507133a9f49e45f38fefca954cff88728f8a38d1626bd9d1a92",
+      "source_jp": "通常行動後、敵に自身の攻撃6％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、2ターン継続。",
+      "source_sha256": "021e4c87edef797f4a7841f458ef56fd5e2f3486609c8ea432afc3b31952ce29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 6％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "5d17f3d475c5c8d49643bb73bf440f71d761111013433fd419d3f83bc889b92f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7899c5407802e89144c7f17f3227327d120eb1192a04b0c21c1dba179ae3a403",
+      "source_jp": "通常行動後、敵に自身の攻撃7.5％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、3ターン継続。",
+      "source_sha256": "a02accf743d1e08f2f48af55c394de4ec40a263e59450b13e6ef8046c960a991",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 7.5％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "648e25d084ce1d670c12d6afb1e493a3519e5428664e139288fa136d8fde4b4b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "6",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7ffd4cd5ac9978f122d22e244c7c03eab4a7ece186bf310c0c714358e9629b52",
+      "source_jp": "通常行動後、敵に自身の攻撃8.5％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、4ターン継続。",
+      "source_sha256": "37fd6d1d4285203b9eea97d8ca7472b15db653fc0f45b2d46d7b2051fb34739d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 8.5％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "76900a99f30212d36661c011edaa37ace9316e1592ee86abd266b06b041a2091"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "6",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21b6eac30ac6f024e68d106b40dd31c7502e47713f0be292bd9c014021d2eb95",
+      "source_jp": "通常行動後、敵に自身の攻撃5.5％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、2ターン継続。",
+      "source_sha256": "a9e1434360a73e6dc1acb373e8767511fd3b0dbcb04754a5e5ccc7146315f935",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 5.5％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "9b03e44cadbb75071a91a53198de1ffe116023587151f6cb995f7a0d7ca7afe5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "6",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d8bdc1733f1d5317ab207c671e99a0b2e2a436a750fe7d5eb813010ea494e481",
+      "source_jp": "通常行動後、敵に自身の攻撃5％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、2ターン継続。",
+      "source_sha256": "312ea15796559527bb0ad61f43a879c6c1670aa2b712efbb17fa7e556aaf374b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 5％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "a803ee532b684da82898622ce20a95a671c3f6366390b1d56f9720a6eedf4e8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8186b089aba8402fac05563d1fda091b04a84a44aa1199ee34655a40ca8cc25",
+      "source_jp": "通常行動後、敵に自身の攻撃8％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、4ターン継続。",
+      "source_sha256": "c7dd9443ad2182570be816b13e0f8cca2b88a58aff5e7c30e844a0468971e520",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 8％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "e86e2f15ca21c3465d5a16c4ca9eed78d09c3d7a04863eb205f7745e603bd1a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "6",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "38bfec98c5b7ae03d4a9a10644831aaa34e883a81b1d6720c2fa0f7b39fc4617",
+      "source_jp": "通常行動後、敵に自身の攻撃6.5％分の感電効果、6ターン継続。さらに対象の敵に麻痺効果、3ターン継続。",
+      "source_sha256": "1dd684d238bcb811d20c21f4da69a88b334bc11c06692c10d3cb0bb5a042d707",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 6.5％만큼의 감전 효과를 부여하며, 6턴 지속. 또한 대상 적에게 마비 효과를 부여하며, 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9087b46ca936d11ab89274df93e68ceaeed6e289545fb7671567a35f25cc690a"
+      ],
+      "observation_refs": [
+        "f405f6be22d6b327f08c101d429ec17c232d62765fb4fcd5e49d028c24e29f77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "6",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "16f62e69c8b179b1b34f1a221773f572132f1ace2b353e6f8db4c8b51fe6e1bb",
+      "source_jp": "感電＋",
+      "source_sha256": "8abbcdc39400cc599dbde4b1a35f180d955ac5224ed40ab10d9517c445ed7f68",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11182/level:1/effect_name",
+        "ability:11182/level:10/effect_name",
+        "ability:11182/level:2/effect_name",
+        "ability:11182/level:3/effect_name",
+        "ability:11182/level:4/effect_name",
+        "ability:11182/level:5/effect_name",
+        "ability:11182/level:6/effect_name",
+        "ability:11182/level:7/effect_name",
+        "ability:11182/level:8/effect_name",
+        "ability:11182/level:9/effect_name"
+      ],
+      "translation_ko": "감전＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abbcdc39400cc599dbde4b1a35f180d955ac5224ed40ab10d9517c445ed7f68"
+      ],
+      "observation_refs": [
+        "3122b8a25b9cf4cf23d21a26aef1c9ced784846f771f8615cd6a1b96dcbafe25",
+        "4a131d2c4497d3367baad10d36c0b4a95084bd77c561c3423417e60f7d5b1ea0",
+        "4ba9d62f061c7a4af48e8ac83309f8506e29d37a8393559e317ba528cce8b42a",
+        "62c9c7e07388f91bc22cd58e6058e70946a152ed24674a5d00c453044fda1f70",
+        "64620a983c3dea2a20eabcb53558e9776ca72a74874b35fb8f6ec076e8bd7a21",
+        "68aa8f15846932dd701be26d96cf2422b669cda05259482938bfcac588aec2d2",
+        "d665aa04ecc9757b3f0913f225d908131209d32e00795aa9c95768ff2d85b35d",
+        "ea9a60ed496f3e27db4a2f49ca0a1fb7bc83092d31f96f4d08e237584b4ec547",
+        "f6571bcac42ea043ba33e251929c91b8db6888a95d0702c29408ec4015a2e055",
+        "ff07dc5ff8e7427cb0718a8a23259ba850318359367209a36138d3e2155f7a00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "929523a71f2a5fd30ac9b23f9f82d648585c10050ffda4739b4f7c466714bf45",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃65％分の固定追加ダメージ。",
+      "source_sha256": "89c6e142616c7b1cd499f2f9f91b0b06f38a0183ad4d9d20a7e30b77b0a85ea9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 65％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "0473083e8885f5f12396de34f577c65dc5632414e73923ccbe466d7a6d0e68b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3874b935454b2ce32bdf83ab908ca835459aef7a3314532e5e0c7504d4f987d8",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃85％分の固定追加ダメージ。",
+      "source_sha256": "c0e378d859e1d0ca2e1c30cf4fdc94605f7d6314a3839e786ff148060d9a53e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 85％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "1e270e301829ed89dbd10a719281c81d30cb0348fb0950652506687b8ff0ab9d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5f016332f04372f4f96833042c53712984b1f1f3903e753c034a8991d0540f55",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃100％分の固定追加ダメージ。",
+      "source_sha256": "999e96f541191b72cdf7efacc3afd7c1baa49a27ce863c1e66dd912d39c254d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 100％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "95326939a31ed2844d20103e58f27f8b688d3f8d50b7b61967e9acfd81ad0b30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ec8e95da689e15909f41071e2926460be4084efc309efa61a7dfeebf46357b0",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃80％分の固定追加ダメージ。",
+      "source_sha256": "5ce33e196e8ad2bde45cefe2bde91c44897f26a369861ceb2926d571a0393e58",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 80％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "3fc5f197df4446238748251a81c5a4ec81ef06171bbe6a277f2a5d9ba73d58b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "775c1c24f0917e1050c83a79167c414979882b663d7032ff7bd754ba54098bdf",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃50％分の固定追加ダメージ。",
+      "source_sha256": "7ab1967938a7f3d7071d3c7f43f7db5be665da3b40b015a4235830b7be46bd5f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 50％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "41765fcc7fc4a6123459db22c65d05f252f7f7f1a107de9002afa7b27e394d18"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84f3b53f91c12214b48cc1b6cb74d5a8d457f9cb30b0dadd9952aedd0bf902fb",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃70％分の固定追加ダメージ。",
+      "source_sha256": "27e7a8e63f8de234799587d4ebc50b397463e7e8309c5f8f1ab908f2bdae2005",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 70％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "47dde43b8efabc3e3cc154a99981b12a92b300eef21651ee3368d5dffd5246dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5466d883c85a94bad08591088eb276edb951537ece74f699674d084c88bbe5a3",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃60％分の固定追加ダメージ。",
+      "source_sha256": "7d275235ffc8d9c7d56d5b5649dfb13bfa2bb0c119d43fa0860bf7063574ff00",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 60％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "71f7ab15fe5e2c03d8b2d3f77242ba5d325fbd8908c200d2ea7bfdc6f20891f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dcbe6d024d79c37cd23ae0980283b4ebe2f8b064b93632decc2b508924548bf9",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃90％分の固定追加ダメージ。",
+      "source_sha256": "175c39934cce4122e3aab4a5e2c75c20867fd3a547a38e23afdee47390648637",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 90％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "a445f3369ec7df837dd05c35c622c7b7e4e2ab6c25617c36382157f43b833317"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5e4ee45acab97e35de534fbe1bb338f2967dd2a35808d49f7db997f695d1240a",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃75％分の固定追加ダメージ。",
+      "source_sha256": "073c14cc83565127a2c65d3eb0574f60df1df20fd22ff17b15dff1df87996ec0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 75％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "bf1603f608039a15ade3a70ac81f3fec5c66c4b426943b6464b03731d5ef7517"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2bff109a87e860538a65be1768faabfd3505febadf0fc114c99c0bd1946dfa87",
+      "source_jp": "通常行動後、敵が感電状態の場合、自身の攻撃55％分の固定追加ダメージ。",
+      "source_sha256": "8972bd373db9c2406c5050d97ded5f1382986829f84be91bdb28de63f6089aae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11182/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 감전 상태일 경우, 자신의 공격 55％만큼 고정 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1c970a0f39a886bb4524bbd48fd526c00fe9d0854ecfb06457bf1556cc6a698f"
+      ],
+      "observation_refs": [
+        "d5c70d7f8c551ccd3c9751156f2f5d6a8785b2b38e5c9371ea240c2d16011a98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

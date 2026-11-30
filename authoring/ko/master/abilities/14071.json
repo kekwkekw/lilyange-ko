@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "caf8313f963987db2b75a2894be3f9f066a909bed58f14182e6de4e27aff1616",
+      "source_jp": "エレキパスフィル",
+      "source_sha256": "be08051d81d18d19ca42f717f32ec291a5da30ebda552cfd980e51786774cc63",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14071/level:1/ability_name",
+        "ability:14071/level:2/ability_name",
+        "ability:14071/level:3/ability_name",
+        "ability:14071/level:4/ability_name",
+        "ability:14071/level:5/ability_name",
+        "ability:14071/level:6/ability_name"
+      ],
+      "translation_ko": "일렉 패스필",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "be08051d81d18d19ca42f717f32ec291a5da30ebda552cfd980e51786774cc63"
+      ],
+      "observation_refs": [
+        "1fe2e4e28fecced3e2d2434ba341a264b1e4e18adeabf9236089f123467fba92",
+        "2c19b7d028d90450a9e309f92d7cf025a0715399f3b8a78ba00f13bc9135f143",
+        "dc781a9cb86c5512a434cc4103a48dd5ef8d46a423ad942972297f50b1133ff5",
+        "e12bd824d694fbda0e1d6f27cb0ca75b3739999ad1681df91b693ddaa1f69261",
+        "e8b5f720806beef7fee7e60bac3d96f8a5c40e26710e2d4ec18ab9581f588e6f",
+        "f9f2898f02348132f5d9c3f81af8b599287ebd034dbdb76da1e775e8686cf71a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7586ad8afd7cbb9575e2b00ddaa0282ef3a414568d09a5cfaf0fef8db9ae5fcb",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、攻撃対象が感電状態の場合、対象に自身の攻撃×60％の追加通常ダメージ×3。\nルナストライク後、メイン攻撃対象と周囲8マスに麻痺を付与。10ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "1fcc62f799e59ec95a0e677301b6cb75aebf134a7d35d0e3527c1a31ca14f770",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14071/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 공격 대상이 감전 상태인 경우 대상에게 자신의 공격력 ×60％만큼의 일반 추가 피해 ×3.\n루나 스트라이크 후, 메인 공격 대상과 주변 8칸에 마비 부여. 10턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86edcb7bba46cc5f11b777746c673d5930789f45ee68d9d0dc7ab04c71b9b1b6"
+      ],
+      "observation_refs": [
+        "00ba46f2b76ab6b46127eaf5f94b7b3db72cca29101b464c9a904b1cc5abd574"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "3",
+          "8",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "294c788fee03ad02e87e8eea8da7c4b6315ace3be40fefbae210372fea5edd21",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、攻撃対象が感電状態の場合、対象に自身の攻撃×50％の追加通常ダメージ×3。\nルナストライク後、メイン攻撃対象と周囲8マスに麻痺を付与。10ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "a639b6150c13c48ac3b87454eb6db7fa03203afdd791cf43ca65185f7f80c6ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14071/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 공격 대상이 감전 상태인 경우 대상에게 자신의 공격력 ×50％만큼의 일반 추가 피해 ×3.\n루나 스트라이크 후, 메인 공격 대상과 주변 8칸에 마비 부여. 10턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86edcb7bba46cc5f11b777746c673d5930789f45ee68d9d0dc7ab04c71b9b1b6"
+      ],
+      "observation_refs": [
+        "2c45209dce6a601fec2e085b73acb0c0e1d956dd7763b6df21093dfdf58ed0c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "3",
+          "8",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d0c6733cae6cc52c5c66ceb05b8bf81df517df473ea10f5f1df3ebf87b5fda7",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、攻撃対象が感電状態の場合、対象に自身の攻撃×100％の追加通常ダメージ×3。\nルナストライク後、メイン攻撃対象と周囲8マスに麻痺を付与。10ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "1a7c59f821f5f2507b3080d74db2ccd36de28313fcd00fd130407b1b32805b9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14071/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 공격 대상이 감전 상태인 경우 대상에게 자신의 공격력 ×100％만큼의 일반 추가 피해 ×3.\n루나 스트라이크 후, 메인 공격 대상과 주변 8칸에 마비 부여. 10턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86edcb7bba46cc5f11b777746c673d5930789f45ee68d9d0dc7ab04c71b9b1b6"
+      ],
+      "observation_refs": [
+        "2e321d32db27bc70c11f71133dbd7ed7193141a1263f8f5287ea5021fab16b06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "3",
+          "8",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28fe10be8067c2ecde8b207cf864e3d85c2d2d16c9736c8a1009fd9d30d7e9b4",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、攻撃対象が感電状態の場合、対象に自身の攻撃×90％の追加通常ダメージ×3。\nルナストライク後、メイン攻撃対象と周囲8マスに麻痺を付与。10ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "a0e7b6eda96ffe97163455a9c472500c7b8c3f5c2f976645153e4b4c6ceb6fac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14071/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 공격 대상이 감전 상태인 경우 대상에게 자신의 공격력 ×90％만큼의 일반 추가 피해 ×3.\n루나 스트라이크 후, 메인 공격 대상과 주변 8칸에 마비 부여. 10턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86edcb7bba46cc5f11b777746c673d5930789f45ee68d9d0dc7ab04c71b9b1b6"
+      ],
+      "observation_refs": [
+        "3e8f4cf4b7122e01121a70c84ac3197ae0c84ce14dd71a9dd00cf30e4e5b02cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "3",
+          "8",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b547bf78f0bfbd0326399dd0aef438e732b254417f6a9f63ea8663a4cc0f7d71",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、攻撃対象が感電状態の場合、対象に自身の攻撃×80％の追加通常ダメージ×3。\nルナストライク後、メイン攻撃対象と周囲8マスに麻痺を付与。10ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "1ca873b4f54cf76502fbd5a222a263564604f16e7970d582ee9f84ac56f32041",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14071/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 공격 대상이 감전 상태인 경우 대상에게 자신의 공격력 ×80％만큼의 일반 추가 피해 ×3.\n루나 스트라이크 후, 메인 공격 대상과 주변 8칸에 마비 부여. 10턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86edcb7bba46cc5f11b777746c673d5930789f45ee68d9d0dc7ab04c71b9b1b6"
+      ],
+      "observation_refs": [
+        "4874eb1fd0f0fb1e1c8c61d48598732c25cf06417e1305f72ef1be1889df6e46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "3",
+          "8",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0fdaf8d5a71593aae995f41189413845fdbea6581603f5c62cbfa55511c90c1f",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、攻撃対象が感電状態の場合、対象に自身の攻撃×70％の追加通常ダメージ×3。\nルナストライク後、メイン攻撃対象と周囲8マスに麻痺を付与。10ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "275f2d61ec660e60f2572e00feeac858c0499c59b080fc239479304edcdcdb80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14071/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 공격 대상이 감전 상태인 경우 대상에게 자신의 공격력 ×70％만큼의 일반 추가 피해 ×3.\n루나 스트라이크 후, 메인 공격 대상과 주변 8칸에 마비 부여. 10턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86edcb7bba46cc5f11b777746c673d5930789f45ee68d9d0dc7ab04c71b9b1b6"
+      ],
+      "observation_refs": [
+        "5ece6a1697b1f6203b9ae393ae341865aba7e0494ce89635deff7d20c17ad7f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "3",
+          "8",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

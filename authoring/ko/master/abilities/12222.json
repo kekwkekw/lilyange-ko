@@ -1,0 +1,855 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8d3f7716eb65680ae2c757b11f4ffa8281709d3bc1cefd7f2acfdbff4f6a3210",
+      "source_jp": "スウィートインスパイア",
+      "source_sha256": "d612a7be7069a0e3bb9b2b532c0ca837f440a0454a6cb732304796fd29a83c2c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12222/level:1/ability_name",
+        "ability:12222/level:10/ability_name",
+        "ability:12222/level:2/ability_name",
+        "ability:12222/level:3/ability_name",
+        "ability:12222/level:4/ability_name",
+        "ability:12222/level:5/ability_name",
+        "ability:12222/level:6/ability_name",
+        "ability:12222/level:7/ability_name",
+        "ability:12222/level:8/ability_name",
+        "ability:12222/level:9/ability_name"
+      ],
+      "translation_ko": "스위트 인스파이어",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d612a7be7069a0e3bb9b2b532c0ca837f440a0454a6cb732304796fd29a83c2c"
+      ],
+      "observation_refs": [
+        "0218ced9b4aa35b8b726f2906ac69467e7559c93b20580bc32789949bd9ef52b",
+        "23cdc712005e8747e8a7b60d580d8e45eb5bedd7f02099bee399d79ca3588d82",
+        "273924f3cd3a8d47ec0c3bd20901d0351b2830c288da145726061ca9ca9d6f93",
+        "2ba2c4bd626d44191b68262714d9be8fd5d5bfdba1a36b5b540e7765a22793cc",
+        "3658e830143f5b99ce2ff6584beb4fb3f42b43058e2c9941100e13a2629bc55e",
+        "42e3526377489689e5edc1ec4b86785e789579fa71bb27e5d1c2ffad8fb84e66",
+        "48f81de9e6f4aee320c5dad9e3e910f37772a1fee10496ecbf39c592bcf0adbf",
+        "d10672515183545cb818c0c6130d3ad27580a2c83ce252b1556547fde865a6a9",
+        "e069e76efb88405b00ef48c472988762301df884e40dddcb24699ac0af6f62dd",
+        "ee6fa8a33cfc9786b7751fd5ae757eec92b007ec308d8f8c9a5166c7aaf018cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e30c942562bb944edf94612427232bec9b35c8917943e4f28c489da5fcdff5da",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+6.5％、8ターン継続。",
+      "source_sha256": "1852817e49caa399d2986c779c4a0c31ede39bae1630fffa36ef0d1fb15c2e7c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +6.5%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "077507087502d1f61611a3fcbcee25b5abea0d5e88c20770514fb4cf7e965093"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "37f68a9ac9fceb8617ef56a925cb1c4f833b8c0a0714543c6ea4e99440172d09",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+5％、8ターン継続。",
+      "source_sha256": "e50b9215ac9ce94072c4e2946027a78bbc56b72f713636de2d36d7ae4542220b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +5%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "4f941c8c90cf7eb8e224dbd8e535c28f8918240138fbe554ae8fd40051982df4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eed3ed8d97c33b5e3848871396db3c0a16af9185bf457ac297d7c7a19fa5eae9",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+6％、8ターン継続。",
+      "source_sha256": "fbbf6214419421c76f936c6fd027b5f9ade9b5a77c9ecda356ba027c964e9455",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +6%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "6cee4dd803e465d991f92e6b3f5a8a5034194ffdcb62911b70b2605c5d3d5875"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a918b4373367026275d940eb0bc6054df867c5cb8153e70da67d1180af8f4724",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+9％、8ターン継続。",
+      "source_sha256": "6030201e00de5cbf38196c952952db5fff37994f07c15a6a1d76a4ec21d41527",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +9%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "8ff83445aac401c76b683140eebac4637e75695ef8dfb29cecd118eb0e5ea7fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fbbd318b0875c6c1495191faa420a1b50b8ea2cc7ae69daa62ca73e7500feaee",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+10％、8ターン継続。",
+      "source_sha256": "30af2bbee54b66997bf066e09dcc91f42fa64d1916fd981fde4389fc02a06229",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +10%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "ebd06313339f3fc41d1ea4a0e1c1f9bbd010ca442be5284f0dc779a9e0980faf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "703d9804943254dc4dc08c11bd09d19b1b8f38088c98e17ebb38018691abed54",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+8％、8ターン継続。",
+      "source_sha256": "5a92148abfcaa0e15f6f11d017208c784242138ade9370a7320af0e23503087e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +8%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "9589d4b56f7553f44813cd23ada5089314f7face5a5204294a5638ed0d072155"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6e3aa30cf6a2e2ab8994b60a9423f2fbb67aa669ebda170b2157aa7d41ce48d",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+8.5％、8ターン継続。",
+      "source_sha256": "827377aca57c2bef458205235fa97af40f6e05e92cb676f8fdc48ce08b4da1c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +8.5%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "bc0a3e1c4d1b0aecf978b8bf5850c5f46dc9bfe359a9313a7c3cfac0a3d143fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b589679a72b8ce79b58dc828cec43598ce5aff15a7983928c4c2b19f277c142",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+5.5％、8ターン継続。",
+      "source_sha256": "ac8715456b62c16f7043b8d90bdc57fd462e474b6b57d0f9a90bdd86440e44f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +5.5%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "ccbe516bce6a51b591cd5cda1865dc5052911bf3378daaadf7d1856e6490e214"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba61b69c6e29d421f813520dd0a69197901f3e75a09ddb2c5533fb4a05905a84",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+7.5％、8ターン継続。",
+      "source_sha256": "a2ab80c1ad21cff403174484662fdd4146db5f76c11f1bcdd1941aa63490b0a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +7.5%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "eb91edee6e498115726443e94c23715cf83911db4a3ef9aceb2e05d2613d77f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "456b00bfe4e6ba3dad0bf112380dc589258259f6dc0021b6640aff80072444ab",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの攻撃+7％、8ターン継続。",
+      "source_sha256": "e1a9fe1f049b7eb760deb256176ed65f27c9743ca8b90ceeae892e2e253b3521",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 공격 +7%, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fddbbb73bbb8d303ae076d9405d3d0821a7cbb2ef0124bf62fc9e6a815a9952"
+      ],
+      "observation_refs": [
+        "ed116f1b0f2a4bfbcdf9a6644bc94630ba0206ca277f6962168af7514313cdf9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7dbd61309a707cd4b1dc7b07df7a73caa1313838ea1b8e91a64f9af1bf67ebc4",
+      "source_jp": "通常行動後、自身と周囲の味方の体力15％回復。",
+      "source_sha256": "db002c06962a78041fbe497efe91648ea0ff60aa443235f2f48ade5532fe1149",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 15% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "13500227a7029d348d872f5830179a636ba6199d57337e3e523d0f0d456ccaf2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3d3fa51a5ebc26180672f56da59c487547c390560f13dacc297d74f311a0e3c",
+      "source_jp": "通常行動後、自身と周囲の味方の体力12％回復。",
+      "source_sha256": "b7866df42425e62eb49c1ec80af5595095c8f07e86d96acc14f2f4df8b532e85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 12% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "2a95b858d4e1f8486d294c893550483af745a5b4b55d1351f582732a68569d24"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b3bdc64d2865c1cc3f3230bd4e49890c2bf86678a4d79b604a46e31c93090d58",
+      "source_jp": "通常行動後、自身と周囲の味方の体力18.5％回復。",
+      "source_sha256": "656d1a4edb247deecc08e2528b7700ec0d0335e80512a88302933f77f9629ba0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 18.5% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "360e9619deba3b9b3c12eef911965d5d85b0511b49b4ca57937fb1918df9ae45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4c73be7b641cb09532471d30a58a80395cbc30a9cae2b4560f23e462feb7ff30",
+      "source_jp": "通常行動後、自身と周囲の味方の体力20％回復。",
+      "source_sha256": "07096a77fc91b8beb5f3018472b29f333e01cde7e16dce283931af0bd7b6318b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 20% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "4981090c2dc63080459d4e0dbf2cddd2af7621a6e770359c576fdfbf377d9b2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "345c87ebbc14ba466638d675798f38ccf529899654f1a10446b06c7bca839aa8",
+      "source_jp": "通常行動後、自身と周囲の味方の体力17％回復。",
+      "source_sha256": "eda1e66400420c8a84c23e1c7d8d49aeb9a678c7813785b8b4e8b36bc2106396",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 17% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "4b88826888715a41e00820d6efd3423092dbbab1e5b944085605507614d38ed0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "09c7f6ee4d26917bac641300a6b13bcd9651bbd71af3fc2a4fb31937104467ff",
+      "source_jp": "通常行動後、自身と周囲の味方の体力10％回復。",
+      "source_sha256": "631376946567cf5f8a3d20f8345d51c3f9120fb3174f9fa21fa80011b0cb8c91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 10% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "6dd2f5720e727df3b08a5b70922e1dfa17af11c139b18b2f3bcfda603840bb62"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9beff98e356047b3bef3a3624aa53fbda403c6145b766920bf9fa31b63c64690",
+      "source_jp": "通常行動後、自身と周囲の味方の体力14％回復。",
+      "source_sha256": "cd4dcfef2e2ef2bba589e20b1d2b3666b6f3d13d313e7c6a83c0aef05a34773d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 14% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "6f1443a0c33cd6ec58b1216b255d253caa565b2036b1216ce07bcd36f9542008"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9994d1792476702a9f09899e5a655991654765a7fdd9e33210674b721aab005d",
+      "source_jp": "通常行動後、自身と周囲の味方の体力11％回復。",
+      "source_sha256": "24e92ff8a392c2abafc50f07296debf8f4cb188ffff4a4dfbb38ef17a898304b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 11% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "9ab5b9f7cf92388e6c8412ee8fa91d2d46ddc90adec59bdbd21411915d67a94d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b1aa556c05dd1db2df8c7653a7e2562c65440dc92e6fe893c360e1cd4fd194c0",
+      "source_jp": "通常行動後、自身と周囲の味方の体力16％回復。",
+      "source_sha256": "506a8a1e7dbf07e8b8a8b874bcffdbd05b0a89b101cff71a25a057f1d46eced5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 16% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "d8faa5e3e7adc9278b8ab56de708d96b348ccfe5e6d1677eefa8c2ab50549644"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f9f09a3199e6fea97cffcd2e3e2f06529e6a76dcf953bc75fc6e36ca783dc12f",
+      "source_jp": "通常行動後、自身と周囲の味方の体力13％回復。",
+      "source_sha256": "c5a4b1f7c316f6af1ad0b06e964c9d89b9fe90ed1081ea3822f4a7d5ad04a1e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 주변 아군의 체력을 13% 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18bcf4a892f9ae84dd7ada9da9a188c990dd0e66b482d2e0b8df7c3a73a231fd"
+      ],
+      "observation_refs": [
+        "f6b830644fcd19765b180aa17cccbde076d570e96b12eea04997e86824fc8955"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "23eefdd8cf1523d6a1d3d1f2b440bba27c78e06009d83496a66661faaafa23ff",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×111％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、4ターン継続。",
+      "source_sha256": "4781b4174905a87ab2c1719f1b02349bc887eb6f4b82a08229564239dc4fc04a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 111%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "2c2d7f765d6f911ffe2c6dfff4e89a39716bb47cd8f71df82af6a693027df2d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "111",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fa7b9ad74f2f95239d1833226f50902b72419937a5066d87ef47e37d5edd2606",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×72％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、2ターン継続。",
+      "source_sha256": "d1d51432c40c439ce2019329a411d349f682014f0f8c3d5778aaca4eeb27a4ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 72%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "33a9ab92e985c7ae2895e5d1cd983320c1f010a50d3299cbbe2bd2f317fe1b0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "72",
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "61dbc8168a718f889152bafc40116e655e848824f2491286fe00ccd46f7d33ec",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×90％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、3ターン継続。",
+      "source_sha256": "215cbc248585e1bf6a8c8f7bbff1b303e9f5f08cd82b9a4d5768d23f4a962374",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 90%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "3f9ee0039f55fe44aa24ecd29cfacf6bddbdd8649207ea4a984e3c597ec3cdc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "3",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "83ee37bc63f73734b1d7638cad5bad68cc5104fe40be9a0ae3ab7d5dc7d51020",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×60％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。",
+      "source_sha256": "96b010d5af2901d0a8091c259313467a6799a46704a505942c9753c948b27a93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 60%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ceaf9f9ca4642fdae0dd64424b91b508d5c9a9bad09a6ea81dc7201269818386"
+      ],
+      "observation_refs": [
+        "4397e7c37b172b16d67c30fe6b20a56997bc1934767aae4436b080e0fee6a165"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b51638ca89f7abcf74c31b6f42071bb0882b3cb101cca1aebfe10d5a67faf1c1",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×120％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、4ターン継続。",
+      "source_sha256": "281835be53e8125bc828d51df35fd8a5876c467c1a168daa45b4846e4697f86e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 120%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "d27df789aa515b0bf16443a524e0273108d3d768602a5f15916d497f7e39d51e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "3",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "24845d4a1269ee5b7eb76a532ea4985668531f6cdb8f0dd19411e65fa423bdc9",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×84％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、2ターン継続。",
+      "source_sha256": "226ca7c2aa4cc65c9a414f67fdfdaa4545671154c558b3b5554684cf95580ff5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 84%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "7325cd30b36b23c1cdab6cf4044b113bd726ac2e4e54d067ca42b38392045077"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "84",
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "45ec0e8f6e857b0fd10b5caab94b6e81c47aad511f06e975f10729ecda398156",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×78％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、2ターン継続。",
+      "source_sha256": "1d9dbc37c506432ffb6eac2df0d3b6f2c26531089ab8bd09b48c63eec871cba7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 78%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "a1f45dbe79f53ee67e8a58012ab050e534418eeaf19a72e3fe46f80d4eb2c90a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "78",
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f09288f416c3c9d11bb62f4cbdc1b1896a809aae9fb2c00b11c0481d97afd5aa",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×96％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、3ターン継続。",
+      "source_sha256": "b8d8860c2a9399065a9394ed40e13857930e94697d2869591d859f7070814915",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 96%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "bceacef52b7b1373bca57a15415ca66938f5151a8390f76dd4536dfebbaa0c56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "96",
+          "3",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c05e3e4efc2e724c77a4ba3fa4ae97e24d8a6b6fd30654c0c9016d7aa8b9e434",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×102％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。対象に気絶効果、3ターン継続。",
+      "source_sha256": "1a9e819a654de4648fe426d0a9cb8705985ff96f5304aae5cbde8d109318f6a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 102%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배. 대상에게 기절 효과를 부여하며, 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60cb86995a57473f9d07b29e9f13ceba78e568f1ea5851d9cb52c004cdad06d9"
+      ],
+      "observation_refs": [
+        "d45038482ae9dd41790c053a8c3597856e076be193e3ae50f77b81c801ced686"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "102",
+          "3",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41747cc0922efc0acb02a5503fc54a791ca73711ea4535c7cd34f642b6151abe",
+      "source_jp": "通常行動後、自身の攻撃×自身の残体力割合×66％分の通常追加ダメージ、対象がストライカーの場合、効果量3倍。",
+      "source_sha256": "578f548b11665b11a192042a5b84cc1132a70818d091c112958b71e3e301612f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12222/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 × 자신의 남은 체력 비율 × 66%만큼의 일반 추가 피해를 준다. 대상이 스트라이커인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ceaf9f9ca4642fdae0dd64424b91b508d5c9a9bad09a6ea81dc7201269818386"
+      ],
+      "observation_refs": [
+        "dc248f9353bda05a48435263ae767bd32e2feb220261901c1a60ab2ddfb77985"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "66",
+          "3"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

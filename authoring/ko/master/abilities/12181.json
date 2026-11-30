@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e14fd5dfa39becf24218c7d026f9e7788b2c08dbbc04aaa2e0b1972ada78002c",
+      "source_jp": "嘆きの歌",
+      "source_sha256": "6b4487a83404f199003ac2ce6e6bb9c21163796c377ddcf2ef23f6c8d51415de",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12181/level:1/ability_name",
+        "ability:12181/level:2/ability_name",
+        "ability:12181/level:3/ability_name",
+        "ability:12181/level:4/ability_name",
+        "ability:12181/level:5/ability_name",
+        "ability:12181/level:6/ability_name"
+      ],
+      "translation_ko": "탄식의 노래",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b4487a83404f199003ac2ce6e6bb9c21163796c377ddcf2ef23f6c8d51415de"
+      ],
+      "observation_refs": [
+        "026f5a216557a5cf690f2b56f2a3f99bd0a4768ebf89217f02cfebdfa09b4443",
+        "2efd9a412dbd697f789d1ebbe1443e5ba86fb2b058c8399911e0fd43447c79f6",
+        "63f82f0169661e3027ecffcb16db88e6a203cb1ca1764bc1f4d18204f5dac9e7",
+        "74ed2a754f2e290f3be894976cea012d8f9cd33046ba6a2fcfd6478f6283d531",
+        "86eaa61b0c8f851115dc2af8e9ead6f6fe92e82dedd4fca63a8954b3f74da296",
+        "c2cd56e8f496a145088803cf8306b37f58b2772fa862ec0ed14c1d5f4a5a5c60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3bdc28bd0b82344963ba87a5254ab5b102d643dab097740bb2e1177a740ec22",
+      "source_jp": "自身の攻撃を自身の現在体力割合×1.5％アップさせ、敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃50％分の通常追加ダメージ。自身の体力が50％以上の場合、追加ダメージの回数+1。自身の体力が75％以上の場合、追加ダメージの回数さらに+1。自身の体力が100％の場合、追加ダメージの回数さらに+2。\n[クールタイム：40ターン]",
+      "source_sha256": "5ab70ce88fc60a29dc511ea3c997b76031c92d7da4986337089fe9248924f693",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12181/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 공격력을 자신의 현재 체력 비율×1.5％만큼 증가시키고, 적에게 자신의 공격력 200％만큼의 피해. 추가로 대상에게 자신의 공격력 50％만큼의 일반 추가 피해. 자신의 체력이 50％ 이상인 경우, 추가 피해 횟수+1. 자신의 체력이 75％ 이상인 경우, 추가 피해 횟수가 추가로 +1. 자신의 체력이 100％인 경우, 추가 피해 횟수가 추가로 +2.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7e60bafd303feb1ce6feb2720ea8b6a5839846acd7ce92bc0eea08f7d284e7a"
+      ],
+      "observation_refs": [
+        "da635a045f9fc9a9ceb1ff48aa0172389b0fefb6359049ecaeec161232939ecd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "200",
+          "50",
+          "50",
+          "1",
+          "75",
+          "1",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3a1b73d4226b21da0899e354b452057d5e3d91a741cdb087be57a51b9577ce8a",
+      "source_jp": "自身の攻撃を自身の現在体力割合×1.35％アップさせ、敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃45％分の通常追加ダメージ。自身の体力が50％以上の場合、追加ダメージの回数+1。自身の体力が75％以上の場合、追加ダメージの回数さらに+1。自身の体力が100％の場合、追加ダメージの回数さらに+2。\n[クールタイム：40ターン]",
+      "source_sha256": "1ee40062d32bb283f5f1d2ea2e2c163e9abd8ee08ae0b10c2879554077d2e101",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12181/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 공격력을 자신의 현재 체력 비율×1.35％만큼 증가시키고, 적에게 자신의 공격력 190％만큼의 피해. 추가로 대상에게 자신의 공격력 45％만큼의 일반 추가 피해. 자신의 체력이 50％ 이상인 경우, 추가 피해 횟수+1. 자신의 체력이 75％ 이상인 경우, 추가 피해 횟수가 추가로 +1. 자신의 체력이 100％인 경우, 추가 피해 횟수가 추가로 +2.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7e60bafd303feb1ce6feb2720ea8b6a5839846acd7ce92bc0eea08f7d284e7a"
+      ],
+      "observation_refs": [
+        "24b2bf6bcd41aa687439ff90ba7cc0b297a237f8d9bb3a37b2c68bf19c63ed6b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.35",
+          "190",
+          "45",
+          "50",
+          "1",
+          "75",
+          "1",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f70170729bf4f8330866b34d056f88601f7319985b21c75dd0724ac9517bd14d",
+      "source_jp": "自身の攻撃を自身の現在体力割合×0.75％アップさせ、敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃25％分の通常追加ダメージ。自身の体力が50％以上の場合、追加ダメージの回数+1。自身の体力が75％以上の場合、追加ダメージの回数さらに+1。自身の体力が100％の場合、追加ダメージの回数さらに+2。\n[クールタイム：40ターン]",
+      "source_sha256": "5bf3eafc14975517bebd8a011c8e23d0dbf132ffe52374a351d9b44f688a3e2d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12181/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 공격력을 자신의 현재 체력 비율×0.75％만큼 증가시키고, 적에게 자신의 공격력 150％만큼의 피해. 추가로 대상에게 자신의 공격력 25％만큼의 일반 추가 피해. 자신의 체력이 50％ 이상인 경우, 추가 피해 횟수+1. 자신의 체력이 75％ 이상인 경우, 추가 피해 횟수가 추가로 +1. 자신의 체력이 100％인 경우, 추가 피해 횟수가 추가로 +2.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7e60bafd303feb1ce6feb2720ea8b6a5839846acd7ce92bc0eea08f7d284e7a"
+      ],
+      "observation_refs": [
+        "6026e462bff2f18be5981124faddeb72f3e7617f84867388807809ffb7a92a00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.75",
+          "150",
+          "25",
+          "50",
+          "1",
+          "75",
+          "1",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "362c76550132478db1aac2683a242740b7d033121544cedc0ce87b5364cfd5c5",
+      "source_jp": "自身の攻撃を自身の現在体力割合×1.05％アップさせ、敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃35％分の通常追加ダメージ。自身の体力が50％以上の場合、追加ダメージの回数+1。自身の体力が75％以上の場合、追加ダメージの回数さらに+1。自身の体力が100％の場合、追加ダメージの回数さらに+2。\n[クールタイム：40ターン]",
+      "source_sha256": "85dcac79f5ca53ed55fc4d8044f1d796509360e770aaa4396b826193af55700b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12181/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 공격력을 자신의 현재 체력 비율×1.05％만큼 증가시키고, 적에게 자신의 공격력 170％만큼의 피해. 추가로 대상에게 자신의 공격력 35％만큼의 일반 추가 피해. 자신의 체력이 50％ 이상인 경우, 추가 피해 횟수+1. 자신의 체력이 75％ 이상인 경우, 추가 피해 횟수가 추가로 +1. 자신의 체력이 100％인 경우, 추가 피해 횟수가 추가로 +2.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7e60bafd303feb1ce6feb2720ea8b6a5839846acd7ce92bc0eea08f7d284e7a"
+      ],
+      "observation_refs": [
+        "a090f4b608368da5ca3367404b29d2fd5301960a434b197a1936f64ce4ef280b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.05",
+          "170",
+          "35",
+          "50",
+          "1",
+          "75",
+          "1",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7f44e7bf355a07c435e464190b444f1fee5151e7ecd00c1c6478a40061b1f2cc",
+      "source_jp": "自身の攻撃を自身の現在体力割合×0.9％アップさせ、敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃30％分の通常追加ダメージ。自身の体力が50％以上の場合、追加ダメージの回数+1。自身の体力が75％以上の場合、追加ダメージの回数さらに+1。自身の体力が100％の場合、追加ダメージの回数さらに+2。\n[クールタイム：40ターン]",
+      "source_sha256": "e794a2b57dc163f85108ef8c960b2b59fb4bc11903576450178b1b41aaa03c85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12181/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 공격력을 자신의 현재 체력 비율×0.9％만큼 증가시키고, 적에게 자신의 공격력 160％만큼의 피해. 추가로 대상에게 자신의 공격력 30％만큼의 일반 추가 피해. 자신의 체력이 50％ 이상인 경우, 추가 피해 횟수+1. 자신의 체력이 75％ 이상인 경우, 추가 피해 횟수가 추가로 +1. 자신의 체력이 100％인 경우, 추가 피해 횟수가 추가로 +2.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7e60bafd303feb1ce6feb2720ea8b6a5839846acd7ce92bc0eea08f7d284e7a"
+      ],
+      "observation_refs": [
+        "e275958a3ea0c2dab55b66895bf1ab1873be3730b01837eb2dfe69d83cdad86e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.9",
+          "160",
+          "30",
+          "50",
+          "1",
+          "75",
+          "1",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff774093d515d3c9b53d7902ce6235f0cb85f30006245a368388836e5c4f7c63",
+      "source_jp": "自身の攻撃を自身の現在体力割合×1.2％アップさせ、敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃40％分の通常追加ダメージ。自身の体力が50％以上の場合、追加ダメージの回数+1。自身の体力が75％以上の場合、追加ダメージの回数さらに+1。自身の体力が100％の場合、追加ダメージの回数さらに+2。\n[クールタイム：40ターン]",
+      "source_sha256": "49821fcf3d1f99ce23d1d4c5011d6bf0de6d60ee177337c6a6ccf1022b8ceb1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12181/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 공격력을 자신의 현재 체력 비율×1.2％만큼 증가시키고, 적에게 자신의 공격력 180％만큼의 피해. 추가로 대상에게 자신의 공격력 40％만큼의 일반 추가 피해. 자신의 체력이 50％ 이상인 경우, 추가 피해 횟수+1. 자신의 체력이 75％ 이상인 경우, 추가 피해 횟수가 추가로 +1. 자신의 체력이 100％인 경우, 추가 피해 횟수가 추가로 +2.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7e60bafd303feb1ce6feb2720ea8b6a5839846acd7ce92bc0eea08f7d284e7a"
+      ],
+      "observation_refs": [
+        "fa94d94bb10e585593cf741c2b800e67e8c25e090153580b19698687119cacbc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.2",
+          "180",
+          "40",
+          "50",
+          "1",
+          "75",
+          "1",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9889cbd2d017ecdbb496a7f24fde8d73dae35f0f770f1fe38c18e1e79a50b60a",
+      "source_jp": "カンタレラ",
+      "source_sha256": "becc5a864867568f4b29982835180325107f8a5c9483154f1cccc4a39cf33cf4",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11231/level:1/ability_name",
+        "ability:11231/level:2/ability_name",
+        "ability:11231/level:3/ability_name",
+        "ability:11231/level:4/ability_name",
+        "ability:11231/level:5/ability_name",
+        "ability:11231/level:6/ability_name"
+      ],
+      "translation_ko": "칸타렐라",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "becc5a864867568f4b29982835180325107f8a5c9483154f1cccc4a39cf33cf4"
+      ],
+      "observation_refs": [
+        "02fa2a88c7b2d44322e936d4d5dd3aa7318bd8595f35a53d4cc409c586880734",
+        "161c4190e133437926b1fd051f4f85e95c993a1e4603468193fcc2ab6477d9da",
+        "1e429173419d841238ba3bcf0b45d17e8bd03d0ba93b72e659e4bb14f71ca4e0",
+        "7387007bef63f96479a537a5f3fe745a9bf433c345c1375c16aa45d0ee7941e7",
+        "824525e326d2b1308341d8220679828546af91110c6d54d6c4d3dff8ee2978a9",
+        "ae3b268f8b66011590e02dac526b55b99ecfa6242b50c3565e07adfeee0753f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8d13e8d314be2ae4a746a629f8766c8e275dad28eee779bbfdf06b573a3ea312",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに敵に対象の最大体力1.2％分の猛毒効果、20ターン継続。味方のマジシャンの攻撃+24％、継続被害耐性付与、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "373a1177a1d2c171ce88cae30aafd2c9f139a14d97c66a2899e9efcdbcd7f0be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11231/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 또한 적에게 대상의 최대 체력 1.2％만큼의 맹독 효과를 부여하며, 20턴 지속. 아군 매지션의 공격+24％, 지속 피해 내성을 부여하며, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a88ce17a83aed0d5c6eb392e35eece6b949627f15d84393d82d6abc4fc72bfd"
+      ],
+      "observation_refs": [
+        "34f74ce65f730aea893d6f3778dba45b8eb2cd5f1200fa48febe004e59c4bbc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "1.2",
+          "20",
+          "24",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ebc448bd3721ea51984ffea57e582e7c7a4b0ba6ece0adb34e06d1ea8e7dfd76",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに敵に対象の最大体力1.6％分の猛毒効果、20ターン継続。味方のマジシャンの攻撃+32％、継続被害耐性付与、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "193d8dcf84413751d2d652abb587d54a654cfacd8d3b8959691c2881286ce1ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11231/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 또한 적에게 대상의 최대 체력 1.6％만큼의 맹독 효과를 부여하며, 20턴 지속. 아군 매지션의 공격+32％, 지속 피해 내성을 부여하며, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a88ce17a83aed0d5c6eb392e35eece6b949627f15d84393d82d6abc4fc72bfd"
+      ],
+      "observation_refs": [
+        "4f6e0f1e4878cca128e0bb52923d532e707a1d86c4c7915975e8aa94f564db5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "1.6",
+          "20",
+          "32",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f391b9e30a17b27b14b0aa4396c5b6834dcd3729ce60d9f7ac76239ae5fee554",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに敵に対象の最大体力1％分の猛毒効果、20ターン継続。味方のマジシャンの攻撃+20％、継続被害耐性付与、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "ab73fbf18053f5ba30a602c11eac14f4aa3a95297223d07dc004ce6fba92b886",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11231/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 또한 적에게 대상의 최대 체력 1％만큼의 맹독 효과를 부여하며, 20턴 지속. 아군 매지션의 공격+20％, 지속 피해 내성을 부여하며, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a88ce17a83aed0d5c6eb392e35eece6b949627f15d84393d82d6abc4fc72bfd"
+      ],
+      "observation_refs": [
+        "510714c36bfe261b70622049a0a1e013545146eccc57586f71baf0062eeb3f5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "1",
+          "20",
+          "20",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "616cc7ed48ce1b68dad0d6e7fcc060bc26102fa0ef489a7f50c29fa5a66608ac",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに敵に対象の最大体力1.4％分の猛毒効果、20ターン継続。味方のマジシャンの攻撃+28％、継続被害耐性付与、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "dcca2ef0174725505d788eee58f5d313b4a7d98a711872b44b52dc18b3e2e7f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11231/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 또한 적에게 대상의 최대 체력 1.4％만큼의 맹독 효과를 부여하며, 20턴 지속. 아군 매지션의 공격+28％, 지속 피해 내성을 부여하며, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a88ce17a83aed0d5c6eb392e35eece6b949627f15d84393d82d6abc4fc72bfd"
+      ],
+      "observation_refs": [
+        "6dd81a2421d430dd71d435e38e99dd74e64cb8678f5b3a5baca6159fbcf5f87c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "1.4",
+          "20",
+          "28",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9356efc09de61a9d5f59e8172a9c387c9e67a73b0f52324a5d85500593bd422e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに敵に対象の最大体力2％分の猛毒効果、20ターン継続。味方のマジシャンの攻撃+40％、継続被害耐性付与、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "9dc7a39954a623e5316225c84e3bc1304b39168edab6cca38955abfdb6ae29cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11231/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 또한 적에게 대상의 최대 체력 2％만큼의 맹독 효과를 부여하며, 20턴 지속. 아군 매지션의 공격+40％, 지속 피해 내성을 부여하며, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a88ce17a83aed0d5c6eb392e35eece6b949627f15d84393d82d6abc4fc72bfd"
+      ],
+      "observation_refs": [
+        "95c5f04d29e3619f4325028c55b26e905af68b483b9cfc4e00c5c7b4ddbb1567"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "2",
+          "20",
+          "40",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9e4005d9c10e3ce2472cd2eb98573eb8889db447897a282ced8aaed41f456c83",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに敵に対象の最大体力1.8％分の猛毒効果、20ターン継続。味方のマジシャンの攻撃+36％、継続被害耐性付与、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "47aa6f9bf5119b23b7790b5d75bb31e162a7312683d2bb32c49da69b8b669856",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11231/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 또한 적에게 대상의 최대 체력 1.8％만큼의 맹독 효과를 부여하며, 20턴 지속. 아군 매지션의 공격+36％, 지속 피해 내성을 부여하며, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a88ce17a83aed0d5c6eb392e35eece6b949627f15d84393d82d6abc4fc72bfd"
+      ],
+      "observation_refs": [
+        "ab570af455ce004b91720b0b2f5a18443b4f25a5ef88284e47f3a6b30f0090d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "1.8",
+          "20",
+          "36",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

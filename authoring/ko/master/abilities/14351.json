@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5ae71ba7f999b9a6ff8e2726f313456230407549ab357d0aeb19ceb95cfaf49b",
+      "source_jp": "バイタルアサイン",
+      "source_sha256": "d76b46cf55a1f7220dd6438d77661a5107cf8016fd60899fec9806ee6d73e471",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14351/level:1/ability_name",
+        "ability:14351/level:2/ability_name",
+        "ability:14351/level:3/ability_name",
+        "ability:14351/level:4/ability_name",
+        "ability:14351/level:5/ability_name",
+        "ability:14351/level:6/ability_name"
+      ],
+      "translation_ko": "바이탈 어사인",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d76b46cf55a1f7220dd6438d77661a5107cf8016fd60899fec9806ee6d73e471"
+      ],
+      "observation_refs": [
+        "13b9de1b13795eb14cc3a0a9cae3d95959a08236a64c84672e7812d04cfb65a0",
+        "1c5477c468593f0522a248bb3b9f9cf82349435d544823e585abec4fe92cb979",
+        "4a9eca9d009e592de6f45a44ce00ded1d1a15461fdd7c47fd6d05ff962da5216",
+        "8b84e5fec350ca8ed8a6bd3e555551149329e9bf8d8f4c3a82af2987c63213e5",
+        "a78e590088bced1f6c8d62a02edb60cc0f58f21789e9b9afc60bbd41ce4e9b71",
+        "e96a03c7d6093b5b6a534f73eadc69d49c05bf7b460193888d4433c0d6592a43"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "08c717c872bda54c66c063302246f71e57c2f9d7ed5f19e004b13f85c8c2a1ef",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃160％分の追加ダメージ×3。\n・自身の最大体力7％分の猛毒を付与する。7ターン継続。\n[クールタイム：72ターン]",
+      "source_sha256": "69b3014677c437dfc1f11afbe6d58ac2c23f0a028b10e9f2cb72c23c97da0984",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14351/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n루나 스트라이크 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 160%만큼 추가 피해 ×3.\n・자신의 최대 체력 7%만큼 맹독 부여. 7턴 지속.\n[쿨타임: 72턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1b30ff9b12d5b777f55fa0c6975d3eb80fb74db4a69238d69d05e56a99b4372f"
+      ],
+      "observation_refs": [
+        "f269637a789ed891aec8ab54f5425907a5fb4d55bf3212cd487755dc22d527b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "160",
+          "3",
+          "7",
+          "7",
+          "72"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4901b29b47d8a909031394662820d0b21c131df6842395a51ce59bb035fcb9f0",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、「カルテ」を所持している敵に下記の効果を\n発動。\n・自身の攻撃110％分の追加ダメージ×3。\n・自身の最大体力4.5％分の猛毒を付与する。5ターン継続。\n[クールタイム：72ターン]",
+      "source_sha256": "e5222eb627f3c0cd9b7aa75b5fe0811fa4a87febf841198df491e7c8a0fde932",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14351/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 「카르테」를 보유한 적에게 다음 효과를\n발동.\n・자신의 공격 110％만큼의 추가 피해×3.\n・자신의 최대 체력 4.5％만큼의 맹독을 부여. 5턴 지속.\n[쿨타임: 72턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d0fe92eca497d505d00eb89a24a01b184e39b9c81cef3686a26f70acfc804e54"
+      ],
+      "observation_refs": [
+        "4e48c74c8a8e862b34dea52285c0ff5523cba8cfe82e7d40eac827e3e7539e77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "110",
+          "3",
+          "4.5",
+          "5",
+          "72"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "67d6d7e174934eef8c92c1c0c1a8b01c41019505811c4fe8dbde579552a1ec7c",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃80％分の追加ダメージ×3。\n・自身の最大体力3.5％分の猛毒を付与する。4ターン継続。\n[クールタイム：72ターン]",
+      "source_sha256": "5fecb0a0db05b5927d0e82d85885a9e2200e619aa3bbb106abc81adbf22d696a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14351/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n루나 스트라이크 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 80%만큼 추가 피해 ×3.\n・자신의 최대 체력 3.5%만큼 맹독 부여. 4턴 지속.\n[쿨타임: 72턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1b30ff9b12d5b777f55fa0c6975d3eb80fb74db4a69238d69d05e56a99b4372f"
+      ],
+      "observation_refs": [
+        "873256140f474400548232387165942164cf37903d90a065dc163e04c8962146"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "80",
+          "3",
+          "3.5",
+          "4",
+          "72"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d6ba1acaa824cc2e34f4dcb39bd1b622b8ce0bd4c2e1eb744392d46d46506e00",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃120％分の追加ダメージ×3。\n・自身の最大体力5％分の猛毒を付与する。5ターン継続。\n[クールタイム：72ターン]",
+      "source_sha256": "ed915de7f9b048cd36d7fbd12f2d80d9a9f5ced8c1cb0a3339ba037bb524a108",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14351/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n루나 스트라이크 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 120%만큼 추가 피해 ×3.\n・자신의 최대 체력 5%만큼 맹독 부여. 5턴 지속.\n[쿨타임: 72턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1b30ff9b12d5b777f55fa0c6975d3eb80fb74db4a69238d69d05e56a99b4372f"
+      ],
+      "observation_refs": [
+        "93c10b9da002ce852c089078d48a971a93f7054ed893afb58dffbf8d7a326606"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "120",
+          "3",
+          "5",
+          "5",
+          "72"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4c609894142ab81382f43a52c71043caec777cf7f9227027881d12de2c35296",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃100％分の追加ダメージ×3。\n・自身の最大体力4％分の猛毒を付与する。4ターン継続。\n[クールタイム：72ターン]",
+      "source_sha256": "ef2a4e7de4b6110917ca6444db491fe99971dbf70fca2e6b5851643627dbe8cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14351/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n루나 스트라이크 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 100%만큼 추가 피해 ×3.\n・자신의 최대 체력 4%만큼 맹독 부여. 4턴 지속.\n[쿨타임: 72턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1b30ff9b12d5b777f55fa0c6975d3eb80fb74db4a69238d69d05e56a99b4372f"
+      ],
+      "observation_refs": [
+        "b9037c1cadddb17f989d3bea033fe0f9860a35bf7378ccb22f7a5926a3e832ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "100",
+          "3",
+          "4",
+          "4",
+          "72"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a039f6969c2a124c0a689baab2314d5c23afcb80707e3807d5c4c271878dc9a",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、「カルテ」を所持している敵に下記の効果を\n発動。\n・自身の攻撃140％分の追加ダメージ×3。\n・自身の最大体力6％分の猛毒を付与する。6ターン継続。\n[クールタイム：72ターン]",
+      "source_sha256": "74da5e993c75bec8449119950bee8f8ce77be4f6a4249b9c9459e729eb70ee2e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14351/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 「카르테」를 보유한 적에게 다음 효과를\n발동.\n・자신의 공격 140％만큼의 추가 피해×3.\n・자신의 최대 체력 6％만큼의 맹독을 부여. 6턴 지속.\n[쿨타임: 72턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d0fe92eca497d505d00eb89a24a01b184e39b9c81cef3686a26f70acfc804e54"
+      ],
+      "observation_refs": [
+        "e578ceac9206e6d8349a64e9f2bce36e603ae29675f2dddeac6fbbb7786505a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "3",
+          "6",
+          "6",
+          "72"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

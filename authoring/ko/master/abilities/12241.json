@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d37c5406ab614d0993b81d841b403a6e1ddb5a4cb91741f674a8a86673e0abde",
+      "source_jp": "トランスクロー",
+      "source_sha256": "ae40f6d25a8d1b21e95746387a1e238e488820309f4406849378fd4b1494208e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12241/level:1/ability_name",
+        "ability:12241/level:2/ability_name",
+        "ability:12241/level:3/ability_name",
+        "ability:12241/level:4/ability_name",
+        "ability:12241/level:5/ability_name",
+        "ability:12241/level:6/ability_name"
+      ],
+      "translation_ko": "트랜스 클로",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2935a2cfdef8c475af266a9ffcfff9d7cce07fbcb3287b82d13f835f0ef992e8",
+        "6c7631e2b02d3564433bcdb3669afe933d2bc1eb3b48f3ff9904a3123318e878",
+        "6d704d2148330340cfb54e1610cbdfe008e9f9e0bd88e9a5ced37ff8f084423e",
+        "bbe5baeb2ab353884e6d74fab980be86b116d796476fc8a1ee75f99b8cf1c052",
+        "db88bb0186f340b7b6e16272f24fe196e8f97e6fab4c90932f8fa631794fd196",
+        "f70694ed23a76f6634c29c1768414ac1cc5c766e9915ac70c961a2429fe0aaea",
+        "ff237e32a9d979bdc346a9671c7b82750ca9f22e01489dce7d689e3c5eddf116"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "279de183ebd7ed7b7123c255423a26b66ccb737e567b84d01f0e4157f0d3bf01",
+      "source_jp": "トランスクロー",
+      "source_sha256": "ae40f6d25a8d1b21e95746387a1e238e488820309f4406849378fd4b1494208e",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12241/level:1/ability_name",
+        "ability:12241/level:2/ability_name",
+        "ability:12241/level:3/ability_name",
+        "ability:12241/level:4/ability_name",
+        "ability:12241/level:5/ability_name",
+        "ability:12241/level:6/ability_name"
+      ],
+      "translation_ko": "트랜스 클로",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2935a2cfdef8c475af266a9ffcfff9d7cce07fbcb3287b82d13f835f0ef992e8",
+        "6c7631e2b02d3564433bcdb3669afe933d2bc1eb3b48f3ff9904a3123318e878",
+        "6d704d2148330340cfb54e1610cbdfe008e9f9e0bd88e9a5ced37ff8f084423e",
+        "bbe5baeb2ab353884e6d74fab980be86b116d796476fc8a1ee75f99b8cf1c052",
+        "db88bb0186f340b7b6e16272f24fe196e8f97e6fab4c90932f8fa631794fd196",
+        "f70694ed23a76f6634c29c1768414ac1cc5c766e9915ac70c961a2429fe0aaea",
+        "ff237e32a9d979bdc346a9671c7b82750ca9f22e01489dce7d689e3c5eddf116"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ea4339cbddc6a10b40282a82143f5d5c1b77f1cfa6be37a636350775da4eba2e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃24％分の通常追加ダメージ×5回、対象が魅了状態の場合、追加ダメージの回数2倍。味方全体の攻撃+24％、会心率+15％、6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "ff120f860113c051f2460d168af480a405d4c67eae70121ab5b696a1679373d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12241/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해를 준다. 또한 대상에게 자신의 공격 24%만큼의 일반 추가 피해를 5회 주며, 대상이 매료 상태인 경우 추가 피해 횟수 2배. 아군 전체의 공격 +24%, 치명률 +15%, 6턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c4bba97e90ca312108c371c1f0cba7f0f7174c723c6e46d32fae4ea6d6fe78a"
+      ],
+      "observation_refs": [
+        "094b05f9fcccdd337b36ac4f71c7348c3c6419340e318c54b5d7c9f8f138dcb6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "24",
+          "5",
+          "2",
+          "24",
+          "15",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4775df2fd1c5680bdc03e3cda31b363c414f70b0741eae0463327c043157640f",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃40％分の通常追加ダメージ×5回、対象が魅了状態の場合、追加ダメージの回数2倍。味方全体の攻撃+40％、会心率+25％、6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "3b51f94ea624867ce9a87f37f3bd363ef22c0891a5589feb085bd4310ef910dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12241/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해를 준다. 또한 대상에게 자신의 공격 40%만큼의 일반 추가 피해를 5회 주며, 대상이 매료 상태인 경우 추가 피해 횟수 2배. 아군 전체의 공격 +40%, 치명률 +25%, 6턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c4bba97e90ca312108c371c1f0cba7f0f7174c723c6e46d32fae4ea6d6fe78a"
+      ],
+      "observation_refs": [
+        "469b8271883a24048d7affa7e11f539978415cac3cfb61042ddc5164c3b0efe1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "40",
+          "5",
+          "2",
+          "40",
+          "25",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4e82d5cbf85599ade4d0e14665b83a19f01307c9d37b65006dcf73df6bbdd97",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃20％分の通常追加ダメージ×5回、対象が魅了状態の場合、追加ダメージの回数2倍。味方全体の攻撃+20％、会心率+12.5％、6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "a91af04616df68de82b4bff91d06a6cc8ca543fd8429b37c0768d0b7d05024ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12241/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해를 준다. 또한 대상에게 자신의 공격 20%만큼의 일반 추가 피해를 5회 주며, 대상이 매료 상태인 경우 추가 피해 횟수 2배. 아군 전체의 공격 +20%, 치명률 +12.5%, 6턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c4bba97e90ca312108c371c1f0cba7f0f7174c723c6e46d32fae4ea6d6fe78a"
+      ],
+      "observation_refs": [
+        "5206c2ecda9b33d6e271ab70fd3f02f9ba2d008ab34727aad2928851f9b9571a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "5",
+          "2",
+          "20",
+          "12.5",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4a37a52f771606751a4d55468fca4427cd2b2e572205739d2cea84ed3229c971",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃36％分の通常追加ダメージ×5回、対象が魅了状態の場合、追加ダメージの回数2倍。味方全体の攻撃+36％、会心率+22.5％、6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "57223941993437010a914e2d5419925b51404f6ddef23b5e5514d6e71b20f5f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12241/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해를 준다. 또한 대상에게 자신의 공격 36%만큼의 일반 추가 피해를 5회 주며, 대상이 매료 상태인 경우 추가 피해 횟수 2배. 아군 전체의 공격 +36%, 치명률 +22.5%, 6턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c4bba97e90ca312108c371c1f0cba7f0f7174c723c6e46d32fae4ea6d6fe78a"
+      ],
+      "observation_refs": [
+        "61a8c6779b18087ba6431b91b844b1eba23ffb706815ab4dcb14113610a4d8e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "36",
+          "5",
+          "2",
+          "36",
+          "22.5",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e40ccefd69cc3a2bb65c73e73bebe0c208fbf8f6c7d7710129ce313b83f14d87",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃28％分の通常追加ダメージ×5回、対象が魅了状態の場合、追加ダメージの回数2倍。味方全体の攻撃+28％、会心率+17.5％、6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "5101466ec6aa847ede8a553cace6dd83dfda20a4e1995e4c2994c73a2fa069f7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12241/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해를 준다. 또한 대상에게 자신의 공격 28%만큼의 일반 추가 피해를 5회 주며, 대상이 매료 상태인 경우 추가 피해 횟수 2배. 아군 전체의 공격 +28%, 치명률 +17.5%, 6턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c4bba97e90ca312108c371c1f0cba7f0f7174c723c6e46d32fae4ea6d6fe78a"
+      ],
+      "observation_refs": [
+        "9a423b6127f44535ac6509fcfbf5a552aaed42abe7cdf18f830f095d01b111b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "28",
+          "5",
+          "2",
+          "28",
+          "17.5",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2dc6971131ef24289ab8c4d1646cd2ff5c493029b556488a3a2e1545b40f31b2",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃32％分の通常追加ダメージ×5回、対象が魅了状態の場合、追加ダメージの回数2倍。味方全体の攻撃+32％、会心率+20％、6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "94a61fa2712f0093dd92f2b41f3f90f3a41f5410a0966611f445ecad8605e30a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12241/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해를 준다. 또한 대상에게 자신의 공격 32%만큼의 일반 추가 피해를 5회 주며, 대상이 매료 상태인 경우 추가 피해 횟수 2배. 아군 전체의 공격 +32%, 치명률 +20%, 6턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c4bba97e90ca312108c371c1f0cba7f0f7174c723c6e46d32fae4ea6d6fe78a"
+      ],
+      "observation_refs": [
+        "f00bc34b429ef4aeee827ca70ceb64e48d5c647efd5b6ce2d71c422c5e121212"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "32",
+          "5",
+          "2",
+          "32",
+          "20",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

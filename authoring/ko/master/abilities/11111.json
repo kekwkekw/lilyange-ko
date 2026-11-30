@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "74a05317c3819292c9819c34d7a81a7b5616ed04d00f2bd3442365f6a87b87c9",
+      "source_jp": "自由魔法研究・攻撃部門",
+      "source_sha256": "e213899edaa67b4041399ac32530c6b1e2bb4ed46f816a53078cf967a956f62f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11111/level:1/ability_name",
+        "ability:11111/level:2/ability_name",
+        "ability:11111/level:3/ability_name",
+        "ability:11111/level:4/ability_name",
+        "ability:11111/level:5/ability_name",
+        "ability:11111/level:6/ability_name"
+      ],
+      "translation_ko": "자유 마법 연구·공격 부문",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e213899edaa67b4041399ac32530c6b1e2bb4ed46f816a53078cf967a956f62f"
+      ],
+      "observation_refs": [
+        "418ebf6e26ea0710a93550e8f3e0f33b3fe1c6595e1791bc6d2eb37e4486a11f",
+        "48a045467bea208562239461eca3028f34fe3bdc1972d4a66a043f7d7a473386",
+        "71030cc97f8f458454cbdc88f25c9e1399b2cfbd5ee05a801e2c85ce2e58ecfa",
+        "80eb237384c4901661a5e2c29b85faa6aa2707a61851be9c5252938e30086a98",
+        "b0597ca9352db79559d4a8c2fe78aac6a2cae282f8c878aeb084af380567de1c",
+        "bd4a386e0e8b0d427d2b362bfe952fa143c6e75e4aeb10f5efb5a4a942895fc7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7e78f361a2bde3f332340def9ca60810626623316841289015982cf968179a9f",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃55％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数3倍。\n[クールタイム：35ターン]",
+      "source_sha256": "6a81799e77e051fae59819bd422e0d00ab5628ac81cbd5532a1318ffaecf27a6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11111/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 해당 적에게 자신의 공격 55％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 3배.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e3c4b6c115e0318864c89157e8b9a11a454bf1f6a18ee66b7134c65c443c36d1"
+      ],
+      "observation_refs": [
+        "88d4f439eb10552ae7d69b4a29a4b4eb50fe35f54e43663786f38cd352297029"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "55",
+          "3",
+          "50",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4d64eeae0ddcd9924739052670caa0a1aff5963b9ad7260f6d67f3a0eeda13a4",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃70％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数3倍。\n[クールタイム：35ターン]",
+      "source_sha256": "b18dab0f4cb36ae9dafb723992e607d7f0182801edf09ef7b4dc8c06ba7beb9a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11111/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 해당 적에게 자신의 공격 70％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 3배.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e3c4b6c115e0318864c89157e8b9a11a454bf1f6a18ee66b7134c65c443c36d1"
+      ],
+      "observation_refs": [
+        "938e34726883901676da70472a5bb3f5223a898f708b4030c6058350072a0c00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "70",
+          "3",
+          "50",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39f0bd7133f9b70951b04f166f33456d84d0e59617e499ecafb9261c359edc87",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃50％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数3倍。\n[クールタイム：35ターン]",
+      "source_sha256": "23f767bd851dafea13ca522f26dfa655b1e47a9d0e808b0e6ccb864affc207ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11111/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 해당 적에게 자신의 공격 50％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 3배.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e3c4b6c115e0318864c89157e8b9a11a454bf1f6a18ee66b7134c65c443c36d1"
+      ],
+      "observation_refs": [
+        "be524f4f3bd74d5e207f496d84b1f0c26246538cec547e9eb838860a62860b9b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "3",
+          "50",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "476f7f21910c92ebc976576f474dd4e3eb035bdae52cc190e7474aa350aa2955",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃75％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数3倍。\n[クールタイム：35ターン]",
+      "source_sha256": "bcb3915220e9234c5430e12b85bda48798e78554159f5bc7d0fda27e81c03b3a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11111/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 해당 적에게 자신의 공격 75％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 3배.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e3c4b6c115e0318864c89157e8b9a11a454bf1f6a18ee66b7134c65c443c36d1"
+      ],
+      "observation_refs": [
+        "f5019054aec5222b98ad3d41bcb4a740f1604cae21aa6678cca77af969694d56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "75",
+          "3",
+          "50",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6fa1b38c0fc572155027bb532a9fc69da64939e4f10792de3695c520c305a1b5",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃60％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数3倍。\n[クールタイム：35ターン]",
+      "source_sha256": "678c337b1611c136718aa1ec232268ec3d5d9810936a138e6c7cc150976a685d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11111/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 해당 적에게 자신의 공격 60％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 3배.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e3c4b6c115e0318864c89157e8b9a11a454bf1f6a18ee66b7134c65c443c36d1"
+      ],
+      "observation_refs": [
+        "e9dd4fb1d99f7b44822c712c1343464ca3e3d84a68583caff1b90428252889bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "60",
+          "3",
+          "50",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7df6d71b34a18e07cce31ba0630fee12d6fe17c87c7693c9071c0ffd7dae199",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃65％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数3倍。\n[クールタイム：35ターン]",
+      "source_sha256": "b571c6470e261331bd89b5c97d22d0c52a4e57b61e105f55329f2963800d25f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11111/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 해당 적에게 자신의 공격 65％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 3배.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e3c4b6c115e0318864c89157e8b9a11a454bf1f6a18ee66b7134c65c443c36d1"
+      ],
+      "observation_refs": [
+        "fea0bf771e63d3f584fc111ef0b1cebf4970fea2c90e96a9defc69b5273d28c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "65",
+          "3",
+          "50",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

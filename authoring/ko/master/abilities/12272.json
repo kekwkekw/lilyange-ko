@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b17602a1c76cccdb017e87eb463720096bc3d1cfd0ba17bbde31ddcea46281b8",
+      "source_jp": "わらわ特製じゃ！",
+      "source_sha256": "946fcac51ae727e340d2f4ed9d4fb0c51a069cb6081be093c4348b6cd43de775",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12272/level:1/ability_name",
+        "ability:12272/level:10/ability_name",
+        "ability:12272/level:2/ability_name",
+        "ability:12272/level:3/ability_name",
+        "ability:12272/level:4/ability_name",
+        "ability:12272/level:5/ability_name",
+        "ability:12272/level:6/ability_name",
+        "ability:12272/level:7/ability_name",
+        "ability:12272/level:8/ability_name",
+        "ability:12272/level:9/ability_name"
+      ],
+      "translation_ko": "이 몸의 특제작이니라!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "946fcac51ae727e340d2f4ed9d4fb0c51a069cb6081be093c4348b6cd43de775"
+      ],
+      "observation_refs": [
+        "384f333e9cf8f9791e097d0bdbb677dd5b96e28659220df0ac0a5324cc1e8ccd",
+        "3c9198d32e4ca4114acad9927e586d2548887af0efc68aa89031775916107f13",
+        "3e5e6c4927c47c3b9ef29401bbc269673c4e27f51ffed46aad2650b1cd072692",
+        "66104cec8b91f7c510ffebd409b95af1df8cae8c6d53c19031b8249d503b8ac3",
+        "7f86b85dce0a5084183453017a480186314e5385bbb7c4ac94c302716ddafa15",
+        "805a2697258c28b5ceac0f9d490763b0c15a1132ac3d2d228d4975933e37e520",
+        "88a11ecc916c4fb96d8dd54cad86309ee73cd690a4c9edb3bdcfe47f105bc1ca",
+        "99786c564f3f405dc9dd617edb7744d85b6480dec0326e047d37c79679a4eb5c",
+        "d295bbd9ddffc192163a4774d74ab9b4a78aa0e4c7f1780be248d159f2878c9b",
+        "f694731a1aa0afd8e1395a2686188f7b92019ccd62c10067d79418d8ca6f7928"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a685fd3e1d71492a75a31b84134f371355f1348ed36db94b570326a3cff7193",
+      "source_jp": "通常行動後、対象の防御を1.5％×味方のストライカーの人数分ダウン、8ターン継続。さらに味方のストライカーが5人以上の場合、対象がストライカーから受けるダメージ10％アップ、8ターン継続。",
+      "source_sha256": "7d6a784bea2a047d75d857a7348397567e8cc4316958aa65f6ccd3ba1fa175f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:4/effect_description",
+        "ability:12272/level:5/effect_description",
+        "ability:12272/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상의 방어력을 1.5% × 아군 스트라이커 수만큼 감소, 8턴 지속. 또한 아군 스트라이커가 5명 이상인 경우 대상이 스트라이커에게 받는 피해 10% 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b078d632443ac9a27ae35b7b1032e81d376bc7f0efa5fac2b4f71b05d99af4f4"
+      ],
+      "observation_refs": [
+        "0b0cd4cfb398d121e375dc3df72bdaaf61cdbf00bc5369afa02fc56354f2dcc0",
+        "7b866082a4812ef667494e4793ebe091f9014bc921a50ceb9f2e064c682c4578",
+        "f483065bd5daaefa49286b0672e8ad0168bb77f40b7b814e8916db64c04401d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "8",
+          "5",
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1392707943d79287fbfab50fd51e4a2526b1d3c66b67cc1a58725d0621c0312a",
+      "source_jp": "通常行動後、対象の防御を3％×味方のストライカーの人数分ダウン、8ターン継続。さらに味方のストライカーが5人以上の場合、対象がストライカーから受けるダメージ20％アップ、8ターン継続。",
+      "source_sha256": "60ea6c8aef586f00a03dc529f16e4369918b67a92177015adadb70081900847b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상의 방어력을 3% × 아군 스트라이커 수만큼 감소, 8턴 지속. 또한 아군 스트라이커가 5명 이상인 경우 대상이 스트라이커에게 받는 피해 20% 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b078d632443ac9a27ae35b7b1032e81d376bc7f0efa5fac2b4f71b05d99af4f4"
+      ],
+      "observation_refs": [
+        "1a008bda4776833ef57bb2714b49ce973ec0aacda221eb9cd998047cb8bce172"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8",
+          "5",
+          "20",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46670384635053b61c2003058d4f30606175433bf0d6c9b5cc8e5188a48f270a",
+      "source_jp": "通常行動後、対象の防御を1％×味方のストライカーの人数分ダウン、8ターン継続。さらに味方のストライカーが5人以上の場合、対象がストライカーから受けるダメージ5％アップ、8ターン継続。",
+      "source_sha256": "8de4463008cef4daba6e7e43f30401680d015e093a7b45bc731fd4f797deca27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:1/effect_description",
+        "ability:12272/level:2/effect_description",
+        "ability:12272/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상의 방어력을 1% × 아군 스트라이커 수만큼 감소, 8턴 지속. 또한 아군 스트라이커가 5명 이상인 경우 대상이 스트라이커에게 받는 피해 5% 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b078d632443ac9a27ae35b7b1032e81d376bc7f0efa5fac2b4f71b05d99af4f4"
+      ],
+      "observation_refs": [
+        "4876af5c2ca4f2a7cebcc9b09cb9750a8b01a64f7215656ad684af897f751615",
+        "9d8df0c8ff82079f490fae70b8fa92b5925e57766e5b3de31bc2596815517dcc",
+        "e075e340608fe1295d2e3af18e813b2e06babd4db0aebf7c1fe6800326989843"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "8",
+          "5",
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d454f8396afecb62c93e2fc3347d48ed7ddbb969bbfd8f01d6e76320c2dc9268",
+      "source_jp": "通常行動後、対象の防御を2％×味方のストライカーの人数分ダウン、8ターン継続。さらに味方のストライカーが5人以上の場合、対象がストライカーから受けるダメージ15％アップ、8ターン継続。",
+      "source_sha256": "5cda046bd844c8a102372192c1ccc71976634f4c8577bab1cd9167a9a366f428",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:7/effect_description",
+        "ability:12272/level:8/effect_description",
+        "ability:12272/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상의 방어력을 2% × 아군 스트라이커 수만큼 감소, 8턴 지속. 또한 아군 스트라이커가 5명 이상인 경우 대상이 스트라이커에게 받는 피해 15% 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b078d632443ac9a27ae35b7b1032e81d376bc7f0efa5fac2b4f71b05d99af4f4"
+      ],
+      "observation_refs": [
+        "577780829c1aa3712111150699f624c1405695101c85f8556a94bdc91dc9c149",
+        "a008e5bb2ed8dbb70ab7b472c79fb8468f32525eea399eaf90b3d9c4e81c893c",
+        "ce364e92f7488e6e31900d1aa3a66d7223025fb8b51e6568846c2f0a249830b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "8",
+          "5",
+          "15",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1ef44ef5cd4722762b75858ed0f15768def16a53467d986f2cd9e9110ae87ac3",
+      "source_jp": "通常行動後、対象に自身の攻撃29％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "5e84e685e28a7e9d729e8c0b39c7b5c6d5037a9b5f30ea547034acb56c0c5424",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 29% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "14b0455618f4b6c1d93fc48c152a47452289bed86e5f036d73572618c6670795"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "29",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8f12958d080352d214443ac5995a59ba86b36fca8f35d48be79e6cd6e1eac937",
+      "source_jp": "通常行動後、対象に自身の攻撃35％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "cff329777ea706e19a2abaf9952219b02b63c13279e016d78649e07084f929a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 35% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "46a56828d840ea33cffddaa0887125e494e0c35fd0849ce100df230f72bb5854"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c8f5a01342c6b6eff25ebcd497a01368181e6444f005c60a448cefba774f52ac",
+      "source_jp": "通常行動後、対象に自身の攻撃19％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "4cf90b04298b1f13e94c8f19daa58546ed13f5314011fd34e739525f3bdaed4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 19% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "5b33dcd4d80446fe5e9046fefc76ae9c343977d704ca38136b9a29ad4d8b8a1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f87a4f2090814575e81943a9a00fd80cdec10e67794d637a22c42b59ff9126c",
+      "source_jp": "通常行動後、対象に自身の攻撃25％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "aee101de47bd79314d6fa07affc4af0ef23a65c166bea4944a610f35cf4d2313",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 25% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "761984641627a86fc2420e44b9d4c41681758366e556452200a5e119b9ea7dee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65306900755080de1e9442144da944cdbed7d11c54d7720563908df1e87ad266",
+      "source_jp": "通常行動後、対象に自身の攻撃17％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "ddf67410650c18e7b130cf4e024bbd631d7dd1add8a07fdc3ca16ca2b719ced2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 17% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "79fb070464f51fe7ef8a3a588bb165f8e5ba69ccc1e629844d542f7eedf3911e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "077662fd9e3086448fa49f403ffb3b3e8139f77f1ea1f1a7d90fdf7b6e4d197b",
+      "source_jp": "通常行動後、対象に自身の攻撃27％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "606f9e785341ac76f43a9549336dd591c71f287c0aff2ab222817bcebb87ac28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 27% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "87877aaf3233512f269ab108ff80783af1ba46461eb9b8a18c3bf18b7e112ce4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a5b117a58d6bfdd8d88ad00f329591fe4c7eb8fae3563a933550665210a2fb31",
+      "source_jp": "通常行動後、対象に自身の攻撃33％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "e40017fad8d4d6f4e3fc95a3efea70b2a2af9d53766f3b68bf9b84d20ba6e20f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 33% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "963d4a6517e8d45a3208c067e3948262d8a33e5b2b32e34ec366334f46146878"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "33",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "40f9373f6a03869bf0805e053605ccc4e229b3337b37a949d4caca6ef24dd3d7",
+      "source_jp": "通常行動後、対象に自身の攻撃31％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "64179f554c0b3f94f08130a777bdc665b1bc864dcc680ca8d6174ed555a44f81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 31% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "a6317139485ba5e389850f86ce9a61d1ac8e17ca57ccd9e6792ba605bfa1b2d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "31",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "87b1a8aa90bc12556dc755afad8b4fbcf7a01274e792412879e85467480e3293",
+      "source_jp": "通常行動後、対象に自身の攻撃21％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "7d2fa589da0cdb9993fbf461e5823a18e2b03f9cdc60ca22458b5fe4b12e8473",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 21% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "c8d167dbde5488383e1f8320e5b2186f3e6076c8c4b61c5c46ab432fa8cb692c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "18aa207ce53fa1f44e03973838c9887b40160aa9813123f60535d72bd9693e77",
+      "source_jp": "通常行動後、対象に自身の攻撃23％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "d55eb59f0eee8fd190682486f28dbc6018a2c70253e95ff3d8f05dc2e23b02fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 자신의 공격력 23% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "28e4ca1a953fa8fec4713129ee95623a7efd19fc6b2cb4a7bb1bfad15dbc35ec"
+      ],
+      "observation_refs": [
+        "fb09e9a27de6e616af5e2f64c950a84a9a7602c5dcfbe7dc4aee820294133b98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb7dad36843a2ab6dd12abc98d54a919d4c4645930e1c34ab026abd23cbb74c5",
+      "source_jp": "通常行動後、対象に魅了効果、6ターン継続。さらに対象の能力強化効果2個解除。",
+      "source_sha256": "447df46f71f8379a9a5c7a6c333f4b3728348d2dd271eb57f95d52e88f361e28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:7/effect_description",
+        "ability:12272/level:8/effect_description",
+        "ability:12272/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 매혹 효과를 부여, 6턴 지속. 또한 대상의 능력 강화 효과를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60f1b9a13e1e99bd986d9f99f47d1b94c6fe2267d6c5bad5ba751485c7c6e499"
+      ],
+      "observation_refs": [
+        "028effd4ac3ea4d34a51cc7531391f327384024e5cbfaec672df559ca058e770",
+        "1a6406a12efa9c1f5a39f150777b00b3441a4d7bec1779937423a596b88828d7",
+        "2955e4a49148f4dcc2b5a81741f090b7dd5d39e4c5a781f926249a881a560c3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a66bb75159f7393892aeafa6f7126cc451c1f43f411c0bbc2f044c16e9881669",
+      "source_jp": "通常行動後、対象に魅了効果、5ターン継続。さらに対象の能力強化効果1個解除。",
+      "source_sha256": "8b6f72ff667fea173ca9e642227da0b91caecaeed35cd661ebf2201fd1fab814",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:4/effect_description",
+        "ability:12272/level:5/effect_description",
+        "ability:12272/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 매혹 효과를 부여, 5턴 지속. 또한 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60f1b9a13e1e99bd986d9f99f47d1b94c6fe2267d6c5bad5ba751485c7c6e499"
+      ],
+      "observation_refs": [
+        "0d6b882dc4df830ad84903de2efdc9b58d035c66405d602d08f97f03de63cbe7",
+        "38e1071627554954c0d2203db9b05a4bc6468286967c215f5933a9e6261ce7fd",
+        "d26611dc1b3a1cb6237bb810b915c20fb694152a07e63f52489367b2ca7e07be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "94aab0b308146341b644f78077a22de28e9bfb77ed7d2a12573c7602aa4839ae",
+      "source_jp": "通常行動後、対象に魅了効果、4ターン継続。さらに対象の能力強化効果1個解除。",
+      "source_sha256": "7b06672fa4ce92e065019a73a46fb026d0fdc7e00d524f64db284908e8c40660",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:1/effect_description",
+        "ability:12272/level:2/effect_description",
+        "ability:12272/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 매혹 효과를 부여, 4턴 지속. 또한 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60f1b9a13e1e99bd986d9f99f47d1b94c6fe2267d6c5bad5ba751485c7c6e499"
+      ],
+      "observation_refs": [
+        "11329b12261833e8262cf41535c762de0c507f5d7626a94be6b330f4b99855df",
+        "58c14dc02680a180148af50e89d7a3b460a7f400c0c0798e559402032ca1410d",
+        "be3be5e721fb3fc52ec4f35068a574980e55d06abca8a1d62d30074b8e5098ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "046aa388a85e02c48a3eecf04dc4f5c6163f459f01a7cc12c93c40e711ed1a66",
+      "source_jp": "通常行動後、対象に魅了効果、8ターン継続。さらに対象の能力強化効果2個解除。",
+      "source_sha256": "120e52586ddf9fa576c2d0c68b689bed3091b8c87c0558fe0fdc6a1dddfa9326",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12272/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 매혹 효과를 부여, 8턴 지속. 또한 대상의 능력 강화 효과를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60f1b9a13e1e99bd986d9f99f47d1b94c6fe2267d6c5bad5ba751485c7c6e499"
+      ],
+      "observation_refs": [
+        "2a4f8c462b2be93c1b89afa139bba93fd1f913954e87f209fa469fe93767aa86"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

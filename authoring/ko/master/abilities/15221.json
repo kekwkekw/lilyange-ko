@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b567bb0188618edfe78974180636e874a69c5a8305aaa6fb5513f25526ed2230",
+      "source_jp": "ビーチサイド・パーバー",
+      "source_sha256": "c2d9ed1bec68cef6420f5b01fca0e43340bb3640771f483a4d9e40ee8fa82c49",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15221/level:1/ability_name",
+        "ability:15221/level:2/ability_name",
+        "ability:15221/level:3/ability_name",
+        "ability:15221/level:4/ability_name",
+        "ability:15221/level:5/ability_name",
+        "ability:15221/level:6/ability_name"
+      ],
+      "translation_ko": "비치사이드 퍼버",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "c2d9ed1bec68cef6420f5b01fca0e43340bb3640771f483a4d9e40ee8fa82c49"
+      ],
+      "observation_refs": [
+        "19e4e733872239f83747b53ab7d8fc94690143ca5714347eeee9efe5a23a59b8",
+        "42b8dd6761feb428980aabfdf45f5f057c8783259d710f92efa1b963da3cf13c",
+        "6b5d96326fc67c72ea295a83c61d9b634ed6e0ff84190b8810db43b6726d599b",
+        "83a4cd5e699e380044cd80596f915d040255fba8f60f6079789787afd28b3c96",
+        "9f66e85f492374246c8f90d16901ceb9331ce9c58261ce1fd6255db1643fc785",
+        "cd8586ba714752bab1b545da6d549364addd63f01a1ec7e9d1dd0c3d2eb26991"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4345a707804db3905f26be2bc7c7b9fa4c25350e005bb6df7f3a526b948699cb",
+      "source_jp": "ルナストライク前、自身の攻撃を自身の猛毒の数×32%分上昇。（最大200%上昇）1ターン継続。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、攻撃対象に自身の攻撃×60%分の追加ダメージ。\n攻撃対象の猛毒が1個増えるごとに追加ダメージ回数＋1。（上限5回）\nルナストライク後、自身の継続被害を全て解除。\n[クールタイム：50ターン]",
+      "source_sha256": "63b42962038f2ea0c5091101cc3e51964971b0d42ebdcd69fb3f29edcdbf2b4a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15221/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력을 자신의 맹독 개수×32%만큼 증가. (최대 200% 증가) 1턴 지속.\n적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 공격 대상에게 자신의 공격력×60%만큼의 추가 피해.\n공격 대상의 맹독이 1개 늘어날 때마다 추가 피해 횟수 +1. (최대 5회)\n루나 스트라이크 후, 자신의 지속 피해를 모두 해제.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4daeb67ffa1ec27c3d98c0244e57c23aec3dd61a01eea39d1bde97610d2d8e1"
+      ],
+      "observation_refs": [
+        "181d07669efd05053b2da169be504c277db5c2575c3ef7db32e2216f7c15a2e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "200",
+          "1",
+          "160",
+          "60",
+          "1",
+          "1",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7e4c80ca8649b0b97432ced90199d25e6c5bf5f3b5ab443aad0dd5f0fe275f3f",
+      "source_jp": "ルナストライク前、自身の攻撃を自身の猛毒の数×34%分上昇。（最大200%上昇）1ターン継続。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、攻撃対象に自身の攻撃×70%分の追加ダメージ。\n攻撃対象の猛毒が1個増えるごとに追加ダメージ回数＋1。（上限5回）\nルナストライク後、自身の継続被害を全て解除。\n[クールタイム：50ターン]",
+      "source_sha256": "d880e3c520cd31b6d4105aea2ab6edc3f5d5edc03764656409cfeebbf022ac8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15221/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력을 자신의 맹독 개수×34%만큼 증가. (최대 200% 증가) 1턴 지속.\n적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 공격 대상에게 자신의 공격력×70%만큼의 추가 피해.\n공격 대상의 맹독이 1개 늘어날 때마다 추가 피해 횟수 +1. (최대 5회)\n루나 스트라이크 후, 자신의 지속 피해를 모두 해제.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4daeb67ffa1ec27c3d98c0244e57c23aec3dd61a01eea39d1bde97610d2d8e1"
+      ],
+      "observation_refs": [
+        "2fe41c0dc0fb5335a29483e72d29ee2152192e5e43fdce0ea13aa6f84917ead4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "200",
+          "1",
+          "170",
+          "70",
+          "1",
+          "1",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc9001761658a9ff800a3213372b3629b6019ba847a443540d06bdb6779a33a1",
+      "source_jp": "ルナストライク前、自身の攻撃を自身の猛毒の数×40%分上昇。（最大200%上昇）1ターン継続。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、攻撃対象に自身の攻撃×100%分の追加ダメージ。\n攻撃対象の猛毒が1個増えるごとに追加ダメージ回数＋1。（上限5回）\nルナストライク後、自身の継続被害を全て解除。\n[クールタイム：50ターン]",
+      "source_sha256": "82496375e419238ab652eb642cc8e71e4505397ae84cebea38b4f006773e228b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15221/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력을 자신의 맹독 개수×40%만큼 증가. (최대 200% 증가) 1턴 지속.\n적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 공격 대상에게 자신의 공격력×100%만큼의 추가 피해.\n공격 대상의 맹독이 1개 늘어날 때마다 추가 피해 횟수 +1. (최대 5회)\n루나 스트라이크 후, 자신의 지속 피해를 모두 해제.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4daeb67ffa1ec27c3d98c0244e57c23aec3dd61a01eea39d1bde97610d2d8e1"
+      ],
+      "observation_refs": [
+        "43ceb10f95cd5ba65e4fa653338f002da23c1c27970ed2648dbb18b3166b496e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "200",
+          "1",
+          "200",
+          "100",
+          "1",
+          "1",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f245d6b23281396c0712a29ad556a0f6fcc6ffc8c2a5240adfab6a9c245021a9",
+      "source_jp": "ルナストライク前、自身の攻撃を自身の猛毒の数×38%分上昇。（最大200%上昇）1ターン継続。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、攻撃対象に自身の攻撃×90%分の追加ダメージ。\n攻撃対象の猛毒が1個増えるごとに追加ダメージ回数＋1。（上限5回）\nルナストライク後、自身の継続被害を全て解除。\n[クールタイム：50ターン]",
+      "source_sha256": "b83c621a303e518d7bf7686295cfef0b0d7944ddb24b538b1623f33daaa722d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15221/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력을 자신의 맹독 개수×38%만큼 증가. (최대 200% 증가) 1턴 지속.\n적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 공격 대상에게 자신의 공격력×90%만큼의 추가 피해.\n공격 대상의 맹독이 1개 늘어날 때마다 추가 피해 횟수 +1. (최대 5회)\n루나 스트라이크 후, 자신의 지속 피해를 모두 해제.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4daeb67ffa1ec27c3d98c0244e57c23aec3dd61a01eea39d1bde97610d2d8e1"
+      ],
+      "observation_refs": [
+        "76170aa549356d893a65eafc5e88986f431eb4120488c7ad45773ae80261bb4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "200",
+          "1",
+          "190",
+          "90",
+          "1",
+          "1",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "399a26cc4a9c1123b7df7917e3f63f5ac0c424df84b60b377fc575ff2851a870",
+      "source_jp": "ルナストライク前、自身の攻撃を自身の猛毒の数×36%分上昇。（最大200%上昇）1ターン継続。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、攻撃対象に自身の攻撃×80%分の追加ダメージ。\n攻撃対象の猛毒が1個増えるごとに追加ダメージ回数＋1。（上限5回）\nルナストライク後、自身の継続被害を全て解除。\n[クールタイム：50ターン]",
+      "source_sha256": "4184118b7abab4576915470fe23f877f9bb20ff6b94af1a0665d602348012253",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15221/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력을 자신의 맹독 개수×36%만큼 증가. (최대 200% 증가) 1턴 지속.\n적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 공격 대상에게 자신의 공격력×80%만큼의 추가 피해.\n공격 대상의 맹독이 1개 늘어날 때마다 추가 피해 횟수 +1. (최대 5회)\n루나 스트라이크 후, 자신의 지속 피해를 모두 해제.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4daeb67ffa1ec27c3d98c0244e57c23aec3dd61a01eea39d1bde97610d2d8e1"
+      ],
+      "observation_refs": [
+        "8d0409cd52fc7856191bddd1800e0a39c7049d1ab2a46880889a56c0053b94c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "200",
+          "1",
+          "180",
+          "80",
+          "1",
+          "1",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fcaab68526f80a2b1b71b5f4015605a3d15c5898b5fb6a06ea3eebeb349809cc",
+      "source_jp": "ルナストライク前、自身の攻撃を自身の猛毒の数×30%分上昇。（最大200%上昇）1ターン継続。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、攻撃対象に自身の攻撃×50%分の追加ダメージ。\n攻撃対象の猛毒が1個増えるごとに追加ダメージ回数＋1。（上限5回）\nルナストライク後、自身の継続被害を全て解除。\n[クールタイム：50ターン]",
+      "source_sha256": "2204fcb513ccc33b9a13fe4a107e7aaa8b90837dd8759e0d60c4af924529da1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15221/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력을 자신의 맹독 개수×30%만큼 증가. (최대 200% 증가) 1턴 지속.\n적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 공격 대상에게 자신의 공격력×50%만큼의 추가 피해.\n공격 대상의 맹독이 1개 늘어날 때마다 추가 피해 횟수 +1. (최대 5회)\n루나 스트라이크 후, 자신의 지속 피해를 모두 해제.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4daeb67ffa1ec27c3d98c0244e57c23aec3dd61a01eea39d1bde97610d2d8e1"
+      ],
+      "observation_refs": [
+        "a63e3987a0216c2fb6ee5a023d9fe62d365c7201968fd99cc41514d51cf4c910"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "200",
+          "1",
+          "150",
+          "50",
+          "1",
+          "1",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

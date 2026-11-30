@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "faec62990bf6893542cc2b9eb9a6e77d95e231d2f11e9aaf15f7892644a6fd7e",
+      "source_jp": "アイリス・イン・ジャンプカット",
+      "source_sha256": "04e2f15ffa5ffe838aa772cb9bab7f9f69a6f6d24a03ce6df6f75e2e990a250f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11211/level:1/ability_name",
+        "ability:11211/level:2/ability_name",
+        "ability:11211/level:3/ability_name",
+        "ability:11211/level:4/ability_name",
+        "ability:11211/level:5/ability_name",
+        "ability:11211/level:6/ability_name"
+      ],
+      "translation_ko": "아이리스 인 점프 컷",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "04e2f15ffa5ffe838aa772cb9bab7f9f69a6f6d24a03ce6df6f75e2e990a250f"
+      ],
+      "observation_refs": [
+        "00426ccaa2b25267eaf4a377f004a13276e7b9e4568819920a85a7f82feda46d",
+        "2182b32432488dca36c280771b5bc3d35cca9336ae519f7bb36f415ba3ee2dd8",
+        "2e6aae658cd397e2318232472edf955b1444c46a6807373344277cd5f17280e5",
+        "4066e7426e7ece9bf14c352a0f8c0f1c1716fb19c227b52cd656596f57cea539",
+        "7c38f2745f42b85011648eb39f4b73c4c841d37fc8e111b468399736d0f5d715",
+        "c5e5a84de709cb1e16eb6829e13e30bc5e4b8656bd7f95ab7d0cce1ca0604b0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d75702e987b8f8c1c811ad01fa9473f00019eb3652ef945d059ce9ddfdc84a47",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに敵の能力強化効果を全て解除し、能力強化禁止効果、魅了効果、15ターン継続。対象に自身の攻撃180％分の通常追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "58d0a667d335c7781c4f324ffee0fd5350d09b2fdf0ef341f2734d5d6efbe4d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11211/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 또한 적의 능력 강화 효과를 모두 해제하고, 능력 강화 금지 효과와 매료 효과를 부여하며, 15턴 지속. 대상에게 자신의 공격력 180％만큼의 일반 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd16f100d0fe5be87a20f1be25a5220cfbf698b17b8043a8a820ea82324b2bc9"
+      ],
+      "observation_refs": [
+        "06ffd3145aacdde4e70ca5dd24792a9d4c4b5bb005e4003a37442e20c2d3f9a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "15",
+          "180",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "65320b0d92e6c637f0ab7c1e4326e7371164d669743af6ee56c531dfbaa3d9b1",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに敵の能力強化効果を全て解除し、能力強化禁止効果、魅了効果、15ターン継続。対象に自身の攻撃270％分の通常追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "ed55d1963beccd7d98e675edbc3922da04c70ea07cff0b08d43df02dbd732841",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11211/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 또한 적의 능력 강화 효과를 모두 해제하고, 능력 강화 금지 효과와 매료 효과를 부여하며, 15턴 지속. 대상에게 자신의 공격력 270％만큼의 일반 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd16f100d0fe5be87a20f1be25a5220cfbf698b17b8043a8a820ea82324b2bc9"
+      ],
+      "observation_refs": [
+        "21929ae3decf4bc4be8dc55135d16f5f5e78b378ab75484559535c3be3f8f34d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "15",
+          "270",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "111b201387f4efa27692b2da661fd2c671ac56a8e22618b16a301c51d6531e01",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに敵の能力強化効果を全て解除し、能力強化禁止効果、魅了効果、15ターン継続。対象に自身の攻撃150％分の通常追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "2ddad84e221ea07be4f587c2db5ed1844550bb1aa4d4efca2cf7aa4d0e8b01d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11211/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 또한 적의 능력 강화 효과를 모두 해제하고, 능력 강화 금지 효과와 매료 효과를 부여하며, 15턴 지속. 대상에게 자신의 공격력 150％만큼의 일반 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd16f100d0fe5be87a20f1be25a5220cfbf698b17b8043a8a820ea82324b2bc9"
+      ],
+      "observation_refs": [
+        "469b2c014832d9b0570d043fa9d025d2ba81e33d3e900cf82498e1e4b0032b80"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "15",
+          "150",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2db13cc15403d546a594f4fd79d0a6d8eb6d1f856cf21b6b9a42c553cf61a6d8",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに敵の能力強化効果を全て解除し、能力強化禁止効果、魅了効果、15ターン継続。対象に自身の攻撃300％分の通常追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "9a23f40a07873fdfe72e1c8f9444712373d36d54be9138db9bd1c8e8e248c112",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11211/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 또한 적의 능력 강화 효과를 모두 해제하고, 능력 강화 금지 효과와 매료 효과를 부여하며, 15턴 지속. 대상에게 자신의 공격력 300％만큼의 일반 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd16f100d0fe5be87a20f1be25a5220cfbf698b17b8043a8a820ea82324b2bc9"
+      ],
+      "observation_refs": [
+        "5143c091bb16b2ef4759463e94422ddfb84057e1830e020ee5e0c8282e559ebd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "15",
+          "300",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "19c74db9a48a87cd73c4b73b361a45b566ba4ce881868a5693df397595451b3c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに敵の能力強化効果を全て解除し、能力強化禁止効果、魅了効果、15ターン継続。対象に自身の攻撃210％分の通常追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "fa00818c09671d9e4243cd52cc6f2432707ff78b1d32df9067b238e944afea02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11211/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 또한 적의 능력 강화 효과를 모두 해제하고, 능력 강화 금지 효과와 매료 효과를 부여하며, 15턴 지속. 대상에게 자신의 공격력 210％만큼의 일반 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd16f100d0fe5be87a20f1be25a5220cfbf698b17b8043a8a820ea82324b2bc9"
+      ],
+      "observation_refs": [
+        "8e87080ccd074cec6330471d029fa9bbc2f3c34697e2b5fdcc00184f23bf561c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "15",
+          "210",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "775d9e64b933766c587397d31f9b53fbcc4d624062ecac8000234a908de859fa",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに敵の能力強化効果を全て解除し、能力強化禁止効果、魅了効果、15ターン継続。対象に自身の攻撃240％分の通常追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "7fcfb9dad2a9f193990d99541c954857a51a85a7ae2fd1d50f8dc230a7f53664",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11211/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 또한 적의 능력 강화 효과를 모두 해제하고, 능력 강화 금지 효과와 매료 효과를 부여하며, 15턴 지속. 대상에게 자신의 공격력 240％만큼의 일반 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd16f100d0fe5be87a20f1be25a5220cfbf698b17b8043a8a820ea82324b2bc9"
+      ],
+      "observation_refs": [
+        "bc0e2d292a86862f6485641c9fd48f48c479e0f7f1a271dfeea882bf7e72c066"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "15",
+          "240",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

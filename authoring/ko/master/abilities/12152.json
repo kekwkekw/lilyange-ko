@@ -1,0 +1,737 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "62418fbd06a92ec728252e0ae56542f95c32678ed0e53dd4888b90dc469527c8",
+      "source_jp": "転閃",
+      "source_sha256": "86cb5eee881f90c37178ee2ae93901f50f2ec266973a5f741c5865ff708a4d34",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12152/level:1/ability_name",
+        "ability:12152/level:10/ability_name",
+        "ability:12152/level:2/ability_name",
+        "ability:12152/level:3/ability_name",
+        "ability:12152/level:4/ability_name",
+        "ability:12152/level:5/ability_name",
+        "ability:12152/level:6/ability_name",
+        "ability:12152/level:7/ability_name",
+        "ability:12152/level:8/ability_name",
+        "ability:12152/level:9/ability_name"
+      ],
+      "translation_ko": "전섬",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "86cb5eee881f90c37178ee2ae93901f50f2ec266973a5f741c5865ff708a4d34"
+      ],
+      "observation_refs": [
+        "10902faa8d09717e167ae767b9fd8b01c452f843160c585af877a195c9689e10",
+        "14edce7558325425bd580bc06e59c68c999687372e1d847ca78d55a64d3c398a",
+        "17b709dc7add30b4e1e7d54a5b4f60559775a029d57743b13b261d6c77ca04cf",
+        "22a3ccdaf82a746f4c4e175e01d4b09702496436685deac427a78a8854c62949",
+        "238f3eac086c72e8e0b662fafd0e3cd5c5e22b688547f5104696b7fba987cdab",
+        "40b8c7fb464a9650ea6cde7cfe1b174b282926758fcff7027a6d62705bb5b347",
+        "7bc9d7ce7f5746cbe3e483ee22ff2abc9f38eb1439293a82b6e4a5d7a8734b63",
+        "b158eb92584499952608a03ee92a58b5df0e546ca534e0eb64122ea12fd0ebf7",
+        "c0fc61599a7519356bfa235360f9c68ea243f85c6500886b0433b3c57e8d2f6a",
+        "efd68bd3e35d5a38e19d9c47fe944c0dd839da1919c93ea458b85b757f78ab5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b5a22154cb98f5317729bc180102c97b0f8e730307bc409ed5b48ef9fadf589",
+      "source_jp": "味方のルナストライク後、自身の攻撃+18.5％、会心率+4％、20ターン継続、重複可。",
+      "source_sha256": "5e1b464483ba86bce92e70377b5c653727073e8be4c9273acbfde2781cccb903",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+18.5％, 치명률+4％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "106b29c19a1f3ace84a28994be4d1c76a0bc0f3d00a5511137af5b9f2dedc61e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "4",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8c5c6d8650f763d7a49cee51dbcc51c4fd2c740d11f0775666ea8b8fdb14ecee",
+      "source_jp": "味方のルナストライク後、自身の攻撃+21％、会心率+4.4％、20ターン継続、重複可。",
+      "source_sha256": "76f64ffec441e58c277ca7c9a96f117982d3977dc2cf532dfb02eb51c3badbfc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+21％, 치명률+4.4％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "2645f94af980e83dd2b83f2d81dc0f26f9bf0262148e509f3c78fd75e78e9a0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "4.4",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7952ce7b40cad8ddb6a9b88b95021a6c32ed9e3da9140f7ad1d20d7f6210ba88",
+      "source_jp": "味方のルナストライク後、自身の攻撃+12.5％、会心率+3％、20ターン継続、重複可。",
+      "source_sha256": "07baab502aa7f7105fff5634f0df33ba0f80880e78c07562bceef3c4b27ec3a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+12.5％, 치명률+3％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "44aa0547f5fcec08ded03e214d6c6990cdea0f2929e00b7fd9730ccb66d58f23"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12.5",
+          "3",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c19d35c7046d48a24cba6c77aa8b85c9e38ffcfe379d2c85f83f82a310b5ce04",
+      "source_jp": "味方のルナストライク後、自身の攻撃+17.3％、会心率+3.8％、20ターン継続、重複可。",
+      "source_sha256": "05032c10f7c93d941733673d4b2cc978ad2d48ae5b347d0c05f9f98f6437a7c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+17.3％, 치명률+3.8％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "7a0ff383c71e9d8109c4275b9331f15fdd2357453afd7dac146189f616e3be79"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17.3",
+          "3.8",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "efaa1dcf0f08517444db841b517b8e6dac27a65fe4ffaccb2bf384b19abcaff8",
+      "source_jp": "味方のルナストライク後、自身の攻撃+16.1％、会心率+3.6％、20ターン継続、重複可。",
+      "source_sha256": "c53de7cc5dcadd1916fb5752d767b2e671d1c13db3fc8987ffac218b440f4ad7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+16.1％, 치명률+3.6％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "7b088232a5fe2c3c2fd4a028c78e6119883c5214b6d014969c617fd44058cd9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.1",
+          "3.6",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c6fa6e22aad27ae68895e3ddee46d7273fded0649c0d21b1426ccffef75a0d60",
+      "source_jp": "味方のルナストライク後、自身の攻撃+25％、会心率+5％、20ターン継続、重複可。",
+      "source_sha256": "75280e0768f01f2a6aa986c5d0dd6126dda17bcb891fe38f828f189b4bed5982",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+25％, 치명률+5％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "8039c6ae57cb2f111bc88ad4d8e7b7511667bb4f11b8268e500d6a9fd21361a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "5",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a9f6aea482863238cc1edf0bcd4c2faea2b0b3d86a86890345aa2b2b0204bdd7",
+      "source_jp": "味方のルナストライク後、自身の攻撃+19.7％、会心率+4.2％、20ターン継続、重複可。",
+      "source_sha256": "a476a090f5121092efe0484a73fbce1b901cbe0165afc0ae0847de28c2a1c691",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+19.7％, 치명률+4.2％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "90108308c6294887a60d0712d16820f6ef8ed9326c38a413e47b58644942a00c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.7",
+          "4.2",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "20f11e65b193ab966985c56a10d7de9931c6a3f9bc557ba1a03ddf7da8918ef6",
+      "source_jp": "味方のルナストライク後、自身の攻撃+14.9％、会心率+3.4％、20ターン継続、重複可。",
+      "source_sha256": "bc303a1af66a1ca2b4d448160a0dc758418c5d3c36f706536da800b1a4369e45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+14.9％, 치명률+3.4％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "c3aedab8ce5ac057e8ac41745d167b005421229065a0a7c225a1e658f070616a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14.9",
+          "3.4",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8843ef0d06f8a15c9f9ba3d1f7060b1186e48b35fa5437423a86d95b7d0a604c",
+      "source_jp": "味方のルナストライク後、自身の攻撃+13.7％、会心率+3.2％、20ターン継続、重複可。",
+      "source_sha256": "643ca9269395c113d1b1409a62ef104628fbcc0d8a39cf4ee61038d0c73761ad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+13.7％, 치명률+3.2％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "de0ea6d1b7d06ce88c8ee9a6614de250e1d1fe3540d9d6fceec1b9a58d94a147"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13.7",
+          "3.2",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cf8ff842dbd92287a10c529082c8757597b611972ff20f7f9b15a6c077dda35d",
+      "source_jp": "味方のルナストライク後、自身の攻撃+23％、会心率+4.7％、20ターン継続、重複可。",
+      "source_sha256": "7ec8a18593f3d8383272dfbb7bb3ef4c053d01a7a42f0f7162a46cf3fc486c3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 공격+23％, 치명률+4.7％, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3e97cd9b996be5fc822b26b8dc334a7a0a00cfe0389dd85cf1ef85a171c13dbb"
+      ],
+      "observation_refs": [
+        "df6026cae950f0f85530faaed505274a81c0b0de92d9bedecffd1eabf165ae3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "4.7",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "da3274ce3ad9afde3d96cf2da86a40817533c4954e8765151a3eb27720160460",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃16％分の通常追加ダメージ×3回。",
+      "source_sha256": "fa717599ef5133871bbf4ad20eb2e7865be6dda5283f001e8d8f9bdc9c18ba80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 16％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "03da9fa83c24d77dda3bb36d12544e340bba29ddba5a371c08984d228070201f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ad0bb992a712b6f75f14e8b215075ef2e70e4089531792d9bbd062e74d5029e5",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃12％分の通常追加ダメージ×3回。",
+      "source_sha256": "23f982723b685693582bc70baeaad4a646d1f36918e94ba03f6622edf2db03ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 12％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "182de8801d6fce3623fc1eee434cdaa3e2dda96603ff02783bc948b760837454"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4e462654e5d86a28b324a251bbf3427f7c2692f0cd85f4eba3d63707c9c78595",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃14％分の通常追加ダメージ×3回。",
+      "source_sha256": "1c762064fe01ad3f77a928dc7a2f6a37dc53c4a39e6dbb6221c0d92ea56010d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 14％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "1e63013002795b4212e5c9170724e8aab78189b2f8fdd50c9ba9ed698caf1394"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "11cc9791073ec1010ff3e1702ec19e59eae4ee1bbd9fde958061ff3056f2341a",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃18.5％分の通常追加ダメージ×3回。",
+      "source_sha256": "d22ed502fe8d6fc7f71cdd2afae4b59aacb06329ccbc20a1bf11070258e6bf3d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 18.5％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "207a5a71cf799952191f418bd4356de43fd7901ee28e7b3e72a23899bf8749e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3c350282bb8d062eb493cda2ad4fd8412a2941352b47560c4b054c10742e4b7d",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃20％分の通常追加ダメージ×3回。",
+      "source_sha256": "2d628735a77ed94f9ac2df12b3d2ddc0c1be55fe8702ddc3deeea026525d4723",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 20％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "b7e4967b4b92d5fd580e3d20134d3b2094ca359d85784b7c461ec4eab5ec0bd7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "530e3dbecc2162e5b8fe33b3a2a9d119d47d2b62a364b0ac94df0d07a93e8978",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃13％分の通常追加ダメージ×3回。",
+      "source_sha256": "6c46e7723e7dd26d338bfbe4f4faee75a0cbc7a87397a3840fb5823401447af6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 13％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "2f4298dd896197f74ce0ad0fb29b9bb65c8eee6a394b67067e2a5502c40fa2cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c2aff7332538ae4cb9e8ed9b36e57559ad4b6f97319da7cc403201bd54b1cdec",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃17％分の通常追加ダメージ×3回。",
+      "source_sha256": "149d93d52101c9ac1decc2896055d49c4e52e2be77bca840c73c26fe6b76b940",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 17％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "6cda37df3061c2d33f37e4103c3b19f2b5af0c6102a839cbd7de0551b7716efd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7993e9694be0be7ee549a08097d3a281791f35364d16bcaeb6b557dedf27e79c",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃10％分の通常追加ダメージ×3回。",
+      "source_sha256": "afd1070cb9af03333df456a6da3870d0da557d1726b9ebef3dd17ec139cced51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 10％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "990832b4320d43b56eadd5f1be150bbf7d47ca5f3c51e8010d2895fa089292d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8aead2a876d37dba3db2fe1a91c5cdecc491614113107ca567082c49bb639d6",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃15％分の通常追加ダメージ×3回。",
+      "source_sha256": "f29daeac30332d9f666631ffe21b4296dcbd8d73770e42ec561d6bb777ec363c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 15％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "b4b0788cbabc5912087ad445b10d2fdaa5afc1bfe59b37232ef1a21761a9e363"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4b66bf0d39f599f618cde4b26865eac48ae47e2fda18044d21005fefa684045d",
+      "source_jp": "味方の通常行動後、味方が攻撃した敵に自身の攻撃11％分の通常追加ダメージ×3回。",
+      "source_sha256": "ebf25488417e1ce36eba06fc6d0b69bb4c45f7b6ab59f123b746afb44d85b9cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 아군이 공격한 적에게 자신의 공격 11％만큼의 일반 추가 피해×3회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7b101ae8e763df089f8df09d1e41aa740da412cfd809362bbbc694f007e152d"
+      ],
+      "observation_refs": [
+        "f3462231ce643ff02a161d1a60974cffc2e98e72af67e5bc0ca5e85b3ef588bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d1d1f3da034ba4b96b72f588a74cb363d7de259398fb72884915b42480c57ef",
+      "source_jp": "通常行動後、敵に封印、能力強化禁止効果、7ターン継続。",
+      "source_sha256": "3a19fe53f1f976b3b3e2d78c466847b69f634002242467916ce2c3ddeb1611e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:8/effect_description",
+        "ability:12152/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 봉인 및 능력 강화 금지 효과 부여, 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6730870c2fd0cc36b3aa1e5b648a0f18c418ee735d90c482797487a26d7a7bd9"
+      ],
+      "observation_refs": [
+        "0168760f9e2dd39248e5d459b099b5557b0855393e0441e3986c33a6be6bdbf4",
+        "69f50c0f2269bf694ed01aa246ed4673bb535cb22813ac9818d7353235431ec9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dddbef8b8e179edf7fbf118790cbfe545d54bc288d85f78a0a9c1cb483022046",
+      "source_jp": "通常行動後、敵に封印、能力強化禁止効果、8ターン継続。",
+      "source_sha256": "29265848e634a9ded2a3df65b0bd769d847769489cfd473d93a442b88d2ca47a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 봉인 및 능력 강화 금지 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6730870c2fd0cc36b3aa1e5b648a0f18c418ee735d90c482797487a26d7a7bd9"
+      ],
+      "observation_refs": [
+        "19fb251f91976445921260400078610846a0c21929f8ac87172d3fc3d3d804ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3a4e39bfefda8c5bac6e2b8988b0a052348f3e31bf96f21a5175bfd9ca0543ef",
+      "source_jp": "通常行動後、敵に封印、能力強化禁止効果、6ターン継続。",
+      "source_sha256": "820ee0a389f18734ef178b9a27fd33824b7e52a2a0b13cbbc19501f786a3582c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:6/effect_description",
+        "ability:12152/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 봉인 및 능력 강화 금지 효과 부여, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6730870c2fd0cc36b3aa1e5b648a0f18c418ee735d90c482797487a26d7a7bd9"
+      ],
+      "observation_refs": [
+        "3e6fb4c1b7f3a2239a26fa316b89552e396e4d27cf24d7245ece3f7585f2b25e",
+        "87c66fa3431033bb4ab00ab6e1df3e16c55df6fcda5a1e24a407575238a9b1b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6c100c22d239b7b9d18cab66a3ad841e292527531d364a7ff60ec9ab2b4b099e",
+      "source_jp": "通常行動後、敵に封印、能力強化禁止効果、5ターン継続。",
+      "source_sha256": "b47a1813d0dd149454d5701235ed966de6f613fff5461cb5947fdd09a5ab04d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:4/effect_description",
+        "ability:12152/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 봉인 및 능력 강화 금지 효과 부여, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6730870c2fd0cc36b3aa1e5b648a0f18c418ee735d90c482797487a26d7a7bd9"
+      ],
+      "observation_refs": [
+        "3fc882b12ae03e4f6644b8f5ccb607493384602bff199d93faa44d9d73b6341c",
+        "a2dbdca33617de0fe08e0075b2c826ce0caab8346f0b35bce2f272fc34388def"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b1ec1f2730a5b341298789f1b5505edb61c27ef9339a5f5d0c79f68a366d6abe",
+      "source_jp": "通常行動後、敵に封印、能力強化禁止効果、4ターン継続。",
+      "source_sha256": "cb72b0529e0c87d74129b5777250a38b3814738697cffe5e7898364de4ef2092",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12152/level:1/effect_description",
+        "ability:12152/level:2/effect_description",
+        "ability:12152/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 봉인 및 능력 강화 금지 효과 부여, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6730870c2fd0cc36b3aa1e5b648a0f18c418ee735d90c482797487a26d7a7bd9"
+      ],
+      "observation_refs": [
+        "8314bf6dfe914f7ad9e2110dd6c0da531d75062786746951ae5b1732909aa026",
+        "8fd2fee483426515d2682005e3cbceae79f4988bec675d4446971f0d9228d0b4",
+        "c21e8091f63f92286c9c4a66683805b2d14cc6b4551cf7dc163b1ae64636bba6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

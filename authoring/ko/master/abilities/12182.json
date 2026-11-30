@@ -1,0 +1,661 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8a9a9b7a66f0905c7350459cd8cfb730264104bed883687a9d2c36b1daa25330",
+      "source_jp": "苦痛の鎖",
+      "source_sha256": "a98b386fb36980b36d1398c85e4fef0196d1683ecb913698272036fe42376ecc",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12182/level:1/ability_name",
+        "ability:12182/level:10/ability_name",
+        "ability:12182/level:2/ability_name",
+        "ability:12182/level:3/ability_name",
+        "ability:12182/level:4/ability_name",
+        "ability:12182/level:5/ability_name",
+        "ability:12182/level:6/ability_name",
+        "ability:12182/level:7/ability_name",
+        "ability:12182/level:8/ability_name",
+        "ability:12182/level:9/ability_name"
+      ],
+      "translation_ko": "고통의 사슬",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a98b386fb36980b36d1398c85e4fef0196d1683ecb913698272036fe42376ecc"
+      ],
+      "observation_refs": [
+        "0b2d37b9655cfbc81419ec0a5903baba4baee08f59fa2f6a4bc07892dcb19345",
+        "186c63f5b698bf3b15ed86ceb42f1168c017b8e727843550e4c63de7d677b519",
+        "2caae27e388d67adf5e38ff5896793ae93feaf221d4c58311516996dee53900c",
+        "307af5ba7de0367d1f5ee5ad0c139ce5aead69197cf654bb1f98e59f829c0306",
+        "358257f053e23d020520f5f6befd5606a6305a76cdca4541ae7b2bc582a96c7c",
+        "4549f2cb9d50999aa04fb288a785168f39059d4aad67333ee5fab2b6e1a4d348",
+        "524199c991f379b72c5760e66b7c474cc75d4392111ea013ef890c719965f594",
+        "c1fb1dae984ebcd073ce8a8ff81fd2b460004be0892fe0cc13581cefb0ef35bc",
+        "caf7eca983a48d949ca4a1fad02e84093616a58631773e7f7b340886529e77f1",
+        "f7440d7f7dace836a3e4085f195342d7810d0676b21d86a8a01de1ea22519646"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "267a3f8356976eff954b95adbd89595dcf7ce60a1888172be4354d400a9cfa8a",
+      "source_jp": "戦闘開始前、自身の体力90％消費。自身に消費した体力と同量のバリア効果、解除されるまで継続。",
+      "source_sha256": "138f84795391926556745bf0afcc216b92f405ebf8da2ca929921a8ac67c4ab0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:1/effect_description",
+        "ability:12182/level:10/effect_description",
+        "ability:12182/level:2/effect_description",
+        "ability:12182/level:3/effect_description",
+        "ability:12182/level:4/effect_description",
+        "ability:12182/level:5/effect_description",
+        "ability:12182/level:6/effect_description",
+        "ability:12182/level:7/effect_description",
+        "ability:12182/level:8/effect_description",
+        "ability:12182/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 체력 90％ 소모. 자신에게 소모한 체력과 같은 양의 보호막 효과 부여, 해제될 때까지 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "783a01d8ee2537f6a268d72861d9c908c5671ea50637eec46c2bdfe10a84c4e8"
+      ],
+      "observation_refs": [
+        "2531119dc9835c83daa1b7693f2d77aa727c40de7269280c5dd5876d8f9e1d89",
+        "29f4dc6597665ed88ea9f50b56231452421a8866bd234528386afb26bad55c6e",
+        "375df0623c2cb89b0f1a48e3280b6d363ab892a4b6bb5bd2e2b1daa89f5ed136",
+        "41305a510a8a7a892dc97ae43518c9ec747f70bbe6c23b19128f30b05b75af7a",
+        "435c9aa547cd981ed9e825a241c0f519ab5813ade52747f43bd931941820b336",
+        "556576c8e58a447da65c106f5bbdc4e893131386193bcc616cf470b828d8ed01",
+        "56c1844211b45daa291d7923b791e26f2bf2fab292ed906a305147a6ceb14f19",
+        "9833b9ed3c4b362b97f4b1f3d5e3547906b027cfa7c86cdc5f7dba3e2a03b97c",
+        "9b34aa8d4db21baabd0d981e5dd55fff941f4ee8b25b91d6c8b3c9aab1c70c9d",
+        "f4e132a85d376f79b3b333c11aa36279897681375f870ae8aede66d0cd022691"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5d005314e8d888af11fd2e7c19982e750aecef9e36682286d97d91a68b28c091",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×50％アップ、1ターン継続。",
+      "source_sha256": "a372ee8c13244c138c9de8009a9a134afb3a30a78c7c8676b30a64572a612c81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×50％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "1d7398039a0dab6685856d21824998c7596456969671a21cd68e79f7020949e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7bc97fbd88c4e2be07e94579826b7480dd27c8191246fb127d60881703eee118",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×65％アップ、1ターン継続。",
+      "source_sha256": "dd60c4f29b99c9fb847c9332a01ebe4df5b168c6da4afdf2c51321b90a6ad716",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×65％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "4b44d53580c23f8dc8177eb60ef4c5803b89e610176f2543acfec0b88635b789"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19156e652d221c8fb009e3f541b10532f7d83897d1864d8ecd2516490c4d76ac",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×75％アップ、1ターン継続。",
+      "source_sha256": "d5a6ff15250ddedd6ef3f9224c658056d5b20d3d86844e8930c46cecac84e684",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×75％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "4dcedac83c4d789fcbbb7bb633c72a39851ceb133db8c5fdf54924b5c15f3a19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f239816897aa06ccbcb2f03ae7e109fd346140603056cbb5769580834bb9fe47",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×100％アップ、1ターン継続。",
+      "source_sha256": "4e5ac736ef9b893a12276806b55d7ee01b314f733b12a1e061791d285a21bb06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×100％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "eebcb9fea28add247ffc9cf89fa8411a57f95b55ae7716bcface21203ffb065a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b95b3282d690d0a6180df2fa060b3ecc3125b2c8d51fdd51682340fb4ee2db8f",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×80％アップ、1ターン継続。",
+      "source_sha256": "a4df42d2d2295b678b6d687a08c18892c391a172f14edda43ba3f86074333a12",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×80％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "8ed2bfe56df3f23908fd09fb2f323f71957d2460c86864aaad7179f3b965443c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c15c7534aa4ba12899505a8c556108c597f765d6bb458762ce265f5742ad3c0",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×60％アップ、1ターン継続。",
+      "source_sha256": "20a1d9591612aee341357ab29ec7c11aea2053c5f71ad08c8cc0bf546635187c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×60％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "968709de83f43aa0cf439de07c56d28afdffe4c58771b0ae7775222505ed9047"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c5fc39245cf756877b962f44ea6a6daf9495e54f9800c30f1bc166448720606a",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×55％アップ、1ターン継続。",
+      "source_sha256": "436ce088a2f34bcec9cd82325c1efc87a48ea9d399135fe1f254fe69cc096e16",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×55％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "9861887c0ce19f561f9bc76be8fd667a3041a3cb481233c08f1da07c17622f54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "547bffa719d59af5f87fd8b5ab62caddf631d643874dfa9485b40393b5af0ad6",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×90％アップ、1ターン継続。",
+      "source_sha256": "e128872a09b238616ded917206d08a75608c259e8690975226ec8f934843e36f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×90％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "a910a7a414ded288d5efce055d91f8bda90f27dd384e04ed621e4e7ddc17fb4f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b08dea344eece1089c692223c549b561c4d24e5f4ec252b9c2ccd2c3daf1440",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×70％アップ、1ターン継続。",
+      "source_sha256": "666c9b19544e12e75dc4d3ac41bff7f1184faf16cf68a6e57587122a016532f9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×70％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "cce53adcbfbe8b209a5fb7be3a1d36077a23a16cef967e79c21ba8ddd0332899"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c56b4db9641f603052e3c7044ec30a6c31ba1bbb660c0db5ee7545808d4ced5b",
+      "source_jp": "通常行動前、自身の攻撃を自身の現在体力割合×85％アップ、1ターン継続。",
+      "source_sha256": "c138b68a9c984e5af23fd281f532a3fdbdfecbb98a029ddc4792c7b7bb187401",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격력을 자신의 현재 체력 비율×85％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14bcb115502651cbb9ec29e9af593113102abd3b5216e249979047866276d6a"
+      ],
+      "observation_refs": [
+        "e9d0969442cc499f4aebf6a5ebbf4e2daa08e621bc26b08786acb5db4f7097c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c8fb9c86e4940c107b3b0437b990baa7d9aaa3321c382429b6d592c834700b6",
+      "source_jp": "通常行動後、敵に対象の最大体力1.1％分の猛毒効果、5ターン継続。対象に沈黙効果、4ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃55％分の通常追加ダメージ。",
+      "source_sha256": "10f379ec1275348959caf07b337b51390b0de2d1ebdb2c1244cc61a545037b4e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.1％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 4턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 55％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "30b01ea60bc8ae0535abec0d20fb2eeac8162f409cc299c776539f0abceef3dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.1",
+          "5",
+          "4",
+          "100",
+          "55"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "765502294d1d87ee12263c8a2e1e696e3cbb5dd6a768833ae0f932110c9b5b61",
+      "source_jp": "通常行動後、敵に対象の最大体力2％分の猛毒効果、5ターン継続。対象に沈黙効果、8ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃100％分の通常追加ダメージ。",
+      "source_sha256": "52893351897dd5f906295de6d8efc4a19114a6c05ea10f26a79913a7ef90dbf5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 2％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 8턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 100％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "3d283b522e08c4e08af15d01ba9e34e3ff8eb536eaea3ce6d87bd2fded54776c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5",
+          "8",
+          "100",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c429df6c0085a7fdc0d6eef02645de8d9bb5181c053814bdba9d41a6b7a90468",
+      "source_jp": "通常行動後、敵に対象の最大体力1.7％分の猛毒効果、5ターン継続。対象に沈黙効果、7ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃85％分の通常追加ダメージ。",
+      "source_sha256": "4836e96b01e557d84a10d3f73ab8686fe1d82b807a5e825e42b57a95434cbf8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.7％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 7턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 85％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "54b9e33faa2b27ebb58925893b3f08347741f1e503316b32a1925bdd2da1a80a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.7",
+          "5",
+          "7",
+          "100",
+          "85"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb7c625d9f226cd506f62de9d87ffd38e89210c50cf07b9084479e29d9d5c7e7",
+      "source_jp": "通常行動後、敵に対象の最大体力1.6％分の猛毒効果、5ターン継続。対象に沈黙効果、7ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃80％分の通常追加ダメージ。",
+      "source_sha256": "0090d489812e2eae5c69587554b8ff010b322ee813f747c9e2eed2086f795fec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.6％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 7턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 80％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "5879cf1af01bd3c059e1d0f56c4cecb03efca561de00b576770f4e4f6f2f9d6b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.6",
+          "5",
+          "7",
+          "100",
+          "80"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e336f73a77bba2c131f01b994e6f44df2f62463ea3c0936e8b062b510e75785",
+      "source_jp": "通常行動後、敵に対象の最大体力1.2％分の猛毒効果、5ターン継続。対象に沈黙効果、5ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃60％分の通常追加ダメージ。",
+      "source_sha256": "fe760df2898399e389afce155eedda6cdc7dcc021c2ea863d3a63fb1a6b69b32",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.2％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 5턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 60％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "913f15b522c2a54c8f885a6c27547be6bbbbb911b854b0413cfb2e927a38189f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.2",
+          "5",
+          "5",
+          "100",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ee9e3f052bfcbbd4361b49cb198a469cbf9d318f7a7314c2070cc5989de83cb",
+      "source_jp": "通常行動後、敵に対象の最大体力1％分の猛毒効果、5ターン継続。対象に沈黙効果、4ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃50％分の通常追加ダメージ。",
+      "source_sha256": "456f196e6c80aa29ed14d66b4fbb4c058e770d37f91026bcf2be420b4d3ed109",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 4턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 50％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "a65499ad24390b188651bddb800613402a9799b1b274be32df70221e8c7dd2a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "4",
+          "100",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "70dd1238255a7cabdd696c49faf59934f9d1d2abbc16580011fd501c43eba267",
+      "source_jp": "通常行動後、敵に対象の最大体力1.85％分の猛毒効果、5ターン継続。対象に沈黙効果、8ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃90％分の通常追加ダメージ。",
+      "source_sha256": "bdd6fb4183acefd541f498f101015ce677e392e1252dc28bc4b96b238b2d2beb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.85％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 8턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 90％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "c68e1373bf22682cd0d0f09aedb56e59b3973a03295298689d38917501913427"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.85",
+          "5",
+          "8",
+          "100",
+          "90"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b20ff9de0e08a1abbf3a1d8df025327760d84c7b3ee4fbc4c18f167fd1b5c003",
+      "source_jp": "通常行動後、敵に対象の最大体力1.4％分の猛毒効果、5ターン継続。対象に沈黙効果、6ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃70％分の通常追加ダメージ。",
+      "source_sha256": "0782e50e1930c3e93ccc653017f50e7e3b72fdb3e5b107c07b2c922a19dd0df4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.4％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 6턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 70％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "cdbedffb941f82a1fef1d80f879e0cb0e6e62a15ef3ec19d97107618e5dfb38d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.4",
+          "5",
+          "6",
+          "100",
+          "70"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a5971739821b5389b99136155d7ae543b1a9de17824a640494220fd0f5c09832",
+      "source_jp": "通常行動後、敵に対象の最大体力1.5％分の猛毒効果、5ターン継続。対象に沈黙効果、6ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃75％分の通常追加ダメージ。",
+      "source_sha256": "73add7c060c1fcb776a5931b8593b1ebe1dd7ffe64797365e807700d67ec55d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.5％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 6턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 75％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "ce2a43c3bc56f0944c4bf2237840ee27e8ddf9c1c62bfb3a5a71edcdbe00c62e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "5",
+          "6",
+          "100",
+          "75"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "344ddef4873ea421921dd3fb6bd01b4e31f1a73994e92c1b0b83b167e9aea5c6",
+      "source_jp": "通常行動後、敵に対象の最大体力1.3％分の猛毒効果、5ターン継続。対象に沈黙効果、5ターン継続。さらに自身の現在体力が100％の場合、自身の攻撃65％分の通常追加ダメージ。",
+      "source_sha256": "945b40772e2cf87cf97f3b7f5b56bb107f38bda5970a86d26e46a970b520f06a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12182/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 최대 체력 1.3％만큼의 맹독 효과 부여, 5턴 지속. 대상에게 침묵 효과 부여, 5턴 지속. 추가로 자신의 현재 체력이 100％인 경우, 자신의 공격력 65％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b319de2d7477cd33b918c8d4f377e7e72ec5e846254d8c0745f9ef6ade74453"
+      ],
+      "observation_refs": [
+        "ecbc3c977ba63fae6f64cacc405362b6d9007c6cdab6c007b98aeb1b46247226"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.3",
+          "5",
+          "5",
+          "100",
+          "65"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f30f23b5c9a7435ad0ff9710d309d4bae91dd92f816ffb928afb5be16e02ee28",
+      "source_jp": "はぐれないようにね！",
+      "source_sha256": "f5fba81995b97cb34361d9d8d77851aea8b6f6b3da42aedb89ee7f081fc3c375",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13222/level:1/ability_name",
+        "ability:13222/level:10/ability_name",
+        "ability:13222/level:2/ability_name",
+        "ability:13222/level:3/ability_name",
+        "ability:13222/level:4/ability_name",
+        "ability:13222/level:5/ability_name",
+        "ability:13222/level:6/ability_name",
+        "ability:13222/level:7/ability_name",
+        "ability:13222/level:8/ability_name",
+        "ability:13222/level:9/ability_name"
+      ],
+      "translation_ko": "떨어지지 않게 조심해!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5fba81995b97cb34361d9d8d77851aea8b6f6b3da42aedb89ee7f081fc3c375"
+      ],
+      "observation_refs": [
+        "09fa005ebd9a942029deacbd135265db3b9f7a95b0e891cb523e1e9e21c9bba5",
+        "37e51b0dc178da0c0e8a00a0c3dc29501c63766383794f567f77d33a62f36ad7",
+        "557059faae9a2668adf7039a5ec790087f25e42188952fb4858aa74088156423",
+        "614a472485ad040cad7ea29ad59994b7ba70f0585629794ce81c3ed5759a88a6",
+        "64091add548fa992ce750fcbf2db835925393a6e411a8eede13df96147c7e9ce",
+        "d1ef04e932d2de47ff7ead6543c5b566e2e1e7150652aac960f9a939de36e5de",
+        "d6c3770161a7e4c6af9628cf9934efe06409a653878606defd3d70aa69ca628a",
+        "de0bdc25db7dc4120c1a5f95bf13e20eb174aeac52d8e3541716f407aec385d5",
+        "ec59bebce6d71337c4742110f0370a11c514e9b06cf16b57e0f69cf0e5d9af41",
+        "fd219502ecb995e57499058571e7cf9ad25addbe9aae8224c5825a7425aac767"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "30a1f2cce829ab35e25e8b5c09ca6f0eb0010579a42afa68616cea3be2185896",
+      "source_jp": "戦闘開始前、自身へ挑発効果。42ターン継続。\n敵のマジシャンの攻撃を-8.5％。28ターン継続。",
+      "source_sha256": "cd57184ab68fb7194e0f7433d092b780ec0d3efb3fce4bd1f33753e196ad3276",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 42턴 지속.\n적 매지션의 공격력 -8.5％. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "0ef9df9d7ad9279d5516a3720eb928e2b03c139cdc1a3352f6736be49bb7f151"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "8.5",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1322dbacb50849ce8839c25ad8dbc58c069ee2de91fa3a5f68301b1ad9803cf0",
+      "source_jp": "戦闘開始前、自身へ挑発効果。48ターン継続。\n敵のマジシャンの攻撃を-10％。32ターン継続。",
+      "source_sha256": "31594bf352ce206abf8a727ce8a96401cb0b61107a4a5378ec734aff52572d48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 48턴 지속.\n적 매지션의 공격력 -10％. 32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "d537104715861644f1a619c56acc85c4f8498373d8427184d7aeec3877742e0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "10",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "27ec4b2b0b8288bac11d250d9ecddf428d25c81ec84cbb75deafcb6bf9996c14",
+      "source_jp": "戦闘開始前、自身へ挑発効果。34ターン継続。\n敵のマジシャンの攻撃を-6.5％。22ターン継続。",
+      "source_sha256": "b6e17ab07892bd0ef3800fa042a0ffa6fbe9a627a452c30002f434df56671757",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 34턴 지속.\n적 매지션의 공격력 -6.5％. 22턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "2ce405aeb7de8951db6ef8853c59654ae698f4c090d01d43b9c04e4abce64218"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "6.5",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "468a63bd0bb9be231dd93115ffd0374655edf9f98de0c8a34c59b2f43e06bdb4",
+      "source_jp": "戦闘開始前、自身へ挑発効果。30ターン継続。\n敵のマジシャンの攻撃を-6％。20ターン継続。",
+      "source_sha256": "f5f553c553c82aa768ba19947a55934e094f76d962e008dc3445a90751803e97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 30턴 지속.\n적 매지션의 공격력 -6％. 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "32d83fb0c0449cedce4b99c9cf3ab1298ef3e6b908b4f1c541072c12fe40c6a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6be950d16b909ce171d31b3c9cbe839fa8e5c6a4b1036c842b3ab602f4f6bd49",
+      "source_jp": "戦闘開始前、自身へ挑発効果。24ターン継続。\n敵のマジシャンの攻撃を-5％。16ターン継続。",
+      "source_sha256": "cd1c4674ed433166bd68808e7a0b91a7907b5c068d2a6ea31cc4dfab24f9baed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 24턴 지속.\n적 매지션의 공격력 -5％. 16턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "365dc36e4bf20c3f7428bfc808e3ebad1b825c7ad7953fee73455dd16718d318"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "5",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fc95fc42458d5c62fcfb0d5ac4b0e7a50883d7c2f52f1be47672b89e35825127",
+      "source_jp": "戦闘開始前、自身へ挑発効果。38ターン継続。\n敵のマジシャンの攻撃を-8％。26ターン継続。",
+      "source_sha256": "da48aa17d065e60a16932287eaaaa3ad31d4b2ac11368457274d4b62e8a0d24a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 38턴 지속.\n적 매지션의 공격력 -8％. 26턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "38b805f7f6ec57fba89ea78bdde8f2ad115ad63a7ba8f231b32ad2d19fdb813e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "8",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f84d20dd7683dfc5401c4f268fa773b8dda75d1f778d2eb471969665d0b1528c",
+      "source_jp": "戦闘開始前、自身へ挑発効果。46ターン継続。\n敵のマジシャンの攻撃を-9.5％。32ターン継続。",
+      "source_sha256": "0fcd85e46518be6a3528aa503d77b12a967594ddb0fa6160a047d67e30a50eec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 46턴 지속.\n적 매지션의 공격력 -9.5％. 32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "51d3e081ded61e3a9bd0e0c988de827299b21e5aabbff920a87f7e8d4287d94b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "9.5",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a46c86ce4380c65e00eff7378d076031835a937d456034b211b6b96a6e36d0a4",
+      "source_jp": "戦闘開始前、自身へ挑発効果。44ターン継続。\n敵のマジシャンの攻撃を-9％。30ターン継続。",
+      "source_sha256": "8d7aaf685622555f279a7c487fd5563cce77f7f62dd603ff854f68ed92095d19",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 44턴 지속.\n적 매지션의 공격력 -9％. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "761633a58a148bbe29ceb7f4157c2484885d8e0765eb8f38d0d48486d848dfe1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "9",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf908786ef64851467b525acb4fa1aa99e51ba009cb095b802706abbb0a29e3b",
+      "source_jp": "戦闘開始前、自身へ挑発効果。36ターン継続。\n敵のマジシャンの攻撃を-7.5％。24ターン継続。",
+      "source_sha256": "d485815737f787df7aa13bfa9b64cd10668dd34a9b63e29e75309f9c2ab2c76e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 36턴 지속.\n적 매지션의 공격력 -7.5％. 24턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "bccad4e5e036023e3fa8e9c3093a4ca45c4ff71fc4287ff0bd3ce7e6a3f1b604"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "7.5",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a220f1169fbc8f49e5cfbbbc1610a8cc8d5c63e2fd46f1432a3766a765c3da8",
+      "source_jp": "戦闘開始前、自身へ挑発効果。28ターン継続。\n敵のマジシャンの攻撃を-5.5％。18ターン継続。",
+      "source_sha256": "0f24e3542ddb984dcb0db1c61b82c58e0ccf297de49c722387b95445a9030028",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여. 28턴 지속.\n적 매지션의 공격력 -5.5％. 18턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29df4438a74edfcf3987688d7e7a6c61d021ea44b2ed2b74478dd6a95b34f23e"
+      ],
+      "observation_refs": [
+        "fd86fd9caeadb1218c41eed266b4705222e514e468b7f0921103675b21b94128"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "5.5",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76b1d292467908247a99f020463d6bc63d1796bc5527e3a692ef756263c63d54",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃60％分の反撃。",
+      "source_sha256": "813275aceeb6d07a529147e26d77d1042a823be86289a745b70dec37ca8e9d3a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 60％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "032aa601e93db917bb2d5659f4e45954008c643fdcbe56b6756e351dd38d5545"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "955698d0c97763fedca115d259618d4ea843e593fa9967c1ef1136fb1f7ac287",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃70％分の反撃。",
+      "source_sha256": "dc4dcf1b1d6d5fa1938439c6dbe20e2c28af615fd931bda9d9a648ebb0d94ccc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 70％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "0de16126c4022f9b0a73dcb07ae4b3156c167eb556371f78541deca1d6f5a818"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2afd9239a7983523059cf1111c75f7b4f162afa5f1b8d3d47710fa1cde045db9",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃90％分の反撃。",
+      "source_sha256": "b10924b9b48c9542e1a4ae112dec85a93f97b14b4495afc13667e184113bb324",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 90％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "6f94f70a79be0a44fe6e497733e4a7c6808046d17d70d340c78d3fe30c123704"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "897dfb936d3086291b70ad3077f5c36c1f7c1691652c61af28ceae6b61471dc6",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃80％分の反撃。",
+      "source_sha256": "d62c985a9c8aa9d0853aabaa212c8be2e54db51168827b78ef0e8743c177db70",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 80％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "72fce67f46474357345ba5854d0984e7162816b730b683ccd4f9c868e44612e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5bc254bf2935c3b71e6165b4ac353202d111c0842bb4ba877b32e347f5382b81",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃100％分の反撃。",
+      "source_sha256": "26aee5adfb41c61257d7036ab805af0e7d6fe671b73f569fce41fc97c238901a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 100％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "b72f8bb164f7a2ba2148c9b3abdef82d505dd6e86a037ac0b2abe7cd2e405921"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6662390bc87fee674fcf7984c52cf5baa6c2218644a4273cebd5f2463382b5c1",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃50％分の反撃。",
+      "source_sha256": "1d5f269ba69afb323fac53e54b3a708d88fec9e64a35f7ad597a72408d58be70",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 50％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "73edebd046bb10bf4477e677579ac5f8cf81550e36224acb7baaf25183f9d5b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1708ab1dccbb677d8c124275a9834c02b17c0815d89950f5d55349a98c3abb40",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃95％分の反撃。",
+      "source_sha256": "5b98a950e5459666a6b8f4562a8b73f13a957008106bd96c145d6c62c07f50f8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 95％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "8b21fca47148598d0d7609cd7fa63c52851ef52e8b7465d09c5408cf6dca5da3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2d3b760d389865e09851d94ad33fce88840dce89baa8eac1178773a8237b24ba",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃85％分の反撃。",
+      "source_sha256": "0568daa494010f983b2b7952fbbdfa00aa461700a6d43d31c1768387e0fa1cc7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 85％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "a50db8def284e7fd46f4ebd9dc2762d3a8ed160e94efde6991f3415ef31203bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "85"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2286f635e4fe0912a98419492d1c3c3c1bfe8374384b0411dd7249d90f1c152d",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃65％分の反撃。",
+      "source_sha256": "1b985d2c8729cc74a2cbd2093c61faf8a4bc9164c20b6fb2c07a100ec0265eef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 65％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "c9515dd9db746ca2abc421adf5680142e15cf6e0076d3d738035cb4074356cf4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c3ff085b983537d542d19a1f45d00af64dc6299b5263a2573b830eddda166d7a",
+      "source_jp": "被ダメージ前、敵に暗闇を付与。1ターン継続。\n被ダメージ後、攻撃してきた敵がマジシャンの場合、\n敵のマジシャンの数×自身の攻撃75％分の反撃。",
+      "source_sha256": "5bc468bf8e15bd0be08549c62a02a6cb57c0afc2a0602a26ec0caeeb92f9bb8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 적에게 암흑을 부여. 1턴 지속.\n피해를 받은 후, 공격한 적이 매지션일 경우,\n적 매지션 수×자신의 공격력 75％만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d25c336ac16cf69115d92d4ba8ec93cd25853cc6ed95fecce870e35ab95b1ca7"
+      ],
+      "observation_refs": [
+        "cb889d3772040f0a29ce3b5320741654b4baad238f160daf61c52da49f59e643"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "75"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4603f2bb659dd07c108b8d07ba4b12f60437214dbc7fc3afec8bc0b606de46af",
+      "source_jp": "通常行動後、対象の攻撃-15％。会心ダメージ-11％。9ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "99d6f3f2ec0f73f9ca8bde548a9eb1fc8256987c82e29ac9ddea9df7dbd15771",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -15％. 치명타 피해 -11％. 9턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "3a72d0861f573c02217a58932b4824b16dd692e71f1b77c5b393e108e4f7bab5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "11",
+          "9",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae3f76f7e42cc1ae10a9a8edc4567bc8e5a1ac10f227da13ae5d7e134ff5c112",
+      "source_jp": "通常行動後、対象の攻撃-13％。会心ダメージ-9.5％。8ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "ab2cdbc383cfa59e8192861e3f5dc0d6439493f038ef3fc184714d2b18a78d25",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -13％. 치명타 피해 -9.5％. 8턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "4cfbad738ad757752318a7b3536ee8d99ea1b8052508a3b96d815e9a407e6f66"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "9.5",
+          "8",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06487a1bc45c537c90481ffd6c6fb2ffb3c718f0ad02da2f1c3c8f8be7f90f96",
+      "source_jp": "通常行動後、対象の攻撃-18％。会心ダメージ-13％。10ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "7d5fdcab083702cbcfe26b6e83da2a47a91e500ecc01688565aae8f7012e9e1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -18％. 치명타 피해 -13％. 10턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "565c26c2f64f18cefcae0b28a0c8934760641d6af7d08c1c67810daa45f8a13c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "13",
+          "10",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f86ca804bcf523bebcf9aa8ef8e37de6d6836d5f43d6bce625e1a8d8c0509bfa",
+      "source_jp": "通常行動後、対象の攻撃-19％。会心ダメージ-14％。11ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "af1a9b516b31835806b1ae2b7b17d2f714cc581ba2b0ebc8afa4a19fb7616237",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -19％. 치명타 피해 -14％. 11턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "60dd52500936023e306287690433e453c53d4d2272ce7bfa001ffbfb3a21c712"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "14",
+          "11",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "34b7c4f71030e417c1aaf2e00f0ace5d72cd51f2a89543d9ce0cb8e3ec6bd86f",
+      "source_jp": "通常行動後、対象の攻撃-16％。会心ダメージ-11.5％。9ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "b5b3be2c4973d3420cb4a612817a55a3bac99d03ba016463a38c0629b4e5813d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -16％. 치명타 피해 -11.5％. 9턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "71b43425e0d8732fd8abcdae6c32c079062c02a2df654c2feda273f465bb6755"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "11.5",
+          "9",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7bcd15d6548bec0c10ab3101ffc608aeca2ad25cba6b283e9d6609d82e0b805a",
+      "source_jp": "通常行動後、対象の攻撃-20％。会心ダメージ-15％。12ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "bc63d957d13c5320f3515586660244c166a7f4aecda76d3fabd00792505f5bf3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -20％. 치명타 피해 -15％. 12턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "7c939ebd707e0cc684bc2b7ea137f0185f259eaaa9061bded575b687b25c9fa4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "15",
+          "12",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "79c5063f81d79c270c793013844e91f32eea18ff8422dc7dc3b35527adc6966d",
+      "source_jp": "通常行動後、対象の攻撃-17％。会心ダメージ-12％。10ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "a605af576eed30b7b7256c978a1a649b68cd3aa34d70451c86fe2210e9ef4c4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -17％. 치명타 피해 -12％. 10턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "b0807c6199117c1810f4cfac741ac0c383f6a0ed63f1fa1176af08ee295a3c8f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "12",
+          "10",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d9dc53b660d9bb61245376bc504d9dd8ae66d32edc2cbb8aceee67dfcf04a91",
+      "source_jp": "通常行動後、対象の攻撃-11％。会心ダメージ-8.5％。7ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "f140c72affacc0d49c2ee119b4b4350734bd90270168e04c24d5e4aa2093eadb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -11％. 치명타 피해 -8.5％. 7턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "b98142b02a6a72d91b3dc159721bd7af4e279505a91387342ea40606b8c12cda"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "8.5",
+          "7",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "01904c7d8e11a15b13d6554e12b40eaee691b004cf5d88f89362126a2a046a1d",
+      "source_jp": "通常行動後、対象の攻撃-14％。会心ダメージ-10％。8ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "960f35b4488bdfe0d9f4b95064a917a33e27951202793f174d39cbd64c9d0c05",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -14％. 치명타 피해 -10％. 8턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "df4a0023ab8444b1ccb432c0a3bc2621af900c106440b86c668c6c870d22e571"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10",
+          "8",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "49285a3b9a6f0b93af525cdc22978f1482bd917bca97872c5218107dd6ea8216",
+      "source_jp": "通常行動後、対象の攻撃-10％。会心ダメージ-7.5％。6ターン継続。\n対象がマジシャンの場合、さらに会心率を-100％。3ターン継続。",
+      "source_sha256": "c353455bb84188f2c4d54fd58f3efcb614ffd34b162b462c05e58d881ca725b0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13222/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력 -10％. 치명타 피해 -7.5％. 6턴 지속.\n대상이 매지션일 경우, 추가로 치명률 -100％. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb75c5d453f7aa7e49472953c397eb1853ede38743f1b9792ce6770c3b01a37c"
+      ],
+      "observation_refs": [
+        "f0fd5838c044d1e6258fe5d1543500a1a1c8f4444e34873c9e1ea582e8805881"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "7.5",
+          "6",
+          "100",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

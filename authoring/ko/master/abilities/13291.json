@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "37c30c78237e0ea04f40d00bfb12fb7b1425f8e65ca7f9b38eb2efa36dfa8f2c",
+      "source_jp": "ディジェスティフ",
+      "source_sha256": "45f4227cc25d57c3c5f6c8371921f9effde3f57616c7c9c3155245d55eddcc72",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13291/level:1/ability_name",
+        "ability:13291/level:2/ability_name",
+        "ability:13291/level:3/ability_name",
+        "ability:13291/level:4/ability_name",
+        "ability:13291/level:5/ability_name",
+        "ability:13291/level:6/ability_name"
+      ],
+      "translation_ko": "디제스티프",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "45f4227cc25d57c3c5f6c8371921f9effde3f57616c7c9c3155245d55eddcc72"
+      ],
+      "observation_refs": [
+        "0aa12fe8ddd96f17714d41c249f4a02033ef4d1448e2ba6bf4544a697ecbd583",
+        "429b8f51f8045b7961b8c8c72f3e0b94b73004c6201f50ed7202b555b38dd497",
+        "7c62227c615a2fb9b33014fa262b169048aa3ef5608278a76709c54ae70009c3",
+        "8724296422628a988ca8a3e9413db757e505837106374efa825624d99a21be83",
+        "9b8842eea07b0d2d6d1d3c0fc82c67c96790d48620b61b64fcb2aa14def8ab2a",
+        "f3bf5bc6a15030fc5b344ddcb52a00c4cc562d30fc9dcfcec45b7394f59bea8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8a7c0101ac0831784c831e6326ac382c87fc682748e702bf2548f563792db35",
+      "source_jp": "支援対象の被ダメージ上昇+15％、会心ダメージ+120％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。\n[クールタイム：40ターン]",
+      "source_sha256": "b5e43f229f4d8aca6f310ce8cf12afbc0a7ddc1497a86b2cf4f54b2915371c8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13291/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+15％, 치명타 피해+120％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219c7b89bbf531912746e310baaa23b64e45db7f9900ca28274a876b5473b355"
+      ],
+      "observation_refs": [
+        "51e4b43c753e2bc5245eb546f13c64b4dc674ab2bcee019d9fbf160b9070996d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "120",
+          "14",
+          "2",
+          "3",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77e99a459c2dd4aabdb7bd014ca6a7b741ceefcf48f2ad6abb45ef91b71ddd7f",
+      "source_jp": "支援対象の被ダメージ上昇+19％、会心ダメージ+90％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。\n[クールタイム：40ターン]",
+      "source_sha256": "e0703802820cb442654d236c20294879ab88a3e393cc96a3c3a4d23edaeff607",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13291/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+19％, 치명타 피해+90％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219c7b89bbf531912746e310baaa23b64e45db7f9900ca28274a876b5473b355"
+      ],
+      "observation_refs": [
+        "843be00da0950e7534645ef043ce5272b7a5e5a18ab1167bd92bb2b0b65facef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "90",
+          "14",
+          "2",
+          "3",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2c7be09ae4a4ca341f4aa8b3c0ec03290bee0a3df72d9ec00e1a012ba13e3a0",
+      "source_jp": "支援対象の被ダメージ上昇+23％、会心ダメージ+70％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。\n[クールタイム：40ターン]",
+      "source_sha256": "8ff6b07c67cf28d302b18ca42ed7415467c7f6c2d4b0993cd05c487a00e4a160",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13291/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+23％, 치명타 피해+70％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219c7b89bbf531912746e310baaa23b64e45db7f9900ca28274a876b5473b355"
+      ],
+      "observation_refs": [
+        "88d7ff92e5adae2a216edc7ba44fb37ff1a4eaf51749c34aec27fce855723bf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "70",
+          "14",
+          "2",
+          "3",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "92f5704d5bca32a64170d043d22898b050ca62c54ab109150a621d5cb99d24be",
+      "source_jp": "支援対象の被ダメージ上昇+25％、会心ダメージ+60％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。\n[クールタイム：40ターン]",
+      "source_sha256": "40143d4a8189955a8db76118f47de4483e7b89975a6bc617585c2ad376ea6f4f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13291/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+25％, 치명타 피해+60％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219c7b89bbf531912746e310baaa23b64e45db7f9900ca28274a876b5473b355"
+      ],
+      "observation_refs": [
+        "9941487145691b3998fd31d92e607583e5bf858fb52d279e1a326b0a5a31b7e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "60",
+          "14",
+          "2",
+          "3",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a775dd53e3ad7500e90522ed6333782810bb79cd56ed5f3326654048b0e47e38",
+      "source_jp": "支援対象の被ダメージ上昇+21％、会心ダメージ+80％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。\n[クールタイム：40ターン]",
+      "source_sha256": "7b46a7312b4a3e8fc3aa5f37375314b89ebe0066aa5db43c407b8e2a3d497d71",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13291/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+21％, 치명타 피해+80％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219c7b89bbf531912746e310baaa23b64e45db7f9900ca28274a876b5473b355"
+      ],
+      "observation_refs": [
+        "d8f57448f1a17c8162f9378009ca2e51c1ebe730a3e5833c059d944e34708389"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "80",
+          "14",
+          "2",
+          "3",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3864b984fea9cfe56804635f0d346a299dd51db01c1c9e38e79b32f21946c359",
+      "source_jp": "支援対象の被ダメージ上昇+17％、会心ダメージ+100％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。\n[クールタイム：40ターン]",
+      "source_sha256": "4bab32a0ee57ac714e913aeda15cd7da3183ef4a447a29c6c2c9fb3c31f262f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13291/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+17％, 치명타 피해+100％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219c7b89bbf531912746e310baaa23b64e45db7f9900ca28274a876b5473b355"
+      ],
+      "observation_refs": [
+        "e3e9dfe98c8a4aef93c288e5660f185415347ba489a9f613d9a5e9f9cffcfa54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "100",
+          "14",
+          "2",
+          "3",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "292f3c7c9a45576a0c3716101c0532c7b33c7651bd1bde0ba8a1edd85366af04",
+      "source_jp": "超圧縮ウォーターガン",
+      "source_sha256": "e84718b33cfbfa90cc3aec67e4a42a5290c35ad86b21ff043998af8d2a3dea30",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12121/level:1/ability_name",
+        "ability:12121/level:2/ability_name",
+        "ability:12121/level:3/ability_name",
+        "ability:12121/level:4/ability_name",
+        "ability:12121/level:5/ability_name",
+        "ability:12121/level:6/ability_name"
+      ],
+      "translation_ko": "초압축 워터건",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e84718b33cfbfa90cc3aec67e4a42a5290c35ad86b21ff043998af8d2a3dea30"
+      ],
+      "observation_refs": [
+        "0dc02bec276a4456c12226856055195c86196180f29ad8966c404e21bb4127eb",
+        "1b3f7c106192a390dab30f5c5b766a3d32bf0f5c39655433963469354829cd7b",
+        "3375f39f1e468ac885ad554c9ae5db8b55bef2f2a960302b5881b2dc5e82212a",
+        "35741a76bfdeb3c03d460136ddc13541631305ad258bae74a10cb397acdb184b",
+        "7a35a2761be275f1a795b141d33dbb9454b7e17adf2e83eb7c72d5926fe76af8",
+        "b944b036242d1f18d2f00b44db5df2f53681ab3fc1ed639674f81beb716e5ba5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "967be5a304fab6b381aad73a1741a29032e4f2c5449a76bde5cd0b1369c6e915",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃×対象の防御×0.6％分の通常追加ダメージ。対象がディフェンダーの場合、追撃の回数2倍。\n[クールタイム：16ターン]",
+      "source_sha256": "ca62a49d6875eb5ef7613392b0bb68dd686f46054af937af3137f12528e2cae6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12121/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력×대상의 방어력×0.6%만큼의 일반 추가 피해를 가한다. 대상이 디펜더일 경우 추격 횟수가 2배가 된다.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf019d5c3da901f0b51e4800e96798231e2e6984d3219b8e65fd72510657b1d0"
+      ],
+      "observation_refs": [
+        "23d9d250214fc5a3ad83f332f958b0849306a0f41b08468335c4a2c8ad99c208"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "0.6",
+          "2",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "43c4eb03354bc620904e3e3bac124b3b88807fb77e490a9fa6e5080d12325d88",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃×対象の防御×0.54％分の通常追加ダメージ。対象がディフェンダーの場合、追撃の回数2倍。\n[クールタイム：16ターン]",
+      "source_sha256": "1e231f0aabe2794b9102c3f2fd6431d74314a9973fa2086736281d9a6af1c08a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12121/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력×대상의 방어력×0.54%만큼의 일반 추가 피해를 가한다. 대상이 디펜더일 경우 추격 횟수가 2배가 된다.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf019d5c3da901f0b51e4800e96798231e2e6984d3219b8e65fd72510657b1d0"
+      ],
+      "observation_refs": [
+        "39e9490519dd16b64c344dc74ec2b693e32ab6f73b296c128574aa023bdcf69b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "0.54",
+          "2",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "71e9b5eb557965e2427301e58867b0424a6d60cf42aef17a28410e52e568d1c7",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃×対象の防御×0.36％分の通常追加ダメージ。対象がディフェンダーの場合、追撃の回数2倍。\n[クールタイム：16ターン]",
+      "source_sha256": "f888d5b4408a5976ef8be026ab1ee22731f84f2504d6091addcf71738442375b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12121/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력×대상의 방어력×0.36%만큼의 일반 추가 피해를 가한다. 대상이 디펜더일 경우 추격 횟수가 2배가 된다.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf019d5c3da901f0b51e4800e96798231e2e6984d3219b8e65fd72510657b1d0"
+      ],
+      "observation_refs": [
+        "40754dd7d9ffa1abfeffeac9d77cb4bd5caa0cba2b8e9ff2fe82e402b57d62bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "0.36",
+          "2",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98e6e296baccabdc0e915fb126064a044c844620d8fd6721e6f15faa4db3faa9",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃×対象の防御×0.48％分の通常追加ダメージ。対象がディフェンダーの場合、追撃の回数2倍。\n[クールタイム：16ターン]",
+      "source_sha256": "616899434cbc9bedac081f4462a828e5dc86dddbef0fbe2d81ea4a30ee00d473",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12121/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력×대상의 방어력×0.48%만큼의 일반 추가 피해를 가한다. 대상이 디펜더일 경우 추격 횟수가 2배가 된다.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf019d5c3da901f0b51e4800e96798231e2e6984d3219b8e65fd72510657b1d0"
+      ],
+      "observation_refs": [
+        "87cb4eaba606a772d5204f12bfd7953d56019a837b1621055a800dd1ef3cdb3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "0.48",
+          "2",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "87d64b5157a33b675efb564e528b78f0bfce3487bd1bf0e71330b4801dec1b95",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃×対象の防御×0.3％分の通常追加ダメージ。対象がディフェンダーの場合、追撃の回数2倍。\n[クールタイム：16ターン]",
+      "source_sha256": "a0cf7c204b2eeebf53e6a3b93d94e5f134fdb94294d6fb78e3d957204bbc0e3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12121/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력×대상의 방어력×0.3%만큼의 일반 추가 피해를 가한다. 대상이 디펜더일 경우 추격 횟수가 2배가 된다.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf019d5c3da901f0b51e4800e96798231e2e6984d3219b8e65fd72510657b1d0"
+      ],
+      "observation_refs": [
+        "90c57d6b9bdf2b5dd087cfdba48a81223a298606243307cf9a6b2ae9167eb145"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "0.3",
+          "2",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f77f0717055a22b350ab36d4402dedb3507f0f9b9b391d08b87594433125250a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃×対象の防御×0.42％分の通常追加ダメージ。対象がディフェンダーの場合、追撃の回数2倍。\n[クールタイム：16ターン]",
+      "source_sha256": "85010322431167dc173194550d40738037f038ade220bf82832daf6369b60519",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12121/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력×대상의 방어력×0.42%만큼의 일반 추가 피해를 가한다. 대상이 디펜더일 경우 추격 횟수가 2배가 된다.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf019d5c3da901f0b51e4800e96798231e2e6984d3219b8e65fd72510657b1d0"
+      ],
+      "observation_refs": [
+        "ec65c1cdb70e58941e45d98a3b056cab6f3ed364c1ecc22dab83305a895df348"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "0.42",
+          "2",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

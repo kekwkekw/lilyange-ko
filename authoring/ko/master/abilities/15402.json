@@ -1,0 +1,1311 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b16542a175b3b1c80dff00dac5725453b3b37e9d56f26f1af2044c0985193342",
+      "source_jp": "運動用義体調整",
+      "source_sha256": "69a4875c76a2dc64c9fc4a8309adf6851054234758d32cbb6505545c9610d658",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15402/level:1/ability_name",
+        "ability:15402/level:10/ability_name",
+        "ability:15402/level:2/ability_name",
+        "ability:15402/level:3/ability_name",
+        "ability:15402/level:4/ability_name",
+        "ability:15402/level:5/ability_name",
+        "ability:15402/level:6/ability_name",
+        "ability:15402/level:7/ability_name",
+        "ability:15402/level:8/ability_name",
+        "ability:15402/level:9/ability_name"
+      ],
+      "translation_ko": "운동용 의체 조정",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69a4875c76a2dc64c9fc4a8309adf6851054234758d32cbb6505545c9610d658"
+      ],
+      "observation_refs": [
+        "0016f98f151a00fb63ee88a3cc98420b277f5a2442124cfb1033be1773278177",
+        "2da4b839a8479a9c5bb4f3016e4f7f0fde46c7219a9cb9990e1dacf68be4e31c",
+        "38d76f481bb90ddb72e78eba55251dd1a199d8ce1f6fe25c423b0d34d66fb534",
+        "40ee2afc8916b95d3b1c098701303389a79d9f357ae885ed50a21942666fdec4",
+        "43ca8e0c77e902031139a55b83837105704ec455fa1df3691b41a471b3cfe132",
+        "75029fd4d17f4218803c8b6c128800938bb64ec50aaa9bf13d1af69eb7685e7a",
+        "820458d2154cb1ba9c643f573edfc988ac541bd24403f712e877001b8f0f28bb",
+        "ad68aedf97182a0fda3d6f829e423e17a8980e4ff1d87997618851cfad221b40",
+        "c15a929deb11e69396577040c2050f94239e885d3f5bebf801e8ffa53fed3844",
+        "ed5f74ba20ac5a7e74b33e205963a7614e1a089c32af06ed7749a230fec703f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "61750e34844a7833390057fc5081bbf4e33bf54ce8f36d7ff89ebd5691b1c034",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。50ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "9e6241f776accd46d64f3955b62ec4cd5b3278b8f727eb0355277ffed573fb8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 50턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "3cb1e3e4c7b7bb8f65a2c5d297027527208707f4540370816936144b9195c680"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e3ef017f4019bb7f5b7a06179fb446d770112b8dc65d63439b833f9210e004b",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。36ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "1c900350b5bdb1a2c08dbec7c9b95127c400989e6d70d976141cf10a4322a7b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 36턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "235a2c2e379dbd0e523364c86a89f6b18f5a5f16b4c8b14557663c0c39eddb40"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06eba860a30a43dfb7bb0a05693507e403c76cc4d2ae1fd245f8b836b8f80357",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。40ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "fa69440441a0789af9b736564328a78d13d4eb5959634f94ee562cbbf92c7f84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 40턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "23f9d38a7ef5bf5116537fddb5b899d351ffaea8ec103eed21f51970e688f5db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "268d9bb93c89554b0ea9fe30c09a7deb5b64db899bdb1565e204636612ed6616",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。32ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "6a0df3888dcadebd142544862a8b25c8d395d3315386c228e4ce079762f3d46e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 32턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "29424a49c211a5584370a1e4e8863f515e72aee7adf6e12f992ff6f708cb5bce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98247151a02b016ba37eb90844d91e208c9ad88bcb60d0014f165c634cd97f14",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。44ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "a74f817a567d0d43274e6a5f7b438182154058b592d2e55560008e4117a05446",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 44턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "4d8f39eeebb8116e3f200a6a1f28f3b3ba3b445e03f0d60936d877fe1ba6f3a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6f8750fd3328ba823cf4ca7fe4342ab8b0d79a2b173bb989b0a27b23e2fd8f05",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。42ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "8cf7961ec21ffaad9d9ffa25fe606cf780e0f90989277ec52746d0679947e463",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 42턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "55c0b7ca66d9304304331a673c1388f3ef05d288f52a67342f9d7b5b57aa5954"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "396d2bed068f72af7a2c91d5fc0f08ec5d6afaf981b4041383e78960809e66c8",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。34ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "aaac5a18e757d5fa92b869b1862ac0ccf385cb33d9e24da635217f6f6234d9ad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 34턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "69b6ba325c3b447a99a5ebff74e4c3ba8b43ab87646a3f38b1b86637ee05268b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "64b92b362dc3d6e01dd4c771c88421a14fae56816662cd31ee423e88206b8f95",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。46ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "a1e20493b4fa71c888f24c6214fa9f4d8d6a0af755a72e01c7981f9ed48971d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 46턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "b23562d09c2e16c2131169c4db243e7b054dd5d403b6833b6ccd9bcaef77c23c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d2c1a5edf30986f5e615547dc44e32e78ec03341da94af237457251638342fd",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。48ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "2f806cfcef16fa4f1794e945e0180cae410c301a1ada6f7beedd2de65aad45ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 48턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "bd30a30fee072f3cf458b7fc60c075b78565f54fd0c50c8fc1debade4118e7b3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02e93caa13a04fcae579664b650a42884ce1db02476619b10ff694809fd75be5",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に火傷耐性を付与。38ターン継続\n・自身を運動モードにする。99ターン継続\n※運動モードが付与されていない場合、休憩モードになる。",
+      "source_sha256": "c039132667296336c5b558a129349c666f692b65831c20f76bc48bb373f0cffa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 화상 내성을 부여. 38턴 지속\n・자신을 운동 모드로 전환. 99턴 지속\n※운동 모드가 부여되어 있지 않은 경우, 휴식 모드가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7f854a3f54847ac30250da274f169b44956b134b5644b44a27131283b68d1bfb"
+      ],
+      "observation_refs": [
+        "cfd6cd44e328ec5ede6b2642773fffb1675c12b2224922cb7bce8ce9e6efd286"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f197a71a2303e394400d83e79deab90998347643be808ef28b9206741ebd1081",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+60%。14ターン継続\n・自身の会心率+30%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+60%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "61c2122ae04fa6fb776953b4bcf2d8fcb39f9e692a53ac3d82a35a96e2dec150",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +60%. 14턴 지속\n・자신의 치명률 +30%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +60%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "288747526825043fc71d901491c61a1d95691a1d5b84ee2e74d9c72377cd3118"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "14",
+          "30",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "60",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a13ecfacdec307c64bc30c37dc9553469fa83d63374bbec4bc2954775442c220",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+80%。14ターン継続\n・自身の会心率+40%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+80%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "55f666b7731cc7df81255584a955e46505258311b6f08b96b7d302653a4e0fe1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +80%. 14턴 지속\n・자신의 치명률 +40%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +80%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "645061c8628fe2f1075da08334b6ee816402d2c3c2931398e47938b61befafec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "14",
+          "40",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "80",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "063da125c6c95978f6d7b4df568dd0d329726429fea0b8a826acf6566e8c3080",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+100%。14ターン継続\n・自身の会心率+50%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+100%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "3baf3b3789ea05db25acf57b87541f6dae3eb9e30412e455baa960bd4ee10a9b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +100%. 14턴 지속\n・자신의 치명률 +50%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +100%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "fbd830714b2c3f63b1d29d51ea2f4a42aff65dfe7168a231c885e80c99ca0c3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "14",
+          "50",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "100",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de66974fc7d9c1cab1847b850717de646c5d7d6321ee521a10585770b4b4c97f",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+50%。14ターン継続\n・自身の会心率+25%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+50%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "acf9a7904d2c9ed9df7b1828d96c61710c593e31883e5de792164345c7c149bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +50%. 14턴 지속\n・자신의 치명률 +25%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +50%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "7377f7cfa13b28accf55177dab13425915ee71d87cc8d1527313e0afe633d42a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "14",
+          "25",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "50",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "05561c5dbcd9467d0cfb5eeaa44447558c6ce6af4091e3952557311f337824d0",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+30%。14ターン継続\n・自身の会心率+15%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+30%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "095cfd642cf66e4d5c9c4ed9ca4e67592b76b0c9d740630219624c3d8ebd6ecc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +30%. 14턴 지속\n・자신의 치명률 +15%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +30%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "851a5c92ea336f8a241f543c7d4c4f51649789007d4f8a657dc7b6be400b066d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "14",
+          "15",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "30",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f827c3e12e02eabd62e3cf85d88b6852d5f9d887154e8d2f92ae2259316482de",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+70%。14ターン継続\n・自身の会心率+35%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+70%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "6b8ce774ba0429dd37ea029808a2f76ffa18ccb790893b874a2078fb24e03431",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +70%. 14턴 지속\n・자신의 치명률 +35%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +70%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "ae6674194dd03f77587f1a1c189001672cc8ead2bbf7ccaad0ccac9994df31a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "14",
+          "35",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "70",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "62e5a521a9f6bba80080f68212865dbb1ed746bc72b6d03249c775b804cd7dd3",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+20%。14ターン継続\n・自身の会心率+10%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+20%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "59dfe90aec4cede6fa8971c8dd059d7e806f0d329bcc0fe6dc15be518bcf2ec1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +20%. 14턴 지속\n・자신의 치명률 +10%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +20%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "b7946e4dbcc90e1d2cde4c3c2399cbae82785d8f3d8d2f0da3d68a330994f161"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "10",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "20",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a0034dbb859eacec0ff424edabc95cabf232c85e8b05d8e55cf1fcb2b90083b6",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+10%。14ターン継続\n・自身の会心率+5%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+10%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "7a0199c8346a577378e8cc082ffe24c38ab92265d1956eac954da9c999c62832",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +10%. 14턴 지속\n・자신의 치명률 +5%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +10%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "bd6d9d70218579602e881d26394919ca3bd9c8deae67803d6a8b30a5173de25b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "14",
+          "5",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "10",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b3a95343b73404c49bdce4da41a981bab6c2e96a2160740deb5e120078feb137",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+40%。14ターン継続\n・自身の会心率+20%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+40%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "dff121c90e353f2b2c38cada779667fe6540403baa351e112aa51ff74c68acd2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +40%. 14턴 지속\n・자신의 치명률 +20%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +40%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "c2f9e3ff027481558ef4bd53612d03b2ecf763a0a0ff2fa9bf08ed0d303ca051"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "14",
+          "20",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "40",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "572fd85ea8b193e685c68ff3e7c332c2dcddfbb07ccaa0f1c83be0130a3a4253",
+      "source_jp": "ラウンド開始時、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身の攻撃+90%。14ターン継続\n・自身の会心率+45%。14ターン継続\n・自身に5連撃を付与。14ターン継続\n・自身の攻撃弱化を全て解除\n\n休憩モード：\n・自身の攻撃-500%。14ターン継続\n・自身の防御+90%。14ターン継続\n・味方全体に自身の最大体力×5%分の継続回復を付与。10ターン継続\n・自身の攻撃強化を全て解除",
+      "source_sha256": "f8cfb2ee86841e573444306c1fee793e977877157773cb303220b131caef0f97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신의 공격력 +90%. 14턴 지속\n・자신의 치명률 +45%. 14턴 지속\n・자신에게 5연격을 부여. 14턴 지속\n・자신의 공격 약화를 모두 해제\n\n휴식 모드:\n・자신의 공격력 -500%. 14턴 지속\n・자신의 방어력 +90%. 14턴 지속\n・아군 전체에게 자신의 최대 체력×5%만큼의 지속 회복을 부여. 10턴 지속\n・자신의 공격 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c01abe26a56d073dd7c1146cd5fbf284731bb87c79a8db271f433b5687ce7d70"
+      ],
+      "observation_refs": [
+        "d1a2f11bc60c48cd20337493275d9a7da0cbd3a6fb7b43fc7648240412ff7098"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "14",
+          "45",
+          "14",
+          "5",
+          "14",
+          "500",
+          "14",
+          "90",
+          "14",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "16e6d33b03608474e66cbf20590cb5314c080b084d8be73fccb89e3f307374b6",
+      "source_jp": "5連撃+",
+      "source_sha256": "9591b709d35361901666615f9b663ae157175238eaf543d8b24dfe052a59b644",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15402/level:1/effect_name",
+        "ability:15402/level:10/effect_name",
+        "ability:15402/level:2/effect_name",
+        "ability:15402/level:3/effect_name",
+        "ability:15402/level:4/effect_name",
+        "ability:15402/level:5/effect_name",
+        "ability:15402/level:6/effect_name",
+        "ability:15402/level:7/effect_name",
+        "ability:15402/level:8/effect_name",
+        "ability:15402/level:9/effect_name"
+      ],
+      "translation_ko": "5연격+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9591b709d35361901666615f9b663ae157175238eaf543d8b24dfe052a59b644"
+      ],
+      "observation_refs": [
+        "0c5cb60ee4e071b722eec253a0e063dcbc8d9b73956f9b52577e2636c48cc6ad",
+        "2b273bef86c2b9b8de8208c8fa6036d88e2f2421e815709eb4014a314c6b6029",
+        "552da06e77e2479b3fdbba74c9c23eae16155c0090885f2f62003ec7293c53f5",
+        "762e7997875568f7f00d11e4c89c949fe20ddd1a01b2ae5503f7854dfbdb3440",
+        "76eccd2ecab6b91074a9e394d9e06950853a8fd79b39ceac6c6968abfdf08991",
+        "846865af2ac8d5f429d021415e585e152c1eba5780b2f01a6fe2167f83b23a4a",
+        "b1088d6ae5aa5470d83c08f3b2bb89ef9efac6b2e6c70c403e702f346bb00785",
+        "b49ad3c7595b19bbecc98bbe29168322389aef106913d4aaeec0e937e0a95677",
+        "b6e6d0e216a7b8ac86f52dd45d25d416594c7ee60705100509800c697993e3c2",
+        "e53904388250a385859f0c924dd3258c35ebb5511bac82c1e76ca3c506e06300"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b33141138bf7f8fd7d930d40fe50abf909110c433b89b77055891bab4cf7a2bc",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に5%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×75%の追加ダメージ×2\n\n休憩モード：\n・自身に5%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×150%分回復",
+      "source_sha256": "b23c03aef240fa565069e83ebfb4fc9330bb9dd59a1e9ea26d09ca77efb2653e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 5%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×75%의 추가 피해×2\n\n휴식 모드:\n・자신에게 5%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×150%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "0c34da9971232e17b024d85dac445dfa6116f687388d1ff13dab60ede2cd0a30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "1",
+          "10",
+          "75",
+          "2",
+          "5",
+          "14",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c6f4fefb43a258ee2239922ba8b3406a2256a61d9bb495b3f17289e191f62bfc",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に2%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×60%の追加ダメージ×2\n\n休憩モード：\n・自身に2%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×120%分回復",
+      "source_sha256": "b2d2539bcab6eeb36e9635e69da6e6c0316fb60af38425ad32b5f13ca29fa90c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 2%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×60%의 추가 피해×2\n\n휴식 모드:\n・자신에게 2%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×120%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "2506f1b30a6816ed6816d5a2eff16819fab38730e9548021bfc84bca3871be96"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "10",
+          "60",
+          "2",
+          "2",
+          "14",
+          "120"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74a699d980663461bbec116eb0ed26ce575c95898c6fdb0b2fced05fc27e89b3",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に9%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×95%の追加ダメージ×2\n\n休憩モード：\n・自身に9%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×190%分回復",
+      "source_sha256": "f5e93ec03bf6dd0ba425f5cd1435771df1761328c92d55aa315e1b17ee3894e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 9%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×95%의 추가 피해×2\n\n휴식 모드:\n・자신에게 9%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×190%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "320cf1a0db904242b0508b49ceeeca7dface1be0a85d63a9e6f5ddc65d76d741"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "1",
+          "10",
+          "95",
+          "2",
+          "9",
+          "14",
+          "190"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5d7117fc88d757af2b6dc96dc200f6128379ebaeefb1cd901c30102805368ecf",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に3%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×65%の追加ダメージ×2\n\n休憩モード：\n・自身に3%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×130%分回復",
+      "source_sha256": "dcea55c8745db9b1a2fc3b72ed755a96e22b567b2feac2b38bc79a6cf8582bc1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 3%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×65%의 추가 피해×2\n\n휴식 모드:\n・자신에게 3%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×130%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "52d8a9659ebee100b538280fe1cf958b2af757f84a262209a43001b48cc2becd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1",
+          "10",
+          "65",
+          "2",
+          "3",
+          "14",
+          "130"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "47c5f597075e590bf0b93a8ba163fac9df09f81fdc04e4453aefbaf4179e86ea",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に7%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×85%の追加ダメージ×2\n\n休憩モード：\n・自身に7%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×170%分回復",
+      "source_sha256": "49b1ef69714cef31c74cbd123bdf1486bfb3c7cf2d366f21a8dd452002175a81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 7%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×85%의 추가 피해×2\n\n휴식 모드:\n・자신에게 7%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×170%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "60eb6bfcac7102f2a4c8ece9a886241f6af136e27e3bbac39048b3ed1cf874bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "1",
+          "10",
+          "85",
+          "2",
+          "7",
+          "14",
+          "170"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "480ea8f3bd336ff0ed1130cc3cf4d260a8b9d5d8ed6093386174f3befc71d8f0",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に10%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×100%の追加ダメージ×2\n\n休憩モード：\n・自身に10%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×200%分回復",
+      "source_sha256": "251dba999ae73f7762939e12682f7e2188bf2ff42df23c7e447a96db94f1ad48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 10%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×100%의 추가 피해×2\n\n휴식 모드:\n・자신에게 10%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×200%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "b283f56d368b54a4b9626ecf490f9663f61ee7005f7248e7164b404e89d98cb4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1",
+          "10",
+          "100",
+          "2",
+          "10",
+          "14",
+          "200"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "afdb616171e1ea093a380bd1f9e7aa2352cecd2850a0ed24ea9d54fd9ca1385a",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に8%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×90%の追加ダメージ×2\n\n休憩モード：\n・自身に8%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×180%分回復",
+      "source_sha256": "6b566b6d783262871e41bf5ad10e5590b0c226425d5d101dc003be19f8b49919",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 8%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×90%의 추가 피해×2\n\n휴식 모드:\n・자신에게 8%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×180%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "b0e56a977a4ca0d94837854256ea6eed6914b3c7c33b5f7501869f6ca37d80b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "1",
+          "10",
+          "90",
+          "2",
+          "8",
+          "14",
+          "180"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "63adf46af75d757a4177b4d38e9ff064e17828e9270af04443dac6e96cf92d48",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に6%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×80%の追加ダメージ×2\n\n休憩モード：\n・自身に6%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×160%分回復",
+      "source_sha256": "dc49c5a9b96eb1ac5c153aba78d7415f5617df4a4b99f83d156772f3040dc00b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 6%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×80%의 추가 피해×2\n\n휴식 모드:\n・자신에게 6%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×160%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "b3b2e506f0e3d6ede8eece0dac3ee2aeb7aacf9152c9f0e2ec9b76d6f34a8188"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1",
+          "10",
+          "80",
+          "2",
+          "6",
+          "14",
+          "160"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6da495e5219195285a7d9d06c0cc9afd26561d43bc9d684f6ab55594baf88e97",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に1%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×55%の追加ダメージ×2\n\n休憩モード：\n・自身に1%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×110%分回復",
+      "source_sha256": "89c77174c00500901cc34070946be80c662dcbc259b6760c0e4b789e12a23a36",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 1%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×55%의 추가 피해×2\n\n휴식 모드:\n・자신에게 1%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×110%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "db8649e26c3f779f4561b99fea2c10cbb7ac96194bb9fe4db91dcfbf78bc2daf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1",
+          "10",
+          "55",
+          "2",
+          "1",
+          "14",
+          "110"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fcac62e1948e72626a08df2d2fc35ec45c92d1f57d0e20f6f5ce6bcdea2ec8dc",
+      "source_jp": "通常行動前、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・自身に4%の与ダメージアップを付与。1ターン継続\n・自身の現在体力×10%分、自身の体力を消費\n・敵に自身の攻撃×70%の追加ダメージ×2\n\n休憩モード：\n・自身に4%の被ダメージカットを付与。14ターン継続\n・味方全体の体力を自身の防御×140%分回復",
+      "source_sha256": "730ff8cc9aba6841ca527739087a37b9681345af5cf7f4cd1df9b288d9dd0f84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15402/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・자신에게 4%의 주는 피해 증가를 부여. 1턴 지속\n・자신의 현재 체력×10%만큼 자신의 체력을 소모\n・적에게 자신의 공격력×70%의 추가 피해×2\n\n휴식 모드:\n・자신에게 4%의 받는 피해 감소를 부여. 14턴 지속\n・아군 전체의 체력을 자신의 방어력×140%만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09429c3077f3e2103c71238f750521479b1ac6a8b4007e30763f2c95c63435ae"
+      ],
+      "observation_refs": [
+        "fd2ae885ad556e56a1acb724e82306e39247c5d823c79d6d6824d98e3aed475d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "1",
+          "10",
+          "70",
+          "2",
+          "4",
+          "14",
+          "140"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

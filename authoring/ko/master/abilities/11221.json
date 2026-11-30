@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d5bbf10ebe6bbd85e07f8a9def6ee6d548f50b3eee6462aa0324464771e4f8b0",
+      "source_jp": "ヴォーパル・ハッター",
+      "source_sha256": "b57eaff12ab13d5d485a652cdd25526169a0ae24c1e84e2efba44cd53b7d8955",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11221/level:1/ability_name",
+        "ability:11221/level:2/ability_name",
+        "ability:11221/level:3/ability_name",
+        "ability:11221/level:4/ability_name",
+        "ability:11221/level:5/ability_name",
+        "ability:11221/level:6/ability_name"
+      ],
+      "translation_ko": "보팔 해터",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2c449714076928ec3b122a6eb05e2e63896ff3eb18c87d7fc7a2e0cbae6670e6",
+        "974a7012d40f0e9a3e3bf7142206324e713c4d892bf1c6f87e288141bc245568",
+        "b6e3228cafe97f14e35a3cd2d32e7dad31e855fdead479af1fe4db6334b53fed",
+        "dd781a848892bb60d74ec227dbab857375f9b0029069d0a8ba6a1c42ca788ec6",
+        "e6c3b11c2a4290d73ed7c42187537db4d7606cf6a49341138843a0bc3ccb1a2a",
+        "e8d1900ee1c3d71e96e6fa8a4169a498b29cde7e74caa56dbdf600e6279303f6",
+        "ecac5e1a3194203fe55b02a2987c1fbdd1b5d8e0e70e7e4a8ac8d5f9c1813cde"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e5815526e55633128a3414231bd8e040496a15aa5f1c50dd07d5c9a8b3ccb262",
+      "source_jp": "ヴォーパル・ハッター",
+      "source_sha256": "b57eaff12ab13d5d485a652cdd25526169a0ae24c1e84e2efba44cd53b7d8955",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11221/level:1/ability_name",
+        "ability:11221/level:2/ability_name",
+        "ability:11221/level:3/ability_name",
+        "ability:11221/level:4/ability_name",
+        "ability:11221/level:5/ability_name",
+        "ability:11221/level:6/ability_name"
+      ],
+      "translation_ko": "보팔 해터",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2c449714076928ec3b122a6eb05e2e63896ff3eb18c87d7fc7a2e0cbae6670e6",
+        "974a7012d40f0e9a3e3bf7142206324e713c4d892bf1c6f87e288141bc245568",
+        "b6e3228cafe97f14e35a3cd2d32e7dad31e855fdead479af1fe4db6334b53fed",
+        "dd781a848892bb60d74ec227dbab857375f9b0029069d0a8ba6a1c42ca788ec6",
+        "e6c3b11c2a4290d73ed7c42187537db4d7606cf6a49341138843a0bc3ccb1a2a",
+        "e8d1900ee1c3d71e96e6fa8a4169a498b29cde7e74caa56dbdf600e6279303f6",
+        "ecac5e1a3194203fe55b02a2987c1fbdd1b5d8e0e70e7e4a8ac8d5f9c1813cde"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8e51cb697ae0780d58190c178ded2c3d75403da9e99ee1a964f28d8fecc71f7c",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。自身が付与したバリアが存在する場合、攻撃前に自身の攻撃+100％、会心率+50％し、攻撃後に自身の攻撃400％分の貫通追加ダメージ、気絶効果、8ターン継続。\n[クールタイム：18ターン]",
+      "source_sha256": "5b9aaa0dd02aff08f351b6f3d12a1fba743485e560123ae58f07301b5eb5702f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11221/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 자신이 부여한 보호막이 존재하는 경우, 공격 전에 자신의 공격+100％, 치명률+50％가 되며, 공격 후 자신의 공격력 400％만큼의 관통 추가 피해와 기절 효과를 부여하며, 8턴 지속.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "761b7455f9c0ba7d8ac57b8660c30e1cfb30db29ab4a432fd5383d8e546f9a16"
+      ],
+      "observation_refs": [
+        "225e6dbf02fa8ca762f660f6650f9a0fb8eacdde3c154bef57350d51baee8d5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "50",
+          "400",
+          "8",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0ba4779ef7d96173764ead184ed2ffb1eb14d628a6b924d09d6f7b1e872101ab",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。自身が付与したバリアが存在する場合、攻撃前に自身の攻撃+100％、会心率+50％し、攻撃後に自身の攻撃310％分の貫通追加ダメージ、気絶効果、8ターン継続。\n[クールタイム：18ターン]",
+      "source_sha256": "e3d1711376e8694c7779c091789d355e8e29ee0bf526d91a47d669c41da76539",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11221/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 자신이 부여한 보호막이 존재하는 경우, 공격 전에 자신의 공격+100％, 치명률+50％가 되며, 공격 후 자신의 공격력 310％만큼의 관통 추가 피해와 기절 효과를 부여하며, 8턴 지속.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "761b7455f9c0ba7d8ac57b8660c30e1cfb30db29ab4a432fd5383d8e546f9a16"
+      ],
+      "observation_refs": [
+        "5cece500135a9ccf22f7fb5b0e4145226b962ab80abf9407ddad18ea165d8e9d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "100",
+          "50",
+          "310",
+          "8",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d67165c882be126c844c8d06d6cffea47f4185e694f8624aa3ec195501ae6892",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。自身が付与したバリアが存在する場合、攻撃前に自身の攻撃+100％、会心率+50％し、攻撃後に自身の攻撃340％分の貫通追加ダメージ、気絶効果、8ターン継続。\n[クールタイム：18ターン]",
+      "source_sha256": "b3244c797535a85f80b2b2308d5df7f6db00b25b612756643a8f0d68d12693f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11221/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 자신이 부여한 보호막이 존재하는 경우, 공격 전에 자신의 공격+100％, 치명률+50％가 되며, 공격 후 자신의 공격력 340％만큼의 관통 추가 피해와 기절 효과를 부여하며, 8턴 지속.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "761b7455f9c0ba7d8ac57b8660c30e1cfb30db29ab4a432fd5383d8e546f9a16"
+      ],
+      "observation_refs": [
+        "7ba2e175283d92466b03dbec7c21b2d43cd07ecefc4a0d1331d9688d0f80029a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "100",
+          "50",
+          "340",
+          "8",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "326d270c3b5eb8a1190244f2d390d099c4643e556843691bd64c706bd6cc5906",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。自身が付与したバリアが存在する場合、攻撃前に自身の攻撃+100％、会心率+50％し、攻撃後に自身の攻撃280％分の貫通追加ダメージ、気絶効果、8ターン継続。\n[クールタイム：18ターン]",
+      "source_sha256": "e2df085562d9c8dd2c5bccc2fa0572c73362a87f5cb776a64938cb4d40b39ca7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11221/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 자신이 부여한 보호막이 존재하는 경우, 공격 전에 자신의 공격+100％, 치명률+50％가 되며, 공격 후 자신의 공격력 280％만큼의 관통 추가 피해와 기절 효과를 부여하며, 8턴 지속.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "761b7455f9c0ba7d8ac57b8660c30e1cfb30db29ab4a432fd5383d8e546f9a16"
+      ],
+      "observation_refs": [
+        "926b9df04174edce1bddcc1c8e6c95c4e11f8d4b450685784750390a5f017fc1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "100",
+          "50",
+          "280",
+          "8",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c4dd1f032182d35f7cb149d2143b90fe0e821de89ae040f70aba0894e708cdf1",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。自身が付与したバリアが存在する場合、攻撃前に自身の攻撃+100％、会心率+50％し、攻撃後に自身の攻撃370％分の貫通追加ダメージ、気絶効果、8ターン継続。\n[クールタイム：18ターン]",
+      "source_sha256": "72b62f02b68e8cfa662edbe203812fabb354dac28c18143a3c6d5e882d392927",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11221/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 자신이 부여한 보호막이 존재하는 경우, 공격 전에 자신의 공격+100％, 치명률+50％가 되며, 공격 후 자신의 공격력 370％만큼의 관통 추가 피해와 기절 효과를 부여하며, 8턴 지속.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "761b7455f9c0ba7d8ac57b8660c30e1cfb30db29ab4a432fd5383d8e546f9a16"
+      ],
+      "observation_refs": [
+        "b63d24b65a61c73620662b552e9457b266699bb21d8c690ee1622adc34c991c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "100",
+          "50",
+          "370",
+          "8",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "380b62df3bc28dda2fcda42359b70c4353dab4858955e59653f0de330a66a293",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。自身が付与したバリアが存在する場合、攻撃前に自身の攻撃+100％、会心率+50％し、攻撃後に自身の攻撃250％分の貫通追加ダメージ、気絶効果、8ターン継続。\n[クールタイム：18ターン]",
+      "source_sha256": "d0ded9f6e8f11f19df3954e264be6be26dac7d989fd277b749834c054176bed6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11221/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 자신이 부여한 보호막이 존재하는 경우, 공격 전에 자신의 공격+100％, 치명률+50％가 되며, 공격 후 자신의 공격력 250％만큼의 관통 추가 피해와 기절 효과를 부여하며, 8턴 지속.\n[쿨타임: 18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "761b7455f9c0ba7d8ac57b8660c30e1cfb30db29ab4a432fd5383d8e546f9a16"
+      ],
+      "observation_refs": [
+        "c74327f74ef419670ba9478737c7691a37d54d9586a8239e3983e8a44b953da9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "50",
+          "250",
+          "8",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

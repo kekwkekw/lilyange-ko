@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "839577ca679b4c463c31ceddbd2185d9ba9c3e34ea037559766aa6cd62c60a27",
+      "source_jp": "大魔法使いになるんだもん",
+      "source_sha256": "7cce9a5f0414e900ce11bfeef667db592240ee29ce06c6324883a7c597d45cdb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10331/level:1/ability_name",
+        "ability:10331/level:2/ability_name",
+        "ability:10331/level:3/ability_name",
+        "ability:10331/level:4/ability_name",
+        "ability:10331/level:5/ability_name",
+        "ability:10331/level:6/ability_name"
+      ],
+      "translation_ko": "대마법사가 될 거야",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2436dcce38e84f11588a286e782c63c1f76ea3622f0ca2ee83fdf4d84bfeb5d4",
+        "3f0cffdbb84fc2e04958450d87e41e575639b8a6ba7715fba9d1559333cf32bd",
+        "43c9cf8a9aef137f615f2823085e994b312af36d3596e5662edb3004d2a965d7",
+        "6c00791059d6dfc94ab8b731750bc4bebc486769c713cdfe4d22994a50b62ac9",
+        "b241fbdded6bdcf258cdf97047b0cf486a8b09478a4fe86920096e10a44e6e3a",
+        "bb60a0e05f56b17a550d0def99472d7381a205eea3714ef9fbf3fc33140ebfa4",
+        "e34fa3e80628cc07927de7f6dae05a2614af2a13414b7e962398e2870d7645f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8d17f167ad925139c70a5c68a74bd0c5293809b02820913398467fb57159037f",
+      "source_jp": "大魔法使いになるんだもん",
+      "source_sha256": "7cce9a5f0414e900ce11bfeef667db592240ee29ce06c6324883a7c597d45cdb",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10331/level:1/ability_name",
+        "ability:10331/level:2/ability_name",
+        "ability:10331/level:3/ability_name",
+        "ability:10331/level:4/ability_name",
+        "ability:10331/level:5/ability_name",
+        "ability:10331/level:6/ability_name"
+      ],
+      "translation_ko": "대마법사가 될 거야",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2436dcce38e84f11588a286e782c63c1f76ea3622f0ca2ee83fdf4d84bfeb5d4",
+        "3f0cffdbb84fc2e04958450d87e41e575639b8a6ba7715fba9d1559333cf32bd",
+        "43c9cf8a9aef137f615f2823085e994b312af36d3596e5662edb3004d2a965d7",
+        "6c00791059d6dfc94ab8b731750bc4bebc486769c713cdfe4d22994a50b62ac9",
+        "b241fbdded6bdcf258cdf97047b0cf486a8b09478a4fe86920096e10a44e6e3a",
+        "bb60a0e05f56b17a550d0def99472d7381a205eea3714ef9fbf3fc33140ebfa4",
+        "e34fa3e80628cc07927de7f6dae05a2614af2a13414b7e962398e2870d7645f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "173478178353fff4d70be18902c0b15db302a879b6df151053253fd118a3596f",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃40％分の通常追加ダメージ×10回。\n[クールタイム：40ターン]",
+      "source_sha256": "9a0fa079f132fec6b53a63407f99dcd4f830c290c5b681db122ad743aa664ad0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10331/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 해당 적에게 자신의 공격력 40%만큼의 일반 추가 피해를 10회.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ac173896a2ef64d94de6172c40b6fbc7c0908712890f8f33c345752d80d5104c"
+      ],
+      "observation_refs": [
+        "152d451059340c1eda77461aae1bd2e1c028fb08e8c13a0d18c58795bc77c063"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "40",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "807c149564506cfba8efd099ae57caccf843ed5f3ee5feb5f9591273a1fc452f",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃60％分の通常追加ダメージ×10回。\n[クールタイム：40ターン]",
+      "source_sha256": "6b31cd81c668ad38bea45d9d4ae34bcf379c47b31ff9f4b6c90199b969babe26",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10331/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 해당 적에게 자신의 공격력 60%만큼의 일반 추가 피해를 10회.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ac173896a2ef64d94de6172c40b6fbc7c0908712890f8f33c345752d80d5104c"
+      ],
+      "observation_refs": [
+        "18678c89abc48faf9276548f3ed96b063e80790308756acf96e7ce7d1a68b29f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "60",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c86952073ebd435fc80b4d51a826d02269cd099a5911c8cbab2f50160503ed37",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃30％分の通常追加ダメージ×10回。\n[クールタイム：40ターン]",
+      "source_sha256": "416b2264bfcc4b95123620f56ad8baf29d0195738962bd06c549f45d97f87824",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10331/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 해당 적에게 자신의 공격력 30%만큼의 일반 추가 피해를 10회.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ac173896a2ef64d94de6172c40b6fbc7c0908712890f8f33c345752d80d5104c"
+      ],
+      "observation_refs": [
+        "2cb4de2e425ac5a6ab13e2e1af9d05d9aa2d87f7720cc33d0a9ca72fe30f430e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4b5c7343a844af50119d9094fcfb3eacb5fa05c09666a1814dd7cff763f19daa",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃45％分の通常追加ダメージ×10回。\n[クールタイム：40ターン]",
+      "source_sha256": "7b1da72d4372e0535b62b734555925023c4970f6b4cf5b057d0d09a036e43a5e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10331/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 해당 적에게 자신의 공격력 45%만큼의 일반 추가 피해를 10회.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ac173896a2ef64d94de6172c40b6fbc7c0908712890f8f33c345752d80d5104c"
+      ],
+      "observation_refs": [
+        "5400a4d6b5d59291e450088c157a616ab259de010821cd929b4d16aa03ee2894"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "45",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "18d61773555213f463043cb14fd3983adde67d9b9cb3328c9a66f349e3c63fac",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃50％分の通常追加ダメージ×10回。\n[クールタイム：40ターン]",
+      "source_sha256": "3df83a363fb2ec56b44b730301e0876636786957752df78026614604fdfc2d0b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10331/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 해당 적에게 자신의 공격력 50%만큼의 일반 추가 피해를 10회.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ac173896a2ef64d94de6172c40b6fbc7c0908712890f8f33c345752d80d5104c"
+      ],
+      "observation_refs": [
+        "58f4c7501e6e2b4ff97e723e01215506797cc1514272cc29bf14c6b674bb4c2f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "362dc1434a5ae2779677bb93233594b85d688dbdf4ebc6304676cdc42d690c2a",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃35％分の通常追加ダメージ×10回。\n[クールタイム：40ターン]",
+      "source_sha256": "21d90f0f60d3ed0261523dfd221dd0300f9a04d93ac3bcc69891a4e42d622a74",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10331/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 해당 적에게 자신의 공격력 35%만큼의 일반 추가 피해를 10회.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ac173896a2ef64d94de6172c40b6fbc7c0908712890f8f33c345752d80d5104c"
+      ],
+      "observation_refs": [
+        "c22543c37780b3af55bad8a7fdad42345eac874c5ac41fff7ca31cb0e739d209"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "35",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

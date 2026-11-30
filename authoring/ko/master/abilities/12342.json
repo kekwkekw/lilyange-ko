@@ -1,0 +1,930 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e2c3d9fa4ad3631fe3050546a8423232f4a17626c0caf3b41a6d9e6aff71b5dc",
+      "source_jp": "ミスチーフ・スピリット",
+      "source_sha256": "5b9dd93d79202ca7c00b065851c0e57aca6bc64d1916587c3f533f1915a55f23",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12342/level:1/ability_name",
+        "ability:12342/level:10/ability_name",
+        "ability:12342/level:2/ability_name",
+        "ability:12342/level:3/ability_name",
+        "ability:12342/level:4/ability_name",
+        "ability:12342/level:5/ability_name",
+        "ability:12342/level:6/ability_name",
+        "ability:12342/level:7/ability_name",
+        "ability:12342/level:8/ability_name",
+        "ability:12342/level:9/ability_name"
+      ],
+      "translation_ko": "미스치프 스피릿",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "072378e1a1eeca861c15c65aa1e9733e6a1426ffd45a7384eedc5eb196fd84c7",
+        "0b2cffc88589db7118b72e27b9ff1a002bd72152895a017e7548019928f8bc44",
+        "464746b90ba1315d3f123c3c91fec91077cad59872429ff85307fad329f8f625",
+        "5260a10bdb0123b0883c1ef739049a006d7c0325fb42853f4ca7a5d282e83631",
+        "6da8da5abcc1626838132a8d100a3d62283340173ef60444ae2e129b806f04a2",
+        "8340e2998a7e376c102af6453ecfde1815b92c2e82ea22fa9b083578b0993db2",
+        "90f018ec427b18fc784e74659c2030a1017cc8be65061d0c3800b4aa7bd92a33",
+        "bef2381ee476d6f5be2ba7a4dc1a60d007e55cfa5b5669be1e412ab7f36f4397",
+        "e9e8e3f9177eb112c3522d994a76e3e197874b266c74c4f0ccc439b1391055c1",
+        "eb40aec98e887f21235688fbe88148fd1536188374c4c2996e0f5278aedaeb11",
+        "f0b1c96126aa5a6cdaf2e5e080d3fe43a73a5cd08b2918afc3ac74ed48485851"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f41c82cee8845e6aba52b55b72b435cb76ab7ccb4dd556e07256dfcd6e171a29",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+27.5％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "75423e34a872a57bde7a82f894f3a36e6f1d4c40d18a57b0a1deff56397a52b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:2/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+27.5%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "06d7900c27571fbd4d82f4c74758346ed788ef1459cb3a07f858bbf9b11a6469"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5541186f0b68585bcf30531356a660298b9a7d2d361126701655ddf1a17e171d",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を50％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "7a141b0c866156f43b4ce51a8f5e836c38dfa9092135e342ae7bc10bd7d7cdc1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×50%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4985c76e6c775a6e131d6f5244b3a3f9d711e4f43c05979b0300195b3348e23d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "50",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "97e41839df91c4f49c3147c97cf71e94106b28c2e1b2a8eac8a3bb45312956da",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を55％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "7a65b71bb3edad1e1f4e97965dd40c7db5a573578d99c57ecb97ac5498f264ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×55%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "98dda24c5b905e19df4246479f105344f07d37e98bf8757d4734dbfdcb162f8f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "55",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e6d08455f7300e7df07552e7897e85c8f1bde67d83854f3374c0d874570849fe",
+      "source_jp": "通常行動後、対象に自身の攻撃32％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "321705c670ba91df93e39ec8b138c49b5bf8fd78083f0e79a65aafde9cfae034",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 32% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9fbc2a888d26d7a8f83478cfe4ff089b51c4fbd88e9603784820e932cc93bb8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b05207c78696856e380a8dac06973fce000be392193b25832ec86534eb865024",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+25％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "5140c9dc04cd0c872b1411b01d8ddf6cf3b41168611f0e2e46b64706bfa66630",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:1/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+25%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ac269d9af3e38b34e4a5416a2598af7f6ec012f567e11181ccb13ce5e7404e40"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2891cff32d91595750fb54601de03f82790adf2eda7fd17a6ce50c8e129902f4",
+      "source_jp": "通常行動後、対象に自身の攻撃30％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "001822146c6bab87d690049d84955cb8c42919bf00cf2748305d5c447f657b4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 30% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c7533365cf4579fba9e5c922b6c3b3c0a2875d98856aeb15b2e89bac8e19c32a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "756ee75f2ebfb7031f43d1d6b0b453c8cde1844f4685283bd2bdca8779c9fe66",
+      "source_jp": "通常行動後、対象に自身の攻撃42％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "a44ead70c576f9169dd6b8a689dbfad55033a834736059aa8cf4045f44c3f7b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 42% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "170f3eba0bc9ba49f566535b222bf6d0d9f922ac494620eda17696f623c6656e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "95f339ee4f988dbccd05b7168568310fdee8901800fb1bedcf3317ad85ad71bc",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を70％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "ea4c5c3ecd1b2d44dd93e6ccbc8bb71b7110d16b0f7dbd59f31858f21752e3ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×70%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "18a0c9d02651f4ee04c44d0a110cf07588b470d571c6c628a5bfaf1fb3d994b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "70",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f68bd3ff5bf163360d60164b38a532b660422a1b6b3c53c39beb482a13c3effc",
+      "source_jp": "通常行動後、対象に自身の攻撃38％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "db74abcb370808ee9f040cb7851ae500fab27c26ba0846882e9555b558a1b00e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 38% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1a82df643a4a6794f906758c7a964d8abf758449af8d81cbe2ba4d1dbe6ebc70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c194b2325e47f5a8078c440261621e02a180a0ee9e3096941ef03f6c744d941a",
+      "source_jp": "通常行動後、対象に自身の攻撃44％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "98b7c69e358c51ef8114e65c2c0598d8ca13738c38facc3071159f595f15e6cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 44% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2a20d7ed46ce7c1f72f7dd7aeaf8900504c2037475695d3dd1f0346d59d65b08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f38bf567ac90dd4f51e660149666e5d7fac2ebb9289c54d6ba454e5a74ceed66",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を100％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "10b1755aade7d49bedb1f34c1f92b1fcc08ceea00ed9c469e0fc6a7ec13cd851",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×100%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2efab9c3e1ae5e3d3723bde7c6f52d9cfc0f912504f679163a86613db7ddb9e8",
+        "73231f9836031f41da4eb7fe6af440f1814c52c8d25b9a4b87f6341240d864f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c7c3e8cac831cf90dc8aa4bb5697c6860d2e92f3474137bbd9ecb2590a55888b",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を60％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "7fa4c50bec96a57fb8b95dad8320ccac7125c79dbc80109fda92610718fdfea5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×60%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4804c1a5ab60cf07370cd4058241e40544953ae6a7c3647abf252db8f2def57b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "60",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d5ca554c837162e94bb9f37a676baa9ecf312525ce3346089411e686b398963a",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+44％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "59a9bdac07ece50620c60ae926b45319ea9fe01aa3988c0dcaf82c09d3615626",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:8/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+44%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4828da82d800c592fafc94d95216f470b6c5e8871006cf228d029759ca2f1e83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ad78506058c05bb6f28e16e0083235abf86406483db603b23864a6d3f540253",
+      "source_jp": "通常行動後、対象に自身の攻撃47％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "fd20e9f09aa38ee1df8bd7706d4fa2d7e3cee5f6b993a9c681929539444167aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 47% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4f17be5944ec3b293971c9a7fc29a22492b4605ca44b979da9b774f8cf830982"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6cc260439ec74c03d451ad84c66a26095a06021b1240098307be76d51aa39bc5",
+      "source_jp": "通常行動後、対象に自身の攻撃50％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "0b511a691dece81da4302be5c6e2251ae48869883c5efc3455386e327a10f806",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 50% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5007de2881d24c5112e20d74fca83ba6cdf88c5cbbcdbe76bf9ef2bac36bb45a",
+        "9ad6b7c1c6c08b93f70f7f0195d3d42147028d906904fec5721c2d750e967df0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d34b3e60ec228f8be0fa5e0f4373f2b4f6c73a30c7ff1ec4c482d59cb01f30a8",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+32.5％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "d22ff49461968a7d9e64ec15bff633cf5cc9855715134deefefbd422c2120b1b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:4/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+32.5%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "549fe553f5f4452cfe341e3b64d4f952318a666b4c81c751340ecc394c3c8ff4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6541ff5bb7e010953776123e6fa6bbe3c3fa956f57604c3e9ec7a1a7aa0e65fc",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を75％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "79bb77c7068a79f3d3ef83f90700745f13e1941c6eea84081026fb9dba192f95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×75%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6728b007f7947561bb6a5009ffdb935a4ab9587d67eb7f7dfc367c34ff858b80"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "75",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d9431636e06a1ebaf43baaff9e6fe7c788da6506c16afeb2d7dda7b40f7f8ff",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+30％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "69cf5a7ea3f202030e0596ed14c8a3421bb9331961426852bc1163eb60aeaa3e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:3/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+30%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "68f68d833e617b55b29f8559c5f28dd7987b034b83ce0c6181ccf300eb14aece"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c3915292ddee565d93292780cde1c75d2a9e5466e9f35744535aac758aa2909",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+41％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "2761ca3a1ee511929fcb0667ce716d44c4e90de3fb8b65ea6ced5f7eca61ff33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:7/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+41%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "70bf6fe21d3ab39c2d2745f4d8dcb4fbad6e24e5754f40b4196c8ac68509aea3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "41"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c286d879167586310cb38bd2e78ccbd315b69e052609428fe312c3aee2280a24",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+35％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "a5163507199d554006ed25675edd884d5dc6213d204504c3788741cb2ea23f4f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:5/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+35%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7a099fcf87efa8a1e8c5e055014a01e0132fe345ac686b263eed2f49bb85ec5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ddd8de131a3826cf0f5059ea3e09a3a05cc9776753c03f9443f3c2aadb7765a",
+      "source_jp": "通常行動後、対象に自身の攻撃40％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "312a52fcb1aab9807a3b3b14d619bc52a1320e2971aa210916944174473b2109",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 40% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "850d9aa53cbca956444d42773386b41102bd06395a9328bde56150fcd04aefaa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fd77cc86d8de96ce1a41936e12f48e67acf21da58941fd4ef7d7fde36f3da81b",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を90％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "0ad180f93effc6947cba6195f311241ae00777255e15fc29e98c91f783adfb8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×90%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9f0fcedc6fefd4b1a4399e687ebfa5ffd733720dd47ddcbb7cbebe601d6b10bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "90",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "330bd33d927e3be8c8e6e80b116ee53617f7e4c216f414cad2fbe91a97fd9da7",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+50％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "bc39127a1627defd21901bfdf4e4c72522f9c60d9966268fbe07333a8812965f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:10/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+50%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a2e58f3c46f57eee695a2112a7dd9b3d93984909d58a11586bdeb2f1715dfa72",
+        "d0c808b27922009f53330d32b737bf2a8452aebf5e89b397f74f6bfd59971e26"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1fdf357ced32d3d226c63ac203cc05433e82cd45a30aa930fe0917df66d7cea7",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を80％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "e84af956617be47aff3c2f7519909e3f69a09c5f6e7def554d78f5f3ca3a8c0f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×80%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "accf921c914ad5a2bdfc671088163b64def201a01d461bab837be83af91b2770"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "80",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "532ac4830bffae33ed1b8fcbbb7dc5ef77c359dc3679e03688fd975380350c31",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を65％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "a710c080911b2ef72f6621e8681e81d3ef28dc1e439dd21d607f1621d12c5097",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×65%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b12a8ac6eed325a44b1164e3b2ef08519ab02d3acd616d247b85d04087926ac1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "65",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "01e15ac55021338e3374c27f459d192bae58efc0558b1dae7ce2dc13252437ec",
+      "source_jp": "通常行動前、自身の現在体力を50％消費、自身の回避を85％×最大体力に対して失った体力の割合[％]の分アップ、14ターン継続。",
+      "source_sha256": "c4ede9aeaa99720afc9420792958cd8612e3694570700f52ffc7a706f62aca7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 현재 체력 50% 소비, 최대 체력 대비 잃은 체력[%]×85%만큼 회피 증가, 14턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b489e761df0cda9a1d24e45c0a6bae1747bbd4b57d109ffef85a9de362f76571"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "85",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4601a5e9bdbc426df0fb2b7821ba52d9921cc857767046ef2d7c1a6a76ce8922",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+47％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "c787ec39c0fca576dc2eba1b9ea69700278c38a597c070f53e75244afa82d34b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:9/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+47%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d28ef270df18789f22b182d76d35fd9bdff4a163d8b3b3e1b4680c04de6e3a7c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "96b77d5562fcfcdf20f757ab322a86361e711f7a4cef5a3d225b468fe7f54b75",
+      "source_jp": "通常行動後、対象に自身の攻撃34％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "be9bba5a38675ad2c9674c0aa6890a8b2c56e4ab9c8e9b14aa4c1f9865a72e09",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 34% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f0df73b4b0d4b01ead9c2482e61a478716319b01f3bbe62b2ab3dcc135a4e509"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "47d19e23e2aec1aae529f9a5c573eb5ebbff592136c9776eefa8345ff2350fd7",
+      "source_jp": "戦闘開始前、自身の回避発動時のダメージ軽減率+38％、自身に挑発無視効果、継続被害耐性、永続。",
+      "source_sha256": "6bebc640ab331a4ec39a2ee1004a6f83ec82257a4867f280b468eda75700cf60",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:6/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 회피 발동 시 피해감소+38%, 도발무시·지속피해내성, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f5915b63ae4ac452ca6dfa01f341025d02c882a00c6b44392e64437f6c4165d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "70cee13de4933f8d1ebf77ab7a51c89be827fa320e248388dc07ee161e478186",
+      "source_jp": "通常行動後、対象に自身の攻撃36％分の直接追加ダメージ、自身の現在体力割合に応じて追加ダメージの回数が下記のように増加。\n現在体力割合50％以下：追加ダメージの回数+1回\n現在体力割合25％以下：追加ダメージの回数さらに+2回\n現在体力割合13％以下：追加ダメージの回数さらに+4回",
+      "source_sha256": "a2c98a60479501ff03a19d6a213604b99a4a2738fce11cc52cbc89217199ffc1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12342/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 대상에게 공격 36% 직접추가피해. 현재 체력에 따라 횟수 증가.\n현재 체력 50% 이하:+1회\n현재 체력 25% 이하:추가 +2회\n현재 체력 13% 이하:추가 +4회",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fe007f865c9ea50adef59c25dec42740bd41cb091535152ee01b42d687536458"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "50",
+          "1",
+          "25",
+          "2",
+          "13",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "34dd978e91b2a5eeca5836ff4b6da78c7aec26ba109f545673c0b6ebd665478f",
+      "source_jp": "ミスチーフ・スピリット",
+      "source_sha256": "5b9dd93d79202ca7c00b065851c0e57aca6bc64d1916587c3f533f1915a55f23",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12342/level:1/ability_name",
+        "ability:12342/level:10/ability_name",
+        "ability:12342/level:2/ability_name",
+        "ability:12342/level:3/ability_name",
+        "ability:12342/level:4/ability_name",
+        "ability:12342/level:5/ability_name",
+        "ability:12342/level:6/ability_name",
+        "ability:12342/level:7/ability_name",
+        "ability:12342/level:8/ability_name",
+        "ability:12342/level:9/ability_name"
+      ],
+      "translation_ko": "미스치프 스피릿",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "072378e1a1eeca861c15c65aa1e9733e6a1426ffd45a7384eedc5eb196fd84c7",
+        "0b2cffc88589db7118b72e27b9ff1a002bd72152895a017e7548019928f8bc44",
+        "464746b90ba1315d3f123c3c91fec91077cad59872429ff85307fad329f8f625",
+        "5260a10bdb0123b0883c1ef739049a006d7c0325fb42853f4ca7a5d282e83631",
+        "6da8da5abcc1626838132a8d100a3d62283340173ef60444ae2e129b806f04a2",
+        "8340e2998a7e376c102af6453ecfde1815b92c2e82ea22fa9b083578b0993db2",
+        "90f018ec427b18fc784e74659c2030a1017cc8be65061d0c3800b4aa7bd92a33",
+        "bef2381ee476d6f5be2ba7a4dc1a60d007e55cfa5b5669be1e412ab7f36f4397",
+        "e9e8e3f9177eb112c3522d994a76e3e197874b266c74c4f0ccc439b1391055c1",
+        "eb40aec98e887f21235688fbe88148fd1536188374c4c2996e0f5278aedaeb11",
+        "f0b1c96126aa5a6cdaf2e5e080d3fe43a73a5cd08b2918afc3ac74ed48485851"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

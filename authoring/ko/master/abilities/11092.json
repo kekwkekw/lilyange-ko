@@ -1,0 +1,877 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "67b72c432b7f87ed5ba837a3024640f7e244f59f7826fba9de179a1bd7fad0da",
+      "source_jp": "コーラル・マイナー",
+      "source_sha256": "7237d9331a7d40373e8c2e929196a385f27f30380ce5a0accd468f450dfcbba4",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11092/level:1/ability_name",
+        "ability:11092/level:10/ability_name",
+        "ability:11092/level:2/ability_name",
+        "ability:11092/level:3/ability_name",
+        "ability:11092/level:4/ability_name",
+        "ability:11092/level:5/ability_name",
+        "ability:11092/level:6/ability_name",
+        "ability:11092/level:7/ability_name",
+        "ability:11092/level:8/ability_name",
+        "ability:11092/level:9/ability_name"
+      ],
+      "translation_ko": "코럴 마이너",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7237d9331a7d40373e8c2e929196a385f27f30380ce5a0accd468f450dfcbba4"
+      ],
+      "observation_refs": [
+        "247585502e6a9ac17c49ca838e146ea18d013ffaaf16cdf0bbca023fb69600cb",
+        "40aac388ca60b568867fbb82c181c894dbc888d510392a1ab6c4a4408c824d62",
+        "6e8a202fed19d8c2795367d1afd47e9dc7af9a1bdfb14b77b265c52a47e7640b",
+        "76043ffdf934eb492d7ff04bd81592d53c28efde66d870a488dd5aefe420444f",
+        "7f3dee2e6dd18199ee75eb3baebb507736a09dba9e592be6a87202ef808978f3",
+        "8338323398595190858836c966bb21cc6fb2827663facf382d8ffaa6aa6bbd14",
+        "90353517d847e58d022622c32051d7712f466e411a44511efb351059c675a026",
+        "a684cb7eb5ac1204d5a4c7045822ce731413c9787459980786ec1bfbbe12949f",
+        "b6e35e4ebc6a6593646b35bd94060c1ee26bf19db86d27c8c0694d0c75d5c9a7",
+        "e56b3a5ec71e5f34af14d147ca6d7f4453012640cf263a34b4a6d0d2d351e555"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b19cfbe92765ad384bbdd7c156b899cad7bbf5285564d9b895a43c0e9160baff",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+7％、10ターン継続、重複可。",
+      "source_sha256": "e21213e3f48e49a7ddb6996060ed65a4c036803e2fecdbf3fe6a4cd8e7f56052",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:9/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +7%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "073e93096e2049333e0a31365731bde75d0f640565f12e80054a44b7ecabbb0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5ccd02f3c4bfdfde32572a0d152312782c496a621fe597b8c740fdbd21e95e26",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+8％、10ターン継続、重複可。",
+      "source_sha256": "ae7ffd1d388934f1efcca0f8a80bb36cf03a184d5d23dbadf70d96e58ae1a992",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:10/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +8%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "cedeeae43629213886e413664a887dddcf35f460c815d110e6f9ca96112cd59a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "804aab409c8d6a0eb0933d9390c9a6d94db976f412ef1d297eb411644d69b967",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+3％、10ターン継続、重複可。",
+      "source_sha256": "aee2f8c66b6c66907aa513ac6366799de9634668dc57ce2d08a9f43b7fdafd35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:1/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +3%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "71a38b9e4462347ac7ab4543ad5935a9ad633c5c4e51435624c8dfb649943a39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7249124f88a22063320971168350fdf72d421b9e1c5bae3d8be1c11d223aab04",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+4.5％、10ターン継続、重複可。",
+      "source_sha256": "b44fdb78ddfae3cdd30026951d2d1bd7842a7f3a5954bbf98d475215b14114f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:4/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +4.5%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "a23dfd8d00abf6478a8348609f93996766b2c71061ef4ebb24569eaa80d76e2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "17f77df975880bd137856f3371ae58b186caffedf4ce2d9c625aedceb15c4e47",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+5％、10ターン継続、重複可。",
+      "source_sha256": "545393c44432a76ad1929ceaca645db2f6b57724920e9455d8b82273514232a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:5/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +5%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "a3953460d34a74c49dc668d602aa6a81dd5c2d98951bf5fc58a3b6cb4f1dd5d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "406a5e5e2521d4fb7d83f4fc6c711a4591cbb51d8ed9c9e28954c3074e6b7499",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+3.5％、10ターン継続、重複可。",
+      "source_sha256": "2fdd89c795da29ae73773a0757792e00c0f819e4481e71c523b2d8cc1284e20e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:2/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +3.5%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "ab6937c21bd41bf67d82a032ff7b52c80f2da28f23773a7aa914a4f9b3b0f48b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8fd0988687f6b846aec58395c406ce1f156ea8f6c5030ff898623c02d3085c51",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+5.5％、10ターン継続、重複可。",
+      "source_sha256": "3d0653a0c0a7e16fa8fae7bbca8aeecd757fd6f95ccc32defa94e736a30fc812",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:6/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +5.5%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "c000dff04029e88eefb508b3bb9261b850f1961f215b712f38736eac4ac55427"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fae8cf330a11b778143787c6c9b55fe34b1c3ddf52612efc06ef5af6b39da5cd",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+6％、10ターン継続、重複可。",
+      "source_sha256": "0dbcd5854fd573de154de877c2f14b0146ed2e9d1680f02ca7fc73ae0dfffe9a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:7/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +6%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "c6ad6170dd2d58045e8d9652cdbae606e53365a06df55bf9d8ce76e475686262"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "66810aa48f56541a7359953a45ecd917012e64b351a997f7899f7c6566d16d80",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+6.5％、10ターン継続、重複可。",
+      "source_sha256": "53c0b617a51988a1d7ceb49c35187a6e49bab41b9c80bc07725a19e8862fc247",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:8/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +6.5%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "d2f897f7046c7620b9de214c2e939bb8579f9732f0f2c3756c5b869445d203ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d610830467b5c37e341c254fddeffcd87f158f574e62cf3e4afa854297663e09",
+      "source_jp": "相手が戦闘不能時、自身の攻撃+4％、10ターン継続、重複可。",
+      "source_sha256": "de5930206ba06aee81e0ad89b039b063e4c8bb43957d99021e70d4f88dabc338",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:3/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되면 자신의 공격력 +4%, 10턴 동안 지속되며 중첩할 수 있다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91eb5ef3c9c400c702bfc8a74dcd78127c59fe542412daab02ed2940333e64a3"
+      ],
+      "observation_refs": [
+        "fb21d247f05380a3098b11bc67cfa7c0f626f1d5278791b39ae1e74f6642cec5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4d881e48c2125bfe0418b81c0246b055f22c5b05fce49f86b7edd22d62e90f41",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×200％分の貫通追加ダメージ。さらに自身に消費した体力50％分のバリア効果、12ターン継続。",
+      "source_sha256": "d57cb6789e508b05747c4ed185dee5713652701c7bae4d468fa8686ca96b036e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×200%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 50%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "00af367755c361e5dfb617d8dcf9289c1324cacb6c717a5241d3aabeeb3e4d71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "200",
+          "50",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d145a7fb5579080fbc243c2e2911abe994d2a204b3d90d7ab4b609742f639fb3",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×110％分の貫通追加ダメージ。さらに自身に消費した体力22％分のバリア効果、12ターン継続。",
+      "source_sha256": "c3334505aa524cd4c68b544aeced00cae49e38ef0c09e8e733f1cafb8e6ffdcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×110%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 22%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "18d8ac0408e683c4d27a16d9ec5d53f3de9e0f32529f036034f0e07b750bd08f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "110",
+          "22",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2258209151afff281a437bb83e45bfd0f0d427d5b477707cbd014f3a5c03c63b",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×100％分の貫通追加ダメージ。さらに自身に消費した体力20％分のバリア効果、12ターン継続。",
+      "source_sha256": "1be9e70b2f49e311ad37fcb87bc10945b27b8b46e64f1aba2d137daed3d3208d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×100%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 20%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "514ef06b601af41c244e4860a72546ce15bd5ad55f2b2b115cd34dacc99f203b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100",
+          "20",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dba5a417529da2b7ba1065acbfd5342a2689d2ec07a2b8bf08528645b170ffcc",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×120％分の貫通追加ダメージ。さらに自身に消費した体力24％分のバリア効果、12ターン継続。",
+      "source_sha256": "89e62e38386a989a315f5cc344f34899e61573b141d97da50998687330bfe004",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×120%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 24%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "6375a0aafd50fc834e8e98d8f4f325ce65b580fe214f52edcfb761b37a66eb85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "120",
+          "24",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8270b3b7a640f3a4bb8ec5421a6a347270daa61899990bcd670766cb5e976951",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×180％分の貫通追加ダメージ。さらに自身に消費した体力46％分のバリア効果、12ターン継続。",
+      "source_sha256": "d0619896f661f7701b6d08435ca90219109652d9c2b3b2629875e566f436bb24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×180%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 46%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "9dd929516f9624474af7a215cdcd60f55d55c82c3678e52cb94b3619a155e06e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "180",
+          "46",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ee65d074fe9fbadad6136cc833db1c12051ad2fe32490cb87f8d715c3f53995e",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×170％分の貫通追加ダメージ。さらに自身に消費した体力42％分のバリア効果、12ターン継続。",
+      "source_sha256": "4f066dd642de7a7f7b7b7e5c275ded3a5125f96f41ef6a6615902da7d95fc594",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×170%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 42%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "b7d5062ba8f938fa895f440c5234aadb1f4a4c1c7fd554cc19a1a253d2d95b8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "170",
+          "42",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a27eb05eb84f43ff3062bf57070f59829349536c8073ab1ddefe8f6079064fb1",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×150％分の貫通追加ダメージ。さらに自身に消費した体力34％分のバリア効果、12ターン継続。",
+      "source_sha256": "6341a2c779813fe310680c5c7bb16bde5355c17c9d9332f49c914815bcb519f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×150%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 34%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "bd1860a4f86b37eea4d067e79721cc13a1c59272d21f5e72f1a9d000a7dcdb5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "150",
+          "34",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12be9dcbec597cb80d0e39aabfe32f367baf534c48992313e2b2d80e9f0c2bb7",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×140％分の貫通追加ダメージ。さらに自身に消費した体力30％分のバリア効果、12ターン継続。",
+      "source_sha256": "b0b13f33d828a83cee59b01ae3b196f996bf245d9ba71a259d64ea4f5fe61318",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×140%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 30%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "c24312a9b53d2cc6dfadd387b08c4c4cb98977f274ed249ccbca2faf3f116233"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "140",
+          "30",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bad32e902f53e5d6902b39989b1aa2b4715200ffbd15821b9ad5c041af1aae48",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×130％分の貫通追加ダメージ。さらに自身に消費した体力27％分のバリア効果、12ターン継続。",
+      "source_sha256": "e1bc32f5476b09249fbcde8a7f45d04b0f841d82fb48a37286d50a5b720d8594",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×130%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 27%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "d073c3adf1369a88edebd66cff659b7bf2d2badc6739d1fb9d4f9c21b6efdde6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "130",
+          "27",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b62443b6f5e34c66edb14d62dc9298b7232849042f0eac7676b5b0bab32c9b3",
+      "source_jp": "通常行動後、自身の現在体力を50％消費し、敵に自身の攻撃×160％分の貫通追加ダメージ。さらに自身に消費した体力38％分のバリア効果、12ターン継続。",
+      "source_sha256": "161b100770bd331245e3a1ef0fc3af4198ef7797a3c710f510fd0d870e6c8d8b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력을 50% 소모하고 적에게 자신의 공격력×160%만큼 관통 추가 피해를 준다. 또한 자신에게 소모한 체력의 38%만큼 보호막 효과를 부여한다. 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41315c29a56f216d515f16c9fb60be279652bb016176962953af74dc3fbf86"
+      ],
+      "observation_refs": [
+        "e923b00805c77a94e9736f60ab4ec64f9f668eecafae803da4be86b9d37e23bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "160",
+          "38",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "221b1e32ef5473905302853a784a2fdc49ac7c9a7e2e06123176d47c6f2b3192",
+      "source_jp": "被ダメージ時、自身の体力が62％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×160％分の通常追加ダメージ。",
+      "source_sha256": "eee696b22d62951ceec96daa8c38ef255a5a89abe1a8f4424d8911068610b18e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 62% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×160%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "1d2f32c1b2e7d4cd2aeb4a21f0564e122e1f66d1afe0667421a1241786be8409"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "62",
+          "160"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2fecd0a38a875d392bab36ae8580fcff5cff2d4953c39b132b6ae0dd5611da40",
+      "source_jp": "被ダメージ時、自身の体力が60％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×150％分の通常追加ダメージ。",
+      "source_sha256": "d184cd27709bc83214e0074caecca9f4889da7183110e77bcca33a6d4c778f9a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 60% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×150%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "4207a952e2d81e1bf413e1cb106571e21fe14aee9cfba84f65df396ca0ac843b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "150"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ffc8a7e31511fb6d5b1b639e02044f23a5ced665e673289ab3e9a722d414bdc6",
+      "source_jp": "被ダメージ時、自身の体力が54％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×120％分の通常追加ダメージ。",
+      "source_sha256": "3fd6015546ac16451b258f73493e2539a93be774fc2347412ab5c67e7986de91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 54% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×120%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "6ba1d2fe30db14a1f26717edb24a265822cb44c6ab3faa0fe56fbb0e9115358c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "54",
+          "120"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1246c730d8bb84a72a1a77cf5fe01c3410df07093ec1ebbeb02ca23e5946e6ef",
+      "source_jp": "被ダメージ時、自身の体力が58％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×140％分の通常追加ダメージ。",
+      "source_sha256": "6ec5206f6fb300342972be6432560833abfaae432c6928373bae435046c8900f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 58% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×140%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "797393cbd5b3828c848f38a84072ca78ad4ccb64a2086493ae44cfd7d0b7995b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "58",
+          "140"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b5fb42d0db9086b14d7f1046d4a3a77f8e87ca34e937390a234780836085f74d",
+      "source_jp": "被ダメージ時、自身の体力が64％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×170％分の通常追加ダメージ。",
+      "source_sha256": "9d28cfdeca76ac70b8a5dcd74d7d02dbdebb1ccd218fb3a836f11074a4aa4c71",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 64% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×170%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "94328b0a9f0ba5958c3432929ee91acc626db260d93fc875bb2981b395687975"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "64",
+          "170"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1a2cd901281b06cf9ef35e8e8029d705a7a891f54d40e26135955307801d4c4b",
+      "source_jp": "被ダメージ時、自身の体力が52％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×110％分の通常追加ダメージ。",
+      "source_sha256": "38314ea7ada5660cee0d4d434a9ced2999361c8f66133191353d0b2a5eaa671d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 52% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×110%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "97b43f64c6cdd534c388bc01bcbd58e313be7e30af30934a9a4c2a38a081d92b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52",
+          "110"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "752ac2366ac9cf5be4c79c225be1f5fd7e6966d8ada703ce7374137b23d767ff",
+      "source_jp": "被ダメージ時、自身の体力が70％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×200％分の通常追加ダメージ。",
+      "source_sha256": "e68533253c3b5b0e8b410ea0587f378e25c8d246400863e391955707600da8e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 70% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×200%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "b5f26dfd814e13b60d5f6ad98a958bbe78aab775f1ae5fd3600345407a07bc35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "200"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c6c0b159796b097ec97d19a6a9251b8df64b181611ef41a513f4294fdc537f91",
+      "source_jp": "被ダメージ時、自身の体力が50％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×100％分の通常追加ダメージ。",
+      "source_sha256": "a5d0568f5d053f3a69ccb7b27ca0cbe86705117783222eccaa3fdc86ce38df94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 50% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×100%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "b56349d5105af90227febb0215c939055b87891e74b98b92c677e2b16ff89e7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e2b8faf661b2462de678c1bcf6fc10d4bb7ac7f4e42e8f480e60c80e37c3437",
+      "source_jp": "被ダメージ時、自身の体力が67％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×180％分の通常追加ダメージ。",
+      "source_sha256": "8c1fe73c84959c257ff224d2ccb5a0b6816ecbdf5554cf62c7fa95483a048212",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 67% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×180%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "e3a02899dbbea56d1ac4bd07807ed6601365aa8492e0d981cea34531b36189d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "67",
+          "180"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aca1cd51ff1418130a1da2955342d46c69894e15ba78a113659b1f26fee10b94",
+      "source_jp": "被ダメージ時、自身の体力が56％以下の場合、攻撃してきた敵に自身の体力が減少した割合×攻撃×130％分の通常追加ダメージ。",
+      "source_sha256": "789201c3dc9cc0bf89cd63ed672e5fd8c36ea921020b7696d48bd763038a27fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11092/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때 자신의 체력이 56% 이하인 경우, 공격해 온 적에게 자신의 체력 감소 비율×공격력×130%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c72278a4600334d0ebd39e0232551804b1e703fc349eb9f4652550031e5638e6"
+      ],
+      "observation_refs": [
+        "fb3ae5b30650cfd0182f27daae2813b54441ad347d1d7334e20ba0e52e132647"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "56",
+          "130"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

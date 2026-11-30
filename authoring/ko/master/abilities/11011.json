@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6cae7f1dffb291b5d58832b6ffa3059d81d744972231558982a832d26e3992ec",
+      "source_jp": "攻撃耐性強化＋",
+      "source_sha256": "d9f4590e2483267015c93745239b6978541a568d5e5334df29eaef4782bf2cdd",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11011/level:1/effect_name",
+        "ability:11011/level:2/effect_name",
+        "ability:11011/level:3/effect_name",
+        "ability:11011/level:4/effect_name",
+        "ability:11011/level:5/effect_name",
+        "ability:11011/level:6/effect_name"
+      ],
+      "translation_ko": "공격 내성 강화+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "071d9e0a51f26148e18ffc81b3a738858a544be0c1df92b80c3df61cda60597e",
+        "1c549df0caec3b963d54ce324e768a03fc41c05c4fb2f618cc3b2dcaf4826a34",
+        "3691abb5a80bdb768ca34aa0dd5007ec4c316588e084366ce4128f5237a51a7e",
+        "4084760605af34217adc93a7ce781c677cbede276e9f8a23c4e5700f61ce3b2b",
+        "ad36d03c3d0c249f141b9a08746130005002109d4ba76c49fe8f3eaff9c6f120",
+        "b2810d25d142bf9bbc288d81dfb8394f89f6ce209fbce03cef9086c010eb8f2b",
+        "d54f33442ceaaa797642b384ac7e839fb44f708b8ad822de533e89c82321f9dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6370554fa5d7755b5bc40d0251347bb1986be09333c26430320f1366932005f2",
+      "source_jp": "アルティメットモード",
+      "source_sha256": "bc5dd8c437be0698e908887c350f81bc43eb0ec7ab343bf1825f8740a6aad796",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11011/level:1/ability_name",
+        "ability:11011/level:2/ability_name",
+        "ability:11011/level:3/ability_name",
+        "ability:11011/level:4/ability_name",
+        "ability:11011/level:5/ability_name",
+        "ability:11011/level:6/ability_name"
+      ],
+      "translation_ko": "얼티밋 모드",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0e535c9823e7443b17e85d9b669ee65060692b4ce060c42b6767eacc018a61cf",
+        "215e188d8286ab835c777d8ae0777ed5b809fe9a9a5556c12637d6e82ff04b13",
+        "27663eacfcce87730b86b02ccfd8ca699a4150d87b443248fb44c8a2e28a568f",
+        "6576449598c911aa329ef150bb7237df47f467188d0b441eb0c877dd2465318e",
+        "94c93558d5398e4015c414ef9d96b174a888cfe43b2e8828d4de212d48282a6b",
+        "f88a4b410bffc549f8f30fffa989725ebc12211c0ca0b85f022aea9e353e7511",
+        "f8cb03e467e857ac36d831017302dd157d9364615195329dc184f8e95427f78d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "750bcf34c4fec41dd0fe7d30d661aaea523f6503be9f84745e58bd929cfcd775",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに相手の攻撃を50％アップさせるが、自身の攻撃耐性+10％、12ターン継続。自身を被ダメージ後に自身の攻撃200％分の通常追加ダメージを与える状態にする、12ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "4b65e674b3ad7d73c98d2ff14b1a81dc0a836cd76c77a1a924d67e59aef99959",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11011/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 상대 공격을 50% 올리지만 자신 공격내성+10%, 12턴 지속. 자신에게 피격 후 공격자에게 자신 공격 200% 일반추가피해를 주는 상태, 12턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a1cfdc89c9d0664270a5b8c087ad03118e54ca56ce4e3e72ea89ec7bf7696754",
+        "bcb166f410e9592f5f0bc7ed51e8f13a675be545869e63a6cf3bd3f41e4e7de7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "10",
+          "12",
+          "200",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb41adb6a89e4ea85d66463d2fc4b203e9cbc5da51b3c888da8941f81ddb6594",
+      "source_jp": "攻撃耐性強化＋",
+      "source_sha256": "d9f4590e2483267015c93745239b6978541a568d5e5334df29eaef4782bf2cdd",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11011/level:1/effect_name",
+        "ability:11011/level:2/effect_name",
+        "ability:11011/level:3/effect_name",
+        "ability:11011/level:4/effect_name",
+        "ability:11011/level:5/effect_name",
+        "ability:11011/level:6/effect_name"
+      ],
+      "translation_ko": "공격 내성 강화+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "071d9e0a51f26148e18ffc81b3a738858a544be0c1df92b80c3df61cda60597e",
+        "1c549df0caec3b963d54ce324e768a03fc41c05c4fb2f618cc3b2dcaf4826a34",
+        "3691abb5a80bdb768ca34aa0dd5007ec4c316588e084366ce4128f5237a51a7e",
+        "4084760605af34217adc93a7ce781c677cbede276e9f8a23c4e5700f61ce3b2b",
+        "ad36d03c3d0c249f141b9a08746130005002109d4ba76c49fe8f3eaff9c6f120",
+        "b2810d25d142bf9bbc288d81dfb8394f89f6ce209fbce03cef9086c010eb8f2b",
+        "d54f33442ceaaa797642b384ac7e839fb44f708b8ad822de533e89c82321f9dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e9a77dfcf1a6462b7a42d201c6690ab0e8ce453cf4bfb4297dbb35908a79397",
+      "source_jp": "アルティメットモード",
+      "source_sha256": "bc5dd8c437be0698e908887c350f81bc43eb0ec7ab343bf1825f8740a6aad796",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11011/level:1/ability_name",
+        "ability:11011/level:2/ability_name",
+        "ability:11011/level:3/ability_name",
+        "ability:11011/level:4/ability_name",
+        "ability:11011/level:5/ability_name",
+        "ability:11011/level:6/ability_name"
+      ],
+      "translation_ko": "얼티밋 모드",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0e535c9823e7443b17e85d9b669ee65060692b4ce060c42b6767eacc018a61cf",
+        "215e188d8286ab835c777d8ae0777ed5b809fe9a9a5556c12637d6e82ff04b13",
+        "27663eacfcce87730b86b02ccfd8ca699a4150d87b443248fb44c8a2e28a568f",
+        "6576449598c911aa329ef150bb7237df47f467188d0b441eb0c877dd2465318e",
+        "94c93558d5398e4015c414ef9d96b174a888cfe43b2e8828d4de212d48282a6b",
+        "f88a4b410bffc549f8f30fffa989725ebc12211c0ca0b85f022aea9e353e7511",
+        "f8cb03e467e857ac36d831017302dd157d9364615195329dc184f8e95427f78d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "96db1e50b174e96a37631acb338f8febdfdda290f33b3e0d95ec774ed08337d8",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに相手の攻撃を50％アップさせるが、自身の攻撃耐性+8％、12ターン継続。自身を被ダメージ後に自身の攻撃160％分の通常追加ダメージを与える状態にする、12ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "c3a343bb7dc8226b2dafd78df045b5e8ea8ff0aed5fc6de9f90301bfbb23a867",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11011/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 또한 상대의 공격력을 50％ 증가시키지만, 자신의 공격 내성 +8％, 12턴 동안 지속. 자신이 피해를 받은 후 자신의 공격력 160％만큼 일반 추가 피해를 주는 상태가 된다. 12턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "161e046c916c7a0194eb83cd3cdd8c23e9334bc52abee953e91f129d453293d4"
+      ],
+      "observation_refs": [
+        "206c11859fc5cadc29980e3ea1d7cef254217fabed47faa708c842ca0bb94de1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "8",
+          "12",
+          "160",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a860b9aada6d53f54f87fbaf9621c080cf17042c47d155224eb3d361b782260",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに相手の攻撃を50％アップさせるが、自身の攻撃耐性+5％、12ターン継続。自身を被ダメージ後に自身の攻撃100％分の通常追加ダメージを与える状態にする、12ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "b9bf544f350900cb85dcc509029634dad18d43e2c9fe624bf854e77263d9deb9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11011/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 또한 상대의 공격력을 50％ 증가시키지만, 자신의 공격 내성 +5％, 12턴 동안 지속. 자신이 피해를 받은 후 자신의 공격력 100％만큼 일반 추가 피해를 주는 상태가 된다. 12턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "161e046c916c7a0194eb83cd3cdd8c23e9334bc52abee953e91f129d453293d4"
+      ],
+      "observation_refs": [
+        "48ecf760b2f48e77e378cce358c849d77120ccec04f6154fa688646b3ce3a300"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "5",
+          "12",
+          "100",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e8022a31d43bc19bd8e3e3e8c6877b0dd28f8eb9c7ec0ded6a23d2c5fdfb00c",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに相手の攻撃を50％アップさせるが、自身の攻撃耐性+6％、12ターン継続。自身を被ダメージ後に自身の攻撃120％分の通常追加ダメージを与える状態にする、12ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "c44ca2de7a380d4776dacc1806b1c657c016f6b2f6105e9f112fab57f424afab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11011/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 또한 상대의 공격력을 50％ 증가시키지만, 자신의 공격 내성 +6％, 12턴 동안 지속. 자신이 피해를 받은 후 자신의 공격력 120％만큼 일반 추가 피해를 주는 상태가 된다. 12턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "161e046c916c7a0194eb83cd3cdd8c23e9334bc52abee953e91f129d453293d4"
+      ],
+      "observation_refs": [
+        "67936178ac55a3d3f69e5699aa060eb45211ed15a84707b5090e57489bca261c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "50",
+          "6",
+          "12",
+          "120",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "41fded446c948fdf508409ba141dc0def2aba0a9fdc6629bd511a2f87eae3a55",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに相手の攻撃を50％アップさせるが、自身の攻撃耐性+9％、12ターン継続。自身を被ダメージ後に自身の攻撃180％分の通常追加ダメージを与える状態にする、12ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "0cc3d38ee2a2ffb4f15ed73b6a465f502defebb999ddc949a2f29cb0fbbf6178",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11011/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 또한 상대의 공격력을 50％ 증가시키지만, 자신의 공격 내성 +9％, 12턴 동안 지속. 자신이 피해를 받은 후 자신의 공격력 180％만큼 일반 추가 피해를 주는 상태가 된다. 12턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "161e046c916c7a0194eb83cd3cdd8c23e9334bc52abee953e91f129d453293d4"
+      ],
+      "observation_refs": [
+        "88b4e80fe489ac974873c77188fe626eaa208637e54919148c68fdf4e7336957"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "9",
+          "12",
+          "180",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "36764be94d2f9e9d6b18393512458410e2cf1df9202081f66dc2c0288e3aebef",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに相手の攻撃を50％アップさせるが、自身の攻撃耐性+7％、12ターン継続。自身を被ダメージ後に自身の攻撃140％分の通常追加ダメージを与える状態にする、12ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "f56f30985f9500e063eceac3a935b72b2d9cc30695989a05ff125b305c16aafc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11011/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 또한 상대의 공격력을 50％ 증가시키지만, 자신의 공격 내성 +7％, 12턴 동안 지속. 자신이 피해를 받은 후 자신의 공격력 140％만큼 일반 추가 피해를 주는 상태가 된다. 12턴 동안 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "161e046c916c7a0194eb83cd3cdd8c23e9334bc52abee953e91f129d453293d4"
+      ],
+      "observation_refs": [
+        "fbb3d85ceb97071b9b389ddcc27a7e66f2b20b786854f5ba38358324fcfc8bbc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "50",
+          "7",
+          "12",
+          "140",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d5342d2422d427dcc5dc370206eadb597fba6d0325f41c5ed07497d4da4977e4",
+      "source_jp": "授業を始めます",
+      "source_sha256": "2db808c208cc5e0a6d00c6b9172ce055b0f9e9f63821b6fc7748c20f0e9fdf50",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15082/level:1/ability_name",
+        "ability:15082/level:10/ability_name",
+        "ability:15082/level:2/ability_name",
+        "ability:15082/level:3/ability_name",
+        "ability:15082/level:4/ability_name",
+        "ability:15082/level:5/ability_name",
+        "ability:15082/level:6/ability_name",
+        "ability:15082/level:7/ability_name",
+        "ability:15082/level:8/ability_name",
+        "ability:15082/level:9/ability_name"
+      ],
+      "translation_ko": "수업을 시작합니다",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2db808c208cc5e0a6d00c6b9172ce055b0f9e9f63821b6fc7748c20f0e9fdf50"
+      ],
+      "observation_refs": [
+        "01d70043a1bac9194c8aa21cc74b15fe9b8bf54e512eefe77518202184a318c5",
+        "0242e0f97db2346aca8b8bb204fe035c5a70e7226301a4e86cdfea95c5dc6381",
+        "16779472b6c46aa4c2684791a0ae00368df21e4b4984bce68163cff3ff739b3f",
+        "3c43fceaa91c96131ece2097f9caf0a5f46f0e37dfc3123cf7faf21a1a7e2866",
+        "5777f37e9ca622dfa26d50ece4a2eec313076c2583af9d991b5fd86b7a03bdca",
+        "78e8630cbdd38869cd66a8cef9e38c23655a33d43b13742bb786acb7d115d53f",
+        "7afa7278e8ea2ef55491d0be74344213cdbbbf79c1f28ec1f1c3000a434ea91f",
+        "7ca01200704687ba214758b68a4aa6b33e225518d929147f8eb6effc661e9aab",
+        "8df4cc7e6c71f839a913c1a3d9afcbe2578a734fef95a4e00fc230f0a7ce4874",
+        "a198fb1f18dee43473358d9568bd47bb719f8a81ee80556bd42870be1cbde504"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "71c1d077975a8907503938ca04e0daef6884aca95dc16b0496478b5649314c7e",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを18ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも52ターン継続。",
+      "source_sha256": "f2fe352c2453684bf594e67285cd27ebac6f54a65fa82a87f0b27c3174257562",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 18턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 52턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "2a159547cd2c6245326a815e0fe06ea4a938a11c57d3f8a30d64d5bcf6c84d48"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "52"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "136f1a75c802735c228b6adc26f1dc34c449386d465b9d5c9a5704e1c3fbb2b9",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを15ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも46ターン継続。",
+      "source_sha256": "95d7d2ba3836f08de76637b079b3ca1b0e385c88be6c9e7f9b2b53a76bd9a947",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 15턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 46턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "150e3e6a790708fc3c5ddee8f63e827f039e790b1e6e00c98b55a8d1229d3915"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "46"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2617c5925fc4fbf3a6fbd48883b9761066c5d831c09106b33996d33f569aea0",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを12ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも40ターン継続。",
+      "source_sha256": "2fe4d1982a683ba4d0f3d8d6cc43c57d645ea54a31061189b184d0c174876edf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 12턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 40턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "5dac533fdf0ee736fc541d9522a21b5884350eaef991bb918fde9c36396cbc5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24bb5578b59dc67ca7304f950b596f4313dbea6d7e4a028cc18d736709c447f3",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを16ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも48ターン継続。",
+      "source_sha256": "9a5e8cd7551a0bdc56a0cda0d9aa971017315038bac7cf740970da3caf0fb37b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 16턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 48턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "614ffc0528c7f0ccb8131903e0610e1dc792dd60ae85e3169ed7eef2a7c0ca30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d90913a8980300cfdc025f2a31f7edaf005f945c267c4744185c464d0cea2f60",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを14ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも44ターン継続。",
+      "source_sha256": "31b4be3de37bec1a406a0c08323fed7fb63be459f1332c6a84e7184038e3c5da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 14턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 44턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "7be1a10b887c0780421f8ac95c434241d6044f47d4fd3e374bb1898f42043e43"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2d059e9621dd146b6e4b757789ca48d627738abd3d1da8fea2487f94abd318c",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを13ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも42ターン継続。",
+      "source_sha256": "d9f94ffa11f23a01cb7a9a3f9953a30cc03c3acd270981c81eccaa03d1334f1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 13턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 42턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "83b715d4b4b89c887dc75716b0b4b119793ffbe7165b18ea43c3a846133cf6e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "744188f1b203ecd99e07dda6a08cef3f08b8b9030a8a3264c793970c1d05f1be",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを17ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも50ターン継続。",
+      "source_sha256": "358b7f62bd6eb77ee69164e7312ca9e55f9891a979f652bc8dfcc6f7656b2e89",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 17턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "ad7769f5697176caa7a83dbfb482238517711e6d402089d10c3d125cc806cc1c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ef2431192da032724209548069a31bf467656679dc0cab9f4f2ae73f4ae01b4b",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを10ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも36ターン継続。",
+      "source_sha256": "697f5b96c8f601193bde28b0bb2139ba072a2f2ebe39861e501a50b97a3bfa13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 10턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 36턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "bb1ce73455023d5278689354ce1ae4353f413915205516db875373bffae5e2b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e68a047ee225bc1bd9192cec96a8f15aa0d8f199ba39f312cd9ec9716b76cf6",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを9ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも34ターン継続。",
+      "source_sha256": "d50690acac50c8c7926481baa6e6cfafd77648dbac11985d81f2813ed28820c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 9턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 34턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "cd8cdbb5f5f2c8de25269da6ab2d7b0efe6b85fc6963e38638208ff9baeadd17"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb3ac68fd1549416344bd02958fbef868141c08ba91e077e56bf93320a8a7726",
+      "source_jp": "戦闘開始前、支援対象に下記の効果を発動。\n・ルナストライクのクールタイムを11ターン短縮。\n・攻撃弱化耐性と幻覚耐性を付与。どちらも38ターン継続。",
+      "source_sha256": "57c80404d4642b03d3362ca52c04a87750176b409125fbdab7792e9d122df930",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 지원 대상에게 아래 효과 발동.\n・루나 스트라이크의 쿨타임을 11턴 단축.\n・공격 약화 내성과 환각 내성 부여. 둘 다 38턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3317c9b647a12fcb86ac9b90fa138f38ddfea00775fe65974ad8706c481a778f"
+      ],
+      "observation_refs": [
+        "d0a602dda756ca3927346f6c4461c4bfb79a9af5e3b13bb6523a6aecd1f9e4fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ffafb3579d92c99ab0104fda1184cb9f99e77615b759648d66a9c9daadea664",
+      "source_jp": "敵のルナストライク前、味方全体の防御+75％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力18％分回復。",
+      "source_sha256": "25cfb2a4237ec061185ef7e8b9eac8b4bf1bd65aaf335d3286c2e373b3c1aabe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:4/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +75％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 18％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "2439c62a9f9e69957788f197ba619f07c82da60c9bf56fafe52822c8f6c8af58"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "20",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "673105bcf7bdfb8ddd1b9f55f7148a588fd3791e0ed3e5fe4eae5ab1ed9c18a6",
+      "source_jp": "敵のルナストライク前、味方全体の防御+90％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力21％分回復。",
+      "source_sha256": "31bbaf41fc31416b7a8b9e93804893a1ddefbf6965336abf1aa1b0153b1e5656",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:7/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +90％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 21％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "369b002cbc9dc0e20ff82d97370509bc4e734b673ac4dba47d14d00fa56f09c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "20",
+          "21"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d4ff1b2dc9a5fc99ee621436a02af4774edac1e90af07d8354e6bdc49906dd14",
+      "source_jp": "敵のルナストライク前、味方全体の防御+70％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力17％分回復。",
+      "source_sha256": "ce275d79278819fb061df64c453423d1fefc22efcb095585b2d2e39b40cbd84c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:3/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +70％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 17％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "59cf1cef93ec22875ea074ac1321736e11b784ae4d00d00bc7a6653b6b9de374"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "20",
+          "17"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e7be0b7039396c3754d94d3012b9e27cea14267964e2f3013dec1851546cc57",
+      "source_jp": "敵のルナストライク前、味方全体の防御+120％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力25％分回復。",
+      "source_sha256": "8ab32efc0a317193b96777fc655eb50931ed5dd4ccb75403bd7c8641d313820d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:10/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +120％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 25％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "5a0f886c414efc39f9fa37107118aff6fc02b82b5a8318cb76b84c4b3ec75d9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "20",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e105d83ecffc18ae935000f5642984e91a8c26c27f0fc57437c222194f11bd4f",
+      "source_jp": "敵のルナストライク前、味方全体の防御+100％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力23％分回復。",
+      "source_sha256": "a91a9d87f9d21f27c5c6bd7f3c6e03ed3852df31cccb6143ffc60b54d239a0bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:9/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +100％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 23％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "65e5cef5649a9fba9d9ca734dea665de7d46edac528d6025d5d140811c63541c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "20",
+          "23"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a940d4069d128e42a84b16570fe1d019ed3d4de0710e503fdba09ee9fdd6cdc0",
+      "source_jp": "敵のルナストライク前、味方全体の防御+65％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力16％分回復。",
+      "source_sha256": "17b1b2725b413525597bfd2b4753926ed1f1801639ac7af75852d5780bb489f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:2/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +65％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 16％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "75e65e7e7570a07d5ecf4a1e613af5dc82cc78c80fe40320fb77f0fbcd3c54ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "20",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97e088b1fa7ba22d515410a4ac79553cd6ce3a6998628a4bf2407612636bec67",
+      "source_jp": "敵のルナストライク前、味方全体の防御+95％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力22％分回復。",
+      "source_sha256": "dbed6bdb5f877909fce38ce3b634e1ab597ee4f5620dac323b1645317360ce0f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:8/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +95％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 22％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "78dde6806230946b3f2d46cd34666e97656f14c5c8630b29e086f9b3a0d58f44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "20",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8208f6c54275b8a62ae03f8a484f327a0570587d760257c3ccf1345c66c4e162",
+      "source_jp": "敵のルナストライク前、味方全体の防御+60％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力15％分回復。",
+      "source_sha256": "2cf21b431d4e552b89fc55c3afe43054a21e561ef44dc37d49b38192be539bc7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:1/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +60％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 15％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "d5e2e27b27a3862a8d55ea73919eddf730e051180a618f8405db10a63aab81ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "20",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7a25496990bc0f69c862a6b25d9287a9533bda2ec11d83ec3f4077cf102b69a9",
+      "source_jp": "敵のルナストライク前、味方全体の防御+85％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力20％分回復。",
+      "source_sha256": "3fe2f99e2b7a67e70def0da65b50a9bad8e7e7ba6e0567404ee7cbf0d81b3db7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:6/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +85％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "db359025bf8d76abe4070d5e2dfeb10ae612e6994d5bd6dc82adc06a177367a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97f6c7d161c961482b347a1a8e8a3f8ba72df0304f431e9410e7de1663f8d084",
+      "source_jp": "敵のルナストライク前、味方全体の防御+80％。20ターン継続。\n敵のルナストライク後、味方全体の体力をそれぞれの最大体力19％分回復。",
+      "source_sha256": "5c70ed2ede62d2769bd6a5a09c25f44e166e2ec6b1314d95f45d743c4fe66bf8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:5/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전체의 방어력 +80％. 20턴 지속.\n적의 루나 스트라이크 후, 아군 전체의 체력을 각자의 최대 체력 19％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad7148956430a2fe8851c1eea7a1912effd66b328ec84a68b859998f5553e7f4"
+      ],
+      "observation_refs": [
+        "e8d003132daa0e513c0f271087d72c8e765c0853590447dc9a428db09c2a8a31"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "20",
+          "19"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "48dd44280462a7d5c854158973ebd06975c63fdd62bc07829517bdb5c57f02dd",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+50％。2ターン継続。",
+      "source_sha256": "b1ebb40854df7c3dab0d1e9aa66fba5cae9129d894a476bb53565db6f92448cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +50％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "2eaab148ac74dd1a10b4e9408f07694941f20e00a692f8891413de8d5e9c3f33"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bba53fece8369d28cb5740a9c12478e92ad7257bafcb12203b6ed35f86c86c40",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+32.5％。2ターン継続。",
+      "source_sha256": "1149d06dcb3f893cc901579034a4b8a7aeda1eeafad75cafaa5e30178fe4f8b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +32.5％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "4bccd610b2de4fe1b14628b1d7c89d9de2489bea20c36bd40444e97715c24183"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "32.5",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6fc9a76f783db89966d917041063ffa017cbd43292f880ff84a2aa7bea8327a2",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+42.5％。2ターン継続。",
+      "source_sha256": "bef0daecfe64f801f763b746f929adfa0b952861f86176f3f92d1cf8e61c4bd8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +42.5％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "612ebe0a074192dc7ae7ec0feed23b7d4404cf57178dc9347dc494e74da4791d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "42.5",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f849baf7b658f4d621a576620f033fc7682f44f4f6798a9cd23e789c12c8843",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+30％。2ターン継続。",
+      "source_sha256": "edcfb7ee8fde6d2b3f206c5c86f4203a88c2f132e3681262bd046e6e1460fd2c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +30％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "657f9a8064b261d8f3ad902a7fb3450d0f2ebc782dbf0681ac3e9d2fe99fb0ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4b1507f268d313dcc948b45645a04dd3da6c45638f4495e7afd90ac9a6dd683",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+35％。2ターン継続。",
+      "source_sha256": "f48f6055ff90a6e5143b2d834a1d98861c2f84496954210792929615e5762d84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +35％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "662148a1c513ff8eba07fe7631ed0ff0eeee8cf7b476eaa1e2ec369aadf3324b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "35",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "73fa0cf5f4a9f88927dce7be0999ca86c6e78574ea496e9fa25a9dba9ac0d152",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+55％。2ターン継続。",
+      "source_sha256": "fd28c5b1dc9dc03a92bb01ef2c5816ed5221de9593be535e6b98be67c2bc428a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +55％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "74a5a67939e39df8ce0a56ba2eba8a170727265398936c623575432e97563d08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "55",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c2f32b3e34abb298acf286d0a0b9b680cb0e72c25f1a47527f0f3af69ca58e7",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+37.5％。2ターン継続。",
+      "source_sha256": "618a879dba8f4ef59539f9cc27760c8ceaa234193c082b3102061d76f882d8ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +37.5％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "88d5768b462716c7ce57b951744c23fb4186d4c964cbfee91b9d0afc7066c149"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "37.5",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ece04bb0d37da94a100e38d16326cf6c16121833a3fa5bae50e5a758861d52e8",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+60％。2ターン継続。",
+      "source_sha256": "3529ff5353bd5351e9e8ec6ab0bcfd50753d925a2c04aa23efc52d4c0d139db7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +60％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "8ffe9eecd60e9c1985f0cdfaee50a0f99a228281fcfbac8d4d1b3e00c2f62e18"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "60",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c29d126e20b75ae59c9001ffac062bea98ba60e43cad6a219d7358587907829d",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+40％。2ターン継続。",
+      "source_sha256": "cd442051abb6d853a61241b65cda2846a1627888d5934cc21437f418367f6f41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +40％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "b073af7406563d5050096923115926a335b61a28e8e7c3571300444f8a9dc2fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "40",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b7c356c1487c431d8ac81f213b368bae1e9a0a9c52b72df5d680dbfdc90d2109",
+      "source_jp": "味方のルナストライク前、下記の効果を発動。\n・敵全体のバリアを解除。(2回まで発動)\n・ルナストライクを発動する味方の会心ダメージ+45％。2ターン継続。",
+      "source_sha256": "aa4869d47acd18325c738ad9cf557f3a9f743c8e9393991757a6a7782374b355",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15082/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 전, 아래 효과 발동.\n・적 전체의 보호막 해제. (2회까지 발동)\n・루나 스트라이크를 발동하는 아군의 치명타 피해 +45％. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "49b77db59e46a8a19be1fd5bd6ae004c98d6f82ad093e7aec163f5c219465854"
+      ],
+      "observation_refs": [
+        "ce39cbb88d8e723a3bb938439a20bb68b96b420a1262fb6b92af8e2f65cca57e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "45",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

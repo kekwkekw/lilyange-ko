@@ -1,0 +1,619 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9389375e8c54f74c4544d976ad0977efe50cd921a74705ccdfd2fb82f05459d3",
+      "source_jp": "お花お菓子シャワー",
+      "source_sha256": "03ec529f3b546131f409e17b684e35da620155b6f201d8eabaa9485c1cef0c0b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10312/level:1/ability_name",
+        "ability:10312/level:10/ability_name",
+        "ability:10312/level:2/ability_name",
+        "ability:10312/level:3/ability_name",
+        "ability:10312/level:4/ability_name",
+        "ability:10312/level:5/ability_name",
+        "ability:10312/level:6/ability_name",
+        "ability:10312/level:7/ability_name",
+        "ability:10312/level:8/ability_name",
+        "ability:10312/level:9/ability_name"
+      ],
+      "translation_ko": "꽃과 과자 샤워",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03ec529f3b546131f409e17b684e35da620155b6f201d8eabaa9485c1cef0c0b"
+      ],
+      "observation_refs": [
+        "45de3316699215a82bbdfbbbc31072c4a62d2ff2692acc52869b52696f2dc07a",
+        "4eefb059286398ea9c2828146edf64d7d7b1b22c24857f4df589029d0d992bc3",
+        "50fa9964f38aff4a641976ac368ba8afb199e20fdef2ebb51d8ee93675ebf095",
+        "60cc4f2e388c0b136d100b2848a2f6457f7770b32d4ab6f20a043a4964574d51",
+        "622de31e09baf249a7d328e4793df9afcc8942204c09cf7f3b6b3930a6746fd6",
+        "6377e89e4a75fb3a250cf783b7f0980ebc0de917c400faf638928e8739a99ce6",
+        "668203f3d855b32ccb11e91de08457dba72e3ded5172370a6fe61d62c11f2074",
+        "802fa54b9a0093cd86cc30842a736d8e2a5cfd27de2c5fc2cb4226b446279cfa",
+        "89b38dc41da18d3d773752a39fab1df33f919a997546bbbb11e4d449de92bfd5",
+        "d54c8ac3a294fd92b8342f543d8b0fbf1503623547d314e0f61895f409456650"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "31f3320a2d9eec03c7db2390ce2c4a85f223cb131169eb640c78f0e518fefb4b",
+      "source_jp": "味方のクラスに応じて対象の攻撃を自身の最大体力を基準にアップ、回避アップ、10ターン継続。\nディフェンダーの場合：攻撃+1.5％、回避+3％\nストライカーとシューターの場合：攻撃+3％、回避+2％\nマジシャンの場合：攻撃+2.5％、回避+3.5％",
+      "source_sha256": "9d2682872b486d0fd65d5abc3c7e17e02afe785dfe56d321e052c10396192d3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:3/effect_description",
+        "ability:10312/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 클래스에 따라 대상의 공격력을 자신의 최대 체력을 기준으로 증가, 회피 증가, 10턴 지속.\n디펜더인 경우: 공격력+1.5%, 회피+3%\n스트라이커와 슈터인 경우: 공격력+3%, 회피+2%\n매지션인 경우: 공격력+2.5%, 회피+3.5%",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df959cfd22624c4470a46af65343b8e9e8950c6972b63c95c9f63420c67aef6"
+      ],
+      "observation_refs": [
+        "14cd4e64fa7efbebb18e0bc65ad73c7247eb916201a06b270b18201ad64a0cf5",
+        "f8c72a1fa8098ed511b1327a114c0a679bbc5199929bd9f790efd50a329727bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1.5",
+          "3",
+          "3",
+          "2",
+          "2.5",
+          "3.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9c87dfe8fcfc2062cc23d8ae123377c86d026d3c6c8d848ae898cb817a1b842",
+      "source_jp": "味方のクラスに応じて対象の攻撃を自身の最大体力を基準にアップ、回避アップ、10ターン継続。\nディフェンダーの場合：攻撃+2.5％、回避+8％\nストライカーとシューターの場合：攻撃+6％、回避+4％\nマジシャンの場合：攻撃+5％、回避+6％",
+      "source_sha256": "d33363e3a7ea11347ed5c563f1d92861316f266297a46c7d7b255c52640bd9a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 클래스에 따라 대상의 공격력을 자신의 최대 체력을 기준으로 증가, 회피 증가, 10턴 지속.\n디펜더인 경우: 공격력+2.5%, 회피+8%\n스트라이커와 슈터인 경우: 공격력+6%, 회피+4%\n매지션인 경우: 공격력+5%, 회피+6%",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df959cfd22624c4470a46af65343b8e9e8950c6972b63c95c9f63420c67aef6"
+      ],
+      "observation_refs": [
+        "e3e8505eba1fafbf0942a4007e88be555cd3307ace4c45214f93a0a18a1ad5c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "2.5",
+          "8",
+          "6",
+          "4",
+          "5",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9b65873fbad7110c73438ff8599aaccc290143aced6358023d8db6cabb8a162",
+      "source_jp": "味方のクラスに応じて対象の攻撃を自身の最大体力を基準にアップ、回避アップ、10ターン継続。\nディフェンダーの場合：攻撃+1.9％、回避+4％\nストライカーとシューターの場合：攻撃+4％、回避+2.5％\nマジシャンの場合：攻撃+3％、回避+4％",
+      "source_sha256": "303e834a34d821e9e93378135fcc3b8c824ea2312b73c64fd2e170383e03db11",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:5/effect_description",
+        "ability:10312/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 클래스에 따라 대상의 공격력을 자신의 최대 체력을 기준으로 증가, 회피 증가, 10턴 지속.\n디펜더인 경우: 공격력+1.9%, 회피+4%\n스트라이커와 슈터인 경우: 공격력+4%, 회피+2.5%\n매지션인 경우: 공격력+3%, 회피+4%",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df959cfd22624c4470a46af65343b8e9e8950c6972b63c95c9f63420c67aef6"
+      ],
+      "observation_refs": [
+        "9ff52944af9e0e9f05fc2ab635c2947cf34c4b6bcd313e11742508a0df3f9e89",
+        "ac30e8d2dea00de1fa24cae7e37ba404abf0f0ecff47d5bd8db988103f55d815"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1.9",
+          "4",
+          "4",
+          "2.5",
+          "3",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "48a79ac7cc5a99089e14460c16bb49e04ed0f176bb46fffd46672f63bd9bfe15",
+      "source_jp": "味方のクラスに応じて対象の攻撃を自身の最大体力を基準にアップ、回避アップ、10ターン継続。\nディフェンダーの場合：攻撃+1％、回避+2％\nストライカーとシューターの場合：攻撃+2％、回避+1.5％\nマジシャンの場合：攻撃+2％、回避+3％",
+      "source_sha256": "52138fedd6896c2b23f205b41b0a91e6b91e8a534dc35f696e4dd48ef508dbd7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:1/effect_description",
+        "ability:10312/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 클래스에 따라 대상의 공격력을 자신의 최대 체력을 기준으로 증가, 회피 증가, 10턴 지속.\n디펜더인 경우: 공격력+1%, 회피+2%\n스트라이커와 슈터인 경우: 공격력+2%, 회피+1.5%\n매지션인 경우: 공격력+2%, 회피+3%",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df959cfd22624c4470a46af65343b8e9e8950c6972b63c95c9f63420c67aef6"
+      ],
+      "observation_refs": [
+        "c5bf484ab72033a65f2c4ba5eab738828c42714b64c29ff56c233d777f429b6e",
+        "f8f6b6a96e2d0e351c2ccf1eb0aaa40db9f6bf1c15729c00671e79825fc81c91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1",
+          "2",
+          "2",
+          "1.5",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3879925c782db2e07281b69eac89bae2df1b92692a2a17ac9ac22b5c97ff4bb2",
+      "source_jp": "味方のクラスに応じて対象の攻撃を自身の最大体力を基準にアップ、回避アップ、10ターン継続。\nディフェンダーの場合：攻撃+2.2％、回避+6％\nストライカーとシューターの場合：攻撃+5％、回避+3％\nマジシャンの場合：攻撃+4％、回避+5％",
+      "source_sha256": "c2584fae100ecf8e72bc03b34da43b4f87b057e4f88d2f847616e88bed898d32",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:7/effect_description",
+        "ability:10312/level:8/effect_description",
+        "ability:10312/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 클래스에 따라 대상의 공격력을 자신의 최대 체력을 기준으로 증가, 회피 증가, 10턴 지속.\n디펜더인 경우: 공격력+2.2%, 회피+6%\n스트라이커와 슈터인 경우: 공격력+5%, 회피+3%\n매지션인 경우: 공격력+4%, 회피+5%",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df959cfd22624c4470a46af65343b8e9e8950c6972b63c95c9f63420c67aef6"
+      ],
+      "observation_refs": [
+        "c8a7a7e12cb43f3de24b32b9759db30af4acb1b233fecaf560502b6d707eee6f",
+        "dfffa0c9487e9b6f66503e9a7cc5fa3c2b477364ec2d75062cf2a3503d4e75c1",
+        "e814077969206961c3fd1afd97b24b13f7061f030fdd83e2b2845528b1ba4514"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "2.2",
+          "6",
+          "5",
+          "3",
+          "4",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "374108141b933f0f975a57c03b361d311242eb9c87a67e3cd2d334be5180753d",
+      "source_jp": "攻撃回避強化",
+      "source_sha256": "a6455977486dd74815b620f5628350f7901b55b6d0020b7203120ec6ff615571",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10312/level:1/effect_name",
+        "ability:10312/level:10/effect_name",
+        "ability:10312/level:2/effect_name",
+        "ability:10312/level:3/effect_name",
+        "ability:10312/level:4/effect_name",
+        "ability:10312/level:5/effect_name",
+        "ability:10312/level:6/effect_name",
+        "ability:10312/level:7/effect_name",
+        "ability:10312/level:8/effect_name",
+        "ability:10312/level:9/effect_name"
+      ],
+      "translation_ko": "공격·회피 강화",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a6455977486dd74815b620f5628350f7901b55b6d0020b7203120ec6ff615571"
+      ],
+      "observation_refs": [
+        "394c62f9430dd779304abe2db0f2ccbc536dad27f064e74904ff0183ed332d2b",
+        "3decd8ceb2e237d440d18a8f3129d880500c4207c8eb52d733ca6a29c272351f",
+        "3e8da54146fad15a85c65c1393a3399195bde4a41b6fda077d5cb5a6ddbb2195",
+        "6b423d104564b0fdd62a3c0be104d2ee8b56844898e3c78955fafe080abc214c",
+        "712bc2d112203744aa9c59b2d2ba5df797af1a8cc91a1fb39e1af8532a293aac",
+        "8872f58fe60429a98de14ae645cfbc4f2598160f5a08f5bfc98fe00dffd108ce",
+        "cfc4f505e9ec4ca7018bf0bb22f24ad28da286c9757e62d3abe3cf6b92dde638",
+        "dab029fd22412237e9e852bd22549db1c0082e04e5776c139fe15901e08a3bd1",
+        "fc9fdeeeedfeb47b37da5b046395871f5767fbdafcfbc7f19f4c9eddcad677c3",
+        "fecef7d7cf7137b569d787ae9a79118b7a672af948cf8efdb6965647c44c3926"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "13e610514717f88c9bfcc8573a498f9bb992a9f4217d6081ad98eb7f7ea333f2",
+      "source_jp": "味方の能力弱化効果を1個解除、行動妨害効果を1個解除。",
+      "source_sha256": "a5ee6edd3e8526f676e5c20bf5bd1d280030832d150b8d547a9d334e86ad49d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:1/effect_description",
+        "ability:10312/level:2/effect_description",
+        "ability:10312/level:3/effect_description",
+        "ability:10312/level:4/effect_description",
+        "ability:10312/level:5/effect_description",
+        "ability:10312/level:6/effect_description",
+        "ability:10312/level:7/effect_description",
+        "ability:10312/level:8/effect_description",
+        "ability:10312/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 능력 약화 효과를 1개 해제, 행동 방해 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0a0f9dd5977ed37666c891f673054bdd9acf22ad4f058ef8feee446773b5a722"
+      ],
+      "observation_refs": [
+        "2466db20a98b23eb291f24e506df28adfae30a393819803dba0f6ba3579d4a31",
+        "2639f001ae613a1f4d16977defb480007f9c72f54ab6fd474c78260b519be14b",
+        "3b638f4e66bac2f1842966c89d09196851bf860f981dbd8b04b4787e4c6c43fb",
+        "5d33c1c14ac5f768cc7e8eb85a9b6523ae4b713282e9a875c0c6f419299a338a",
+        "9c46487afce0d6bf46a21241685fe2ea2501d89bed42b9aa3e0ddbfd29f46db3",
+        "a73c71973fdb887fb5a0fa837aaf0e4b871eb1d0d441ea46d50b7abb0ae5832e",
+        "b7cad762036fd1b32e6dba17f6026e8abcc964c1a1aee400856470e433a51ff3",
+        "dbaa5bc54e982d94ad5951f2fe2806864831c67bfcc4f5567c33eaa567855238",
+        "df69ba605b87a2c33f848a333e4f86e0bd2071c7a7cdd8a290640694c01fb71a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b19ce3e859bdfe6dd0eff52b12cb71feab66e2b9817713dc8acf1dabc83de44",
+      "source_jp": "味方の能力弱化効果を2個解除、行動妨害効果を1個解除。",
+      "source_sha256": "33dc9fc5fdae293a2956a0598bb61027708e052f81cb7bad1c62e3a9c7e33de8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 능력 약화 효과를 2개 해제, 행동 방해 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0a0f9dd5977ed37666c891f673054bdd9acf22ad4f058ef8feee446773b5a722"
+      ],
+      "observation_refs": [
+        "6c9ae65a537cfe4d31bd96353488cfb22fabfcafad0cd3ceb79e9d9d72e0ee69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "35fae1e259e5812519314f4b212bf6f84c08ff877f7d4a3a54c370c427443c76",
+      "source_jp": "味方に自身の体力12％分のバリア効果、10ターン継続。",
+      "source_sha256": "c7df6b6f9152dc8c69405696c7f62790d826d7b9744af82032fcae2f0d89b23b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:2/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 12%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "354b11dd500ef058cc5fdb4a3b94328918a0374337515b99babf264c7e95ec87"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5369aa948fb9abd0519218a2ac23e0fc60eb0d4e688d8652e676c62d436e4475",
+      "source_jp": "味方に自身の体力17％分のバリア効果、10ターン継続。",
+      "source_sha256": "d25fcb0a56a59c720bb22f2f9ccbab68b20517f1b957f4c20606d2c8da94a061",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:6/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 17%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "38d64c5cc64114dcaa500d05563e2c25041744b0bb398500c4fd9e582b331f3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7a5488970ff457a734fcd7c20d711dc6b3ba24eb17572a308243569ee4bfef95",
+      "source_jp": "味方に自身の体力25％分のバリア効果、10ターン継続。",
+      "source_sha256": "d12f9b56d366c0a0d4deff4d98c9995ca02d5ec60abe9c243466cb9c743698cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:10/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 25%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "464244f844cd8fd7bd7332f2ee2031c607c433dce6bed99f80c36bc0650693c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6553643aea6e50807d480f9eb240c455526ad17dc1b4796877b59f91817c0b43",
+      "source_jp": "味方に自身の体力15％分のバリア効果、10ターン継続。",
+      "source_sha256": "6dd686db9248c04385357ddbc82e863142fe2ed89945ab4e7ded04c2b3616933",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:5/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 15%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "509ac9486c131e5cd31e77f30a166d67248e0ef6c388bc9785b49dccab899b71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d60dd27fcf0c780015ddce48d432c999f929d85174e85e927c040b74fd4c07d7",
+      "source_jp": "味方に自身の体力21％分のバリア効果、10ターン継続。",
+      "source_sha256": "8a2f586247fdde202e0bac2e2a1e6c951b692a824b6d8e47f2ede903ea7d8418",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:8/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 21%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "771c6b4e6ba3840c2bee853fc53df88f3c906e110c5a92e3141eeb647cb92d9a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "513cd9bb927ac1511867c0ed4bb9e631f91a6d7a57ca3fa3a366bbbff8b4bc47",
+      "source_jp": "味方に自身の体力19％分のバリア効果、10ターン継続。",
+      "source_sha256": "e60be2446838091459e1e8a632337c6116d6ab5c44c8d9a712876705fa2db03d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:7/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 19%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "78ce75339c019282863fb8f92a5d156e6e8411871707cd9b0585ece85ab69445"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "347938805c19842ced4f3c829eddbb2e65afdba0f6f432b3565a62b1f628d0aa",
+      "source_jp": "味方に自身の体力13％分のバリア効果、10ターン継続。",
+      "source_sha256": "a4051eb7853ccb05940e92a91823d7a0f193b638661836c0b36a3f7300354f02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:3/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 13%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "8611ceb5083f17aa1a476977c684271c126e6cf85f81637a54a727c8b712c15e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ce8f3a27d216297b1e089dcaa14e24d5fafd5dac7d089a34623ecf785e9cd753",
+      "source_jp": "味方に自身の体力23％分のバリア効果、10ターン継続。",
+      "source_sha256": "8540a82e5c7171777e0ccd51581e8ef77d93f6b10e5669cf63db0bf924bce95c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:9/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 23%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "8c57197bcfaad6700ecd61b05929d3bfab37098398885a34008c9522046b3f25"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0c446460448ccbb6eb159d8ffee85d1462239f23cc99c48c3cc6f5b57ba87b43",
+      "source_jp": "味方に自身の体力11％分のバリア効果、10ターン継続。",
+      "source_sha256": "f46527e6f966100f6a77f020593a95f8557db2ca5d91f2bd70f232f0c78f9642",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:1/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 11%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "8ecc541bc62ad4942ac9463c3c2de72ee542d83189e1f2fe20918f497ba27f6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2c1abda68f21b23a5a3b8bb9c27415aac65742f9ae3bb0174a6ddb8a46c023de",
+      "source_jp": "味方に自身の体力14％分のバリア効果、10ターン継続。",
+      "source_sha256": "19ff223023b80481eef8122a7024ef6d2e73757526e6cd81bc6d448906ca59c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10312/level:4/effect_description"
+      ],
+      "translation_ko": "아군에게 자신의 체력 14%만큼의 보호막 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d97d489f52333dc519f3986ce1e4ff321b7b712c5308c727c7ba4446877311aa"
+      ],
+      "observation_refs": [
+        "cd1a4a307b3bba177489bd1956cf2f01ac38e1930391ef566b64367c43341d61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

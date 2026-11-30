@@ -1,0 +1,702 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f65f53a0ed18381437f70c8ac4bce170bb41dbcdf8d9504b6624fe6c04f9d08e",
+      "source_jp": "恥辱の仮装",
+      "source_sha256": "3509f60ba7a4fe37997c7028f35c22b2c84d094f36311c200efc2389f9c1da54",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14322/level:1/ability_name",
+        "ability:14322/level:10/ability_name",
+        "ability:14322/level:2/ability_name",
+        "ability:14322/level:3/ability_name",
+        "ability:14322/level:4/ability_name",
+        "ability:14322/level:5/ability_name",
+        "ability:14322/level:6/ability_name",
+        "ability:14322/level:7/ability_name",
+        "ability:14322/level:8/ability_name",
+        "ability:14322/level:9/ability_name"
+      ],
+      "translation_ko": "치욕의 분장",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3509f60ba7a4fe37997c7028f35c22b2c84d094f36311c200efc2389f9c1da54"
+      ],
+      "observation_refs": [
+        "0564b51d578d1a0de0dadd9c34bb14237466b0d80ac6c2e344d324cbbee6b2ad",
+        "2263023427e3823073b06c0a4ecd056b97495c93fae6326059d32603b22c8b6d",
+        "22a40848bb62c8980ab10449f1ce4b1751d876cedbdc7a3205970f7f343dbb9c",
+        "2ea89482a573f7995160aeaac1ef5bee051e3b7a14d1211729ceb02652f9c5a8",
+        "6080ae3f868eb7ff92619c0c331e784fd8cf2b739da1c9b21b76b1c76c8e9449",
+        "98c3c57cc805ed5e9d7f2d695f9b92bb67ab17d45b5d2cab78139843de180def",
+        "a2b2046e69e2ec156ba366606c9632c6b8a1c74a30b04a6b1c2a059586dfa27c",
+        "d33c298b3ebc2453b8a3a8ee410fee278d2273d365bce6b61a56bb97e0535d2b",
+        "d5591aa1cf4f242edd73378be858a6b670008e71755bf3c26375c7d93c52bde1",
+        "f20c990d22c53ae9e3549443e1ec98d8d650b94f6fe46f98ed1ca6fac40f3b4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb1c32f17b98bdf9283bbfb5cd3cd1b497b0b3b5b805a13f4b7256b533ae64d3",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。12ターン継続。\n自身のデバフの数×固定値500自身の体力を回復。",
+      "source_sha256": "8239036ab823bf2a6ee94aa0262e84d831a77f3f9f22c7304af1a294c0aef3da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 12턴 지속.\n자신의 디버프 수×고정값 500만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "1147aa4257198c232519aa60883e9a880d7ad1ddfc3d2f57193252ce1dbe94f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "500"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "40c61f48feea37675a2cb0ca720f9a9230d5f05fc7445ab16bbc2cbed43d141c",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。10ターン継続。\n自身のデバフの数×固定値420自身の体力を回復。",
+      "source_sha256": "57458ba717fa9e0ee5ca1fba1e3744d5d988623e6dfb031e7c612c8fa8ce8e8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 10턴 지속.\n자신의 디버프 수×고정값 420만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "3a0309362c8e7a3a2ad0eff6b3b744dd8d73dca77abbe4a636c569fa98eec834"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "420"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "092cd1cfb369b7492025eb716ed167ce39dc2cb558c5e818ba147486305d4bc1",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。13ターン継続。\n自身のデバフの数×固定値520自身の体力を回復。",
+      "source_sha256": "eba2e8a1314d393c852eb78a29edce17da73d53ba7bdd71ae79c8aa0238103bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 13턴 지속.\n자신의 디버프 수×고정값 520만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "606c5e6eedc56350c390e70697aae2ca4d1f178577a7143c4626794774c4759f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "520"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "196ddab875808f57ab7bd866613736b20b63ed0617cb93351dfc340ebb6b46f5",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。10ターン継続。\n自身のデバフの数×固定値400自身の体力を回復。",
+      "source_sha256": "a24a0b696da51bde5bba7862cfb22d6e22cf9a2fe40677c49ba7ed20fe21a458",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 10턴 지속.\n자신의 디버프 수×고정값 400만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "755550bf7a7f4e8273a41ce7c7fe850680442c12c5b04ad1cdea8f1e80c321fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "400"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d1af58afb105457ebd8445623cb02215fde46e0b3ccb9d0861170702330321c5",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。14ターン継続。\n自身のデバフの数×固定値600自身の体力を回復。",
+      "source_sha256": "b9eb0545ef0535d9bc818ff4001c27f38e29272d18a8a9a7993bcc576e3b465a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 14턴 지속.\n자신의 디버프 수×고정값 600만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "8d838c500c0f6ce8911e8e610308b1772be4904e36f435a1cd073c4f6808a4ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "600"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e71ae339317f8ceaeb6acd305c3c323dc7819c61836af74cee2bf8138405c30d",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。12ターン継続。\n自身のデバフの数×固定値480自身の体力を回復。",
+      "source_sha256": "f66c25423a92d78c1b3a4165181293f619f3a2f905b4e5f42a169b3731511f06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 12턴 지속.\n자신의 디버프 수×고정값 480만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "866062455ea3f430a7cdda458000f68fb97d8458b530b346d04cb1baa607830f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "480"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e9fa7b18bdd0389c857f528c79193bec0c1d9b7c9385d0dd318249831b310ba",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。13ターン継続。\n自身のデバフの数×固定値560自身の体力を回復。",
+      "source_sha256": "7ed6b9fc42a3f289a41a7569a96a46cc32229868454c92e2243dd0f85bb83b8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 13턴 지속.\n자신의 디버프 수×고정값 560만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "95993e845c9930ab4e323b841acc7f232c883b1ebf4c5a62779069dec9f08342"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "560"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e7074ba04c665a137f24ac0711bce616ac6ca95d9d46ed960a8d200178883530",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。13ターン継続。\n自身のデバフの数×固定値540自身の体力を回復。",
+      "source_sha256": "fded4dd08d98f9f67d898d854042a324d794347eef0396a183a2d786dbf73e51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 13턴 지속.\n자신의 디버프 수×고정값 540만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "9a89754e349c0902f5b802c90d8f5eb53144a2351a463cd7841ae3d9a00aecd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "540"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "65e95206b0b0d87bffe6b9a473842a31f56c777b8a96fc742fffac0edede6bc5",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。11ターン継続。\n自身のデバフの数×固定値460自身の体力を回復。",
+      "source_sha256": "fef71e8b84363c25777d813a18bcd76b1d14f3afcced1b3760803ad60db6e7c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 11턴 지속.\n자신의 디버프 수×고정값 460만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "c99c69844fa0abd5b15472d33bfc0bfaf0651bf8715e12cb67b9a9edd8e8171b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "460"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b54827f5aa8c78c823955d3298c988d86bc22ed23beb35725153dcc49f0924ad",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。11ターン継続。\n自身のデバフの数×固定値440自身の体力を回復。",
+      "source_sha256": "668d16eccf557eaa6256bdd27e9e71e2a0b4a5b710044537bf455c833df6a7e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 11턴 지속.\n자신의 디버프 수×고정값 440만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "285d85ac88c8055129f041818a87543e25479bddc0daac5c19ce1a284f44fced"
+      ],
+      "observation_refs": [
+        "d23df8b2d4453eb5c392e4b34e795714fb1f6cd91448543c8ace76197eb05b19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "440"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1314f8399444c06200f064e13c4f49a2a0fb015e917ed59cd2569f167c33499c",
+      "source_jp": "被ダメージ後、自身の防御+26％。自身の体力が40％以下の場合、\nさらに攻撃耐性+5％。どちらも14ターン継続、重複可。",
+      "source_sha256": "d1afa66721f8adc33e13c489d4f86ed32b4ceccebe4e64e3558f795b1381e3ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +26%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +5%. 두 효과 모두 14턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "4abae13e96d832777f3d22bece392521bbe2fa2a00d4d913df4c156f4353312a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "40",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a6206e0aa2f170dbc5ee456e70b9fea79d074581e73f59aae70a596f50b592a",
+      "source_jp": "被ダメージ後、自身の防御+40％。自身の体力が40％以下の場合、\nさらに攻撃耐性+7.5％。どちらも24ターン継続、重複可。",
+      "source_sha256": "45bb8213599b603b4a9869715fabbc8901644805c9280c0698a9f43e9e2bcfcd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +40%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +7.5%. 두 효과 모두 24턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "606f652ac7bbbb1664d56e731f0d11c9fe5c84220430629d7aba9a1046cea2ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "40",
+          "7.5",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b6051f73005e8f018f20b5b2589a6ef341227f2788db7e42d1cf39606b7188b",
+      "source_jp": "被ダメージ後、自身の防御+30％。自身の体力が40％以下の場合、\nさらに攻撃耐性+6％。どちらも16ターン継続、重複可。",
+      "source_sha256": "93ec006be68df394f49154c4f43e3f05f284876abb90d891ff57311573ea4ac9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +30%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +6%. 두 효과 모두 16턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "88014ae1cc0a850f64dab86b8d2d80514d5f957114ea3fe37b7e19fb874a485f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "40",
+          "6",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b24cec9732988ac030910f4c51ea04d260abe238a415920564cab4ce97aa4a03",
+      "source_jp": "被ダメージ後、自身の防御+24％。自身の体力が40％以下の場合、\nさらに攻撃耐性+4.5％。どちらも13ターン継続、重複可。",
+      "source_sha256": "17dd52c7ec39b2c48ace7a455d4cc44109f1bf22cfb16066b5a743ef5d94028d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +24%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +4.5%. 두 효과 모두 13턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "8cc139142b463390b304da2219cbd21ab2835b4f2d0fb2b3dd02b2b30126eb83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "40",
+          "4.5",
+          "13"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "575e225e7a7f3ca4180dba5d335822148358ff2c6fdf9c29ae359b8bb786fc01",
+      "source_jp": "被ダメージ後、自身の防御+22％。自身の体力が40％以下の場合、\nさらに攻撃耐性+3.5％。どちらも11ターン継続、重複可。",
+      "source_sha256": "9a3cead585e25c4256799057f2a0370f25561bce655ce3ea47a33eb25a9d52af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +22%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +3.5%. 두 효과 모두 11턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "ab0d7b765c084438366e4b1bcc35eac98db2ad65b0a5b6861a227dd65a35e337"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "40",
+          "3.5",
+          "11"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fc014b455149fd1da5fc757e15fb441b99ff44d506a7235d563239672b0af709",
+      "source_jp": "被ダメージ後、自身の防御+23％。自身の体力が40％以下の場合、\nさらに攻撃耐性+4％。どちらも12ターン継続、重複可。",
+      "source_sha256": "125b476f2455edf25fa5574701c6556c94d7381c6e356a5c73c6be5e59a127a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +23%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +4%. 두 효과 모두 12턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "ad180a0dddeba7fcd75441e68d7c58d988bb2d9e63242cf9e125077e537ece52"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "40",
+          "4",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb38691bb47159ac79ccb19bbb00e8ec93183f145a6e548b90934ed8adbfc02e",
+      "source_jp": "被ダメージ後、自身の防御+32％。自身の体力が40％以下の場合、\nさらに攻撃耐性+6.5％。どちらも18ターン継続、重複可。",
+      "source_sha256": "b477b4991b63f96bfd44db3fb4a3abcfa30b8fb5bcc3cfa8cb9aae8ce4182661",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +32%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +6.5%. 두 효과 모두 18턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "adb0c682409e62af735850590de56740257daa2450c90df1ac6c839c42f34eba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "40",
+          "6.5",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b719989f3f8346e733aa3992a8e35caff997443568bfff1781097cac599ffa5",
+      "source_jp": "被ダメージ後、自身の防御+28％。自身の体力が40％以下の場合、\nさらに攻撃耐性+5.5％。どちらも15ターン継続、重複可。",
+      "source_sha256": "57e69030dea0300624367129e01fece310b66867c6d8302bec25c5268d899e44",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +28%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +5.5%. 두 효과 모두 15턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "afc9a306c427a45362e500a695234e104adc8f65aed90fecb496ce7dd9eef6e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "40",
+          "5.5",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f64605e2028fca6b6a86be5843cfcd332dc282d552a8f6afe32689f77029bc9f",
+      "source_jp": "被ダメージ後、自身の防御+34％。自身の体力が40％以下の場合、\nさらに攻撃耐性+7％。どちらも20ターン継続、重複可。",
+      "source_sha256": "dd14e86f04a7b5a757b90b3413fba3f16a197a96234c9b84a7c1205b2bdecfae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +34%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +7%. 두 효과 모두 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "b69faaf9b3ccb7667ec8c1670f4f4960e89b6369a678d5f9e60bfcdde86f4efd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "40",
+          "7",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c80f61a3e85a91d611bf34aa2345a0a0cf2b026e275a9e9bd0ae4f88b8b0e1bf",
+      "source_jp": "被ダメージ後、自身の防御+20％。自身の体力が40％以下の場合、\nさらに攻撃耐性+3％。どちらも10ターン継続、重複可。",
+      "source_sha256": "a3fbecdf9a218520164734dec855b879f96591dd6f99cd5eadd3ee3db1727fba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 +20%. 자신의 체력이 40% 이하일 경우,\n추가로 공격 내성 +3%. 두 효과 모두 10턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b519956a8a87935bf5cd4e14252b0561781c2db9ae73e306bd78b7769fcdf4f"
+      ],
+      "observation_refs": [
+        "dadb6944ccd27798368d3b193b785809de3ddd0431e5fbc9119e430718fbfa19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "40",
+          "3",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "20d6e1d333c89dbd9145514adf7bad66d813c3094b8d8a29beab5488d5a159f1",
+      "source_jp": "味方の行動後、自身の体力が40％以下の時、\n自身とその周囲8マスの味方のルナストライクのクールタイムを\n2ターン短縮。\n自身の体力が30％以下の時、自身と後方1マスの味方のルナストライク\nのクールタイムをさらに99ターン短縮。(1回のみ発動)",
+      "source_sha256": "6b6ea9dcfd4621dd6f2d343cf83dff48600cc4063ffe8cff39e2247014916857",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14322/level:1/effect_description",
+        "ability:14322/level:10/effect_description",
+        "ability:14322/level:2/effect_description",
+        "ability:14322/level:3/effect_description",
+        "ability:14322/level:4/effect_description",
+        "ability:14322/level:5/effect_description",
+        "ability:14322/level:6/effect_description",
+        "ability:14322/level:7/effect_description",
+        "ability:14322/level:8/effect_description",
+        "ability:14322/level:9/effect_description"
+      ],
+      "translation_ko": "아군 행동 후, 자신의 체력이 40% 이하일 때,\n자신과 주변 8칸의 아군이 사용하는 루나 스트라이크의 쿨타임을\n2턴 단축.\n자신의 체력이 30% 이하일 때, 자신과 후방 1칸의 아군이 사용하는 루나 스트라이크의\n쿨타임을 추가로 99턴 단축. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78cc3f148ea962d7b692954906c36974810a602d815b52179eb8efc9e3672434"
+      ],
+      "observation_refs": [
+        "0f69498cba0bb73b06c68b3fcc2ec2463c1f628c9eeed18e41704b1e4e6b89b5",
+        "1b4aef9efeb6ffb24324ba658c5f42551bb5acebb43262770484e87d829a161b",
+        "1ba8b298ce746b2f9ed1f834f2d74083201af5c908a036867c090c573d412ca7",
+        "78da7a4f5889d79569ded58fcd78fe27112c520b260642650522ed3df6cd2b18",
+        "8b660749d552e6890157bad4b5034ba251c870959a18c26bd9f2aa8aeb2ee411",
+        "c485da3041ab6b7f51c41523cafa20a69f164c41da5beb54706eaba7bdec77f2",
+        "d8625f57dd0f1ad0763578f81972955e414de93d34bb2025a0ec32560c9907a2",
+        "dadc51b7829178acbbf3d13291eb305cb2bdad8d8037e67d80830f757da910ce",
+        "e41fe180e19a8f379fbfa2c24e90848f88d161b3dffc2310b37b4deb59742d6c",
+        "fb711a490a19f92b960323965cff15fe34fe22391ef3fb749f7eb92591658576"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "8",
+          "2",
+          "30",
+          "1",
+          "99",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

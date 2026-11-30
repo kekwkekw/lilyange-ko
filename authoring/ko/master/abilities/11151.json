@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2532b79811f3d29109c9a7b8247f9f0c1e50e2fc5ca20ed5d8b2be146da811a2",
+      "source_jp": "スターマイン・フィナーレ",
+      "source_sha256": "c27e2580b023085092ab08ae9dc0c69466cd40d437af8ee48924a89d318df52a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11151/level:1/ability_name",
+        "ability:11151/level:2/ability_name",
+        "ability:11151/level:3/ability_name",
+        "ability:11151/level:4/ability_name",
+        "ability:11151/level:5/ability_name",
+        "ability:11151/level:6/ability_name"
+      ],
+      "translation_ko": "스타마인·피날레",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c27e2580b023085092ab08ae9dc0c69466cd40d437af8ee48924a89d318df52a"
+      ],
+      "observation_refs": [
+        "3b26ead1dcb6b4311fb33172028e98da11d08fe41d75113277ddc30c62d4d1cd",
+        "8d83cf9aa147e8f700c0fdf1513fc2cca496c42c26fa851a10fa488c649f23ac",
+        "a7dc92701e21843e83f0e6f0be5f80a71b2847ba45a8734b598329b0098c9af8",
+        "b579e395a0db314d44ac7d5fc8d3a681e44e6e16eab35cedc40581171faed315",
+        "b5ce87e8aaad0b3a8c2d9e52fdf7934a92922c60f403cca03a1aaa9477aeffa0",
+        "db8f7f0960750311fe2a00c217ff9e7521cb07732ed011f7ea7881ebd2505295"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d34be9959f938076d2a84e121abb56e7181f029e1bee637cafbd618db96ea2f0",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃45％分の通常追加ダメージ×3回。対象が火傷状態の場合、攻撃回数3倍。対象に自身の攻撃4.5％分の火傷効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "bf7e6cde1572a7903018efa5c3a7992bf0d2ed7a633960a611479ae20af52299",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11151/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 추가로 대상에게 자신의 공격 45％만큼 일반 추가 피해×3회. 대상이 화상 상태일 경우, 공격 횟수 3배. 대상에게 자신의 공격 4.5％만큼 화상 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d493e4124879927a580e03b12bfa4e445d1011ec4d0184894068003f1fceff7"
+      ],
+      "observation_refs": [
+        "0607b313413c16e08bb5f3c6a0283e9a7f3edebe253dfbadf3035ecc783e9197"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "3",
+          "3",
+          "4.5",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "267dce5dd086421932a949d847f90d25c8cfc990e0e1a1813e068feda567260f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃40％分の通常追加ダメージ×3回。対象が火傷状態の場合、攻撃回数3倍。対象に自身の攻撃4％分の火傷効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "c37987ce1e3a42483177389590ec8384e7e3ebe572d54f2331ef56c836bdaa42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11151/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 추가로 대상에게 자신의 공격 40％만큼 일반 추가 피해×3회. 대상이 화상 상태일 경우, 공격 횟수 3배. 대상에게 자신의 공격 4％만큼 화상 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d493e4124879927a580e03b12bfa4e445d1011ec4d0184894068003f1fceff7"
+      ],
+      "observation_refs": [
+        "514342cf2634e2d2c74cb93b873149e335e3c59f40afd277fb598ba7b910867f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "3",
+          "3",
+          "4",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc3a3fed24a0509ea972929664f66383475a984e452a9dc741dd7a8a1abe4272",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃50％分の通常追加ダメージ×3回。対象が火傷状態の場合、攻撃回数3倍。対象に自身の攻撃5％分の火傷効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "bdb96ce9d8c3436d12795d8b99561d22eb6ba733ed4eb7af156166b110888025",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11151/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 추가로 대상에게 자신의 공격 50％만큼 일반 추가 피해×3회. 대상이 화상 상태일 경우, 공격 횟수 3배. 대상에게 자신의 공격 5％만큼 화상 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d493e4124879927a580e03b12bfa4e445d1011ec4d0184894068003f1fceff7"
+      ],
+      "observation_refs": [
+        "983b13f53040700381ed35d656b95526916308aa5fb6ff23cd7d26e9bf71620d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "3",
+          "3",
+          "5",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eb2db172a576d001b56b8a01517e42a5eea45d81eeeacfc996acce5c78bb87d8",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃30％分の通常追加ダメージ×3回。対象が火傷状態の場合、攻撃回数3倍。対象に自身の攻撃3％分の火傷効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "b5593d10fca59843629fe921b2b6b95eb9b6166e6ff2678bf707f8f2f2d44e72",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11151/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 추가로 대상에게 자신의 공격 30％만큼 일반 추가 피해×3회. 대상이 화상 상태일 경우, 공격 횟수 3배. 대상에게 자신의 공격 3％만큼 화상 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d493e4124879927a580e03b12bfa4e445d1011ec4d0184894068003f1fceff7"
+      ],
+      "observation_refs": [
+        "c01717875553922f14bbfe7e30561b2d9763e67eeeeabd4539a3dc882e0f7eb3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "3",
+          "3",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb3b030093a31a977803a3a244fa1c7630cf084c26947b0b81b8cf07187435d9",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃25％分の通常追加ダメージ×3回。対象が火傷状態の場合、攻撃回数3倍。対象に自身の攻撃2.5％分の火傷効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "da50280091d14d2563d951884553df4137ad185d6e498df9a4823678f71e8141",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11151/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 추가로 대상에게 자신의 공격 25％만큼 일반 추가 피해×3회. 대상이 화상 상태일 경우, 공격 횟수 3배. 대상에게 자신의 공격 2.5％만큼 화상 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d493e4124879927a580e03b12bfa4e445d1011ec4d0184894068003f1fceff7"
+      ],
+      "observation_refs": [
+        "dae5aae8543ce83319ae49fb56fe940758549dc1f64f061191d6872161585dab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "3",
+          "3",
+          "2.5",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a7dd574217579a06eeb75c60e30236aa7fd81567c59762a8a221c4900fc2e66",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃35％分の通常追加ダメージ×3回。対象が火傷状態の場合、攻撃回数3倍。対象に自身の攻撃3.5％分の火傷効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "957d79b1d2eee400613b476608e3cff1b6ae6922fe742e9ea23695455ace3576",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11151/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 추가로 대상에게 자신의 공격 35％만큼 일반 추가 피해×3회. 대상이 화상 상태일 경우, 공격 횟수 3배. 대상에게 자신의 공격 3.5％만큼 화상 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d493e4124879927a580e03b12bfa4e445d1011ec4d0184894068003f1fceff7"
+      ],
+      "observation_refs": [
+        "fccb952e8c6644fd4e66aa81bd966674796e27971bda0e0b8d9df7cf20c248a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "3",
+          "3",
+          "3.5",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

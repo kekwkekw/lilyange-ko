@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "475054a669f5297b0d77364a3a40c86b7bafe78d4999a729f51faea4d1b15728",
+      "source_jp": "ミラーリングエゴ",
+      "source_sha256": "df35762be7dfcf8581d6eb49fd0fc090bf82e24dc89f3889e74787967caad31b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15041/level:1/ability_name",
+        "ability:15041/level:2/ability_name",
+        "ability:15041/level:3/ability_name",
+        "ability:15041/level:4/ability_name",
+        "ability:15041/level:5/ability_name",
+        "ability:15041/level:6/ability_name"
+      ],
+      "translation_ko": "미러링 에고",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "df35762be7dfcf8581d6eb49fd0fc090bf82e24dc89f3889e74787967caad31b"
+      ],
+      "observation_refs": [
+        "27791773396783c33439c9e9549043f950daa0fa417bd329fe0ec49ce467cd50",
+        "484b8d2bee88adbabdecd4fdfc0f0fcef6ff4788c0a27456e83a3d349f590322",
+        "584dca3e32b96b8cd1813b2bfa21b131e336cc76fa5b7a82e70806f8efa7133f",
+        "65077499ad911c445d29571b24ea36c58dddac7275a2421d6206c3102f372d9d",
+        "822e1d291b81125908cda6036a36184e495c37d089f3ab54838d8c4dd62969a9",
+        "a25c4666beae313f3b221fd9353f51537d661d462f390212937f1083aa03cd71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f591ee2c13726ce876c00ac7902f68a7efebcd542dbca11f12e3f4feb89c8ef",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、対象とその周囲8マスに自身の攻撃と\nこのラウンド中に受けたダメージを参照した追加直接ダメージ×2。\n[クールタイム：30ターン]",
+      "source_sha256": "c68ad87f8ff1f75c12c808a4675d230002c2bf99376f03091cd87adcbbde8e9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15041/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해.\n루나 스트라이크 후, 대상과 그 주위 8칸에 자신의 공격과\n이번 라운드 중 받은 피해를 참조한 추가 직접 피해×2.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "539c0f66ae6029ceabb4e4af0adaf50b1f15e597392232539d4042afd0dcb18d"
+      ],
+      "observation_refs": [
+        "f9e53356cf8ac300601f9c0415fb0174138d2b485afd92aac7e3a0f8210f5513"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "8",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "49bec28c9a482826b71d8e12d84932d470e8944c167a1491d13c066a3716b01a",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、対象とその周囲8マスに自身の攻撃と\nこのラウンド中に受けたダメージを参照した追加直接ダメージ×2。\n[クールタイム：30ターン]",
+      "source_sha256": "6c6ff1c54a1c400b97693b6905e271eedec5e92e576dc8628eed421592ea9508",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15041/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해.\n루나 스트라이크 후, 대상과 그 주위 8칸에 자신의 공격과\n이번 라운드 중 받은 피해를 참조한 추가 직접 피해×2.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "539c0f66ae6029ceabb4e4af0adaf50b1f15e597392232539d4042afd0dcb18d"
+      ],
+      "observation_refs": [
+        "0c276ca574addc7d439bd73bfaf1905a5e4e1da770a20e69ff8404a40759913c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "8",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c88a77b4264e19a7ab3fd26b0c4aa769e32f32c56bb9fe1cdffc9c7358f0f51d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、対象とその周囲8マスに自身の攻撃と\nこのラウンド中に受けたダメージを参照した追加直接ダメージ×2。\n[クールタイム：30ターン]",
+      "source_sha256": "e0a2e3c39abf9824dfea3ca252bd66cdd90105a40779842ff9a8f279850b62e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15041/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해.\n루나 스트라이크 후, 대상과 그 주위 8칸에 자신의 공격과\n이번 라운드 중 받은 피해를 참조한 추가 직접 피해×2.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "539c0f66ae6029ceabb4e4af0adaf50b1f15e597392232539d4042afd0dcb18d"
+      ],
+      "observation_refs": [
+        "79dd6849b2513373aa97f2592150c418f38d59bdcf0bc349ddb585f022285ac7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "8",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "04f5c841c224e91fc4424a3b237f79788c34a634ddb42a1b75d4797e1d19b495",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、対象とその周囲8マスに自身の攻撃と\nこのラウンド中に受けたダメージを参照した追加直接ダメージ×2。\n[クールタイム：30ターン]",
+      "source_sha256": "843aef93320ca76ee0198da72a785487890eb9d865085ec001542c26a759eae1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15041/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해.\n루나 스트라이크 후, 대상과 그 주위 8칸에 자신의 공격과\n이번 라운드 중 받은 피해를 참조한 추가 직접 피해×2.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "539c0f66ae6029ceabb4e4af0adaf50b1f15e597392232539d4042afd0dcb18d"
+      ],
+      "observation_refs": [
+        "8f2e38339dc3cbbad6f4b13fc0e0c1400c604a2c9bf0cc60ef47a341ff586d98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "8",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b61c87c9a48ed507c11a11a25a931b5e75aa3e4807fd1ee9f9b84f09a96707e",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、対象とその周囲8マスに自身の攻撃と\nこのラウンド中に受けたダメージを参照した追加直接ダメージ×2。\n[クールタイム：30ターン]",
+      "source_sha256": "dca6215c45e36ae63782a2c028c70add3895ba7a59c4f16ebe62393246796454",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15041/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해.\n루나 스트라이크 후, 대상과 그 주위 8칸에 자신의 공격과\n이번 라운드 중 받은 피해를 참조한 추가 직접 피해×2.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "539c0f66ae6029ceabb4e4af0adaf50b1f15e597392232539d4042afd0dcb18d"
+      ],
+      "observation_refs": [
+        "95e6f5bfd39fe739c54602e779bc7c20e406ac7cb2f6953c5212462b548ed3e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "8",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8e733c9932663765e8da092619bce1c8a509b6e2f87d9b72d23e3888c43ebaa",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、対象とその周囲8マスに自身の攻撃と\nこのラウンド中に受けたダメージを参照した追加直接ダメージ×2。\n[クールタイム：30ターン]",
+      "source_sha256": "eb3c7d9ccb94d06122211a19100bd50c69670d7518b192390739bb1e901f1871",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15041/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해.\n루나 스트라이크 후, 대상과 그 주위 8칸에 자신의 공격과\n이번 라운드 중 받은 피해를 참조한 추가 직접 피해×2.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "539c0f66ae6029ceabb4e4af0adaf50b1f15e597392232539d4042afd0dcb18d"
+      ],
+      "observation_refs": [
+        "e3914b4182a58d090ad5e7acbad4642b646eb7770b6b20e07ab953ff27e34521"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "8",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

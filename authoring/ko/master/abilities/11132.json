@@ -1,0 +1,866 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f225bdbf952840924a7aeb82afa616b99e804e72303557bd365fd0ca60e4851b",
+      "source_jp": "次元放浪",
+      "source_sha256": "1d223f57952688fa8e060e57563da18790ded8c3018be7c30c8e2332bf9a9a72",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11132/level:1/ability_name",
+        "ability:11132/level:10/ability_name",
+        "ability:11132/level:2/ability_name",
+        "ability:11132/level:3/ability_name",
+        "ability:11132/level:4/ability_name",
+        "ability:11132/level:5/ability_name",
+        "ability:11132/level:6/ability_name",
+        "ability:11132/level:7/ability_name",
+        "ability:11132/level:8/ability_name",
+        "ability:11132/level:9/ability_name"
+      ],
+      "translation_ko": "차원 방랑",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d223f57952688fa8e060e57563da18790ded8c3018be7c30c8e2332bf9a9a72"
+      ],
+      "observation_refs": [
+        "1829c279ff98b767c34f396995fc4210cddf5009b78367f67eb5f6537fb3481c",
+        "278893c79e64e9a9391a707a3f118ede418b3623ee8ca8a17de04ffb499364e8",
+        "3d0427e5b2f0546eb50cbacce51aa869c98d042887cddbb9f6e4eb4c077beb18",
+        "506836001577f22a999180e93748f86924377f7349cd2fb677cc31d0cf14fa3c",
+        "72ead5f17b8c6cd751bc78ca17f95ddd97d4b3766e0bd698ef2f0dc287676cf5",
+        "7938885529a8824325a9b08cd963ff1f8628e80c68e0feec05cf2ead3f38b880",
+        "d919461d6d746b44e52d9435661b0e9f5f8c95eca7dbf31eee262d06099953ff",
+        "e55ae2c4a4294f8b670a0d8861840b78f163efc6d96908474f59f60886747942",
+        "eaa8b884aeaa9e7e5c14f6c8ed59e49b8609989059ae91be886eacfc50802b5a",
+        "ee2d5c0a0776773452f8c64f9b369d52ce002dddfe40a77703f961badc212929"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "15b066a2da52ba3ac6a17d4845c63e4f7401eea18f03ebde85abed820bb90349",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.05％分回避アップ、回避発動時のダメージ軽減率+25％、永続。",
+      "source_sha256": "2d42d4d386f1ac6e7e0bdf579bb2e1db93cb4453ba3c313191256416781b14a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.05％만큼 회피 증가, 회피 발동 시 피해 경감률 +25％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "e0f99e5261ef799c6741a8c1e687f98e31a49ee9869395939658ee8a1821e4a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.05",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44fce8204a48834ddc48ad2b152b0935fa53f86fe5f3a191e4201e1b339d926f",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.045％分回避アップ、回避発動時のダメージ軽減率+15％、永続。",
+      "source_sha256": "4ca4dee52414da9090db76f1dc1edc3dc126dc9aab49c0b16d1bbbb3cce0a179",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:6/effect_description",
+        "ability:11132/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.045％만큼 회피 증가, 회피 발동 시 피해 경감률 +15％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "401ddd475557542312a2dd68fcfb7ed75824c7716a810eec270981c759ab77f0",
+        "41b3bf2d3005e4b735743b754b39efef6266d9098a5341fa18ffbe1f961a8465"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.045",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "03eb529502c747ebc09b7130397661e4c0d945afe0d5523191c91142f34eb605",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.04％分回避アップ、回避発動時のダメージ軽減率+10％、永続。",
+      "source_sha256": "a0924433715a213521a3b4730f3f4307178b7185b147f114953ac33488204001",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.04％만큼 회피 증가, 회피 발동 시 피해 경감률 +10％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "5314b12b2d563af715881b69ab9c04e5695b5a3013dfbb9462cdcb71868f92d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.04",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d9f7f90dfc51cd5c55fb73d3365569737f622027ff82aa2a21bbe3e3eba22203",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.025％分回避アップ、回避発動時のダメージ軽減率+5％、永続。",
+      "source_sha256": "552c2314127719a8b1755939969f525e981dda9444910a235a19292ca9b53179",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.025％만큼 회피 증가, 회피 발동 시 피해 경감률 +5％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "63f66ef83287b8b27c0f194604f691db1fac6a5053b4d933234f5cf4478e234b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.025",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bff489b190ddda6e9cfcbb015e9caf26bf38f44996d62c47bff6ab5dea4eee28",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.03％分回避アップ、回避発動時のダメージ軽減率+5％、永続。",
+      "source_sha256": "d7389a9523ec5d79e78ed496fc1e835688479e35da92a1e3340c8ad33745c26a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.03％만큼 회피 증가, 회피 발동 시 피해 경감률 +5％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "7386dd6efc566a468c5ae39ae2b800a86d463f9624c3061d53a0de3e4cdf3c96"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.03",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bb1436515a1cb25cd0c787f6f6cfa8083f36e108623290539a7fb241033da319",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.045％分回避アップ、回避発動時のダメージ軽減率+20％、永続。",
+      "source_sha256": "66badcba031d648d9948dbea57593518ca5e73d0b39a9d51388e4681de432981",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:8/effect_description",
+        "ability:11132/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.045％만큼 회피 증가, 회피 발동 시 피해 경감률 +20％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "90b4ba1de2f23f81078f65efb5a359e297c809ddbcd67f29b37c2edae3e00a7d",
+        "e69bb93f812d9e3d03a4604a5dc858c8ea1084c096a8b0023a93e7326dd9ccad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.045",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "df576b543d3064d98d393b39ad4113bf3957b8c77b87e8579b492e0ec1193e7a",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.02％分回避アップ、永続。",
+      "source_sha256": "d5cedc699730d73d665a46ee4ee5cb6203770357c60685165588a445ddb2d767",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.02％만큼 회피 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d0c8cc7361a3bc8abe16e6142da9262db2c98afd9c117a9808bba3c39ae1aef8"
+      ],
+      "observation_refs": [
+        "c5f31c4d2eb5f26f78104e33be6e446ec5cb8a0a11f7632f6e39959324a28529"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.02"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6ec8734bccf0c9e2d5c1d2cd80b237777cb5ddbb307144286f9e13c31b098bbf",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、さらに自身の最大体力を50％消費し、消費した体力0.035％分回避アップ、回避発動時のダメージ軽減率+10％、永続。",
+      "source_sha256": "9b2cb7043b21712cb1f9bf5a884e7b27e5cecbcca12f456c9d91830cc2bbcc2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 추가로 자신의 최대 체력을 50％ 소모하고 소모한 체력의 0.035％만큼 회피 증가, 회피 발동 시 피해 경감률 +10％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60aa8a36d76696f111196da3db254500ab7e1b9039b19f9566ebe7731039654e"
+      ],
+      "observation_refs": [
+        "cdfdf49020d9d9675dbc66a99ba3fc20368936e85f0aca26a4f2b36f12e4bef0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "0.035",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4cd0c7f647633db5aab34b9dfabf584e02acce1a14f3bd2b9d079e387320704f",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.26の割合減少、10ターン継続。",
+      "source_sha256": "5d1d9b5276235dbf4b6eedb92c07616059db74fb04d41c973723a2604151cc73",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.26의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "0f9f88f06a561b77e406632168a38b9bc4c501fd4bd201dbd01fce7e5ae54d14"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.26",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "01360ace9945d38abdd6eaf6986080751c8844ae9744b70b1fbdb2e8cdb9a704",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.37の割合減少、10ターン継続。",
+      "source_sha256": "ab0eebdcecbe8936e880ee8942f0541b060ec1e9092aef434f1ebf5135983aa9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.37의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "119f95ddaa7a53d60c3a595e3b5639cfb61a17c7a0cefdefbcba6f2aaf9f8add"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.37",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bde1e7b051bddb29caa89c00095febca0b02366e84433639eb4ec2a1dde50acd",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.22の割合減少、10ターン継続。",
+      "source_sha256": "9d703284cc599968a9ae4698c64b6ecfb562ff8272aaf5238698799367ab1de0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.22의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "32b13f9f09ebd059890475087b056bd671546c6c50be75368ec9e0a6be1fc885"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.22",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ea38c1b6fe59a6e36f265cef28361559124a0c442396d969f64cfd80c733227d",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.2の割合減少、10ターン継続。",
+      "source_sha256": "42c651804f14390552d97d0064f0e8eb4eeee410ac26ad6815eba87873ee724c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.2의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "78469036c1f663b7f97ba0dfb14312a7f56a085fa398827b48f57a8d6da50280"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "464b88cb1ff7cb49c571c09b3f2328eb6250a55272fbe5769fab16ee82635099",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.32の割合減少、10ターン継続。",
+      "source_sha256": "d304dfaaac7f5183689e41db6c429785dee667fb6dd7c164fd86d5c4ec076e1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.32의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "80ac8ef04a3b548a8299a04a964385e5f51822e0297af841bf368a152c918309"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.32",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a66fae8fe940949a2c9f7056638c677ab028b4ec05be7e44a40ad40397e3ae6",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.28の割合減少、10ターン継続。",
+      "source_sha256": "71cb2581ab0027f583705b5f6200441eb37b287ebb5feb3b113d6853e098bdf3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.28의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "b75c5701eab110cf6c4a6e303886f4fcea84557282de84edb43e68a8ba923dc7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.28",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4468d4a9519bc1821474a084e635f84c017b790439e75e20c7773263361d7326",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.34の割合減少、10ターン継続。",
+      "source_sha256": "93672e4e703e15291e1d47a844d9006035d03a4381c86eca9da06303b4c25014",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.34의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "ba80f5df6e1a16025a0919f8c368870dff86f56bb37169cfd6717fc4582ee9fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.34",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b3221f065e962a06f18b5e109b110df471ebe1fa6337fdc2b028e84ef70deee",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.4の割合減少、10ターン継続。",
+      "source_sha256": "a532a5852141d6a8e8778a43e68a1d6b16d35196d6bee13f8e5cb50698c28700",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.4의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "c351f87bbfe9b5df978845095c14d39a819da813deb7b2010ff8aa96544182a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3eef035a09faf464d00d027a432e3a6c007059754a61ec42ba92e3064d940bdd",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.24の割合減少、10ターン継続。",
+      "source_sha256": "e285f0603940759cb2ecd2af26915b1b7a3117f391408017a39fed44fbc39f74",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.24의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "c91734ec0ed75b740e39290a164a0cd4e6434477085d7651cc8b3cea13f85b49"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.24",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "09b870c2012f996a9c773dc25d1d48c86075483c7823d7b7fc4b36fbf06b394a",
+      "source_jp": "通常行動後、敵の攻撃と防御それぞれを自身の回避×0.3の割合減少、10ターン継続。",
+      "source_sha256": "7e69024aa1358575f7722d97770e031c4848cfa8a25a5b9ab85300b07f5d3161",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 공격과 방어를 각각 자신의 회피×0.3의 비율만큼 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0df131a8a307651cc00b88d66c471a76104935ebdef5ab51c5748546600a950"
+      ],
+      "observation_refs": [
+        "d61d7e24488cc4ddb48479e56cf4f1047f3a0009cee5397b27984c337c5a16bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.3",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b9418a7bb483807057db2d1d03bf8a7738a345c03a478ff8f3bd49a519ebc703",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、6ターン継続。さらに対象に自身の回避×70分の寒気効果、8ターン継続。",
+      "source_sha256": "9c2b70e5c1ee9047d3f01c79040e4b1a07fb0f760f393cb0c02e1fe849b6d85d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 6턴 지속. 추가로 대상에게 자신의 회피×70만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "217e547d67dd837313a8c6ef064ea4d21616956678342edd83bfaaa221bb6555"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "70",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9d09791fdfe05dbe0e7aa29933da793450f972f4f47355c115817d26e09b8423",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、6ターン継続。さらに対象に自身の回避×80分の寒気効果、8ターン継続。",
+      "source_sha256": "e6f709a56345c7acd6a6c91bebc291d64f4c68ca73dae703adfa2675a684818e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 6턴 지속. 추가로 대상에게 자신의 회피×80만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "39eb0997642fb37815ecf1d35d2e10573614a7c51fb28d315d483b803c527205"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "80",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "51e3eda1b82de8a7ac279e9821cfbcaef5faebdcf0cd0156c53e038a2afea41e",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、8ターン継続。さらに対象に自身の回避×100分の寒気効果、8ターン継続。",
+      "source_sha256": "0400feb379800e4fbd5b2668f5b9758496d8de06343968acad06fffe0081c89a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 8턴 지속. 추가로 대상에게 자신의 회피×100만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "40854c34adaad5b2610b76a629262f2a13b09e96de5fb00e5ffc9597f981d3ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "100",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7fb5b29c077693a9581681c754d38cef230d3f8699e230a68a8ecded12451bea",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、10ターン継続。さらに対象に自身の回避×150分の寒気効果、8ターン継続。",
+      "source_sha256": "7fe4500f75c115957591b8469fd411fd4730e83b44f3dff379edcf103ce72864",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 10턴 지속. 추가로 대상에게 자신의 회피×150만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "46b8c24aea00cf8d4c546e62c01f2971434ecae47999877eb611098945a6fefa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "150",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e1d44aa2e4eaed9175b08b197064f8801ff36e2c290d90ff3cb9de8396633090",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、6ターン継続。さらに対象に自身の回避×75分の寒気効果、8ターン継続。",
+      "source_sha256": "6df95e5f5e1b6592ee6ba33fa94c2c33e607ff9e54c69934447c5a0752438228",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 6턴 지속. 추가로 대상에게 자신의 회피×75만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "7047751668b875e8b277cf60128d265f796fc3391d8365e977538a4b248dd159"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "75",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5f803a45fede8356c5e27ef3f4c950f25ef7d60b41557042cdd918f676e1c44b",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、8ターン継続。さらに対象に自身の回避×110分の寒気効果、8ターン継続。",
+      "source_sha256": "24d29a0e54ad336e649de887b3a7e3af73ecbfbb1ac36535155ab054679454b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 8턴 지속. 추가로 대상에게 자신의 회피×110만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "833b60c93ffc3af54a7f7bda364b3b51c7343c63cce1bd30d2fa2f2884c1fa12"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "110",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5283182cc01ebcedfe08fee94ce187763aa530811537269db6391960ef861596",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、7ターン継続。さらに対象に自身の回避×90分の寒気効果、8ターン継続。",
+      "source_sha256": "a980017ede4673274e7a75845613b5a86c809b4c535ff7d38d902a040ef33d6c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 7턴 지속. 추가로 대상에게 자신의 회피×90만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "8be3ffd40652eb142f2f4323231af604db18a5a9f60ae4c163c7f20920d93e82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "90",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2efddeb9e2f20046d0dc94730a60608f5987b8bc56dc080c1fbaece2157bad0b",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、9ターン継続。さらに対象に自身の回避×130分の寒気効果、8ターン継続。",
+      "source_sha256": "8b23f984855a749e0c49fe418521f7546b5df0ea3126400deb59547c3b43884c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 9턴 지속. 추가로 대상에게 자신의 회피×130만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "a5f74905985ac5a4006bfef72a3e5ff0765ed54676e9743de915cd7e0e8f0550"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "130",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "085da1226efe04a7a59327f723e1ee4b7164deb86b4056d8af3fa85a9e8d2e8d",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、9ターン継続。さらに対象に自身の回避×120分の寒気効果、8ターン継続。",
+      "source_sha256": "5d5b372a9edbed047c219b1f80a62ec5be95d3a5a49e18a04d29e9906c15cc7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 9턴 지속. 추가로 대상에게 자신의 회피×120만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "abdc60a9580c4df1b878ede395a311ac2a6ec3d67635ddc3efb4c41edada5bc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "120",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a9735da8f5d42bc9f5070ac22a4b987a48cd306103c1738d634a3333f4afdc53",
+      "source_jp": "通常行動後、敵に暗闇、拘束効果、7ターン継続。さらに対象に自身の回避×85分の寒気効果、8ターン継続。",
+      "source_sha256": "230ed303f2954cea71db9f646e8044d1c68706d3ba415d499ac4931cfcea396c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11132/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 암흑, 속박 효과, 7턴 지속. 추가로 대상에게 자신의 회피×85만큼의 한기 효과, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b28fc4c62afaa0af4658097959bddcbe98f540672cdbf55f3d38ac358cd94470"
+      ],
+      "observation_refs": [
+        "fddaf9e314ea777477797d689c00ae0bd16c70376ffa0c53386ce2946780fe2f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "85",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "90a9691e2f6d25f6e9ac194d5168872989bf36c5e4a29bdaac0107787895f217",
+      "source_jp": "暗闇＋",
+      "source_sha256": "122299c9d9ade4df36d9f78c7d3735c1a33302dd7747ca444b7b13e5f43850dc",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11132/level:1/effect_name",
+        "ability:11132/level:10/effect_name",
+        "ability:11132/level:2/effect_name",
+        "ability:11132/level:3/effect_name",
+        "ability:11132/level:4/effect_name",
+        "ability:11132/level:5/effect_name",
+        "ability:11132/level:6/effect_name",
+        "ability:11132/level:7/effect_name",
+        "ability:11132/level:8/effect_name",
+        "ability:11132/level:9/effect_name"
+      ],
+      "translation_ko": "암흑＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "122299c9d9ade4df36d9f78c7d3735c1a33302dd7747ca444b7b13e5f43850dc"
+      ],
+      "observation_refs": [
+        "0b008d11e6994131a358b8e7468b00d2d2fc7ff82855dbaa9a42744fdb111c1b",
+        "0e8bc853d59642d15b030c93f60a35d981bb394d0d8aef34922b13313e504f5e",
+        "30b7c4402e5287ee98cf0bcdbde497bf943b8b0e450945b3f90e2edde7c305d0",
+        "3d3ef18c326847971d42ebec5baa07d29c86b455b40b118457223455d078b8fa",
+        "5635ffb7db1f4e6e001ed080a2da23a65bc53ecaa3f3d04fe639ac71465075db",
+        "59761adf372213446da5671aa14de35689de745f2c3b72d57b8077770c7d0500",
+        "63edf24136ac15f35bebfd57d4f0d559b670c74a759378ee1ce94e9dac9764d7",
+        "a31f1367790f94e5311809bab457c6d0419ba904abdfa1838b4398a1110dcd92",
+        "cc1e831f290b2315d81e6c7dd13e476ba307e30151abbfc4a54e399be164a737",
+        "d27ffe8f8373a735c724fbb193e538a63679d7f803ea64ab605d2fcc598e9751"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

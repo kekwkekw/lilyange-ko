@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9b85b4ebfaf9aa7b9f0b0f3cf82a4fdd8f6af0c608876fcaf6bd04c7169f89c6",
+      "source_jp": "プライドオブ",
+      "source_sha256": "bbb038a1438b08a24af192541e3abaaf175c4f12543a83fd0fbe09880e6851b9",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10042/level:1/ability_name",
+        "ability:10042/level:10/ability_name",
+        "ability:10042/level:2/ability_name",
+        "ability:10042/level:3/ability_name",
+        "ability:10042/level:4/ability_name",
+        "ability:10042/level:5/ability_name",
+        "ability:10042/level:6/ability_name",
+        "ability:10042/level:7/ability_name",
+        "ability:10042/level:8/ability_name",
+        "ability:10042/level:9/ability_name"
+      ],
+      "translation_ko": "프라이드 오브",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "240c45e6261b887d728d7f1c0809f396a62293abf0dc215c87bfe7dc72ddae0f",
+        "2faf71de6aad592673726a7ce5f080147f56be08e4339943e7c70bbe6bfdcba1",
+        "5da761f7eddd7e039efc728395175a835f3671fad344e1a7bf4753de4477e1d3",
+        "816f89d0729b8863a5193395b35a394221bcb62920ab2688be0a04d751505a9e",
+        "98c697ee1d92e13babcc73adaf2faf534e71b19cd37324ecc4b574ffafdece9c",
+        "9b91d4b86377f8d6434b52327ad5c71f0ae46f0b89e2b34ee05e9217064bd1bf",
+        "a98825610c86742bcd21a82b478ca8cbc700cee287a06762a65b067883971d8e",
+        "bceee6c2e53532baa2dc9269c7760f04edbf713c6d161e8723d242de30b918bc",
+        "c07b9692b48b541fe57ece918269ce8549d27796bcb6d415627d56a5af0dcff8",
+        "eee33f51081ecfb0bcbcaa78763568d2ca114b2fb3aea60242860024dfb5382e",
+        "f3743da103e6bd74e6be8b3edf6451e0465d979d8cdbce44fdc0cb8ab2df1245"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6d90943e8190b1e901a28173f74537a35af861f43eda61baddd3835cdd771f82",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン0.5％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "ee33e9c512b629acfcc3cbea95586fde2337bb372727574d7cff398396ad8ceb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 0.5% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "890ebf72ec09daf8dd8c3c9660c2bef08a31fa89de55f096199f448677d1d3d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "17a6e003f9c6808afa5fb3956970a5e2b4c3e5aeed0abf0fb1d2a8a474940406",
+      "source_jp": "通常行動後、敵に暗闇効果、3ターン継続。さらに対象がマジシャンかアシスターの場合、対象の最大体力1％分の猛毒効果、5ターン継続。",
+      "source_sha256": "797f89e292aaf425a2888f16c10dd2874042d97ec82ba22b596eecdaf7a5e238",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:1/effect_description",
+        "ability:10042/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 암흑, 3턴 지속. 대상이 매지션·어시스터면 대상 최대 체력 1% 맹독, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8de5fb866306073248e5df11b668b012d06a7ec9aaf607d5561cff32224e66e1",
+        "a44f1c699e3ff194a328765261641cd4ebb0d7ce543e15fd101c41ec2b8745f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "77cae283264e0039a3deee33a9dfd0ee984ba5061492a5c5a85c76f8cf4ce932",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン0.4％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "d6ef722815e111fa4c5b8fd03a7313b285e85093235ddd1efb0e9ff360dc0f39",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 0.4% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "aeaba749f94b26cd3816480332c8ddf0c2eff68ad1a0fcbff89df82454e57b03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf8bd2c5276090b234cb6681a9a75958c1bbe66cf9effc6197ba151b5b79f54f",
+      "source_jp": "通常行動後、敵に暗闇効果、5ターン継続。さらに対象がマジシャンかアシスターの場合、対象の最大体力1.4％分の猛毒効果、5ターン継続。",
+      "source_sha256": "eabb46e8b2a275719e1789823e0c245f4f74d8dd0ce0a12155050dc508be63c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:5/effect_description",
+        "ability:10042/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 암흑, 5턴 지속. 대상이 매지션·어시스터면 대상 최대 체력 1.4% 맹독, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "007fc448e5f0ecda22ab0cb2998f6ce5795d9ff0ed7e25a81af6431e29e6ab54",
+        "89f422fc65f0fb388f9f8f5a96db30eaf590fcdebb590b9d6c515e5669aa002a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "1.4",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "899724a2c2ea590ea88dc5f9929e870163d545eabb47fe3f1045dad6a107a32b",
+      "source_jp": "通常行動後、敵に暗闇効果、6ターン継続。さらに対象がマジシャンかアシスターの場合、対象の最大体力1.8％分の猛毒効果、5ターン継続。",
+      "source_sha256": "de21b23e8f6ab638db5cbf7f31e559b8ddf65de14dfef805d0010e9d1b198ad4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 암흑, 6턴 지속. 대상이 매지션·어시스터면 대상 최대 체력 1.8% 맹독, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "073c14f914e5400fef9c2198b096bfd7fe5d5de6a586929bf4c086c7676f0a72"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1.8",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ead8d1f7fc835f19d67db3fd2b2f3769cf0489d397e99491a2cc2499562ce17e",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン0.7％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "0cc5e2368fd66fbf2446495bb8be600d630b46c276afdd5f06d12158e4c007aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 0.7% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1f43734217b2b733df0f2a144c71fb4d367fd1a056e7453d07e0853547e10692"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.7",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f27d6c59852677f0c4b95e34d3f67656a14b98e4fc78e9be880fb5fcffd17aca",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン1％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "152ed500d207e93c3180db6c7864331c1baf499bcaaf83c3af68def6efe4b748",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 1% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2e6086828fea48b629f16028bf666c1c617c60736bece61c55522e3c66678ac4",
+        "5613bcd433039893831b3d2462c1a4aab3aa0068f50ed88455efb1f94ea0d403"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "acab1711ea2f77a3022b2530d2b1641ab1bb0a866ef3d8ac79b0579de958a212",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン0.9％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "8ac287ed9c1fb9433f59992b07ca70bbe3aa1ea61aae703cbf669ba34ea1968e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:6/effect_description",
+        "ability:10042/level:7/effect_description",
+        "ability:10042/level:8/effect_description",
+        "ability:10042/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 0.9% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7173e32e43c136edcb345d3c3225350354dda273ff6487814b14f3900049a731",
+        "a0b727504be573da9c9d53abe09ecc9a2323e859042128d7489a18e6592b3cb0",
+        "a2db1c73bc7e448253cd665411c01f9b39b45829154dabc87a3cc967f13d1e29",
+        "ab6331531db4cd8360ee0fd03c47cc5fedfb843ac7d42bbe4aa9b34b5ee3bceb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.9",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4ab82fb3abe99d4830458a26cf62251eb0291cef52bc6feaec89452eb4c11e7",
+      "source_jp": "通常行動後、敵に暗闇効果、4ターン継続。さらに対象がマジシャンかアシスターの場合、対象の最大体力1.2％分の猛毒効果、5ターン継続。",
+      "source_sha256": "735f5c1f8436df6d9ea4e7c6671716595f4c5f3d2441f32134a83f94defc9658",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:3/effect_description",
+        "ability:10042/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 암흑, 4턴 지속. 대상이 매지션·어시스터면 대상 최대 체력 1.2% 맹독, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "79cd6760d4990ade9bb59326d80352ce1f9593c6a3fe3215d8a13c91b5c66cfe",
+        "be8f814a862cdbb182ae475d65021bf0e49315d26ceb09cfb22db65f28263de3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "1.2",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f300cf992fa8affe586ecfa6a892426f449d23ab1a097173c949cb726deaf7b9",
+      "source_jp": "通常行動後、敵に暗闇効果、6ターン継続。さらに対象がマジシャンかアシスターの場合、対象の最大体力1.6％分の猛毒効果、5ターン継続。",
+      "source_sha256": "78ac05329cf682fc0b9c7e7098ecd024300bdcf9cac65d352d0b6265235fd48c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 암흑, 6턴 지속. 대상이 매지션·어시스터면 대상 최대 체력 1.6% 맹독, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "96df4af752616af5e93b188130fcd0f002187e5cd412b3b9ad56b406e52a9377"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1.6",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c0529b1b8a5175ed90d36984d19e14537c2da282b8b2855c5613bab6b1cbfe6",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン0.8％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "e6ecb1a8bdc7d339ad25b69ea00609afeaef0b7438c132f75e40a7ebfafe36b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 0.8% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9ecfc804ab595ec82828f46770096ec070c417dd1865b6509a53b350cad41ff3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.8",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "abe0b4c3bcf2efff5668bf1f53e30297ab9f2e71979476aacb455783941a878d",
+      "source_jp": "通常行動後、敵の攻撃、防御を毎ターン0.6％ずつ累積ダウン、10ターン継続。",
+      "source_sha256": "6f18df5b272bdefbd9ce929ef481a3256ad524feba13ce4c6f4c8c918e581578",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격·방어 매턴 0.6% 누적 감소, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "bd157400c5754a691fb88e582b985a697f867bf997a9eaa0fb50f45e8fe7e49d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.6",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "de2bd17659b77042fb7db1e1e47cd82397b283598c8a89a2016b34f30ef9b144",
+      "source_jp": "通常行動後、敵に暗闇効果、6ターン継続。さらに対象がマジシャンかアシスターの場合、対象の最大体力2％分の猛毒効果、5ターン継続。",
+      "source_sha256": "cdce4b0198aeea68516038798179eff49c5d685c6e684f68d216255b98ca58e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10042/level:10/effect_description",
+        "ability:10042/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 암흑, 6턴 지속. 대상이 매지션·어시스터면 대상 최대 체력 2% 맹독, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c7bffdffac936d6322b033155323f4ccd9a36a5604a67c0882e21cf438be8c4c",
+        "d3400045f8ec108dd7bb1d5f9d28d97251aff7e45b8f9c80534b064185eeb695",
+        "f5e20e69274b0624712813a12203d8d6a90db168f0db8d24bc458eeb82558a51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "2",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb67a75d7892ad2c3e847aa537e53cd7f9a288cac726c7509bc3ae6d8efe7271",
+      "source_jp": "プライドオブ",
+      "source_sha256": "bbb038a1438b08a24af192541e3abaaf175c4f12543a83fd0fbe09880e6851b9",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10042/level:1/ability_name",
+        "ability:10042/level:10/ability_name",
+        "ability:10042/level:2/ability_name",
+        "ability:10042/level:3/ability_name",
+        "ability:10042/level:4/ability_name",
+        "ability:10042/level:5/ability_name",
+        "ability:10042/level:6/ability_name",
+        "ability:10042/level:7/ability_name",
+        "ability:10042/level:8/ability_name",
+        "ability:10042/level:9/ability_name"
+      ],
+      "translation_ko": "프라이드 오브",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "240c45e6261b887d728d7f1c0809f396a62293abf0dc215c87bfe7dc72ddae0f",
+        "2faf71de6aad592673726a7ce5f080147f56be08e4339943e7c70bbe6bfdcba1",
+        "5da761f7eddd7e039efc728395175a835f3671fad344e1a7bf4753de4477e1d3",
+        "816f89d0729b8863a5193395b35a394221bcb62920ab2688be0a04d751505a9e",
+        "98c697ee1d92e13babcc73adaf2faf534e71b19cd37324ecc4b574ffafdece9c",
+        "9b91d4b86377f8d6434b52327ad5c71f0ae46f0b89e2b34ee05e9217064bd1bf",
+        "a98825610c86742bcd21a82b478ca8cbc700cee287a06762a65b067883971d8e",
+        "bceee6c2e53532baa2dc9269c7760f04edbf713c6d161e8723d242de30b918bc",
+        "c07b9692b48b541fe57ece918269ce8549d27796bcb6d415627d56a5af0dcff8",
+        "eee33f51081ecfb0bcbcaa78763568d2ca114b2fb3aea60242860024dfb5382e",
+        "f3743da103e6bd74e6be8b3edf6451e0465d979d8cdbce44fdc0cb8ab2df1245"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

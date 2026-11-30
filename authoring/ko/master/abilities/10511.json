@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "43621f72cf487b445412c752854dc0aafd06eeebea3016c8ec36f17d62ee3c4e",
+      "source_jp": "ラスエル・ハヌート",
+      "source_sha256": "8faae81b58bff4b234f07a9a1009963940229ce17155698bb11d6281dbf65646",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10511/level:1/ability_name",
+        "ability:10511/level:2/ability_name",
+        "ability:10511/level:3/ability_name",
+        "ability:10511/level:4/ability_name",
+        "ability:10511/level:5/ability_name",
+        "ability:10511/level:6/ability_name"
+      ],
+      "translation_ko": "라스엘 하누트",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0c74bf88037932de84b9b86d46becf2728ad38fc8016f715ea38393dc0d1e56d",
+        "2c1e4d2d3a47e899e061b917f1a96e1010e8cdce34c18f6d5ec767692925490b",
+        "8a230312a190723a2816a3fa9ee12365edd02d6e2b0cf1ec72606ee36330a314",
+        "94069753fd293f958a88a502fbdbff946bdec9923a9ed556ab070d85970cdab9",
+        "9a23a0132fc17a22e54b1747be1347c8ed6a8910dd2881ac22b4b4e787c7bc8c",
+        "cba8fad706e56111840a894616d6c33be11bb02334f002d68380775c50210df3",
+        "eb05c5235c2f3d1b095891c55ff44bce89a8c0783d083931bb10009a990ce3a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4d2e47621cf2b119fc47726535fc9ebe365b05dba383db6c4533157f0963a830",
+      "source_jp": "ラスエル・ハヌート",
+      "source_sha256": "8faae81b58bff4b234f07a9a1009963940229ce17155698bb11d6281dbf65646",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10511/level:1/ability_name",
+        "ability:10511/level:2/ability_name",
+        "ability:10511/level:3/ability_name",
+        "ability:10511/level:4/ability_name",
+        "ability:10511/level:5/ability_name",
+        "ability:10511/level:6/ability_name"
+      ],
+      "translation_ko": "라스엘 하누트",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0c74bf88037932de84b9b86d46becf2728ad38fc8016f715ea38393dc0d1e56d",
+        "2c1e4d2d3a47e899e061b917f1a96e1010e8cdce34c18f6d5ec767692925490b",
+        "8a230312a190723a2816a3fa9ee12365edd02d6e2b0cf1ec72606ee36330a314",
+        "94069753fd293f958a88a502fbdbff946bdec9923a9ed556ab070d85970cdab9",
+        "9a23a0132fc17a22e54b1747be1347c8ed6a8910dd2881ac22b4b4e787c7bc8c",
+        "cba8fad706e56111840a894616d6c33be11bb02334f002d68380775c50210df3",
+        "eb05c5235c2f3d1b095891c55ff44bce89a8c0783d083931bb10009a990ce3a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b4e3cebed67a4e3b6e055567a0c921740d7b2de844e3eb155997e2f341ca9aad",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに周囲の味方を対象の最大体力45％分回復し、攻撃+13％、10ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "6d4a47ffac2520bf5321055915af298f81f63beb7a2fd28aadcc6711a79f6f48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10511/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 추가로 주변 아군을 대상의 최대 체력 45％만큼 회복하고, 공격+13％, 10턴 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e154dbd51c5c7c64120f6085e2e7b4c014b820c7d0d4da14675a3180ea87da96"
+      ],
+      "observation_refs": [
+        "06fe6030e8ed66310860fe1c56556a24c074fa2d3e1074058482a268f86edcad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "13",
+          "10",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2441cdcabcae0bca93caffdd9566a515561b6160e7e82b29e84e061e787afb3",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに周囲の味方を対象の最大体力50％分回復し、攻撃+15％、10ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "366008a444b8144eb0e55a0c7b7a978e9ee2f82d4a5c49f64879eed58b15c2b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10511/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 추가로 주변 아군을 대상의 최대 체력 50％만큼 회복하고, 공격+15％, 10턴 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e154dbd51c5c7c64120f6085e2e7b4c014b820c7d0d4da14675a3180ea87da96"
+      ],
+      "observation_refs": [
+        "e46f0311a49a44ebc90f6f01af8b88409fd6574e9142bb2a3afa002778307d51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "15",
+          "10",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff36c0c055e8b122669cc8dbdd66db139e2009b3709220dc83c89d592dea6e0e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに周囲の味方を対象の最大体力30％分回復し、攻撃+7％、10ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "2c235197df766014df88aeb9fb41ec7d8d81711f4c74ddff553b9856d0ca9452",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10511/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 추가로 주변 아군을 대상의 최대 체력 30％만큼 회복하고, 공격+7％, 10턴 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e154dbd51c5c7c64120f6085e2e7b4c014b820c7d0d4da14675a3180ea87da96"
+      ],
+      "observation_refs": [
+        "1db9c83a5a8958319ee655df11f145c59a9e7a56033d3fb14f05f415c6649928"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "7",
+          "10",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "354aeea8e82837dc843a7acea6c656acb2675b9eb37e39f0fbcae23a1561ac91",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに周囲の味方を対象の最大体力25％分回復し、攻撃+5％、10ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "43b007d298a45533aafa69456759cb327484ee34b3aa69484695cdffdfdf092d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10511/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 추가로 주변 아군을 대상의 최대 체력 25％만큼 회복하고, 공격+5％, 10턴 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e154dbd51c5c7c64120f6085e2e7b4c014b820c7d0d4da14675a3180ea87da96"
+      ],
+      "observation_refs": [
+        "7311e0be9b165654698725e8d6da3c89a05621476019f6eec3a2e20823932ae3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "5",
+          "10",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "37584fb63d58dfa7da0fffd386fbaebd4446288ff0c8cd41bb8a4be5cf7d3717",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに周囲の味方を対象の最大体力35％分回復し、攻撃+9％、10ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "cc9240cd9920c535112c9f84236de3afedfd0b08eb244d411951a40a5232c516",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10511/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 추가로 주변 아군을 대상의 최대 체력 35％만큼 회복하고, 공격+9％, 10턴 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e154dbd51c5c7c64120f6085e2e7b4c014b820c7d0d4da14675a3180ea87da96"
+      ],
+      "observation_refs": [
+        "bc8c819a67d1760a4e8b98fd1da128ee28fdefb9a7b70e55b2b18fd3981670f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "9",
+          "10",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9f14d7567f1806d5afcfae57c73b21c55678471e6f00a67ad5be4f499e5ae826",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに周囲の味方を対象の最大体力40％分回復し、攻撃+11％、10ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "2f7f1650cef175c77c5d14efa450b0adb308218134783f91a32d420f46e4bf86",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10511/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 추가로 주변 아군을 대상의 최대 체력 40％만큼 회복하고, 공격+11％, 10턴 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e154dbd51c5c7c64120f6085e2e7b4c014b820c7d0d4da14675a3180ea87da96"
+      ],
+      "observation_refs": [
+        "ddc73d22df52cddb32f91ab935eb57e24f841c5ae509c4d31d01949ac61d79d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "11",
+          "10",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

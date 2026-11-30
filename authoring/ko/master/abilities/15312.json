@@ -1,0 +1,765 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "cab5e40df016ea2e5b0a1c6b6f4c317e6a748eb2fae7e76649450ea4c4c2ab44",
+      "source_jp": "サプライズヴァンプ",
+      "source_sha256": "db9f0397586c8a03ec58ff0b9af655995aa90f44aff01df8610beb86d26c8121",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15312/level:1/ability_name",
+        "ability:15312/level:10/ability_name",
+        "ability:15312/level:2/ability_name",
+        "ability:15312/level:3/ability_name",
+        "ability:15312/level:4/ability_name",
+        "ability:15312/level:5/ability_name",
+        "ability:15312/level:6/ability_name",
+        "ability:15312/level:7/ability_name",
+        "ability:15312/level:8/ability_name",
+        "ability:15312/level:9/ability_name"
+      ],
+      "translation_ko": "서프라이즈 뱀프",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "db9f0397586c8a03ec58ff0b9af655995aa90f44aff01df8610beb86d26c8121"
+      ],
+      "observation_refs": [
+        "07109d05cf5b10c2c5a3ada325e1369787847a92ed4808171fb4846b8fbe620c",
+        "20a2593731b6259404bc54e7bf94c92ad6c302e6eeeb55c7e2f06166fc6c1669",
+        "28594cce1fb71b536bb6ef3546f534d581abc2e4c46d6b83b649bbb878ecbe0e",
+        "2cd94fa7e080c83a989372f8814f9264eae0cbdeda574f4f35002932b74e44a0",
+        "3976df13e061bb5d85c32369fcad404397ae12f2afd092cab7324d00186e6d54",
+        "66fc04f08955afcf2208539982d051212e3d735194a9591daca20e98cca36301",
+        "748df63c81e6e7f73a2656d6646d65737e07b60c982ab926c5035c3adcccb5d5",
+        "7ac6b07f796a338f357a0f38a9f851b7b62b4c81ccb1ec8a9af148b20fbffa8f",
+        "da4bf74b324cac8d0ad97fda0e9cbc0c5aff43ad4663837a87a121fa8bea2c48",
+        "f8750d6c71aed071e4832b7fb9f8a2a912e68b96acf660ccfa7c9c460df62675"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f34dc92011860949063eff56a1dceae906e7a6715ab719bceb855ee71af8b68b",
+      "source_jp": "戦闘開始前、味方にディフェンダーが編成されていなかった場合、\n自身に挑発効果を付与。50ターン継続。",
+      "source_sha256": "7c9f406db0345851e9accac448ca1e4fd73c796083a0c4fb8889d326ecaed7fd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:1/effect_description",
+        "ability:15312/level:10/effect_description",
+        "ability:15312/level:2/effect_description",
+        "ability:15312/level:3/effect_description",
+        "ability:15312/level:4/effect_description",
+        "ability:15312/level:5/effect_description",
+        "ability:15312/level:6/effect_description",
+        "ability:15312/level:7/effect_description",
+        "ability:15312/level:8/effect_description",
+        "ability:15312/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 편성되어 있지 않은 경우,\n자신에게 도발 효과 부여. 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b76057adba0ec5a257a71698566df879e9d4bda9e61ff1b5348b2a8f937ff4a2"
+      ],
+      "observation_refs": [
+        "458928bbb16a4c03256f9bd5c11408816e84b411309bc3a7e3568e9efeef9ea7",
+        "56552f94349d6a859a5fca6844ad125840d90eb4ed2ee6349d9c6b9f3d1c4a2c",
+        "6b58bd65185b844ee3e67ee4fbd79cc9eda3a612aa4ff5effc0993da2238c3e2",
+        "ade1f201fa2eac4ec2b41a95bcf9cb9347b640d0839496be843827677795354f",
+        "c19123b7e2c320ebc36ce410beeca63f3aa68d2182f4fa7e0c533b2ddd46cdcc",
+        "cf51f091038f5d6f4720f7e3fb67cecfaf81e115f4d3fb7056e4f6bb5311691d",
+        "de1e115d8af327ceba380056f10dcdfcf688334ce0b9dd16478f4b83a99a39ae",
+        "df1164f5a05f6aaf175d45e1055ddef93e2aab9608632c3e12583fca7ef90abc",
+        "e1dc4d38cff86d57b961f675fb3156f203b52bb638878fe6cd7af16bb68c2334",
+        "e7edae7fd22ce7f332d486c6f3a900a685fe7c7d91c0acf0b182a5c3fb7cf6e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b643d591d835ea64776a01e6b37ed882cb74cbda204d87e4e6ccf228581ce3c5",
+      "source_jp": "挑発付与",
+      "source_sha256": "ca55a6cd0c96bcd97cf2152ecaf524663ae8dfb6c65d04667118cbaca208e7a8",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15312/level:1/effect_name",
+        "ability:15312/level:10/effect_name",
+        "ability:15312/level:2/effect_name",
+        "ability:15312/level:3/effect_name",
+        "ability:15312/level:4/effect_name",
+        "ability:15312/level:5/effect_name",
+        "ability:15312/level:6/effect_name",
+        "ability:15312/level:7/effect_name",
+        "ability:15312/level:8/effect_name",
+        "ability:15312/level:9/effect_name"
+      ],
+      "translation_ko": "도발 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca55a6cd0c96bcd97cf2152ecaf524663ae8dfb6c65d04667118cbaca208e7a8"
+      ],
+      "observation_refs": [
+        "0afa0b094fa9e77789b3ae4b9e19e945f7e42b9748d3dae5d4d6a12b0452a6c7",
+        "1485357ce96c4a45fbcf9cbce1c2c8e11dcac12deb366a4b7dd0792e4875a7c7",
+        "1871e79ab2a1534c89026897890f59c0bcdd71569afece6f07ebf15901532849",
+        "334d3a7e1f3292c881aedc87e341538ad14738c4301ce7f2d0cc77150d83c43e",
+        "4df271d4f9df495814da358e9d4a91921c43ae90423ddca8081452a46b1df373",
+        "50158325f42f1d07dde9a985033003f1c40fa8f2f930c4bab76868ef0f408388",
+        "7b6c34ca1591939182c8b4ba4ad7c73a8668b48027ee8bc9f6452d0415827e82",
+        "86e341cc1b414ebeba3ccc50a0ff054e041b3741f84f09b96ce5b529242796eb",
+        "f859624b1871e32dc158d2238ad2cabe72e53d3e988d10e193c07d8a13927220",
+        "fa30cb5b8d87788ba8c880b177f210b7f3e226e9df817d20f5a00c6309c7c39e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "624228100f40313cda027b66ce831fa99c537b31b1c54222ad0128cad30a7d95",
+      "source_jp": "ラウンド開始前、自身の防御+65%。自身の攻撃耐性+7%。8ターン継続。",
+      "source_sha256": "f5af38be08898a58211fd36be4507c8e5dbf7ff8f4fce2494c4601ccbf79af31",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+65%. 자신의 공격 내성+7%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "196f0228f15d9b9ed19d35cf31b432ff337722258c95317175cb6a5aac2dfbc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41489b9cfa4286e75be70ede342a2d5b0270aab92d1dae1ace304f5adc4a24e7",
+      "source_jp": "ラウンド開始前、自身の防御+110%。自身の攻撃耐性+11%。13ターン継続。",
+      "source_sha256": "922a768e887730121c9539fd39d337e6967b4506db3c284a2ccacb983efdf0a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+110%. 자신의 공격 내성+11%. 13턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "1dd0ded32bfe7148c13c00e91a2c685c8a31f1d2fbf596345e22604d1a41b0b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "11",
+          "13"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "398f1098b737d72a3d201f2a0b3b7590f3860970f19e0f229a019a6e0378577d",
+      "source_jp": "ラウンド開始前、自身の防御+60%。自身の攻撃耐性+6%。7ターン継続。",
+      "source_sha256": "8a60dfc35e85f1fe0059f94a89f32ee2bbf182ac083fa2ce3212469980193a6e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+60%. 자신의 공격 내성+6%. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "3e6ac5efe5c3b760bf4d19ed25c8fd8e881b43be80770231f73b2008e29cf6dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "6",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "58ff006ee1152bd2df0f00bdea894e3b778a309adb77c92ad664250375159304",
+      "source_jp": "ラウンド開始前、自身の防御+100%。自身の攻撃耐性+10%。12ターン継続。",
+      "source_sha256": "14d9ac52a25cac41143db0bfe87fb856cd59889f40c7e10936be01711c02d10c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+100%. 자신의 공격 내성+10%. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "6c8bf983a43fbe6bd01e51a1cb8073bf4263b808e93bc7e81435154395bde4c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "10",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "43916a7513f42eaf0d3a6928e834db1f5f02b1cfcfb54a1156e9878115d74735",
+      "source_jp": "ラウンド開始前、自身の防御+50%。自身の攻撃耐性+5%。5ターン継続。",
+      "source_sha256": "865bc2ecd117e0d546f378b16cf5e4cdb450bbdadf94c217e98c48538de000ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+50%. 자신의 공격 내성+5%. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "7c509fbde3fcb34a1f7f585645c21e3c1d6b226c4ed6d604509d5f9cb5e8ac53"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5818bf9cd905a53b85da3551ff2e1d5ee2f47c861ae787b729cb17c1ecd6af6f",
+      "source_jp": "ラウンド開始前、自身の防御+120%。自身の攻撃耐性+12%。14ターン継続。",
+      "source_sha256": "88a2d9ace9f9704cfdb712df7e4c7ed351e20edcfd3c16fa80c1f63dc718b8e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+120%. 자신의 공격 내성+12%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "b2b500835398815aad60eaf2e1df1d45aa7d22d20d8078b2adf53a0e588f80b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "12",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "31cde7d869cf5b3a7b34f84eb4a2ad2b13a9069b751c84f1b6ff2a30cf2b432b",
+      "source_jp": "ラウンド開始前、自身の防御+55%。自身の攻撃耐性+6%。6ターン継続。",
+      "source_sha256": "2c407d74bb72bae35cd3a1a39735909741040b2ec907c0bfdc9b6dcf4ffbd691",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+55%. 자신의 공격 내성+6%. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "b13e317dad51bdb6422d31277724afc53aed70a9d1fa52c4a09423f93d2839d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "92acfb9453732c348940f258cbc699b5bddd3667695ece7e15a834e01f2d92bb",
+      "source_jp": "ラウンド開始前、自身の防御+70%。自身の攻撃耐性+7%。9ターン継続。",
+      "source_sha256": "a43ca158a860320e692a7010b84e590ad11b75d33479074e060fe449f1e5b3f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+70%. 자신의 공격 내성+7%. 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "c3c744a7e566a66e84ecc67edb727dd5724e8da513b3d10ed6b3c5085aa0d5a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "7",
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7e619b34dc9e98f1ccdac318269f889ec8fcac064c422b7214510b723047c89c",
+      "source_jp": "ラウンド開始前、自身の防御+80%。自身の攻撃耐性+8%。10ターン継続。",
+      "source_sha256": "115705af1c555d017b7851478b0a6903ac0f1cd525760fa63dd4c6dc51dd188f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+80%. 자신의 공격 내성+8%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "c3ec464c3228e31ed3e0abfce7d3cc653848d4ad9e064c18eec3dbbb4e10e52f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "8",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2dc87ecbf39a043cd7c38d544781be88fd56bc5b8c9b2c31789ebea7d8999bb4",
+      "source_jp": "ラウンド開始前、自身の防御+90%。自身の攻撃耐性+9%。11ターン継続。",
+      "source_sha256": "7610e25151240913a5e02ff48edb6b02b8473bdffe1efe179d3f2b1ea7af1e79",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 방어+90%. 자신의 공격 내성+9%. 11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "44cf8820d52434ab6716c50e9372a550b66e4a96f6cfd44200e209e3d2d43302"
+      ],
+      "observation_refs": [
+        "fea3ade9a61831f8f150ebe690a78b7f9ed138d909fb099af226cc84c85ccd2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "9",
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "acee35704991f84c1a0b314afe59cf5262942aab347ce2fe5ecfcc2a309ee79f",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの40%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの28%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "5451cc6b24b3c9769a7fe837673c915d952565884e4f7154319ccfdccb73781e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 40%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 28%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "1c974930bf0f89f8ddaa373a7b7edc1afdb31d731829fbdccbb83bcb4f8ac06e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "28",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e091e20d37001dc20509d63aa10013476817cb61bc31ee9a72a65b2477d8119a",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの14%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの17%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "26d38f16150139b20a1cbe55eaa2c3bb002b84f8fce178c54cb6465f260e4aa4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 14%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 17%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "2507048209e2f4e7ea7a6f9dea738e4e2a636cb48b8cfccb380a95565033005a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "17",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "45be0f5a40b41b486b22aee6a2b7a295675cba927132b9af338b47489f605347",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの30%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの24%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "5a2626d3b9883350a210a406dd65bd177c0eadc2486b31590f71c0d09b85914f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 30%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 24%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "48a3cd358cc7643d23e723948b4d765c6b522c850b3d449dd1e67ff27c25f2e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "24",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6f171a12558bfbbbc979d0a882e94d297d31667ba1187ed0eeafcd181d50beae",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの45%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの30%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "7fcf99c1f7b7ac0b85361e609839eeb644d43ab05536559a18ee00ef2f1bdfe6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 45%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 30%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "f1abe691d59001203281ecfe5483db5969fb89aea499c651c9dd61e7f308aee8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "30",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "32b7408c59ce392bd083acc24d369fd7e995748a790ac12947064004d7305b6e",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの12%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの15%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "1f9e33cbe940edda867044f7b7340018026317fa0fa86cc1917d05abe6d9dcbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 12%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 15%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "7ce725c989e429672a5a30d103d16a2f873df64be13ed9c5fef2ccbe83e07012"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "15",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "09b0316a9469c4d89af8ad7711f12a38bd9770077d7e5ab2c294c83f2f76b315",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの25%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの22%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "9e65fc6da3b5da2aedd82e7b8fd2c5572c50a1572be05613aa6ae685619a1dbc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 25%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 22%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "c6547048c6fe142077f0d92a2f67666711e0e0b61bbc36198054004e0b009506"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "22",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aee97e0057ae714e83e7598bc3b29dbae26b382842229a57df31486b789cf050",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの18%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの19%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "82f4499f78c9628ad94012bd201839a119693b96b2d331f378f25b64ff3c804c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 18%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 19%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "d1b67ddab3bda300bdb80150b2f69b969ae275dd64b9435025c02c7d9929242d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "19",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "41ab4a74558d61438d482435351b8e15c79dca85d2242f019707bc0ade762206",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの20%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの20%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "bc52e6547aa8d45edd9d5b16452b9f5dd89408711bd3131cd800f75036274fad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 20%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 20%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "d9a57fc73fc4a051fca2f499124e648eb4b2baa3c0ffe7c86ed119041e749e35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff42c0d07748d310d7d2b8be12657a31f78a649896bb5cd10b70236b540d0820",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの16%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの18%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "9fa754840d8fa379172f3e666cf7e34f28a030e19f60a8287b52bafc858fc87e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 16%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 18%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "dd4e6a4c72feabbd4620a25825a2dcc74fab3942a11b42ed1042f9f99f153484"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "18",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dbd527d83833fb284b251566e69fdd216a86b6824da75627e97c07a31fac1bce",
+      "source_jp": "被ダメージ後、下記効果を発動。\n・自身の体力をこのターンで受けたダメージの35%分回復。\n・味方の攻撃を自身がこのターンで受けたダメージの26%分アップ。重複可。8ターン継続。\n・自身とその周囲8マスの会心率+5%。重複可。10ターン継続。",
+      "source_sha256": "34d5b2787709c85aff7de6e5a5d72392e040ba7b3439fa8be73e7978b3cea256",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15312/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 다음 효과를 발동.\n・자신의 체력을 이번 턴에 받은 피해의 35%만큼 회복.\n・아군의 공격을 자신이 이번 턴에 받은 피해의 26%만큼 증가. 중첩 가능. 8턴 지속.\n・자신 및 주위 8칸의 치명률+5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa86ee8eb72eddc11f4347f602fe04224b56eddc569e458de894423914152f74"
+      ],
+      "observation_refs": [
+        "f8e272eecce2132d4523538ff2e0caff3d5268e4ee9736a74b60812864be7959"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "26",
+          "8",
+          "8",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

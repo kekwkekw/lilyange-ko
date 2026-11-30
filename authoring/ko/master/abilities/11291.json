@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1f522085cd212e12bfb9d2bad1128f38359848b9437bf84000a24f7339250e6b",
+      "source_jp": "アサルト・サービス",
+      "source_sha256": "cefcb30e1edf4ce673d78f26853a5b603bb1bca505c9072f4f68e5247c30456d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11291/level:1/ability_name",
+        "ability:11291/level:2/ability_name",
+        "ability:11291/level:3/ability_name",
+        "ability:11291/level:4/ability_name",
+        "ability:11291/level:5/ability_name",
+        "ability:11291/level:6/ability_name"
+      ],
+      "translation_ko": "어설트 서비스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cefcb30e1edf4ce673d78f26853a5b603bb1bca505c9072f4f68e5247c30456d"
+      ],
+      "observation_refs": [
+        "0d5ced1b9e8025d2a677119dca59908240441c072715f8f59c5c947257892340",
+        "317dd0c40d1fa9f6f31e4a589b471afddb78c1eb294506b84d30fb005d41a9f9",
+        "4830b66da44a33083a27f92205d3333c35baa337894c093713e82f37a8d0af69",
+        "a525c2056eb3c14f8b1445704ed95c686c13bcff6866fd46769a1dbc3ea597e1",
+        "d99a84dbd386c76701e53c8f16643ae371d205964e4218407ea635c5542b9556",
+        "f05e9b1f5e9b1524fb4b791ca872b4671aa3fc66d4d98123e39c28345f70a815"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cbdeb61d055a8590647f8d05ba73f7805618e2b6b3833b36b5d8ceea85a201c1",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の最大体力75％分の通常追加ダメージ。自身に挑発効果、最大体力15％分の継続回復、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "1a8061cbfc19339e1226304cb8e50be524cd1c8c27b8ab8563ffca1d829e460f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11291/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 대상에게 자신의 최대 체력 75％만큼의 일반 추가 피해. 자신에게 도발 효과와 최대 체력 15％만큼의 지속 회복을 부여하며, 10턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4fddc57a9a422952b33a3d64cd819fb0d69865c375ff2619c562477ea36bc62"
+      ],
+      "observation_refs": [
+        "5df89889b5cc4a1c929218d38b328c4be66a99c3f254d27d1482f640c9842a81"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "75",
+          "15",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1f124841707a2b9039ffbb5e34671ce3f8a1ed4a3f54089f04f484e058f1e25c",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の最大体力150％分の通常追加ダメージ。自身に挑発効果、最大体力30％分の継続回復、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "e1b83002702b3fc11d91fe2e0a3d8cdd4a586494fc58a60d2c42091f8d87367d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11291/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 대상에게 자신의 최대 체력 150％만큼의 일반 추가 피해. 자신에게 도발 효과와 최대 체력 30％만큼의 지속 회복을 부여하며, 10턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4fddc57a9a422952b33a3d64cd819fb0d69865c375ff2619c562477ea36bc62"
+      ],
+      "observation_refs": [
+        "d55cddbae4a424df3eae9901df28c2b167d022cea0b339a03fccbaf234b94a81"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "30",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e255695cac2391b4416438d0621d1fafaa64ef97042eb7390afb1d66d797f209",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の最大体力120％分の通常追加ダメージ。自身に挑発効果、最大体力24％分の継続回復、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "bfaaabd171c0758f470cac0cbd4f4d1cecc7357f6fd88c4c50c9e9b48a28f303",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11291/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 대상에게 자신의 최대 체력 120％만큼의 일반 추가 피해. 자신에게 도발 효과와 최대 체력 24％만큼의 지속 회복을 부여하며, 10턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4fddc57a9a422952b33a3d64cd819fb0d69865c375ff2619c562477ea36bc62"
+      ],
+      "observation_refs": [
+        "95586658aead9c86d1c76d0cb29006449b3d850891d9068d285fb0dae349b7bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "120",
+          "24",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f8613d15503b146708d7b9336a5b5540bd79b22cb01b59012dd4bc49ccc3b55f",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の最大体力135％分の通常追加ダメージ。自身に挑発効果、最大体力27％分の継続回復、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "17ba5362cc77dda195ea1ee6b7ff6c5180fd4369fd1d8622e952681f415d8b29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11291/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 대상에게 자신의 최대 체력 135％만큼의 일반 추가 피해. 자신에게 도발 효과와 최대 체력 27％만큼의 지속 회복을 부여하며, 10턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4fddc57a9a422952b33a3d64cd819fb0d69865c375ff2619c562477ea36bc62"
+      ],
+      "observation_refs": [
+        "ad091b6bc65c9e4686e7b536e70e859727afb51fa4dbbd8045651c3b425eac0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "135",
+          "27",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f114d77a12f0e7dc0fc35256f64c4696b4684faf44eea8acfd35d738c7c0e732",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の最大体力90％分の通常追加ダメージ。自身に挑発効果、最大体力18％分の継続回復、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "b62c7ed87e51166320f13b512565f1dbf8571dcaa88b42ac1eb278fd1ca76370",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11291/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 대상에게 자신의 최대 체력 90％만큼의 일반 추가 피해. 자신에게 도발 효과와 최대 체력 18％만큼의 지속 회복을 부여하며, 10턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4fddc57a9a422952b33a3d64cd819fb0d69865c375ff2619c562477ea36bc62"
+      ],
+      "observation_refs": [
+        "c825bb73a864a24d14063b862762cb752f09a46f5814c6e0f3ddb8bec26dd645"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "90",
+          "18",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1aae6bb80f1a94134313b0fcd8e11d7eb5a76a7727af7504421f892e8c4f383",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の最大体力105％分の通常追加ダメージ。自身に挑発効果、最大体力21％分の継続回復、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "4ee7f399410981b30d580293171c36d030e925bfa7818507e9d350393a715c33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11291/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 대상에게 자신의 최대 체력 105％만큼의 일반 추가 피해. 자신에게 도발 효과와 최대 체력 21％만큼의 지속 회복을 부여하며, 10턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4fddc57a9a422952b33a3d64cd819fb0d69865c375ff2619c562477ea36bc62"
+      ],
+      "observation_refs": [
+        "ec16066006e3808a72ecfa45aec4eae1e09b34a32f914bc662ee58246fa63507"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "105",
+          "21",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

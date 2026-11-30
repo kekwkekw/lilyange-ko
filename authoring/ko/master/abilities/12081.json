@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "731e53873bd9638518677ed5d60e8b50e246aaa2d5a861b8b021fbdba20d7635",
+      "source_jp": "すたーげいざー",
+      "source_sha256": "18f6b5dbccf7d1c2e4e078ecdc3999d7c258808f740e824ef947aa906175f775",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12081/level:1/ability_name",
+        "ability:12081/level:2/ability_name",
+        "ability:12081/level:3/ability_name",
+        "ability:12081/level:4/ability_name",
+        "ability:12081/level:5/ability_name",
+        "ability:12081/level:6/ability_name"
+      ],
+      "translation_ko": "스타게이저",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f6b5dbccf7d1c2e4e078ecdc3999d7c258808f740e824ef947aa906175f775"
+      ],
+      "observation_refs": [
+        "3b0b31d6b036a4d5f9d57dd2fd89c00831a600bc031c09ea1965e20ec71100bb",
+        "490742d689b49d35213422fd01adcfac65da5559eb538b9fc87ef59701cf2743",
+        "571b155294c792fc96e6ac6cd52edbcda1c7c30c5cc56c3c271e0c9773a48abd",
+        "c7f48b2fb75e08d2ba9ec4367a9b7929418ab5c7a653f7537aae649a5a9202dc",
+        "e4692dfb406b90f7d6e0e9ee64a256f7ac53c49f77083263d0d2cc869e3aef1e",
+        "e990dfe9802e60ae43d6a2aaccfe3d7c934600010594a71384f496790d43c793"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f1d029099160a104878eb63c5cbfc78d6eae17b9a9c1af2558dda8ee67448bb5",
+      "source_jp": "ルナフォース2による自身へのバフ効果を再度付与し、敵に自身の攻撃150％分のダメージ。さらに10ターンの間、自身の最大体力20％分の反撃状態にし、敵に自身の攻撃25％分の通常追加ダメージ×5回、自身の体力50％分回復。\n[クールタイム：50ターン]",
+      "source_sha256": "c9a1146ed094fdda3f6f0e0632c748b76c1a126c33e63eaa7ab98b64a84b1ceb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12081/level:1/effect_description"
+      ],
+      "translation_ko": "루나 포스 2에 의한 자신의 버프 효과를 다시 부여하고, 적에게 자신의 공격 150％만큼의 피해를 준다. 또한 10턴 동안 자신을 최대 체력 20％만큼의 반격 상태로 만들고, 적에게 자신의 공격 25％만큼의 일반 추가 피해를 5회 주며, 자신의 체력을 50％만큼 회복한다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69b447ad8a33af3413e6a5a672cc50b01fa499fbccdb7bb793e3d3dc79c38c0e"
+      ],
+      "observation_refs": [
+        "297318766a73d941bf5aef2043c3ef74fbb9b4d431e75c9d6a6e2a60db096f5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "150",
+          "10",
+          "20",
+          "25",
+          "5",
+          "50",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "204ea8bbbda7fe5d23a4c6b07bce6d788aa01dddd32d812528c26087475e1dd8",
+      "source_jp": "ルナフォース2による自身へのバフ効果を再度付与し、敵に自身の攻撃180％分のダメージ。さらに10ターンの間、自身の最大体力32％分の反撃状態にし、敵に自身の攻撃40％分の通常追加ダメージ×5回、自身の体力80％分回復。\n[クールタイム：50ターン]",
+      "source_sha256": "4a344a5638d74aa1174a5727823ed4c1a9ea25bdcd9cfb0a331af4087335d1d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12081/level:4/effect_description"
+      ],
+      "translation_ko": "루나 포스 2에 의한 자신의 버프 효과를 다시 부여하고, 적에게 자신의 공격 180％만큼의 피해를 준다. 또한 10턴 동안 자신을 최대 체력 32％만큼의 반격 상태로 만들고, 적에게 자신의 공격 40％만큼의 일반 추가 피해를 5회 주며, 자신의 체력을 80％만큼 회복한다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69b447ad8a33af3413e6a5a672cc50b01fa499fbccdb7bb793e3d3dc79c38c0e"
+      ],
+      "observation_refs": [
+        "32a2ddbf0ffd50c0affa0a99aa9c267b61f1337dfd1f6fd303bd34a812294247"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "180",
+          "10",
+          "32",
+          "40",
+          "5",
+          "80",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f900e6e236d267decaf1566caca676917a2b04536f74af0fcb5b186733b3a02f",
+      "source_jp": "ルナフォース2による自身へのバフ効果を再度付与し、敵に自身の攻撃200％分のダメージ。さらに10ターンの間、自身の最大体力40％分の反撃状態にし、敵に自身の攻撃50％分の通常追加ダメージ×5回、自身の体力100％分回復。\n[クールタイム：50ターン]",
+      "source_sha256": "e6b5760f7363003625bd5c28cb2f648b62318f24570b0f640ad1aa33480f7f70",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12081/level:6/effect_description"
+      ],
+      "translation_ko": "루나 포스 2에 의한 자신의 버프 효과를 다시 부여하고, 적에게 자신의 공격 200％만큼의 피해를 준다. 또한 10턴 동안 자신을 최대 체력 40％만큼의 반격 상태로 만들고, 적에게 자신의 공격 50％만큼의 일반 추가 피해를 5회 주며, 자신의 체력을 100％만큼 회복한다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69b447ad8a33af3413e6a5a672cc50b01fa499fbccdb7bb793e3d3dc79c38c0e"
+      ],
+      "observation_refs": [
+        "3d734d8d3aeb0ffbbf6525ebf5456467b1ec85362355f8689856a27871352ac1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "200",
+          "10",
+          "40",
+          "50",
+          "5",
+          "100",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0671363c0a886da3bf7e1515d07771dd37ae278ff1bc3451652671d699562fd6",
+      "source_jp": "ルナフォース2による自身へのバフ効果を再度付与し、敵に自身の攻撃160％分のダメージ。さらに10ターンの間、自身の最大体力24％分の反撃状態にし、敵に自身の攻撃30％分の通常追加ダメージ×5回、自身の体力60％分回復。\n[クールタイム：50ターン]",
+      "source_sha256": "660b0c9b8f284c7b600ccf8ae05fb97f80ffa5f08cbaa51c1fa06c07f012091b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12081/level:2/effect_description"
+      ],
+      "translation_ko": "루나 포스 2에 의한 자신의 버프 효과를 다시 부여하고, 적에게 자신의 공격 160％만큼의 피해를 준다. 또한 10턴 동안 자신을 최대 체력 24％만큼의 반격 상태로 만들고, 적에게 자신의 공격 30％만큼의 일반 추가 피해를 5회 주며, 자신의 체력을 60％만큼 회복한다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69b447ad8a33af3413e6a5a672cc50b01fa499fbccdb7bb793e3d3dc79c38c0e"
+      ],
+      "observation_refs": [
+        "4c91d8eb812e5273b1080e227523bbfc4cbfa08267488efbf1f8f1edccc2037c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "160",
+          "10",
+          "24",
+          "30",
+          "5",
+          "60",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8361b66b8ba159434b03628b93ea1b03754c7a3bf9e34d9127d6822cfbee1182",
+      "source_jp": "ルナフォース2による自身へのバフ効果を再度付与し、敵に自身の攻撃190％分のダメージ。さらに10ターンの間、自身の最大体力36％分の反撃状態にし、敵に自身の攻撃45％分の通常追加ダメージ×5回、自身の体力90％分回復。\n[クールタイム：50ターン]",
+      "source_sha256": "2423777a887184db4d323fd9158552edf0b659a64d8f12089ad32179705eb79b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12081/level:5/effect_description"
+      ],
+      "translation_ko": "루나 포스 2에 의한 자신의 버프 효과를 다시 부여하고, 적에게 자신의 공격 190％만큼의 피해를 준다. 또한 10턴 동안 자신을 최대 체력 36％만큼의 반격 상태로 만들고, 적에게 자신의 공격 45％만큼의 일반 추가 피해를 5회 주며, 자신의 체력을 90％만큼 회복한다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69b447ad8a33af3413e6a5a672cc50b01fa499fbccdb7bb793e3d3dc79c38c0e"
+      ],
+      "observation_refs": [
+        "ca9542bba96802302195a5251338a2e1aa69a2bc2e7802088ce1ab45e2115562"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "190",
+          "10",
+          "36",
+          "45",
+          "5",
+          "90",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6787639bd5e06b2bea47a36792267258779f9bfce8cc6f97058ddb49d40bb4c7",
+      "source_jp": "ルナフォース2による自身へのバフ効果を再度付与し、敵に自身の攻撃170％分のダメージ。さらに10ターンの間、自身の最大体力28％分の反撃状態にし、敵に自身の攻撃35％分の通常追加ダメージ×5回、自身の体力70％分回復。\n[クールタイム：50ターン]",
+      "source_sha256": "6339025bc5cc5c8584614c21e1c8bb1562f4eca973ee26e832b77aeb7d8c0570",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12081/level:3/effect_description"
+      ],
+      "translation_ko": "루나 포스 2에 의한 자신의 버프 효과를 다시 부여하고, 적에게 자신의 공격 170％만큼의 피해를 준다. 또한 10턴 동안 자신을 최대 체력 28％만큼의 반격 상태로 만들고, 적에게 자신의 공격 35％만큼의 일반 추가 피해를 5회 주며, 자신의 체력을 70％만큼 회복한다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "69b447ad8a33af3413e6a5a672cc50b01fa499fbccdb7bb793e3d3dc79c38c0e"
+      ],
+      "observation_refs": [
+        "d31737e1611e17de6c3ccbc0e386f9871302470466da24e22e14f67cb3f8cc57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "170",
+          "10",
+          "28",
+          "35",
+          "5",
+          "70",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

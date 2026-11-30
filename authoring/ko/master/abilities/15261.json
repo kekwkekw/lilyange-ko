@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5e2554dd54fb6a0855ba9a628aa949c63cee18bfe904a25922bc43dd82010b8c",
+      "source_jp": "ピュアダックハンティング",
+      "source_sha256": "b7ed154e62ca4ee7ad31772c3c0b711d8d9505f9d59152c32b220aa8091bc7c9",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15261/level:1/ability_name",
+        "ability:15261/level:2/ability_name",
+        "ability:15261/level:3/ability_name",
+        "ability:15261/level:4/ability_name",
+        "ability:15261/level:5/ability_name",
+        "ability:15261/level:6/ability_name"
+      ],
+      "translation_ko": "퓨어 덕 헌팅",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7ed154e62ca4ee7ad31772c3c0b711d8d9505f9d59152c32b220aa8091bc7c9"
+      ],
+      "observation_refs": [
+        "2a4a9e83fb8468c07044c382a07ef965c3957d77b3ca9e96b3f97e13f3d86632",
+        "39a1986682287a40817a0d04402574c39f1866c113dae3b32464818ce0030d9f",
+        "7e22039abc6cf55c433d0e9ff0cac5f857e49976a76f6ef4a4afbb249d5c4a15",
+        "825c5a97bd10439422eb6424cdd383d2241359e9b052cf3def9ee3ace56c00ac",
+        "9325202c879a805bfe04832b7b953db7f36994e4ca4ecb8fcbe8cbcc4bd812ea",
+        "aa664e232e4e8fdd91b7cbfb2bb6ca4d7295b5e0c2f3cace627cfe81d319fe70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4ff5a2094522f47891127f1391c6ed07ec210a2e870af1208acfa3668a0d50e",
+      "source_jp": "ルナストライク前、自身にバリアが付与されている場合、下記の効果を発動。\n・自身の会心率+25%。28ターン継続。重複可。(最大120%)\n・攻撃対象の攻撃耐性-7%。8ターン継続。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、対象が魅了状態の場合、\n自身の攻撃×自身の会心率×180％の追加ダメージ×2。\n[クールタイム：70ターン]",
+      "source_sha256": "1d150680e4678495c89ab3c2cdbf5ddcbae66261589f897d04411e3af43b802b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15261/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신에게 보호막이 부여되어 있을 경우 아래 효과를 발동.\n・자신의 치명률+25%. 28턴 지속. 중첩 가능. (최대 120%)\n・공격 대상의 공격 내성-7%. 8턴 지속.\n적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 대상이 매료 상태일 경우,\n자신의 공격×자신의 치명률×180％의 추가 피해×2.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a626750ea3b76614b26d52ab5ebe1f9a6b8d5c4e44fd1cec892d6d92c4309ed8"
+      ],
+      "observation_refs": [
+        "06bf9fa3ef5b6b47b0c7610c9f091472e1b28955c99388e32a3f43c1ffd27e4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "28",
+          "120",
+          "7",
+          "8",
+          "190",
+          "180",
+          "2",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b0d1212d9c1220d2c70cb17c75316ef5a13a5fd94b2c429a02c75e2268cdb2d5",
+      "source_jp": "ルナストライク前、自身にバリアが付与されている場合、下記の効果を発動。\n・自身の会心率+30%。28ターン継続。重複可。(最大120%)\n・攻撃対象の攻撃耐性-8%。8ターン継続。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、対象が魅了状態の場合、\n自身の攻撃×自身の会心率×200％の追加ダメージ×2。\n[クールタイム：70ターン]",
+      "source_sha256": "f1a97c065c91b9d01551dddc0a5f77f00f0415741c43a3e090987ef7eaf49d67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15261/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신에게 보호막이 부여되어 있을 경우 아래 효과를 발동.\n・자신의 치명률+30%. 28턴 지속. 중첩 가능. (최대 120%)\n・공격 대상의 공격 내성-8%. 8턴 지속.\n적에게 자신의 공격 200％만큼의 피해.\n루나 스트라이크 후, 대상이 매료 상태일 경우,\n자신의 공격×자신의 치명률×200％의 추가 피해×2.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a626750ea3b76614b26d52ab5ebe1f9a6b8d5c4e44fd1cec892d6d92c4309ed8"
+      ],
+      "observation_refs": [
+        "1d62d4be1e3f4ac0219dc86e54aa0e9c161c1e001db68b296690fdb4f0949e0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "28",
+          "120",
+          "8",
+          "8",
+          "200",
+          "200",
+          "2",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb2f03717d0c7193cf1b3e6f4651799818cac37b359bd1818aaf8aaa0d939709",
+      "source_jp": "ルナストライク前、自身にバリアが付与されている場合、下記の効果を発動。\n・自身の会心率+20%。28ターン継続。重複可。(最大120%)\n・攻撃対象の攻撃耐性-6%。8ターン継続。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、対象が魅了状態の場合、\n自身の攻撃×自身の会心率×160％の追加ダメージ×2。\n[クールタイム：70ターン]",
+      "source_sha256": "a92caf7739c36cc042bc4db2861a5a11ae3c9ce09c014aedcf64c57310c76212",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15261/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신에게 보호막이 부여되어 있을 경우 아래 효과를 발동.\n・자신의 치명률+20%. 28턴 지속. 중첩 가능. (최대 120%)\n・공격 대상의 공격 내성-6%. 8턴 지속.\n적에게 자신의 공격 180％만큼의 피해.\n루나 스트라이크 후, 대상이 매료 상태일 경우,\n자신의 공격×자신의 치명률×160％의 추가 피해×2.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a626750ea3b76614b26d52ab5ebe1f9a6b8d5c4e44fd1cec892d6d92c4309ed8"
+      ],
+      "observation_refs": [
+        "477236f03badb3d00ecb446a42a07da8d6a8bd2436ce1036529cf0cdbfcdcbf7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "28",
+          "120",
+          "6",
+          "8",
+          "180",
+          "160",
+          "2",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23bf9c346343f3c4b9e75979aebfc5f2d619c69e8e13b2289079d734d4ba6cd4",
+      "source_jp": "ルナストライク前、自身にバリアが付与されている場合、下記の効果を発動。\n・自身の会心率+16%。28ターン継続。重複可。(最大120%)\n・攻撃対象の攻撃耐性-4.5%。8ターン継続。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、対象が魅了状態の場合、\n自身の攻撃×自身の会心率×120％の追加ダメージ×2。\n[クールタイム：70ターン]",
+      "source_sha256": "1fe0063a53b4eed64fe0469825b5e3b01dc3b43de9b6e63bcccf76417d8b2e7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15261/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신에게 보호막이 부여되어 있을 경우 아래 효과를 발동.\n・자신의 치명률+16%. 28턴 지속. 중첩 가능. (최대 120%)\n・공격 대상의 공격 내성-4.5%. 8턴 지속.\n적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 대상이 매료 상태일 경우,\n자신의 공격×자신의 치명률×120％의 추가 피해×2.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a626750ea3b76614b26d52ab5ebe1f9a6b8d5c4e44fd1cec892d6d92c4309ed8"
+      ],
+      "observation_refs": [
+        "6c2328f6b6e2f8c58c7aa7a791a3e32866e49485b14b7ef67afa136164f1e45c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "28",
+          "120",
+          "4.5",
+          "8",
+          "160",
+          "120",
+          "2",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d571d25d80ab72804b754fd3976b49d615823b52844d8567b8b9bd8fd73dd84",
+      "source_jp": "ルナストライク前、自身にバリアが付与されている場合、下記の効果を発動。\n・自身の会心率+14%。28ターン継続。重複可。(最大120%)\n・攻撃対象の攻撃耐性-4%。8ターン継続。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、対象が魅了状態の場合、\n自身の攻撃×自身の会心率×100％の追加ダメージ×2。\n[クールタイム：70ターン]",
+      "source_sha256": "e536749d8fd036e9c18464e6aa47a99cc81620b595a375ae05568fc8a38376ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15261/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신에게 보호막이 부여되어 있을 경우 아래 효과를 발동.\n・자신의 치명률+14%. 28턴 지속. 중첩 가능. (최대 120%)\n・공격 대상의 공격 내성-4%. 8턴 지속.\n적에게 자신의 공격 150％만큼의 피해.\n루나 스트라이크 후, 대상이 매료 상태일 경우,\n자신의 공격×자신의 치명률×100％의 추가 피해×2.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a626750ea3b76614b26d52ab5ebe1f9a6b8d5c4e44fd1cec892d6d92c4309ed8"
+      ],
+      "observation_refs": [
+        "923cde0d9c076e4de2de0522ee78dca684b0c6c112b9d6b46b81eba12004581c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "28",
+          "120",
+          "4",
+          "8",
+          "150",
+          "100",
+          "2",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b657e339d83e31a6717bb6b10f0113d21939220fa522f0271068a7d19045b4c6",
+      "source_jp": "ルナストライク前、自身にバリアが付与されている場合、下記の効果を発動。\n・自身の会心率+18%。28ターン継続。重複可。(最大120%)\n・攻撃対象の攻撃耐性-5%。8ターン継続。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、対象が魅了状態の場合、\n自身の攻撃×自身の会心率×140％の追加ダメージ×2。\n[クールタイム：70ターン]",
+      "source_sha256": "1d0b2af05e7af7c69edf03ff8ece2d0fb4579fd579c059958577831183341aae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15261/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신에게 보호막이 부여되어 있을 경우 아래 효과를 발동.\n・자신의 치명률+18%. 28턴 지속. 중첩 가능. (최대 120%)\n・공격 대상의 공격 내성-5%. 8턴 지속.\n적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 대상이 매료 상태일 경우,\n자신의 공격×자신의 치명률×140％의 추가 피해×2.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a626750ea3b76614b26d52ab5ebe1f9a6b8d5c4e44fd1cec892d6d92c4309ed8"
+      ],
+      "observation_refs": [
+        "dadeaf6d45b2d8501892f84424934793005a6a91e4ad1f8edeaa8c8f9804a8c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "28",
+          "120",
+          "5",
+          "8",
+          "170",
+          "140",
+          "2",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0c371039965198860d37ceb7b99678650db92b071e0bc3c735732171ced929c0",
+      "source_jp": "ノーベター",
+      "source_sha256": "fe8d7a52855cfaa7612f9b70bc0dbdea24b5628e67460f06e0a6767b82d5b9e8",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10072/level:1/ability_name",
+        "ability:10072/level:10/ability_name",
+        "ability:10072/level:2/ability_name",
+        "ability:10072/level:3/ability_name",
+        "ability:10072/level:4/ability_name",
+        "ability:10072/level:5/ability_name",
+        "ability:10072/level:6/ability_name",
+        "ability:10072/level:7/ability_name",
+        "ability:10072/level:8/ability_name",
+        "ability:10072/level:9/ability_name"
+      ],
+      "translation_ko": "노 베터",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2f4b878404325c90a2b2c604284be74d215cc458496ba71e18926820bf756e74",
+        "54216cd6abc71ff5d7269f208abd582cfa81db8cf7459c454add032d79db2eeb",
+        "66127d32be7d52e6d4558575c452c04ec322dfd719adb401a7088d472f8d1e81",
+        "99766e1000f274f13518a0cbf6c98da98b0fc54ec30330fcbf6b692f0759b81e",
+        "a1033227f9363fa6a2f675ff748a1c6a96e14a47928c6f01ad0b94fba0b9aa9c",
+        "a71c0d5faa0d89b398fb8735fcf0abf4033896099e27ff4391ce00f7a443c3da",
+        "c8063f3afdedbcc1968c368102b3bc41046623688960bed972e6b93d7b45c9b6",
+        "d432a1554c2176150a45ec8fde62c0549fd29f150f9b45166b84ee2ad88830db",
+        "ecf985d129c24e23f2947b6a62210ae0cc63d9b97a8d7ea29b4d2179109bcdb8",
+        "f424cd22063b7d712b08d43ee473a030e0c30fc1ef8b27dcb6ab512fa435cbad",
+        "f9ead35859944c7b2abc56f73bdf0768c44ba5b2df463aff81b6d7ff08041f90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "742305d43d0b1adcb596bc92fb0ae053b245a35900b83100d6a270b040e24dad",
+      "source_jp": "戦闘開始後、自身に3連撃効果、永続。",
+      "source_sha256": "ac015f0a26e8eaca4a5eaf4b20aa9f2595040cb09b24604ad72a33d3c96c86a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:1/effect_description",
+        "ability:10072/level:10/effect_description",
+        "ability:10072/level:2/effect_description",
+        "ability:10072/level:3/effect_description",
+        "ability:10072/level:4/effect_description",
+        "ability:10072/level:5/effect_description",
+        "ability:10072/level:6/effect_description",
+        "ability:10072/level:7/effect_description",
+        "ability:10072/level:8/effect_description",
+        "ability:10072/level:9/effect_description"
+      ],
+      "translation_ko": "전투시작 후 자신 3연격, 영구.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3ce4bf04426e20332f60de6029c1b31158163b07aa4804301b23e538b3b30389",
+        "47b15a1116722b3d127f66984af7fdda025d96ccc22ce2df0d0a9a3af90eb31e",
+        "58dd25b91c99420b7ac3dd8485ae99549d29575197ce61c3fe16916aead1b08c",
+        "8618074a2b78a3b3c6af14484fa855c926446553e4d8a1c65a577d935d3992da",
+        "af552dfa5ce42e1da5c9948fff495bcdae56f4b7a0f94f614ebf434a3fc450aa",
+        "b7daaf844c1b1057c27b70ec549e45a0e62b4f2940f06e1c85ff073844319a00",
+        "cd889ba3703ed8c27f83b09d30294bb54604ed470549e264fa5169db60f6445e",
+        "ce9867c09d6ca18c25ef703ffff6c3c4dd89cf9b5975d3a3f79dda16b487011c",
+        "eaaf1363ff032d8cd3fca1f274c8977cb3a38bdd7bda2ed253e90f504e7d5ad0",
+        "eee5b4c8a7acc7a13e9a8014ec69ef5e7c800f3e37e98a806749c5d6806a0e48",
+        "fc91201d0575da9c4c42d0a49ff8338b381e406604fdc172ee5040c7bc914154"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0ed40c0c9dbb7925dffb802810731585c433d390cee178b2fb515f03373a6828",
+      "source_jp": "通常行動後、敵に敵の体力1.2％分の猛毒効果。さらにその敵の攻撃-4.5％、5ターン継続。",
+      "source_sha256": "44020642a1894e11c3a70fc367109a2664ee3bba8f4191aaa5dac505db94b441",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 1.2% 맹독, 공격-4.5%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4a5d05cf268cb72507781af108082327f3b2c0c66738f595260c6313957cf067"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.2",
+          "4.5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "decbd442d5681f5fba38e86497e8e86bc69cc616f2b959430c58c832f647b812",
+      "source_jp": "通常行動後、敵に敵の体力1％分の猛毒効果。さらにその敵の攻撃-4％、5ターン継続。",
+      "source_sha256": "e885ba71a0713a4b252e6b71beafaf16ec85711c75c86ff8df9d28224c2a334f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 1% 맹독, 공격-4%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "61eaf3305484ce0e5775e02f534ab75434bc500d535df4963c343aed1fcf6853"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "4",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "05029712ae89760ee489d968fd8c056071665001c18e5652a4dd01b928879f48",
+      "source_jp": "通常行動後、敵に敵の体力1.6％分の猛毒効果。さらにその敵の攻撃-5.5％、5ターン継続。",
+      "source_sha256": "6ac085bf5879b55d5f3d46b1bd5890f02e45fcc3a3a572f5aa8ed00d99ce9902",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 1.6% 맹독, 공격-5.5%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "266cead5b1c6cf005ec18e3cc2eab4eaf5fa054d78762f69147ba5f1ada895f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.6",
+          "5.5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "23d5883fb4a8dc248136bea69d040c9cb0142ec2eefcfecc16853951d04e1d9e",
+      "source_jp": "通常行動後、敵に敵の体力3.4％分の猛毒効果。さらにその敵の攻撃-9％、5ターン継続。",
+      "source_sha256": "943e7059e7e23884a7b9826d68407775508f79551977a0a399765dbe182a1189",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 3.4% 맹독, 공격-9%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2fa80a3680226867966bae9118698744feb766a898430fe4fd9282539de449fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.4",
+          "9",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cb9b6f9eaf566cab5634cbb3d64f39466e9f1bbfb6ca34e53b5873e83e3343cd",
+      "source_jp": "通常行動後、敵に敵の体力3％分の猛毒効果。さらにその敵の攻撃-8％、5ターン継続。",
+      "source_sha256": "0888c3d57334666582b95823913a9cd84677d0fd6991c0ba49a50de79c672d12",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 3% 맹독, 공격-8%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "55aa62d9805a600f245fc3000e6e27a0b7f1b72bef9b8e086d2d72d3b90e8e9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aee8acf990f430ea126847731ddfbde63f0440613be603443e14d887c44760bc",
+      "source_jp": "通常行動後、敵に敵の体力1.8％分の猛毒効果。さらにその敵の攻撃-6％、5ターン継続。",
+      "source_sha256": "cfa41a1076349fddd0ed0bd146dbab049c7d00db7155a053263fdedd760a22e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 1.8% 맹독, 공격-6%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a55b433e1ca0cd6f8ca9252b528b3606c940c0299358374667db0b4f079fd99c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.8",
+          "6",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6c905665995631254548e76acf9a5dbcae854a029a7f03b55609352fe7d10ade",
+      "source_jp": "通常行動後、敵に敵の体力1.4％分の猛毒効果。さらにその敵の攻撃-5％、5ターン継続。",
+      "source_sha256": "aff5b680cf12b597aeb4470aa78e91bf77f21255c281b1476bfde7fa3698a91f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 1.4% 맹독, 공격-5%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a67ab0860e78d76e0906e6d83ebcf9508eb2ab80c89fc3b61473d04ed95b585a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.4",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f68bd334f79f787302eef5682b47cccbf0d1c6e75f2bbefdf6959a01ad19e93b",
+      "source_jp": "通常行動後、敵に敵の体力2.6％分の猛毒効果。さらにその敵の攻撃-7％、5ターン継続。",
+      "source_sha256": "406295d39b839a6078da810fbfb5b3aa4785acb40fe26e330631cc7627c845de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 2.6% 맹독, 공격-7%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c2afaa87c9f6aa14a3dd86fcbb85051e57bb5f33a741464bc6177a9e9fb15ecc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.6",
+          "7",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "893d15ab0ff863608a86170c815426b8f812278a27b2810fea5fe55dcd318f25",
+      "source_jp": "通常行動後、敵に敵の体力3.8％分の猛毒効果。さらにその敵の攻撃-10％、5ターン継続。",
+      "source_sha256": "eb12eaff254defbfc439cfc7971208bb7d70a03e900b5d81408efd1dfffbbc6b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 3.8% 맹독, 공격-10%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d44e53cc6ef4674a34ab79009f7ee672a552670da82f3eb05957ca33b7cceec9",
+        "fab83e4c2d84b37122ba7b50a1bd5f4b0c9d1fbba95a7a16cf73e46ec05f7e85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.8",
+          "10",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e86812190d46ddc4db859a4f72a4569099d797b4dc507044b2a4f3b770898f8a",
+      "source_jp": "通常行動後、敵に敵の体力2.2％分の猛毒効果。さらにその敵の攻撃-6.5％、5ターン継続。",
+      "source_sha256": "66c8749165f47278258ad8ae16515eaf68a444f07b2807c4b1545a00196e1ab7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10072/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 적 체력 2.2% 맹독, 공격-6.5%, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "dd6e08954e57f8376d3f9f6b0ad9dc424c95408c7b1cd2066b264819b62b3c4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "6.5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "75e2e27135207f553107ec351cd754f6c105b92f708ef5103230dce419d73579",
+      "source_jp": "ノーベター",
+      "source_sha256": "fe8d7a52855cfaa7612f9b70bc0dbdea24b5628e67460f06e0a6767b82d5b9e8",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10072/level:1/ability_name",
+        "ability:10072/level:10/ability_name",
+        "ability:10072/level:2/ability_name",
+        "ability:10072/level:3/ability_name",
+        "ability:10072/level:4/ability_name",
+        "ability:10072/level:5/ability_name",
+        "ability:10072/level:6/ability_name",
+        "ability:10072/level:7/ability_name",
+        "ability:10072/level:8/ability_name",
+        "ability:10072/level:9/ability_name"
+      ],
+      "translation_ko": "노 베터",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2f4b878404325c90a2b2c604284be74d215cc458496ba71e18926820bf756e74",
+        "54216cd6abc71ff5d7269f208abd582cfa81db8cf7459c454add032d79db2eeb",
+        "66127d32be7d52e6d4558575c452c04ec322dfd719adb401a7088d472f8d1e81",
+        "99766e1000f274f13518a0cbf6c98da98b0fc54ec30330fcbf6b692f0759b81e",
+        "a1033227f9363fa6a2f675ff748a1c6a96e14a47928c6f01ad0b94fba0b9aa9c",
+        "a71c0d5faa0d89b398fb8735fcf0abf4033896099e27ff4391ce00f7a443c3da",
+        "c8063f3afdedbcc1968c368102b3bc41046623688960bed972e6b93d7b45c9b6",
+        "d432a1554c2176150a45ec8fde62c0549fd29f150f9b45166b84ee2ad88830db",
+        "ecf985d129c24e23f2947b6a62210ae0cc63d9b97a8d7ea29b4d2179109bcdb8",
+        "f424cd22063b7d712b08d43ee473a030e0c30fc1ef8b27dcb6ab512fa435cbad",
+        "f9ead35859944c7b2abc56f73bdf0768c44ba5b2df463aff81b6d7ff08041f90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "61605784c09978d3b7df0a646c48ec9133cd416ee3e9a267f3c463363d1ace3e",
+      "source_jp": "アンストッパブル・ディール",
+      "source_sha256": "0f1e59fc45db6a8ad711a97624e7a266bbb16ef839d3b9d73101c7a4c2ada8ef",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12051/level:1/ability_name",
+        "ability:12051/level:2/ability_name",
+        "ability:12051/level:3/ability_name",
+        "ability:12051/level:4/ability_name",
+        "ability:12051/level:5/ability_name",
+        "ability:12051/level:6/ability_name"
+      ],
+      "translation_ko": "언스토퍼블 딜",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "069f41e7fb15059bf80b02eaf5f7b51ed81101c11a97628928e62262af5dda12",
+        "16e6099e57abfc0db20df5ebe40a27b2dd7933093a5c0be8d465fb3a77723083",
+        "1efa35180e5c10e59959130f2d3fc887d843c28982591ad89ecf5ffbaf49824a",
+        "4d70e2e1af20a4f1ca4d2edbf33829061a0e5b635ec076cc1011061a2f89ed33",
+        "68cd720860942d43fb6cba3dadb0f45919283766fee666e2378ba52ecde2dc47",
+        "7923c670760e3f6c0120df8ef054413768ccf0fe606fd6133b4db41253a9bbe8",
+        "9e485563ef9a67b6f340a7a6f15e01e62edba8a73e03cd39c730e31f62640093"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dbcd584d5dd1b9a99eac92f8d5b98b7a6eb30b270bce4e4c8dca374e963b3917",
+      "source_jp": "アンストッパブル・ディール",
+      "source_sha256": "0f1e59fc45db6a8ad711a97624e7a266bbb16ef839d3b9d73101c7a4c2ada8ef",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12051/level:1/ability_name",
+        "ability:12051/level:2/ability_name",
+        "ability:12051/level:3/ability_name",
+        "ability:12051/level:4/ability_name",
+        "ability:12051/level:5/ability_name",
+        "ability:12051/level:6/ability_name"
+      ],
+      "translation_ko": "언스토퍼블 딜",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "069f41e7fb15059bf80b02eaf5f7b51ed81101c11a97628928e62262af5dda12",
+        "16e6099e57abfc0db20df5ebe40a27b2dd7933093a5c0be8d465fb3a77723083",
+        "1efa35180e5c10e59959130f2d3fc887d843c28982591ad89ecf5ffbaf49824a",
+        "4d70e2e1af20a4f1ca4d2edbf33829061a0e5b635ec076cc1011061a2f89ed33",
+        "68cd720860942d43fb6cba3dadb0f45919283766fee666e2378ba52ecde2dc47",
+        "7923c670760e3f6c0120df8ef054413768ccf0fe606fd6133b4db41253a9bbe8",
+        "9e485563ef9a67b6f340a7a6f15e01e62edba8a73e03cd39c730e31f62640093"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "391d57762a878e80b293f5e1ce0dc061066780ee4c30e05de204bb2691e3b0b7",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに自身の攻撃150％分の通常追加ダメージ。会心発生時、この追加ダメージは2倍になる。自身の体力が50％以下の場合、自身の回避と会心率+30％、14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "e3e41b78aa11e95bf3d539c7988125faa4159768a23689a4e01c9dfa3052ac14",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12051/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 자신의 공격력 150%만큼의 일반 추가 피해. 치명타 발생 시, 이 추가 피해는 2배가 된다. 자신의 체력이 50% 이하인 경우, 자신의 회피와 치명률+30%, 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ecb1bbb1140ca60b595906d2e4d8013e358a11c7d1aae6731f1a6b8dde1cce0"
+      ],
+      "observation_refs": [
+        "447b998ba0a4fff680c485bc77ecd9459777a2a0387fa4228757ad421da6b209"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "2",
+          "50",
+          "30",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4e112ecc94b1bfcae516a8e8f6ba97e5f1b27aebace40da9d59a02863f8d348",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに自身の攻撃105％分の通常追加ダメージ。会心発生時、この追加ダメージは2倍になる。自身の体力が50％以下の場合、自身の回避と会心率+21％、14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "94add1ef9ba5866689f5de6f6b2f2719f9aca3ad98465697f856b8a23e9b512a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12051/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 자신의 공격력 105%만큼의 일반 추가 피해. 치명타 발생 시, 이 추가 피해는 2배가 된다. 자신의 체력이 50% 이하인 경우, 자신의 회피와 치명률+21%, 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ecb1bbb1140ca60b595906d2e4d8013e358a11c7d1aae6731f1a6b8dde1cce0"
+      ],
+      "observation_refs": [
+        "6b7be2560e9856473c1228ddb91a5081224885ec6266e4bf60e3f8ff3447eb19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "105",
+          "2",
+          "50",
+          "21",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0e71f4402e85f5518aae72e6706e4488e09086f74367ffcda641faec21deb5f3",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに自身の攻撃90％分の通常追加ダメージ。会心発生時、この追加ダメージは2倍になる。自身の体力が50％以下の場合、自身の回避と会心率+18％、14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "e2eaf4ad45c302c3818b70e32c97ccda66defefa5811b86444bc0991f30c4e7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12051/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 자신의 공격력 90%만큼의 일반 추가 피해. 치명타 발생 시, 이 추가 피해는 2배가 된다. 자신의 체력이 50% 이하인 경우, 자신의 회피와 치명률+18%, 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ecb1bbb1140ca60b595906d2e4d8013e358a11c7d1aae6731f1a6b8dde1cce0"
+      ],
+      "observation_refs": [
+        "9dbfc58019d973046b26a0f84f3eb4450f2bbf546641e88e0c3d06751d0d10b3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "90",
+          "2",
+          "50",
+          "18",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1d0a9369ee1738e426e89f7b76726097d684b1b542c6e7a62ced48403c8cc4d7",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに自身の攻撃120％分の通常追加ダメージ。会心発生時、この追加ダメージは2倍になる。自身の体力が50％以下の場合、自身の回避と会心率+24％、14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "c84936518fb3f73948dd860abca0adc281b96034ba1628dbc77dcee750dd5d18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12051/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 자신의 공격력 120%만큼의 일반 추가 피해. 치명타 발생 시, 이 추가 피해는 2배가 된다. 자신의 체력이 50% 이하인 경우, 자신의 회피와 치명률+24%, 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ecb1bbb1140ca60b595906d2e4d8013e358a11c7d1aae6731f1a6b8dde1cce0"
+      ],
+      "observation_refs": [
+        "bbe28c5b30d64e2a702ab4abd7dc6a4b72363de17e4a850f58e3fffd25e8b81d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "120",
+          "2",
+          "50",
+          "24",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a1e34aeaadf919f742763d9e968ae4b653e1a395c59066ddc8491347ce609c9",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに自身の攻撃75％分の通常追加ダメージ。会心発生時、この追加ダメージは2倍になる。自身の体力が50％以下の場合、自身の回避と会心率+15％、14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "f0edb4716ebd936c6859a414fac4dac40f75eb726e801762ac4fc0de868164dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12051/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 자신의 공격력 75%만큼의 일반 추가 피해. 치명타 발생 시, 이 추가 피해는 2배가 된다. 자신의 체력이 50% 이하인 경우, 자신의 회피와 치명률+15%, 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ecb1bbb1140ca60b595906d2e4d8013e358a11c7d1aae6731f1a6b8dde1cce0"
+      ],
+      "observation_refs": [
+        "c3b8a362bca6d3b74c8f758d956416301727316d2831952b6222751aefef8490"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "75",
+          "2",
+          "50",
+          "15",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "978794caedef83e0ad059c8578ac2281e398657f30ac819d55858f7f8b952182",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに自身の攻撃135％分の通常追加ダメージ。会心発生時、この追加ダメージは2倍になる。自身の体力が50％以下の場合、自身の回避と会心率+27％、14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "51d2e8cccd2b454789adfd2366ff9452d1d05c9d979387877bd243dcca960cd4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12051/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 자신의 공격력 135%만큼의 일반 추가 피해. 치명타 발생 시, 이 추가 피해는 2배가 된다. 자신의 체력이 50% 이하인 경우, 자신의 회피와 치명률+27%, 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0ecb1bbb1140ca60b595906d2e4d8013e358a11c7d1aae6731f1a6b8dde1cce0"
+      ],
+      "observation_refs": [
+        "faa75d01b5262ce3ab4f1e41b8ef25dc4cadb35f5d86e0fb27ac0581d2fcadff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "135",
+          "2",
+          "50",
+          "27",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

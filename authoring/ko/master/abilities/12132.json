@@ -1,0 +1,693 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "31480611e692ac94f2e290d4d9e18246d496c87bce5a537f6993e5db5597acc7",
+      "source_jp": "シーサイド・センス",
+      "source_sha256": "257b1e61c3e28c0642102f0337cd8196cedaa9835428a058c157cc02be9b1245",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12132/level:1/ability_name",
+        "ability:12132/level:10/ability_name",
+        "ability:12132/level:2/ability_name",
+        "ability:12132/level:3/ability_name",
+        "ability:12132/level:4/ability_name",
+        "ability:12132/level:5/ability_name",
+        "ability:12132/level:6/ability_name",
+        "ability:12132/level:7/ability_name",
+        "ability:12132/level:8/ability_name",
+        "ability:12132/level:9/ability_name"
+      ],
+      "translation_ko": "시사이드 센스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "257b1e61c3e28c0642102f0337cd8196cedaa9835428a058c157cc02be9b1245"
+      ],
+      "observation_refs": [
+        "006f46f64ff8ab17eed542976052609c8d8f017d7a041ceff7c7491836617823",
+        "0cc4ad001cf3332e63c0012c76a2f307be1f39eae284066f81f8808df10040f8",
+        "57c28374a5e6c8ccf3aa39cd0d60a9ea10c219393712b860c6d937978db96997",
+        "59b876233a77d494dcd3831cd8e9608f08ed910965eb5c7b28fed37d94ac98f2",
+        "8a800ff93d47592dc4b1fa744dec9d849be77bfa5812bd9caf04c4d5115dd76e",
+        "af7f41579feca1983cb3005ea005eef938f240d5b1c4eae3df6720c51b1af4cc",
+        "b0004fc147fb5b3ac13b6a5304f8dd9256b4ddbe0a3c11671d803ee6dedf6e6d",
+        "b8fd9198e000b1347f173bf557d5864a0663cf5e0fe9acf3fff54501b0b960df",
+        "f7e4cd444a49a5e9d68fe6bfc076fae36ec5dda236d4ede20ee288cfa1ac7607",
+        "fc9fa8cd3c6d4f96ba5a957109211954f79ba64db41f60e2bb7862ed82168964"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "18bf6557449aedf056e5c40d9cfaefa3ea825a9c0c1ca1a68713c4cb0b6be7af",
+      "source_jp": "被ダメージ前、自身に自身の最大体力15％分のバリア、1ターン継続。さらに攻撃してきた敵に7％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "c96606d5296111e940e8f8d0297755c42f8e85a7b84c5bd1caf34dc31d9f48ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 15%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 7% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "35d9f19dd114ac8a990644444b0d9ce407b70b4f637c08b222eeed00b0515b3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "1",
+          "7",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c5f5a58f1a6a3a0d219a1129b614382a5cf7c1b9c2cbc4734c9db74a65404c4f",
+      "source_jp": "被ダメージ前、自身に自身の最大体力10％分のバリア、1ターン継続。さらに攻撃してきた敵に4.6％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "7485b5a9ba6ee26fa5cc59916397d3e46d48b911e3889cd6ef116b5c372306fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 10%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 4.6% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "3656605c6380e3bdef319ebf4467909d5a6e728755815ecbb98a1aadd767d653"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1",
+          "4.6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3e11f58780274ca9d46d15f384f16430b538f03319a3ae9b28e1b021fd966e33",
+      "source_jp": "被ダメージ前、自身に自身の最大体力9％分のバリア、1ターン継続。さらに攻撃してきた敵に4.2％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "074bb2407a835da652e9703e9c5f92b4220178698c86cad70fdb8bf1d4e2c101",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 9%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 4.2% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "4157573ae0c73946d1a15dd9143a3843793c381b17a552a5203c2f01de650022"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "1",
+          "4.2",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "97e4ebd24a10283f9fceba8c2614013e5582d2846be8400808971ec39123b62e",
+      "source_jp": "被ダメージ前、自身に自身の最大体力13％分のバリア、1ターン継続。さらに攻撃してきた敵に5.8％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "f7bdf8d25742f3389f432d30f61402e73d120e9ae82b6321643cd5d6f9c0eda5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 13%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 5.8% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "59ebc11e565a3acf92c61ff88b243fd3c644adac5393ea33bf47495e33a18272"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "1",
+          "5.8",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b958cb03f2bfec0c12be97eff96a499a76c96a9691f6b4c7aff98701434efc3",
+      "source_jp": "被ダメージ前、自身に自身の最大体力14％分のバリア、1ターン継続。さらに攻撃してきた敵に6.4％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "848345a4e6fb09f34d59f04135175fe64b90c7b5a23c99bdd2f8a02111929ad1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 14%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 6.4% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "5ad5b6de54859fd1efd278a66d333dd47107714cad0f63f9962ac4092a32de0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "6.4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e2b56ac027f726093293f5b4a38d5c5f2d39a075624d131c8e962b76d57b6410",
+      "source_jp": "被ダメージ前、自身に自身の最大体力7％分のバリア、1ターン継続。さらに攻撃してきた敵に3.4％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "1c566f6f5752ae8c7b4568d8180a00021af2f19b6b3903db0dcfe1185b2c0d0b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 7%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 3.4% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "72b0f4c4b4541f7794c14a43208c5203bb3c0e23eb473f90e6e8dab9fee3e926"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "1",
+          "3.4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1cb78b63883422b29b1a9276e62dc905c656ce5ce745302a4a183da1c295ccef",
+      "source_jp": "被ダメージ前、自身に自身の最大体力12％分のバリア、1ターン継続。さらに攻撃してきた敵に5.4％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "301dc1b4785df944f5e52f45b9f0c58949846a10eff2c1244c9cb4d7f02e90c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 12%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 5.4% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "8a6bc942a133871fda180d17dbb474754d95f58169a5f3dfa811aed077460aec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "1",
+          "5.4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c6c679e24c37266ba4cf3e9f7bac2a0adb1e73098378dbf9adc82149931306d",
+      "source_jp": "被ダメージ前、自身に自身の最大体力11％分のバリア、1ターン継続。さらに攻撃してきた敵に5％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "5f171b285857324e8fee09ce5dfccd2b9624543174742502c9c12d6e49c37fc2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 11%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 5% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "8a6d9594517bf24da4061bacc81b913cf098115ad7c4b4be1fa50fd4aea71ca0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "1",
+          "5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cbcbe0238c7a415ca7bed0cfb22adf0115abb1476bc9c2bcd7a1210bb5c0fa96",
+      "source_jp": "被ダメージ前、自身に自身の最大体力6％分のバリア、1ターン継続。さらに攻撃してきた敵に3％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "d8923b4b91eb1ab4dffcb3b0be40ad3b06e0acc9b6650d8ec0de5c7213f11f61",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 6%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 3% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "aad8d7883bcbb180bdbff0d3315e965a9bd5e4d0171817f62e3a2013745d3b86"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1",
+          "3",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8d9cf3df7346f6e3e6a7cda119f065024f6e3106e02e93d93fc98a50e19cd5d2",
+      "source_jp": "被ダメージ前、自身に自身の最大体力8％分のバリア、1ターン継続。さらに攻撃してきた敵に3.8％の被ダメージ上昇を付与、6ターン継続。",
+      "source_sha256": "e0385c70a6cf4d6b8ce7f809a33f53881a1da6f08c555e8b1ced5eaaf4b1c626",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 자신의 최대 체력 8%만큼의 보호막을 부여한다. 1턴 지속. 추가로 공격한 적에게 받는 피해 3.8% 증가를 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6082789cb94f16ff5189dc12c69751b1173a50a11f360d9afb70ca729ba2404f"
+      ],
+      "observation_refs": [
+        "bb40af2d6c762cad5be880cf9dc8552b83f9d9c73ad597f9f4b78c4aa97e7d75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "1",
+          "3.8",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca20ed0a894a6ea902c3df43de06902e465d00bc9c287c468f85420cc591898f",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。",
+      "source_sha256": "043a7a4b1a85c365eae9ee083af5f4cdccb44924e919d8d5fbbee002e2ece022",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:1/effect_description",
+        "ability:12132/level:10/effect_description",
+        "ability:12132/level:2/effect_description",
+        "ability:12132/level:3/effect_description",
+        "ability:12132/level:4/effect_description",
+        "ability:12132/level:5/effect_description",
+        "ability:12132/level:6/effect_description",
+        "ability:12132/level:7/effect_description",
+        "ability:12132/level:8/effect_description",
+        "ability:12132/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시를 부여한다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0de8738cc90627cec1285648b542a7a34ae37c9b1772d53132ab01ca7b43e43"
+      ],
+      "observation_refs": [
+        "11a6e6d8e4fe6bd4c77c8ef9ae8cf6757eb61259ba206af0f7bcdb986b3010f0",
+        "1bb68f22ff46fe984ef381c7b1b5cfd20eda38a1d1107174c210e255b186d81d",
+        "1d01fe7158bbb9d8fb97c32014f02f5ca0a166eceb9bf57b11b71d71bd425edc",
+        "9b848038aae07baf54c99abc23e6d6f4632763d52736d18d090472bd7c42458e",
+        "ca5514a014e91728cf0a59c3f94ecb1060144add7cafe204d39a43439173a253",
+        "d94ae23b171e311918941487f4eed74f5889ef400bb792bda75537c17a325758",
+        "e14fe744f41719e1435d10e7983b672d9cbcdbe4a1f58fd46c6908e1247ee649",
+        "e51c34ef00a9079bbaa559eef816d575497609b6d2a3b9c81e114c218ed0b793",
+        "f7462c0416628c6b6e13549bee7048c0bec3a0509885ca16a29efac6f84f40da",
+        "fef994314ee850c5f01c7a6f8dde8e86ead9fb76d1ea49df429566833831d70b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7516cc670a3bb0ce0455694a6385299a3ac4c697ca6da6dd08ccb05f7cb37c63",
+      "source_jp": "挑発無視付与",
+      "source_sha256": "c15e5feead5b3d3a5c0e3da7dab9975273343fcfdc2a25fdc41558e56f9fd5e8",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12132/level:1/effect_name",
+        "ability:12132/level:10/effect_name",
+        "ability:12132/level:2/effect_name",
+        "ability:12132/level:3/effect_name",
+        "ability:12132/level:4/effect_name",
+        "ability:12132/level:5/effect_name",
+        "ability:12132/level:6/effect_name",
+        "ability:12132/level:7/effect_name",
+        "ability:12132/level:8/effect_name",
+        "ability:12132/level:9/effect_name"
+      ],
+      "translation_ko": "도발 무시 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c15e5feead5b3d3a5c0e3da7dab9975273343fcfdc2a25fdc41558e56f9fd5e8"
+      ],
+      "observation_refs": [
+        "2776ade9be272bdf6da7e7d5b72543631037f147fa15ea390e77a2ea57d89e0c",
+        "284c5cb44ef95961665aa87c2d925358b110a68d859b1f020bdcff4cc2aad3e4",
+        "3d00babf24ce73fe32f4310a11ed88a2bbbb3f698829e51557c2e2d70882a2e7",
+        "780a8de7574e1da36f88c2a0e8bf3bb23d7019a80f4de09979cde7196c8419d4",
+        "828eca57fc3ae620842d0dc1a6de01f47f243076e3316ea9d31b04de7eaf3f50",
+        "91385ee033a45089bf282350811e8691443ce33c65cf9326037224e5bf41bc37",
+        "c12c1b381ce345cd45ecfb973d2473256bbfe5d127dff22897745147d5119b56",
+        "d77f21cce3f899674cd5ffcab9fef42cfb100c6931befe56ec5420f32e5af22e",
+        "e10e0d3ef92d5aa35dab6810731f27fa648d26aac31c3cbf61c731a8b02cc4bf",
+        "e8e27da506ef254d4350bb10b262605350af5440f5204311c5f41c3ea7a4d35a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f9519e3549d50231851a77e9e9b8e9422648c902924488e9268bc99b00eaeff8",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの50％分アップ、2ターン継続。",
+      "source_sha256": "d01f163b4d1417f04011f252562c7f79d2cc9b40a02b0f3720a256f954c7e80a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 50%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "4fafa7ed9fea3d5d2508d08d99c2ffa0dd320f4dcb6c0ae66296f03e630deaf2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0eaa3911910d037f9eb9525833f125225eb18f60b26063538d1157404b9738ad",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの43％分アップ、2ターン継続。",
+      "source_sha256": "8bfbfaf92ad1d8ded0877a2944cc0755c951105ebddb82cc1740d27e4fb4401b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 43%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "61c5556082dad372ad7ab5e5edf51a564ec5ebceb4135d480b997123e7ac7d1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "43",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6e4e20cca431894fe5fb46ef0992d93ab2104c19523ad4a588fb1f48c25df3cc",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの46.5％分アップ、2ターン継続。",
+      "source_sha256": "493534dfd413f5c782f7aa1db082f24993416e6811b88e8dddd9735b07bc734f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 46.5%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "6d2802461bd476cc272e84c5ec2e08ee885a0b766fc0b7ca0bcd561137a0445c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d20cb7324443fdf08577e2e0aa9c221ebd19423ec835dbb0d345b8fd57580bc5",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの25％分アップ、2ターン継続。",
+      "source_sha256": "7ef75d758f0eefdd9b55ec8aec4750599673354485e3a8f0760cd95a539e9443",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 25%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "75165b483958a00bfb0014da7cf9f9beccb12d45c259035d1edba46846c9864c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8c59154817fd99bdddd42ffd6833240e79cf2fe5d3e70976f922fa40f25a523e",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの37.5％分アップ、2ターン継続。",
+      "source_sha256": "2945573af0192e5c005121ad7306f5f614d1771c0fa76769a6d785c39bfc013c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 37.5%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "874f6a1f78b16afe5482b4a2d714077877bf33575124586f0dcd7bccf02cb063"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c68cf918594cb79833f2b46eb82a8dc911e47695f32e2181d73c8f5efa11c68",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの30％分アップ、2ターン継続。",
+      "source_sha256": "409bbb95c50c0ec0b057be07adc6f960198a1da3d7872e2a67a6fa734caca579",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 30%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "92ecdc7f0f0ab200bccc6199537e8024084c32069f9e195c3755ff5d65689263"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a5d59dad667005fc8709f0846b5d5569006e98d14c3b7debb8b1860861b89e42",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの32.5％分アップ、2ターン継続。",
+      "source_sha256": "f86f0f22386b25eb6004938f504cf51e2b8a18f7460f9fff1e4008ab9df61eae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 32.5%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "94766c42bd552fa6d0f70399772ef5a002ccd33c9de59168c0a71ef799a15f5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "942a27cd2d5ff7a63f07c7a1e98a7b99bfe73d378b37b2c8a4b5ddcad33b7b3a",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの40％分アップ、2ターン継続。",
+      "source_sha256": "fe9ea3300bb05263c33d1469a56f7d6bbae5529cd4a8912d68a29f6015feaee2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 40%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "b3aa184e73a44cfded59332c05ec13e25b32ec4615b7ec5bbcee9944fd14ba43"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7bd037586290cda77d77522a240e1d8c5cdaefbfe3b4ba0acfb969e840f15e2e",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの27.5％分アップ、2ターン継続。",
+      "source_sha256": "783552ae62f77f370bc3c9e66ee40bc7a3fd9cf45ec886c91cc8f6404d7ef025",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 27.5%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "b8dc22f4e7ebf0871a6a72665e23f4410301f2801af59962355b5722be108ec6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7b48fdc5ba50d6efa46567733d78d13975522da53e4f0b5b86c14ec40c00fa18",
+      "source_jp": "支援対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの35％分アップ、2ターン継続。",
+      "source_sha256": "13ff3abaa2b54db9afd2c77159d45822a088f209dfa4f5f13df4203789331872",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12132/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력, 치명률, 치명타 피해를 자신의 공격력, 치명률, 치명타 피해의 35%만큼 증가시킨다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33f3afd49ac2217752ad74a074217392bfdffa5d56505dc1e1e40de2a478ade2"
+      ],
+      "observation_refs": [
+        "d964bb62971bc5cda4a229ef76ce1498e07a7c08c7d6e0a4c7ddf79333f43cdc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

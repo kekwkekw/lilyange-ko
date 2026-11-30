@@ -1,0 +1,474 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "59ad387db66324f579d81467e76dcf8fb5f1ab51563a34325e4ca88ad3768beb",
+      "source_jp": "見えざる一閃",
+      "source_sha256": "ae038bdbee654faa2ba1636cf14da2d5937732572d01f6486d4e02641c5da89c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10092/level:1/ability_name",
+        "ability:10092/level:10/ability_name",
+        "ability:10092/level:2/ability_name",
+        "ability:10092/level:3/ability_name",
+        "ability:10092/level:4/ability_name",
+        "ability:10092/level:5/ability_name",
+        "ability:10092/level:6/ability_name",
+        "ability:10092/level:7/ability_name",
+        "ability:10092/level:8/ability_name",
+        "ability:10092/level:9/ability_name"
+      ],
+      "translation_ko": "보이지 않는 일섬",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "15053b4f6b4570970510263e8a8586d13cce3833234396c200c358aa70d85316",
+        "4642de5ab3d6f5521ccd0b1947ad38e5121ca7a27ed9ae5e3d4d1df6371e2b49",
+        "50860d5cd4066ef7aa6759251b16a27d594d59fc6efe2e65308a358b6214e84d",
+        "543fd144d3c0b1617aa34da2cf182ac7b05949f745569a942ab2c60e8a5e2326",
+        "6dda10e769f2b038143b604e56d2c19c8bbe50f907604126edb170b5df4d445f",
+        "85ad3b697e5cf3e2b4f33bd765545f0a7e147a79120b2546653d8eea17a11715",
+        "85bdf139a28d12bb426d48d2d58d276f2bd4afa39fae6f10a8e7317e36376775",
+        "928fe68395ee0495dc536ff99528f6aa4358dd6623063b2efed005c02727424f",
+        "a3f99aec69362abf2af68185cfd6230b50d234834ed2b2d94ee1768903a3f688",
+        "bca2be5c274265e361e9172fe72dde57f32650790bad44ca37587762579e479b",
+        "e557f8d0308eb3069434e67d20c2810290631fb646ae8ac675672346cee3d06e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b56995caebe02eae5d45ca42d74796362b4662da6ede1138222aa95ec8f03026",
+      "source_jp": "通常行動後、敵に自身の攻撃10％分の通常追加ダメージ。さらにその敵に自身の攻撃35％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "552345f161d08ab2b58f3d063c433b297005f19e06e8c3918e85408130cd388c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 10% 일반추가피해. 추가로 공격 35%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0b7b1a7fd3447a16cec080783106e4301d5576a7fffadbf34fd40a5bdf54b3e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "35"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46ac428f255b81f332bf49b099164d4702e38adb03148bbb6d14700762ecc975",
+      "source_jp": "通常行動後、敵の防御-6％、5ターン継続。",
+      "source_sha256": "ab11a7b8ca87c9b4eaf2d0b53735f22e37f9190b70a307a5d2b6ab0b90b63713",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:1/effect_description",
+        "ability:10092/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-6%, 5턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5bdd327edbe8bdb2112dd511eb785720fee23a537dd3247fc3ab00892d208117",
+        "a5bd80f5be98f53af95360c7acd32767924afb7e039e731f6ad134c69f5c2f95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0f817bc1812747cc66126226b0233dc40f588d287413b51f3686ee5c608b6c89",
+      "source_jp": "通常行動後、敵に自身の攻撃10％分の通常追加ダメージ。さらにその敵に自身の攻撃30％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "6182b5efbd7027846189be50093e33792a29a1b12e8ecc33a623cbcc041e0fb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 10% 일반추가피해. 추가로 공격 30%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "615c65190f666aafcd2316168fa018e3248ec3755d6506e285db778867cb3feb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5ea96e8bddd0f19b9bdef02e4f2caaaf72873757222c01dbc7ffaee601be4bac",
+      "source_jp": "通常行動後、敵の防御-10％、5ターン継続。",
+      "source_sha256": "4fe1dcae44bfe3eb880febcec83b86c6b48b961663d3e2a1f5337b6d6c267021",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:7/effect_description",
+        "ability:10092/level:8/effect_description",
+        "ability:10092/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-10%, 5턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1280f70eef9c825b32bf68f14d87a52e9492427c86a3cf2d71eb4bc0f19c3cd1",
+        "612c4b5c4fe9a896a367f757ce087c9b3907e10e439bbdd8e9d82310abbdf304",
+        "b3da9ebd5ad4d5b9c87ccf44ee1645dbd7376b53a5563e6f1149a8a9d8b00d44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8bebd5af048dfe88b97dc71ef626c4a4a8433a38a94151077503326d50119264",
+      "source_jp": "通常行動後、敵に自身の攻撃25％分の通常追加ダメージ。さらにその敵に自身の攻撃50％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "cb269ef6794a858948ce1c9a091ac00b9ae54a71301836554ae8942ee831bead",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 25% 일반추가피해. 추가로 공격 50%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "268ad6ff71032833f98e3a0e92300d7c16f05f4f9e6039b8203a6a06499bba98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b3f9106a609dd22f770506726e0262852693c2e7b61bb539a98a8356778e1fd8",
+      "source_jp": "通常行動後、敵の防御-7％、5ターン継続。",
+      "source_sha256": "5b432cf03eff6fe0710a25e4c3ca5140a7410025d7a4b69e27637958f29c9b28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:3/effect_description",
+        "ability:10092/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-7%, 5턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4753ba305e77d3f7ce6cd111f90e8f327d92bb77fb73a07dc119a4f2461aadf5",
+        "a01afb79491bad176e5590f2e9322999e099d7d39ff1dc47da9ef4162a360764"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "226906c5e31f011015e58e0c6e5a08b2427e4e68b989c4e22c37a05ff5d0659e",
+      "source_jp": "通常行動後、敵の防御-12％、6ターン継続。",
+      "source_sha256": "ffb7ce6fd278d54fb62c475353d6b7785e9c1f8fd5d4fb0c47390665fca027c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-12%, 6턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "516abbfac10d9a671cb94be7e6dbc11c6b23c73d0a4a1a373656ae1d927b51b5",
+        "a991ce8e686d4524cb4cbc272b76410750c066cf9b12c5a9d0642180e8b2cac8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5c431ac80f4afdb6c12371e5a023df0381b35610b970e5d8acb78033a10bba75",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ。さらにその敵に自身の攻撃45％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "1c1d7ad27edcbedba1042d564700b0b3159a66c037c77c4b9924a2f6c196fa13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 20% 일반추가피해. 추가로 공격 45%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "75deb2b629e58398665853c58684270379f2bd89d55a475bd33afc6711f923b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "45"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cc58c7feaac0a2917e5718e9b4f3ed093fc8209d3eae8fc671c0cf6eae2e724f",
+      "source_jp": "通常行動後、敵の防御-8.5％、5ターン継続。",
+      "source_sha256": "f2e9fc9fc02c0d2bdafcd624c51e28836e98bd6e14015bc341f12ec6d4f91b4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:5/effect_description",
+        "ability:10092/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 방어-8.5%, 5턴간.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7b6b80c4ab433e7a184644a65b779606e5189210ff45b963cd6ae008637f5bcc",
+        "fc39476020b994a6d5f8608568b06e7b1d872b07c54a6e6584e5ec77136a2632"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f70a6acfbee9672ee8f8b95fa4339459f17bfefceca9494be0b991261a8662f4",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ。さらにその敵に自身の攻撃35％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "0d027729be6d8c749d06af222130526a95027025345123d8de5a03fb8c6c276d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 20% 일반추가피해. 추가로 공격 35%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7e78df46ded92988d3b03d24c736f25a304875748b2552f90242ddff1b1b9aba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "35"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41b0606cc62a6fb22e4e8479f42410e65d6aed17334c5d568a097eb74e8f260f",
+      "source_jp": "通常行動後、敵に自身の攻撃30％分の通常追加ダメージ。さらにその敵に自身の攻撃55％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "97b40537a904d6aca02ee4e6bca3f18408cee2976495d7e6313660241481442d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 30% 일반추가피해. 추가로 공격 55%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b957edc448424b6e660b4682848deec286854ef01699c7e2744a5e7213eeb920"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "55"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d225391670cd50461baff102b1d96df4b6ea3e56ef15ff0760144599e8e2590f",
+      "source_jp": "通常行動後、敵に自身の攻撃30％分の通常追加ダメージ。さらにその敵に自身の攻撃60％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "a730e299a2d2ccd891d589be8da829b17283b5d71ed52917299e7fc8e9053326",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 30% 일반추가피해. 추가로 공격 60%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "bb403bb6d79e602e74107110727e4d84e155cba4416fe7574930dcf5e71beddd",
+        "c65a16114c71d2d70d13e15cf8ef5a7300b34ecf7b321ee99b21c89df17a6e71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4070abdebfe125417ca1897f686a3675adf8a4d1f340c11c56db1eef3b118013",
+      "source_jp": "通常行動後、敵に自身の攻撃25％分の通常追加ダメージ。さらにその敵に自身の攻撃55％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "29a3e4a63cfb7f3e786afcfbf49d242b270a499e15309c8bb3b5d3be1e664ab5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 25% 일반추가피해. 추가로 공격 55%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c4aeaf4f13c71ed4bb163ae0e8893ddeff7b2a2faf17b5e68a46a88dcc83e08e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "55"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54d3e8109042afdc2bdbfb372f99e4d6365c4f08f652b1f554d08a4013ad33d8",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ。さらにその敵に自身の攻撃40％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "0af94969e04ee4c59143e18a96b33fa18239fb6b96f096b7e4571f7d662248fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 20% 일반추가피해. 추가로 공격 40%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c54e870a1e33fb255c48cd33aea60ef506f70d35e5032fe4432b6e08da18e0d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "87829ad914e779a8d9be906473a83e9ef83f98dcdedcbb41418591769ac785e3",
+      "source_jp": "通常行動後、敵に自身の攻撃25％分の通常追加ダメージ。さらにその敵に自身の攻撃45％×対象の失った体力の割合分の通常追加ダメージ。",
+      "source_sha256": "3eb00500475fc25ad41980dbf98f83b9b5437b6dc5d9f0ca3c6755b27852cb31",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10092/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 25% 일반추가피해. 추가로 공격 45%×대상이 잃은 체력에 비례해 일반추가피해.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fb4eaa74884f8d4460019e48396eeca6892d5a313f755acc05f6a7735f880b41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "45"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1fa3fcdfd8a57d0d6ce7b75af4b3d373c97988044e46940301890b666d8437de",
+      "source_jp": "見えざる一閃",
+      "source_sha256": "ae038bdbee654faa2ba1636cf14da2d5937732572d01f6486d4e02641c5da89c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10092/level:1/ability_name",
+        "ability:10092/level:10/ability_name",
+        "ability:10092/level:2/ability_name",
+        "ability:10092/level:3/ability_name",
+        "ability:10092/level:4/ability_name",
+        "ability:10092/level:5/ability_name",
+        "ability:10092/level:6/ability_name",
+        "ability:10092/level:7/ability_name",
+        "ability:10092/level:8/ability_name",
+        "ability:10092/level:9/ability_name"
+      ],
+      "translation_ko": "보이지 않는 일섬",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "15053b4f6b4570970510263e8a8586d13cce3833234396c200c358aa70d85316",
+        "4642de5ab3d6f5521ccd0b1947ad38e5121ca7a27ed9ae5e3d4d1df6371e2b49",
+        "50860d5cd4066ef7aa6759251b16a27d594d59fc6efe2e65308a358b6214e84d",
+        "543fd144d3c0b1617aa34da2cf182ac7b05949f745569a942ab2c60e8a5e2326",
+        "6dda10e769f2b038143b604e56d2c19c8bbe50f907604126edb170b5df4d445f",
+        "85ad3b697e5cf3e2b4f33bd765545f0a7e147a79120b2546653d8eea17a11715",
+        "85bdf139a28d12bb426d48d2d58d276f2bd4afa39fae6f10a8e7317e36376775",
+        "928fe68395ee0495dc536ff99528f6aa4358dd6623063b2efed005c02727424f",
+        "a3f99aec69362abf2af68185cfd6230b50d234834ed2b2d94ee1768903a3f688",
+        "bca2be5c274265e361e9172fe72dde57f32650790bad44ca37587762579e479b",
+        "e557f8d0308eb3069434e67d20c2810290631fb646ae8ac675672346cee3d06e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

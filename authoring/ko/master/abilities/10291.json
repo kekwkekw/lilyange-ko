@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2d328e9f46f53b22a276a858bcd0ec5f2f2718fbffb7fe540d6e0afeccefef3e",
+      "source_jp": "ワタシの前に立ち続けてみろ！",
+      "source_sha256": "4b463d2393823b7d2758cb0d146dd9f88ea88e77584eba7d77a5a139770be758",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10291/level:1/ability_name",
+        "ability:10291/level:2/ability_name",
+        "ability:10291/level:3/ability_name",
+        "ability:10291/level:4/ability_name",
+        "ability:10291/level:5/ability_name",
+        "ability:10291/level:6/ability_name"
+      ],
+      "translation_ko": "내 앞에 계속 서 있어 봐!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "43537c538578f35907f3ac1c292bb4fb6cdc08d34f7a76ab5c249751cea955a1",
+        "6cc5fe8530c7d1af3c00bb272c33a0e999e928ea603c5ea0e67a236c757f8cc0",
+        "801f7feb503b56c15343abade5fa77cc238ff2b91630a9218248d24b9504d180",
+        "8713dcec3e1d651400ca6c799b7eef3ea3394eeccb9d4cf19a120c3dae9f827e",
+        "da4bae1129a8ffcacba3b0aad053fec1a0cc234293cfc8eea07813d2139fcec8",
+        "daa146f2af9ab90df679c566e82013f02e0d753a81505f8005c34bb06af8989f",
+        "efcff804ae1831c96620cc3512a360fe9d00c14e6d464038f98461d897fe02a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8f668773fb28d2ef9bb7d112ea7d57e68af1062147acc6b16e5f441f4bfd89fd",
+      "source_jp": "ワタシの前に立ち続けてみろ！",
+      "source_sha256": "4b463d2393823b7d2758cb0d146dd9f88ea88e77584eba7d77a5a139770be758",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10291/level:1/ability_name",
+        "ability:10291/level:2/ability_name",
+        "ability:10291/level:3/ability_name",
+        "ability:10291/level:4/ability_name",
+        "ability:10291/level:5/ability_name",
+        "ability:10291/level:6/ability_name"
+      ],
+      "translation_ko": "내 앞에 계속 서 있어 봐!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "43537c538578f35907f3ac1c292bb4fb6cdc08d34f7a76ab5c249751cea955a1",
+        "6cc5fe8530c7d1af3c00bb272c33a0e999e928ea603c5ea0e67a236c757f8cc0",
+        "801f7feb503b56c15343abade5fa77cc238ff2b91630a9218248d24b9504d180",
+        "8713dcec3e1d651400ca6c799b7eef3ea3394eeccb9d4cf19a120c3dae9f827e",
+        "da4bae1129a8ffcacba3b0aad053fec1a0cc234293cfc8eea07813d2139fcec8",
+        "daa146f2af9ab90df679c566e82013f02e0d753a81505f8005c34bb06af8989f",
+        "efcff804ae1831c96620cc3512a360fe9d00c14e6d464038f98461d897fe02a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b513ab99364f611dc4a887ae838bac0d175c4dd1a0ec461d30ba13527067d532",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵の防御-30％、8ターン継続。自身が受けた総ダメージ100％分の通常追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "3c6936872dfac18c2ca370fd0753ede4acba7ee8ffe9f64be0ba2a59937ca6fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10291/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해. 추가로 해당 적의 방어력 -30％, 8턴 지속. 자신이 받은 총 피해의 100％만큼 일반 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e30dc9438d19635705553d68805fe35f2caedc019f6ca4171db57144698a8e49"
+      ],
+      "observation_refs": [
+        "26b98291d93b7df3bf5aea29d24969fcbe1a17a8bfda4e3d0d1e9182e279e7a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "30",
+          "8",
+          "100",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "01b776f49407268cb31433fd407310a071f9c598f9fc513ee04b0cfc76121cca",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵の防御-26％、8ターン継続。自身が受けた総ダメージ90％分の通常追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "e1fba5862759277c20185d30cf9ee412e5ff97551d87ec460823598e573f7fcd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10291/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 추가로 해당 적의 방어력 -26％, 8턴 지속. 자신이 받은 총 피해의 90％만큼 일반 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e30dc9438d19635705553d68805fe35f2caedc019f6ca4171db57144698a8e49"
+      ],
+      "observation_refs": [
+        "5bb927b76b058775465ea222f5a939b2dc4d8edefedbf1e8155ac0551ef70cf2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "26",
+          "8",
+          "90",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98bf28577cf2b7701509d3d98723b2533ce9da286f1e5ed0d04182ae24265392",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵の防御-10％、8ターン継続。自身が受けた総ダメージ50％分の通常追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "7865af193865430f37b9a92b110ab484c9323204490f41657f8397d0a6007786",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10291/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 추가로 해당 적의 방어력 -10％, 8턴 지속. 자신이 받은 총 피해의 50％만큼 일반 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e30dc9438d19635705553d68805fe35f2caedc019f6ca4171db57144698a8e49"
+      ],
+      "observation_refs": [
+        "84e8133404d35493d5f8861f9801e3a64ac2bfc546a877f7c222b02fa9b5e610"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "8",
+          "50",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77c0bd5af9165e276e98ab011d6eb46cdf38b38d0654249f6c5095695f01ddf1",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵の防御-22％、8ターン継続。自身が受けた総ダメージ80％分の通常追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "bb5dc4ee654e1bd9913fbdcb7277f88ee790b527a549b7fbf80c305e214479d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10291/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 추가로 해당 적의 방어력 -22％, 8턴 지속. 자신이 받은 총 피해의 80％만큼 일반 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e30dc9438d19635705553d68805fe35f2caedc019f6ca4171db57144698a8e49"
+      ],
+      "observation_refs": [
+        "a2a9208d709e1b2f3589e6eff04e6207078a9028ee592e62bec15d1ff7f019ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "22",
+          "8",
+          "80",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "521fce91447eff911d4e2d9c1303e0b3a3ca8bc098d0df015fc90569253b59eb",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵の防御-18％、8ターン継続。自身が受けた総ダメージ70％分の通常追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "9cc48d7f431b24ac10e9f04d5096e411c049537c8270c07ffff53bcc234e6763",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10291/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 추가로 해당 적의 방어력 -18％, 8턴 지속. 자신이 받은 총 피해의 70％만큼 일반 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e30dc9438d19635705553d68805fe35f2caedc019f6ca4171db57144698a8e49"
+      ],
+      "observation_refs": [
+        "cedf4f3edb7a3dec48ccdda27abdf9d170fee62940a40f969e48ced59530af97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "18",
+          "8",
+          "70",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c172bf7b40c83e54f4e097540b6c966dadabd77f862db4967c96701b56ec1d8",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵の防御-14％、8ターン継続。自身が受けた総ダメージ60％分の通常追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "f3dfa18298026f5561374e2f7822aeac81558a41ea0a169e4493c1aa724d4751",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10291/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 추가로 해당 적의 방어력 -14％, 8턴 지속. 자신이 받은 총 피해의 60％만큼 일반 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e30dc9438d19635705553d68805fe35f2caedc019f6ca4171db57144698a8e49"
+      ],
+      "observation_refs": [
+        "d3c749404408b4f49b5d8cc04d23fcbe5ae179fdd51b2060c114aaca2708d2d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "14",
+          "8",
+          "60",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

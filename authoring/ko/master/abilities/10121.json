@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6eb63c2385e21c89d37553fcb55337e84e8a76c9c84175c09d21c3db2befcb7f",
+      "source_jp": "マスターのご命令のままに",
+      "source_sha256": "b719439d77e9c400164acb2784225caf1e7106989a1781b81925e236057a957f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10121/level:1/ability_name",
+        "ability:10121/level:2/ability_name",
+        "ability:10121/level:3/ability_name",
+        "ability:10121/level:4/ability_name",
+        "ability:10121/level:5/ability_name",
+        "ability:10121/level:6/ability_name"
+      ],
+      "translation_ko": "마스터의 명령대로",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0915beada82786a480c826da6bcf863e0deba83a3afdb8984d9cecfa2ce1ad85",
+        "61aa1950f417c09c168d0690c991852ea7b07b307fed25d1e3ad7eb4625ad21e",
+        "6dc9d43013c421e692b439681b9310ec16555de09ceb5c188022d00d39e7dd25",
+        "74c9fc4518d4d9452be7d2414a6a129a7f2ff2f95c005deec3cef0da19d5fc0b",
+        "93449a35836f65cca80757b06d7c92dac250c3687343cd2c96c6ed4b84590592",
+        "a2f87a50c4e7bbaf1add0deb0ac13fe80aab3de838e99ccddd1ad1aeaef97242",
+        "ef95fde30c1948ff12ab6ae72f71ffef923ef9b765b512ae178b0613c9ab64d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3384eb582b251ebe0075f9ff403dfa35deadd2c090389d592e2fad7b637d6855",
+      "source_jp": "マスターのご命令のままに",
+      "source_sha256": "b719439d77e9c400164acb2784225caf1e7106989a1781b81925e236057a957f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10121/level:1/ability_name",
+        "ability:10121/level:2/ability_name",
+        "ability:10121/level:3/ability_name",
+        "ability:10121/level:4/ability_name",
+        "ability:10121/level:5/ability_name",
+        "ability:10121/level:6/ability_name"
+      ],
+      "translation_ko": "마스터의 명령대로",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0915beada82786a480c826da6bcf863e0deba83a3afdb8984d9cecfa2ce1ad85",
+        "61aa1950f417c09c168d0690c991852ea7b07b307fed25d1e3ad7eb4625ad21e",
+        "6dc9d43013c421e692b439681b9310ec16555de09ceb5c188022d00d39e7dd25",
+        "74c9fc4518d4d9452be7d2414a6a129a7f2ff2f95c005deec3cef0da19d5fc0b",
+        "93449a35836f65cca80757b06d7c92dac250c3687343cd2c96c6ed4b84590592",
+        "a2f87a50c4e7bbaf1add0deb0ac13fe80aab3de838e99ccddd1ad1aeaef97242",
+        "ef95fde30c1948ff12ab6ae72f71ffef923ef9b765b512ae178b0613c9ab64d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8e6d5d0a3a8db150070a977baeae10f703be713d8e52df55b15816b8006f8a0e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに敵に与えたダメージ150％分の体力を回復。\n[クールタイム：20ターン]",
+      "source_sha256": "1fb3479d6f4a32a50073c174319af3324d70d91ffadae0e5322cf489cc263700",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10121/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 적에게 가한 피해의 150％만큼 체력을 회복.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa4de166953d0fa254138590968459e52c68ef699639be51f3ecd1c32148877f"
+      ],
+      "observation_refs": [
+        "11298bdb93f2bba571add326a5ae413c6f99a782922a30e381e524b7cb078709"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "119579ebad813c3e02379b4207c86dc294073bafde6e973b4b052b3a7ce9ee77",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに敵に与えたダメージ100％分の体力を回復。\n[クールタイム：20ターン]",
+      "source_sha256": "b38cd1d0fe9a008e80b70178c589d8e98e3335c99031b3933aaa0ee4c269d3d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10121/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 적에게 가한 피해의 100％만큼 체력을 회복.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa4de166953d0fa254138590968459e52c68ef699639be51f3ecd1c32148877f"
+      ],
+      "observation_refs": [
+        "14e2bac549ad122a52ac11dab74a77e4c72872cd9f7f678e5610b36b8398350f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6c0b247bba23f2e279c8bfabe2545fcfef1873e3dd08541745ebc5dedf596939",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに敵に与えたダメージ120％分の体力を回復。\n[クールタイム：20ターン]",
+      "source_sha256": "ee55138caebcebb8914928490b4a397007e8a93f43a9a2c793091b645fe2fb1b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10121/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 적에게 가한 피해의 120％만큼 체력을 회복.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa4de166953d0fa254138590968459e52c68ef699639be51f3ecd1c32148877f"
+      ],
+      "observation_refs": [
+        "156169c017b3eaf17993850df102c254eb5bd30e87b895b1557cb4e6b2d6d0ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "120",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2c64efe486bc3212e6f9802a28b901408fe8b84a90eeb22d2e5732ddef34d203",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに敵に与えたダメージ140％分の体力を回復。\n[クールタイム：20ターン]",
+      "source_sha256": "acbe2fb44274eb47587a46e678ca6a6035b91482dcca1f755836763c56944708",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10121/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 적에게 가한 피해의 140％만큼 체력을 회복.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa4de166953d0fa254138590968459e52c68ef699639be51f3ecd1c32148877f"
+      ],
+      "observation_refs": [
+        "2397415061c9f25e03868412cf843e64c1645e063568971a29105d7b41688ef6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98a5b898ada7bdbc24931ac454df4f1207e8a1efcabad226408cb708d1cddbe9",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに敵に与えたダメージ110％分の体力を回復。\n[クールタイム：20ターン]",
+      "source_sha256": "1e1ed080a1520799971306501de368426e2b9c80937d7cb0f90e1b06c99de44b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10121/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 적에게 가한 피해의 110％만큼 체력을 회복.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa4de166953d0fa254138590968459e52c68ef699639be51f3ecd1c32148877f"
+      ],
+      "observation_refs": [
+        "4ad90bf78aea6c180d96e3685dbd750ac78b7f6ce671b099f67e3fdd7da14318"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "110",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a00d384880e68e8991db22c7ed31d8a56aeb60157f8e04a47d98deb9cf2d3d94",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに敵に与えたダメージ130％分の体力を回復。\n[クールタイム：20ターン]",
+      "source_sha256": "65b6bd8ef2d4d4a9802fa0c36a140a6f48d643ca97354902b4b2d4ebf08a694a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10121/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 적에게 가한 피해의 130％만큼 체력을 회복.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa4de166953d0fa254138590968459e52c68ef699639be51f3ecd1c32148877f"
+      ],
+      "observation_refs": [
+        "8cc55ee36ab77ccbcec6206cb1ccf5f2ec90827166336cc119a8a122f146d0f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "130",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

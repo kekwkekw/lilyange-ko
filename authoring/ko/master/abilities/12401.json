@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c9f7d780062b468afdc6c01a65682a12f53c8aa20e9a0acdffb4e202bea412c0",
+      "source_jp": "劫界紫陽花",
+      "source_sha256": "aa9955cdbec3b02dea37502fae20dd192d79b67a5a0b5b416db2db7a3f22d2b4",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12401/level:1/ability_name",
+        "ability:12401/level:2/ability_name",
+        "ability:12401/level:3/ability_name",
+        "ability:12401/level:4/ability_name",
+        "ability:12401/level:5/ability_name",
+        "ability:12401/level:6/ability_name"
+      ],
+      "translation_ko": "겁계의 수국",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "aa9955cdbec3b02dea37502fae20dd192d79b67a5a0b5b416db2db7a3f22d2b4"
+      ],
+      "observation_refs": [
+        "2c8c27486a416ba126562309a386522dca52586aa0671bdb1190957efac3e063",
+        "60bd0fc7b98660689caeff7dc0e1233c5274ba6227cb38c87877f606c5bf9280",
+        "81e174d77363c8971e1a6e34cf17d1317534c635edb6fc2a1d1edd01472b2c97",
+        "96ed7368634306cc23f62feb9e87f85e0811e92a5df35d8aeb631cfed9a91dd2",
+        "c32426bbc20cf8a21c8433fafc52b85ff3027f3e592f8d7bab1a838e4b723120",
+        "d7d1e0ffe837b6161a8d42664e33f98da9cf37499e0bdb582eb08ecee98ce9ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bda7002b697bfebba4498b61b99a84eed09a56414a4390e226cb9542bec16fc0",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃100％分の通常追加ダメージ、自身の攻撃×対象のデバフ数×25％分の通常追加ダメージ、味方に雫がいる場合、追加ダメージの回数2倍。\n[クールタイム：25ターン]",
+      "source_sha256": "553f58b312c6ada6639de78f184e604861aad6923de311a40bd7534676d9f7a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12401/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 또한 대상에게 자신의 공격력 100%만큼의 일반 추가 피해, 자신의 공격력 × 대상의 디버프 수 × 25%만큼의 일반 추가 피해, 아군에 시즈쿠가 있을 경우 추가 피해 횟수 2배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87524ff0da1d4077fdeae38447ca5cb1d74fe9f8327426bd470767fcba098197"
+      ],
+      "observation_refs": [
+        "d8c451143eec5b3f4992bb3594e38616864d5eee2af5e2dbd8d024482fd85cee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "25",
+          "2",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c37b85c692c187923756a343600b84ff9c2744e659b2389d05030b53c7373ee4",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃80％分の通常追加ダメージ、自身の攻撃×対象のデバフ数×20％分の通常追加ダメージ、味方に雫がいる場合、追加ダメージの回数2倍。\n[クールタイム：25ターン]",
+      "source_sha256": "608fb6ada71f37834081e4617166d9bb67074bfca3dd565022f8a2c6aaf11dbe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12401/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 또한 대상에게 자신의 공격력 80%만큼의 일반 추가 피해, 자신의 공격력 × 대상의 디버프 수 × 20%만큼의 일반 추가 피해, 아군에 시즈쿠가 있을 경우 추가 피해 횟수 2배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87524ff0da1d4077fdeae38447ca5cb1d74fe9f8327426bd470767fcba098197"
+      ],
+      "observation_refs": [
+        "1372eaf14311176f5000a52bc5d6ce4a943b77b983cbd0a5430b945e2b944522"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "20",
+          "2",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1d5836c4a25f1b1dd89c30986bd08e3008d2904bb413890c308b28006ec5e8b0",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃50％分の通常追加ダメージ、自身の攻撃×対象のデバフ数×12.5％分の通常追加ダメージ、味方に雫がいる場合、追加ダメージの回数2倍。\n[クールタイム：25ターン]",
+      "source_sha256": "a724998edf9ae128361944d1bde6b2e1c4d4bda9849aaaca597ec1c46188fb36",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12401/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 또한 대상에게 자신의 공격력 50%만큼의 일반 추가 피해, 자신의 공격력 × 대상의 디버프 수 × 12.5%만큼의 일반 추가 피해, 아군에 시즈쿠가 있을 경우 추가 피해 횟수 2배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87524ff0da1d4077fdeae38447ca5cb1d74fe9f8327426bd470767fcba098197"
+      ],
+      "observation_refs": [
+        "1fb5bf83a1a48556737a40716fe9f45c43675277727e8d84f76f2a7564aa557a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "12.5",
+          "2",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fd57436d5254e804daef0c7016ca05f672fc12a2c2d6820b33d57fde05d95dba",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃70％分の通常追加ダメージ、自身の攻撃×対象のデバフ数×17.5％分の通常追加ダメージ、味方に雫がいる場合、追加ダメージの回数2倍。\n[クールタイム：25ターン]",
+      "source_sha256": "73b21fef1ea247277b3aa1c70e644d1656a8a8cad4a012fd45a0f45209f756ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12401/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 또한 대상에게 자신의 공격력 70%만큼의 일반 추가 피해, 자신의 공격력 × 대상의 디버프 수 × 17.5%만큼의 일반 추가 피해, 아군에 시즈쿠가 있을 경우 추가 피해 횟수 2배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87524ff0da1d4077fdeae38447ca5cb1d74fe9f8327426bd470767fcba098197"
+      ],
+      "observation_refs": [
+        "3d04cc977e986718fd73267befbfb87f0d56b5c93aafc45c634fcfca4a0f6254"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "17.5",
+          "2",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52a7a553e8724f11e630d84a17e11d6a74b60c6dff30df7f67f0468e3298c412",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃90％分の通常追加ダメージ、自身の攻撃×対象のデバフ数×22.5％分の通常追加ダメージ、味方に雫がいる場合、追加ダメージの回数2倍。\n[クールタイム：25ターン]",
+      "source_sha256": "6254b47f9f48e41e0a01ea2d2e45d2f9abe5b3e4e170740e22d6bf505c207ec4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12401/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 또한 대상에게 자신의 공격력 90%만큼의 일반 추가 피해, 자신의 공격력 × 대상의 디버프 수 × 22.5%만큼의 일반 추가 피해, 아군에 시즈쿠가 있을 경우 추가 피해 횟수 2배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87524ff0da1d4077fdeae38447ca5cb1d74fe9f8327426bd470767fcba098197"
+      ],
+      "observation_refs": [
+        "b16592c4fbea39ff40fe14f7e31ce440b59f8470848d4df5f650dae01bd3665c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "22.5",
+          "2",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6b042a13b75418bb71e4ac2556bba63179e88b6ab91ee09c43f7719944ebf056",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃60％分の通常追加ダメージ、自身の攻撃×対象のデバフ数×15％分の通常追加ダメージ、味方に雫がいる場合、追加ダメージの回数2倍。\n[クールタイム：25ターン]",
+      "source_sha256": "5819c7c5aa2b367b81b41cb417943a65c1e7a465206c937bcb919d5f9fa6cf80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12401/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 또한 대상에게 자신의 공격력 60%만큼의 일반 추가 피해, 자신의 공격력 × 대상의 디버프 수 × 15%만큼의 일반 추가 피해, 아군에 시즈쿠가 있을 경우 추가 피해 횟수 2배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87524ff0da1d4077fdeae38447ca5cb1d74fe9f8327426bd470767fcba098197"
+      ],
+      "observation_refs": [
+        "ded429397a9ea88607d4650f6e88e4d394cd4466d722327052e4e17df8c237ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "15",
+          "2",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

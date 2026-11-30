@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b459de0d02217b55e0d960b586f9e3f7d025fc2a1b9b108126a4296eb716af91",
+      "source_jp": "ひしんこっぽうですわ！",
+      "source_sha256": "b965b9d9b7ba80e59fac8452d48cb52269264cd685e6006fc6f12618f8aaaded",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13321/level:1/ability_name",
+        "ability:13321/level:2/ability_name",
+        "ability:13321/level:3/ability_name",
+        "ability:13321/level:4/ability_name",
+        "ability:13321/level:5/ability_name",
+        "ability:13321/level:6/ability_name"
+      ],
+      "translation_ko": "비신골법이랍니다!",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "b965b9d9b7ba80e59fac8452d48cb52269264cd685e6006fc6f12618f8aaaded"
+      ],
+      "observation_refs": [
+        "057ccfca69eba1b3a8e1b2be5d23b3c8759e0d88121ce0f65d3ee6d77b0a100c",
+        "17e40ac92c236989d57dbdf63c468fcdc0aec2321e82efb752d2e3fb21715b08",
+        "5593b2b2b3c0636d5288412663bfa8c7057e524dc17d6f77b815f6116f775c82",
+        "69bd84c1488dd29d1513e40fa97d205d8109aaba7fcd3fdc0a1dd22fb0f7ccdb",
+        "a19ea6425562b4a9029e3bbcd9030b7f8190ac544079be3d6b00209d3e9837f9",
+        "a7e2dd9d861934e8ac86b282c5d583db50c788fd04f3e2ba11aa02fb8e84c3dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1fe8cafa41f21b5a90db36e42529c17a1d193277969ad83a1805102aa8f02737",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身とその周囲8マスに発動者の最大体力10％分の\n継続回復効果。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "ac14d824c21702e13466c115d6d90935b2b01df64232965582a16bd5d114421d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13321/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n루나 스트라이크 후, 자신과 그 주변 8칸에 발동자의 최대 체력 10%만큼의\n지속 회복 효과. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df5bd109634b326439718884f4747175ac93d68f79a6e6100ad54477b25976a"
+      ],
+      "observation_refs": [
+        "65c09bf8fc45679b3a921b472e5a49a89a26476a0f6e900e15e17b19d9225584"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "8",
+          "10",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b85af2b7a695bf4b0612d6bdf254a016542869ebbcfcc2b394403a87d0798c70",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身とその周囲8マスに発動者の最大体力7％分の\n継続回復効果。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "7e1069f5a1d6d74dad418e5419a5779db9183e13a08f54a55458821468c248db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13321/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해.\n루나 스트라이크 후, 자신과 그 주변 8칸에 발동자의 최대 체력 7%만큼의\n지속 회복 효과. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df5bd109634b326439718884f4747175ac93d68f79a6e6100ad54477b25976a"
+      ],
+      "observation_refs": [
+        "1368fb4d6eea957905fc10e9c39a1bf159febafc269c2ba7a4dcb7b0782f9fa0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "8",
+          "7",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "13212e23b99730442dc1d58b21233da6b51667e878d176667d26b6dc9ae3cb74",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身とその周囲8マスに発動者の最大体力9％分の\n継続回復効果。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "b1ea451863e9e26c87a3c04252239afde906504336603d38a0f13c56aba283cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13321/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해.\n루나 스트라이크 후, 자신과 그 주변 8칸에 발동자의 최대 체력 9%만큼의\n지속 회복 효과. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df5bd109634b326439718884f4747175ac93d68f79a6e6100ad54477b25976a"
+      ],
+      "observation_refs": [
+        "5ca36afd314ae2663c75e83fb082eadd796071730af0fee58a01e005140a74a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "8",
+          "9",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "18b0d59459513d7f86ad30f820ad16321c714eb744e96b6708e8a1fba025545b",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身とその周囲8マスに発動者の最大体力6％分の\n継続回復効果。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "21843984df0660d0fb825db648b9ba93d8cae26f9709710060a177420869fc6f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13321/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n루나 스트라이크 후, 자신과 그 주변 8칸에 발동자의 최대 체력 6%만큼의\n지속 회복 효과. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df5bd109634b326439718884f4747175ac93d68f79a6e6100ad54477b25976a"
+      ],
+      "observation_refs": [
+        "64a662cd04ef5ac54341b8225b9adbbb06e9ee8984b88016c2a8e837252718ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "8",
+          "6",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7af8790974af09423e17f1dd31ebc415f7d74b45a09ac385d575d5bf5211fb7a",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身とその周囲8マスに発動者の最大体力8％分の\n継続回復効果。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6bfd53b31042536a21ebddaa745e6b32b9eb34d6385b57c7cd83d95ffe3beb82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13321/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n루나 스트라이크 후, 자신과 그 주변 8칸에 발동자의 최대 체력 8%만큼의\n지속 회복 효과. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df5bd109634b326439718884f4747175ac93d68f79a6e6100ad54477b25976a"
+      ],
+      "observation_refs": [
+        "7a06de76c9fa728037c13e09a7b9c3b98f4d7052141136992a943ef5c3e522dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "8",
+          "8",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e2c7839042183c41fc740fccdbc2e31e9bb2e3c5a99ace69fdae9fa9e792f7a",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身とその周囲8マスに発動者の最大体力5％分の\n継続回復効果。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "f68ca9ee35e827d16dbdc55942470dcca1da0df401132a396d1f33a199adfeba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13321/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n루나 스트라이크 후, 자신과 그 주변 8칸에 발동자의 최대 체력 5%만큼의\n지속 회복 효과. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2df5bd109634b326439718884f4747175ac93d68f79a6e6100ad54477b25976a"
+      ],
+      "observation_refs": [
+        "c4084c4fac8047db84445f53e9c347079ace1b912f667324bc50e1d88c90c59a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "8",
+          "5",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

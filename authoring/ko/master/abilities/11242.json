@@ -1,0 +1,769 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0bba659388dbfb526fed23950cafc0ff68d0365afcaa89bbb8fec550f79ac5ff",
+      "source_jp": "みんな集まって～♥",
+      "source_sha256": "a9f1ef57e7781436a365f42a5c716120e2f72a3fcc1c1aaeb47c734bd74f3969",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11242/level:1/ability_name",
+        "ability:11242/level:10/ability_name",
+        "ability:11242/level:2/ability_name",
+        "ability:11242/level:3/ability_name",
+        "ability:11242/level:4/ability_name",
+        "ability:11242/level:5/ability_name",
+        "ability:11242/level:6/ability_name",
+        "ability:11242/level:7/ability_name",
+        "ability:11242/level:8/ability_name",
+        "ability:11242/level:9/ability_name"
+      ],
+      "translation_ko": "다들 모여~♥",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9f1ef57e7781436a365f42a5c716120e2f72a3fcc1c1aaeb47c734bd74f3969"
+      ],
+      "observation_refs": [
+        "3e0c7ebb5f46d49706a725560bcdc86fa19ea5ede66352a31ba31dfbbd8663a2",
+        "48beabdd3d47610930d980b2389b8ad27ec16db648ae66195817666167508f8e",
+        "79039437e39a3928fd32a2377d4c29830125371fc5b848c0a10ae599992738c8",
+        "836d5c25f409db1de37a9b6f2aa22b290fad9056daf9e2d663926c154b38b4f1",
+        "89a216d0cb23d5ec551a3c6912a9aebf5781d72be5b0b76012e392088e89b93a",
+        "8fd66fb1ef89857071aa101770fd72e4787d474a484b00040d8a8a1325f9d7ba",
+        "caef5faaa31623cc31fa31b38af34d5faedd629ffb7f91aeaab6ef4d9f5a7c29",
+        "de923fabe7ea60b7d204c6700cba19f072b73d0532652a82efa3333e0427cdcb",
+        "f373f696c1c078b3d2d42122943fdcfa7d932269558854b3ca15d515512ddc1c",
+        "ffedd44486adafba3b22eeae18cb1ed87f85a94193aafe4b74e3a76ec93c0d4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "682efcad9d833cd9ae74966aa04f2c5f8b611b61b9843f9547df74f6bd01cdb4",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力12％分回復。さらに対象の最大体力2.4％分の継続回復、10ターン継続。",
+      "source_sha256": "8bc9668bafdb9cec12a3cf209927d7635077b9315d1c496b426f37527141a107",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 12％만큼 회복. 추가로 대상 최대 체력 2.4％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "2fb840085bd188f3321b7c165e7bcc84c36d888187b0896e6532b541b9dc6303"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "2.4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6d6ae4146e5284cca9b64178f33433e586dcc42280656ae02e2af82363ff91db",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力17％分回復。さらに対象の最大体力3.4％分の継続回復、10ターン継続。",
+      "source_sha256": "0a653b7cbbb762da71c5579a0ed11cf4e32083f8cad7123119bf1c9ff310fca5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:8/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 17％만큼 회복. 추가로 대상 최대 체력 3.4％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "438831d3a068c249295dc519cfc43e4570db206f1789114e101d22a4a6630453"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "3.4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e4d339ca525019d25c7db13a81ac0c3058c0dc90de48d6d73046ba1991897dfc",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力10％分回復。さらに対象の最大体力2％分の継続回復、10ターン継続。",
+      "source_sha256": "46102adfe1afd108c8e19d9aa50b72421674171ab00e1006ebb9f9b9c029bd48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 10％만큼 회복. 추가로 대상 최대 체력 2％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "4d168189124d49d9f73a00fc277549f1877d44fd11fa57183c0af087070b5a6f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9d96c3d8027b748cf634b2554aca22fcb36c00c8d81b60ee6ca168da05887287",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力15％分回復。さらに対象の最大体力3％分の継続回復、10ターン継続。",
+      "source_sha256": "8ed1420a6646507444d24ec6ef98e5059675b7dfaa3d2b61e7745d54230a453d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 15％만큼 회복. 추가로 대상 최대 체력 3％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "4e85311e4b3c65aaf676cce31942862a6db2ff28ae4e82155ecc24d3a5c56e9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "3",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0c0e9a61985b4b474423de3d60d4b0f7abfed8a45b71e357f900acc1eae7c0f5",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力11％分回復。さらに対象の最大体力2.2％分の継続回復、10ターン継続。",
+      "source_sha256": "934b7dbb7fae4a57a2513dc65c6d1af1584a8d11ec71edad3f2ad6273e58a77e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 11％만큼 회복. 추가로 대상 최대 체력 2.2％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "86faba5439186d815d1adca987721cf115b46dfff61d47b007cc9a88cf5b0098"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "2.2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c4993bd07b4a710bf5166cd59abebe064f690facd16b1e2fd4d7ed2fe6a30dc0",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力20％分回復。さらに対象の最大体力4％分の継続回復、10ターン継続。",
+      "source_sha256": "8b35312d8ff39bb462c3393208accbc0ff3f199496f86da7b8ac0f6d3f783e7a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:10/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 20％만큼 회복. 추가로 대상 최대 체력 4％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "b52bcd161deb933f86e255a261511e83d99dbebbad72192a1a1aec3ae0f97ee8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25c477c19b7b945c7f04a6c89d718f9dc2157b5f89ffa952da48495cc14b0f12",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力16％分回復。さらに対象の最大体力3.2％分の継続回復、10ターン継続。",
+      "source_sha256": "d5e582869edf2588d6db0d7845051f1c226545d22f285cb4dab31de0a5fc3c0b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:7/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 16％만큼 회복. 추가로 대상 최대 체력 3.2％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "bad2edc0cd8593f3f689b8ce513d433d9301f50da413ce2dee62e6084dfc18c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "3.2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3eb3442fad9b41c6c7fcf92c6a1594e643e2746a1a4636d7bf37b51b4b080206",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力14％分回復。さらに対象の最大体力2.8％分の継続回復、10ターン継続。",
+      "source_sha256": "568e74a809d1b82fe26308f25029aafbdcf8ea5783d070f826b86cecfd12acbc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 14％만큼 회복. 추가로 대상 최대 체력 2.8％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "c8d4a0ee9a8daea44e753434f0519bc6bd3659ff28d45a9fc06718436c70aa1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "2.8",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1abeb2e017164be1e487c55585ded36b60a69ffe349014628d9f4dd161935253",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力13％分回復。さらに対象の最大体力2.6％分の継続回復、10ターン継続。",
+      "source_sha256": "457c6f9c19f88890c2141df0029b227c4777481d4392508be852d8a7ce3f6a97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 13％만큼 회복. 추가로 대상 최대 체력 2.6％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "d42de836619d05efa97118cdda8f01bdd8d64ddc66647f8d78d0422d8c44606d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "2.6",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fdb2f979b5d03182d0bf74da9e5d4c21f1301021ffb8c413c96aff47ba509a1a",
+      "source_jp": "自身の周囲の味方の体力を対象の最大体力18.5％分回復。さらに対象の最大体力3.7％分の継続回復、10ターン継続。",
+      "source_sha256": "9df99ef34fe21056f246d2ca4b01811a25bca4101a8d19967f75b86c683ac0ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:9/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 체력을 대상 최대 체력 18.5％만큼 회복. 추가로 대상 최대 체력 3.7％만큼 지속 회복, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0fee327dccb816a21f648cb39d67476ea4a81549cce94dbdd7c02178855b1b3"
+      ],
+      "observation_refs": [
+        "e23881f9fe605d20c90adec06c645a59d0239465c0a1bb12dc5a483b74c9a29f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "3.7",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf99a509f9c2f1bf57e0f99a4d068271cd260724f2820cbcea0ec57162f6f258",
+      "source_jp": "自身の周囲の味方の攻撃+26％、会心率+21％、10ターン継続。",
+      "source_sha256": "501a15aba0dc92df292621fbce9cf2fb9f4c7410633f62c75e813844949cbb8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:8/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+26％, 치명률+21％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "0b4587be19594230b2bb5d31d5b404aedecd16772818aff4dcec2586a9b8a7d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "21",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a2442db0f52d594b63d2f614b7b3d9d1758caec4d3e3af0dc4c233e262526bad",
+      "source_jp": "自身の周囲の味方の攻撃+30％、会心率+25％、10ターン継続。",
+      "source_sha256": "4bd0e11b4fdf1c83b7280e0f274f152e0c1d0771af4860ef2172253609f5384a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:10/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+30％, 치명률+25％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "28fbb5354bd42dfd57a77431698518be4cc1587cd9264d07dfe50594a8f96a41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "25",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "32f94725f19b335d2276f21d0b7bc211f736d3750279ec2871458f5a5f6a8973",
+      "source_jp": "自身の周囲の味方の攻撃+28％、会心率+23％、10ターン継続。",
+      "source_sha256": "7ac66e8ae2734e549d1a3c092bcb89dfc8dfc8ec65739f976fac16863ebddcaa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:9/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+28％, 치명률+23％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "3015eea77dc0181c243f4da5545d07cce053f203b00085f81dfd70cedcb25154"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "23",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8433dd86f58154bd8e36c3a9b95a7a0670a7f2cf569f3c774cca0d5546456a20",
+      "source_jp": "自身の周囲の味方の攻撃+15％、会心率+12％、10ターン継続。",
+      "source_sha256": "76538d57566893c741c286c2c97fa8f7a1114cd45e7d5e70dcfdb3835df105bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+15％, 치명률+12％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "3f404f55da0d0f4b03a91e53354ff1c8a7c9ed6b6755800acf58b6459b13f3c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "12",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c94007a77d1f5d1c2c548be9edf8520a1007500c3a04f3c765f3501e912342ea",
+      "source_jp": "自身の周囲の味方の攻撃+21％、会心率+16％、10ターン継続。",
+      "source_sha256": "d87d688bf9b28735c24561118f54f503560d840b9fbb9a8be2700a7b4aac8723",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+21％, 치명률+16％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "5280167ab3f4bb85111acf109181ef64de7bee20cd8bf2fe27488648be6de3de"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "16",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f8e97beef39f1126e90c86c475b02d9324946bd2a4824e9ac439e777c415c085",
+      "source_jp": "自身の周囲の味方の攻撃+18％、会心率+14％、10ターン継続。",
+      "source_sha256": "fb0105ab9f4bca286077011f3a04213529e105b7171801c204eb0d09e3060302",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+18％, 치명률+14％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "7b4ee58840720c5ecf702f1957c0cc382cc6c03f25f2bfa809026f712caa87ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "14",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3c72443f4445337aaa5583fff18aacc84c2baead04a4fc7be5f28fe50ed91825",
+      "source_jp": "自身の周囲の味方の攻撃+19.5％、会心率+15％、10ターン継続。",
+      "source_sha256": "0399b96a6c91f0f03a5e28dfbca2eca3b0551343aba073034f53b8432b2fdcee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+19.5％, 치명률+15％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "99d0aee4c10e235c11e03662d3c9e151fd6342b74e2fdc7e242d017f08b1ef14"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.5",
+          "15",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "350159fae80fdb6d3a2e6f82d31ea4210e06c6d311f13694708c63d15128a576",
+      "source_jp": "自身の周囲の味方の攻撃+24％、会心率+19％、10ターン継続。",
+      "source_sha256": "9bce5a8466b9da7682863a8ace11af60678d7f54c183ffc78fe13b7456c6638e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:7/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+24％, 치명률+19％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "b526308221a45bda717540f89f299c3796be5366b6c3fd9a42fd55800f1f01cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "19",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c9da771cf76770cd41a50a5660bf826c8ef2b67afbfb9c99f1f8062ad5c74ffa",
+      "source_jp": "自身の周囲の味方の攻撃+22.5％、会心率+17％、10ターン継続。",
+      "source_sha256": "12ce5df44627bfc52cba51aaa996f5c3f43a7b8240892eb375da455dd0fbef87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+22.5％, 치명률+17％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "cf3274fe0ff737e5e8a4b17eb5a8dfe81592635323efb70ef41f22452bd6586d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22.5",
+          "17",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d13d2a990b60218d604d742a2f10315dd61d1e33ee6bd5b7c02b5d8f4c4e2001",
+      "source_jp": "自身の周囲の味方の攻撃+16.5％、会心率+13％、10ターン継続。",
+      "source_sha256": "2beaeac052092246df3474f559a9af481167789b9aaa60f83b4a3c1682c660c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군의 공격+16.5％, 치명률+13％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cce40a315f79eb2863a46c5949886703fe485cde31ca2638d0d59c82aa9f4b98"
+      ],
+      "observation_refs": [
+        "db72cd6fbb0241f497c4ff8193f540b93773f974d1e2ec5d5fabbca9c3a6fc85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.5",
+          "13",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5715fbad2a6f7e0c8096095622459615ef78d5dd7dabd18016e19a4c9ce8d881",
+      "source_jp": "自身の周囲の味方の能力弱化1個解除、能力弱化耐性付与、10ターン継続。",
+      "source_sha256": "1639430b112265d4b45b57a711ec865c69f9b250ee350a1de7179b9fae342e24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:1/effect_description",
+        "ability:11242/level:2/effect_description",
+        "ability:11242/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군에게 걸린 능력 약화 1개 해제, 능력 약화 내성 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2f1057c766b423b00e3581235c569639ee502658db9965ba41114700cce9fd57"
+      ],
+      "observation_refs": [
+        "281097356a9d938e9947a5dd6a973849f04ff091c6355b21d5c146259a33dd3d",
+        "772eb0538073cddbc6ccc6aa6b1de6d95fcb6108c78468ac8e85f1627a81fe93",
+        "951c8c596b4f9eccf7059f1162680e9f7e7fb69103a9ec23185cf94e425a888d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aa0790d333320de80c12f6c8f82fbe656e3145c1f037f167a0375b1df31cf935",
+      "source_jp": "自身の周囲の味方の能力弱化3個解除、能力弱化耐性付与、10ターン継続。",
+      "source_sha256": "cea3dbbe06b9cd7c5c6737d28320e570a614a6a0f883c5b263b456d59b8b2d30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:7/effect_description",
+        "ability:11242/level:8/effect_description",
+        "ability:11242/level:9/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군에게 걸린 능력 약화 3개 해제, 능력 약화 내성 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2f1057c766b423b00e3581235c569639ee502658db9965ba41114700cce9fd57"
+      ],
+      "observation_refs": [
+        "29ad79e1ecf7106ba221e7368ee05b471be68599f64a7aa2a3786ae89a94f6da",
+        "333c1faef82eb0f620c576b42a868fc09bfa93ac54e2adb9d757ca1e7275390e",
+        "95dd10ea2b4471a9197d07bd23aa630118ce2a7e70cecc4eb074a8967b99daaa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "75c6ef2fe35eb468a9197df07eabb6a483403c22ba49024eb186ab90b4085f39",
+      "source_jp": "自身の周囲の味方の能力弱化2個解除、能力弱化耐性付与、10ターン継続。",
+      "source_sha256": "871fb1908a8067a246c61eca5a4f59d591e19c281988181865db9b7efd8902db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:4/effect_description",
+        "ability:11242/level:5/effect_description",
+        "ability:11242/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군에게 걸린 능력 약화 2개 해제, 능력 약화 내성 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2f1057c766b423b00e3581235c569639ee502658db9965ba41114700cce9fd57"
+      ],
+      "observation_refs": [
+        "306d5bac1b844fe4bdeb386eab557f01b0fc01c8bc31fdf71b05a434ed8bb410",
+        "4a08c6269e82d35a795e912f88630e67ebdc6383a55d074bbd90180f1b75d238",
+        "89b7928aa235ac9e0a4c1540c3deba86ad1bfb059140cfe74c7ece1f92e29b73"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "db77ea8ec3d244158ebe1ba9bf7b46521191a7090ceb0d4237f8039caa872891",
+      "source_jp": "自身の周囲の味方の能力弱化4個解除、能力弱化耐性付与、10ターン継続。",
+      "source_sha256": "49d7ede673ac438b9fe58f99c6a0934b99723320e9e9510811e2b62c1364d3e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11242/level:10/effect_description"
+      ],
+      "translation_ko": "자신의 주변 아군에게 걸린 능력 약화 4개 해제, 능력 약화 내성 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2f1057c766b423b00e3581235c569639ee502658db9965ba41114700cce9fd57"
+      ],
+      "observation_refs": [
+        "7b03205f2700e30ebcdc40020a22c0ef9af9e8d77ce014eca12d06e8452b6c51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e544fad12ae88fbed0ef34dedaf4077dc6967b65874189f8e12b7a12231daf87",
+      "source_jp": "能力弱化解除＋",
+      "source_sha256": "6d7b50e085ace253eee5cf2794ec155cfc59035852201dc063e69547e8e65398",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11242/level:1/effect_name",
+        "ability:11242/level:10/effect_name",
+        "ability:11242/level:2/effect_name",
+        "ability:11242/level:3/effect_name",
+        "ability:11242/level:4/effect_name",
+        "ability:11242/level:5/effect_name",
+        "ability:11242/level:6/effect_name",
+        "ability:11242/level:7/effect_name",
+        "ability:11242/level:8/effect_name",
+        "ability:11242/level:9/effect_name"
+      ],
+      "translation_ko": "능력 약화 해제＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d7b50e085ace253eee5cf2794ec155cfc59035852201dc063e69547e8e65398"
+      ],
+      "observation_refs": [
+        "0c3bf9cc1afa5ffd6d9107b843aaaee712c8b8e72f998406c4044659e633e942",
+        "2f4506469a1e567b3080d41922dbac935d996146155c5ee910336bca90011c68",
+        "3606e5ef9b3daf2c0b1937d346361808f225e4b7682297896d49f5f7f8c36d2c",
+        "3838f1de8ed8b5c40fbab3333d39b4fb23e9b739fe08ea9425821d66b8dc6104",
+        "5470068ea90570eb8a34b98f1194f09559a0511fbc673a3c840388fef15dcd54",
+        "60cd999da84f0e46435501692f9d211f962f1073511f7eec86f8402ba5859993",
+        "6acf054abc6a9dea8283012ecc77568ac2768e74b0a89232464bbe9945f6b704",
+        "ade7d08e6fc237ce0c171a151c020de65069e3cb26ad070a91e5449cdae43ebf",
+        "d1fc20abb11353f401bf28cc26c8de0d19840959b3aad4d74aafcd960ba48118",
+        "fd2f1d6232e3278c855353f671f069d3b46b8a60084d936f6dd8721643bb21ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

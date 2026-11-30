@@ -1,0 +1,1042 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "65533b093274adf22c979975ae3d0ca6fa09b98680b33ae602bb081c7b0eca13",
+      "source_jp": "どんな波も掻き分けます",
+      "source_sha256": "58cbe20fe64f623118915eceb70b942b30ce0ba3ae26033896e606e5c3cdb6f0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15182/level:1/ability_name",
+        "ability:15182/level:10/ability_name",
+        "ability:15182/level:2/ability_name",
+        "ability:15182/level:3/ability_name",
+        "ability:15182/level:4/ability_name",
+        "ability:15182/level:5/ability_name",
+        "ability:15182/level:6/ability_name",
+        "ability:15182/level:7/ability_name",
+        "ability:15182/level:8/ability_name",
+        "ability:15182/level:9/ability_name"
+      ],
+      "translation_ko": "어떤 파도든 헤쳐 나갑니다",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "10ecda680a20a12b5a8e3dad9b4d1837c254600a011aca170c5ea3b655190626",
+        "2ef6975753d4f563bbd719a78c86af2b02f56e04adb6de9a1e595028c1d657ab",
+        "6c3effdb381988432941b1eb8142f729043249faaf984880a65206894a45f6b8",
+        "7f3f8216fa647cc4f45f4d1e2476c46126ef559f198731ce53a321d98d32a276",
+        "8cc294f800c2d463ae3f670341e9e8e452888bfb679d2dd4e059efd5caa97b81",
+        "a5aef20e3bdb55294d80ad8ade69ee5946d9ea0d977b87b4bea4a64630f54266",
+        "a5f4f1405bbac5362b2aa07f457ee96a174a489c65b92690d93b72842d45cddf",
+        "aa147c5ea676d069d910dad53db63c41b00c13f8474ffe92868d368b2a87a839",
+        "b454e0ad07655d1d345366f5de3c823c47977950bf78e5468a1b0a344fe4ff37",
+        "cda882778a19a70681808d7fab3725ed5af916685563ee5d7971a646cabb24d2",
+        "f751e96d2a63c501bda50bb6717be445be9ed199b1a1d94af78c3a5ef116c070"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9e64cd724eb702926ad8741698d36c901d0b62498adc97fd0a8e99a0be2d6820",
+      "source_jp": "気絶耐性+",
+      "source_sha256": "affb5c97c9355443b3f02ca14e4ec09c8b8511a48ee099446bd3b26ee7ff1600",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15182/level:1/effect_name",
+        "ability:15182/level:10/effect_name",
+        "ability:15182/level:2/effect_name",
+        "ability:15182/level:3/effect_name",
+        "ability:15182/level:4/effect_name",
+        "ability:15182/level:5/effect_name",
+        "ability:15182/level:6/effect_name",
+        "ability:15182/level:7/effect_name",
+        "ability:15182/level:8/effect_name",
+        "ability:15182/level:9/effect_name"
+      ],
+      "translation_ko": "기절 내성+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1716aee11ea06bc47b56b5d72ae5c55aeb5761fb756967b58aaef04673562524",
+        "3e96e15c29e5009c7ad12ce007d23851f15fda524c1c2bc30c7ba1fbf3578768",
+        "41c9ac0954e13e2c790de2eac23d3c8cee0b7ff0f59ec87f4aa4601497a7aead",
+        "819f6142b793a4479ecc24fc885a68095a4b0988e5d062d7b8e7f9726d09d610",
+        "9da85906f4bd2aaedbadb72e9d184d1823821ab9142606bd0cc8ffe77db6cf35",
+        "ae41f2cac717c86156393e54d2faf95c1d0cc110bd51d14d2c92af9d322e57a7",
+        "b4a793ed05aad84936f098904b85be568e9bf07c9aa49f2c04d3b4eb11a26588",
+        "ba3c44c1c07da31bd82fdebca7916d45dc567088607df08b51c3ab50bbff1534",
+        "ce0f7edcdbe3f54d6c3f80de81b7f0daacde9d25a57a7ddbedb74c13d20fefea",
+        "db8199a56384e584f93dd17d36736d75cdc64d9847ade446a3a165b2455c1744",
+        "fe4bbc9da0d551da2c87c0beb71a8cc8014209493626e491dd405d5f2c392d7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "94f7f0bf56464a2ae9f02719053b1c17c7248978a4e1f5d726a04e4439d5cee3",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。34ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+3％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "0a7c27abcf84ae359e571a969ed6280111cea38737819eef8106087316433611",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 34턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 3% 증가시키고\n　체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "bd237e084fb81e66881af98a0a8ce6504a2ab098cdf206db5c2caf10e1c40190"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "2",
+          "3",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd02734501eb77acee3b59c35846c19f8990d6975b36877357a2ca9ecf711807",
+      "source_jp": "通常行動後、対象の体力が30％以下の場合、気絶を付与。4ターン継続。",
+      "source_sha256": "aa663157d2a4aaba42c3f95f91f3a47d3ff0cd622f59adf90a41d1b5d9d57102",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 30% 이하일 경우 기절을 부여한다. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "736d16f61ae91ff1a13c514d8fc9bddb2e301e417369c59d39ceeb427990df6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d7a97d93d499a37f2aeeab082a2f4e1f04f9cd25544a9a544ba64019952d1215",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+200％\n・自身に15％分のダメージカットを付与。\nどちらも2ターン継続。",
+      "source_sha256": "d121f21781d398aa863145c5e535a9d1d1410dd5508c93a20f0543efb93d595e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +200%\n・자신에게 15%의 피해 감소 효과를 부여한다.\n두 효과 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "82e31cbfe0f3ef4fdc080d25f07dc2b203624f7574cc34134ea1e24f4d92df98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "15",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a56eaed7486aa262e653356d3a4f3c5d9749ae7b9661aae9d0c4ef543defbda",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+220％\n・自身に16％分のダメージカットを付与。\nどちらも2ターン継続。",
+      "source_sha256": "205019e7936be97863619ae05c6947de46c68f5d9693b8861c1cba16f934724c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +220%\n・자신에게 16%의 피해 감소 효과를 부여한다.\n두 효과 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "00d881c11654e925260816de43e059993659f8536ef34ff2be362f1654995e9a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "220",
+          "16",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1e08fe5bdcef5246bc7ea23f52804a35502b64d70e96b0ee8e88eca739e03f28",
+      "source_jp": "通常行動後、対象の体力が65％以下の場合、気絶を付与。7ターン継続。",
+      "source_sha256": "e43e46a6d519430824d6018dd55db8415c75f2937e54e0c102291ddc5bd0fce5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 65% 이하일 경우 기절을 부여한다. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "025941b202b2cd4eb929904a4455533fb8f53ef52a9becd607bacc7dc4c590b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39f6b3edca57cde731bc23719248409519c81ad5d5b208ff2f19d7c36fd5fd4c",
+      "source_jp": "通常行動後、対象の体力が75％以下の場合、気絶を付与。8ターン継続。",
+      "source_sha256": "a082f39a30953f18a20f67fcc8249f39b1f6c9d21485654b91a612646c46b827",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 75% 이하일 경우 기절을 부여한다. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "14f25eff0ea0e9c5ea79749371eac7470b5c1f501f576f70d4876d097d3c9294",
+        "3fa47bdfc4872947c4120c019b959f1a3d6fa1676d4b60126c06eb296a35cfa3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3035a4f1e61316d9f19cbd2d51b856bc518e85b87e86aaf8ffc91d6d5ad00975",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+370％\n・自身に27％分のダメージカットを付与。\nどちらも4ターン継続。",
+      "source_sha256": "772635600f8fa07da3a185e3dc784614e37dfa9fb758962a2710fa2bdcafe44c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +370%\n・자신에게 27%의 피해 감소 효과를 부여한다.\n두 효과 모두 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1a75d5d614f1e0e89ca508ed17f68bf3ed736955a0ce647abb44e02de1fe97c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "370",
+          "27",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3eb30fba0050bf0497e80231f0f2e127d55eaae5d21231b5434cfc60b3299695",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。48ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+12％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "33a7e5fc779cdd590232a4ca16d9a6a915c5881fa2ce1e2910b088a0e930a748",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 48턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 12% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "261e81dcb8fb268431a6583e5cdc07801d5816eaf851b74ab14ab97732dd8b10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "2",
+          "12",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "35dc05834dad64019ffb6655198d0fa4b6949712efbfb279354581a033487a17",
+      "source_jp": "通常行動後、対象の体力が40％以下の場合、気絶を付与。5ターン継続。",
+      "source_sha256": "f0debc6ad135861868673bb1da2e8e1923ef10c9d369a5c498e2a681971ab8c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 40% 이하일 경우 기절을 부여한다. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "26db53b976837ddea9b26188ea9fc58459db35a63a436b9d24cb7c45d5477370"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7074cae06a7c916bfde8d1fa2bc230a8ac9fa80686ed3c326e99aeba2a65e992",
+      "source_jp": "通常行動後、対象の体力が70％以下の場合、気絶を付与。7ターン継続。",
+      "source_sha256": "27d3411cc098c581bce9a777ba87f3e8c4ec102fa26262ef5e7c8a38b532c47b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 70% 이하일 경우 기절을 부여한다. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2836ee5453a8b74341ff6c103477d84e685e005cd071f0ee6487768e8f17b010"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e1c91e6a16587e7a6b0db2a3a4fdfe26e017a9577e554e01c27f1ae4222bae45",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。44ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+8％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "63d2744712b6d5a749f0dc6c57414a850d9fa38e0ae7a02836b4c286b68f4f9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 44턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 8% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2d5b8f2e73cf5f437006eefe05110a66b919d0141bbcf0d2c7f1c78740559f54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "2",
+          "8",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "755f0d5c2e087a3c23b702e3250ccbcb30e848725bec67189e4fa644c19b4cf0",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。40ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+6％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "65862662f96a5bf0eb95ee1bf7dc35e34cdfdc8e17ad1b0ca7d97f120eff7702",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 40턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 6% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3225504e1fc6e85352c1924dc765c7ef983ee9ce1cc3b1a20784f14ec63044cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2",
+          "6",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6bcedf32c9f6570a1c4eda2b45d5fc67c1df483819580bb2c72523a11d3065b3",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+400％\n・自身に30％分のダメージカットを付与。\nどちらも5ターン継続。",
+      "source_sha256": "43a7b2ed83d3317401a257b60d717c350f6f967b1c3bbc32588473645b59c0ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +400%\n・자신에게 30%의 피해 감소 효과를 부여한다.\n두 효과 모두 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "34744cf19d705b1ed90f4191260772c036509a40b10cae1901730d8678f9bfd5",
+        "a8ea140b836189ca02a21aca5305695b9ef2206d7b4f11d90441909360e6c15c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "30",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "945532939db075b411dc4fa502b47f096514334604100736c9fa5737330ae9f6",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。46ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+9％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "92dbba2cc127276554687f1403919ec6f14ed798f43ad6ff350fc4a70b4885c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 46턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 9% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3e983152ee10d9e4a4bb34942a0bcfa591638c362f900a094a71f5b0731f1869"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "2",
+          "9",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6b0ac59e27e5e67a1b376f847108a22f592f16a058d7be2d28e77987dcdbc24b",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。38ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+5％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "7edd30a362525ac2a0cee3e8b66c0b41ba929855935e4467178b0d19276be434",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 38턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 5% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4181bf864aacd75782a570e11cd7541766dc74944ea24b4aa6f1cc31cf4cc569"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "2",
+          "5",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "331b6134a06dc2541a9e730b0e0820d9ea87a359b3c52f5a310630344445e589",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+340％\n・自身に25％分のダメージカットを付与。\nどちらも4ターン継続。",
+      "source_sha256": "85f93cac75622fa77ca583f39b4a1b45dfdcf89e671c7dfa865826e8ac290a7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +340%\n・자신에게 25%의 피해 감소 효과를 부여한다.\n두 효과 모두 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "41bae02bd466d603777bb9ca205d358ed7bfa439b42c98a33f23c778dccc5014"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "340",
+          "25",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "13891ca9352e107b75dd8f97da435431e9e5f1757eb7d22200ebd69e10bbb4a5",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+280％\n・自身に19％分のダメージカットを付与。\nどちらも3ターン継続。",
+      "source_sha256": "6c94014eff12172b8aea3f7b0e44c3761872d40cfdfa6974c2daf172d8096c3d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +280%\n・자신에게 19%의 피해 감소 효과를 부여한다.\n두 효과 모두 3턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5d451657415ae4b821c26338afb81352a448c93e77636613f007fb57edbd748d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "280",
+          "19",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c875319dfd2907cf0d2c4fec6aa84a541b899134b34d82dbfd6e5ad2a8f5020",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。36ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+4％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "4840fb2c80546d1947b12fbab500e597bf6391af5a9fab0a900b5c6fa32a6a5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 36턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 4% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "65472bd2cf539ea0f426e375072754182f40fe24061b18ba114b5a59c6e858f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "2",
+          "4",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "90220bffe9ddca4ebdfdcc3361a5e91671c9aeb7259409a256008a3ad97caed3",
+      "source_jp": "通常行動後、対象の体力が35％以下の場合、気絶を付与。4ターン継続。",
+      "source_sha256": "212b09c1f2be1596628e1c7277de9171a925d49cee4a2b6babe08253b8a76dcd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 35% 이하일 경우 기절을 부여한다. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6a366e81b39f6451a66f0b5e52e3097187f4bc9d5fe67b2b3c3508fda2810bc7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c77133e752d2e80e327e4ef4432f065974599aee39295b5868f057d1ca8e91b0",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。52ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+18％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "6b6592ffd63ef53dcd61dcf35a8b04eeacd07eb84d227e3f573a1a3b44a1a7c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 52턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 18% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "75ac86e38f4a30f9e9cc5d521db4430a68d8af5fa3fabf88f27169119fd1176d",
+        "d256d89606bcfa477e0c55b43c47d006c9d62fdeff996db40101feb87bb37549"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52",
+          "2",
+          "18",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2b78d25474a7d079dc4b93a095d7536be120b0fa38049ad8a7ea7a6e6fed7a0d",
+      "source_jp": "通常行動後、対象の体力が50％以下の場合、気絶を付与。6ターン継続。",
+      "source_sha256": "f8b24cfe4508bd0c43181ff699949bfaeb8704b6f3f04e9008bdedf31d6a7034",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 50% 이하일 경우 기절을 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7f83762efc6eac7197b9a72958856c89b2723406906bc435a1337c33f101592a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21445f5512cd6b8209d56cfc177a1b5f6d4def800d14773ad9921c280fe36343",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+240％\n・自身に17％分のダメージカットを付与。\nどちらも2ターン継続。",
+      "source_sha256": "1037c2902c7ef74102262d8e71c965a43b06378a6e176c2f10be4c4fd1ea8757",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +240%\n・자신에게 17%의 피해 감소 효과를 부여한다.\n두 효과 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "817359dc277a44f46cbf45b2611976da58abe88f5ad8e8a0416a46eff853b8d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "240",
+          "17",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "33f4626e8f23506f27b0e5fc373543f69a66974714c5aecf78b98178a217a0ea",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。42ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+7％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "2a360ce9f3c87c40cb88e3ba3333e2fa55c059ea137825616d7ae34277c0bf6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 42턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 7% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a60a93f3f966ad49768218753f9e2d0a55562a8697bedf935f2d5875459c6c32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "2",
+          "7",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2516f4d767c911bb10e1c491c4021a7b79dbc38b641db36396de2715aa4c723",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+260％\n・自身に18％分のダメージカットを付与。\nどちらも3ターン継続。",
+      "source_sha256": "0df5dbefc7cc57a6fce1d56f3a474bbed06af6d2f1e71c3836d0b8a86286c68e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +260%\n・자신에게 18%의 피해 감소 효과를 부여한다.\n두 효과 모두 3턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ade2f5c2e0c73c59aa5f37f693dfad5d28536b100cc625841ffdd58be3af5926"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "260",
+          "18",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df83b329df57318a2a68970fe9b7bad6152ab99ad6e6b73758c03f017ff6336e",
+      "source_jp": "通常行動後、対象の体力が55％以下の場合、気絶を付与。6ターン継続。\r",
+      "source_sha256": "2d9ac5d1e270d7f6656a4635c33428971f9e9086a86fc7088cc135cd063cc56d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 55% 이하일 경우 기절을 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c2a19e0fd4f7683482696e2fbea49c25a5f4960db83b563e80a44b318fabf36b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb641691ede75e6d94e6b1ad9bd499c1c270699b39c96eab5c393c02e2b4189c",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+320％\n・自身に23％分のダメージカットを付与。\nどちらも4ターン継続。",
+      "source_sha256": "a28abd7463a747ab29f5e09ba96972aa26721497cd0baade372fd92e8bd2038b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +320%\n・자신에게 23%의 피해 감소 효과를 부여한다.\n두 효과 모두 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c70ba6d29f4bee9be8946fd2f468350c5a503fdeaf61b62696412545fa77b6ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "320",
+          "23",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f28f328e31e02756802b487fa1790f6640ee5748af5288bd2951994882129d37",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身の同じラインの後方にいる味方に気絶耐性を付与。50ターン継続。\n・敵の数が2人以下の場合、自身の最大体力を+15％分アップし、\n　体力を全回復する。永続。\nすべて優先度+1。",
+      "source_sha256": "48a7b8e3455567a895fc7ed1576a72962cf98beb498d146a425301842c2c3f24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동한다.\n・자신과 같은 라인의 뒤쪽에 있는 아군에게 기절 내성을 부여한다. 50턴 지속.\n・적이 2명 이하일 경우, 자신의 최대 체력을 15% 증가시키고\n 체력을 전부 회복한다. 영구.\n모든 효과의 우선순위 +1.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "dd5ec47524171e3f976226e6e6656fe9b6dfab2cbdafaddad3baaaa80c88f8f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "15",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1328dd1ce5f3ddb4a91f0fff7e2e31f563ad84533f95a2f9613b6cd7bb632710",
+      "source_jp": "通常行動後、対象の体力が45％以下の場合、気絶を付与。5ターン継続。",
+      "source_sha256": "e6e3c839f5dd443b88d91bced1c99a5afd7c402e2a060292630e8289066771da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 45% 이하일 경우 기절을 부여한다. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "def74ba247a2e1e04c4944bd872694dd5c83f6b4a815c87c5040da651c0eca99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0aad522a5ff12f51f8d49db63be4ed96041cfe72e7263df77494a1aa0b79b701",
+      "source_jp": "通常行動後、対象の体力が60％以下の場合、気絶を付与。6ターン継続。",
+      "source_sha256": "ca132d890a965e40fc4df064864d94a53480261a99c520550e6b780fb7e1a90a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 체력이 60% 이하일 경우 기절을 부여한다. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e520fd5a29f6477c7f855ec60c34aa33a4497d8d7058b47ac9b3cae0d2f31aee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9aafa3b3990d9084f2284935aa0743ca03dbdf0a3294277044137efb5d9b107d",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の防御+300％\n・自身に21％分のダメージカットを付与。\nどちらも3ターン継続。",
+      "source_sha256": "6049f0b73c19f1d44e50f120244b4003d753352becf2b12fdae06043de5cccd7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15182/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동한다.\n・자신의 방어력 +300%\n・자신에게 21%의 피해 감소 효과를 부여한다.\n두 효과 모두 3턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e8aa2dd9616a85de19051b7b4fff45c96ac8bc0c5d318c6e0621fba01d37d5ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300",
+          "21",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "71ea9b3bdf65daba5da22442cecdc1624546dfd3d71a64a92045367efe30ee30",
+      "source_jp": "気絶耐性+",
+      "source_sha256": "affb5c97c9355443b3f02ca14e4ec09c8b8511a48ee099446bd3b26ee7ff1600",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15182/level:1/effect_name",
+        "ability:15182/level:10/effect_name",
+        "ability:15182/level:2/effect_name",
+        "ability:15182/level:3/effect_name",
+        "ability:15182/level:4/effect_name",
+        "ability:15182/level:5/effect_name",
+        "ability:15182/level:6/effect_name",
+        "ability:15182/level:7/effect_name",
+        "ability:15182/level:8/effect_name",
+        "ability:15182/level:9/effect_name"
+      ],
+      "translation_ko": "기절 내성+",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1716aee11ea06bc47b56b5d72ae5c55aeb5761fb756967b58aaef04673562524",
+        "3e96e15c29e5009c7ad12ce007d23851f15fda524c1c2bc30c7ba1fbf3578768",
+        "41c9ac0954e13e2c790de2eac23d3c8cee0b7ff0f59ec87f4aa4601497a7aead",
+        "819f6142b793a4479ecc24fc885a68095a4b0988e5d062d7b8e7f9726d09d610",
+        "9da85906f4bd2aaedbadb72e9d184d1823821ab9142606bd0cc8ffe77db6cf35",
+        "ae41f2cac717c86156393e54d2faf95c1d0cc110bd51d14d2c92af9d322e57a7",
+        "b4a793ed05aad84936f098904b85be568e9bf07c9aa49f2c04d3b4eb11a26588",
+        "ba3c44c1c07da31bd82fdebca7916d45dc567088607df08b51c3ab50bbff1534",
+        "ce0f7edcdbe3f54d6c3f80de81b7f0daacde9d25a57a7ddbedb74c13d20fefea",
+        "db8199a56384e584f93dd17d36736d75cdc64d9847ade446a3a165b2455c1744",
+        "fe4bbc9da0d551da2c87c0beb71a8cc8014209493626e491dd405d5f2c392d7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25ab1d47f94c6093be105b3b91b314a66a64cda87f79b4386e3cf2363984a061",
+      "source_jp": "どんな波も掻き分けます",
+      "source_sha256": "58cbe20fe64f623118915eceb70b942b30ce0ba3ae26033896e606e5c3cdb6f0",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15182/level:1/ability_name",
+        "ability:15182/level:10/ability_name",
+        "ability:15182/level:2/ability_name",
+        "ability:15182/level:3/ability_name",
+        "ability:15182/level:4/ability_name",
+        "ability:15182/level:5/ability_name",
+        "ability:15182/level:6/ability_name",
+        "ability:15182/level:7/ability_name",
+        "ability:15182/level:8/ability_name",
+        "ability:15182/level:9/ability_name"
+      ],
+      "translation_ko": "어떤 파도든 헤쳐 나갑니다",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "10ecda680a20a12b5a8e3dad9b4d1837c254600a011aca170c5ea3b655190626",
+        "2ef6975753d4f563bbd719a78c86af2b02f56e04adb6de9a1e595028c1d657ab",
+        "6c3effdb381988432941b1eb8142f729043249faaf984880a65206894a45f6b8",
+        "7f3f8216fa647cc4f45f4d1e2476c46126ef559f198731ce53a321d98d32a276",
+        "8cc294f800c2d463ae3f670341e9e8e452888bfb679d2dd4e059efd5caa97b81",
+        "a5aef20e3bdb55294d80ad8ade69ee5946d9ea0d977b87b4bea4a64630f54266",
+        "a5f4f1405bbac5362b2aa07f457ee96a174a489c65b92690d93b72842d45cddf",
+        "aa147c5ea676d069d910dad53db63c41b00c13f8474ffe92868d368b2a87a839",
+        "b454e0ad07655d1d345366f5de3c823c47977950bf78e5468a1b0a344fe4ff37",
+        "cda882778a19a70681808d7fab3725ed5af916685563ee5d7971a646cabb24d2",
+        "f751e96d2a63c501bda50bb6717be445be9ed199b1a1d94af78c3a5ef116c070"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "de3fcd96f19ca73f8c3ffbec59ee47c3d4647546b0c5321992fd132d00c397a5",
+      "source_jp": "リフレイン・グレイス",
+      "source_sha256": "9c281d181545ddf99eb80bcc5b924dea78f3de75052d7005519f5bf527ae08f7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13172/level:1/ability_name",
+        "ability:13172/level:10/ability_name",
+        "ability:13172/level:2/ability_name",
+        "ability:13172/level:3/ability_name",
+        "ability:13172/level:4/ability_name",
+        "ability:13172/level:5/ability_name",
+        "ability:13172/level:6/ability_name",
+        "ability:13172/level:7/ability_name",
+        "ability:13172/level:8/ability_name",
+        "ability:13172/level:9/ability_name"
+      ],
+      "translation_ko": "리프레인 그레이스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c281d181545ddf99eb80bcc5b924dea78f3de75052d7005519f5bf527ae08f7"
+      ],
+      "observation_refs": [
+        "0949cbcf1fd3cd0766544880d3fee34134dbfbfa9f0dc03aa0023853b035cdb6",
+        "28064af26cf96a8e94adaa4feca8127102223bb42b0da634499bc3495c67522f",
+        "3c9ae2e43e2078334352502c87c53694179d70206a5a270ba9abbcc61c084ad1",
+        "5ef4b09c755bda5f895e13ac5430183eb5e72db5949f3f83d7b74a380f1cdce1",
+        "7db9400929f87135ed1003a118995908ec1213f458a0a651a3bb7ade5afacc9b",
+        "89d6aa91f77187d0fb26fd4863b994ad456810d0735b9173217e4f90484d041b",
+        "9023c72eeb44d64aec4f011a2fe976d9e08f2220b3b42d10fc9d7d7796cf63a4",
+        "9b46d02374af68f00e32054a55355a1f5f581f22cdbd0b0036d5950a8dd0b669",
+        "bdb041a4da7219af90f6a9027fb268210f738d662aed5020e6cbde67803e0ba9",
+        "e02074d2557102a4afdbacd9f6cacd8cadcaa1046de630d727a635efb5956f36"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ebb07b98a79bbf34cb629a2054ec017cb13a2ff8092de60fadc44eebf4ff25dd",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力24％分のバリアを付与。\n36ターン継続。",
+      "source_sha256": "a2845f5c1e6a75d1252f1869cf68344c9a8b7f681f7f77833f197d7bdb2a022b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 24％만큼 보호막을 부여.\n36턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "1bf713d591077cb1445675d2eecf99e44ec307dcc0470861bd090468fe38045c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6adb993d3b3c2ff97601be3adbc83517347d07b5c8396ee12a56ebbc9fc65d2a",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力25％分のバリアを付与。\n36ターン継続。",
+      "source_sha256": "5ea16b51fe664a19aed4fbe8640e859386a2114107973e3d00b4130982c7ede6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 25％만큼 보호막을 부여.\n36턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "3196e526d23cd14d67565c867bef29310d36d62790489f9db51aef520c109166"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1478f83e989916aed9895c39090d9faebbb689bc91659c2390b38adf5c19a1f",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力20％分のバリアを付与。\n30ターン継続。",
+      "source_sha256": "a17e31e2d6ec479b91656d804396aec22f28c5079412819e1ab31b47d99da59d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 20％만큼 보호막을 부여.\n30턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "3b5502d7c7d1fd8607991efca8b81c7560dba2278b1d53cc1ac68f1eac3df6ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2ca63ad2dccd44bfcc8d144796155424750b60fefffa33ef1ea071686d315591",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力30％分のバリアを付与。\n42ターン継続。",
+      "source_sha256": "af9aebcfb2b0a25dcce1843ae7982fd3eacdc38a696e353148a670cf55881555",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 30％만큼 보호막을 부여.\n42턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "3e9734a9850a8e11da0d7aca4c214382b1c7078c3ced71760b0aa01c3f669a9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "42"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf1d901282d312cfe14e55720b3e4d5fa3b327a5d0f01dc2d596afc8a60171c6",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力28％分のバリアを付与。\n36ターン継続。",
+      "source_sha256": "481c58b4f91a43a0acaa32ade3377317b260bc19db9b300a05e963b56caa14f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 28％만큼 보호막을 부여.\n36턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "5205fc2da2572a1ccf103547fc129771c3da797fc00da96c0ecdaa60f21644bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e6b196c4f75c45ed8fef1c1402865af32bab503d3a217cd7a40c55b55fccad7",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力27％分のバリアを付与。\n36ターン継続。",
+      "source_sha256": "cbdb5435df23a58c6dec8d68533ff8f2ee8985743739f40d1605c65ffb836b41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 27％만큼 보호막을 부여.\n36턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "5e6ee697b0b39f5dd9f4a65456759275c82277cef2cf8b68a059f55742976f75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cc219ca0ad0180cea5e7c72bb99c86957503a7b6114519d5bf6e0de637c55024",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力22％分のバリアを付与。\n33ターン継続。",
+      "source_sha256": "dffc0bea50367ec1eb294d0a1a95edc05996aff98e281d082ea6166cb7ff02b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 22％만큼 보호막을 부여.\n33턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "815c41a75478aebbe25d16e7f361701b9716fe3716b25552789a684c0a1f329b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "33"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02cbfbcdd2603f38a672698c84788d4d50b32b89da9fc444a349144253832313",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力21％分のバリアを付与。\n30ターン継続。",
+      "source_sha256": "4bf73b1a5038c83ae5cfe85cfe7a21aad02a5ecb71988fd91b077dac1d83b67a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 21％만큼 보호막을 부여.\n30턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "9b40be6e9fa3443e14693343d29fbc6b2b3402e93424098980e46b0423fbbb31"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9108e360201a797ca148ef6841b8fa5a2554af3819939bf706df00ea4196d13a",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力23％分のバリアを付与。\n33ターン継続。",
+      "source_sha256": "eccf5d3054398f4e7bb402f64824bb4bd3c52d05bdcffc800b830ac10669483f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 23％만큼 보호막을 부여.\n33턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "e4e5a3aa4926e31e2594b63d5fbefe3ac729ddf8d657bd5ee28cb54149004fa3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "33"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aaaf345d90c9ba8579bbfb9d523c7b8a517350fa29adb61661c0aee829d32f65",
+      "source_jp": "戦闘開始前、マジシャンを除くすべてのクラスに自身の体力26％分のバリアを付与。\n36ターン継続。",
+      "source_sha256": "8231c656b2a6da3a39d1b099ce95779b8690cbb2625cc6fed54604a3d8d77d3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 매지션을 제외한 모든 클래스에 자신의 체력 26％만큼 보호막을 부여.\n36턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68d86f4b28f2f44c6561f37bac534aa97c3d8a7aec8345e8d59487a5f8886c8a"
+      ],
+      "observation_refs": [
+        "fc5cb06b1f210376fab3a3f75276a109d754552658462a9a8bfb61fa5683b70c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ac1740923421fcaa847d398109477a5ab7a2db503fba5bf77f6e18964c3f4719",
+      "source_jp": "通常行動後、与えたダメージの22.5％を自分を除く味方全体を回復。",
+      "source_sha256": "470afeed1c4a36ec4bf04e29ab180c2eafa01bf9d2899d2e96afa7c4eb52b930",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 22.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "09e4d9f7996cd74538f2bdec1fde1f6f45ffdd1c73f7d5ebb2b6f2453532f406"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "69b826491dca1a4d728fe7d50b1c9bd5cb6b9dabeb1e00a815233248f99ba724",
+      "source_jp": "通常行動後、与えたダメージの30％を自分を除く味方全体を回復。",
+      "source_sha256": "a0392012529eb05b81b05fe905625105f67f63574328612dfcf31cc99431d340",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 30％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "14dbc1547f57bb17a9eb07eb8b420a781285fbf9558363c508da0503ac6fecae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d466ec13e84e76c32452350e64a470ffad22215694848a68b2d59564ea098778",
+      "source_jp": "通常行動後、与えたダメージの17.5％を自分を除く味方全体を回復。",
+      "source_sha256": "779a711cd551a34d71ef7bbfe2831847504f9a9fdf07f94a5d6e2f7766c2f316",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 17.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "35ec9b99d08c596c76866c832751fd6257f95a1fbe6f1c5798d43df9c535b335"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4d938ce02c181c68979d86c73156032babed7845ddfff39e3edfc87890111286",
+      "source_jp": "通常行動後、与えたダメージの10％を自分を除く味方全体を回復。",
+      "source_sha256": "2c954da7b366f8e7e1338bc0b1c3bdee877858f7fc032ad55aa20451d658815f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 10％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "3e19943117a4c1cec1b28c39c08d757dc44098fda45ab3839fbc7c73c4b640f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8109921bb889f31727eec0c41d60aa43ffbe3aa241ef2f03d9b49c0954a74493",
+      "source_jp": "通常行動後、与えたダメージの20％を自分を除く味方全体を回復。",
+      "source_sha256": "b2c522f936743e390509c31d8d0e803fbcd72d0a88f369d141f1f5475b1f1593",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "40c560c7d181b9930855fb61cb388c3b82cda7e258b25e960846dc88934c23e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d9e5cb05b04f02a39d5baf9aaf0410b117bcb5021c6579c1dcc4244ba2ed829e",
+      "source_jp": "通常行動後、与えたダメージの12.5％を自分を除く味方全体を回復。",
+      "source_sha256": "40f61a1d66764c0257ffe96dce9fa2087a9d69de7102086ea15a677bc48ab48b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 12.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "6943fbd1d9d01a70ef419ab78aecc93154314b3163c3c42bfac5b5d1ef9cf03b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "37b81cd6d8d52bd3f688940230808c0245e46809c5d59721c1b068afbac643ad",
+      "source_jp": "通常行動後、与えたダメージの27％を自分を除く味方全体を回復。",
+      "source_sha256": "1c7233923d048d057fb87e74f3464cfa6a698c3fca0c935531615f95dfed475e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 27％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "6ecf25feb66e34ef7f554699e46ed623f0bd20314d065b6e0f8c7ff419635322"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "160e60f41f061c203679f50424207811499f73088e9cae6eb6bbd911ca48bac8",
+      "source_jp": "通常行動後、与えたダメージの25％を自分を除く味方全体を回復。",
+      "source_sha256": "1b6c3aefd6d15182e5d7d63a866271fb4d1e259b3a1084d0f6121b10028341dd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 25％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "a2541241c75bfb81197a463246105e4240b65a3847cb9602b33ce858fcd03941"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dba8e1d50b6ec72167a80db68d6945717ee8e10c859f359be51d95b7125fc574",
+      "source_jp": "通常行動後、与えたダメージの15％を自分を除く味方全体を回復。",
+      "source_sha256": "34882b88ed8ad57f314c6f4566c06ce55e8e8ad14c65785e0f6e3e3ba85e5d66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 15％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "c64f23947340e3a531c81c5407bfee18d45e82cd78af681b5254b34d041a3aaa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dbfc75ce5844461a0f29970dc7c01a3a526b881f1b093638ecaac28d6c3759e3",
+      "source_jp": "通常行動後、与えたダメージの28％を自分を除く味方全体を回復。",
+      "source_sha256": "e54467c4b76cbbc2fdce3cf71d1c31ee48901c2a98306c30462d2ea099fd4513",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신을 제외한 모든 아군의 체력을 자신이 입힌 피해의 28％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2890fe6187639d8aaa43c05e5ad17591ffe52121b0457d1552e54f0e4c461fe"
+      ],
+      "observation_refs": [
+        "f827653645ea1568f27a9eaab7e82956dd55f6e6042cdb2e9add50e065ccfaf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f6c840684b975c84db2ebf92b90c5126a97149b6e4c9ce9a11b4ec57eab9021c",
+      "source_jp": "通常行動後、自身の体力割合が高いほど強力になる追加ダメージ。(最大180％)\n体力が100％の場合、追加ダメージ回数+2。",
+      "source_sha256": "5547af78baf56a0777c1be9fe7cb9ab95789f11b116d23f9cc72e55063944a03",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13172/level:1/effect_description",
+        "ability:13172/level:10/effect_description",
+        "ability:13172/level:2/effect_description",
+        "ability:13172/level:3/effect_description",
+        "ability:13172/level:4/effect_description",
+        "ability:13172/level:5/effect_description",
+        "ability:13172/level:6/effect_description",
+        "ability:13172/level:7/effect_description",
+        "ability:13172/level:8/effect_description",
+        "ability:13172/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력 비율이 높을수록 강력해지는 추가 피해. (최대 180％)\n체력이 100％인 경우, 추가 피해 횟수 +2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "623e49f03fdd6ad76e52419094684975f65a9ac285c000e0a54aa6559b075163"
+      ],
+      "observation_refs": [
+        "15b4f3690e99c60b554ea803d88e14a0d6d70b15c54ca31245a069f7536e4bce",
+        "2d70dedba78aa7073470c40215d6a41d0bfbbd6feadb2c71687bcb2d169d223f",
+        "2ebc3afcdcdd0b3fe55236b4884ed58d920bd22919b6e6d92127fb8f1df8c839",
+        "5d0a7bc3c8370302b4cdf5b712414d64a190eb49895a278c9e2309e55b85486d",
+        "7d84eb043d0bc5b99ea9ae27e8c167ee70de3fa79ca924d6a434d9022052318b",
+        "9e87d6614dc9e7770572bff659a67576847e30451bde2f24c30b6113016e906c",
+        "c6ac1b1388f3d5f460fa46597d3b77ca13624aa8ae940d09b31c808b0166be84",
+        "d3594e927ad4def008cfd3f7bdc81d27599fa3cfcc3946de8dbadc53772387de",
+        "dfc4b6a60f22178111dfb16b702fc7b009a3fee7330e0cc586119cab65708eb1",
+        "f629ba2a81f0d78c328e9fd3b2d424ec28cfc97a5f1afe9b4de4bda00831ebd7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "100",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

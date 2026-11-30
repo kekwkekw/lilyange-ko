@@ -1,0 +1,726 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "92cdd8490b94b8d34bb8f363fae4e161d3b773f474ee5caed1464c0dfbceca97",
+      "source_jp": "イリュージョン・メーカー",
+      "source_sha256": "f31cb29b3bd42a3c42e30c27829bdc713e58e62dbaa769bf64daa1400971ada7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13352/level:1/ability_name",
+        "ability:13352/level:10/ability_name",
+        "ability:13352/level:2/ability_name",
+        "ability:13352/level:3/ability_name",
+        "ability:13352/level:4/ability_name",
+        "ability:13352/level:5/ability_name",
+        "ability:13352/level:6/ability_name",
+        "ability:13352/level:7/ability_name",
+        "ability:13352/level:8/ability_name",
+        "ability:13352/level:9/ability_name"
+      ],
+      "translation_ko": "일루전 메이커",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f31cb29b3bd42a3c42e30c27829bdc713e58e62dbaa769bf64daa1400971ada7"
+      ],
+      "observation_refs": [
+        "025a41540276b771c48303bdb2dac3eba1e96ab858953502247b8ecc62a55fb2",
+        "17c833b89d7125a5f612884de8372d2504f0cb42bad662e69f59b00451d29506",
+        "3d68de4c7b04e8c2a088ead93734a4809c8ce735ae33c8436e426a7555f40bd4",
+        "51677b658e84ec09d0f8ad7c7a8f90bc2d4a39df2b24e48ca535f009499065fe",
+        "807f3149d1e830b4fa0eae04262dadecd21d17a4703ea533ee182a534ccf4017",
+        "af856fcea2aac367b283a1926d289996bf1d53e6e430436bde95dd8839a6ae0d",
+        "b0a6a5585d44f24c9ac6576a3230020d104cb780041f5fbb23de43a4f6d43598",
+        "bfc14f32aa563a2f9bf8a146f0863cd3ec12d902ed1daac3c31b85f7b90439b3",
+        "c1e0d6bf09e89818bd1e9d05b380908bffb742cca588fd07ab6cc322b8eae05b",
+        "d0af18cc7cc15dd54231674ab8ed7ba6bcebbeed2f29e1e85c6ca17fd3e3522e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f81d6022726d4a5f0e545b6bfc94c9f93f680e859e4658502b7888a6adabc0ca",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×32.5％アップ。13ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "52dcf1070fad9deed9fd227e76a645ea29baccbb4b166692e222dfeaaf0910c8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×32.5％만큼 자신의 공격 상승. 13턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "2cc8557b3da5633df3ce7dc052857a3b648015a74c6c3a600e3a7e68bd40b166"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "13",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6893b49fd20d7235123d7d8d876ef5981ea1125f42413394d4b8fab2bb47e50e",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×50％アップ。20ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "c4674bd75729fb535f8500b6b90429771dfb629bca4c03ec03254ab8433406ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×50％만큼 자신의 공격 상승. 20턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "59c40107e7c8a51ff18c9fd8ed691826fd2e17b2f5faa5b00a2748d5b653972f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cafcd58337f41eb61c12e07473496b1ddfd47d9b0c7547ab0a03ad66389da070",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×35％アップ。14ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "6ffdf03fd1f9904f9a3adb52a3f8b251ede142be696a88511a70d1d2aead5c7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×35％만큼 자신의 공격 상승. 14턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "753d95703b2d793bcae5f04ec42b4b21f8117af503281a51d7f3163c98dd1cb2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "14",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "72f5b518258391fa529a982783b58066c5978592f6208fef5e32d49179a1bb0b",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×42.5％アップ。17ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "e9d08a63e8139500a642324977b0482d7781dea7a8b1d585db08fd4063a43962",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×42.5％만큼 자신의 공격 상승. 17턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "7c917b98f7e00e42487df6e97d14abd5433d0db58ddeed8c1c200d26130cd527"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42.5",
+          "17",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "33834d2126e081022f65fefff14cbcc67773269eb5f2ad9c36812a916ca909be",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×30％アップ。12ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "ad50114189a7ed37fa8973ad62ece827e93f1aae3cea68d96c7d28c135c1a8a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×30％만큼 자신의 공격 상승. 12턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "9af3476027fb11cb15bd4f232fd8f2134330e221bf5cdbc59c5de2b4da35eee3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "12",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3fa6c58503e21ea1b91e9d9a48663dcb7f14643cf535b7b454a29fdd68c15963",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×40％アップ。16ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "fe0faddab1f8272ac93440f796b59e6272f3a4c34a677b49c5cc12e2db788354",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×40％만큼 자신의 공격 상승. 16턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "a308f9d0b1ec7a849fdede23ccf8ec71fb240b620b9afd06397c63f85116ffd2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "16",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a8c088f3380e5f73a898a10feaeb912fa7e3511e42fd15ff7e0c5128e8562491",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×37.5％アップ。15ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "1415a17beb2fd63e184cbff7bb2d222d48ed699db5cc57f69356dd899ccd99af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×37.5％만큼 자신의 공격 상승. 15턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "c2890a1f457b8267f8535c7a2da078c67ce0f56e008ac0ca2ea9ce27578ac87e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37.5",
+          "15",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1cf506cf6e6588f2576ebab02877c989640fc80c01f525cd0e7784b9ec4edb16",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×27.5％アップ。11ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "523b63f929d8c9fedd85e85f30832c558be92b850f48709965a390602fff61a6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×27.5％만큼 자신의 공격 상승. 11턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "c5adfd19b54d90f8a82b34f987d9be785cae9023188cbdc33439a898cab1fc03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "11",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb3537a1bc58040078411314909e55997e3fde1176e90e299394564a24dc5f09",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×45％アップ。18ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "6f3acebbe79cfcabda1823b6cf4bfad510c3e6321c90fa5fa8f80eddd3d44e75",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×45％만큼 자신의 공격 상승. 18턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "db1e99d5fa956083ada3694d7767a5e5675eb99e2feee467ec3d6e36093da462"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "18",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d6349fd2d5a7612d540ba27efda5edcd27b12ef2f4bad157dc922e50c3658f58",
+      "source_jp": "通常行動前、\n自身の攻撃をメイン攻撃対象のバフ数×25％アップ。10ターン継続。\n(最大500％アップ)その後、対象の攻撃上昇効果をすべて解除する。",
+      "source_sha256": "21326848fdb734cf8cd6221b6b47ae2ce2855a9b721276b87012ba813a460c6c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전,\n주 공격 대상의 버프 수×25％만큼 자신의 공격 상승. 10턴 지속.\n(최대 500％ 상승) 이후 대상의 공격 상승 효과를 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "825741cf10f161910709c387dbc658a04a3d99f35ef3b38af99556d9aec57a66"
+      ],
+      "observation_refs": [
+        "fbad65011599f2db760d43cad1004b4a67eabae6aea540d1adada8201c6075b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "10",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1979dd2944625e625900942bb1b362eda56a244528c07e773d4a694e5a272659",
+      "source_jp": "通常攻撃後メイン攻撃対象に「予告状」を突きつけていた場合、\n敵全体に自身の現状体力30％分の固定追加ダメージ。\n※固定ダメージ：対象の防御、攻撃耐性、会心耐性を無視して攻撃する。",
+      "source_sha256": "21784f91e1c6804282f1341447af858e806d4f6b03d3ce9e94694883e5f82319",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:1/effect_description",
+        "ability:13352/level:10/effect_description",
+        "ability:13352/level:2/effect_description",
+        "ability:13352/level:3/effect_description",
+        "ability:13352/level:4/effect_description",
+        "ability:13352/level:5/effect_description",
+        "ability:13352/level:6/effect_description",
+        "ability:13352/level:7/effect_description",
+        "ability:13352/level:8/effect_description",
+        "ability:13352/level:9/effect_description"
+      ],
+      "translation_ko": "일반 공격 후 주 공격 대상에게 「예고장」을 들이민 상태라면,\n적 전체에 자신의 현재 체력 30％만큼의 고정 추가 피해.\n※고정 피해: 대상의 방어, 공격 내성, 치명 내성을 무시하고 공격한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fc4e812f3d70ebb0c523e56ceacfafea76bb06827c9c957a92cb437733842504"
+      ],
+      "observation_refs": [
+        "33a3639297b3b9ab23b84f09a2dc80ddffcf1c3e64b2e8885644002455127f59",
+        "523f5037601ad3f02504c589696d1f15ef6f47e189df529240c7d33d77aaef2b",
+        "52f93b8f7cc689707e380acbc4f4089a820a923107e077fe827a60177062cfcc",
+        "5406138f2cf65a10da520669109c872c358d92e1b5ffc30ccefe32bc1abf5ef9",
+        "60160e7a19f2d43e93212dc60a297f0b5dc0b9af01599485e987ab76bd5f80a3",
+        "98e9aa0e64db862f38a939325d3715a98963bd900832ea19957d4d7fc76e659e",
+        "b1803e6bbc82c3092ba61793943bcb411df746e7c7f071111c6d39f70048d02b",
+        "c02f549449b605216a4f1ffa05a4c6e8a48d1c9da97ca0112d5c7213d6f51caf",
+        "e397114893184b5215d6b6f6ca10b73cdd121aa3c7a89dc8034a7a4be8118db9",
+        "f528830587539f0d2cfe852ae142e96fcf22fe950d4a5b8b7cfaee3165f58fac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c69c522d5925926cbae9d1dbeff209b9d88f692891770ecabd0fd28b6b6dc6b8",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力16％分回復。",
+      "source_sha256": "4bc4a320cf76db937ddc6d4987e8e2b20e4ae78005cf8a3735bca82212583f6c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 16％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "15eebc30cc18a5c99e68432c60e94f109d803d1df12885c004f02b7aedce8263"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "670d68b0f6be98b911ba8ac6afde96776c02a901439176e2d26ca493683e48d8",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力18％分回復。",
+      "source_sha256": "49b4901e675155f2af2c89bcb1ba21ba2670be1bfcf995eac732dda8a71e7ab3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 18％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "3f54ee76866ec076075a194599b2706b9e3c97681c37fdc95bc43d24d080e41e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8be25dc1f158269d23b2b5289b103a8eacefc59a8228fcb2ca246ecbda5fed60",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力25％分回復。",
+      "source_sha256": "3f94d3ff51f49a684ced7d13fd497b1ab8533bf906a4fad112e27f359f9e0d0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 25％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "411804bbacffb3ef3fe7a9b37469e4557334b6ada80aeeefbeb17700b714076f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "245408de50937083c0b411120e08242953fd405ee23c60b21603ebb6ca85e877",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力12％分回復。",
+      "source_sha256": "3284a991998c88cc6616d958994f7a0998e471420f0ba626e56386dffb17a5bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 12％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "70ad5dd06a37cb179228c3461cdf2c38253b807b76b12113df78ad6c0df71c35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aaca5c7f32df3d3c75af55c3729d8c5c2e0233cafa262470375b15b2bb6bc1e2",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力20％分回復。",
+      "source_sha256": "e5b55dd9f35329b65634a625fc0f25e6378e526e1282b3d5dd81c2b4a67e922c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "7346ac98240dd283c5195ebfafde5d3cf800171082e4f2c3fa7a642c9c8dfda0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "94de4063b49f387d0871ceb52a72512d0a51f059ca529720eb517620787387dd",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力22％分回復。",
+      "source_sha256": "fb8419b58715c3b4e09accf7371bd6449b0b9f9d3194d77d92f2d99622acea41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 22％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "7cd5487438d39b392c306f3fd6c90e49e2baf843e39351fa43717e1e4d50049f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d9092da1225b84bfc0ce87a414bbcc34d7aabb76522040f7c7304acc9b1ac00a",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力23％分回復。",
+      "source_sha256": "37c9d4cdb943336907c9da3adc4e22d6e78ed6dfaa8daac1f95b2be622bd4dce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 23％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "96060878e1b94f0b4c7bca6719c11a629ce031a5d0c314fe5147105ed532ec05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "242a8aa791670e6beae3e658360ebe4a590d4b5fc2305200d4bd50995169b5be",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力21％分回復。",
+      "source_sha256": "e742a4f2628f26725482211f98d466125ae27a531ecff1f52df31c4926472042",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 21％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "b4daf98a7b7a9772f1d790674c72d0c12de9b42d2a3382d7fb6d5afd90296279"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d04fdc870f5ab5535e7f51978dda79662db51535bbf51f9a22d4f98e6e529a70",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力14％分回復。",
+      "source_sha256": "8eae5fc1cbf3d96aadf9befd5b85e2de937303c53be386ae4e24fc92f1f8cc3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 14％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "b861abc28aabe38ee519b46d30d69c5a4a1a66c7cbbaa0740750042fa6e41811"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9249c6c96bb1a2adf0179451a20f2fe7807c49466d598a4259c80ef3af3f3552",
+      "source_jp": "通常行動後、対象に「予告状」を突きつける。\n相手が倒れた後、味方全体の体力をそれぞれの最大体力10％分回復。",
+      "source_sha256": "37a15a9c5f9c8014aa7776c2c5bd1093d580cd543e5a0ab1775818dc18f38dfe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13352/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 「예고장」을 들이민다.\n상대가 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 10％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5b9bebfe201dd40cddb58eb5f170ad72797098420ab80cc4c748296946100e4"
+      ],
+      "observation_refs": [
+        "d7b298aa63058e0f7025de785c0d79a7b2c4fb573f92670a6357a999cdbdaf4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "af9ca9e2d25f0b89d224b6cfd988d724266d7f8d1b69fec52b293c5357232711",
+      "source_jp": "予告状",
+      "source_sha256": "1228fd523f67e49b28bfa9b42f1397eeea482fddab0c84ff1496cc1438f7c3ee",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13352/level:1/effect_name",
+        "ability:13352/level:10/effect_name",
+        "ability:13352/level:2/effect_name",
+        "ability:13352/level:3/effect_name",
+        "ability:13352/level:4/effect_name",
+        "ability:13352/level:5/effect_name",
+        "ability:13352/level:6/effect_name",
+        "ability:13352/level:7/effect_name",
+        "ability:13352/level:8/effect_name",
+        "ability:13352/level:9/effect_name"
+      ],
+      "translation_ko": "예고장",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1228fd523f67e49b28bfa9b42f1397eeea482fddab0c84ff1496cc1438f7c3ee"
+      ],
+      "observation_refs": [
+        "28c45385ab7e9160fa7064a472fb777c2cb5bfe831523d96c915495662bf61ad",
+        "31943a9b315c70a84b419a6213e2a1bcce873da386599f1a2eaa18d6fa5fce7c",
+        "3e00c535ad25b424478b71ac13c2bbd173ba880ded31f39f629776be4dc53fa8",
+        "43fd449836d8fdd1c0974932934437a3939a5a272c33dc4feef8d84c7c8cdc5a",
+        "4565e50c7978f4324b407c8cadb470f3bdbbb0540d33c7daa9e88cb328f88e30",
+        "4b9a26b2e69d36b61624299cc7fae1a3a485a25c9d60ff426cc46b2ad0adda3f",
+        "559c83bebe063a48f20d3c94160f8c6aa390b5bd9bce1e9210bbf1ae108b1824",
+        "9cc6469b7dea990709d1f8ee678abe517e6a9560e9e164919f7626fc508c9f54",
+        "b3fbbec46e716015312d438398fe60af7353e1a13b1837a4c0ff19db7b0c1117",
+        "d738e09973cc0fe14b26edf657d15a390456d3bd5812f835419dadb1dc6294c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

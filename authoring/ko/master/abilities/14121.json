@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c3a7258307da31b9fe943db2bd03ad658f6997c6add47b6085652b2a6030b88d",
+      "source_jp": "フロートブレード",
+      "source_sha256": "0e3fa0c02384104caeddc65acce034c3102b916f592c82edc922127e10703be0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14121/level:1/ability_name",
+        "ability:14121/level:2/ability_name",
+        "ability:14121/level:3/ability_name",
+        "ability:14121/level:4/ability_name",
+        "ability:14121/level:5/ability_name",
+        "ability:14121/level:6/ability_name"
+      ],
+      "translation_ko": "플로트 블레이드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e3fa0c02384104caeddc65acce034c3102b916f592c82edc922127e10703be0"
+      ],
+      "observation_refs": [
+        "11c8ddd6ed9b0dfca466ef2c01299e3ed974e73a39df92855e91bb0d0bab3f04",
+        "54117733665ae6bf45b6fc2108dcc449883fc6601f32f48a4acac74a31d48b29",
+        "792590a0e4eb739c20e36d992dfe6dd6c7b96c0d118688c066c74befbdbf47db",
+        "8a67485707ca2a5c8710b48c490dab33ab9f2f0d4911b1380e11fb7e492aa2c4",
+        "f131b2179ef7d712e9638e48f58b6d8749a6eb9726ace3c5455bd787c21f6546",
+        "f8ca42dd1941b6fea9f98e058d6126e1eec4fd78a76e75a93d1a86f152770392"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "598645cf1644b3d6b401afa19f1cd5859be6f033cbd0417e800b2881f9650315",
+      "source_jp": "ルナストライク前、自身の会心率を+45％、2ターン継続。\n敵に自身の攻撃190％分のダメージ。\n攻撃対象の現状体力が50％以下の場合、\n自身の攻撃×115％分の追加ダメージ×2。\n[クールタイム：45ターン]",
+      "source_sha256": "3459f7f0d41eded7734fd43c6bb8a4927a279dbc0743b43548fb7824f2f36798",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14121/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 치명률을 +45％, 2턴 지속.\n적에게 자신의 공격 190％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이하인 경우,\n자신의 공격×115％만큼의 추가 피해×2.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9560f117e6a05b45794f452599bcdf9e76e2659acf557ce4468440aec0ab0a7f"
+      ],
+      "observation_refs": [
+        "078ec649686a82fbf8e761f4c2adfa50aecfc57dcf605a39b2ca6155b8953fb6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "2",
+          "190",
+          "50",
+          "115",
+          "2",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bd8df14cecd85d6bdb716f1be5a1b45c57f0b2ba394d25665e2a5893d862c657",
+      "source_jp": "ルナストライク前、自身の会心率を+50％、2ターン継続。\n敵に自身の攻撃200％分のダメージ。\n攻撃対象の現状体力が50％以下の場合、\n自身の攻撃×120％分の追加ダメージ×2。\n[クールタイム：45ターン]",
+      "source_sha256": "9c544c07e85e1d04675728de41bf5688af02dfe15dfcbd91087c5ca63a67cc9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14121/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 치명률을 +50％, 2턴 지속.\n적에게 자신의 공격 200％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이하인 경우,\n자신의 공격×120％만큼의 추가 피해×2.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9560f117e6a05b45794f452599bcdf9e76e2659acf557ce4468440aec0ab0a7f"
+      ],
+      "observation_refs": [
+        "59ad893f6b275222986e74a34f987ba627e170be6bb8e14beb7b9e03fc592bf1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "200",
+          "50",
+          "120",
+          "2",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b430c5ba343e2ebdb1c22fea1415cd5172daee49a342d3ba2b2f1e39c9feed7",
+      "source_jp": "ルナストライク前、自身の会心率を+40％、2ターン継続。\n敵に自身の攻撃180％分のダメージ。\n攻撃対象の現状体力が50％以下の場合、\n自身の攻撃×110％分の追加ダメージ×2。\n[クールタイム：45ターン]",
+      "source_sha256": "fd7baa6ea078d9c930cfb6b0a4de9b61002406cad38ffba5427366a627cd1c78",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14121/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 치명률을 +40％, 2턴 지속.\n적에게 자신의 공격 180％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이하인 경우,\n자신의 공격×110％만큼의 추가 피해×2.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9560f117e6a05b45794f452599bcdf9e76e2659acf557ce4468440aec0ab0a7f"
+      ],
+      "observation_refs": [
+        "6b62fef6d38f7ccaac2f0d2a29e4be55641feebe016807ea55eab4c45ee50941"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2",
+          "180",
+          "50",
+          "110",
+          "2",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "20136b72a7c972ebec17e11cc88ae8fc20f976622121edb355681edae14148f8",
+      "source_jp": "ルナストライク前、自身の会心率を+25％、2ターン継続。\n敵に自身の攻撃150％分のダメージ。\n攻撃対象の現状体力が50％以下の場合、\n自身の攻撃×95％分の追加ダメージ×2。\n[クールタイム：45ターン]",
+      "source_sha256": "7554c9076b132f12264ebaee0a3f76fd98c27fa6433d4da4b9be0a2c0d41818f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14121/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 치명률을 +25％, 2턴 지속.\n적에게 자신의 공격 150％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이하인 경우,\n자신의 공격×95％만큼의 추가 피해×2.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9560f117e6a05b45794f452599bcdf9e76e2659acf557ce4468440aec0ab0a7f"
+      ],
+      "observation_refs": [
+        "b69e6d446245efe20159d5a69121c6d920ddfdeb402c8297429992a0a6332231"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "2",
+          "150",
+          "50",
+          "95",
+          "2",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6b27063bb8653d86f0113fe4cde3f5aaf93c037ddaa1ff0e0ee20bebe470af0e",
+      "source_jp": "ルナストライク前、自身の会心率を+30％、2ターン継続。\n敵に自身の攻撃160％分のダメージ。\n攻撃対象の現状体力が50％以下の場合、\n自身の攻撃×100％分の追加ダメージ×2。\n[クールタイム：45ターン]",
+      "source_sha256": "68ea67056396517c488e0ceb4ec4a42f0424c0764dff783d98d6cdad3f521d96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14121/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 치명률을 +30％, 2턴 지속.\n적에게 자신의 공격 160％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이하인 경우,\n자신의 공격×100％만큼의 추가 피해×2.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9560f117e6a05b45794f452599bcdf9e76e2659acf557ce4468440aec0ab0a7f"
+      ],
+      "observation_refs": [
+        "bb967c9a9ddf0b25747a8fa2da2d59382f4fa6a7d798d32345ef288dcfffdeee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "2",
+          "160",
+          "50",
+          "100",
+          "2",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c12863f03361577cf20e1eab2a5bc9d2a3d9cecd3c6780a41995e28571a03ca",
+      "source_jp": "ルナストライク前、自身の会心率を+35％、2ターン継続。\n敵に自身の攻撃170％分のダメージ。\n攻撃対象の現状体力が50％以下の場合、\n自身の攻撃×105％分の追加ダメージ×2。\n[クールタイム：45ターン]",
+      "source_sha256": "ae2dee4daa456b5bd3cfe80e2f38a5334e8ec51c763c2244ad67677064565406",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14121/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 치명률을 +35％, 2턴 지속.\n적에게 자신의 공격 170％만큼의 피해.\n공격 대상의 현재 체력이 50％ 이하인 경우,\n자신의 공격×105％만큼의 추가 피해×2.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9560f117e6a05b45794f452599bcdf9e76e2659acf557ce4468440aec0ab0a7f"
+      ],
+      "observation_refs": [
+        "c367e33c59c9e92edace7529ced6b5f2d0084dae7b13b5b6cf80830a1ea33faa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "2",
+          "170",
+          "50",
+          "105",
+          "2",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

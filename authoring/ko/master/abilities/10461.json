@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5778fe6d85f9d1c7c59a0bd50c5b22c8bebb6270f3ca46fc08b355f6f713e3c7",
+      "source_jp": "石の導き",
+      "source_sha256": "907078e9ebebd187a331527df58ff0b1717fdb79fbfa2c92a7c40533c10ca917",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10461/level:1/ability_name",
+        "ability:10461/level:2/ability_name",
+        "ability:10461/level:3/ability_name",
+        "ability:10461/level:4/ability_name",
+        "ability:10461/level:5/ability_name",
+        "ability:10461/level:6/ability_name"
+      ],
+      "translation_ko": "돌의 인도",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3e030b1396af13418e31f374b8a6f4461f4ebed0b24459afc22a93666798c19e",
+        "3ef892e4c006c7ab5df85fd337c7f4d3f927fa2beca0528a61367f91e6cf9b94",
+        "41e99d7bcacad110b729dc61012eb87ce4a9b4e426601c2fac4614c5f386f5c2",
+        "962d57b34a0b44fcc266a423871a6eb9e793ae2176399b786d44d7ca5005a97b",
+        "e051238358e3866a1b84b5a3eeeb4aadfeb3d6b004eca4957a09430017581995",
+        "e5327d3a57c8ae5438bf36e35f399da6432b63712da25f431e9e5743870a8619",
+        "fc2b9876ef3ac726760e064b37cf40f6c75dca7a575acdceeae8665e06722597"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6e7406d55075b046dfc6412aaab128b1f6bb230c8e76da633baf70b25cc83953",
+      "source_jp": "石の導き",
+      "source_sha256": "907078e9ebebd187a331527df58ff0b1717fdb79fbfa2c92a7c40533c10ca917",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10461/level:1/ability_name",
+        "ability:10461/level:2/ability_name",
+        "ability:10461/level:3/ability_name",
+        "ability:10461/level:4/ability_name",
+        "ability:10461/level:5/ability_name",
+        "ability:10461/level:6/ability_name"
+      ],
+      "translation_ko": "돌의 인도",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3e030b1396af13418e31f374b8a6f4461f4ebed0b24459afc22a93666798c19e",
+        "3ef892e4c006c7ab5df85fd337c7f4d3f927fa2beca0528a61367f91e6cf9b94",
+        "41e99d7bcacad110b729dc61012eb87ce4a9b4e426601c2fac4614c5f386f5c2",
+        "962d57b34a0b44fcc266a423871a6eb9e793ae2176399b786d44d7ca5005a97b",
+        "e051238358e3866a1b84b5a3eeeb4aadfeb3d6b004eca4957a09430017581995",
+        "e5327d3a57c8ae5438bf36e35f399da6432b63712da25f431e9e5743870a8619",
+        "fc2b9876ef3ac726760e064b37cf40f6c75dca7a575acdceeae8665e06722597"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b4e9d6e411340f239f0d425147ac1831438673789d2bdabdd238adffe6c95bf",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。対象のバリアを全て解除し、防御-16％、10ターン継続。さらに対象に自身の攻撃32％×敵のディフェンダーの数の分の貫通追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "67dd7f978ea135ffa036a530da4256d842f3918f5e49fbca4d869b30a634fbf4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10461/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 대상의 보호막을 모두 해제하고 방어력 -16%, 10턴 동안 지속. 추가로 대상에게 자신의 공격력 32% × 적 디펜더 수만큼의 관통 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "763f057db124417616af71571eb086f7dd0d0b05b2fc80a09c0d50b6e814c1ae"
+      ],
+      "observation_refs": [
+        "2fa762b51681bd474770c07af5ed10ba1132d07a73c3bd81357c6b3f281ad57b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "16",
+          "10",
+          "32",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a06c62bf51fc4de6432e2a7b9c9229298f56137e566fda93218c334e461a8a18",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。対象のバリアを全て解除し、防御-12％、10ターン継続。さらに対象に自身の攻撃24％×敵のディフェンダーの数の分の貫通追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "e0d31783c8b59299ab639ef0e8c57982b6f834c406d751b118813f201d4307eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10461/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 대상의 보호막을 모두 해제하고 방어력 -12%, 10턴 동안 지속. 추가로 대상에게 자신의 공격력 24% × 적 디펜더 수만큼의 관통 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "763f057db124417616af71571eb086f7dd0d0b05b2fc80a09c0d50b6e814c1ae"
+      ],
+      "observation_refs": [
+        "36e3434fcdfa5b58c64783cf36b6c3cc5347cc5618b05344d6afe242ead51d75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "12",
+          "10",
+          "24",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "063514b682185963cbcaa9d14bd53bab87540fb25ae55781300b308a2b86f655",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。対象のバリアを全て解除し、防御-14％、10ターン継続。さらに対象に自身の攻撃28％×敵のディフェンダーの数の分の貫通追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "ac664abb857484519a3ff945f9735e241bfcdb752bd5bb77d2a201dad1026604",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10461/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 대상의 보호막을 모두 해제하고 방어력 -14%, 10턴 동안 지속. 추가로 대상에게 자신의 공격력 28% × 적 디펜더 수만큼의 관통 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "763f057db124417616af71571eb086f7dd0d0b05b2fc80a09c0d50b6e814c1ae"
+      ],
+      "observation_refs": [
+        "3fcf0b965cd888f164316b145f0aa12f4736c21f1e6624e77dc3e531d533e6d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "14",
+          "10",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b931ea57d4a0b300a2ee803ed088f0b1b26e75c2ebbc44141712ae4e63a237d3",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。対象のバリアを全て解除し、防御-20％、10ターン継続。さらに対象に自身の攻撃40％×敵のディフェンダーの数の分の貫通追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "549beb319a3ac81dbb5ed099266d7ba2ca26566d4055354b5dfb671157a71250",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10461/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 대상의 보호막을 모두 해제하고 방어력 -20%, 10턴 동안 지속. 추가로 대상에게 자신의 공격력 40% × 적 디펜더 수만큼의 관통 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "763f057db124417616af71571eb086f7dd0d0b05b2fc80a09c0d50b6e814c1ae"
+      ],
+      "observation_refs": [
+        "7500f83a506d2e97dcd7c12d110f6efd085036f578e06fcb1403567d2e0a7e44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "20",
+          "10",
+          "40",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd7e829110b919421388fc03dd24394f226ac5562c38a1f16750b994dd10ea44",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。対象のバリアを全て解除し、防御-18％、10ターン継続。さらに対象に自身の攻撃36％×敵のディフェンダーの数の分の貫通追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "2d7eae342f46c10087fab00546f84ba3c9aadc753d7a8e162a5e34b849c1bba3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10461/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 대상의 보호막을 모두 해제하고 방어력 -18%, 10턴 동안 지속. 추가로 대상에게 자신의 공격력 36% × 적 디펜더 수만큼의 관통 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "763f057db124417616af71571eb086f7dd0d0b05b2fc80a09c0d50b6e814c1ae"
+      ],
+      "observation_refs": [
+        "d46b6eb61b6c87bc7672dd9b3523f50658de4d699af5673cf7b1a08cf922a53d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "18",
+          "10",
+          "36",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c671026dc9e6b3c100e6f639edd15be673e41f801e4f234f4847fc70ec2fa1d0",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。対象のバリアを全て解除し、防御-10％、10ターン継続。さらに対象に自身の攻撃20％×敵のディフェンダーの数の分の貫通追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "4ddfcf470d98ec1f479e483f287857b9b2c37015e46a263f732730245f323f5b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10461/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 대상의 보호막을 모두 해제하고 방어력 -10%, 10턴 동안 지속. 추가로 대상에게 자신의 공격력 20% × 적 디펜더 수만큼의 관통 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "763f057db124417616af71571eb086f7dd0d0b05b2fc80a09c0d50b6e814c1ae"
+      ],
+      "observation_refs": [
+        "edce09dd347d0ab4d7635fc6499b60dfbccfd9f8e8115d73d05a71cfa5609106"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "10",
+          "20",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

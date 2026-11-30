@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "74e896b235c15a26249d0a9d505420ae321455b4d0c89b6216684fc9b5e4aa52",
+      "source_jp": "むれのちから！",
+      "source_sha256": "8780dadfa2036677e3b55ae17b501c2e18249cecde538846f35275ef4e6e1568",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14161/level:1/ability_name",
+        "ability:14161/level:2/ability_name",
+        "ability:14161/level:3/ability_name",
+        "ability:14161/level:4/ability_name",
+        "ability:14161/level:5/ability_name",
+        "ability:14161/level:6/ability_name"
+      ],
+      "translation_ko": "무리의 힘!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8780dadfa2036677e3b55ae17b501c2e18249cecde538846f35275ef4e6e1568"
+      ],
+      "observation_refs": [
+        "0d219bbcfd3c188f3267aecbb7a264cdd14baa1d40e2bf0e907c2fb982175065",
+        "3ba5644280834ffb7d590fa04ccd7c2695785710c1dcdc415e7d529e90afa5fe",
+        "628baab610d52afcade9659e33a2f985d0624321c2abbd466675bf3dbe4b2b7e",
+        "8af8ab8a66b99095c899de639b30ede9549d1741aa8c0bc71ee538aebbb28bc1",
+        "d8da26d7872c884dac6f3a3ccc43e71b254207498dade3988ef4e5dc09bc75ef",
+        "ea3ee09431b215d20a995831acd2d7e43ae57ca4bdd883780f9ba1b5f0d81d51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d12b63f4e934c13ee890f437f1f1808fcc625ce02faab07b1011a6f936da63af",
+      "source_jp": "支援対象の攻撃を115%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の会心率を30%アップ。15ターン継続。\n・支援対象の会心ダメージを70%アップ。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "ca916ddd41ffe44a6cc05d1b33e297131cb101e010d875eefd4016c9e188e03b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14161/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 115% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 치명률을 30% 증가. 15턴 동안 지속.\n・지원 대상의 치명타 피해를 70% 증가. 15턴 동안 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fe98257ff3f620e8862ec8e50472cef7b4dd44181b2f5c6ba5ddcc668c6a506"
+      ],
+      "observation_refs": [
+        "1522259b4f405fe08fc92ea9989951e116947a2ac74df943b2dac4f4526359b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "115",
+          "15",
+          "5",
+          "30",
+          "15",
+          "70",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3bdedc166092220a4fca1e29b5a41299219d789b919e01887b6e06b81a910d08",
+      "source_jp": "支援対象の攻撃を110%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の会心率を25%アップ。15ターン継続。\n・支援対象の会心ダメージを65%アップ。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "268ba8dd42149253b5e4a0037c491321cfdc925008cecfbc574ebd18cc1d4fef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14161/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 110% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 치명률을 25% 증가. 15턴 동안 지속.\n・지원 대상의 치명타 피해를 65% 증가. 15턴 동안 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fe98257ff3f620e8862ec8e50472cef7b4dd44181b2f5c6ba5ddcc668c6a506"
+      ],
+      "observation_refs": [
+        "2b634ed3042493fb66679191c300e3f605d7cd159380799a861afda32aea32eb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "15",
+          "5",
+          "25",
+          "15",
+          "65",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f04fd805d2ee8764c93589131561366cec97d7df2f888c604020cf65c0311766",
+      "source_jp": "支援対象の攻撃を100%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の会心率を15%アップ。15ターン継続。\n・支援対象の会心ダメージを55%アップ。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "2831f0dc4fc32a9461f94036864fbd180572fa9fc3a54d7b452feae3da57c92a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14161/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 100% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 치명률을 15% 증가. 15턴 동안 지속.\n・지원 대상의 치명타 피해를 55% 증가. 15턴 동안 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fe98257ff3f620e8862ec8e50472cef7b4dd44181b2f5c6ba5ddcc668c6a506"
+      ],
+      "observation_refs": [
+        "3f8c1a1bf878666b005454992b0753cfffdda47e9a99ca9660cce181443ec35d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "15",
+          "5",
+          "15",
+          "15",
+          "55",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d21af38a1804088628898a00e2b5bd451939ec2a72125ab1a2f611e4a8edd3c8",
+      "source_jp": "支援対象の攻撃を120%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の会心率を35%アップ。15ターン継続。\n・支援対象の会心ダメージを75%アップ。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "60b1fd518dac3e21ab61a2e52c2488ab5e24e9cc9c960f5e23e620e60c254e23",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14161/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 120% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 치명률을 35% 증가. 15턴 동안 지속.\n・지원 대상의 치명타 피해를 75% 증가. 15턴 동안 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fe98257ff3f620e8862ec8e50472cef7b4dd44181b2f5c6ba5ddcc668c6a506"
+      ],
+      "observation_refs": [
+        "f85621f4d18f8c674bd25324c5741b31c9116cf8db663773f45189dd4d514abc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "15",
+          "5",
+          "35",
+          "15",
+          "75",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf4b6a5d1242a0be2829f429dbe4ba7782df152586964d3a40ba5280e5b026ab",
+      "source_jp": "支援対象の攻撃を105%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の会心率を20%アップ。15ターン継続。\n・支援対象の会心ダメージを60%アップ。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "7b4c0171be9b328fa19649e3d13a4ea2ffd303b37342b05af9f3ed1b76b029b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14161/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 105% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 치명률을 20% 증가. 15턴 동안 지속.\n・지원 대상의 치명타 피해를 60% 증가. 15턴 동안 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fe98257ff3f620e8862ec8e50472cef7b4dd44181b2f5c6ba5ddcc668c6a506"
+      ],
+      "observation_refs": [
+        "65c1e655acef086d29f1f2058707c2ddbf5b211884898b3007b748a6d6c7e9e3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "105",
+          "15",
+          "5",
+          "20",
+          "15",
+          "60",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c0b9586ab8f5dc1753ab9c6c52a1614dab85857fb6fbf4e1abd66ac608d2beac",
+      "source_jp": "支援対象の攻撃を95%アップ。15ターン継続。\n支援範囲に味方が5人生存していれば、追加で下記を発動する。\n・支援対象の会心率を10%アップ。15ターン継続。\n・支援対象の会心ダメージを50%アップ。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "cb97a2788471a1a469f9e032164e0289a0cd5e7cb81e5bef4143ec9373db94c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14161/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 95% 증가. 15턴 동안 지속.\n지원 범위에 아군이 5명 생존해 있으면, 추가로 아래 효과를 발동한다.\n・지원 대상의 치명률을 10% 증가. 15턴 동안 지속.\n・지원 대상의 치명타 피해를 50% 증가. 15턴 동안 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fe98257ff3f620e8862ec8e50472cef7b4dd44181b2f5c6ba5ddcc668c6a506"
+      ],
+      "observation_refs": [
+        "c7768bc9f70962181ece03440c9b456713bab14b19059fbf2e30c335269c313d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "15",
+          "5",
+          "10",
+          "15",
+          "50",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

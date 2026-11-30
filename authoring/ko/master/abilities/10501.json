@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7df8268f6bc58acefd8b728bc5ec4634da3c5ba43f306bf44d52ae10463b5f6c",
+      "source_jp": "陽炎の簒奪者",
+      "source_sha256": "1ca0a332b8d028a1a92aeb1a18c3853eb5c8c4833d7671e0e6538c7a30f21216",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10501/level:1/ability_name",
+        "ability:10501/level:2/ability_name",
+        "ability:10501/level:3/ability_name",
+        "ability:10501/level:4/ability_name",
+        "ability:10501/level:5/ability_name",
+        "ability:10501/level:6/ability_name"
+      ],
+      "translation_ko": "아지랑이의 찬탈자",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ca0a332b8d028a1a92aeb1a18c3853eb5c8c4833d7671e0e6538c7a30f21216"
+      ],
+      "observation_refs": [
+        "09a46d2b05606c8e9912d2c0c37dd7f5db71cbf6fedb855ce81eb6917ed6f2c8",
+        "59a45ea91e2e3219377366b17159444c737130df8181e6a0ca1f41ef5cf5b97b",
+        "980c34b7dbde52befe7ff9d7438c560b67c4735a0dd5e1275c532fd64d841bf3",
+        "b2e1c31403b1688cf5f6b13637d4bfdc2a09ab828c5fae2e93dfdc1e1ac4e5b8",
+        "b44495bd6034935a291eb01b59f6dbc4f3a9f92fbebac983f353ca216a3dbf1a",
+        "b5b3f81d56d38c4d898f9361d5fe0185d003f11fdd8f7c45cd387ec42ed83e95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19113f9d6a447a80392a36c234960472b774397bb5f6f8ca4447b5e05cc6b3e3",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。対象が幻覚状態の場合、さらに自身の攻撃60％分の通常追加ダメージ。自身の回避+15％、30ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "39971a6fd62a5cdeee734e4137e2d002daf9bc906cd56e93352bb5f57a72350f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10501/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 대상이 환각 상태일 경우, 추가로 자신의 공격 60％만큼 일반 추가 피해. 자신의 회피+15％, 30턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24db94ed8602bd73be91218f0f7337d9c5d6bd597e1505f38dfbcf11705746e5"
+      ],
+      "observation_refs": [
+        "2a32b8fbe93bd195e873cd459cfdea9ba32bf655264103f35e89750a3a171fff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "15",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d75a138e97dff1f8a186ad47fb1f76daa828f05ca8fea83278d88650d4f64fe1",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。対象が幻覚状態の場合、さらに自身の攻撃70％分の通常追加ダメージ。自身の回避+20％、30ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "1ff724028f6dce5b0d5c178313c0400b4266e950640c4dc6a5ad25a052bad8cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10501/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 대상이 환각 상태일 경우, 추가로 자신의 공격 70％만큼 일반 추가 피해. 자신의 회피+20％, 30턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24db94ed8602bd73be91218f0f7337d9c5d6bd597e1505f38dfbcf11705746e5"
+      ],
+      "observation_refs": [
+        "36954bf294d73aae44cf97904bec5d1c51e0682add2e153dc0031d9012a9f69b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "20",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3dd5ba0be0d59d7157c7c370cbf7d0ee8c27b050bfb953b4ccaba375d947148",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。対象が幻覚状態の場合、さらに自身の攻撃80％分の通常追加ダメージ。自身の回避+30％、30ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "2ef63a7923f8bb41edfa7a5782d9b19c1770953d46763f8cd20a42169af74527",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10501/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 대상이 환각 상태일 경우, 추가로 자신의 공격 80％만큼 일반 추가 피해. 자신의 회피+30％, 30턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24db94ed8602bd73be91218f0f7337d9c5d6bd597e1505f38dfbcf11705746e5"
+      ],
+      "observation_refs": [
+        "4384f31c6c59aae73953b32d70103a090abb811f476b35dab9ca7bd91eb1949b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "30",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "75433a89e3ccee513ec04eb32dcc95e93513b3283341f64aaaac9153de009b21",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。対象が幻覚状態の場合、さらに自身の攻撃100％分の通常追加ダメージ。自身の回避+40％、30ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "844b0611923f239e240be5278c8947cc55703bf2b28646be487596427076104f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10501/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 대상이 환각 상태일 경우, 추가로 자신의 공격 100％만큼 일반 추가 피해. 자신의 회피+40％, 30턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24db94ed8602bd73be91218f0f7337d9c5d6bd597e1505f38dfbcf11705746e5"
+      ],
+      "observation_refs": [
+        "7d84465512d0cd18931ba6c05df2ca33c0dc83313b425daf04c36714fab2d7f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "40",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8574b3f15dde2a4c922d4aa994bc5c939e1fc5c7ea5c586e00094a6c73462460",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。対象が幻覚状態の場合、さらに自身の攻撃50％分の通常追加ダメージ。自身の回避+10％、30ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "8eec81439b6fa2f0ddcd06188df9973de4c2917199015737a10a4fe4e6108d75",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10501/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 대상이 환각 상태일 경우, 추가로 자신의 공격 50％만큼 일반 추가 피해. 자신의 회피+10％, 30턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24db94ed8602bd73be91218f0f7337d9c5d6bd597e1505f38dfbcf11705746e5"
+      ],
+      "observation_refs": [
+        "7e8682e15e9879b3156431300bebba550ccae43cadff36fb02cb3209d3eb8583"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "10",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2321a186d9835bf58372efb7f5bb7440c4dfd62335f4bd867f0bb0bb71992eda",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。対象が幻覚状態の場合、さらに自身の攻撃90％分の通常追加ダメージ。自身の回避+35％、30ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "e88ffb7aa57dd8640d0f082e6fbdfb50c9f459d0958e8a74b69f14ca4db8c5d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10501/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 대상이 환각 상태일 경우, 추가로 자신의 공격 90％만큼 일반 추가 피해. 자신의 회피+35％, 30턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24db94ed8602bd73be91218f0f7337d9c5d6bd597e1505f38dfbcf11705746e5"
+      ],
+      "observation_refs": [
+        "c83fb78cc13b46ee32a9b3426ff7bf52efb40844595365a2aec971c203ebf479"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "35",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

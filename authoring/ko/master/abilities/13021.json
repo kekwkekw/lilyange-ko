@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e09947eb570528ef733fa7b93b19fb64fa9e73a6e65efc851bd71cbd12052ec6",
+      "source_jp": "サボタージュ・カプリシャス",
+      "source_sha256": "3277016c11dbf6366bb85af0f800f8eda91b50a4ef81d788adf3b61125852792",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13021/level:1/ability_name",
+        "ability:13021/level:2/ability_name",
+        "ability:13021/level:3/ability_name",
+        "ability:13021/level:4/ability_name",
+        "ability:13021/level:5/ability_name",
+        "ability:13021/level:6/ability_name"
+      ],
+      "translation_ko": "사보타주·카프리셔스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3277016c11dbf6366bb85af0f800f8eda91b50a4ef81d788adf3b61125852792"
+      ],
+      "observation_refs": [
+        "1b81f06365fa738bbec82f7c83e6f45ffc1967f6647eebede374f34883ae02c0",
+        "23524dff93d1caf8eda24982f45be92305dfef479032118177487b252654ccb4",
+        "62c1c2e2b7491b53b2a94bb664870ef15c81e0c6dbd70368284f115df9189430",
+        "64e097a2e3ee1f787419e700eebf7934cd03be0a91a9dcd4fadfd0be4d0a41ec",
+        "e1cc81bdef283e335dc91d9d4e281e81328173459b74f7b0363f53fadf1b6198",
+        "e8a1b1f908bbe4ddddbaf04218614bd4d085b0c3859986910764a2e1b570600d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e6495073ab78b5d90acf19fa426c2e92a36a2a13919b8e742decbf4b6a825c6d",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃42％分の通常追加ダメージ×3回。自身が覚醒状態の場合、追加ダメージの回数3倍。\n[クールタイム：20ターン]",
+      "source_sha256": "aa52fcbbe3defbed325260914d8c16a5b7ebf4f47cddc8a374e2661ed967c15b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13021/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％의 피해. 추가로 대상에게 자신의 공격력 42％의 일반 추가 피해×3회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9012d249f1acd41e18aaedae0b7709b1b738023f67e0ccd6460dd2ebb22cefc"
+      ],
+      "observation_refs": [
+        "3a60755e2c130093850c8ca0f58a64bab6a675674bf73e0849cd3d44e5963be9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "42",
+          "3",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "531af708b34d1075330455071fb3ddca7055d1f56ccbab1389e379e621647574",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃30％分の通常追加ダメージ×3回。自身が覚醒状態の場合、追加ダメージの回数3倍。\n[クールタイム：20ターン]",
+      "source_sha256": "c9ca3f783016229437f3ba54a567f9122cb44267abe443c62ac2e42d0b53b4a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13021/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％의 피해. 추가로 대상에게 자신의 공격력 30％의 일반 추가 피해×3회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9012d249f1acd41e18aaedae0b7709b1b738023f67e0ccd6460dd2ebb22cefc"
+      ],
+      "observation_refs": [
+        "4e49d0f12e742afe7bf9b156656e64d870ffff7c54b3f306abe49a5dd6e96c7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "3",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "886446d218cf2464723c8e66ce9cd04b48f3292d9a4ec009e794f6d57e33596e",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃54％分の通常追加ダメージ×3回。自身が覚醒状態の場合、追加ダメージの回数3倍。\n[クールタイム：20ターン]",
+      "source_sha256": "e5df93f4fff49dcd4fe3531d93222c593f2f58b729b0c5d9694a7625551a1ada",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13021/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％의 피해. 추가로 대상에게 자신의 공격력 54％의 일반 추가 피해×3회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9012d249f1acd41e18aaedae0b7709b1b738023f67e0ccd6460dd2ebb22cefc"
+      ],
+      "observation_refs": [
+        "6252d7233591dc90a59eb6b47347de6df416f82ac8f48b173cba2c6fe36b0d88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "54",
+          "3",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1857117fd603b2feb81eba4d99801a955ec354775994713e2b416952da109ae5",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃60％分の通常追加ダメージ×3回。自身が覚醒状態の場合、追加ダメージの回数3倍。\n[クールタイム：20ターン]",
+      "source_sha256": "9b28d32177ea9e276765a7962757975576f506869d83efff63072b77254759d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13021/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％의 피해. 추가로 대상에게 자신의 공격력 60％의 일반 추가 피해×3회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9012d249f1acd41e18aaedae0b7709b1b738023f67e0ccd6460dd2ebb22cefc"
+      ],
+      "observation_refs": [
+        "8109fa3a944392bacfdaedaf9382ce08657dbbe02c2bbdffbc9564512b5680d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "60",
+          "3",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5643f014fa91c85d966d13fa01bf1ac90c0a8ca7b459a045980f088bc863ba76",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃36％分の通常追加ダメージ×3回。自身が覚醒状態の場合、追加ダメージの回数3倍。\n[クールタイム：20ターン]",
+      "source_sha256": "52e7d181229f6952565ab43b8f7594ca4c74687e2f0e855e2e46a74f7fe59668",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13021/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％의 피해. 추가로 대상에게 자신의 공격력 36％의 일반 추가 피해×3회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9012d249f1acd41e18aaedae0b7709b1b738023f67e0ccd6460dd2ebb22cefc"
+      ],
+      "observation_refs": [
+        "e3962a37e09a2fe35a0dc584812bb8804a0c8910f8f8015081f74fb064a86c15"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "36",
+          "3",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "db60a67f3e35ef09df2b4ca96c174767ea67ebb56047c3a66568e8d34da77fa6",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃48％分の通常追加ダメージ×3回。自身が覚醒状態の場合、追加ダメージの回数3倍。\n[クールタイム：20ターン]",
+      "source_sha256": "fe791887acbc8b3b10dc2693a0e97f7ff07276dfa243dfc8c2cb7d5880e836f7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13021/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％의 피해. 추가로 대상에게 자신의 공격력 48％의 일반 추가 피해×3회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9012d249f1acd41e18aaedae0b7709b1b738023f67e0ccd6460dd2ebb22cefc"
+      ],
+      "observation_refs": [
+        "edaf28a23fdc1a94d5134ea0c91e19fd2707d0b50790b5bbf32fa5f4d3830a7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "48",
+          "3",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

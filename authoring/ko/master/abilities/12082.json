@@ -1,0 +1,987 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "78ecc8a273c72f1e092972f96fb1a2e017ba5c2b74de21c02ba78ea086e3e77a",
+      "source_jp": "すたーとあっぷ",
+      "source_sha256": "b8693f38cb9197d93c9cb7f0b97db1da956dc5ce5bf6ec5f4003c5d080256aa9",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12082/level:1/ability_name",
+        "ability:12082/level:10/ability_name",
+        "ability:12082/level:2/ability_name",
+        "ability:12082/level:3/ability_name",
+        "ability:12082/level:4/ability_name",
+        "ability:12082/level:5/ability_name",
+        "ability:12082/level:6/ability_name",
+        "ability:12082/level:7/ability_name",
+        "ability:12082/level:8/ability_name",
+        "ability:12082/level:9/ability_name"
+      ],
+      "translation_ko": "스타트업",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8693f38cb9197d93c9cb7f0b97db1da956dc5ce5bf6ec5f4003c5d080256aa9"
+      ],
+      "observation_refs": [
+        "02ef798af97c816739c1b25d19e4740a27c14203eb4405e6dbbf8b76bc841736",
+        "42b94b0b0588a6deead09ee126914373eae1788dc7522b63757aa87d4962f81e",
+        "6583bd5a79920b1adb9f8e00975bb73324ac7406891e5564c5b0c105fb030cf0",
+        "8c7f990a9266a577bef26862d73b1fa90d68351ca41b2a85d86b1552936370f6",
+        "922c9ef638936f7a70b2f71a8bd281b34ec8e0d9f7dc1ec1abdfb8bed2ba0276",
+        "953d99ea69f08fd6e632a55324c94165191f2801d559abfe756f4a317040ba1e",
+        "99ccf573760bfd7194ac9e6b459cf29563e6aba9b24690a9dca36645e74e975e",
+        "9ed882d15615d16aba7827f345058015de1ddf9e87e16830fb5c045256ec6239",
+        "e3e5383148baac1e3d353995d5fcc6b1cff397b46ca0108fb8407eced1f45efd",
+        "e48615880381dfd16b42c30e45433196f8f1ff95888780b8941b0e8e6f378668"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6daa1487a1d184151a654b6135be90bf93d5435129428973828f5557918abdb9",
+      "source_jp": "戦闘開始前、味方の各クラスの人数に応じて自身のモードを切り替える。複数条件を満たしている場合は条件を満たしている全てのモードが発動する。\nモードα：ディフェンダーが4人以上\nモードβ：ストライカー3人以上\nモードγ：シューター3人以上\nモードσ：マジシャン3人以上\nモードε：アシスター3人以上",
+      "source_sha256": "5a3d6d8279802d56d0e60e7ff3baea6c04f33e340c8ff833104b241b56737ddb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:1/effect_description",
+        "ability:12082/level:10/effect_description",
+        "ability:12082/level:2/effect_description",
+        "ability:12082/level:3/effect_description",
+        "ability:12082/level:4/effect_description",
+        "ability:12082/level:5/effect_description",
+        "ability:12082/level:6/effect_description",
+        "ability:12082/level:7/effect_description",
+        "ability:12082/level:8/effect_description",
+        "ability:12082/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 각 클래스 인원수에 따라 자신의 모드를 전환한다. 여러 조건을 충족한 경우, 조건을 충족한 모든 모드가 발동한다.\n모드 α: 디펜더가 4명 이상\n모드 β: 스트라이커가 3명 이상\n모드 γ: 슈터가 3명 이상\n모드 σ: 매지션이 3명 이상\n모드 ε: 어시스터가 3명 이상",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "863ddfa2bf16b2f3d2ccfc1dd5d7e954960f564309db904717e71fcb09cbf7c7"
+      ],
+      "observation_refs": [
+        "116bce962dacc54cecf81ac5324d467332ec112addcb2b005ff0f1412caf2474",
+        "1b20f47b2e4fb6fda271193878eb1f17ff51c4342ba6b9d270e71801b621b85e",
+        "2aff12d6b44c5552093048f7f426c2752f97f4e991291f005cf7ee570d776d23",
+        "3b40c8abcec1620b24d10a2c7d3d839f175c833423cf72eb25b396b930b5efa4",
+        "3d9ee7698bb08aaa8be7bee03f95932d6cd67e726aa1fea8716ab6a4484e437f",
+        "56fffc68730133ef6866594de6888df410bc05a71ec1ef13828d05dd5b4dbc3e",
+        "b9947d351f951524eb18699ccc25e07a9441750430053de724c4d4f0d8af8d0f",
+        "d4241fd9453f1360a7a1253ab8f3634215fda6a17f69ee7deb6cf3937b0db50c",
+        "ee3ef7aa58b8809e6c2683b39e499ef3be79324da269036ac7aa296e7ec090c5",
+        "f1be6a02473c84a7f205f85bf9c89865a376a7a363494d57f31aa7a3257dc748"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "3",
+          "3",
+          "3",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9fa5113fc57ea9dba1a9cc1b849fcece510452176f049bc83c2a63b46d7fbe63",
+      "source_jp": "モードチェンジ",
+      "source_sha256": "35211a5a525fabecaa8ce05a9d2ea24bbee94587482e98ba39993ccf2107f735",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12082/level:1/effect_name",
+        "ability:12082/level:10/effect_name",
+        "ability:12082/level:2/effect_name",
+        "ability:12082/level:3/effect_name",
+        "ability:12082/level:4/effect_name",
+        "ability:12082/level:5/effect_name",
+        "ability:12082/level:6/effect_name",
+        "ability:12082/level:7/effect_name",
+        "ability:12082/level:8/effect_name",
+        "ability:12082/level:9/effect_name"
+      ],
+      "translation_ko": "모드 체인지",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35211a5a525fabecaa8ce05a9d2ea24bbee94587482e98ba39993ccf2107f735"
+      ],
+      "observation_refs": [
+        "0724dd3da8753d5c162e91f6d0586932ce38e7b9199bc7e28b191bd095ef6173",
+        "3e76277641c2f58134d5c34de4dcabe14e504fe4fe20dfbf0bafa15bb042497e",
+        "67030a56a67801ddd9e23d30aa9dd537218e8610b9567606097fbe497f7387d1",
+        "98cd2db033e1ecf6479c226962ada2271e9750f590b4a965bf864fce782f474e",
+        "9fd3930e6297c82ff3abeb1d33ba2da70b5e8ed71f3c60086ef41b65e4b40ff4",
+        "c8b99189dfa432405c3da4d8df8dd64aef164f757034d347140325262cdcd23c",
+        "deacc43835bd45c80e05861f71291d85a37ddfa80b641a48d80e84d63aca22b6",
+        "e00695f8a2e76463214eb62ad17e5c53c49b0c75a5c63668199fbee30b224741",
+        "f52026f278054d76243adb1d7d357bdeff3fbe15f2706d0d9e9a03958338fdc1",
+        "fd4060a2bfe357306e58fdec287ede20b1b68443020d68ed126a16c5271e7bac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bb48972ff57f00ec224aa50dbe7bc23376d70f3c54edddb77d266c9c9d411b18",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+5.5％\nモードβ：自身の攻撃+32％\nモードγ：自身の会心率+22％\nモードδ：自身の会心ダメージ+44％\nモードε：自身に最大体力5.5％分の継続回復",
+      "source_sha256": "2714b54b02c2d3285f53935b4cc3fe5724c1553c610ccd7fcf5189a3e4a5779b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +5.5％\n모드 β: 자신의 공격 +32％\n모드 γ: 자신의 치명률 +22％\n모드 δ: 자신의 치명타 피해 +44％\n모드 ε: 자신에게 최대 체력 5.5％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "2bc77a03821d039b4de8126b70e09fefcc3c4fd20344630b5a86e58121d7f686"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "5.5",
+          "32",
+          "22",
+          "44",
+          "5.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cab4952be0115ab0f49cc4af73aceae45e1d8f4d86dd05ca7a60772c21735db0",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+9％\nモードβ：自身の攻撃+47％\nモードγ：自身の会心率+37％\nモードδ：自身の会心ダメージ+74％\nモードε：自身に最大体力9％分の継続回復",
+      "source_sha256": "9f8d14afd088289d00fe3b28422c5b4a6c3a91f0fd45ff29becca2a90cada63d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +9％\n모드 β: 자신의 공격 +47％\n모드 γ: 자신의 치명률 +37％\n모드 δ: 자신의 치명타 피해 +74％\n모드 ε: 자신에게 최대 체력 9％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "49b1d7aae5426da25b041c27e7dc5dd750844b6b384795bc10a22ca7ffab9cbd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "9",
+          "47",
+          "37",
+          "74",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4a6abc388661645e3236c5e7f4f1f4da456ceb61bf0ed31ff216169e412877bf",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+8％\nモードβ：自身の攻撃+42％\nモードγ：自身の会心率+32％\nモードδ：自身の会心ダメージ+64％\nモードε：自身に最大体力8％分の継続回復",
+      "source_sha256": "37be586c59f286293cebf35311e7e1ca4b55633062a5c5936af65e1b7631b6fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +8％\n모드 β: 자신의 공격 +42％\n모드 γ: 자신의 치명률 +32％\n모드 δ: 자신의 치명타 피해 +64％\n모드 ε: 자신에게 최대 체력 8％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "519b60fb25cb5b380fca5a3dbf9751330d8d81891d929cd370d721f9561104ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "8",
+          "42",
+          "32",
+          "64",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7113f6da9c7489d8d9beaed25e5f792ed26e345c36701b6a2496a0566b0ed20",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+5％\nモードβ：自身の攻撃+30％\nモードγ：自身の会心率+20％\nモードδ：自身の会心ダメージ+40％\nモードε：自身に最大体力5％分の継続回復",
+      "source_sha256": "fe838f893f18f3843e57d3a2213bc4c980a14296105003b4727b2edc157f7054",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +5％\n모드 β: 자신의 공격 +30％\n모드 γ: 자신의 치명률 +20％\n모드 δ: 자신의 치명타 피해 +40％\n모드 ε: 자신에게 최대 체력 5％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "54990f0b3b13433715f480eb68d662a1302a006822cc37ab66c455f0c41d8960"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "5",
+          "30",
+          "20",
+          "40",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d9a721aaed1c524b63bea51df367f9962d37913e67b8ad1879cec45663f4997",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+8.5％\nモードβ：自身の攻撃+44％\nモードγ：自身の会心率+34％\nモードδ：自身の会心ダメージ+68％\nモードε：自身に最大体力8.5％分の継続回復",
+      "source_sha256": "3f3c455ef4d5d5bbab6c11684cf735ec4720048a3a1f18e3115b8c5b0c7cdb27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +8.5％\n모드 β: 자신의 공격 +44％\n모드 γ: 자신의 치명률 +34％\n모드 δ: 자신의 치명타 피해 +68％\n모드 ε: 자신에게 최대 체력 8.5％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "68a42360f739f404b3bfb978cdf16f0d270c2b5e67ac064f18123268d407aee0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "8.5",
+          "44",
+          "34",
+          "68",
+          "8.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "94e4a932c00ed1e1ae0ce71f2255f760241e9ac7b44644a8964dbd8f90799cf7",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+7％\nモードβ：自身の攻撃+38％\nモードγ：自身の会心率+28％\nモードδ：自身の会心ダメージ+56％\nモードε：自身に最大体力7％分の継続回復",
+      "source_sha256": "c83a8cb0a1ddd164e01af2de1017a0a4b6602b3469adb264fd30914e5ac8d975",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +7％\n모드 β: 자신의 공격 +38％\n모드 γ: 자신의 치명률 +28％\n모드 δ: 자신의 치명타 피해 +56％\n모드 ε: 자신에게 최대 체력 7％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "6e0017f60d557332eb7f9e801eaef06b20f519dbd1272140cd02fdb5c29a3dae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "7",
+          "38",
+          "28",
+          "56",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "68e2cb01b8773a538b4500a9cd46134456c614c265b7fec131ea6dcd516e857c",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+10％\nモードβ：自身の攻撃+50％\nモードγ：自身の会心率+40％\nモードδ：自身の会心ダメージ+80％\nモードε：自身に最大体力10％分の継続回復",
+      "source_sha256": "03a9feaad88f6334e50b9b095f06375a3ba769977f9ddf5dff8e6beb715a85eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +10％\n모드 β: 자신의 공격 +50％\n모드 γ: 자신의 치명률 +40％\n모드 δ: 자신의 치명타 피해 +80％\n모드 ε: 자신에게 최대 체력 10％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "973b6a732b88bacc806a1bdbd506abcdc780724e8953a3c8f1dfc92b71314d9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "10",
+          "50",
+          "40",
+          "80",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e21dd92016d20166a218078159c322c3a0bf7c05b4dd0831a8b5746937d586cc",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+7.5％\nモードβ：自身の攻撃+40％\nモードγ：自身の会心率+30％\nモードδ：自身の会心ダメージ+60％\nモードε：自身に最大体力7.5％分の継続回復",
+      "source_sha256": "e8a04a20fac9ca319fcf37c2a77909ca9bde4cc16ed7b70382c81bcddedffa7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +7.5％\n모드 β: 자신의 공격 +40％\n모드 γ: 자신의 치명률 +30％\n모드 δ: 자신의 치명타 피해 +60％\n모드 ε: 자신에게 최대 체력 7.5％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "8e6969b6c1f21646d0f991df6b754f0cace1f2eed44b2d5c9baa1a05f229d66e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "7.5",
+          "40",
+          "30",
+          "60",
+          "7.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "286cf1cf36a93d385d9ad77fc3e0359ee85e0b79fc64f2b17daafa61fb432100",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+6％\nモードβ：自身の攻撃+34％\nモードγ：自身の会心率+24％\nモードδ：自身の会心ダメージ+48％\nモードε：自身に最大体力6％分の継続回復",
+      "source_sha256": "b93b8dd5ac455548b265d7e4d666d22452935ce4ceec9d07bd6ce6fc68f29f07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +6％\n모드 β: 자신의 공격 +34％\n모드 γ: 자신의 치명률 +24％\n모드 δ: 자신의 치명타 피해 +48％\n모드 ε: 자신에게 최대 체력 6％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "929d1298550d599f1d101d46bf43830d54ff53d227d62713db1701b7ae556367"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "6",
+          "34",
+          "24",
+          "48",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5b19036e92dd1d51ffb62bbc638bb6e592ea917de9c5857ae647df957d6cbc01",
+      "source_jp": "戦闘開始前、自身に挑発効果、30ターン継続。さらに自身のモードに応じて次の効果を30ターン得る。\nモードα：自身の攻撃耐性+6.5％\nモードβ：自身の攻撃+36％\nモードγ：自身の会心率+26％\nモードδ：自身の会心ダメージ+52％\nモードε：自身に最大体力6.5％分の継続回復",
+      "source_sha256": "c49fc1864a276fb4e5f7c26d9be26e3a03f3901c3daeb1a1b9df8069b9993283",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 효과를 부여하며, 30턴 동안 지속된다. 또한 자신의 모드에 따라 다음 효과를 30턴 동안 얻는다.\n모드 α: 자신의 공격 내성 +6.5％\n모드 β: 자신의 공격 +36％\n모드 γ: 자신의 치명률 +26％\n모드 δ: 자신의 치명타 피해 +52％\n모드 ε: 자신에게 최대 체력 6.5％만큼의 지속 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fefe8000e28abcafd7692ae81cf62d48b4fedb96374aa5ca0a2179ec25c9a498"
+      ],
+      "observation_refs": [
+        "a6fbcb9df872596db24cb8ab8219656191cb3073c775a1de497580742f85c574"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "6.5",
+          "36",
+          "26",
+          "52",
+          "6.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f585fd7537dfa830ab5646009428eea10be15771cf830ecdc516a11691f0093f",
+      "source_jp": "自己強化",
+      "source_sha256": "58047ef6aae6e1614aef53e8bd0ace4bfee35ce2824ac5adaff3eb6c44970eb1",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12082/level:1/effect_name",
+        "ability:12082/level:10/effect_name",
+        "ability:12082/level:2/effect_name",
+        "ability:12082/level:3/effect_name",
+        "ability:12082/level:4/effect_name",
+        "ability:12082/level:5/effect_name",
+        "ability:12082/level:6/effect_name",
+        "ability:12082/level:7/effect_name",
+        "ability:12082/level:8/effect_name",
+        "ability:12082/level:9/effect_name"
+      ],
+      "translation_ko": "자기 강화",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58047ef6aae6e1614aef53e8bd0ace4bfee35ce2824ac5adaff3eb6c44970eb1"
+      ],
+      "observation_refs": [
+        "0648fade6c2a5b4719db8384368a510936c6ef99ee8d344cffe6fa9b6b883c93",
+        "08d006f042c92eb0a64d3878e17aaf16f0d936cc35558fe08f7827f87eefd1e8",
+        "263fe5f48ead85203e7dfd859191201ac07b81813c02e2e1a37818c7778f843c",
+        "37b59f51f4470592c5949951b9ebf099c86ed5ca49fcb6befec0e275fce2e0c4",
+        "78274615f58ffe391c224291ff7088321f85c113b09a4feaa158caa4affb9434",
+        "85d8cff0a206c1044546085cdc665cd394c74e1b170a771d828d2d6fa4d68170",
+        "acf6269873abd1c37b1cd34e66872a95ecc7112c3d337f15a721b544101c1bf0",
+        "cd31b46b63a869731dd43636ba26e4502ae29faf36c77402758b49305cc2cebb",
+        "f071c66e193be2d9c3e87fbfe8f95d73d4a565d900d9d85fb13c201c6f186e94",
+        "f27cc8184d5e864ac73ea5a469c64ee2768a440fbf115ca68b4dd9638a1b2b0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "56208691e1f4ffb895aa278461d7f40438c5b3f7e1c3d3cd216ceb7febadba42",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力11％分の反撃状態になる\nモードβ：敵に自身の攻撃32％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×83％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃22％分の通常追加ダメージ×3回\nモードε：自身の体力21.5％分回復",
+      "source_sha256": "1e265382ef5d242a8b3fbbd6327337e1314d50cc82f0c2fc93e838179bdba0b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 11％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 32％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×83％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 22％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 21.5％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "1d84d7addf09f450fe979862042830b4e2d5b7404e29c11ae6503e47eeeb9ad9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "11",
+          "32",
+          "83",
+          "22",
+          "3",
+          "21.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "914b4ea063374f8c081c83ff3339af5a37ad6e9de285264657c03dc0087a18bc",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力20％分の反撃状態になる\nモードβ：敵に自身の攻撃50％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×150％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃40％分の通常追加ダメージ×3回\nモードε：自身の体力35％分回復",
+      "source_sha256": "18e0dc714083ec99de72dd46de0e4b44a074aca88a9ea86b5983939e44d592d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 20％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 50％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×150％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 40％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 35％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "333ebbcd89f8938df6bcba507c8ac5570c1269962cf8c5e61c0abb22d91c9224"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20",
+          "50",
+          "150",
+          "40",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9abdb1ee83c3a0df5729cb5bfce7ab37c653bf3639e7f072f9df2d3cd5b74510",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力12％分の反撃状態になる\nモードβ：敵に自身の攻撃34％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×91％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃24％分の通常追加ダメージ×3回\nモードε：自身の体力23％分回復",
+      "source_sha256": "bb1b1fccbae441d7653282a95669bcf0c27bb138085639c4e11303cad2b7be41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 12％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 34％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×91％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 24％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 23％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "624bc4d55637902c5eea523309993a04af6ad1fa3bd95f7da1d8141555daf988"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "12",
+          "34",
+          "91",
+          "24",
+          "3",
+          "23"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9da4c3a428d27ae911d3ceeac2f5c9a941ab1ee1aaff5c321b2b168a1dbd8d5b",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力18.5％分の反撃状態になる\nモードβ：敵に自身の攻撃47％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×141％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃37％分の通常追加ダメージ×3回\nモードε：自身の体力33％分回復",
+      "source_sha256": "d5535a3b1ff3665ee2733345dc65014be1db10b7f5de8d9a9e65d3559b4c3257",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 18.5％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 47％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×141％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 37％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 33％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "62e27619f074c17f0ddd655587ab57a450288cc769694c949db71bcf648204ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "18.5",
+          "47",
+          "141",
+          "37",
+          "3",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "30328c2a196289b9e366f5215cbc70fd1f4d390183d99462835ed4af6af446ab",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力17％分の反撃状態になる\nモードβ：敵に自身の攻撃44％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×132％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃34％分の通常追加ダメージ×3回\nモードε：自身の体力31％分回復",
+      "source_sha256": "f995ae30181f7550c3fbef575e04f9632017ab1103e99ea53af8dbf0def7d0b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 17％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 44％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×132％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 34％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 31％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "6f2f5ccf3bdb366ed92580832fd645b65ce4f0040dfae1917db52e02515b086f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "17",
+          "44",
+          "132",
+          "34",
+          "3",
+          "31"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3464e68b58482e6a16098f8483fc1a31d37f55c7d3e4f84e0aac17cc5a383827",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力10％分の反撃状態になる\nモードβ：敵に自身の攻撃30％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×75％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃20％分の通常追加ダメージ×3回\nモードε：自身の体力20％分回復",
+      "source_sha256": "e1d48865dd66e34c23676b302da6fa5c86228dbe8fdc6ec64df2eaefbf164869",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 10％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 30％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×75％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 20％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 20％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "7b83b7bcd16d66f48e21a7f7e895f059ef358588173669ab5af3269e8b555d43"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "30",
+          "75",
+          "20",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "12d2d3125f57d16d51509bf98087ea4a47d6250d7b2bca1a94a3019e7c7a173f",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力16％分の反撃状態になる\nモードβ：敵に自身の攻撃42％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×123％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃32％分の通常追加ダメージ×3回\nモードε：自身の体力29％分回復",
+      "source_sha256": "0e08947632480d0455a547fdfd069950b4d545dddb0e0265fde168314a268011",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 16％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 42％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×123％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 32％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 29％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "928ae58295c7756dca403c30eea5cbdea11e552d9e55b653ccfef7d651a2aff8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "16",
+          "42",
+          "123",
+          "32",
+          "3",
+          "29"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "acfa9b24c3d9cb96c2d6396d570145615f7a5d182aaa875198f23971b6aa19ab",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力13％分の反撃状態になる\nモードβ：敵に自身の攻撃36％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×99％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃26％分の通常追加ダメージ×3回\nモードε：自身の体力24.5％分回復",
+      "source_sha256": "ff3b24bcf34c81498d622c07d816a20c5dc2208274161fe33b1ed7f2303afd66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 13％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 36％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×99％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 26％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 24.5％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "b7a3d50fc618fe8db45d583a3be84e270631e11f7165f4741e530945c6695b34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "13",
+          "36",
+          "99",
+          "26",
+          "3",
+          "24.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ffd2bcde19f3150be263b4ccbcb5efe942601a787bfd0b2cf12f8010065eccc2",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力14％分の反撃状態になる\nモードβ：敵に自身の攻撃38％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×107％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃28％分の通常追加ダメージ×3回\nモードε：自身の体力26％分回復",
+      "source_sha256": "90bdf2a5861edfad34c491f4b87d3ce3b9b320576dbced0233d9a7c0a01a5c42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 14％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 38％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×107％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 28％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 26％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "bbf6ba690fc9b5b57b32447494b83329773e89adcb3d5e80294e8d114ee7dd61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "14",
+          "38",
+          "107",
+          "28",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ef4ddbe85aa38f244bde03d2720a4853307a36edc0f928f6a7a2009fc8a249c",
+      "source_jp": "通常行動後、自身のモードに応じて次の効果が発動する。\nモードα：10ターンの間、自身の最大体力15％分の反撃状態になる\nモードβ：敵に自身の攻撃40％分の通常追加ダメージ\nモードγ：敵に自身の攻撃×会心率×115％分の貫通追加ダメージ\nモードδ：敵に自身の攻撃30％分の通常追加ダメージ×3回\nモードε：自身の体力27.5％分回復",
+      "source_sha256": "e33e355e87936439a1088c966fbce680f7c7ca0cd9e79f85c045bcbde9449d93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12082/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 모드에 따라 다음 효과가 발동한다.\n모드 α: 10턴 동안 자신이 최대 체력 15％만큼의 반격 상태가 된다\n모드 β: 적에게 자신의 공격 40％만큼의 일반 추가 피해\n모드 γ: 적에게 자신의 공격×치명률×115％만큼의 관통 추가 피해\n모드 δ: 적에게 자신의 공격 30％만큼의 일반 추가 피해×3회\n모드 ε: 자신의 체력을 27.5％만큼 회복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7646a9f9e76a8f70a32b7a579dda7cab1e6f31ff57529291daec91f3dc19ef4b"
+      ],
+      "observation_refs": [
+        "eb4397ffa0569c0585e919d9a57ca8b7cccbdf27c9b2d3775d208e7421b92ca3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "15",
+          "40",
+          "115",
+          "30",
+          "3",
+          "27.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e9ac7536d6437ef7191bd21b4fe7c4c3c48fb865b6c836cdb3a000777848c0c",
+      "source_jp": "追加行動",
+      "source_sha256": "c32589b306c2da5d7dfbecaae8e044eab6e7be5005b1959a542c04a5c64e1a30",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12082/level:1/effect_name",
+        "ability:12082/level:10/effect_name",
+        "ability:12082/level:2/effect_name",
+        "ability:12082/level:3/effect_name",
+        "ability:12082/level:4/effect_name",
+        "ability:12082/level:5/effect_name",
+        "ability:12082/level:6/effect_name",
+        "ability:12082/level:7/effect_name",
+        "ability:12082/level:8/effect_name",
+        "ability:12082/level:9/effect_name"
+      ],
+      "translation_ko": "추가 행동",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c32589b306c2da5d7dfbecaae8e044eab6e7be5005b1959a542c04a5c64e1a30"
+      ],
+      "observation_refs": [
+        "03887cbec5696698c0a28d10fd4633f2018f5fec5cece68aadef2631660a8329",
+        "0df5d2cda941efb2149f67bf5366b29a41b961ce690b72c4bc5c497ad7641baf",
+        "3d5d375bec5c48440f7b847e149a6e6919d5fa0d9a7a58ef4c2be67e5d337a80",
+        "4aced38907e1922388d21267d1347d599256abd09bb5ecde30f314ad0071ac56",
+        "9bcac1ef2432461682003706ed5b27956f5bd9ee2f9eea2ac8c4b2e580e26b59",
+        "a7cabeba462914349b5595efa9d77783729157a65e64e7bf057bf5ec398f2648",
+        "b242c965e48794361d9ba0b5116d4528a267665c83d77983ddab069f3c44dbfc",
+        "b7b050600a66ae43fe03d2c307556e77763801e78a429059c57f5f7b73fdb186",
+        "bf1b11ab9734ea852b3a225fb4e9ca17f224a05bc88b33a2060765666b16e868",
+        "dcf66a5c62b5d96d7d59f607e2d772aa627eec2cd5b1cdbd99b471966901236a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

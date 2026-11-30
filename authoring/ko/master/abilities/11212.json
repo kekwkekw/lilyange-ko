@@ -1,0 +1,717 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6380b64678527de100716c737443c8a973263901cbfab5d7c8d8877acab514a0",
+      "source_jp": "不思議な旅のはじまり",
+      "source_sha256": "807c60056ca6f589083923064f5568b24e8f95b7e1fb0254aec9772dc5d70a76",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11212/level:1/ability_name",
+        "ability:11212/level:10/ability_name",
+        "ability:11212/level:2/ability_name",
+        "ability:11212/level:3/ability_name",
+        "ability:11212/level:4/ability_name",
+        "ability:11212/level:5/ability_name",
+        "ability:11212/level:6/ability_name",
+        "ability:11212/level:7/ability_name",
+        "ability:11212/level:8/ability_name",
+        "ability:11212/level:9/ability_name"
+      ],
+      "translation_ko": "신비한 여행의 시작",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "807c60056ca6f589083923064f5568b24e8f95b7e1fb0254aec9772dc5d70a76"
+      ],
+      "observation_refs": [
+        "0bd1677e293c35bd33e68d1e3b54e6595badccddfccd1be9706f17094a2c4b64",
+        "0c457588e75b1ed80c18ddf5acd0ffaf5bce8c51a7cd65f8db81472aa4d695fa",
+        "1b071b9d15a67f417338b3730af5460d8126c5456b876ccc0795c13bbaf4e530",
+        "39d6090463660a77d5c66ed916c09d6752ba8323cfce260cb5de225692a17de3",
+        "62faf8a2edbabec85a88c60254e279778a0df7b99c2cd093864472c172256454",
+        "676edcc5b34b5ed8cb58afd6165713434e0c0c5b65b22ca8a815f71afa2f217f",
+        "6917c8b0ecae75b25625d80020c2b98efa477115634e39dae0b30c8a16002ad0",
+        "6de32ec47a4bbcba50d8400198bc65371c8f081e277244bb3ce4da1ecb0a19eb",
+        "c94a1374f317f6506c0d9382ceabd22ed779e8f25d65775fadd0238c73e6c5c2",
+        "e0b8f70e8dbebb567b3ebd2f0dfbc21774e4f5a07851f7f6e243ad09c00adff9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6f435b8f91a1fdb9473242eed2082397fb35a03149bcc1b461e1f17b76444d82",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+6％、敵全体の攻撃-6％。",
+      "source_sha256": "cc6707dca8f345d276da1c4d9e6fc8cd6b3143ad68d8afbbd590b86ad4557828",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+6％, 적 전체의 공격-6％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "17e8b38a2bfe8ed3e94fbfd955254d2738c4321d71cafcd5874b6d0f69446be4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "427dcaa464fcbb5e2a983402d3184a0b2c5007101331d16911c70ed12e570cff",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+10％、敵全体の攻撃-10％。",
+      "source_sha256": "68d8c8878ee051e1922771b88aae0ec42ee37d80757fdd56c5d41b14aefddcd4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+10％, 적 전체의 공격-10％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "2b72cd191994e8a8a91d71173f762e18ba921e91e9464afdf26e5fb81db245ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b41fe36448c704e66a00ec07dcca1bb46da275a7461527716e6015ce505bcad7",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+14％、敵全体の攻撃-14％。",
+      "source_sha256": "4af2f09cf903acc1313b923fae9f2ff1fc8fad50e2d7b69b5dba639d0a511594",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+14％, 적 전체의 공격-14％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "4a14364067807dcd424f4f2792d20ca06ee2b6590932faa7cf6a26a43a22ca2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b26914470c19cdfeb74efb65cb3288d9a0784583b8a16024a31912ad3b8a0441",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+7％、敵全体の攻撃-7％。",
+      "source_sha256": "11df960c565e2cf0a85810ff07d26d2b4e3da235164de3d7d1064cd8ae9dfa3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+7％, 적 전체의 공격-7％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "523e863ecc54db4414937fc6bd31acf9ab3fe6cb0f8a6a73f5bc16b5519840d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4a98eb050c60f61f17589a41aa6acb68a07f8bb3890ab1620bcfba2719a3afb",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+15％、敵全体の攻撃-15％。",
+      "source_sha256": "aff1465633ea6ab2fb8bc543e30f9475cf7bc62cee8ba761d99ab2cbeb40193b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+15％, 적 전체의 공격-15％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "56bbb11a63cddeeb246c454aafb32aa62e5f406841fe019668cb2b46dbc409c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "443ba0ba862a7cce678b64e18c37d1d511d17f39fc1bdaad9b2a914c930989e9",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+8％、敵全体の攻撃-8％。",
+      "source_sha256": "cf454788fd5bb2bf6c93805a9054a3e9ed897c3e1a0867bd0956c2511312e4df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+8％, 적 전체의 공격-8％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "66eeee6f19d392592fef800010ef96b313287cf65bbfeee677a914dc34a2b78c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d7ecdf037ca2964441414d6c3ba7299409fedbc5215148360b7e9299263f3929",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+9％、敵全体の攻撃-9％。",
+      "source_sha256": "1fae25e922b65394242ac465ef4c4436ecdc1c36d1c51182e27f95ebb6a9bceb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+9％, 적 전체의 공격-9％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "98a823d1ca8b40cdaff69d9da3ce49e2674ee09fbe38f3b930305bf81051fce6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cde2a54fc048ea5d7ee1dc57cde8a450f995942b0097997411194da4c7a774cd",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+13％、敵全体の攻撃-13％。",
+      "source_sha256": "b132d1a4d408685572985d5449aa05a2f86adc5a15104a499b7ac6b79d0e4d5a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+13％, 적 전체의 공격-13％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "ac7773bd68bb7d202704b75c790732e29b05fcc17647055f2fc45b79bd6a9c7b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "13"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "18e0bb11688af35fca3dd494e9403c099edf06eacf145dbbe6ca47bbc86f8ce1",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+12％、敵全体の攻撃-12％。",
+      "source_sha256": "e4407c643b6f04f104b4a0d135962cb38ecdb5f7fff613719715ec2f604982e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+12％, 적 전체의 공격-12％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "c7f44a9cb219fe171896cf1987764331b22c70b0ff9e53e824f9acca1484101d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "31e8828ca9025d617fb6aa660e052ab5f2893f765f9199b82052be622cd6308e",
+      "source_jp": "戦闘開始前、自身が生存している間、味方全体の攻撃+11％、敵全体の攻撃-11％。",
+      "source_sha256": "427bb785c05aff79c08ff0354988fe78096a4ed519a527dd91f9dc78d2ebc165",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신이 생존해 있는 동안 아군 전체의 공격+11％, 적 전체의 공격-11％.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "050c84cafe566ef3eabcd79aeeef3895245acfd15b2a76485044fe2f7156510e"
+      ],
+      "observation_refs": [
+        "e1b29b6460f261bcdc51d50d928f78ce630fc6f5ca67896ed3dfafa4a133ea95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "359496a8f60e642e54963bab86786e1320132b7619a8550d0bbb98e2f2a0468e",
+      "source_jp": "通常行動後、味方全体のルナストライクのクールタイムを2ターン短縮。対象がストライカーの場合、さらに2ターン短縮。",
+      "source_sha256": "1b87e8569bfc766ac4b3ad9b9bacde9c9cdb12e10b09ac3745ead9bb71b2ebfd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:4/effect_description",
+        "ability:11212/level:5/effect_description",
+        "ability:11212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 루나 스트라이크 쿨타임을 2턴 단축. 대상이 스트라이커인 경우, 추가로 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed06c7784d564646ff38d61d78648bedf2a8f9dbf67085f65e9bf9e151ee66c0"
+      ],
+      "observation_refs": [
+        "0931bdd50751452de521b973e4876545d709790e56235b7e5a4a96c229c634f2",
+        "3984ee6028a9bc264021c182462f35435ebdc0d3c3b468db84497181c9a2c74b",
+        "5b3faa6d086011d2f907f72fdc59282492b7720c92d00258d81b947642db7456"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "986098b73a279296d68dee7cd128fb5922c1cd8e10c5a15b8bc130ff2c471c6d",
+      "source_jp": "通常行動後、味方全体のルナストライクのクールタイムを1ターン短縮。対象がストライカーの場合、さらに1ターン短縮。",
+      "source_sha256": "5e80a5a5b6af23aa53c45efd9b9db7031edb82e12ded6e40cd526ed02b45d580",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:1/effect_description",
+        "ability:11212/level:2/effect_description",
+        "ability:11212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 루나 스트라이크 쿨타임을 1턴 단축. 대상이 스트라이커인 경우, 추가로 1턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed06c7784d564646ff38d61d78648bedf2a8f9dbf67085f65e9bf9e151ee66c0"
+      ],
+      "observation_refs": [
+        "18339e06c07bba859dfc401b3978abca3a2c1132a8d320fba550fe5dc8290356",
+        "306c80b5cefb2de2c6e1fa1bbc028fda7e6dae4a6edeba4ecd511cd230f19ed5",
+        "5d9fcaaad4761126587aa958770b174e891d4e2359b4307ca8be997e9b0c6591"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a54573b375636614ab3d37833f8d9e9507a6f9582d654417aae62dd5c81effed",
+      "source_jp": "通常行動後、味方全体のルナストライクのクールタイムを4ターン短縮。対象がストライカーの場合、さらに4ターン短縮。",
+      "source_sha256": "2cc09f28fe5711a1574fdf83be74fc5b0f9dc3f794788507fff38c820ed26cc9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 루나 스트라이크 쿨타임을 4턴 단축. 대상이 스트라이커인 경우, 추가로 4턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed06c7784d564646ff38d61d78648bedf2a8f9dbf67085f65e9bf9e151ee66c0"
+      ],
+      "observation_refs": [
+        "fdc653da19a462d4063c617bab1f1439dd7f309201037736a039ced8bb5ddfc4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b2492dc2e449941217b5d2cc547c8464a95bbab43c2d99f0a88a9e1f268766d8",
+      "source_jp": "通常行動後、味方全体のルナストライクのクールタイムを3ターン短縮。対象がストライカーの場合、さらに3ターン短縮。",
+      "source_sha256": "31c78938a5f755b2042251a4948d61ab02edc1e87bf4584827f9b7ec686bcfa3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:7/effect_description",
+        "ability:11212/level:8/effect_description",
+        "ability:11212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 루나 스트라이크 쿨타임을 3턴 단축. 대상이 스트라이커인 경우, 추가로 3턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed06c7784d564646ff38d61d78648bedf2a8f9dbf67085f65e9bf9e151ee66c0"
+      ],
+      "observation_refs": [
+        "9a58d7d2eb6c07caca52f78bba53af1cadba12708788a8caaa62fdbb7e1d75d5",
+        "c584e7f86fac97c4736fbc50b9bdea9ab76d9e53f6f0ddcf34c50b84a17172d4",
+        "f1af121b6123af0debd3b323e81667a2bbbb301c20ed8209f0132e3a2aff7bb5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4598fe6192b814632946e33e27c0a5e0a2860d50f7e0df343f3b22c5e89e16f0",
+      "source_jp": "通常行動後、敵に自身の攻撃70％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "2fca1f77839689942bf8bc13e7c6a274429b1980b91b99a0162dea87d7f4f14b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 70％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "0429f649351a86b2da3b08e0f81c328e786323fdd4ca67e9b205ffa671da80d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4faedfa763956c6e4c9d49da90c73b244788a033116e3f99da9429fced92cd11",
+      "source_jp": "通常行動後、敵に自身の攻撃44％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "516c5048c1278099b2f534e5d39f46b4fdd45eb83804f785756770c428486a65",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 44％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "3af68b635662666d83f8c3f6b78bc3a65f603ce6f7a03c9e662b91f76f0d57c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "138ade1f54a1955c5441ffcd55b4ffe611a79760565f8161a5c9c064f3095f0e",
+      "source_jp": "通常行動後、敵に自身の攻撃52％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "98605e7aa8a5e02b7811e46983b8fa2fdc57cdd669d93622023973b06fdd5373",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 52％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "3ec1d8859b744b742da2a7694fa9c7bd0e49d21172698fd11c4eb4339552bc67"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7d2fe88aac220ff3a64d4b2462e0decbbfd78fd5ab8183bac4e0e979fc29f170",
+      "source_jp": "通常行動後、敵に自身の攻撃40％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "64e069c81e93ec791c206138a08ac337e7f71ea7118e56545b5518ce6b51c432",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 40％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "4ca37bf1faf33c3e66ea5ef05744131940a738d53a8de2ab42b22a745f067087"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "27b5dc9e50c64aadd7abe7ed0b63b804322958300c5a4ea9c31af8a46b15916d",
+      "source_jp": "通常行動後、敵に自身の攻撃60％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "3d6ed60005f2e54473bf6da95e64b3539a415e749c682bca01effb5deb5248d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 60％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "6484c72c4cd34604f1611087b746aca69b65bff1715ae5c4fc29371a3cca1201"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a48839fb6c8afb964b0b42c08e619372ea01d5fcb6ae93a1e307ed8eedabc89c",
+      "source_jp": "通常行動後、敵に自身の攻撃75％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "c8de54fe2e59a58a78e433c08328ba043d1f38a91e7279ae60d2894512d3ac51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 75％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "6dbb19982fdda0eddde61a37e83c7ba8027af1db97c48993c5dbf379e732bfa9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a5ea22586b74608b46ee57439b6f35c003c75df68da17ea21c432b70f7785c6",
+      "source_jp": "通常行動後、敵に自身の攻撃56％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "a0964a019c92df403bc213de90ea91a1e4709bae4ef3862606ef81a6e7b8505a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 56％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "7dbaa08bf2f677600313c16b49020b4cb7fa1d36a19e4269d0354f53ece3333a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "56",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "77b1f76eb2afd5a2fbe7a6ce787b3a540a48c7997b12f07bb318b1df22e5ddeb",
+      "source_jp": "通常行動後、敵に自身の攻撃80％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "754d474ed215a479163e2496ad5d57fe30983c952bbf0f4859d2bca64596c758",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 80％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "de264e7ec82991f5592bd166b67c1429ee83f3df0de31e0c17e9f60469ef6167"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "012a15b0421be9f8f7b1c9204f6507ebb1b327a1961dcc6c33b61257e588ec63",
+      "source_jp": "通常行動後、敵に自身の攻撃48％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "2da6f41ab92e1cc3ed69222045c7d1ba8fa8152ace3d19983f4eee297de83392",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 48％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "ba1c3638988e78638224795ea2ff83971835eaec08c70f606926c45aa700939e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b089599bd184d13850fa256dee5af8ab75b5096afb4c5a4c931d82e1ced17cb7",
+      "source_jp": "通常行動後、敵に自身の攻撃65％分の通常追加ダメージ。敵が魅了状態の場合、追加ダメージ2倍。さらに対象に魅了効果、15ターン継続。",
+      "source_sha256": "096e9baa01406a565ba72333b46f6c70b1239825cdd951cd94386c9996ded103",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11212/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 65％만큼의 일반 추가 피해. 적이 매료 상태인 경우, 추가 피해가 2배. 또한 대상에게 매료 효과를 부여하며, 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "197bfb356eb6b0910ff983588c02290caf24b370ebc82961c476cc9b0a6d581a"
+      ],
+      "observation_refs": [
+        "bbc3e464f3bce3ede237f295ad16d0c3c5fa131b665ca24d00dff8861230d199"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

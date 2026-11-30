@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d7d49f48d34d3395a373067acd21c9fd101b79a32fa7b94f03df15d88153a950",
+      "source_jp": "ホーリービースト",
+      "source_sha256": "f0bd0ae51576008e3a408647148c81ddd25df347ce0b67792859001b31ffd0ab",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12101/level:1/ability_name",
+        "ability:12101/level:2/ability_name",
+        "ability:12101/level:3/ability_name",
+        "ability:12101/level:4/ability_name",
+        "ability:12101/level:5/ability_name",
+        "ability:12101/level:6/ability_name"
+      ],
+      "translation_ko": "홀리 비스트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f0bd0ae51576008e3a408647148c81ddd25df347ce0b67792859001b31ffd0ab"
+      ],
+      "observation_refs": [
+        "224cc96b5a97418301cc9374df014e6299ef5226c6de0808275d29cb15e36bb6",
+        "8118afc05ca33bf64c12e827c112a0008585b35664467d9caa183d0a8cdb1d49",
+        "ad7cce2d6dbc2031ba3218074b70c4e87e5f3f896b85f01d4c359de3b740b5f7",
+        "c82d7e82207dc8268d611d34d031e16ff4a2fab46ff89db5dcbd0858d34b264d",
+        "d63b735a6393b5b4901a0f23d997d43021a300c193e10bc1f34632a1d19595cf",
+        "f12a90d6911d4f2e3e75379de5896ab882d87e861b74b4635ec44a177aeedd5c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "43aa6d2a8fba18f20c26dacbd92c2e46453489cac923b63dfd9727f6778865ed",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に凍結効果、4ターン継続。周囲の味方に自身の最大体力2.1％分の継続回復、10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "647fe6af779c837425a819db480db4e4b1a33c6582569db9976ba6f742a8c0f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12101/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해를 가한다. 추가로 대상에게 빙결 효과를 부여한다. 4턴 지속. 주변 아군에게 자신의 최대 체력 2.1%만큼의 지속 회복을 부여한다. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7cd5546f636b775d369ceb82b7c7b0aa6180ffd6781898c782fcd3e249a5659"
+      ],
+      "observation_refs": [
+        "04b28e71e10cc736b5e560371f23708cbd83aa2989988720019ef9dd6d2918e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "4",
+          "2.1",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84e84b537a26f423bb48d8175e77a7bec4969e21009a951bc4468de32a6c36b3",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に凍結効果、5ターン継続。周囲の味方に自身の最大体力2.7％分の継続回復、10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "ab0721b55a3029141fe213dc9072ccd619d5bc8ca064cda4583e25c133ce1f8b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12101/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해를 가한다. 추가로 대상에게 빙결 효과를 부여한다. 5턴 지속. 주변 아군에게 자신의 최대 체력 2.7%만큼의 지속 회복을 부여한다. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7cd5546f636b775d369ceb82b7c7b0aa6180ffd6781898c782fcd3e249a5659"
+      ],
+      "observation_refs": [
+        "1a63bd65b86fb772209f766d97a837e17f379f45c789946a2d53fa37d1b3b699"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "5",
+          "2.7",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3c26d8896ed1f7b3eeb086e9a20f09706a1768b897dc2fdac24a7fa737854de",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に凍結効果、3ターン継続。周囲の味方に自身の最大体力1.5％分の継続回復、10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "fff9902919a7cb9e7c04451c0fa6a2ba87247f70ab2836dc50e86b9c7548d83d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12101/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해를 가한다. 추가로 대상에게 빙결 효과를 부여한다. 3턴 지속. 주변 아군에게 자신의 최대 체력 1.5%만큼의 지속 회복을 부여한다. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7cd5546f636b775d369ceb82b7c7b0aa6180ffd6781898c782fcd3e249a5659"
+      ],
+      "observation_refs": [
+        "56647d5b2246a65fa12a7abe69d436fe8fb46842eadeeb4926ddd02af08dad5a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "3",
+          "1.5",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "350c31d336a22c98b4a1a848b858d948697362238743aceb30c6872c6b78d520",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に凍結効果、6ターン継続。周囲の味方に自身の最大体力3％分の継続回復、10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "08a106bb705b4b08ee27d1f26734cbf9eb032f627063202e25e1ef05396eae84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12101/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해를 가한다. 추가로 대상에게 빙결 효과를 부여한다. 6턴 지속. 주변 아군에게 자신의 최대 체력 3%만큼의 지속 회복을 부여한다. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7cd5546f636b775d369ceb82b7c7b0aa6180ffd6781898c782fcd3e249a5659"
+      ],
+      "observation_refs": [
+        "83aac6c5469fd422cdcc02a7eba8c364b3a11e66276321c5e5af7df53e4a7977"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "6",
+          "3",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8bd377b7673b33987cdc5b08f99934c36c791746fdc8096b192ffba7ffc51eac",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に凍結効果、5ターン継続。周囲の味方に自身の最大体力2.4％分の継続回復、10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "88189188ff1d819afa893533f305b9d62e3e87e109eed83762a83547d0f7ec91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12101/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해를 가한다. 추가로 대상에게 빙결 효과를 부여한다. 5턴 지속. 주변 아군에게 자신의 최대 체력 2.4%만큼의 지속 회복을 부여한다. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7cd5546f636b775d369ceb82b7c7b0aa6180ffd6781898c782fcd3e249a5659"
+      ],
+      "observation_refs": [
+        "9a48454a2a725e4c6854de341090647121f5a1ce632ba5fcd9b203188a49caf9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "5",
+          "2.4",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "686f1d6fbc531ecc0f880e3642df843839b1b3bbbd16c7940a42872a823cb2a6",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に凍結効果、4ターン継続。周囲の味方に自身の最大体力1.8％分の継続回復、10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "bff0dcba0283f28d0ab5aa86f707d194095dc7d38d258b5fcc99d040d706fde1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12101/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해를 가한다. 추가로 대상에게 빙결 효과를 부여한다. 4턴 지속. 주변 아군에게 자신의 최대 체력 1.8%만큼의 지속 회복을 부여한다. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7cd5546f636b775d369ceb82b7c7b0aa6180ffd6781898c782fcd3e249a5659"
+      ],
+      "observation_refs": [
+        "d792676253f0dfe14f06432004481d243b3efced3c0720dc5abac4c4445ea645"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "4",
+          "1.8",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3b85114dd51161d6159bc502cb63c81b40dec72b76e38701e3b5e192f09be1aa",
+      "source_jp": "凍結＋",
+      "source_sha256": "8b2736a7028ae246aaefe887da6d611f02502f47077a1959229818309ce2006e",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12101/level:1/effect_name",
+        "ability:12101/level:2/effect_name",
+        "ability:12101/level:3/effect_name",
+        "ability:12101/level:4/effect_name",
+        "ability:12101/level:5/effect_name",
+        "ability:12101/level:6/effect_name"
+      ],
+      "translation_ko": "빙결＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b2736a7028ae246aaefe887da6d611f02502f47077a1959229818309ce2006e"
+      ],
+      "observation_refs": [
+        "0341e7bdeb1a7d79f1a76fd1425cbaf4b0095d8b691949e28540b9e5c2ea4f92",
+        "44d82f73be59cfbb5431434a407b053a53b85c0080a1b82e7d9c0993f6298972",
+        "90feab237eadb4096e5e8f69fcfcd6d0148be8a333203dc06f0aa45cfe8e34f4",
+        "9b637374e6ee4ebbe661a71c008f43aa30af172aa09a1f1447ebc8570f01111a",
+        "ea2b6b94a7b90361e0b7db6ebde627bcc984104050804c52da75ddc9eba49c3c",
+        "f5258fad5d918bd766d2a6f01a6eca9beb7c14ec3a5db1e3f9b3dc7c37274cba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

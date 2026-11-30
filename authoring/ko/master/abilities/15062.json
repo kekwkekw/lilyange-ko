@@ -1,0 +1,997 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e1afa2a183023d64a95dc0afcc1523103a299ca7a294204151221cfce836381c",
+      "source_jp": "予知する瞳",
+      "source_sha256": "e8bd6c92ed69f369ec0059a2d66acf107fdab214e63fe82cc5575feec92fa1e7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15062/level:1/ability_name",
+        "ability:15062/level:10/ability_name",
+        "ability:15062/level:2/ability_name",
+        "ability:15062/level:3/ability_name",
+        "ability:15062/level:4/ability_name",
+        "ability:15062/level:5/ability_name",
+        "ability:15062/level:6/ability_name",
+        "ability:15062/level:7/ability_name",
+        "ability:15062/level:8/ability_name",
+        "ability:15062/level:9/ability_name"
+      ],
+      "translation_ko": "예지하는 눈동자",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e8bd6c92ed69f369ec0059a2d66acf107fdab214e63fe82cc5575feec92fa1e7"
+      ],
+      "observation_refs": [
+        "12f6582a7e2fc60e039e6b47612704ddad546809388d7f398302bc8f9e3e6601",
+        "224c4a480eca889f7901eefe9db57fa14684fb545a9ce07e59007847e5318c40",
+        "2f7d3a19e81b57829fe35486717f113ae07278412d2b3a68d8582a64d5fb1e4f",
+        "5d049d3b1939305ea1470711c276160566248089010b6e16d1b4d9617e544396",
+        "812e04844fe4b8a50658d6c3e944bffb04b3ce2a821c73dab31ec86c242bdfbe",
+        "9c6f3f8f2a72544aca9760d10967a18ca7a6f76c0dc54704e5bac3a94cd70e11",
+        "a662bab0dcc2a6e7237341a06a8b718f3f54d38266f4f741efa36a0bdcdd0ff1",
+        "a7fd07a66da4e55b50cc99f92793324d3a084c8f3a577db26b793c751d8529bd",
+        "d8d23cde91bbf74ea626de6f0ee7bee13d654a88a68a8b614bd641dfdb3a64b3",
+        "e7dc3812e163f357059b477cec91161cce0747e194290c7705f07259ef63316e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3c3911fe08907318b183ea3e5088a22e0be6253a88892f3d72a449c7a0bc8b69",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×2％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-15％。\nどちらも6ターン継続。",
+      "source_sha256": "5791ae53477418aa741ed0c3a9b2b1c95e94ff56d0e7d5d730bb62e3001b74d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×2%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-15%.\n둘 다 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "05c09a1564e85b736ddac45e917c6b844a85db759bb22b385641549496f1fafc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "40",
+          "7",
+          "15",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9eb3bd642b8c463d6e8af31d0c8f35fed1d2d010ec5be6b883e186df98a7cb74",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×4％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-30％。\nどちらも12ターン継続。",
+      "source_sha256": "1a55a09d2903f3e7f742341dfed4ed1c567577e02f5b84265b4ce63aba6c4ba9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×4%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-30%.\n둘 다 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "c4933a0ea420550bd380e83b032caaf9788510791926a06c0b304ae585a59b74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "40",
+          "7",
+          "30",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2fd6196513f1b95306537831f0a51c8f76f0b273721400763789c01820252679",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×3.2％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-22％。\nどちらも10ターン継続。",
+      "source_sha256": "66ee8fcd46f9429708aa515908c9564aedec065bbf22dc8255ebfe627ea0e74c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×3.2%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-22%.\n둘 다 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "2318917dd255fe895aeeb0b1a7db0ffe91b8aa0fff4b1f8b9b164a0109b1002e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.2",
+          "40",
+          "7",
+          "22",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0afb5d915bfd386589bfc305af822a1fe43e42bacf1a3683fc571d4500ef62f",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×3.4％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-24％。\nどちらも10ターン継続。",
+      "source_sha256": "6610aace11556c50117a5e3dc731481b2233252d81af68d99a095db1b9f7aebe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×3.4%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-24%.\n둘 다 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "35138567d7ae1b82f24ebc8f39cc7b6071e0bda13e3e6e4e580f5d2f464e306e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.4",
+          "40",
+          "7",
+          "24",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae2268ea9152aa8fc82e41df375e55d4030342ab51a5a256769caccd1fca2a38",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×3％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-20％。\nどちらも9ターン継続。",
+      "source_sha256": "df8969437877fb728c93bd08befeccf3bbae90fd99860c940c365119627210e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×3%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-20%.\n둘 다 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "682652d56f123f3087c22d8fceb8f21228d36025dca0c4cbaeeb0e3bcd59920f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "7",
+          "20",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee53695ac4284194fa7b7e6430b3964909ec9b5bae8cf7b751f106ae2d45ad4e",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×2.8％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-19％。\nどちらも9ターン継続。",
+      "source_sha256": "052d38a9e7a39f1d023534ff3814ad6f49d6d65e8b81765518edf256987d4c37",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×2.8%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-19%.\n둘 다 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "68fbcc2b9ee8b46a5a2224b6f2e4045a7df819868e730ff4c9502a8df6975527"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.8",
+          "40",
+          "7",
+          "19",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2cafee09596e6208ba50c4de8313882a4f38f1124abbbebbacd9af4642e45832",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×2.4％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-17％。\nどちらも8ターン継続。",
+      "source_sha256": "628a0fcdf460c1cd3a96051f121a5b703b4762a47c01376deb2fe3f4bf745da4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×2.4%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-17%.\n둘 다 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "74d9b7aa4464ead25ce39d51c80e30f87ed7dc6e7d55cd5f75b7deb7697395c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "40",
+          "7",
+          "17",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2fba1dba32bfcbfda2042d3f3922e90591a1c3a3b93125500a037e399cb2f9e7",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×2.2％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-16％。\nどちらも7ターン継続。",
+      "source_sha256": "d02aff42cd26aa1a88646e0e72d7bff069bc1978b83f9d518692979d7304249c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×2.2%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-16%.\n둘 다 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "9b9f0e1a79281ce594a130a46df3f279dcf48ba52887180e34a230683834674c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "40",
+          "7",
+          "16",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a97bcb672c6c8d188861ec3da6b7d873ca106c36eb6db4741e0a2c68d64dd8b9",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×3.6％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-26％。\nどちらも11ターン継続。",
+      "source_sha256": "556a0b1e7e5a81980cb521ec152980d8a6e51158f27fa4dfd46e6c6457ab264b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×3.6%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-26%.\n둘 다 11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "a210c49d0cd0379fcf037ac060b09519870fafb4d7c39f659e2d17667303b3a0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.6",
+          "40",
+          "7",
+          "26",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "872e8ffc95cd595a059f1aa90e9be19761790416293d794bc968e0d90fa14350",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身のバフの数×2.6％分対象の攻撃をダウン。(最大40％)\n・自身のバフの数が7つ以上の場合、対象の会心率-18％。\nどちらも8ターン継続。",
+      "source_sha256": "0cb61388c4647cec463fd506f97901618156232e33bcfbdd742bcc0e60124e85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・자신의 버프 수×2.6%만큼 대상의 공격 감소. (최대 40%)\n・자신의 버프 수가 7개 이상인 경우, 대상의 치명률-18%.\n둘 다 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09f4f30efd4192212a4591a34734220c9f23fba1c250a1992f13001f39de4a87"
+      ],
+      "observation_refs": [
+        "de44b69131bb557285b40f8b089425ddc833b0097c9937ba9791a9a62f84180a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.6",
+          "40",
+          "7",
+          "18",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "711004c9c59faa27eaebc46ebdc8d4baab3af96f43a9009b4579e2229a172baf",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃70％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を4個解除。",
+      "source_sha256": "7abb411e26e68af02ca7cbf3383515058ca1df9a0f84dad60db041c3a4bbd5b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 70％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 4개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "0afad12fb2652c66dd3d3f66842129b88c382f54d8a87bd7dc10ac64aa62e11f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "1000",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "755519eba4ddf7bf788d0e77b8b602306df6ecfc92e20949954e5074a8c68688",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃45％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を1個解除。",
+      "source_sha256": "685e90a699539abcb1e771d8e85068eb2b275cf2ff9d592e6dda6b3c39862cbd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 45％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "2c85bf3a85f646d780e824ca163d7a28c04b331bfa728dd8a455fec2fd6d6f3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "1000",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e28e772daa26cd1763b6f6bb767ae623aea0aff0a3385ba32ec0f494593c964f",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃57.5％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を2個解除。",
+      "source_sha256": "2b785298396282be81ac35835d05cb555a3d6775cea42daed31b333f9c271267",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 57.5％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "30b628c2206c4b7ce7d9a0460df35540d923a8e02b438aaccef412e0b037868e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "57.5",
+          "1000",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dde51a24557f8a4e3f1f91cb92a018c551edbedf8c094070ac264a13916c9951",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃50％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を1個解除。",
+      "source_sha256": "9f8e7472e66a4008ec9816e5dcf5a5447652254b6e74a92aa6e9b3139ae33878",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 50％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "462bbec4000c3f6c82086e2c316529b33a7b79e997072604f2078eb2ddce30cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1000",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab46954dabf94a3f8d55f9aae59e720336b7e53154e9a2724ee1b7fab70564c4",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃55％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を2個解除。",
+      "source_sha256": "055a9358e9f403e275cf570575341727ee72cd04b579adba479f542b30817be6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 55％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "5a13826a8af9ad1e61bc0960e19cd41b1b803b385643102fee3c908292e942a9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "1000",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "22ec2f5c0c8e2ac8601850465506cb4c0ee15089aeb3551da47e4ca89d4bcac6",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃60％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を2個解除。",
+      "source_sha256": "8e172e30a3c95054153b2e8f7d353e3081b7168f71451aaca8caea5eafbe6702",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 60％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "5e1dd636736086f54a84c0bd12d0b077aec91d60d47c4f9ec63cea8a86b52fe0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "1000",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b68909819a36c6342071f6751ef2c38d30beb7fd51b756ab4b4a540da2286e92",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃52.5％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を2個解除。",
+      "source_sha256": "23c9818ea9414b5c1aeb44b7a0928257a3eef33792beae0a8f7b1fb7d4afe1b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 52.5％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "dacd242eb5a4a37aed1d015682257a5bf8adac04d92fab8cf7e6be5cc4b3fc8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52.5",
+          "1000",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "776045560a949b5806e96bc9612be48336b65f055ac87624fc6c82fc18cf9ee7",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃62.5％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を2個解除。",
+      "source_sha256": "452c32190196f1b8f3c723b199d0cbe7be4193d7c219905da45542ea45863cb6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 62.5％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "eb1ba1395024ea55cc8219aa2c8d0a7e2485fb918e9c0fd5f98d7ab9cdab9cc4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "62.5",
+          "1000",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e10d5773fc8ebdea321143d024a9f50d6848b2fa3048721a85cedffc37a7730f",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃65％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を3個解除。",
+      "source_sha256": "f93be4b6701e71df7f46b08a26789322cdffc8f37877daac18aadf50eb645b27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 65％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "ecbe7411f469672c6a9e9cb03d3ff12d8cad0d527fd757354739fccc8c29174d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "1000",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb8248e035b393276dd6aff7511699cb79f716e7fd133f6243a60301d6690a54",
+      "source_jp": "通常行動後、下記の効果を発動。\n・メイン攻撃対象のバフの数×自身の攻撃47.5％分の貫通追加ダメージ。\n　(最大1000％)\n・その後、対象の能力強化を1個解除。",
+      "source_sha256": "757c035abacb2ec2fe773948d56077a1c6d14dbb4dac70882f017cfd8304b317",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아래 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격력 47.5％만큼의 관통 추가 피해.\n　(최대 1000％)\n・그 후, 대상의 능력 강화를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd7caea14cd9657bc52b59c6f2eaeef4508f33b4ba141aed99ff4ed5c36e0988"
+      ],
+      "observation_refs": [
+        "f49ba0bea7ae1149b6d50214774d4560927fe92c69ce9c15950654ac5fff92d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47.5",
+          "1000",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "467a94142f2ee6ba0b370c4c238d640b60bb1cab0dc902e50e63b88394fe4d43",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+14％。重複可。\n26ターン継続。",
+      "source_sha256": "14be6e9db1f65dfddd7381b6da1b39b86114594339de447b0684e3d69e1ad5d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+14%. 중첩 가능.\n26턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "3f248c5b6ffd4b53b5d2820f7f13512af71d4df5d8b5975afe87b2d499bfe211"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a12e92dcf6a459816c9bb1bdac70a1fe06d4ff8fee151ded07dce22d941821aa",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+12％。重複可。\n24ターン継続。",
+      "source_sha256": "36ab304a55016186865a6305ad5368013ebf0b6f061517806e35d0bb103260ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+12%. 중첩 가능.\n24턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "5283edf22f1e56901d989cb5e1a85ccae239542b02de8008b10b65e8511f3eb1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3f82fecd7d617ab9b471359fb49d6b35ba0e73d162fa3f1413e18dc36e41f36",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+11％。重複可。\n23ターン継続。",
+      "source_sha256": "847fa963c1b63bf6b140f8a6b38b58c390e8e60a333a6fd6820f6b7d0eeebed3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+11%. 중첩 가능.\n23턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "5a8e5177d093fd31c706536f7c6c789a0d708fb64117d40c0a833cb6793f06d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "23"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4d34d78b3ef704a4e1aa9d3f6886abf70ae9d0f3b8ba5f8ae74f73df391c607c",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+13％。重複可。\n25ターン継続。",
+      "source_sha256": "8e67e5921c6a374433998411e4d9e22bbd86d6b0c6129adf4df8fea8c1dfa22f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+13%. 중첩 가능.\n25턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "69ed5eb837b46ebcc1c0b8bab8f2cc01651d7d4e65897dd102eaf0fea735ff38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2eff867c1d3f0f0307df441843c7d09e6f03c82f3f439fed036c4f747105b9f",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+20％。重複可。\n32ターン継続。",
+      "source_sha256": "865367d83a07fcdd692d941e0e23d3ad81255e5644923aded39ba1718dd757b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+20%. 중첩 가능.\n32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "b499fd425fe15dcc56bac10b1490c02460698fe7daea435d534bdc9f2e232f0c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7355e09491a7660925aa2f4b3728b538520f923e0b464f0cdc7b458423c3bebf",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+16％。重複可。\n28ターン継続。",
+      "source_sha256": "2eb1b8f4d3133584b6af9b10c2ef6dd665513cb6c6aea097d3b1f8b9c7802f64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+16%. 중첩 가능.\n28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "93addc878790bb0dd9aa13eb991359026bbd95465cb2b7555f4fc6bacc03dcfb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "807652d7aa1305414079d033c369a0e637b1e984d11c9ef25528681e24c77d26",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+10％。重複可。\n22ターン継続。",
+      "source_sha256": "32e5ee29810b58e2c6021cc30154901836c4cbd9bd326b3ff721703caebc61f7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+10%. 중첩 가능.\n22턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "9df77f6ea0412c7aebc0cd753bcf6e8857a54e5cc7211fe879172223dd6047e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d06f8d779bee48fd1f180efa02479a1b613ff05a21ae1e1a6e8cf1bcd6648ee",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+17％。重複可。\n29ターン継続。",
+      "source_sha256": "389ce7370f18153e7ece5202c9bc9f979c787c9f33fcda94ed3b8a382b80dfb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+17%. 중첩 가능.\n29턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "b4a4f29bf7da7f89381c8c67fbbf6d780052ded959829351bb882aba01e7c708"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "29"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd967ff02f6aadab9ce8ebe74180779dc153dc3445f5c0357175e4f534064bdf",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+15％。重複可。\n27ターン継続。",
+      "source_sha256": "3f2c60680053fd0a7857b24222af1ca6aea3eb5db3048deff6d1f5f907338033",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+15%. 중첩 가능.\n27턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "e1e2c619b8837a39b7f134e2d3728f68f21a04d90d651b62bbba1e1f2dec424d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "27"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c0d09e85d6ead9ba3c389100b7f17ea108ada09f85231b5aac91853c054123c5",
+      "source_jp": "味方のルナストライク後、自身の会心ダメージ+18％。重複可。\n30ターン継続。",
+      "source_sha256": "bae58173c9060c8d4785c4dee3b610926ca52c8b557300e364e126bba5bcadb8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15062/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 치명타 피해+18%. 중첩 가능.\n30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53e467c30df7849c998e041516b6ddb2bbf781eacbd255af0a9bfc07caee6fba"
+      ],
+      "observation_refs": [
+        "f206efbbd1ca06996e6331bb938b754f3ea839ad02795831a81321e7f7b4de7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1020 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b9ed6c56503ee0c8f4cbbc1d85c118d069132644fbe489be0d7954e52d341b2c",
+      "source_jp": "こんなに自由なのは初めてです♥",
+      "source_sha256": "3090abed739b257105175053d5bfae4d57e15bd7a988c237282380895e8398ee",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14232/level:1/ability_name",
+        "ability:14232/level:10/ability_name",
+        "ability:14232/level:2/ability_name",
+        "ability:14232/level:3/ability_name",
+        "ability:14232/level:4/ability_name",
+        "ability:14232/level:5/ability_name",
+        "ability:14232/level:6/ability_name",
+        "ability:14232/level:7/ability_name",
+        "ability:14232/level:8/ability_name",
+        "ability:14232/level:9/ability_name"
+      ],
+      "translation_ko": "이렇게 자유로운 건 처음이에요♥",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2ed90dddf181315679c40301f745cc464582e2c025ac196dba961049f7f84a60",
+        "33c4d10eb941d03811d51958b8182652e799350e084b2fa74bdbf372e311dcad",
+        "619bea320a138245f988fb2af58f6dc8a30037b8676dc08c4ab9bf092393dd54",
+        "62d43277b25cd2db17f6503bd75fee9a1ae78e1e177011ce8484c6e0c43203af",
+        "72eb7c39cf08259ae70f5e14cf6c2ded7748b3402f6f7ac962425edf2bf3f688",
+        "78fea1c493f2d7008a3d710b3362c3fd3377c3bc46adae3ee1e22147acaa8148",
+        "8bb447b928df4e72aa1efc891f75cde98cd989450e855770b00a4f575d6154cd",
+        "a0c8c4daf7f7c4221354505ca33be1ab3a6444e03552953010b17d657e966bcf",
+        "b1c3afe71ad60e59a505668250b048839b750336b888b6f05335046a9a5c0fc2",
+        "b5546f88fb86c78a638de88e2e58d63fe4b0f742f6b6d79c7994605d4904bfd2",
+        "c5b25bd6698f9a7f6e6ebb1c96cf4f6222b16db638baced511beddf16908f34e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65ddfdc212d5b519a89b23cb600ba2091bbdf6f543b22ee2b300e62015872f81",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。34ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "61c100f081e03d19bc102fcd1dc2668ede8082d865f070c41d205101830c758a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:1/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 34턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3f4b1e6b327ca49a81d2ff8563ee83eda6ae1ffe6874b8e611ad7b1fdca06181"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae7762f43c8cf5fab28d27d01e6efdf3a64bb1475f61d08d5153fcb045c3f66c",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　6ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　6ターン継続。\n・自身の攻撃×会心率×110％の追加ダメージ×3回。",
+      "source_sha256": "e44b9f9ca65b2f4426ca01c0ee7ba0574bf3c124362879f8d552677c79a7666a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 6턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 6턴 지속.\n・자신 공격×치명률×110% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "52499ab65dcd6efac07e9f683d330cc827140fb1e8e8dafeb217a01073bcc25e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6",
+          "30",
+          "6",
+          "110",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e7eec7af4a98192611c00a4a0ca690519400b1e28c915371c21e55c0d3617ec1",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。36ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "ab1743d78565cf323239c9f3465f3ae37f6f6b59020603264af46320cd4f9b47",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:2/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 36턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5778383e4a8beb12d891ce9c365af6dcdfcb33d66db6b961936edd91d9f6ecb0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0d73d2c82cc3dafb5b1aab3f31e2b0fbff875d39b4ebb445afa04ef1c8be467a",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+15％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+5％。\nすべて5ターン継続。",
+      "source_sha256": "9d059d59cf0482342bf52d5c47cd736fe2bc7df3aa661cf333d34d56fbe600e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+15%.\n・자신과 직선 4칸 아군 공격내성+5%.\n모두 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7beaca7fb615e8ada139d7c770d2b6ba3ebc9cc2ac993902a0ba2dc88dc9053a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "15",
+          "4",
+          "5",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02e65929171bfc106d218f959271097cb0e9773756b3e12df62540d08db84f5f",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+16％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+5.5％。\nすべて5ターン継続。",
+      "source_sha256": "004ff4de424d3211c0f4c3402cede9c7d6d5f5ccd2f7df6940d74f2c1e4d3db1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+16%.\n・자신과 직선 4칸 아군 공격내성+5.5%.\n모두 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8d68a3281af4d96f497ac87ed0fd48c090fd71d857e65fdfdab8d6409a0863b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "16",
+          "4",
+          "5.5",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ef2915e2ac3644b38150c286cdbe65c00b00be4c8efb01f0f5703be47f1e2281",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　6ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　6ターン継続。\n・自身の攻撃×会心率×120％の追加ダメージ×3回。",
+      "source_sha256": "f42c35fef9e7dd43eec7d0fedcab69537c49a7f2cc0a48cbeec505f83bfdd90d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 6턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 6턴 지속.\n・자신 공격×치명률×120% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d147f2c201a65d33d2bcf3eebeb2be72b925ce7bf6700e67b0ac91df7b220ae6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6",
+          "30",
+          "6",
+          "120",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "baabea869a6b7283a70a5b68579ab241d9ae1f21b9dc0a6e700ff3674318ffe1",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　7ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　7ターン継続。\n・自身の攻撃×会心率×130％の追加ダメージ×3回。",
+      "source_sha256": "52384bb701def7ecfc5e71e821418bddf2bf5b2bd69c861de274bb013dd2feed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 7턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 7턴 지속.\n・자신 공격×치명률×130% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0645aadb58c40b780511cadaece5648b9aedf4a30426230a99d0599e192813c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "7",
+          "30",
+          "7",
+          "130",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3129fc1257a33960e960ffe1e267a77b5432c43dc4debcc2bc14e4fd8b0200fb",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+30％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+10％。\nすべて10ターン継続。",
+      "source_sha256": "a4c2320e65a72e3bb576e77288e668db5d04d555af2d36237aaaa6b225d3a9dd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+30%.\n・자신과 직선 4칸 아군 공격내성+10%.\n모두 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "08396aea2a1d59c8682bb885063c8a51742da89be4d7eba83a9ec2183a1db8aa",
+        "fa5b7f092e3885b18a07b4a81dc64caa83247d42176b322b395970ee097d7404"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "30",
+          "4",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "744cf9e4d2f91d8b9c49b6e36de1cbce03cd0a99815eb38a28a7687a069f75dd",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　7ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　7ターン継続。\n・自身の攻撃×会心率×140％の追加ダメージ×3回。",
+      "source_sha256": "7764c82718d53185abcc8eb928a2a8233d67ddc7c9544652f7481369ab021ee1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 7턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 7턴 지속.\n・자신 공격×치명률×140% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0a8638de13fe9a42bf8f8433cb4e69951551fa591305b2600e2e66855b31038e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "7",
+          "30",
+          "7",
+          "140",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "66b7ca5e2a63e6693232e69a19531cca595bb28f2c806b7787b3e28e0bc7541d",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　8ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　8ターン継続。\n・自身の攻撃×会心率×150％の追加ダメージ×3回。",
+      "source_sha256": "7d41e12552f921921ff3db6810919a9d5977fbb3afcf60d3ed3ac9b38342a4f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 8턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 8턴 지속.\n・자신 공격×치명률×150% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "133e0e49e305cd84853c154d435bd713896f6415693e8b0a54fc956cf607877c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "8",
+          "30",
+          "8",
+          "150",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4fb33df151f08ecac23cefd98aeb7a507e6dbdc76c1e0f4ac723adbf1e99e956",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+17％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+6％。\nすべて6ターン継続。",
+      "source_sha256": "94b07bdb2d48db4ebc27d7b8b9d3514a06e297c01afdd23909c3b272f22da114",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+17%.\n・자신과 직선 4칸 아군 공격내성+6%.\n모두 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "21580b2e31916659d5d034e0748db05ae7b0bc6e07a70c37d748d0ab9af2f931"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "17",
+          "4",
+          "6",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4fcc9ac75fcacef6376f7c651abf8cf011fcad20234dbfa13745b03ec2328488",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　12ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　12ターン継続。\n・自身の攻撃×会心率×220％の追加ダメージ×3回。",
+      "source_sha256": "026d991dc43800cbd58ab369cf55c98f9583607bbcbf87de7f85ddf1b60e0131",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 12턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 12턴 지속.\n・자신 공격×치명률×220% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "298f8afb8b1191c1e36d0b63d2cd047bd7e179f0e6c9a8c99c47b333e2ad6ace",
+        "9c7220eb515a303a3e3956e25a2bad4f0acd443afe9db1fb90febe0de4f56f54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "12",
+          "30",
+          "12",
+          "220",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c33d4cdcc4dae1d37617b75b343a66d4a035d0fe6cc863fc7baf2ec33c6667e8",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。42ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "d6ce02e39b169bcc88ada2f9a0d82a9b5b351e6c9d890bc5bb5bb1aef70c3661",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:5/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 42턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2f012449022bfeac0a93e9f87648df94e1ccb683d156baf3639e48338f4a05ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "762c6a7af12dd78b1227585d41d19a85b0b591c9d9fc0dc7b3025a025770cf3e",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+24％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+8.5％。\nすべて8ターン継続。",
+      "source_sha256": "b0abbb5cc0050fdd299de7301511a5c4f95e2da95edf32d9c70f3ef2b285429c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+24%.\n・자신과 직선 4칸 아군 공격내성+8.5%.\n모두 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "32a0c88a44305048eab98b6a71738e3a8e2a327951ba80fa9473f898442d9d40"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "24",
+          "4",
+          "8.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c3bcf8598423c1114d76fec81f26d678e2265bd726a4b646e9dce717d5d0d84f",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+18％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+6.5％。\nすべて6ターン継続。",
+      "source_sha256": "0beb4d7e056365aa67303d66978cd04d310da1e915e54b3aa920264c148c3f93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+18%.\n・자신과 직선 4칸 아군 공격내성+6.5%.\n모두 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "41d6c0e8fbb671078da87c849055ddbd367bfcf474516f49686a1f188dcdb3b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "18",
+          "4",
+          "6.5",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f634c0a445692500c8f40e6657b9b147f46d884e4f0850d3c1406477f55ab261",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　9ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　9ターン継続。\n・自身の攻撃×会心率×170％の追加ダメージ×3回。",
+      "source_sha256": "64e80045d71e221f545753f311a2d53d7130c9180efae4a7020385a94a47ae24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 9턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 9턴 지속.\n・자신 공격×치명률×170% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "42a6d0f50de27fb5197a988eb00bab8f4c1463e6451fb28696be05d92360b2b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "9",
+          "30",
+          "9",
+          "170",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e181b7325fd7ba3be2277add406b59491c90c83e1762271898bf7dc73cccb8ff",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+19％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+7％。\nすべて7ターン継続。",
+      "source_sha256": "6eb96c6f5cd7a1ddca434bc3c83e8aaa18e3f4c6fc395150a7a7b20a9e94135d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+19%.\n・자신과 직선 4칸 아군 공격내성+7%.\n모두 7턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4ad3011f152c195dc903484ec3c1b91eb2f57d20a0655437e494252419cdfe59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "19",
+          "4",
+          "7",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1cb0a6bd7db3509cc8da18895c912e921f81175798c52a52d5772467f76a8569",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。46ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "ed6637297c83fca25c3a1280902e3aaeb1774dbc0edf117515bdaa16e17356cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:7/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 46턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5bce15faae27847e9c5dd5df27b520ffc55a0e945c4f3f149d72f8c99f03ac1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b67f405d5f470da24af532475c2af3ec47e69876a336bdbab12ac32280c9c334",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+22％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+8％。\nすべて8ターン継続。",
+      "source_sha256": "e69ae33e6d04c3c22f41fc14c452e7837e718402898a68cf2bd31d9745cda8da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+22%.\n・자신과 직선 4칸 아군 공격내성+8%.\n모두 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "677414cc286fb841b5b6836ca8ba512b42ad740cd4aacc3ce5dfe4d93628da9a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "22",
+          "4",
+          "8",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dff5f66a0d6207ab6eb7e43991decbfc4f65460e3f0deb6d113e140164f3a78a",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+26％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+9％。\nすべて9ターン継続。",
+      "source_sha256": "f1f298c012f13525b707c8120ce09031f2b29b158c8074385c17ac6f2d3a619a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+26%.\n・자신과 직선 4칸 아군 공격내성+9%.\n모두 9턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6a2c081d281c2ab75e1feea1c3ffdaf453d78dae22c7d576589c53964e9730e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "26",
+          "4",
+          "9",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a2d1c833890b5afbe31a715663f38a2b3cf4bc66754c1137ed14b412dc0b525",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。52ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "fc7957c9862f2fc075a7724e1734b43bd0388ae85c9f516257c02891cd1efba7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:10/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 52턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "75c86b0b57c188081b458bae199544d052d5bcab3a9efd3fd1b77d170fee397a",
+        "c66fbe268682143419466081ce9057d54337ad9d5f772f1131f068f37208f7bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "318b12f3403dedc26ed46fa619c8ec2fcc88a85a4698f5c84a4f9c45f78bca6e",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。44ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "b04b6f647a24e7fcded44b3eba4f36c5bd23f2213e218d1b37dafd6312e33037",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:6/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 44턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "76e34b8f988c744efcd3431f68b7832a249eb466ccf36fd46aa7a1e881fb11d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0ecba0ce6b8837b2d41b94f4c56103f9345f6931ba20fe940045bc9db517cf93",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　11ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　11ターン継続。\n・自身の攻撃×会心率×200％の追加ダメージ×3回。",
+      "source_sha256": "37a8573de3cf21b4171a9227e2a2c7d4283dd647ff6bc092aac245868ef1ad1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 11턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 11턴 지속.\n・자신 공격×치명률×200% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "897bc236803bc17ac1d24e4ae3042a2da24c1e0f2e8fb0e9c9634e329e37b521"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "11",
+          "30",
+          "11",
+          "200",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ed923084bb543295c636078dc3359f043527467fd977620d831e023783e40b0e",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。48ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "973ea8b623ee1d20191ce397b4eed063e6f3b6504b37347dde966e6ba8dca06a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:8/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 48턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8eef6b7c16aaadd1d6cf1209e25ab8252e3ded54d8c69710bffa7f0f4f8eb488"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "556e5a4f064183f390285b4d1190eb9dd4facbdabc91ff01e09ccb1e3fe31070",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。50ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "437b266ae9d3adc8208c54dee9438fe59460e84d96413dd5cbec7f7e2691ec30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:9/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 50턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9431183a1940fc6ce20b7c098406ca7f20ac234026da5b1c3301ca0b016da611"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0e27f9744f8049f288c9ee8dbcd23432753f35a52a3ccbe79f478577b5b723fe",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　8ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　8ターン継続。\n・自身の攻撃×会心率×160％の追加ダメージ×3回。",
+      "source_sha256": "fa6afbabffcb1a21a75e4ec0d5e168983fb5a80b6f7b3fb4f428f7c2a2c942fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 8턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 8턴 지속.\n・자신 공격×치명률×160% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a2e984290669e64bb043e88b4bd604cfb4e66e1fe6790bedbdabe790af666ce7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "8",
+          "30",
+          "8",
+          "160",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fdee3dbd1f6e87560d876737d5bf1a3c1542950fbc9b4a56a53fed2733ff65b6",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。40ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "673ebe94aef7a31e47a727cc4068ab4380b8098c57e2d58cc0f17009c3b37e0a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:4/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 40턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a681887870ded4afea85ae3a9bf99a1beb9f18bfec8c3e83cd7b65abc40a56ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "63f0e04a5458e9ca9af5e8a6571e37cfc1a5932a395d6ca0b8089307a06a7d18",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身と自身を中心とした斜め4マス上の味方の会心率+20％。\n・自身と自身を中心とした上下左右4マス上の味方の攻撃耐性+7.5％。\nすべて7ターン継続。",
+      "source_sha256": "430c94237032112bf89ee2bf5d3f885845f0fdfc42ab0d51542171d3417409f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 아래 효과 발동.\n・자신과 대각선 4칸 아군 치명률+20%.\n・자신과 직선 4칸 아군 공격내성+7.5%.\n모두 7턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b60e429ab981620b5c4390811162e458d95acad26ced34f255066c494140ee4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "20",
+          "4",
+          "7.5",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ffa990d36d960f6b4a2adbb73e424e2d06ca453afd3ee462af010f79170f47c0",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・自身に行動妨害耐性を付与。38ターン継続。(優先度+1)\n・自身のクラスに加え、アシスターとしても扱う。",
+      "source_sha256": "97fdfa6eb59d0269625221f378151b36853517b21695352477bbc97ccca18cee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:3/effect_description"
+      ],
+      "translation_ko": "전투 전 아래 효과 발동.\n・자신에게 행동방해내성, 38턴 지속(우선도+1).\n・원래 클래스에 더해 어시스터로도 취급.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "da3d86735aab68f700ccd183168eb1fe55ed00fb2ef051ce252d49cf210fb374"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ffd0dddc7645855d7ac9448e935760a8eab693c7def830040cfb7420b1d3ad8b",
+      "source_jp": "通常行動後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　10ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　10ターン継続。\n・自身の攻撃×会心率×180％の追加ダメージ×3回。",
+      "source_sha256": "04cc8bd7a1804b10277843fbb697106ce2d044b82ccbc864e62f6721d539098d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14232/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 10턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 10턴 지속.\n・자신 공격×치명률×180% 추가피해×3회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "db25149572e862101ea593f7b08f894ac72c37c7b75cbcdcb178aa58f43ae84e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "30",
+          "10",
+          "180",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d05301e2dc6589e14cf9099afd72bd08318835025ec5f02227a621ad8318acb7",
+      "source_jp": "こんなに自由なのは初めてです♥",
+      "source_sha256": "3090abed739b257105175053d5bfae4d57e15bd7a988c237282380895e8398ee",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14232/level:1/ability_name",
+        "ability:14232/level:10/ability_name",
+        "ability:14232/level:2/ability_name",
+        "ability:14232/level:3/ability_name",
+        "ability:14232/level:4/ability_name",
+        "ability:14232/level:5/ability_name",
+        "ability:14232/level:6/ability_name",
+        "ability:14232/level:7/ability_name",
+        "ability:14232/level:8/ability_name",
+        "ability:14232/level:9/ability_name"
+      ],
+      "translation_ko": "이렇게 자유로운 건 처음이에요♥",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2ed90dddf181315679c40301f745cc464582e2c025ac196dba961049f7f84a60",
+        "33c4d10eb941d03811d51958b8182652e799350e084b2fa74bdbf372e311dcad",
+        "619bea320a138245f988fb2af58f6dc8a30037b8676dc08c4ab9bf092393dd54",
+        "62d43277b25cd2db17f6503bd75fee9a1ae78e1e177011ce8484c6e0c43203af",
+        "72eb7c39cf08259ae70f5e14cf6c2ded7748b3402f6f7ac962425edf2bf3f688",
+        "78fea1c493f2d7008a3d710b3362c3fd3377c3bc46adae3ee1e22147acaa8148",
+        "8bb447b928df4e72aa1efc891f75cde98cd989450e855770b00a4f575d6154cd",
+        "a0c8c4daf7f7c4221354505ca33be1ab3a6444e03552953010b17d657e966bcf",
+        "b1c3afe71ad60e59a505668250b048839b750336b888b6f05335046a9a5c0fc2",
+        "b5546f88fb86c78a638de88e2e58d63fe4b0f742f6b6d79c7994605d4904bfd2",
+        "c5b25bd6698f9a7f6e6ebb1c96cf4f6222b16db638baced511beddf16908f34e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a4fee337ea700863795040a8dbdf26d2b960cabb44f40fe0860691189e714a06",
+      "source_jp": "紅砂のオアシス",
+      "source_sha256": "c2db49609c26c2b85ad20318689ff5ce43c2cd2b5eaa3c64eba30304767956df",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13231/level:1/ability_name",
+        "ability:13231/level:2/ability_name",
+        "ability:13231/level:3/ability_name",
+        "ability:13231/level:4/ability_name",
+        "ability:13231/level:5/ability_name",
+        "ability:13231/level:6/ability_name"
+      ],
+      "translation_ko": "붉은 모래의 오아시스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c2db49609c26c2b85ad20318689ff5ce43c2cd2b5eaa3c64eba30304767956df"
+      ],
+      "observation_refs": [
+        "6b0c687c166de404beddee53cca2c5cd3533f15fe6b626a183332fb9312610aa",
+        "8dccd9aed1adad17595fd427aa41718b34c4d4fe4ec3432566bfabd8f7627501",
+        "9b17591227afb2294e6d7405a352b7d37250a3db4592c3f62138143b0ddfed63",
+        "a8492350201ba0e036c706428418c0582ed4ad08dc840aca066ed0b5ce3f897a",
+        "c6f180845f271f87de27a2408554f44970507dd2aa6dbefed30f6c31693ec99f",
+        "e718d3bc63dc7e9216ddae352e90fba5501d68385de01e89e64faf3c59a2a313"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "519eefb3b37e23c5aa6f5016bc47b36514ea2ecc52632b4a0dcbccf9948c9e07",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、対象がストライカーまたはシューターの場合、\n自身の攻撃×225％の貫通追加ダメージ。\n対象に自身の最大体力3％分の流血を付与。8ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "52c640605d9d9f0ed4d6cc1559f75664d91eddd9dc090f5be1cfbed30b446c8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13231/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 대상이 스트라이커 또는 슈터일 경우,\n자신의 공격력×225％만큼의 관통 추가 피해.\n대상에게 자신의 최대 체력 3％만큼의 출혈을 부여. 8턴 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a700f71d35fdc0dc50102c93d52d0c7ad59948d9fa37fa02dc4d5074dd16b45"
+      ],
+      "observation_refs": [
+        "9d388750b67b5be97cf72c91c006d52a27e172ef424234eb69886e6e822e6c17"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "225",
+          "3",
+          "8",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "26811ba8ee08cc75e5382216efa2630ce0742067a23d18d2421b69d3e2370f53",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、対象がストライカーまたはシューターの場合、\n自身の攻撃×100％の貫通追加ダメージ。\n対象に自身の最大体力2％分の流血を付与。3ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "bc8c23b25b51f7eb4b4ccd0682c14024bc7e5e5e1bc004bdc68b4b6d99ef4b91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13231/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 대상이 스트라이커 또는 슈터일 경우,\n자신의 공격력×100％만큼의 관통 추가 피해.\n대상에게 자신의 최대 체력 2％만큼의 출혈을 부여. 3턴 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a700f71d35fdc0dc50102c93d52d0c7ad59948d9fa37fa02dc4d5074dd16b45"
+      ],
+      "observation_refs": [
+        "338594518fb7f460a5f709e04a75edd5660901810cb6d2d4254956adb8df05aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "2",
+          "3",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4d0b2fcf104da6765a0588beb1c34b27ed6e3c56273b03daaa58661eeca44ac",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、対象がストライカーまたはシューターの場合、\n自身の攻撃×175％の貫通追加ダメージ。\n対象に自身の最大体力2.6％分の流血を付与。6ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "f20e2729a4ad983b7c45894f6cc2d4f2d1d474a5d85d3c79390f733577e92bcd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13231/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 대상이 스트라이커 또는 슈터일 경우,\n자신의 공격력×175％만큼의 관통 추가 피해.\n대상에게 자신의 최대 체력 2.6％만큼의 출혈을 부여. 6턴 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a700f71d35fdc0dc50102c93d52d0c7ad59948d9fa37fa02dc4d5074dd16b45"
+      ],
+      "observation_refs": [
+        "57b065988039592d5b21f8784196b39608f1098e8ed0536760b7e3298b4304c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "175",
+          "2.6",
+          "6",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba16e9eddc1bfad542a2a18ddc41533ab9bf45770ef1d0bb829a0ff1f97d2273",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、対象がストライカーまたはシューターの場合、\n自身の攻撃×120％の貫通追加ダメージ。\n対象に自身の最大体力2.2％分の流血を付与。4ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "f7bba368a98322464bac0a8726bfaf80c110cbef2aa692da29fb4f47f9aaabe3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13231/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 대상이 스트라이커 또는 슈터일 경우,\n자신의 공격력×120％만큼의 관통 추가 피해.\n대상에게 자신의 최대 체력 2.2％만큼의 출혈을 부여. 4턴 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a700f71d35fdc0dc50102c93d52d0c7ad59948d9fa37fa02dc4d5074dd16b45"
+      ],
+      "observation_refs": [
+        "932146325d9f49212e944c1862b23e96e6d9a0e85cfd17c9666cd980d9f2d65a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "120",
+          "2.2",
+          "4",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "db7603a690b27fbd961ae49a9f831cc6834e388e68f12d17669a1df3510b83f5",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、対象がストライカーまたはシューターの場合、\n自身の攻撃×150％の貫通追加ダメージ。\n対象に自身の最大体力2.4％分の流血を付与。5ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "d5b22dcb9e737bd1841bd1ab735c84ee37ac3df6c7929791b159d9cedc138b9d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13231/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 대상이 스트라이커 또는 슈터일 경우,\n자신의 공격력×150％만큼의 관통 추가 피해.\n대상에게 자신의 최대 체력 2.4％만큼의 출혈을 부여. 5턴 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a700f71d35fdc0dc50102c93d52d0c7ad59948d9fa37fa02dc4d5074dd16b45"
+      ],
+      "observation_refs": [
+        "c0e18ea8957ca3d5343829f44864502d257aa158a2916da060b24b10998abd61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "150",
+          "2.4",
+          "5",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c3c348cab4dd9c21c5820d58ba2bfdf05940e933820104b69cefb2c661e32d2",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、対象がストライカーまたはシューターの場合、\n自身の攻撃×200％の貫通追加ダメージ。\n対象に自身の最大体力2.8％分の流血を付与。7ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "1ad8c0f1db3e9f8df38165aa87b1f8abb1cc52b0a6c79ca744875c455c813e14",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13231/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 대상이 스트라이커 또는 슈터일 경우,\n자신의 공격력×200％만큼의 관통 추가 피해.\n대상에게 자신의 최대 체력 2.8％만큼의 출혈을 부여. 7턴 지속.\n[쿨타임: 28턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a700f71d35fdc0dc50102c93d52d0c7ad59948d9fa37fa02dc4d5074dd16b45"
+      ],
+      "observation_refs": [
+        "f7f110f658c99fa1cb4cca1031281d9d589507ebb009b733948d6978e6e950d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "200",
+          "2.8",
+          "7",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

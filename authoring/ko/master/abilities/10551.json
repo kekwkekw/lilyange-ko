@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "cfe215bfcd28d5ef2a1d61fbbb5c6cff271ad1d2de1c77aec025ec22dfecfc20",
+      "source_jp": "リリィ・フレイムナイト",
+      "source_sha256": "c916312a61ec1d07519d960d182e297c12a09fd4035604b0cd7c64fd0b77c0fa",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10551/level:1/ability_name",
+        "ability:10551/level:2/ability_name",
+        "ability:10551/level:3/ability_name",
+        "ability:10551/level:4/ability_name",
+        "ability:10551/level:5/ability_name",
+        "ability:10551/level:6/ability_name"
+      ],
+      "translation_ko": "릴리 플레임 나이트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c916312a61ec1d07519d960d182e297c12a09fd4035604b0cd7c64fd0b77c0fa"
+      ],
+      "observation_refs": [
+        "47d7234a1cf187d452881eba5fc8f5a94945cff6c14fea4c39abd9083435e017",
+        "7a292b775fe232a861db0afcddd49a2f4e2e41279ccd63ce3cff7aa8db71fdfc",
+        "943e20922f30f83a56b89a809769a235f1a096a7e45088dc3559be42dd431099",
+        "b6f6f8f2e9af10bb079ddafee7eaae2a18a9a86451f1d10b2e13b2a04221559c",
+        "d75764d31bdef0a385d6191e6b67140a5243412f3b0840f30b6a57a62afcb62e",
+        "fefe7ae728fa192cbfe9b889644c1498bd58442e3471cd78eb62a2bc3f8abf3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "300034a83e59871a3a788d28f0854c1b0ca171d45f42584b0841f81a6c79ab48",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に魅了効果、8ターン継続。与えたダメージの60％分自身の体力回復。対象に自身の攻撃35％分の通常追加ダメージ×2回。\n[クールタイム：22ターン]",
+      "source_sha256": "7095721a109c6d3ea2de8975c32edfd28546213d5922820ceb20f89da49b8a55",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10551/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 추가로 대상에게 매혹 효과, 8턴 지속. 입힌 피해의 60％만큼 자신의 체력 회복. 대상에게 자신의 공격 35％만큼 일반 추가 피해×2회.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f4bfea249d9ce06688fb88c10d3f373cdc642a0e841974ea3ed82eba2bab719"
+      ],
+      "observation_refs": [
+        "23f07c4185cb420611825b1886e0f5d21c333f91d5a2c7132d2ab25043b666df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "8",
+          "60",
+          "35",
+          "2",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "37a1448f6cc5c84805af3014d56330d53896c91a4bb950ecdf5e95a81e9bc2b7",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に魅了効果、12ターン継続。与えたダメージの100％分自身の体力回復。対象に自身の攻撃60％分の通常追加ダメージ×2回。\n[クールタイム：22ターン]",
+      "source_sha256": "96eb148e0a27ba481a4e831755820b19edc4d9ac13806ba251adb144ef646130",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10551/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 추가로 대상에게 매혹 효과, 12턴 지속. 입힌 피해의 100％만큼 자신의 체력 회복. 대상에게 자신의 공격 60％만큼 일반 추가 피해×2회.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f4bfea249d9ce06688fb88c10d3f373cdc642a0e841974ea3ed82eba2bab719"
+      ],
+      "observation_refs": [
+        "b47aca8f10296f731aa14517b4a78d721d0a7770c850a0b3244f1e1a524426d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "12",
+          "100",
+          "60",
+          "2",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ccaea8bcbe2047947e82c5d1f86c24758443dba734a8bed0aece449b9163fb9b",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に魅了効果、8ターン継続。与えたダメージの70％分自身の体力回復。対象に自身の攻撃40％分の通常追加ダメージ×2回。\n[クールタイム：22ターン]",
+      "source_sha256": "e570227e60e77be221334f94b19495ff29214a55505048fb65a1c8171df26474",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10551/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 추가로 대상에게 매혹 효과, 8턴 지속. 입힌 피해의 70％만큼 자신의 체력 회복. 대상에게 자신의 공격 40％만큼 일반 추가 피해×2회.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f4bfea249d9ce06688fb88c10d3f373cdc642a0e841974ea3ed82eba2bab719"
+      ],
+      "observation_refs": [
+        "45e2cc992f329d027ce0e7951a395e0529aa278233060546936a648c44faaa95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "8",
+          "70",
+          "40",
+          "2",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "536d363592dce5db97857868962c06beabc53c503c371e63fa6b0858c18d37ee",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に魅了効果、10ターン継続。与えたダメージの90％分自身の体力回復。対象に自身の攻撃50％分の通常追加ダメージ×2回。\n[クールタイム：22ターン]",
+      "source_sha256": "46367e12a6d00fb491a406de0cdb141a0a042b217fcae726dc7437dbbb19130c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10551/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 추가로 대상에게 매혹 효과, 10턴 지속. 입힌 피해의 90％만큼 자신의 체력 회복. 대상에게 자신의 공격 50％만큼 일반 추가 피해×2회.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f4bfea249d9ce06688fb88c10d3f373cdc642a0e841974ea3ed82eba2bab719"
+      ],
+      "observation_refs": [
+        "8db26152f8e40f836123406518dfc2a65606f03713e60ca0bf7a4bdf3784d891"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "10",
+          "90",
+          "50",
+          "2",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a3df9ace73de17212f8753b0c9ff2a8de288b55e1bb9959d039dbbeb1b0bc4a",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に魅了効果、10ターン継続。与えたダメージの80％分自身の体力回復。対象に自身の攻撃45％分の通常追加ダメージ×2回。\n[クールタイム：22ターン]",
+      "source_sha256": "42141bd5d769addd8e463fbe8110260c4f05341ce8efc2091e223c1287f432be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10551/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 추가로 대상에게 매혹 효과, 10턴 지속. 입힌 피해의 80％만큼 자신의 체력 회복. 대상에게 자신의 공격 45％만큼 일반 추가 피해×2회.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f4bfea249d9ce06688fb88c10d3f373cdc642a0e841974ea3ed82eba2bab719"
+      ],
+      "observation_refs": [
+        "a6a923e8310b9958bd0ae2911613f45da8301972d86e7a08d395005c86962e7d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "10",
+          "80",
+          "45",
+          "2",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "188f573bfd87ebeb71b60a74272bcb7c2d4d06b9f01f81e7ed4cc9cc569e10e6",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に魅了効果、8ターン継続。与えたダメージの50％分自身の体力回復。対象に自身の攻撃30％分の通常追加ダメージ×2回。\n[クールタイム：22ターン]",
+      "source_sha256": "909ac42feac357de1fe32d97385ee386500548ce7098a1ede5967ad520a7a502",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10551/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 추가로 대상에게 매혹 효과, 8턴 지속. 입힌 피해의 50％만큼 자신의 체력 회복. 대상에게 자신의 공격 30％만큼 일반 추가 피해×2회.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f4bfea249d9ce06688fb88c10d3f373cdc642a0e841974ea3ed82eba2bab719"
+      ],
+      "observation_refs": [
+        "dc7272c09631f02c0af6950090f1e9552d1a4d9cac9529a03fe992170e77f439"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "8",
+          "50",
+          "30",
+          "2",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

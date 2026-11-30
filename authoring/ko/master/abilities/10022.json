@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ac89497ba027aa54bd984c7ab5bcfc0ad8549c91926e607b79a441c9ce57238e",
+      "source_jp": "戦士の盾",
+      "source_sha256": "55d0c22dff58f21357f2f4216ef8009df0e153ebbf3d62751dccf7ca7a98ba29",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10022/level:1/ability_name",
+        "ability:10022/level:10/ability_name",
+        "ability:10022/level:2/ability_name",
+        "ability:10022/level:3/ability_name",
+        "ability:10022/level:4/ability_name",
+        "ability:10022/level:5/ability_name",
+        "ability:10022/level:6/ability_name",
+        "ability:10022/level:7/ability_name",
+        "ability:10022/level:8/ability_name",
+        "ability:10022/level:9/ability_name"
+      ],
+      "translation_ko": "전사의 방패",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "19add357cc44dfffcb92d24de47ad145f9a5014280724e0ec944b27334f4f0e8",
+        "23295d1fdc284eb7da4f5c09ac465136b4113c8ef30ee71c99b8a9c32cafc9c7",
+        "4b84ccd5f6fbb326e235722ea28b4dfb3ccc8f4411c5ce917edd36b3472cc84e",
+        "5c672b037ca3829cb97e82d5ec27bea60197df9d7add8bacb84864376ac81c1f",
+        "66e619db2420e7077c2d7ce45a6b91dd267d0ba6eff7e1772f5164c7c19974b3",
+        "71a9f5085688242ab360e81577ef16eafb0ebbd98b240aa2d7c0b88436cf558a",
+        "8cbccd44c4c3d584c7cd9495b9dd98cf4145cb96851d092a66cac8ff6398bfb5",
+        "e270ec3299dbdd198e91f3c6d346ad40cc18807be60e2a38d4f392278458aca2",
+        "e769135a4ab989526a7cfd1f0aca631cd42efddfe172e2ae6e14a563d5ba077b",
+        "f55ad687d3720407582a4add62194d1345bfaa3975f237871c14632e1544c3de",
+        "fe1c99a61fc41cbfd8d9050b61a81eb4e8999d54b688f4032fc56c3b45708373"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d013289cdf0e4a9e684032e0ce9410ce289258025f006da34280f835706c4eae",
+      "source_jp": "通常行動後、自身に自身の最大体力2％分の継続回復効果、6ターン継続。",
+      "source_sha256": "0b6993be10d7d8acd89178c8e967edeffc3392f30ae9d14bc2b5f6d6d7128104",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신에게 최대 체력 2% 지속회복, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2a39a7e33514f071201f5c63fbbf09a2ff99cfff95976fa1118e3019ccdf6e0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ebcf337aff9c49d57d626702b61de3f061d714aabd54caca2391f73b7e8f2a17",
+      "source_jp": "通常行動後、自身に自身の最大体力2.5％分の継続回復効果、6ターン継続。",
+      "source_sha256": "a3fbf48891d1281836558ba27253f769d17dbd018306b9453262a450a2a0fe0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신에게 최대 체력 2.5% 지속회복, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c33e217e474f34753d24d051ac70a1e34fe5a661d3ecc2d3bf7e726b90ab5157"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8b677bed928c203fd3e2a5a1f69a665fa3f8238c5125547294ab10a378ea451c",
+      "source_jp": "通常行動後、自身に自身の最大体力3％分の継続回復効果、6ターン継続。",
+      "source_sha256": "b29275743627de3855cf3f87dd0e48d01eeb2fc5583fb87b2bfb62af5d688191",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:3/effect_description",
+        "ability:10022/level:4/effect_description",
+        "ability:10022/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신에게 최대 체력 3% 지속회복, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "65c8087e13ff338f13136f20c3c454a6617d6d49d40e3d01b4fd78b9c7c96473",
+        "6b0556751643deeb4969fdc42d21edd72fa31afce203228238e6b5b3b1746e58",
+        "d9f9bf98b6ca592892d8fdbea26c4c770f8bc922a9f9c39bfd0ec5a05ba53555"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "90a8f871f13b4ccc47c9222378c817a01820a1c0fbf0e13c2ac7a689daabb334",
+      "source_jp": "戦士の盾",
+      "source_sha256": "55d0c22dff58f21357f2f4216ef8009df0e153ebbf3d62751dccf7ca7a98ba29",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10022/level:1/ability_name",
+        "ability:10022/level:10/ability_name",
+        "ability:10022/level:2/ability_name",
+        "ability:10022/level:3/ability_name",
+        "ability:10022/level:4/ability_name",
+        "ability:10022/level:5/ability_name",
+        "ability:10022/level:6/ability_name",
+        "ability:10022/level:7/ability_name",
+        "ability:10022/level:8/ability_name",
+        "ability:10022/level:9/ability_name"
+      ],
+      "translation_ko": "전사의 방패",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "19add357cc44dfffcb92d24de47ad145f9a5014280724e0ec944b27334f4f0e8",
+        "23295d1fdc284eb7da4f5c09ac465136b4113c8ef30ee71c99b8a9c32cafc9c7",
+        "4b84ccd5f6fbb326e235722ea28b4dfb3ccc8f4411c5ce917edd36b3472cc84e",
+        "5c672b037ca3829cb97e82d5ec27bea60197df9d7add8bacb84864376ac81c1f",
+        "66e619db2420e7077c2d7ce45a6b91dd267d0ba6eff7e1772f5164c7c19974b3",
+        "71a9f5085688242ab360e81577ef16eafb0ebbd98b240aa2d7c0b88436cf558a",
+        "8cbccd44c4c3d584c7cd9495b9dd98cf4145cb96851d092a66cac8ff6398bfb5",
+        "e270ec3299dbdd198e91f3c6d346ad40cc18807be60e2a38d4f392278458aca2",
+        "e769135a4ab989526a7cfd1f0aca631cd42efddfe172e2ae6e14a563d5ba077b",
+        "f55ad687d3720407582a4add62194d1345bfaa3975f237871c14632e1544c3de",
+        "fe1c99a61fc41cbfd8d9050b61a81eb4e8999d54b688f4032fc56c3b45708373"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5818b891a0dd90ddaaf5531d65ecdb07587f6e3968e5b868b5cde2e0b7c90fb6",
+      "source_jp": "通常行動後、自身に自身の最大体力4.5％分の継続回復効果。さらに自身の防御+9％、6ターン継続。",
+      "source_sha256": "ba2736260e84da7287e69b92256f860aac8349ffcdd72936fda6a9fae41c29fd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 자신의 최대 체력 4.5％만큼의 지속 회복 효과. 추가로 자신의 방어력 +9％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "882a6ef699979fa7d3aca8fcd75f532537ded2d8ef0cd3ce6667bc1b20b44640"
+      ],
+      "observation_refs": [
+        "05bc5893c743779e3fc625db6ab67442dcd8437d4bc138c3a8b2fc91848fec24"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "9",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0f168c56d9965bef90925bae41141e39366f4fbd27d1385844849bb41a3563ae",
+      "source_jp": "通常行動後、自身に自身の最大体力3.5％分の継続回復効果。さらに自身の防御+3％、6ターン継続。",
+      "source_sha256": "602de0a3fe47fcccacb570353e3411a64eda446e3d68874a613834db3b712dbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:6/effect_description",
+        "ability:10022/level:7/effect_description",
+        "ability:10022/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 자신의 최대 체력 3.5％만큼의 지속 회복 효과. 추가로 자신의 방어력 +3％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "882a6ef699979fa7d3aca8fcd75f532537ded2d8ef0cd3ce6667bc1b20b44640"
+      ],
+      "observation_refs": [
+        "72113de04c68bb40e3ce134e1de2262d8c720a115300195af896bc4dd5c6f9f5",
+        "de617d619d68e6d82acd17950f4eefc90153012a34ffc1e48816646cacd77a18",
+        "f45bf34687536d3bb28d0e6d4abddf61d0104083a324f88d6fe5105aeec359ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "3",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f31629ff93ea85fb4825b0b6293616571f11f544eb334985d0d7ffa456332046",
+      "source_jp": "通常行動後、自身に自身の最大体力4％分の継続回復効果。さらに自身の防御+6％、6ターン継続。",
+      "source_sha256": "adc6fcdeb31b54d7a1333dd38c6ac6856b4b9d7b767fdb101b52a822de7a7182",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 자신의 최대 체력 4％만큼의 지속 회복 효과. 추가로 자신의 방어력 +6％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "882a6ef699979fa7d3aca8fcd75f532537ded2d8ef0cd3ce6667bc1b20b44640"
+      ],
+      "observation_refs": [
+        "b154b6d1a950f494b0fe2617d887b9634871563a9ba10fe62f519a8f86760712"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4f26d7a3a43287dfcf39a16b49da9aaaec2bf1a5577ef7c654b5012918e6485",
+      "source_jp": "通常行動後、自身に挑発効果。さらに自身の攻撃耐性+4％、6ターン継続。",
+      "source_sha256": "eac17074c7fc0d93a70f2ac18f8f124f81a865b503751f0ae256606694897690",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:8/effect_description",
+        "ability:10022/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과. 추가로 자신의 공격 내성 +4％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a046f07185557bb74519af150326cd29bbf1ffb398d63c9b5a9ebbfdb4af2bc9"
+      ],
+      "observation_refs": [
+        "01193b23e0db83f02616a19c33493fd4791e87a1a63060c2e4d83db85f35bd76",
+        "b62a762659e6c5962859f967ca2ceefc50b75c390ef53d71c3d525ea9208c07c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "803cefa7c28af3ed011ca86dcd94ea3eba634fafb85b9d40cf64620e046a0e9e",
+      "source_jp": "通常行動後、自身に挑発効果。さらに自身の攻撃耐性+5％、6ターン継続。",
+      "source_sha256": "4bdf0004f9df7e876a873b08503ff4eff4a21fb4168267bde77d94103c99ff40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과. 추가로 자신의 공격 내성 +5％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a046f07185557bb74519af150326cd29bbf1ffb398d63c9b5a9ebbfdb4af2bc9"
+      ],
+      "observation_refs": [
+        "0aed5461f5815e2da19c4b68ca6856a68b8c79feef741969c33053cf056d5cd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0c9b96d5d79488efdba36a09a8bea3ddbff05aada601dfa77e520a4d4b45041d",
+      "source_jp": "通常行動後、自身に挑発効果。さらに自身の攻撃耐性+3％、6ターン継続。",
+      "source_sha256": "58a14c8555aae496dccc8e0d84b7e6c213656ed925232da1f283ba2ce368b6af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:5/effect_description",
+        "ability:10022/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과. 추가로 자신의 공격 내성 +3％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a046f07185557bb74519af150326cd29bbf1ffb398d63c9b5a9ebbfdb4af2bc9"
+      ],
+      "observation_refs": [
+        "35321f4ea421f8a7f684b8bfbc7d5450eab3cbc7c9d2916e4a2c9cdaff3d6f58",
+        "6b695ea4af13c3083485e2ba7abc20e17b46d0cdd56f80c89cb1d4316014f7f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d70dbb3f2babe1105cd71e712b2655e89580468e6f20ee4c9b8af4220c8edb8c",
+      "source_jp": "通常行動後、自身に挑発効果。さらに自身の攻撃耐性+3.5％、6ターン継続。",
+      "source_sha256": "c52662df7c5d4e8a23bb21a577483b774844415c460870345d583d0d39ba5bb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10022/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과. 추가로 자신의 공격 내성 +3.5％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a046f07185557bb74519af150326cd29bbf1ffb398d63c9b5a9ebbfdb4af2bc9"
+      ],
+      "observation_refs": [
+        "f0e438f81a784fd4fc9dfe73744527d08e6b11b46a445d86a110e694ee0df472"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

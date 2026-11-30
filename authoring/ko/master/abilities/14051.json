@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5bd60768cdb0e651aaf0ee477092d37d3e1f3acbc4a7f0ee39b862bf2b8a6a99",
+      "source_jp": "サプレッションコマンド",
+      "source_sha256": "f77ba8e9c871b5e591d655940d1641dfbc25b905e32b0ef6751f67ed106f2d0c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14051/level:1/ability_name",
+        "ability:14051/level:2/ability_name",
+        "ability:14051/level:3/ability_name",
+        "ability:14051/level:4/ability_name",
+        "ability:14051/level:5/ability_name",
+        "ability:14051/level:6/ability_name"
+      ],
+      "translation_ko": "서프레션 커맨드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f77ba8e9c871b5e591d655940d1641dfbc25b905e32b0ef6751f67ed106f2d0c"
+      ],
+      "observation_refs": [
+        "107f51da978f752f9d8325c16a454bde1d10dc8c239d807fe65fd38ce4928941",
+        "20373e6cc5ac6cdd554cf701f774b8cd5599c782bdf294555cca2fbb742b0228",
+        "814321dcf8752d0b645f11bc05ee698424a4d7cf69553e57a9100389f8d89364",
+        "9024d64f33f0ee44f419d0001cdaacf54a30c0725469fa015093335ba988ea9c",
+        "afa60ef8b7defea1d8d4c483fbf48130c34050da20fdbd06fe147c2af79d264a",
+        "d94961adda87077360846acab269ec9a6c3edcd5dbfa13400d5de6b20273ac16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0571fc8e2a8b2971b3aabf05d5f70efd9c36d11114030b1deec9335a9c72f087",
+      "source_jp": "ルナストライク前に自身に2連強撃を付与。1ターン継続。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、敵全体に自身の攻撃17％分の直接追加ダメージ×3。\n[クールタイム：80ターン]",
+      "source_sha256": "e3b065ff4a87e4f5e3cf169e22b1d396e240a5aef77c247c6c491949fe62df5d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14051/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전에 자신에게 2연속 강격 부여. 1턴 지속.\n적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 적 전체에게 자신의 공격력 17％만큼의 직접 추가 피해 ×3.\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef41c5009297cf567c7485161815668f034c227c4ad776c556cb105a6df95865"
+      ],
+      "observation_refs": [
+        "55bc83afa48e808294d35029168e20fa7fd6ef3de0ba6314936f92eab7a7b325"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "160",
+          "17",
+          "3",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b8cc3e5be92cb9fab5a4f8d7f26ce7cfeaae213c2fc6006e1056ee4a9acdb1b",
+      "source_jp": "ルナストライク前に自身に2連強撃を付与。1ターン継続。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、敵全体に自身の攻撃20％分の直接追加ダメージ×3。\n[クールタイム：80ターン]",
+      "source_sha256": "ef8a4bc6f99766604522e21b74b2d7ca529a33332cf8d93ed2e512d86092b60b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14051/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전에 자신에게 2연속 강격 부여. 1턴 지속.\n적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 적 전체에게 자신의 공격력 20％만큼의 직접 추가 피해 ×3.\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef41c5009297cf567c7485161815668f034c227c4ad776c556cb105a6df95865"
+      ],
+      "observation_refs": [
+        "5acf8dcc1a60403d4433b0a9dddf1cbf0d0a5aef52eb9520a199b0e2c46ec6f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "170",
+          "20",
+          "3",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "85d93668a502b8729f7bc110714a969e86bdc8651c1863bdee4ca8c7f63f002c",
+      "source_jp": "ルナストライク前に自身に2連強撃を付与。1ターン継続。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、敵全体に自身の攻撃30％分の直接追加ダメージ×3。\n[クールタイム：80ターン]",
+      "source_sha256": "8c665afa257261992f4d55514a433bec61c4e31e720eb2148af159febbbdc80b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14051/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전에 자신에게 2연속 강격 부여. 1턴 지속.\n적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 적 전체에게 자신의 공격력 30％만큼의 직접 추가 피해 ×3.\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef41c5009297cf567c7485161815668f034c227c4ad776c556cb105a6df95865"
+      ],
+      "observation_refs": [
+        "7df5fe80d36138d5b2864a20e6ff74d6335900e17a97e63aa079a88d98d6e990"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "200",
+          "30",
+          "3",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b785dbab782443979fcb8ed5d43df08dd3f31ed65c449b9370f4fba0246b0e77",
+      "source_jp": "ルナストライク前に自身に2連強撃を付与。1ターン継続。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、敵全体に自身の攻撃25％分の直接追加ダメージ×3。\n[クールタイム：80ターン]",
+      "source_sha256": "06c92c16165ecfd22fb907ea3898d48a2cf37f9937e6283d4ab236a2873efac2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14051/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전에 자신에게 2연속 강격 부여. 1턴 지속.\n적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 적 전체에게 자신의 공격력 25％만큼의 직접 추가 피해 ×3.\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef41c5009297cf567c7485161815668f034c227c4ad776c556cb105a6df95865"
+      ],
+      "observation_refs": [
+        "cbf442fc0f1fd7199cbe66db6923a998739d6f38150cbf5b6c2ba8733127f8c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "190",
+          "25",
+          "3",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5aadda85d23a7e1b9c6f635b29f5825f10662b2f829f17b27abdeeb24ef1d78a",
+      "source_jp": "ルナストライク前に自身に2連強撃を付与。1ターン継続。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、敵全体に自身の攻撃15％分の直接追加ダメージ×3。\n[クールタイム：80ターン]",
+      "source_sha256": "ba709dd2723bc9e5c310fd402753c99007645cb73cc0ed31025a2f23a0be85e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14051/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전에 자신에게 2연속 강격 부여. 1턴 지속.\n적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 적 전체에게 자신의 공격력 15％만큼의 직접 추가 피해 ×3.\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef41c5009297cf567c7485161815668f034c227c4ad776c556cb105a6df95865"
+      ],
+      "observation_refs": [
+        "cc2c9764d29f876f787b72a2df94810a03d6cb9962ba46d9693e5b5d90ee8715"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "150",
+          "15",
+          "3",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "775fe25d358b91324defef54504df7980ec88168385c44d2ad30370d63f38170",
+      "source_jp": "ルナストライク前に自身に2連強撃を付与。1ターン継続。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、敵全体に自身の攻撃22％分の直接追加ダメージ×3。\n[クールタイム：80ターン]",
+      "source_sha256": "c1f65dd691b6ad523ad1a00322cd12c45e05fc3ec860102ad1292beb5cb1fd2e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14051/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전에 자신에게 2연속 강격 부여. 1턴 지속.\n적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 적 전체에게 자신의 공격력 22％만큼의 직접 추가 피해 ×3.\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef41c5009297cf567c7485161815668f034c227c4ad776c556cb105a6df95865"
+      ],
+      "observation_refs": [
+        "cdfff19ca9b4f9dbc6769a91c0617178dd0b9eb22188ac71c8d6218ad4e89c92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1",
+          "180",
+          "22",
+          "3",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

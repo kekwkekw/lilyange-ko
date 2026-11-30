@@ -1,0 +1,977 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d1934c245147a49a7007ca4502546a57d23408a56d0e66be92ea3260b9d536b6",
+      "source_jp": "バーネット",
+      "source_sha256": "cdb01b726fa6d71a5414f2a6eb56d247250bef19544dde0f20b11fb599f2c833",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12392/level:1/ability_name",
+        "ability:12392/level:10/ability_name",
+        "ability:12392/level:2/ability_name",
+        "ability:12392/level:3/ability_name",
+        "ability:12392/level:4/ability_name",
+        "ability:12392/level:5/ability_name",
+        "ability:12392/level:6/ability_name",
+        "ability:12392/level:7/ability_name",
+        "ability:12392/level:8/ability_name",
+        "ability:12392/level:9/ability_name"
+      ],
+      "translation_ko": "버넷",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdb01b726fa6d71a5414f2a6eb56d247250bef19544dde0f20b11fb599f2c833"
+      ],
+      "observation_refs": [
+        "00355a35031bdaec8249db49b107017493c8332df0c78081de2286bfd81bb5f2",
+        "011399916e5850ae5ed012e1830fb4e96596f1f64bdda588408cb277a2e74702",
+        "438ac46d213126e81b9f514c2cbbe6d7dbc38a1b131f52c9763fc32cf308f555",
+        "4f50a0022c2ec3791508ba990fe2f46af09a79212fbd90eb52286447c5d5912b",
+        "60d6fe6f6195147f9749c1bf67888444611cc4e14070f10cacb89947529edcb2",
+        "6d0997d01e533bca49330111307c769664cd694878b0da5e9368fb38ca606d9e",
+        "94de9d5823221b11572964142a3538721bbd54346a47077131211b5047bbf307",
+        "b150bbb46b589393bbac99b7c3762545a36005c780077f61d2f924ad6182a35c",
+        "c0aec932ae72de8123622208670ebeae152256952daf61ffad6b9415d363ef0d",
+        "da0be9c901cf9037a7062123888275984ca3d5833b3a25618c2c524013295c4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3fe3340549de9e4493cd1ddfdc5914266be9b112bb76648d134f2418b3f1d64f",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+11％\n合計ダメージ3000～4999：攻撃+22％\n合計ダメージ5000～：攻撃+44％",
+      "source_sha256": "b8cac0c3e261d113e9ae3ce0da0748f668f5f7663ddfd17bab960b3d8eb86f5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +11％\n총 피해 3000～4999: 공격력 +22％\n총 피해 5000～: 공격력 +44％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "015c3543e5cc5d9b0a3353892ab832ed04d54e8b61b0ddefea189d7894a76461"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "11",
+          "3000",
+          "4999",
+          "22",
+          "5000",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7b406ebf21a5c5972dfedc5916fbbe9af29bb00b4c77a8fe8f4e0ae98b30030c",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+8.5％\n合計ダメージ3000～4999：攻撃+17％\n合計ダメージ5000～：攻撃+34％",
+      "source_sha256": "028e8e7f01e64fb86f7113178428bffb7f7d77759eb8249d05e89ce883795e48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +8.5％\n총 피해 3000～4999: 공격력 +17％\n총 피해 5000～: 공격력 +34％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "0c710e487a63c80fa39381c98ee7ca48637bc2409053dd456bb376a4555d5eec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "8.5",
+          "3000",
+          "4999",
+          "17",
+          "5000",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2991b06d871d0ab6eb8bdd31901f672b44423446cfd9cefa1145fd091943ae08",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+11.75％\n合計ダメージ3000～4999：攻撃+23.5％\n合計ダメージ5000～：攻撃+47％",
+      "source_sha256": "5f64b7e683420da08a2dd0cc5ab7bf396d1597b6512c23a475079e99a5393833",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +11.75％\n총 피해 3000～4999: 공격력 +23.5％\n총 피해 5000～: 공격력 +47％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "102996a6f762b638f259ec88a74e99707bbe1d488c95f6790c94dab9db97e01e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "11.75",
+          "3000",
+          "4999",
+          "23.5",
+          "5000",
+          "47"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "82e35f42d3546b4d27005d48aac2e4e7500f03ee121f25479f0d5958a24cc4ee",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+12.5％\n合計ダメージ3000～4999：攻撃+25％\n合計ダメージ5000～：攻撃+50％",
+      "source_sha256": "b8b3874f9486cb02a734d744969e7b6babb0622936bec9e919d16bfc291ed66a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +12.5％\n총 피해 3000～4999: 공격력 +25％\n총 피해 5000～: 공격력 +50％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "ab1f04c49a15b86923c5bf15d78a2df71bdb304606e5183abe7a5dd4f2baeb0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "12.5",
+          "3000",
+          "4999",
+          "25",
+          "5000",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "827713ec7ac5abb9c29ee98f6417614a2c3f813802be92091134fc48f0c52b64",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+9％\n合計ダメージ3000～4999：攻撃+18％\n合計ダメージ5000～：攻撃+36％",
+      "source_sha256": "fd06fd3d590738c6c07dc790973ecea59d0318912fd929a8783a4412898d50a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +9％\n총 피해 3000～4999: 공격력 +18％\n총 피해 5000～: 공격력 +36％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "7eb3f5a736bdee7b82e7c2d9c69eb3ff0633094d50489ba7deea0d0b47eced83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "9",
+          "3000",
+          "4999",
+          "18",
+          "5000",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "973aefffece73b8e50c475a5444e4282f32a89f781b49ff3fa6b17d6fdd5f6c0",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+9.5％\n合計ダメージ3000～4999：攻撃+19％\n合計ダメージ5000～：攻撃+38％",
+      "source_sha256": "238ea06c97767d70b819b5903336c928b3c8041c9e8fe80eb7185194a834d091",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +9.5％\n총 피해 3000～4999: 공격력 +19％\n총 피해 5000～: 공격력 +38％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "8bad9c281f16bda83391693d15538bee6a2911700f00c63b210017a3b30a5fff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "9.5",
+          "3000",
+          "4999",
+          "19",
+          "5000",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b4bb9c52fcb64dc91beb3f5f3b23809586b2ff2bdc55c8d343126794db67ea8",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+8％\n合計ダメージ3000～4999：攻撃+16％\n合計ダメージ5000～：攻撃+32％",
+      "source_sha256": "87b41e362db2662d05016b519054b1207aa06c4663c4bfb7e74f52e24129dfe0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +8％\n총 피해 3000～4999: 공격력 +16％\n총 피해 5000～: 공격력 +32％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "9adc32328a92bc485351fe0e807147623c1be6044903f190f6f9cb1a5a657433"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "8",
+          "3000",
+          "4999",
+          "16",
+          "5000",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c455b1a9a24b83bca37d3c9fb3a5f2ffeaf8a013219725d323c3428329c4ee4b",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+10％\n合計ダメージ3000～4999：攻撃+20％\n合計ダメージ5000～：攻撃+40％",
+      "source_sha256": "bd971b5b1444b6476d39c151a2f4283e627d91210cded501211e39b0b2262638",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +10％\n총 피해 3000～4999: 공격력 +20％\n총 피해 5000～: 공격력 +40％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "a0cab036ad6c8190635584e7bfd1933abe2faabafd43ebbcc5070660936429cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "10",
+          "3000",
+          "4999",
+          "20",
+          "5000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c920d2b77851d62d25eb5a9c009c75390e4fb8d568d861bc20d39e66c77fee0",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+7.5％\n合計ダメージ3000～4999：攻撃+15％\n合計ダメージ5000～：攻撃+30％",
+      "source_sha256": "6fb9631eef112a7904fca380e868781277706dbc502ed1a3c2443533fd75b612",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +7.5％\n총 피해 3000～4999: 공격력 +15％\n총 피해 5000～: 공격력 +30％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "c7cb175f02fff772c55b5f75c69bb269ff8c2f9cc4ad5c4c35ef06b425b4564d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "7.5",
+          "3000",
+          "4999",
+          "15",
+          "5000",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "48961c93a6a8bb94ebda8ec5d9aeedaf925f7498e8fc2638c4ddfa5b58f6f634",
+      "source_jp": "通常行動前、自身がこのバトル中に受けた合計ダメージに応じて下記のように自身の攻撃アップ、1ターン継続。\n合計ダメージ1000～2999：攻撃+10.5％\n合計ダメージ3000～4999：攻撃+21％\n合計ダメージ5000～：攻撃+42％",
+      "source_sha256": "6da3d554f88d66c88dde3c9d3408c7efb491e8aa7bac593347148d04c725a978",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 이번 전투에서 받은 총 피해에 따라 아래와 같이 자신의 공격력 증가, 1턴 지속.\n총 피해 1000～2999: 공격력 +10.5％\n총 피해 3000～4999: 공격력 +21％\n총 피해 5000～: 공격력 +42％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b18c207bb307acf5301a41d041d2f95e9b34221c130c04cb2a84d89c430c0c"
+      ],
+      "observation_refs": [
+        "cc5151a889673de528eb7296f95f3de3e7574a729f70cdfd6ac343ada754e720"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1000",
+          "2999",
+          "10.5",
+          "3000",
+          "4999",
+          "21",
+          "5000",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e85dc40ef8c675b521f5f13e134a3d3d4ed4d9e5f2f58eaecfb50aa1d2445b34",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+26％、継続被害状態の味方が存在する場合、自身の会心ダメージ+52％、全て1ターン継続。",
+      "source_sha256": "9d76105f55a8cbe07c2ae27a0c5cba86a8e3459bad74ffc4a0dbbd1f7618024b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +26％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +52％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "0447eb6f742aa1b3b5e5464381dc05e7d5e9a2c7ecdb777f1262c1a186b3e6b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "52",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cb6f65399842d35b2f9404982f6532d8d357858ebfa5fb32d0d51a95f2ab357f",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+30％、継続被害状態の味方が存在する場合、自身の会心ダメージ+60％、全て1ターン継続。",
+      "source_sha256": "89b9d47bd6d8ba7149411363e9e27d90ad6eeda077d306aa5ca7113d0e6ea7ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +30％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +60％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "848a52393940ddb42665a6e6189491a745231c58e3376f2750b1e8fe02eab43b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "60",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b689c6716fc46def7d88d4d98fb107f810b85c0e33334deffe1f13f26ca6fb9b",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+24％、継続被害状態の味方が存在する場合、自身の会心ダメージ+48％、全て1ターン継続。",
+      "source_sha256": "0177ea0da3f1fb0410a13b642b5b3be7266b523c2a93dde949e4026af6e3f7f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +24％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +48％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "329825565ebe118c0cdc4a1c9c257f3a86124666b2d8fc80bf1003d4ca09d22a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "48",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "878cfe351527082b18b87cb9bd5fc9597ce491dff2fc2ff9af18b9ff3257aaa8",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+21％、継続被害状態の味方が存在する場合、自身の会心ダメージ+42％、全て1ターン継続。",
+      "source_sha256": "c749071a2a28faedb19c8708adebc751f712a80b82acbb35f30de3fa1ed399d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +21％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +42％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "40c3fc3fd53c618c6183e26a5c2b8629b39452fb482203fd6789877c748a6b1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "42",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f52224d8d331b565025bfccdc5b3616a346be23af8dfbe8d7883042a05a2baf",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+15％、継続被害状態の味方が存在する場合、自身の会心ダメージ+30％、全て1ターン継続。",
+      "source_sha256": "bf733cb6393a65bc719c6a625e31504c5473ce537f40598e1b9c3ae278c3da9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +15％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +30％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "60754b15f821e148891b0dc4e6f596fcb277207cbb29a6c8a088ec243adcc732"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "30",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fa48b2e80bba0fb0b1f238ec9efad1129e5d9909445d9a7c1f8b6b1fa9dc7736",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+28％、継続被害状態の味方が存在する場合、自身の会心ダメージ+56％、全て1ターン継続。",
+      "source_sha256": "11e7aef0d00c9089e8b9c9f8eea8ea2b3aed3fe967974b75e5ebd1730e7d6a71",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +28％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +56％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "7333fa4f842999282418d07bbc2ee9dbc317fbd8399f52c2237fb60a309c1f8b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "56",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e4faec6b76979a5d8cf46199c4d02807f6a3db17f6bfb72f101886607730e12d",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+16.5％、継続被害状態の味方が存在する場合、自身の会心ダメージ+33％、全て1ターン継続。",
+      "source_sha256": "dbdc8700e0d4428e667ecf8e8680f508501eb9ae009532fdc37e4997ea933791",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +16.5％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +33％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "85feb4853f228cfb0e8d0f5b6f7c6f07ff35192aa2005cedec1dd05760cbd4c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.5",
+          "33",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c934ddee5b4c00752fc339223b2f4f9e187eb48085608ebe86d38ca5702d4013",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+18％、継続被害状態の味方が存在する場合、自身の会心ダメージ+36％、全て1ターン継続。",
+      "source_sha256": "dc2dd311a0f0cda1b66906a3b83b59a53d163c4d5ecf2e3aa94a39db97d11fb5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +18％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +36％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "882bce07024e51753d7f211eebd022354b29ab88024564dade875765d8ec28c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "36",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a4a266ed132a8cf91d375d77ce27ff88d18cb065077be0a7527b1cd611508c8",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+22.5％、継続被害状態の味方が存在する場合、自身の会心ダメージ+45％、全て1ターン継続。",
+      "source_sha256": "fd9e5400b17f8d56343da00ca5f7dcdb7acd54b0dff48313436cf9e50fb46868",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +22.5％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +45％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "90dae8ef191c9917bc6077886efb12532e0727211b49e1d01009949b9c2ca9b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22.5",
+          "45",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4fbedc4f6f23052f5300f0a291fff538d81428f2593bae87293ae558c64cbe3f",
+      "source_jp": "通常行動前、能力弱化状態の味方が存在する場合、自身の会心率+19.5％、継続被害状態の味方が存在する場合、自身の会心ダメージ+39％、全て1ターン継続。",
+      "source_sha256": "4ec1f514c282cf644b3007d04b6f6df1258739faec8a6627f86e8ab07f9d3469",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 능력 약화 상태인 아군이 존재할 경우 자신의 치명률 +19.5％, 지속 피해 상태인 아군이 존재할 경우 자신의 치명타 피해 +39％, 모두 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "916ef0636624f1a885c0e9b7ee78ccb3b4b553a17f53971e37f56a5f6b81e8ae"
+      ],
+      "observation_refs": [
+        "e4be933b85318a3c80f3f64ffe79450f79962b97446dbfe78cbad8fe8b1e72cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.5",
+          "39",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d5b4462bf9043352c25779c08c0704bc57de37b4734ceee66d9aa4eb249dc005",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.04％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "e4e723db83afc6a777e388b314651b55357abaf9a63c2f9d4b9a8b4af3eaf85c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.04％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "34acf3a89378f1754bf8c1d857f5faef128530256b5fa1d9d44b363cf6036b31"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.04",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9548559eda240451ac0afa4df23ae0e05e760f09ddd9c36913de233832687007",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.03％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "c0321b39140e2254180b18bb7deecdebd41920c0a47dfce08f74b975c3fb6717",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.03％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "3b78ab25157f66a85f4a22568296335776815293cbeb416329d14ea5f1bb8f5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.03",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "493bb27ca7a994d7039c6d51f241b9fc113e8b27d1886628c5a9fae2a57dbc64",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.032％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "a86a7d2509044dde4b9dbea63997994190012abaceb3ee30585ce6e5c1fb46df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.032％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "3e07cbb976a098785c1316a28e9d638b18e88fe5959e5308002b1d9718a7c608"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.032",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1b103622f1bc6d18da6433e42de7dd98219007626c1380e7e1c5113b09e00b99",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.034％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "82828ee2fe6a0ba40eaf47ddd90f56d7e3165eb73b9511278cdbbde04a1fc6a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.034％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "400314c1eb5118993098a13995fefe169909ab2f70af276faa22c96585c1602e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.034",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a96447ea9448c3a461af5c9250106b294a327f4a983640b982ff35e50172e8a2",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.05％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "c23b11d7ae7b6a3445c27e75a2a83ba4d9788f864dac2c58b550f7b0a051f06a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.05％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "d182a73cb2b6a76863592a06f20765784a0be869c3577689d67f8d0834728c8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.05",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f09fbc3638d761b8f73d1cf3095212a4b2a5a44920ba57f2aae93a2c8850ea1",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.042％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "9cc38b9d50e30832b8fac35c970798a5a913ef992f4c23ad1a1ce9e93d22b550",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.042％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "9c20a3a0578bc6ab9aa4c80d41111d219aca693a6e5b96ad987e1097d2d3f8e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.042",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7e770bf07da96024b53eeb5862f8f0e7030f9ddf46a6f6e9b44b66844af998ac",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.044％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "2cd30c9a570803699369a2e63278da78ba81685afa3965512e7596021bdc18a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.044％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "c3a0f0538a8eaafdd659cffd6363d1b7d4adc803ddac5234b61fa8f53b9cfcb1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.044",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "48dee4f3a707349f9619e9a72ea63298e405b994b26741b01f55ac9016007b19",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.036％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "6e8bde52a90a9cd7a85a3d063f597f8533516cdbc699f01058daf4b802f06827",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.036％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "caae87a7bd9c9cfcac1dfe54fbdc6480791f5e81beb4a10e1eda29ddac6358d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.036",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2acb93f146567dc7c7db61af37d28d65bfe505449da60df803c0833acbfd2cb3",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.047％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "3f5bd154de7a9fad55a4e2d20f63a4586c0435a9266af5bf78462d6343a611be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.047％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "d84fc520335fdf76f881ab4033e93fd43e9b5fa72eeaf6e486f4c37ca4d6c67f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.047",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b20687de5826edceffe4a099843164af25d8421002bfd21481a4ce4c900ce1a1",
+      "source_jp": "通常行動後、対象に自身がこのバトル中に受けた合計ダメージ×自身の攻撃×0.038％分の通常追加ダメージ。さらに自身に挑発効果、10ターン継続。",
+      "source_sha256": "21ca879ceb083535f05bedc4567ff360dcb4efdbafc7eda2cde216d1310b9a2d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신이 이번 전투에서 받은 총 피해×자신의 공격력×0.038％만큼의 일반 추가 피해. 추가로 자신에게 도발 효과, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c956be01e0501a3018663616c03430669e346c792244b73de7e5feeb0125200c"
+      ],
+      "observation_refs": [
+        "f22915c7393bd45b315cc665747b7c4b2a7a3580f47f4f07f39254ee3bc32abd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.038",
+          "10"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

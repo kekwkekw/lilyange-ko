@@ -1,0 +1,774 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "daab7ac5a5fef4f70b2175be54494a8d1c728b8fcae45db36e4cb2c48e2f5b83",
+      "source_jp": "拭えぬ契約",
+      "source_sha256": "66d03e825b4a2f0a3cc60768db5ea074aaf3efefd98021b179800eca7a677c4b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11052/level:1/ability_name",
+        "ability:11052/level:10/ability_name",
+        "ability:11052/level:2/ability_name",
+        "ability:11052/level:3/ability_name",
+        "ability:11052/level:4/ability_name",
+        "ability:11052/level:5/ability_name",
+        "ability:11052/level:6/ability_name",
+        "ability:11052/level:7/ability_name",
+        "ability:11052/level:8/ability_name",
+        "ability:11052/level:9/ability_name"
+      ],
+      "translation_ko": "지울 수 없는 계약",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "66d03e825b4a2f0a3cc60768db5ea074aaf3efefd98021b179800eca7a677c4b"
+      ],
+      "observation_refs": [
+        "04561ecd4c2ce7dbb82f3bbc881b14a8ebdb44bfe2d28dbc5a284c4ca8cda331",
+        "2cd27043ebad1fed09ca030f1ced5c5bd5c4002864aa6696ecaf3fbe8ab3da07",
+        "47b8a24b703dcbfde31c14127ba791fffebf7ef70820d5d712f806617004f8b6",
+        "69f427a5bcfc3cabd0b503bbcc9e93f61d60a63eeafed6ca197d4a7a16b10c8e",
+        "74a03f989ee4aa2d49b03e2f0db90fbb6cfb8a38bb043e20c951756c39a755ad",
+        "85041500ca700cd104d846b7ffdc8748c0e7b4df88784972836fc1bb0af4afd3",
+        "881ef2b87feabb655f2c9064b4552d92f326977750889d4ef78871b8c1638a3f",
+        "d899b7640db87490c0004b6f7c2209655421b50eb82a26783529d25816408dfc",
+        "e8a16fadd4fdae1635060d9bbfc0068be787ec6dda7e9ebd68e46bb2b62c927f",
+        "fa9ae587f93e026b023b3ed12e5afe37ee4691392314dc5d8c972782e4032855"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e345cb1ad3df809a9e5580009c713a3520562ed6ee06ffc78e6242e8557f2b43",
+      "source_jp": "戦闘開始前、敵全体の防御-5％、30ターン継続。",
+      "source_sha256": "1ab8090b4bfdd882f2738c82c78b65aa50c957cdbf268e6bab0dafbc2da12f25",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "e66843176b5f0391abd0ab5092dfe2cb6905bbfd41f4d2430b759a701b27ddf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dcf7a4a667ed04c32500b66736dceed9e2549dec722efc4dcfc6a44c2528f45b",
+      "source_jp": "戦闘開始前、敵全体の防御-8％、30ターン継続。",
+      "source_sha256": "b176baca8af89b69807db9a652cce4d3809e3483dc5f7903cbe3c3603cbfd3fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -8％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "67ed898fa07a1bd0bd647563b18c13f05ff67c8272dc4125677125e032e622f3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "03a44d8bf49f6ba0010be28482db3a3c37e981369f5b635008aef3da7cfbedd4",
+      "source_jp": "戦闘開始前、敵全体の防御-4％、30ターン継続。",
+      "source_sha256": "891cf5f1985ca41d28d10db8ce0da387826d91b63310f25ecb5164763e3dc0c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -4％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "70334338458da10b854073a0a6870fcff371d29eca219e9abc67a1c77080abb8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "567e6c568a23d996d5a8b607c6f897563d8865824ee2007bb0c5168e7c358716",
+      "source_jp": "戦闘開始前、敵全体の防御-4.5％、30ターン継続。",
+      "source_sha256": "cf0ad4fed027e260e5699be2c6ac70ef8258328dccec5e79771fa5196b2abf09",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -4.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "7a9b82e91845e802c4df0ed21a5fe74a83a32ce9a15d3afb5e4d621e19624d1d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "443c7f973c66a1bb819ec1a6345de60a0154ad2617937851f0d577fc87412235",
+      "source_jp": "戦闘開始前、敵全体の防御-3.5％、30ターン継続。",
+      "source_sha256": "83c96c5925d290d6ce5fa53756efd18d6d9bde72b5f2fa2fcbeff1c9fd11da22",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -3.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "ed2197dc57f99e19cb3adac4753d6f9fdba2a7795d5d937dc6aa35a8b5dc38b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4460a69d5dc8b9d83856108961e58809168e4e390bc30e6c9c419f1d81957756",
+      "source_jp": "戦闘開始前、敵全体の防御-6.5％、30ターン継続。",
+      "source_sha256": "c726c9591e1aab98c901d665e3c85a6c196f08564b29bef7048339f21ea6abf4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -6.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "8f69f5a492ddaf714b53839b640127598fb4f89e96040be11c08e1f10ac8379c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9d3ccfa9b2c0bcf6ff84d9d2aad6ef5da73c0ad293502e459f758b2bbb5f6b04",
+      "source_jp": "戦闘開始前、敵全体の防御-7.5％、30ターン継続。",
+      "source_sha256": "8348adf499f872d0229c72e11a0bc37f8285ee1f2f4a5566fe09ac6da06b8cb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -7.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "9fa1fab604ae19d52082dc0ef47e76cf503c752528b927577d477fee3c5a7e56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6e47519e7cca1ef44f0c1817b92e57e6c81ba1a73e538d3e88e1ebb894cdc7bf",
+      "source_jp": "戦闘開始前、敵全体の防御-5.5％、30ターン継続。",
+      "source_sha256": "ca979d482c0530ae8ab5fef5b6bcf03924cd937363597c157ae5154a6f02fb59",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -5.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "c2c5ee58549cfd94ef4030981dbc713bd4a5f5c1ee8ef7f074afd9c27e7f7346"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1779624c38c92432d43b44e97a8fe57d8479ce8ad7db1f3a89d9f2719b6864a",
+      "source_jp": "戦闘開始前、敵全体の防御-7％、30ターン継続。",
+      "source_sha256": "25e0e39eb7d55af84ff13805915c5426d27189d34921157963594d2181e1c602",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -7％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "c3eecb2c7b69a73e54e19b3ff40507357af39a8fe36b3e058005e3406920671e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ccb40790612eb95ae0df1b84ae2a7988305c515ea0ef1ed1aad29e8219cfde58",
+      "source_jp": "戦闘開始前、敵全体の防御-6％、30ターン継続。",
+      "source_sha256": "7aa2f528581f420f376d018f09e07ee7b35473100a1470c57ae0cd982ecf354f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 모든 적의 방어력 -6％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4a30c29887c9dcc56cf0633c8c48e7629437a2f846e33b24945171e6d9d92ba"
+      ],
+      "observation_refs": [
+        "e22e13849d5d75fd7121313a8a10ee5bf5572839c11dd3c17a1577a105d57c9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "07e69e284cafb49c26b37c8fc81a43b358a9ba78f16f3164cb9f91f99c43a12c",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ34％分の通常追加ダメージ。さらに自身の体力を受けたダメージ34％分回復。",
+      "source_sha256": "186dcb6ee7e8c45b15cd46c2d7c07c7ceb55a193dc0c50cea8b4e0807545c1bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 34%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 34%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "003ba03012d94f363e11462a923098ccfee7bb30d9ff49dc01306e4c7e2707fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "34"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "674c77df9e5257ba6ec15508876e57d4c7a31991f1c96bbd87c4efc86de23d70",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ30％分の通常追加ダメージ。さらに自身の体力を受けたダメージ30％分回復。",
+      "source_sha256": "0c7994423d733d5193d04879fff4f123eac1e7685f2057e6032b37019223b907",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 30%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 30%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "29c760bff29471c3e7162da322a3886af0240649fb435a82553db3fb88e3849a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fee01f1614195114ea2a9b9b137dfb89511bf8b6c4a1d1f41b64911983a05401",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ37％分の通常追加ダメージ。さらに自身の体力を受けたダメージ37％分回復。",
+      "source_sha256": "0930436826b319f9af4342c6feb408c9217c423da86429af26e1aaec2829d988",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 37%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 37%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "309d6affe17bb300d7175512f0b58b3e5548560e88d3a6a8eb5761ed953ed9b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37",
+          "37"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9bdc6556586209ecd19ed8e65521297f8fb0554fde9d10ce3bcf6f4cacb8e86c",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ28％分の通常追加ダメージ。さらに自身の体力を受けたダメージ28％分回復。",
+      "source_sha256": "b8db476b7a6c131bad27209b3cfb1dc3b778719dae30a31d778fb8c2e0155839",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 28%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 28%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "4137b06c20cdbc04c97a320d6ecc21b2b487864fe4a2f7ce53f154edba261d75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "28"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "797ba6764bbde2141c01884e743eb2d6de6dc4a8b9a0f60ae55b3d7c91f4bebb",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ40％分の通常追加ダメージ。さらに自身の体力を受けたダメージ40％分回復。",
+      "source_sha256": "e242d761b58904938e6ab801b679e0724f3c62a1a216852254ff9d75869b7611",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 40%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 40%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "51ef0279155d2414ac9af99cf151afde419ad19db8ea14d7f148f14d89cd0d35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b96633e3ef714e24e890a215164aa70275805480fbf5d3c1c617e2c3df69cde8",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ26％分の通常追加ダメージ。さらに自身の体力を受けたダメージ26％分回復。",
+      "source_sha256": "b2a3eb612af6ca5bc44703916b8bc2b26223cba43667fc553020afbfd349bdb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 26%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 26%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "5e89cbd5f1ca97a2b825f21fc220604dff7dd68f9caf3a926bf605f38610c58f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "26"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d1858a62527451c6dfb381214a7249d9d9c9a981305c35f3a255d9951d4ef078",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ20％分の通常追加ダメージ。さらに自身の体力を受けたダメージ20％分回復。",
+      "source_sha256": "ec7a3601a0f962c89d45ba2721e4c858a1829a79b2645b1c944ea51d88700d79",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 20%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 20%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "873693e9cde84e9164e5875e8b2e466aa5e9188ea03de3c19ab50d2e8489f478"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9cd191e8d19c12ac81289662e5b8079a87010f47bfc5532e7e9aff92cc5e5cd4",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ32％分の通常追加ダメージ。さらに自身の体力を受けたダメージ32％分回復。",
+      "source_sha256": "3a06a05123ee2d70caa0ada7034e15135784b2cd2db9fa2f3207bfd53abe3c0a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 32%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 32%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "8b22197ba17460200983955d320ed148936d2221fe01127fa9419547ce48de59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "32"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c79ca069fdeedf5ceb0335b98a7397abc04c031a00dcb2751ea68b350624f6bd",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ24％分の通常追加ダメージ。さらに自身の体力を受けたダメージ24％分回復。",
+      "source_sha256": "6e378e159c185dcb65e57380bba461c90ca2dfb57c5314efd4ed3e1369783932",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 24%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 24%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "930da4130766b233fa73c7ab5986369a23b16a9c71c183f647dee5e3594ff8d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "24"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fa693bf66b6fac950886dc23a3b9df454162fe68cc57660b46889752406abd1e",
+      "source_jp": "被ダメージ後、攻撃してきた敵に受けたダメージ22％分の通常追加ダメージ。さらに自身の体力を受けたダメージ22％分回復。",
+      "source_sha256": "90bf39a2a254b06ba89ea8356d9695b13364adcf870fc4f55472218a32911e9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 받은 피해의 22%만큼 일반 추가 피해를 준다. 또한 자신의 체력을 받은 피해의 22%만큼 회복한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1e390e88b99bf69e8e848d605e6605dea098e0bb9ea356997e9cc96d14c9423"
+      ],
+      "observation_refs": [
+        "fc9c8f105aefa09804b08a0fcd0694740aa7917c9894387bd813898848012306"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "22"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "66fdd93c9fde2aaa5f298167e45bb9528a83e51095d74cf74c07ce812ed1736f",
+      "source_jp": "反撃＋",
+      "source_sha256": "d3b6cc1870021083222a53fe4c5672e2e47de02bf1556f03f55989b43a984877",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11052/level:1/effect_name",
+        "ability:11052/level:10/effect_name",
+        "ability:11052/level:2/effect_name",
+        "ability:11052/level:3/effect_name",
+        "ability:11052/level:4/effect_name",
+        "ability:11052/level:5/effect_name",
+        "ability:11052/level:6/effect_name",
+        "ability:11052/level:7/effect_name",
+        "ability:11052/level:8/effect_name",
+        "ability:11052/level:9/effect_name"
+      ],
+      "translation_ko": "반격＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3b6cc1870021083222a53fe4c5672e2e47de02bf1556f03f55989b43a984877"
+      ],
+      "observation_refs": [
+        "081091d410053266fda77dfa2a26e299be9a2c558b79556210fe4a1aa67a82a1",
+        "096ee685e34e42a10c6e28dfe15f2cc1084e2c7304a7982b507dfdf383ede340",
+        "2d5fcce869b1cec9cb0a59cd449a92574913bec1e47ea26597197e69f736f5f0",
+        "3312d95ab86ed3e604e904ac909385cb67ba9ead09d68ae5b59dd90b57848d77",
+        "4ce302efff93346df4c62009297d05f533999777811950b5af32406984837067",
+        "993964a26f9c82102f215649eaccc2a506fac6b4754fb0b8cd330849f9d7977d",
+        "b2b104992cc974f2bbcb1766c6ef869d197b5f78247b4b4308e1be7d33194626",
+        "c3148473a3d2a98d2b2b99c8412f5762f1fb60eab6f9dff9b13d74192261128e",
+        "c9f8dff560aaf505f8175e04a755f95d43df066c6e12f968292d49c431b84ba4",
+        "daccfdb0ae157f92cceb770afa61897637b7ec596d9a13c318d7d14bfde2a5f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "68bc3b1f205b0e78c8884665e01474a18ec6e6878a3c089de3cac4e07784d4fa",
+      "source_jp": "通常行動後、敵に幻覚効果、7ターン継続。さらに自身に挑発効果、7ターン継続。",
+      "source_sha256": "10dc613157ec54e24490aad4bc87634f20e4a81e1b6a77334b8e9422e0f5e371",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:7/effect_description",
+        "ability:11052/level:8/effect_description",
+        "ability:11052/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 환각 효과. 7턴 동안 지속. 또한 자신에게 도발 효과. 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bfe15d2a2d978538a4fd25d5044ab109fb6b43eabf35292fc96f6b2d5aa9743"
+      ],
+      "observation_refs": [
+        "251ac760b57f43b15c0d17b90dc1d8ebd71b99ccf8f0258f4ca5e93c31110837",
+        "6289bd3cf63cc2aa6653cecc7d4a5e0bc06e3da4c3898e1f511b5b6447ad5de5",
+        "ef1aaa8a825f15ed54fc4910708c65ed46cdb503c02761559e00e44ce52e3a60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8ff4c453d24df20b3ff0e98505b30b41d10d42be41fe07fc49cc202b8e0f4335",
+      "source_jp": "通常行動後、敵に幻覚効果、6ターン継続。さらに自身に挑発効果、7ターン継続。",
+      "source_sha256": "9119a6ae071dc2f589f4058805326a95d4767121cb19e92c6777dd1aa4a0a053",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:5/effect_description",
+        "ability:11052/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 환각 효과. 6턴 동안 지속. 또한 자신에게 도발 효과. 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bfe15d2a2d978538a4fd25d5044ab109fb6b43eabf35292fc96f6b2d5aa9743"
+      ],
+      "observation_refs": [
+        "2c631eac0217ae3c7e79190a295a0ab534fdf4dd4f3f3635255801dce9000896",
+        "c778baebee54c2655d9d26ce2fa1adfd7b374820589665f3f50c950950bb68bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7ed2e841f6357d1b37cf7f1596beb597c74c24377280d6c1f2e506567d5a6e43",
+      "source_jp": "通常行動後、敵に幻覚効果、5ターン継続。さらに自身に挑発効果、6ターン継続。",
+      "source_sha256": "b92932bc6465919cc38ce024267521850b0403c242ad517b850e529047f967a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:3/effect_description",
+        "ability:11052/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 환각 효과. 5턴 동안 지속. 또한 자신에게 도발 효과. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bfe15d2a2d978538a4fd25d5044ab109fb6b43eabf35292fc96f6b2d5aa9743"
+      ],
+      "observation_refs": [
+        "7497ea462057a4f54065170a426b7e397e5376d7fef9a7bca5b271e71932a14a",
+        "d4c5119ff388f0da83b2143ad55b4dc71c63f91f7cbd596a8a5fee09b37895ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a9bdab90371c16e8a189fc281c0f1032313ec57af3f1e7adbf9dcc2e7bfed9c9",
+      "source_jp": "通常行動後、敵に幻覚効果、4ターン継続。さらに自身に挑発効果、6ターン継続。",
+      "source_sha256": "ef7ecb77c4f0bbaf52a5002d6278f592c5bcf7815d32eb17ed2b9706ad6238c9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:1/effect_description",
+        "ability:11052/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 환각 효과. 4턴 동안 지속. 또한 자신에게 도발 효과. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bfe15d2a2d978538a4fd25d5044ab109fb6b43eabf35292fc96f6b2d5aa9743"
+      ],
+      "observation_refs": [
+        "7c31c3d69e51f4536ade585c6d51b8adf29eb1cc558da2db6f07ce6108c6ba91",
+        "dde37dc59c23bcf3ee734715eb7f2f65e115fee31f2cd340b89763396cbc69c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c5e8466fa087d645e15224eca41d7456b2ffa5a2a584f914ea1f31ed349f9e5",
+      "source_jp": "通常行動後、敵に幻覚効果、8ターン継続。さらに自身に挑発効果、8ターン継続。",
+      "source_sha256": "4f156431af6028964e4a8d6db20a856aacb93b0d7856e5304f11cc5ee4d99898",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11052/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 환각 효과. 8턴 동안 지속. 또한 자신에게 도발 효과. 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bfe15d2a2d978538a4fd25d5044ab109fb6b43eabf35292fc96f6b2d5aa9743"
+      ],
+      "observation_refs": [
+        "a7ed766daae813fc74b8ab5e4583fecc4aae5dc17db48907e69a550d0eb1a426"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

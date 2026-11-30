@@ -1,0 +1,937 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b8c06bfbbecc4eaac90a01fa35a3e2d945cd3454f704619e64465d1bd04fb4ff",
+      "source_jp": "うつせみですわ！",
+      "source_sha256": "668a91dd3f07eba0e99c49d2db1efff46105857495fd5fa430a674d4b165be00",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13322/level:1/ability_name",
+        "ability:13322/level:10/ability_name",
+        "ability:13322/level:2/ability_name",
+        "ability:13322/level:3/ability_name",
+        "ability:13322/level:4/ability_name",
+        "ability:13322/level:5/ability_name",
+        "ability:13322/level:6/ability_name",
+        "ability:13322/level:7/ability_name",
+        "ability:13322/level:8/ability_name",
+        "ability:13322/level:9/ability_name"
+      ],
+      "translation_ko": "허물이랍니다!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "668a91dd3f07eba0e99c49d2db1efff46105857495fd5fa430a674d4b165be00"
+      ],
+      "observation_refs": [
+        "0c3696cfff1146ba9de15cbdb9f9c670eb721a06d375056143827c23fe41aaac",
+        "4c2ed9ef0ac511c6d0cbec5934dfb7688262f7b34b8b64acfd17581bafcb5c51",
+        "83624f4e37ea229afe53a73bd9a4d52c5faaa7669bc6853583dc542d8615c1f3",
+        "91caf5b52ece0157451959a63172474978a0590eea57c9e3950ef8b0937a15c4",
+        "9e6a30e844cb7aa2469cc4451e9c51ea7d670ba8fa492b6973334f6b4177ebd6",
+        "a764c827c6fbddca4ecf3c92dcb62a62e32c0490b51a2a6e045bab43ba7b73c6",
+        "d63e651f003502f94642771b4c87ee9dd7ef004d085fdbd346a70158aecc4667",
+        "dadf34a32e1754130e572586c83c37766616f8fb036a56e9a6528012901e8322",
+        "db5b5d2ed1c5246602e6593a89cc8aa4f2a8f013492eb536eb7236a3877f134e",
+        "f72c5e699be8e87f3e5cb299319534ab4586a460a3d24bad8b9d31842eda98c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "62c04225c344d9f7e613f37f935d1a177545918530f02cdef296f40dde2f143d",
+      "source_jp": "戦闘開始前、敵の数×22％の防御アップ効果。45ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "773cd10467c365b669f53f9d8a33d2d6f4882a723dc9618bbf2b51b891bd27a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 22%의 방어력 증가 효과. 45턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "14bc6a0b86f4ca1a81c6eee7cebfe149789d0304fcf8cf6f5146e7ea3dca9f6f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "45",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bc6bf252b2e5edbfe41cc2e23a0dac1e5a3b5c7f49402d981bfed48222186737",
+      "source_jp": "戦闘開始前、敵の数×26％の防御アップ効果。55ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "fe2bc8333220f3bca55bdecb4710dcf1c0f1264d5024ca21df9b6b830e68fa1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 26%의 방어력 증가 효과. 55턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "1c99f5dd6e659c61d621fb61fd71812df9ece85ab2b32b582e521131717003e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "55",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d8af866a2e1b18a69fe7689b98ca67d97c2485037afa9a5a83124e185217dc0",
+      "source_jp": "戦闘開始前、敵の数×16％の防御アップ効果。32ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "89b3a190db2155aa8ac883feb54d7caf47601099c86873e8fe12d1b283bfa80b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 16%의 방어력 증가 효과. 32턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "447e662ae323e133130e8da9f73ae4812d808d1c8fe4126ed47a566488e0241e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "32",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a0a446d898f6bc279629a3f75da60d1e7eef33fc809bdcd111d3ca7141013417",
+      "source_jp": "戦闘開始前、敵の数×24％の防御アップ効果。50ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "dbc1b99db61ed3ee6cad49f941a5b76eabc11bf648ee16ff9e5962c7fbe0eb99",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 24%의 방어력 증가 효과. 50턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "5a30cb6b3d3d9befc6d67aa78e35694a5ea940f6701618e7bf70c8f2afa0fac9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6f0d6d7bef1c0aa4219e2475843af7335d0470999602f93e8f8c8a89c7b60d39",
+      "source_jp": "戦闘開始前、敵の数×19％の防御アップ効果。38ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "3119d85c031966a2f186173be4098e143d8dd1f0bbd35d16f6b609ab864147b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 19%의 방어력 증가 효과. 38턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "626d42a40095557b3ec20be3d16378958be0fb260af8fe76e3f62f0005a39d22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "38",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7632685910626714d2e22e588a2bdcdd6e1ce28eae7fc7bfe5f87b77b5973c27",
+      "source_jp": "戦闘開始前、敵の数×30％の防御アップ効果。60ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "857e281440ca92d7e11c0d1c12ada0b9fb606292ba1f3f7467c46c0569599cbe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 30%의 방어력 증가 효과. 60턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "bbba558f86143362cefd79e203c4b71dd2c4b355d6acd02bb3e298811434b6b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "60",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ad9bb2363b2e6742f56223dc3d746acf3787a622537e5ccbc88ebf7df0305e5",
+      "source_jp": "戦闘開始前、敵の数×18％の防御アップ効果。36ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "b12282231742533d6c997e1effb8db299f7e6881bc1e23f02949730e2d9f38d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 18%의 방어력 증가 효과. 36턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "9f704cea958c8363f66148fad90f392017bf3d7f518c40f1f8f4b60a71c7e75b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "36",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86278d6873f3a6e5903510291e29fcf53148ad6b6a64cbc2062b97c542b9812c",
+      "source_jp": "戦闘開始前、敵の数×17％の防御アップ効果。34ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "11665e0a112b66e26499c9dc8302092c03ee5f02dfbc8b909649a0cb80109630",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 17%의 방어력 증가 효과. 34턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "a5854314bba8cee06c7207a95a7508a06ab045bbc47efe8db1c4b66070aaf5dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "34",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5238a6a91d0db67f2336626509edaeeb381cd2abf3b0acee3963e5b2938a2e47",
+      "source_jp": "戦闘開始前、敵の数×20％の防御アップ効果。40ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "27b4f76de285b61801b42775901eae2c9e262d59441bcc699add9f04e413b7dd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 20%의 방어력 증가 효과. 40턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "abbbe6911c3a6160689755770430358d26e8864044711488d84922f07f2f7de0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "40",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "feb243881b224c9adc5e5fe4ebd1975215ffb97f757dc1aa142e7c5c69406c82",
+      "source_jp": "戦闘開始前、敵の数×15％の防御アップ効果。30ターン継続。\nルミナを同時に編成している場合、効果量2倍。",
+      "source_sha256": "365f46c1e399c936da4e4ef38cb964876633b744e05f19a7e41d532525186d8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 수 × 15%의 방어력 증가 효과. 30턴 지속.\n루미나를 함께 편성한 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaefd280d5b34d6de4995b3d92e7f661b06a707e4c2e9ca609e862cd8cc3277"
+      ],
+      "observation_refs": [
+        "eb3b85623bec1d7f81ee1a1fd47f18c40d27f4ceddc59b5e6ef2aa6e6e6dd9f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1eedbfbb62aa9ea6233552b29b0482880daef3d0d44267098009a2e2a16bff02",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+15％。永続。重複可。",
+      "source_sha256": "c6d85ec91bcb55df75077d7ebd3a122ca6ceaac4b08ce2b9ec64dbfcd5edbee5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +15%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "0461d6bae51e9d27b98f477ad37b2417b4737da20eacf524d70240f6ee256633"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3cd15b1d1a7957a6a1deb266d956d779f48cc393ee1acf2381ec72d9a7700cd",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+9％。永続。重複可。",
+      "source_sha256": "6c931afe0217716348d37ae0790d66e7183f48647cccd006f7534959284079dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +9%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "05e3d191ba2b1dc0cf17e49f8c7859a7708e667c982f59e098b813d6e0acbc6c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "9"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d6224a6e40eed314d0f29cfec5867ee90bfd1a21dee5f52608d9dd86bfa1015c",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+12％。永続。重複可。",
+      "source_sha256": "296ee5d37facf005ebcbf84792a664755f5b5656c23535504a16cf1f589bbbe8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +12%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "0acdc68d502025287e2f635dd0e234bd5786b86ecae11c7d400e0acf48969230"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c7a4bdab553937f903b239d9b60f4cbbd930e441058f29587c7cacd25787bdf3",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+13％。永続。重複可。",
+      "source_sha256": "c02e4de9e51f1b25da6354b35b9894c9a00ad4f0b1c3d3228a0a19cb69fb5a82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +13%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "1c5b73402ce865584a18e8bf14f333bc6c11a16d7e475673d182ec7411893439"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "13"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b3e52c1532d897699d77ed16438ff184310e4a743335dd5477deb105f0cde2aa",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+10％。永続。重複可。",
+      "source_sha256": "6572ba06704493f6601af9f19224df496db13a118c87ac104209969a1b5f3599",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +10%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "247d9ad241102ab578509a039f597f8b3827548180b06a0df02198afeb55e2f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5fc4d4c6ac0d21fa8553a5b7b72596ea008a9ac94871162927e722b6bbcf8909",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+9.5％。永続。重複可。",
+      "source_sha256": "8cf104702b640f6ecf9d4aca6f984d2aa283b40b6a978a1afa3b64de825e8621",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +9.5%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "39a8bf1701093ec71525e322b90ab4f68308c0357e8fc10b3f40e90ec2455e39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "9.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "810f53676836c5dc193dd56fe8e768e2badadc8f06d6c0dce451efdb6d7846a2",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+8％。永続。重複可。",
+      "source_sha256": "34154f3dcbd0730c1f29ea63ca64428fb13f27f6510ce6e842114c75d931f751",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +8%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "55774bd052ec56a97ab60623ffda2513832fb9f1653b32f0341902a9cb0a4f7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "704dfae52f384759227aba438f18d45d7cbd53da08acbe3db62a1ecb4f338075",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+8.5％。永続。重複可。",
+      "source_sha256": "547f4a8610c5229877601727ad113e80d449a9f6da30fe16a84d7b43cc2e7883",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +8.5%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "854089478dda9b01407d0869a8cdedd8a8fd155af7ed46474675c67363403ae9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a3cf5f903eaf961f646abac7becbea29eb3768e559d98513470d8da462ffa7f9",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+7.5％。永続。重複可。",
+      "source_sha256": "ca4419ce390c4736f2b846ec95d1157b7742f650fb9fc71c67ebc22f0b1208c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +7.5%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "c1cba624bdcdc8fa789a115d0f844b95c8f72b403d1df888b10492e1dcac0e6a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "7.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23b04e1b0a187940365c19fef1ab0fce470b44437ea64738ef2e646aaaefaa38",
+      "source_jp": "ラウンド開始前、自身に挑発効果。14ターン継続。\n自身の防御+11％。永続。重複可。",
+      "source_sha256": "36d2551e0c808a66630dc25ed38b8a92030615374230187d87bc74da5f6624c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 효과. 14턴 지속.\n자신의 방어력 +11%. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "145b4f14c68ae99926b640c61bf166e65f83adfd6cace45a58ee1b38d56c957f"
+      ],
+      "observation_refs": [
+        "e7911ce6aa3cd53f99c171a29da4a3609caa209b1590703490d159eaf67315c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "11"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dcf4777335882eca9db9aeef5dfda48bce7da292f5cd5236273d46deac6f94b6",
+      "source_jp": "被ダメージ後、自身の防御×85％の反撃効果。\nさらに、自身に22％のダメージカット効果。4ターン継続。",
+      "source_sha256": "8b264d6b1d8fb7ac2ed943f6eb1e42154971345f400fa32d24621dbf7b6b8bf0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 85%의 반격 효과.\n추가로 자신에게 22%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "2542f691811d17b3d304cb658c5a27ab376dbae29d4c0bef5cebfc90adf73ed9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "22",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d2b289dafb866ada67750a44e56967b598ddd88b5f9d39f001ad980ab75907ec",
+      "source_jp": "被ダメージ後、自身の防御×90％の反撃効果。\nさらに、自身に23％のダメージカット効果。4ターン継続。",
+      "source_sha256": "39c70b9475f0b5774a2825d49121ee527ec28b50f09bdd5f6c3d7d14c70ee210",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 90%의 반격 효과.\n추가로 자신에게 23%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "6365f5e1e7aa8df1163382449e8152f41723ac3684824d60d6cc2da7374e8896"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "23",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "25ef8332410bc43e39b6d9a67082f3f39580e781f5266ad659016b2626e99de2",
+      "source_jp": "被ダメージ後、自身の防御×55％の反撃効果。\nさらに、自身に16％のダメージカット効果。4ターン継続。",
+      "source_sha256": "a384cf5234f13cf5c22f9b40c3e9f5d7307a65fedea7ee1e5b817747d61ef2bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 55%의 반격 효과.\n추가로 자신에게 16%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "793a9ac1e2b5805e9337fa262db1ff419c91d4faf83c8485da6db2557ef7d45b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "16",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1100e3477a35f59e2f63fb2b8240aa8c83cffae8c75ba8699968eccd7f6d9d2d",
+      "source_jp": "被ダメージ後、自身の防御×50％の反撃効果。\nさらに、自身に15％のダメージカット効果。4ターン継続。",
+      "source_sha256": "91bb0c4d1838f177eaac5b9fdf4d394d28559e91913ae7b58167beb099cdd3f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 50%의 반격 효과.\n추가로 자신에게 15%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "96eddf50c20dec39af6d825886f443b4dad58861c3bd3913b1277963b242b08a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "15",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9fcc119442fb43f5036f448ccaa9a2ec1be4a0b5b83b30f8e73dbc400dc059a",
+      "source_jp": "被ダメージ後、自身の防御×75％の反撃効果。\nさらに、自身に20％のダメージカット効果。4ターン継続。",
+      "source_sha256": "3020f78a7c1d2749ced5a023e099f5ee4eccbef144ce43a9a3e4a3c1deeead96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 75%의 반격 효과.\n추가로 자신에게 20%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "9d58680545f745c3cd7f667307916c437ba9f78c8ac37577b54d379fa2d441b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "20",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4a8964f12534c5c2af7b2228cf3aa2c3dbb0044a6d9251954690c961c1557344",
+      "source_jp": "被ダメージ後、自身の防御×100％の反撃効果。\nさらに、自身に25％のダメージカット効果。4ターン継続。",
+      "source_sha256": "546e94ae48e2f5949931a777792b69e8bf54744ce9beeac8099af8f78b3d9f5b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 100%의 반격 효과.\n추가로 자신에게 25%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "fa3e008419ab509b1283fac133b64d6f43a6ae738c2ce4949c70046c4c470213"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "25",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81e2c277532668b4f94d7c83770e07f8181b81dd48877b1fb6fd3d6d4156f59c",
+      "source_jp": "被ダメージ後、自身の防御×65％の反撃効果。\nさらに、自身に18％のダメージカット効果。4ターン継続。",
+      "source_sha256": "fbd18be38bb5d93eb04a30e198176d070460dae4002a7520164539f1058cc48e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 65%의 반격 효과.\n추가로 자신에게 18%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "b6ce1e9953c2266623465d2256331cdd87e3cc08431fbf4c6f676b31484aeee3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "18",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d12175e028e0a7e79bbcc9cc8683526fd05f28abdc4ded250d6aa9a04fdec534",
+      "source_jp": "被ダメージ後、自身の防御×60％の反撃効果。\nさらに、自身に17％のダメージカット効果。4ターン継続。",
+      "source_sha256": "f4651eb7048f86d2d3d31ad01ade657b3c15fe8f6c9bdb5fbd02cd452fe1bc7c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 60%의 반격 효과.\n추가로 자신에게 17%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "eddbe200eadf3c78066b036873b38e5d0fc3beb9ba64b28cc11a60e64ffc59da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "17",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "33dad4f4a8d74e05a4c9585a0d3ba5d462eda156ac65602cf79bf13800be90a2",
+      "source_jp": "被ダメージ後、自身の防御×80％の反撃効果。\nさらに、自身に21％のダメージカット効果。4ターン継続。",
+      "source_sha256": "ab9d9973ad68d62c52517eee42fb00aaf8fca6f8a731f95ae3a25e0e76fb970a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 80%의 반격 효과.\n추가로 자신에게 21%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "ee9fd0a1f3d07dc583610ee865b9d3f31eb35cee6dc5cd4d622e28990eb999ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "21",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "339bda3bc7ba42b0becd0be8a1fab4136f3d2689dd40619788be3d507099e4f9",
+      "source_jp": "被ダメージ後、自身の防御×70％の反撃効果。\nさらに、自身に19％のダメージカット効果。4ターン継続。",
+      "source_sha256": "dc407a5e6eb89ae02ea80f520a90eab562fe774dee59a9048f7cf949a461bbcf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13322/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어력 × 70%의 반격 효과.\n추가로 자신에게 19%의 피해 감소 효과. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9b6da08f3c41f834275d1d5534b321ad0ad38ca6f9f30d138d693f496af6d18"
+      ],
+      "observation_refs": [
+        "fa4931808948e332e1fae75243ef94f2960895cc37f4343ec5915c53da1107ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "19",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

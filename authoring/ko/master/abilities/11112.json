@@ -1,0 +1,824 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "759d60f34cd46f095f60722f5c597388174d13ac720f005aaf3349e568ba53a5",
+      "source_jp": "ナノ先生特製・夏の友",
+      "source_sha256": "ec4b96fd055ce6ef739bebead386631087903d60acf7d9694e3995e5254fa724",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11112/level:1/ability_name",
+        "ability:11112/level:10/ability_name",
+        "ability:11112/level:2/ability_name",
+        "ability:11112/level:3/ability_name",
+        "ability:11112/level:4/ability_name",
+        "ability:11112/level:5/ability_name",
+        "ability:11112/level:6/ability_name",
+        "ability:11112/level:7/ability_name",
+        "ability:11112/level:8/ability_name",
+        "ability:11112/level:9/ability_name"
+      ],
+      "translation_ko": "나노 선생님 특제·여름의 벗",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ec4b96fd055ce6ef739bebead386631087903d60acf7d9694e3995e5254fa724"
+      ],
+      "observation_refs": [
+        "248fec09505cd7138b8206593d96521b12cf8c9d43fde4615823b6ee24deb07a",
+        "4e1ec5a29382cdd7354c1e84e6526231cbbd91535efd82f2d24b8e9d31a17e4a",
+        "6503ad327069ca5b6b83fc7b8edfb41a0b88b985d8cd901927e3a7144538307d",
+        "6b44946b94a2a521f1b31096a7ce9e7510da0e9876713ad5907e1ab092a520ea",
+        "80fbd0ec0a06fcd16a3f33e8fc9eb2ff0b112c9381e11a699a8a57b2c8f19948",
+        "8521ec506cb46cf25d8e01b951a907c137c6f3d6e578a44bacbe1182599f6c41",
+        "8a4a0d1efb7b9c309aed211cef814104255fc2d291940ce642674614f7ca9671",
+        "bfe7b81599a45d634ae310d8b140baf248bf3a890b72297f394acebd5c0fd5dd",
+        "ccc9c386f55f2dbf6b61e73abdd4e77afa0bec8fcfad9054799e9ca31cf2c077",
+        "ec00d853f9801d6b504149ee675eb6b032578ff96b84fe18136a8fa7f1180ad3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e5479f0c80a8625acbde5ceb4589b1abb6fd3463e55fc02963c3747d17d1ba5b",
+      "source_jp": "通常行動前、自身の攻撃+11％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "d9fba2eedaab8f32b1bc521bd87c7425e6311c81c2086cd9b723245124d76118",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +11％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "05c20d7ddc290d21d879b43cf66eb0b0b2e0bdb2cca2ba1d508c6eeacc87b5d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0867d7f17f9731e79f19823a3dfacf9a80a258077e550035b462be0c4f85ca6b",
+      "source_jp": "通常行動前、自身の攻撃+15％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "2348bcb1e23f24dc690dd5b04cdd7247e307801c77d4e5dfb276e7bb58cfd57e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +15％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "1dbf9b54267ca572d3dc28e8102a602452773a7df01528d71a819ab88fe46d2b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "92a8c75140d9e2021c9affc93a59e87e7ea187812f177c0d35179df8ab00b05a",
+      "source_jp": "通常行動前、自身の攻撃+10％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "2932a6b605f59326d308040ab87f320edc6d5b0e0e760a3c6092310aed6afeeb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +10％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "3183649eeb7086740ef22ece0b755047fc98bbfd29a9a801c4c8dfc7764325b3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6714ff5443567141ca84590af4bb74ab6e18bd5148680e85ea79b2168ba2263c",
+      "source_jp": "通常行動前、自身の攻撃+14％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "3ec43860e5b4be22a08eb81eaaac190d0bbd4ff31ce070ec608d1ffff660adfc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +14％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "349d7c3174713c81c582005c3be8b02f7590ea2aed8425eec7ff941a62c01818"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f35254fcdeab5b32748bb3dbe9d94f557bdca3c575baac0bb59871c2ef4afbf6",
+      "source_jp": "通常行動前、自身の攻撃+6％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "20e33aebcff16529318dee0b355617697263e4e80b12e18e97e1a1193cc5d6f7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +6％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "56f2c1bf301990b6da9fb03d1756d5a7ac61c40617860c746192d9d3a8ce1214"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b17231b774f7abaf8f5ccf2a5ff24703cf817669fa911c2e74ddc117261a84f9",
+      "source_jp": "通常行動前、自身の攻撃+12％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "8a6284de2ef1c81d7a591417f0501e6ea95b6dadc2b649fb3c8ce1c4f5e72d5b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +12％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "898543080598f063d1b0eef36fc2f995332577ddd1837302d7f8b0c25aef7f28"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dc5a1943726d548408823e859c9f66d9de89943479bc4d1b3a2b570cf2b97dfb",
+      "source_jp": "通常行動前、自身の攻撃+8％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "d35340a2a37a4ca189de72860b06ebd4e0093b610e2ddc670d84362fc001274c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +8％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "b65dc24e8b0d7e0a3e132a627f821d448a5efa396adde9d5addd20b445718a7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ad85e6511d562bc3ddfce24be7e1f2fb49ba17d1584d0707100657061bed0ed",
+      "source_jp": "通常行動前、自身の攻撃+7％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "2e9d334ad56445afd7439cc69390219536cc447d06b7c6b6827ffd26099a43e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +7％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "c5c786dec94827b4450c72898641e4616493aa805a478c70e4e77b0ddc087c64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cb15ac37cb55b17a615cc89d8f5a8d6d4fa238b57e88997a96a494d313ef8769",
+      "source_jp": "通常行動前、自身の攻撃+13％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "f2c3876c0d98ef407f8df6d053cd46f60afa7e00f80dc184f19b4233dcdba2ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +13％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "e4aee7b71e207ccc834d2944dda13c2cce10794beeee0264d2323ad33d3907ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f654de513988a554d15176486b9c948f2cd2dc2ebbb3b6d372387429443a8391",
+      "source_jp": "通常行動前、自身の攻撃+9％、1ターン継続。自身の会心率が50％以上の場合、効果量2倍。",
+      "source_sha256": "9005b9be3080664c4229d30e5b27100ce6fb8b034c44ba884614d357112d6819",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격 +9％, 1턴 지속. 자신의 치명률이 50％ 이상인 경우 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5e4def175796b1083e92931e69f671abdc5e8ee4e220b071370685cd0b381d5"
+      ],
+      "observation_refs": [
+        "ef428d10b8d42e788e40e8118892eeea7428246fb477a79e23c820234fcb08cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "1",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "256e282df5833343a30efd16efbba56ed66959a7a203a01932ea1f739bfcbdd7",
+      "source_jp": "通常行動後、敵に自身の攻撃40％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "0bfd32632251e5e91a935ef052ffe60e76fed8fd39c774276beb7193e68df52c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 40％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "192f4782107a90c3f02b7cf15f1ea39df0ec9d0e0d996f1b07e4bd8b817f5866"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2c396bb99f9141613cc10a63ac6edcc780ade248af2ec83d78695054291bd5c1",
+      "source_jp": "通常行動後、敵に自身の攻撃34％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "7aeff89715fb0946612a0baea21f96c65ea29d5fba0a2b8d7a14f785ca48f922",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 34％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "28a444e689a4992eac79e5d92287283c363435b17d12d372652b9186e23ddc74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6acb6899b0819d118f19bd469336e358ec3f5af26c1ab7eaa4b4a5d37f37b633",
+      "source_jp": "通常行動後、敵に自身の攻撃22％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "3dacde467590dd7d055bbd9e547ff9f228b86408ab1dfaf0f31d139f46a5bb7c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 22％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "45951af33d3960e0b04e08d0d7ecf3261300efcb488c7f8bb1b50ff810e8c4ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "df36708483fb356a7086e5c94d6d4acc11aac30c657631e36efde1932b855fdb",
+      "source_jp": "通常行動後、敵に自身の攻撃37％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "a06553b32fb71e95ebeae46bd0d5298375f7324f4a558471c8a0f70875407d4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 37％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "89370fa4aeb60b6e5717352092f991e5575c32c838b8a3e97746a77b20a5f806"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1741891ea8bacb5324f5c503cd05074db109fd90e7708ffd167b3749c53d7b1b",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "b73af22b2f31e69a0974a1246b8ad055114f51aaf2aaa1d6d0ea678451019f6b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 20％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "8a28a898f5e5aa1cc4619773669b8c0cb6aa8614589454890658caaf809edc56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "754abaeff4bce7cab137e39f62d93c93ac15949b991aade512247bf9b9121a73",
+      "source_jp": "通常行動後、敵に自身の攻撃30％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "b78d1bc5fc14f6d5840876756f641d874ecfc69a456b37c300e410b78eb323bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 30％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "aa496cbc5e63b33a31a6d17ce3bd2a648649cfba4b0d7ad52c65b241df0c2825"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "df8111bbf402637eeca14d289f593e16d262d2a80611a47b1b68437f5e1991e0",
+      "source_jp": "通常行動後、敵に自身の攻撃32％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "05a8e6403b42bb9d2ebd07bc8710234ab6a3a17cc39429ac13431ce58024e18b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 32％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "d8982e4aea14ab27096b234a2f72c5383acd7aeac6498018727b634d9a592b16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d5d78fc90b78cc070283c012a7360609d55de8995dcbe6a26084009ae2dd2ffb",
+      "source_jp": "通常行動後、敵に自身の攻撃24％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "06be7e891f7f60dcde7919eba50f92eb05f288f02cf58469e79942150ed62d96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 24％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "e4d209c051004330c5ffeede0668fd0451cf2f57f65719db9a5e3edbe01b89b9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ddf1f16ed2821b6546ed0be6da2cdcfab665592a86daeadbcb85fb051a7647f3",
+      "source_jp": "通常行動後、敵に自身の攻撃26％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "1d3c048191e12ba7f8786cf798f2014f2cb5d2abb6ec79914f168c86623a3526",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 26％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "f377b2209f8e0852b7037de14f12e44e043a31519525479a6e149224fe27c5d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "370083699427a8b9bd98882925ab51a9747f8306131f2dfdf1c1609144573045",
+      "source_jp": "通常行動後、敵に自身の攻撃28％分の通常追加ダメージ×3回。自身の会心率が50％以上の場合、追加ダメージの回数2倍。",
+      "source_sha256": "f868a3ffc3f5ca5d2bb08982302e70f9e72e1bc28e8c1cfb433a325e15ca68c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 28％만큼의 일반 추가 피해×3회. 자신의 치명률이 50％ 이상인 경우 추가 피해 횟수 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b781f499e327be71e4cd7842eb2fd3b367dc8a011ef71840982eb01762afd317"
+      ],
+      "observation_refs": [
+        "f9c41d83738d2a2e0ccdb8393af9cd71ded7717da62c8c923331abc05d283105"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "3",
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "537b8b9d2a3c6e3208409486f1dbe912f7588f5dcb8ce793ecbaf2ef17a72260",
+      "source_jp": "通常行動後、敵の会心率が40％以上の場合、対象の会心率-25％、自身の会心率+25％、10ターン継続。",
+      "source_sha256": "fae93293785dfcf027f21e0682416448534a7d02b6b451c8079aeb2254d05cdc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:10/effect_description",
+        "ability:11112/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 치명률이 40％ 이상인 경우 대상의 치명률 -25％, 자신의 치명률 +25％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6cd4e5c764414114c5b2de3a633278b2cfdade394580ca403d68b3b61d5a005"
+      ],
+      "observation_refs": [
+        "22d380eef42e534705c76bf2501056d184dec1c06b5cc79e77c2c8712ea44970",
+        "893e9b0bfd04b99669a3934b20919521b72e483a14d85c323e9c8624d8513631"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "25",
+          "25",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c38cb07edc0d991ebc931f7753a14d1ef55bbad75fd6925bbdd5f16c7dba07ee",
+      "source_jp": "通常行動後、敵の会心率が40％以上の場合、対象の会心率-5％、自身の会心率+5％、10ターン継続。",
+      "source_sha256": "68dd204f88ef53bb0eaa70bbd62a717f0e7288861b00a5b0077f9f93a217e014",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:1/effect_description",
+        "ability:11112/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 치명률이 40％ 이상인 경우 대상의 치명률 -5％, 자신의 치명률 +5％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6cd4e5c764414114c5b2de3a633278b2cfdade394580ca403d68b3b61d5a005"
+      ],
+      "observation_refs": [
+        "2adff3ee48a09e4dbd0c9378af409c5527249a71f3d5d6324d0692b664990113",
+        "a6ecc07883143d1c15229550bc4b29c72bbda43d52c4fcd8182241a4fd82a35b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "5",
+          "5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "24b5e0b9a5078dafc9aef3373687d5a217cae9676d10565adca7c5d9485f1285",
+      "source_jp": "通常行動後、敵の会心率が40％以上の場合、対象の会心率-20％、自身の会心率+20％、10ターン継続。",
+      "source_sha256": "af9d6c66df95d53e94ee9fd4accdf17816f7f71cac4f96d762fc6199abcbaa79",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:7/effect_description",
+        "ability:11112/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 치명률이 40％ 이상인 경우 대상의 치명률 -20％, 자신의 치명률 +20％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6cd4e5c764414114c5b2de3a633278b2cfdade394580ca403d68b3b61d5a005"
+      ],
+      "observation_refs": [
+        "2fe7d8cddfcebaf4cc46e09deaaff1ca7efaa3a7feaf2f99ad0106c97af85aa7",
+        "59b43de1631323210a684b3a3ec372e6cce7db26b9a9d7e7c8336bf89805969e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "20",
+          "20",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "740915ad946652e58b5584696e9a594d9a0741878bf2c02c16724fe38d0437fb",
+      "source_jp": "通常行動後、敵の会心率が40％以上の場合、対象の会心率-10％、自身の会心率+10％、10ターン継続。",
+      "source_sha256": "6541f93341756760f5763f43842ffbcce4604b28c036b9d08bc52233ed9ba4f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:3/effect_description",
+        "ability:11112/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 치명률이 40％ 이상인 경우 대상의 치명률 -10％, 자신의 치명률 +10％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6cd4e5c764414114c5b2de3a633278b2cfdade394580ca403d68b3b61d5a005"
+      ],
+      "observation_refs": [
+        "4c7652481f1722a0d23882b50768d44ae88082d6525dbcaf21ff9f90076ed969",
+        "9f74a14208f5ee474255d0e8201c8ebfee1dd959b8120826c7a02a186d3fa779"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "10",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bca970e2a2a14b67bb16a806c9a0fe598d485904cdb43c39ed4cd2140c8a7dd9",
+      "source_jp": "通常行動後、敵の会心率が40％以上の場合、対象の会心率-15％、自身の会心率+15％、10ターン継続。",
+      "source_sha256": "6d95df463463f69923928f8e90a7706cc5d243520ca426d5f7ea54edc50d646e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11112/level:5/effect_description",
+        "ability:11112/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 치명률이 40％ 이상인 경우 대상의 치명률 -15％, 자신의 치명률 +15％, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6cd4e5c764414114c5b2de3a633278b2cfdade394580ca403d68b3b61d5a005"
+      ],
+      "observation_refs": [
+        "6fa1fa04f3b14f3d1e34e35ee566699fc44a3341aa1a2af8b9c3124df9be9f5b",
+        "fd8fcfe6c4121ab1b8bf2ab2d6baf63b040ebafc7fae1cc0f4b7b9189bca2053"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "15",
+          "15",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f344f74b0746a2774419da8a6c8f694f8ee4c20b19d2505656424f3c64f13967",
+      "source_jp": "会心率弱化＋",
+      "source_sha256": "3f40608aec7c770b3745470c3607ec0a5985e376fcdd7af2a75f5b18c7e73c13",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11112/level:1/effect_name",
+        "ability:11112/level:10/effect_name",
+        "ability:11112/level:2/effect_name",
+        "ability:11112/level:3/effect_name",
+        "ability:11112/level:4/effect_name",
+        "ability:11112/level:5/effect_name",
+        "ability:11112/level:6/effect_name",
+        "ability:11112/level:7/effect_name",
+        "ability:11112/level:8/effect_name",
+        "ability:11112/level:9/effect_name"
+      ],
+      "translation_ko": "치명률 약화＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f40608aec7c770b3745470c3607ec0a5985e376fcdd7af2a75f5b18c7e73c13"
+      ],
+      "observation_refs": [
+        "04d7f776bfd7be96c79c828ae023518b7afdd608bfc132d0b54c9a98568221be",
+        "50aad8f21c6e1acfeece68e2084f6c0d8d987a49e6fab30af2b14319737bec99",
+        "5319322fb04cdeea499d64ecd6ef6c7399b9f3c0d4f7964983b19e10d2d550d3",
+        "5a42ddaa7156984fbd2e9e5531e9807b7fa377f15abb9831247788515b258f6b",
+        "5aa662de2e81d82895c3ed456ac42e20f97f02c72610bcc9567100cec7de01ee",
+        "6024b43b2f9aaf5d51062dd4df4dab4c960226108ed8e94e1858982b0d79fd60",
+        "669eded59a27303e3c946c6f8a8171cb748c2423d9d582f4ed72210c1f3737f0",
+        "77c6f1e14c342dfe8984fb06ff08bebfe430606bf11b67f775573c2a141e391a",
+        "ca94bf092128946032aba810c3c5eae5966ae831d27115f8a8e2f5d7e0fb97e6",
+        "ccce7d76b4c9b88f2b3bd49a60609f6133ec071ea7b8be38110f2b7055af0bac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

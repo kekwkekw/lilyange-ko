@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d512dc0314adc2921e4ebc457dd03863b22e620d396beb38b1b2c0e82e852ccd",
+      "source_jp": "アストラアビス",
+      "source_sha256": "f30b9e8ced69d59119bc9f86fec5ef3e0c169ef320c464eb68ac26fa3d64d36b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12371/level:1/ability_name",
+        "ability:12371/level:2/ability_name",
+        "ability:12371/level:3/ability_name",
+        "ability:12371/level:4/ability_name",
+        "ability:12371/level:5/ability_name",
+        "ability:12371/level:6/ability_name"
+      ],
+      "translation_ko": "아스트라 어비스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f30b9e8ced69d59119bc9f86fec5ef3e0c169ef320c464eb68ac26fa3d64d36b"
+      ],
+      "observation_refs": [
+        "0fb03beaa5a8be400328d6d444b4788af87ec66481ca8dfe893905911b13bb6d",
+        "644d52a372493b848b0a6cfb2687ae4b64d5c2cbc91871eea4891afbe4c40545",
+        "6e6116c2eee95741bf3422a77f769b727a32f91d001cf0ae4b549cc49b86e040",
+        "9a7ac5e9bf49ed8b5d1a7f5bb4b5df325f9791b4cca57192245115c5c1e1e73f",
+        "c1efe2f6e79d5769a03cb4fbdf2cd432282d269fcf3046e229aee7ebb971f058",
+        "c2ccf6741a709c79bca719421f383b3f722fa5ca916c3863ab1cf9181558503b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84fc78ffb98314a191de17d38debbf9383048b4739628ac12544ab987a6fca52",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃108％分の通常追加ダメージ、自身の攻撃9％分の火傷効果、5ターン継続。\n[クールタイム：26ターン]",
+      "source_sha256": "d4f967da8f020a4112cbe200aee3c66cf572d2e581ed46f795fbb90033e548e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12371/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 대상에게 자신의 공격력 108％만큼의 일반 추가 피해와 자신의 공격력 9％만큼의 화상 효과, 5턴 지속.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35183368971c6a4b910f63553c6d23516f2b24322b730649dfe863731663ffad"
+      ],
+      "observation_refs": [
+        "02bfd96f428c9fcdd3a3b8d43ddae096fe1556b2eede989a05ed27025fb48a64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "108",
+          "9",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d756f02c7c0345e26a67d7be9102127e7e1ba72e4d3844403d15285f18706e09",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃180％分の通常追加ダメージ、自身の攻撃15％分の火傷効果、5ターン継続。\n[クールタイム：26ターン]",
+      "source_sha256": "6650438e0c4477384cc6ac691ae876ac3bb5f7472b44d04fc200fbab216d2bbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12371/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 대상에게 자신의 공격력 180％만큼의 일반 추가 피해와 자신의 공격력 15％만큼의 화상 효과, 5턴 지속.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35183368971c6a4b910f63553c6d23516f2b24322b730649dfe863731663ffad"
+      ],
+      "observation_refs": [
+        "8c445e74e69bc487b1c989eeddbfaddf0c3969788ebbe604530963feb5797452"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "180",
+          "15",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9152c43aea5c42a7fcd68dcc3032d393e80259c307299f20752ad9d1fd7a99c8",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃90％分の通常追加ダメージ、自身の攻撃7.5％分の火傷効果、5ターン継続。\n[クールタイム：26ターン]",
+      "source_sha256": "3242596f65ce28d188a534177aaf6fd841999772d6e647e170abf9ecf33c0186",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12371/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 대상에게 자신의 공격력 90％만큼의 일반 추가 피해와 자신의 공격력 7.5％만큼의 화상 효과, 5턴 지속.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35183368971c6a4b910f63553c6d23516f2b24322b730649dfe863731663ffad"
+      ],
+      "observation_refs": [
+        "71922261aab1493fc0c532b0833d6d355ac636bbaadb7e248d3c4c269f2b97da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "90",
+          "7.5",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a972dee3a9d4b93edf6a7e4887ad0532854736b20b47c95565965c8f40cb741",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃126％分の通常追加ダメージ、自身の攻撃10.5％分の火傷効果、5ターン継続。\n[クールタイム：26ターン]",
+      "source_sha256": "553287d619fbe2c4398c7f227d1961e855c9e06db0b61f20a33f8b6cc304e860",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12371/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 대상에게 자신의 공격력 126％만큼의 일반 추가 피해와 자신의 공격력 10.5％만큼의 화상 효과, 5턴 지속.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35183368971c6a4b910f63553c6d23516f2b24322b730649dfe863731663ffad"
+      ],
+      "observation_refs": [
+        "7524086f3cf598de3b871ff83c3e2fe85c097758bc48fa1cb8bb1c486ce92e01"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "126",
+          "10.5",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6c524eea87325cf7e35d27a0a37c330e394c92124a2fb296b0913dc4cd2ba322",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃144％分の通常追加ダメージ、自身の攻撃12％分の火傷効果、5ターン継続。\n[クールタイム：26ターン]",
+      "source_sha256": "2680c003bd1debbba7da654ae3c17424be6204b5d406db4eb191dc16a3f2159a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12371/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 대상에게 자신의 공격력 144％만큼의 일반 추가 피해와 자신의 공격력 12％만큼의 화상 효과, 5턴 지속.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35183368971c6a4b910f63553c6d23516f2b24322b730649dfe863731663ffad"
+      ],
+      "observation_refs": [
+        "b870ca21bdfa98d687d09af2676ad557af853163fc86671ac0b4ffc512753aa8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "144",
+          "12",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1557ecd37b8ecd77a4d262924813f56649295edcd076d6f447c6ea7bafd2ffb7",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃162％分の通常追加ダメージ、自身の攻撃13.5％分の火傷効果、5ターン継続。\n[クールタイム：26ターン]",
+      "source_sha256": "9a8e0cbf18cff1bcd778a3a41c4f4c292cb2a46dd0836d5e624daeaa3c42789e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12371/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 대상에게 자신의 공격력 162％만큼의 일반 추가 피해와 자신의 공격력 13.5％만큼의 화상 효과, 5턴 지속.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35183368971c6a4b910f63553c6d23516f2b24322b730649dfe863731663ffad"
+      ],
+      "observation_refs": [
+        "cde295904a3b4ef41aa7bbc571a97410462e290339ab8843e46895f3ea500d1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "162",
+          "13.5",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

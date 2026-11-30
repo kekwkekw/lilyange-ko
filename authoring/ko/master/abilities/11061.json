@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a951feab368b70b488c04693619732945d54a2cd7dcc5a3fde67fb5be6e13855",
+      "source_jp": "ヴァレット・バレット",
+      "source_sha256": "5aa7e0341b3f3dbe65ec0c04f94648c4a605084cfa6071d7e726b496675e74c3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11061/level:1/ability_name",
+        "ability:11061/level:2/ability_name",
+        "ability:11061/level:3/ability_name",
+        "ability:11061/level:4/ability_name",
+        "ability:11061/level:5/ability_name",
+        "ability:11061/level:6/ability_name"
+      ],
+      "translation_ko": "발레트 불릿",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5aa7e0341b3f3dbe65ec0c04f94648c4a605084cfa6071d7e726b496675e74c3"
+      ],
+      "observation_refs": [
+        "113e30bc03ef36bb30ff11dda2950d64a70e9007e5eec1c021a95f6255a80e75",
+        "1deb79edebc0cbeeaec12f04248b3ceb623d6b8f04c53ef9fbe8fa959add14b0",
+        "5f5b28d98ebc36f59f49cab0bb3e18ef522f6f522b34b17640df9de5767947bd",
+        "968f5589e8f56ec3103334ac49550da40d03c0626a6506218fa37b15b489b310",
+        "f545fb22b84dc977d3b3bf33abe42a53f7ccf17b31cb1792e1677aaf5c94dee6",
+        "fd317242bc5a4b34dc2a32581140182443406411d30e61831cddc50a04824b74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8a20560ceeba76799f10830a9a9f30246566ea3ced3488fe4b9380aca014b8ac",
+      "source_jp": "敵のバリアを全て解除し、自身の攻撃200％分のダメージ。さらに対象に自身の攻撃160％分の貫通追加ダメージ。\n[クールタイム：22ターン]",
+      "source_sha256": "2abedb9d47e6c5a66c3f620fe6df53527986fdd2c2387dfdd4667eeeb19b1d2c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11061/level:6/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 모두 해제하고, 자신의 공격력 200%만큼 피해를 준다. 또한 대상에게 자신의 공격력 160%만큼 관통 추가 피해를 준다.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cea2271d6bb72dc7900665e55b697e2c92a5e2352a5a4dc4058527ca9b56fe8d"
+      ],
+      "observation_refs": [
+        "071885c80bed42dbf063ffff2b249647e827cdd409a3e2439cef4a3f5b631ff7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "160",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "690ba371da84bd6612a32353ae3cf6ac292ede1a295dc7b4be5e511afe7dbe63",
+      "source_jp": "敵のバリアを全て解除し、自身の攻撃190％分のダメージ。さらに対象に自身の攻撃140％分の貫通追加ダメージ。\n[クールタイム：22ターン]",
+      "source_sha256": "41b86060277ce1391fe1c413bda41475fadf7eec7016ed300456a2011dbce03f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11061/level:5/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 모두 해제하고, 자신의 공격력 190%만큼 피해를 준다. 또한 대상에게 자신의 공격력 140%만큼 관통 추가 피해를 준다.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cea2271d6bb72dc7900665e55b697e2c92a5e2352a5a4dc4058527ca9b56fe8d"
+      ],
+      "observation_refs": [
+        "5a3aa25c39cc8b8be7d9b451f01ca51347471ae0c63c89c161a67760d8adecdc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c99d0fe820ee4234fea2562184cd6e5f571213dceab6b02714229eaae5a30c58",
+      "source_jp": "敵のバリアを全て解除し、自身の攻撃150％分のダメージ。さらに対象に自身の攻撃80％分の貫通追加ダメージ。\n[クールタイム：22ターン]",
+      "source_sha256": "3aefda1d4a33121a49748e51d31d43a5871ec11268984fdf40e9d48898c3ee65",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11061/level:1/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 모두 해제하고, 자신의 공격력 150%만큼 피해를 준다. 또한 대상에게 자신의 공격력 80%만큼 관통 추가 피해를 준다.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cea2271d6bb72dc7900665e55b697e2c92a5e2352a5a4dc4058527ca9b56fe8d"
+      ],
+      "observation_refs": [
+        "6e99b32e3920e36c07ce4692d7f0354bc9eed0307e495126e90e1ff691134d3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "80",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5b4352c0c1a2250240fcec805b5a295c5137a6de62660982db2e1f8dd4f03a69",
+      "source_jp": "敵のバリアを全て解除し、自身の攻撃170％分のダメージ。さらに対象に自身の攻撃100％分の貫通追加ダメージ。\n[クールタイム：22ターン]",
+      "source_sha256": "52bab8cd6b23c009603ba364a98759b97e65abe6b3ae088e57a0b97082a5b88d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11061/level:3/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 모두 해제하고, 자신의 공격력 170%만큼 피해를 준다. 또한 대상에게 자신의 공격력 100%만큼 관통 추가 피해를 준다.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cea2271d6bb72dc7900665e55b697e2c92a5e2352a5a4dc4058527ca9b56fe8d"
+      ],
+      "observation_refs": [
+        "99c3d9afd3c5f5df33ecdea3a27546cd04ddbd1e2cf1ae4213545de02a5304b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "100",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a3c36db1c8050360e5bf945f89dcdea0444b7a5901031435e437c49aba38c469",
+      "source_jp": "敵のバリアを全て解除し、自身の攻撃160％分のダメージ。さらに対象に自身の攻撃90％分の貫通追加ダメージ。\n[クールタイム：22ターン]",
+      "source_sha256": "285da5a004513f11765bf7e60af57dde8bdac0b0467fce5a8a8da2dff0e40581",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11061/level:2/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 모두 해제하고, 자신의 공격력 160%만큼 피해를 준다. 또한 대상에게 자신의 공격력 90%만큼 관통 추가 피해를 준다.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cea2271d6bb72dc7900665e55b697e2c92a5e2352a5a4dc4058527ca9b56fe8d"
+      ],
+      "observation_refs": [
+        "c2ca91aacd5f25fc9ef11f14d169d8a6c73c239a943d4cc2b506d5455bedc1fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "90",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "35e06a3d99e016a3cd0fa0c9850a2fbdfdbb48963b0f0166485674c307d1b225",
+      "source_jp": "敵のバリアを全て解除し、自身の攻撃180％分のダメージ。さらに対象に自身の攻撃120％分の貫通追加ダメージ。\n[クールタイム：22ターン]",
+      "source_sha256": "7484014b04aeaa5bc9090989a96120c390c51c720770c57177d40e12c883712b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11061/level:4/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 모두 해제하고, 자신의 공격력 180%만큼 피해를 준다. 또한 대상에게 자신의 공격력 120%만큼 관통 추가 피해를 준다.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cea2271d6bb72dc7900665e55b697e2c92a5e2352a5a4dc4058527ca9b56fe8d"
+      ],
+      "observation_refs": [
+        "fa49a9bf2ee84a6d9889b8d9f0f6784eaa87b6ce9f61d1bdd4d6b5bf0f987f4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "120",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

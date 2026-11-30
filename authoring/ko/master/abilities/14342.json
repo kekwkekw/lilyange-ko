@@ -1,0 +1,977 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c91d853c27a0a455ade53cf5804926e69d75bb07283a49e9f9c9902c5a0f8bb3",
+      "source_jp": "パニックナース",
+      "source_sha256": "c87202736e5467f3cef83b752f938d6f47cc9948cfc09aacfe4f50bb1e50cc75",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14342/level:1/ability_name",
+        "ability:14342/level:10/ability_name",
+        "ability:14342/level:2/ability_name",
+        "ability:14342/level:3/ability_name",
+        "ability:14342/level:4/ability_name",
+        "ability:14342/level:5/ability_name",
+        "ability:14342/level:6/ability_name",
+        "ability:14342/level:7/ability_name",
+        "ability:14342/level:8/ability_name",
+        "ability:14342/level:9/ability_name"
+      ],
+      "translation_ko": "패닉 너스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c87202736e5467f3cef83b752f938d6f47cc9948cfc09aacfe4f50bb1e50cc75"
+      ],
+      "observation_refs": [
+        "071c240130b45dfec62624b93a0abd238ecdac7c76552f8f8565ae9dc40b5b2e",
+        "18cdb1bae7254b858c09f854f09cc646d210ef12a1967db6b448a3675de3338a",
+        "6d22a3ebc7f479357b311473028010de63d48a227b45d260450bb5dd6214c29d",
+        "738b60a025eb0116547f8199c18acbdcfa80a78fb46a53e04b4bd081af6991e6",
+        "b9f2b9a1b6924ab5cf4962c600dcfdf0c4a480d42ed9fe677f3fa384d593fa32",
+        "c842ebf9865231d70cfe94da951329dbe03e52ac6ae6833067ee462694ec81a1",
+        "e6cb41a808aeb3230dda64a4a49c3cd8d6e2fabd4f245077d5e52ecbece32b56",
+        "ea65cd7aa298537824632d356fb30a322ad11cea1fc0c1e01159c2800729f306",
+        "ef9695e8a9ef52f85b9c922ad8aeb49c21ee6268b29beffef239c06b4600e7dd",
+        "fc15589810f798afcc460545a4a8b2bed88eae0d123445dcc92bc95ec6582f84"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9a5e00c0ad65e0c293844322d4023d77f16a1a9c9d712bb7d59ebe5601db12a0",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n49ターン継続。(優先度+1)",
+      "source_sha256": "401c328b1c29b60c240d1ebc5f91478c7902af2839f33ae33899c9a0e365b48d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n49턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "34e3d09fe6f094bba6dff0791e29ddba2beac968e22f0bb323d4f39d9ab961ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "49",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3a67086de7987884c7e510eb8974853254f025276bfdec19b93b39823a641d2e",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n31ターン継続。(優先度+1)",
+      "source_sha256": "d02818b21e8f5bd0536f8c9c007b4dae218c2e8bca3bbe029ed32f23818ae211",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n31턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "1b31ebacf7ba35a1afa3240cbd08f323a8d9fe329f8a314b497dc75cdc66649e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "31",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fe837485d9ebfc3f657e7f5b43a8eaef63091d7cfc510b7ab47eb00af8e9226e",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n29ターン継続。(優先度+1)",
+      "source_sha256": "996bf3d0952050b336a754b184e0baf90a22ae6a7e389b75fe47356b625bfabc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n29턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "4eff50745455dbabfcbc7fbdde57be403a0113b27fa73688c186f1fa0530a464"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "29",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3eaccf1d590f03327b5aa350148d32be9a041b7553adb42bf10aee51d1e66444",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n35ターン継続。(優先度+1)",
+      "source_sha256": "73edc30342ba2dd885824069c720824e5eb4d2f2db0a8c5742cab64994237329",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n35턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "6152c1779c22284c9b802631e3a5b240936a23e5e77202351d0344d70d667837"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "445033f66f972827c9ff31330e4dfe2a053773ab6e8ad2c0f8ae4df8e519863b",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n33ターン継続。(優先度+1)",
+      "source_sha256": "c91e5d1e9a493734d82bba32f73b267fd96400a5bb4bcd23b7b0cdc0cda4061e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n33턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "62046548193515a47b8a451f71b895f54d35ff5f17c40c4d6dbe765ca4cb2198"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "33",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "67d8670361e50968017fc63dec76c3c4b39061fa0bfdd9de33b22f53f6534850",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n27ターン継続。(優先度+1)",
+      "source_sha256": "64903ce3a41d409fec53b1515021fa8a6778fb9db4b0bde51168ac7f5c4619a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n27턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "691c8d9a595e67fb8cc0ddc65ff2a27267f10d455b950f403cba930caf96f9e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5efe8e7de6a6b92b26d6283f54947d6319d3b9c47a2f4e33cf98e09da070737c",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n25ターン継続。(優先度+1)",
+      "source_sha256": "76f31dd28c3e0584867b55e688e27c88b0c7e35aaf7ea2dad359c0fb555099fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n25턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "7804dfb7e1694e0a54ead00cb9c7a92aefc21f8a4d6f69f4786b9eaf6e02fcab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "32636f33c6a3fac99f75fc899095cc5e55559d0603c6671c3e65925c15885404",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n40ターン継続。(優先度+1)",
+      "source_sha256": "07256bfd6386ffd79fc440147349f2cdd9c9b95796809b92540650cc5b1f2ca2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n40턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "b6712c8e561ebe253271a6bd9da8b81d057af1522fd1ed22e354fa8c7b666d9f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e4ea374f522567a17f8f0794f3426630048d501599ca85c1a6366776905f29a1",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n43ターン継続。(優先度+1)",
+      "source_sha256": "aaf0a37f2a2b689b8c089ed650ca3a89bdf34c4df84e130bd0482696307ccb73",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n43턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "e6b2b7ff5295ab98f66abafcad81a7b1458124962b11c53d544960b1dbd1f6c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "43",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "279c0744dc3d0a4711527ea327c2d2144913bc635ffa52b9b3c796fdf68bce36",
+      "source_jp": "戦闘開始前、自身に継続被害耐性と行動妨害耐性を付与。\n37ターン継続。(優先度+1)",
+      "source_sha256": "32b7d1cf939a0d9fa45b73fcf10b2e7a42c3e8361c695da177035c647f895ff9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 지속 피해 내성과 행동 방해 내성 부여.\n37턴 지속. (우선도 +1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37ad1c165abf10402953f0db3dbaac9e616d394a9a7033898fdc3416a0a434a0"
+      ],
+      "observation_refs": [
+        "fdc72cb76265d66d61c50edc8ea3ed4180b3d582725ea4b749547d02c02abde9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e557e3c4f175aa168ab2ea7a210824a4454293b51ca902ebccaf05dd67abd143",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力6.5％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+14％。14ターン継続。",
+      "source_sha256": "e17d4636eeb14317392bbec1492be4f25b234a3664f9d3e5c7b3386af375387e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 6.5%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +14%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "0c10ad8e1525fef689ddd72fe7ab907b8fa39fb2403078a92e6bc5d129e12c22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "6",
+          "14",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5378542c604e582b78830692b6d005547132e67280eaf7755a555a01833d75fd",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力5.75％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+13％。14ターン継続。",
+      "source_sha256": "7f56f597407c7f6d4f2dae5543eec3fc4c5f7402c404b413bd52ec4440e13404",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 5.75%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +13%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "2ba6af7aac8aac34896a16a712a9f2ba5cc03ebb160a12ac4eedfef27e2556c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.75",
+          "6",
+          "13",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8d77f4fe2fd383df2faf94e976fcb2b0857aae0db259266230ce8da646eb66f",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力6％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+14％。14ターン継続。",
+      "source_sha256": "824a812713fb38213a4972f8ded21fb8c605ac3bcaa1b870b55b9f0cd7d17dbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 6%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +14%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "4376145fd6911f737ae8a45eba9b98b3c35d7da8f4cf741a39c69aebb93ad967"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6",
+          "14",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4dad9a850609b672419085f905a938c52f18fd2d3c281d604acf1e3c8534c9c3",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力7％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+15％。14ターン継続。",
+      "source_sha256": "1c95caa4a94a00ddba489b71289930b7046dd7f8140c90e7b8901561086ceec3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 7%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +15%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "fff4e74ff537b9d4d064b5084f09742080a1ba2da45bfdc41d576aec223e4e5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "6",
+          "15",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "075097e671104fb7699dd7ad88bac9f31dd98a9d99735275e6b3ba34f2787022",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力4.25％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+10％。14ターン継続。",
+      "source_sha256": "65bf38cb1344537e753b2fd565528efcaedb491072d1337ca3e7bac95300dd84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 4.25%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +10%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "5bf762dbc348bc1cfb50c21d247a4d115d1c2daafb9d07f699894a64bce419f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.25",
+          "6",
+          "10",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5d53fecf1ce2ff6425c569fbdbb8c13edf77881ab4ee153100f4ed7d4597b932",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力5.25％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+12％。14ターン継続。",
+      "source_sha256": "6b46c0f63f4e1a2370ef73c29cc21f679dca6cfb44b74e672f46582aad122457",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 5.25%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +12%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "79d1e1c9d63d2552ba7fa89386da7ea38f604ed54d53eb5d7509b717f41c49ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.25",
+          "6",
+          "12",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1432e3a4b4ea5dfe96045c720da2052ebd88c8ca50bcd6190483ed2caccbfd95",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力4％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+10％。14ターン継続。",
+      "source_sha256": "dd6c041eb7233e0a18c3821cdf5cb179c0c637b47a5b7e92d8a766adc65ccd07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 4%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +10%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "7b2cf03b8056edd7e2c942914475f2fce093f26ebbc53da6bffbdadcf6d82b1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "6",
+          "10",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dcfec82ee820fc17ed842420585b6de220e46fe4703d44e213ed8288e72c056a",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力5％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+12％。14ターン継続。",
+      "source_sha256": "7c7a44ca7294c112a782ed51d3b757eda2e0d52dd9d19a91f956e226a56482c8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 5%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +12%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "c47119ec14b5932f777e88497d3268a79679b81c621c85ef3364d02f986ac92c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6",
+          "12",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2e150bf201ca31af519f0b0f4beb6e7b3329b3e3793546152859e156251a1e5",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力4.5％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+11％。14ターン継続。",
+      "source_sha256": "0bc595c2183c367949beedb57894e7efa2b9c4ba9ad3072637a89b6e991eac2c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 4.5%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +11%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "cdb79f3a84317cd50c978ee7130208a20becf80e7fecdf64f529830c54103827"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "6",
+          "11",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6c7293cd694711559710657babe671e1dfe248ffba0c060dd5ff004fcec339ef",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方全体にそれぞれの最大体力5.5％分の継続回復を付与。\n　6ターン継続。\n・味方ディフェンダーとシューターの回避+13％。14ターン継続。",
+      "source_sha256": "b184cfb7a581c35531c0edb48380ff521138b1c04febe7d8efd18a3fb19002db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군 전체에게 각자의 최대 체력 5.5%만큼 지속 회복 부여.\n　6턴 지속.\n・아군 디펜더와 슈터의 회피 +13%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c7ea473f2f7d55db6dd573395d12303a48685325abc6e3575dedf62e6cd65022"
+      ],
+      "observation_refs": [
+        "fb46479f1479e8005a9b26b50b74cbaa96fe49c9317d0396000b121f5c83bc59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "6",
+          "13",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06626f1bbe47d0e6c848fa64878cb37c5acb631504c84a207296655da8f2f7bc",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を5個解除。\n・10％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "27b981179a337be87f39f83b8fb2fe05e87dfd7a73a96f514ff413852b24346e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 5개 해제.\n・10%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "b80f797e04f3f4cd17e6f6f0c831c3a84a069d3c63b72b9820b90afa3de0a776"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e19d154c4e71b847c0f7e340fd671dc27c28d66c46544eec1713221cb579a81d",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を4個解除。\n・9％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "194f4b4b9e94dc8262f1c786b950d73af85bb294e6c0b5891b2ac0923bc3bdf0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 4개 해제.\n・9%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "1a8bc8874301cf529baf261f473fef63a8cf28adf397e28d4c5f06994a16efa9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "9",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5dc419c0e5d1cb7bb78ec322ff280e8457db635239dc829ff6451ef2f4e095e0",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を2個解除。\n・6.5％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "f46f88d973704dcbf61e0caff8d3a4a4f54a175059f49c468cc7bbd03f798d49",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 2개 해제.\n・6.5%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "29f0672b4bc3d4e33cec2f1401793ee0fb445ea118b2f09daacfa83edbbd1ece"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "6.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39926817bdf7ff9c3dede70334dd16de401a87d781ec705f89637c95f188602b",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を3個解除。\n・7％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "946fe3c60fa2f46bcd1affc476c52f70fa3073f837421d5dedb6f5db081bfa70",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 3개 해제.\n・7%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "491720d8d2a5761b9e64c413bda278170888f88ff67760c34234af923b650117"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "514ad32ee0465d7515c1c732561f44352ab32d22ca93f51424e0b9f3afcb85c9",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を3個解除。\n・8.5％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "80f628adbc9dee72bc7487dcf46bcd32e773561b8b4387bf3eb70955cd4b0995",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 3개 해제.\n・8.5%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "4cb244b140c5026ab3ec824b0d05b38600118bc01cd7c754a7b80a5915200877"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e0c4bde294c336a9ec43f817ef811fbb38512f22746d6c45fe91fc2d53650523",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を3個解除。\n・8％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "e73122868780db0f66f923cdd31202f99b356a59244c0e94c8eaa311634689db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 3개 해제.\n・8%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "874f07b1e05101a9173d250936b98f487cff5e6dcecafc231c2b30b3ebcbc487"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a3d24049260812f3de1d6102172407580d304520b482a06cbd6e39543915c0d",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を1個解除。\n・5％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "82e6e41a501d96c8693a2c493c763efa80ecdbc4d7e104f56e2b0b45f0edb2df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 1개 해제.\n・5%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "95a207505be829638407530d5f84ae136d786a3de93925b3c148b674a7ef78ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "913264f64f152046a1f99166c27a64f977feb9537aad8a32ff37564f5b83f149",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を3個解除。\n・7.5％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "97e05515b3171558eec38a4d833ba0ae831682a447afabacffa4655d19d790db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 3개 해제.\n・7.5%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "c82160951d370cbcb2400dadafc67c0e07883c5b9b1e81d4728dd740354e4583"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c9bb688dd2809869d639051c648bfb7f5fe731733d882c3fd3d998fb55df2cd",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を2個解除。\n・5.5％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "97082b82a50fadc1da3940cdf66ede36bc0fcd3a41869e5ea3ec65d226d8d978",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 2개 해제.\n・5.5%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "db2b2d3390a151abc9b6ca4de7fbd410826392538cbc48cbe49ed6bdca948cc4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c6b14d65a81d0af4d85a4b3609360d0012e598a183e7a3e31bd9f28dce80093",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・支援対象が継続被害中の場合、その継続被害を2個解除。\n・6％分のダメージカットを付与。10ターン継続。",
+      "source_sha256": "7a5c0294b27112e123825a0fdbaca43aaba14d290664a298216eb319a2d9668b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14342/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과 발동.\n・지원 대상이 지속 피해를 받고 있을 경우, 해당 지속 피해를 2개 해제.\n・6%만큼 피해 감소 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1c1e9c2131034ef3777f1fea5b3dfcadb03a048283b9851960ec2fcea327807"
+      ],
+      "observation_refs": [
+        "fd024218b165c032cd65efbea17ebb82584111cb82834ee2af342e37eace896a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "6",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

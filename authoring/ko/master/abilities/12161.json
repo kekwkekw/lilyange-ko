@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f156571ba4d85bfa70c4a7769153e54efd740b69e9d7398d85a07daace210786",
+      "source_jp": "吸魔の魔弾",
+      "source_sha256": "14271cae57a1df00203ac475dfb80dfe0d3d19cbaf353c3a6a2ddd3cc03d7494",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12161/level:1/ability_name",
+        "ability:12161/level:2/ability_name",
+        "ability:12161/level:3/ability_name",
+        "ability:12161/level:4/ability_name",
+        "ability:12161/level:5/ability_name",
+        "ability:12161/level:6/ability_name"
+      ],
+      "translation_ko": "흡마의 마탄",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14271cae57a1df00203ac475dfb80dfe0d3d19cbaf353c3a6a2ddd3cc03d7494"
+      ],
+      "observation_refs": [
+        "3f726f72326840c419d87465bec64547e466845d7c4885e3b406af28b02c47de",
+        "40cfac6cc4da752fe43fe5408a8b7157ec11aa2f67f83f919285f5e02f421c5f",
+        "4618a6d1158916bdd642542380eb5731ecf9fc42d4ac2be3d770827e6fa6c175",
+        "737455c6e4912488e54ce0a8e800cb3c34362d9c500667d6d3b75a8339a84f51",
+        "a8e166106cc99fb946272c31dc79227969ab3f1fdf20629046a834a3464b1215",
+        "cc7e448bf0de5e6979c956b307c664b597bbe0b8f60124f63d061bd6ed8fa90d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3c4373153d456bbcf9ecc8d8883367f9971b1226601eec1ef78be694a4de46e5",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃72％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。さらに敵にバフがある場合、自身の攻撃×敵のバフ数×3％分の通常追加ダメージ。\n[クールタイム：26ターン]",
+      "source_sha256": "f9ba3a28fec09cad893c810e27a19f16dd636225b20983d39a6ba5f8abe3c0f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12161/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 자신의 공격 72％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 추가로 적에게 버프가 있을 경우, 자신의 공격×적의 버프 수×3％만큼의 일반 추가 피해.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33570503669f0273a5c914760d8f30248111dabe16268823c1ed85887c883452"
+      ],
+      "observation_refs": [
+        "04e5af7fe6271925ab8af8bf8433e88b4d9e3b5491f5a93e8b8c5435805a737c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "72",
+          "50",
+          "3",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "904dc5c5da84f2a376876e4a5463408ee3a94679f3a1141e042ca982a828c8a6",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃96％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。さらに敵にバフがある場合、自身の攻撃×敵のバフ数×4％分の通常追加ダメージ。\n[クールタイム：26ターン]",
+      "source_sha256": "af6ff61c9691d91e4f559eda41b11fb43a7a6c0ec414e5e2deea30f5194fa9ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12161/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 자신의 공격 96％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 추가로 적에게 버프가 있을 경우, 자신의 공격×적의 버프 수×4％만큼의 일반 추가 피해.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33570503669f0273a5c914760d8f30248111dabe16268823c1ed85887c883452"
+      ],
+      "observation_refs": [
+        "1c05b076a265f5ec56bddcbf70a72b6e13d7fba19c6a67d1f838d3e69f5adc03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "96",
+          "50",
+          "3",
+          "4",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f14077bf9a6478d72383527e95431338129fd5fc1f8426dd1c45091f8a442cb",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃120％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。さらに敵にバフがある場合、自身の攻撃×敵のバフ数×5％分の通常追加ダメージ。\n[クールタイム：26ターン]",
+      "source_sha256": "967500de5b459637aacd0e29edce0dd3282866e257f8e99064bf2d125bb0c36c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12161/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 자신의 공격 120％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 추가로 적에게 버프가 있을 경우, 자신의 공격×적의 버프 수×5％만큼의 일반 추가 피해.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33570503669f0273a5c914760d8f30248111dabe16268823c1ed85887c883452"
+      ],
+      "observation_refs": [
+        "427cdcd634fe8aa6839d8e46abd7a587b1a7020de85f62ae53682861b4e9c334"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "120",
+          "50",
+          "3",
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "981ec2ab409f414e59f4cc327d4dc2601b71249fda249f729f8131dda3fef2ba",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃60％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。さらに敵にバフがある場合、自身の攻撃×敵のバフ数×2.5％分の通常追加ダメージ。\n[クールタイム：26ターン]",
+      "source_sha256": "44ae6f66eca2ded9ca194edc48f2c8f24264dceb94f9792daaa5b67c783dd92c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12161/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 자신의 공격 60％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 추가로 적에게 버프가 있을 경우, 자신의 공격×적의 버프 수×2.5％만큼의 일반 추가 피해.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33570503669f0273a5c914760d8f30248111dabe16268823c1ed85887c883452"
+      ],
+      "observation_refs": [
+        "5ef7a07d50489f208d0dbc11ab8f48cc299f881cb650e54e235df08aae32e223"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "60",
+          "50",
+          "3",
+          "2.5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b656a88d80d49d2a83e3f8d77a4ee12d4357c4c12070a91de40b4d3402ab9c4",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃84％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。さらに敵にバフがある場合、自身の攻撃×敵のバフ数×3.5％分の通常追加ダメージ。\n[クールタイム：26ターン]",
+      "source_sha256": "4600e69bc1244ac448cb728729e36d2243e30deaa8d27b80595ed19c436b44a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12161/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 자신의 공격 84％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 추가로 적에게 버프가 있을 경우, 자신의 공격×적의 버프 수×3.5％만큼의 일반 추가 피해.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33570503669f0273a5c914760d8f30248111dabe16268823c1ed85887c883452"
+      ],
+      "observation_refs": [
+        "8139b3a16cfadd2707916cc6df3781ed46d0896d25e341ef33426039f0a36e6a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "84",
+          "50",
+          "3",
+          "3.5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "03c44af7559ede2715dbf6cfffce536d5e610956578e9daef2b9e43b9f06af58",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃108％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。さらに敵にバフがある場合、自身の攻撃×敵のバフ数×4.5％分の通常追加ダメージ。\n[クールタイム：26ターン]",
+      "source_sha256": "da79c53b83b600c56b19ecbdaa3a503b4c6f536dbb01aeb83636d962a1daafa2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12161/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 자신의 공격 108％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 추가로 적에게 버프가 있을 경우, 자신의 공격×적의 버프 수×4.5％만큼의 일반 추가 피해.\n[쿨타임: 26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "33570503669f0273a5c914760d8f30248111dabe16268823c1ed85887c883452"
+      ],
+      "observation_refs": [
+        "e7ac7b41fbfc7956f9a36c834d2e240e15e0f40a4b38d152999ce9e7185ad9b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "108",
+          "50",
+          "3",
+          "4.5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

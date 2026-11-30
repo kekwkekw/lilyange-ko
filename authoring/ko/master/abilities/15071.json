@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "322dadd1d29062658e2318a8fae67069a5cccfc26305e9e223c198889cbd6dd4",
+      "source_jp": "繋がる結び目",
+      "source_sha256": "ca438e2e3a4606484b33f4e200316a201e2a93472516ca442698a98b3d1f775a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15071/level:1/ability_name",
+        "ability:15071/level:2/ability_name",
+        "ability:15071/level:3/ability_name",
+        "ability:15071/level:4/ability_name",
+        "ability:15071/level:5/ability_name",
+        "ability:15071/level:6/ability_name"
+      ],
+      "translation_ko": "이어지는 매듭",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca438e2e3a4606484b33f4e200316a201e2a93472516ca442698a98b3d1f775a"
+      ],
+      "observation_refs": [
+        "330689cbd7212da9b91fdbee70c069c97eff7c30492536d19a5d79cccea6eab0",
+        "68b69eb0effc147e63e69c2e183deb54776f7e6b6d57f9eca59b75dfb1d01281",
+        "8bc7dbbb310a9f4acc12ab54dca57a65d963859e224ef61420aac926363db714",
+        "93a30a39378eb96d735cbad1f5a6047d8b7cb2a0c648594c1ac9b907eb9a3443",
+        "a209e1fa3723a6402ca0983c823c53d2776537971a9fb7f05ad6f5fc521d6af2",
+        "ebcfd6bf6b4bc5fce56db46e673f4e1af405067703d0dcca179dcf332457a178"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "339b471fc13dec9302565561c660364682af6160e163b41a67d3371b2ff5e8f4",
+      "source_jp": "ルナストライク前、味方の数が4人以上の場合、\n自身の会心ダメージ+50%。1ターン継続。\nルナストライク後、敵に自身の攻撃150％分のダメージ。\n味方の数×自身の攻撃15％分の直接追加ダメージ×2\n[クールタイム：50ターン]",
+      "source_sha256": "51e5b796e8e62485e64ec1fea96d34487de656a5acb897b24ef92ab53d41ab9f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15071/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군이 4명 이상일 경우,\n자신의 치명타 피해 +50%. 1턴 지속.\n루나 스트라이크 후, 적에게 자신의 공격력 150％만큼의 피해.\n아군 수×자신의 공격력 15％만큼의 직접 추가 피해×2\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf35cc75c17064f3c36bf69f1cb2424619abfda0ca7a9b958dd736ef2565ad5"
+      ],
+      "observation_refs": [
+        "0de555f229413aec181179e9910e3841eeb65b7517912f2ab672273eb802eae4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "50",
+          "1",
+          "150",
+          "15",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cbe9825b9ea4e8686d047c01b2c30c1c8ced8c4c43bc0146cb1d00f7154895ad",
+      "source_jp": "ルナストライク前、味方の数が4人以上の場合、\n自身の会心ダメージ+60%。1ターン継続。\nルナストライク後、敵に自身の攻撃160％分のダメージ。\n味方の数×自身の攻撃20％分の直接追加ダメージ×2\n[クールタイム：50ターン]",
+      "source_sha256": "153f98d7acbffaa570eceb80502e36a8d1c27a6c71d09a609473fc08c9f7eb6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15071/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군이 4명 이상일 경우,\n자신의 치명타 피해 +60%. 1턴 지속.\n루나 스트라이크 후, 적에게 자신의 공격력 160％만큼의 피해.\n아군 수×자신의 공격력 20％만큼의 직접 추가 피해×2\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf35cc75c17064f3c36bf69f1cb2424619abfda0ca7a9b958dd736ef2565ad5"
+      ],
+      "observation_refs": [
+        "3c365b08f734140a3214259ce2dc56ae596c213d635c7a5aead03350080b6bf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "60",
+          "1",
+          "160",
+          "20",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "da27718acaa1824001affcf398690f797ec7f1fac13358857165c2c15f67fbbf",
+      "source_jp": "ルナストライク前、味方の数が4人以上の場合、\n自身の会心ダメージ+70%。1ターン継続。\nルナストライク後、敵に自身の攻撃170％分のダメージ。\n味方の数×自身の攻撃25％分の直接追加ダメージ×2\n[クールタイム：50ターン]",
+      "source_sha256": "428abed64e5bc3eca1494ebc5e1ca8fab8e573005680bae21ae371e466fbb468",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15071/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군이 4명 이상일 경우,\n자신의 치명타 피해 +70%. 1턴 지속.\n루나 스트라이크 후, 적에게 자신의 공격력 170％만큼의 피해.\n아군 수×자신의 공격력 25％만큼의 직접 추가 피해×2\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf35cc75c17064f3c36bf69f1cb2424619abfda0ca7a9b958dd736ef2565ad5"
+      ],
+      "observation_refs": [
+        "43e00ec96423878a0ccaa8ad15f695341e60d7bdd146a0c34b36903239c27d94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "70",
+          "1",
+          "170",
+          "25",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cbd6b5c4bb66031b9d1e287585819b97c49ab9d94ee25edb3cdadb4907fa017a",
+      "source_jp": "ルナストライク前、味方の数が4人以上の場合、\n自身の会心ダメージ+100%。1ターン継続。\nルナストライク後、敵に自身の攻撃200％分のダメージ。\n味方の数×自身の攻撃40％分の直接追加ダメージ×2\n[クールタイム：50ターン]",
+      "source_sha256": "9f42c6f4184ba1d33d7058d51e98d3b8207b76cee35c01188be3be53e6121090",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15071/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군이 4명 이상일 경우,\n자신의 치명타 피해 +100%. 1턴 지속.\n루나 스트라이크 후, 적에게 자신의 공격력 200％만큼의 피해.\n아군 수×자신의 공격력 40％만큼의 직접 추가 피해×2\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf35cc75c17064f3c36bf69f1cb2424619abfda0ca7a9b958dd736ef2565ad5"
+      ],
+      "observation_refs": [
+        "d32d71ddc22fc667047a7bec77346d8661b88f2af1ce538ea0597967dc5e8fd1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "100",
+          "1",
+          "200",
+          "40",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "afa5c79aa74ca8cf69c8339b91582fa0dc08c6ff562d4f2dd37a8ff97c00d4af",
+      "source_jp": "ルナストライク前、味方の数が4人以上の場合、\n自身の会心ダメージ+90%。1ターン継続。\nルナストライク後、敵に自身の攻撃190％分のダメージ。\n味方の数×自身の攻撃35％分の直接追加ダメージ×2\n[クールタイム：50ターン]",
+      "source_sha256": "c1d5dccf2f8ad25648c8afe7a5cad8711c105184c98445117c624552fb97522a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15071/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군이 4명 이상일 경우,\n자신의 치명타 피해 +90%. 1턴 지속.\n루나 스트라이크 후, 적에게 자신의 공격력 190％만큼의 피해.\n아군 수×자신의 공격력 35％만큼의 직접 추가 피해×2\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf35cc75c17064f3c36bf69f1cb2424619abfda0ca7a9b958dd736ef2565ad5"
+      ],
+      "observation_refs": [
+        "7decd85ea442047cdec1f8499092f43ff0215873880c49c3f5c7d0894874c62a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "90",
+          "1",
+          "190",
+          "35",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2a12827d52d808a853cdc7358820156358c081893097a45b30451c52b69a33c",
+      "source_jp": "ルナストライク前、味方の数が4人以上の場合、\n自身の会心ダメージ+80%。1ターン継続。\nルナストライク後、敵に自身の攻撃180％分のダメージ。\n味方の数×自身の攻撃30％分の直接追加ダメージ×2\n[クールタイム：50ターン]",
+      "source_sha256": "1669090cca2be7c4dea4caf8568774979345e1fb600266f6191a8e869ede2cea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15071/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 아군이 4명 이상일 경우,\n자신의 치명타 피해 +80%. 1턴 지속.\n루나 스트라이크 후, 적에게 자신의 공격력 180％만큼의 피해.\n아군 수×자신의 공격력 30％만큼의 직접 추가 피해×2\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf35cc75c17064f3c36bf69f1cb2424619abfda0ca7a9b958dd736ef2565ad5"
+      ],
+      "observation_refs": [
+        "e4b31153e1750c3b62f48b17cb88c6a08ee2581f6b0dd05b671b36bb760b5a8b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "80",
+          "1",
+          "180",
+          "30",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

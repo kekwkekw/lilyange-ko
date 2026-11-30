@@ -7,16 +7,46 @@
 - 시나리오 파일(`translations/ko/scenarios/**/*.json`)은 원문 일본어 평문(`source_jp`) 없이 `PlaybackSpot` 키(`lineIndex:inlineIndex`), `lineHash`, `source_guard_sha256`, 한국어 번역문(`t`)만 저장하며, 런타임 해시 검증 불일치 시 Fail-Closed(일본어 원문 유지)로 동작합니다.
 - 폰트(`fonts/NotoSansKR-Regular.ttf`)는 SIL Open Font License 1.1(OFL-1.1) 오픈소스 폰트만 포함합니다.
 
-## 디렉터리 구조
-- `manifest.json` — 코어 파일 및 폰트 SHA-256 매니페스트
-- `fonts/NotoSansKR-Regular.ttf` — 오픈소스 한글 폰트 (OFL-1.1)
-- `translations/ko/`
-  - `ui.json` — UI 정본 번역 사전
-  - `ui_scoped.json` — 다중 번역 문맥 분기 사전
-  - `names.json` — 캐릭터/화자명 사전
-  - `api_dict.json` — API 응답 JSON 경로별 번역 사전
-  - `api_templates.json` — API 동적 정규식 템플릿
-  - `scenario_index.json` — 시나리오 스크립트별 온디맨드 인덱스 (SHA-256)
-  - `scenarios/{main,chara,event,other}/*.json` — 온디맨드 시나리오 번역 샤드
-  - `images.json` — 자작 한글 이미지 교체 카탈로그 (확장용)
-- `tools/build_lilytrans_cdn.py` — CDN 생성 및 무결성/무에셋 자동 검증 스크립트
+## 편집 정본과 배포 파일
+
+번역은 **`authoring/ko/`에서 편집**합니다. 앱이 받는 `translations/ko/`는 빌드 결과입니다.
+
+| 경로 | 역할 |
+|---|---|
+| `authoring/ko/master/characters/` | 캐릭터 이름·변형 이름 |
+| `authoring/ko/master/character_info/` | 프로필·도감 대사, 원래 info ID 보존 |
+| `authoring/ko/master/abilities/` | 스킬명·효과명·레벨별 설명 |
+| `authoring/ko/master/equipment/` | 장비명·설명 |
+| `authoring/ko/master/{items,quests,missions,gacha,shop,home,guide,loginpass}/` | 확인된 API 콘텐츠 |
+| `authoring/ko/ui/` | 정적 UI와 동적 패턴 |
+| `authoring/ko/scenarios/` | Naninovel 위치·원문 해시·한국어 번역 |
+| `authoring/ko/reference/` | 뉴스·커뮤니티 참고 번역 |
+| `authoring/ko/compatibility/` | 원본 소유자를 확정하지 못한 기존 게시 번역 |
+| `catalog/observations.jsonl` | 비시나리오 원문 관측·실제 ID·출처 |
+| `bindings/` | 정본과 API 경로·UI·화자명·시나리오의 연결 |
+| `policy/`, `review/` | 동결 HOLD 정책·검수·유보·잠정 결정·UI 문맥 증거 |
+| `translations/ko/`, `manifest.json` | 생성되는 기존 앱 호환 CDN |
+| `source/LilyMod/` | Android 모드 소스 |
+
+`master`는 관리상 이름입니다. 리리안제에서 확인한 ID·필드·API 경로를 보존합니다. 여러 소유자가 공유하는 번역은 `entity_refs`에 관계를 기록하며, 단일 ID로 묶을 수 없는 항목은 `shared.json`에 둡니다.
+
+## 작업 방법
+
+```powershell
+python tools/crawler/export_authoring_delta.py --root . --master <run>/hybrid/unified-master --out <delta>
+# 검수된 동일 문구를 알려진 필드에 재사용하고 관측 카탈로그에 반영
+python tools/crawler/export_authoring_delta.py --root . --master <run>/hybrid/unified-master --out <delta> --apply-reuse
+# 정본 편집 후, 존재하지 않는 출력 디렉터리에 빌드
+python tools/lily_cdn.py build --root . --out <new-build>
+python -m unittest discover -s tools -p test_lily_cdn.py -v
+```
+
+빌드 결과의 `manifest.json`, `translations/`, `fonts/`를 저장소의 대응 경로에 반영한 뒤 `python tools/check_authoring_build.py --root .`를 실행합니다. GitHub Actions도 정본과 배포 파일의 바이트 일치를 검사합니다.
+
+기존 crawler의 수집 기능은 유지하며 새 adapter가 완료된 `unified-master`를 받습니다. `tools/build_lilytrans_cdn.py`는 과거 ZIP 복원용으로 남아 있으며, 현재 CDN 배포에는 사용하지 않습니다.
+
+새 원문·새 경로·문맥 충돌은 `pending.jsonl`, 시나리오 위치·해시 불일치는 `scenario_pending.jsonl`로 분리됩니다. `--apply-reuse`는 새 번역을 만들거나 유보 결정을 해제하지 않습니다. 일괄 번역·검수 결과를 정본에 반영하면 연결된 배포 경로가 함께 생성됩니다.
+
+앱은 기존 `api_dict`, `api_templates`, `ui`, `names`, 시나리오 인덱스·샤드를 계속 읽습니다. `names`의 비캐릭터 471개는 해당 정본·UI·API에 보존했습니다. `ui_static_ko.json`의 740개는 UI와 같아 중복 파일을 제거했습니다. `ui_scoped.json`은 구버전 다운로드 호환용 빈 객체이며 문맥 증거는 `review/ui_variants.json`에 보존합니다. 기존 모드에도 scoped 문맥 선택 기능은 없었고, 0.5.2부터 다운로드도 생략합니다.
+
+상세 계약·한계·검증은 [구조 개편 기록](docs/cdn-authoring/20261201/IMPLEMENTATION_KO.md)을 참고하세요.

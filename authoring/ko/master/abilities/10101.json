@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1d2a8e6a43a440c85b2b85e96e7e91d1c4e03f1246103a5d34da28897680bb3f",
+      "source_jp": "あなたを見つめる瞳はいくつ？",
+      "source_sha256": "aef169b94fd907e453cc9a6a252aa22f36b3125b966e7de7b9331b44077684b7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10101/level:1/ability_name",
+        "ability:10101/level:2/ability_name",
+        "ability:10101/level:3/ability_name",
+        "ability:10101/level:4/ability_name",
+        "ability:10101/level:5/ability_name",
+        "ability:10101/level:6/ability_name"
+      ],
+      "translation_ko": "너를 바라보는 눈은 몇 개?",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "04d60d0cdddf22ecefd1a3c7164a238be68a28ce4cabfe19e517a9806fff6dc7",
+        "08ca66d397301556750e0922a5bebf54276e4e157b545aa30cd47fe3f5374c20",
+        "0f595b80aeed2417e2805148da9da937b87b0721d5c39f900fd78b7222cec4c2",
+        "0f6e06b8f3d8b885e3802c1a74a07e059d76f8cb05835d1fbfc35f0b3cc59e71",
+        "4a2f0eb3a97752c392f66ba501201cb637d0b4852adfc2c58838e1b8af2e4368",
+        "7228e184ca7fa05f9ad8e713bc8623d3fd1bb09485fe4d09993f264033d06357",
+        "87b25794a4cd5e04f9e344cdb6d2e11e72bc0eab8fba69ecedd65a4c575f0ec2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4b12616ed6bf3a06d25011bf938d2a926d3a49c2efa967ebb08af36823510e62",
+      "source_jp": "味方の攻撃+15％、会心ダメージ+20％、10ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "9585b6ba34411800c1ad65686d3ef3b2a074309285f2912a298f15fd0fa0d3a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10101/level:1/effect_description"
+      ],
+      "translation_ko": "아군 공격+15%, 치명피해+20%, 10턴 지속.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "587845cde15f32b3db80cb69728c1061355aa220c2c983ba2e6d674a816b5067"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "20",
+          "10",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14f583cf162081ca80fd506d7eb9ff9bbe7fe0c7f3ea067d55eeb487f819d6c6",
+      "source_jp": "味方の攻撃+20％、会心ダメージ+20％、10ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "53b3f2b3b6c6ccbf9facdbd58426cfd5019e74c49e2f7d0f4636eab2b8c4e406",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10101/level:2/effect_description"
+      ],
+      "translation_ko": "아군 공격+20%, 치명피해+20%, 10턴 지속.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "64167adbef953a12d6e254d003af80671639dcda69673485ac101fa1d163fbf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "10",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "387b42f72d10638e4958d8af21887311b9f2f1620f5e3a9554f0f04f668f06c4",
+      "source_jp": "味方の攻撃+30％、会心ダメージ+22.5％、10ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "51d9c747053f3e13e80b402b15c96c05a3410ce362df3ca572e78561b3dd3b4a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10101/level:5/effect_description"
+      ],
+      "translation_ko": "아군 공격+30%, 치명피해+22.5%, 10턴 지속.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "19f73af62871110fc588aa943ce57b5a2d430828a95712a4faef3d00ec2034ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "22.5",
+          "10",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9376b80f16d742646773276c5598cd9bd9300912eccadf2263cdd1e2ff91567a",
+      "source_jp": "味方の攻撃+30％、会心ダメージ+25％、10ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "ffb3b309dbf9d616b232e49b444fc3af539acde39855e1e0328e03b4ac957cd0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10101/level:6/effect_description"
+      ],
+      "translation_ko": "아군 공격+30%, 치명피해+25%, 10턴 지속.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3638c57695161520495fd13be30e48496714cce374df71a2aa5bceb3272dfd9b",
+        "e793f86457bd12f0dbf6c9e988b875d831e55249ed82bc17168ff5a9a6b0b2c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "25",
+          "10",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "48cfb522f8437f818d662dad893f156dac3265ef2fb5806393a08d0327fac439",
+      "source_jp": "味方の攻撃+30％、会心ダメージ+20％、10ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "5a83d95e3d260940becf17ae70dbce4e88b30f3df4fa223c59a092c13fe8439d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10101/level:4/effect_description"
+      ],
+      "translation_ko": "아군 공격+30%, 치명피해+20%, 10턴 지속.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "85f54656033010381e5658d33e354db0c3d333d4c2db19c9be8c7a0b4d554c38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "20",
+          "10",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f3f55cd79e0423504cd9e2f14250a6b9bd18445c0713a4bafe41b4ea860ab8a2",
+      "source_jp": "味方の攻撃+25％、会心ダメージ+20％、10ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "4e67be09c997205f04bc94ec3eea74f5750ab0901b2a687723dddf9d0ab387bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10101/level:3/effect_description"
+      ],
+      "translation_ko": "아군 공격+25%, 치명피해+20%, 10턴 지속.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fbde5b1f544a06aa483bf1553526016fe9e74a2026e06c67937908097ab67f5b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "20",
+          "10",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cdce05d521519b0ca0ace33ac100389f3092e449e9e76c4579fec3d33dad01d7",
+      "source_jp": "あなたを見つめる瞳はいくつ？",
+      "source_sha256": "aef169b94fd907e453cc9a6a252aa22f36b3125b966e7de7b9331b44077684b7",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10101/level:1/ability_name",
+        "ability:10101/level:2/ability_name",
+        "ability:10101/level:3/ability_name",
+        "ability:10101/level:4/ability_name",
+        "ability:10101/level:5/ability_name",
+        "ability:10101/level:6/ability_name"
+      ],
+      "translation_ko": "너를 바라보는 눈은 몇 개?",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "04d60d0cdddf22ecefd1a3c7164a238be68a28ce4cabfe19e517a9806fff6dc7",
+        "08ca66d397301556750e0922a5bebf54276e4e157b545aa30cd47fe3f5374c20",
+        "0f595b80aeed2417e2805148da9da937b87b0721d5c39f900fd78b7222cec4c2",
+        "0f6e06b8f3d8b885e3802c1a74a07e059d76f8cb05835d1fbfc35f0b3cc59e71",
+        "4a2f0eb3a97752c392f66ba501201cb637d0b4852adfc2c58838e1b8af2e4368",
+        "7228e184ca7fa05f9ad8e713bc8623d3fd1bb09485fe4d09993f264033d06357",
+        "87b25794a4cd5e04f9e344cdb6d2e11e72bc0eab8fba69ecedd65a4c575f0ec2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

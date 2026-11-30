@@ -1,0 +1,761 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "376a1f40832c58a3cb27216f1799a6a73e326365f380eb088d980f2bb02b4a7f",
+      "source_jp": "キャラバンリーダー",
+      "source_sha256": "5590b67628fef92a5aa12bab78137ec9ac763cca3e6c90cf806627714240dc7f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10512/level:1/ability_name",
+        "ability:10512/level:10/ability_name",
+        "ability:10512/level:2/ability_name",
+        "ability:10512/level:3/ability_name",
+        "ability:10512/level:4/ability_name",
+        "ability:10512/level:5/ability_name",
+        "ability:10512/level:6/ability_name",
+        "ability:10512/level:7/ability_name",
+        "ability:10512/level:8/ability_name",
+        "ability:10512/level:9/ability_name"
+      ],
+      "translation_ko": "캐러밴 리더",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0f2c0e9a36a7a7a5b34e49312e4d8721091b5fac72cbbe4ea934afb23dbdc1ea",
+        "318e7198df84b3ff4a03ecd00e1a85cbab8cb5a3774ba9795fa53f8619e52433",
+        "54c6249594976161767b902d827600e3bd11e20cd5d6802b48defde04837b85c",
+        "6a8b007a01a4effb6846bf229768ab2e646d43749f429f0ab4824feecfcbf877",
+        "74686187eb9c9b83157942ee333b33a7e2a12d126dc13bf47f2e72c2475d4fab",
+        "760d73341bee5b247dd19861fc4d295667f8343ef69b800768687f6419f222c6",
+        "93c1027951fce62d615ef7bf99fbaa11878911283a4fe65a2af3171a4d25f0f8",
+        "ac2893067ca60c64589f8dc8e95fc1b28459cf03db7f42a7d2a3e37dc48ed7f9",
+        "b61a96be94cd1b437fba5ad77d8de37cb2020ace4dfe929854340a631e6f2f80",
+        "c149f846651a77c88361fa976431406802bb71bfe23d0d6a790a28d2d78af3a8",
+        "da9bb8fe1ec714ad41b57685e7e6b31d4268fc68affe68099e6e354ec922984f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bb11439d1dc24a5bbda949d25ae2acf5e8837e4a718e72c715b416b630e6e5b5",
+      "source_jp": "キャラバンリーダー",
+      "source_sha256": "5590b67628fef92a5aa12bab78137ec9ac763cca3e6c90cf806627714240dc7f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10512/level:1/ability_name",
+        "ability:10512/level:10/ability_name",
+        "ability:10512/level:2/ability_name",
+        "ability:10512/level:3/ability_name",
+        "ability:10512/level:4/ability_name",
+        "ability:10512/level:5/ability_name",
+        "ability:10512/level:6/ability_name",
+        "ability:10512/level:7/ability_name",
+        "ability:10512/level:8/ability_name",
+        "ability:10512/level:9/ability_name"
+      ],
+      "translation_ko": "캐러밴 리더",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0f2c0e9a36a7a7a5b34e49312e4d8721091b5fac72cbbe4ea934afb23dbdc1ea",
+        "318e7198df84b3ff4a03ecd00e1a85cbab8cb5a3774ba9795fa53f8619e52433",
+        "54c6249594976161767b902d827600e3bd11e20cd5d6802b48defde04837b85c",
+        "6a8b007a01a4effb6846bf229768ab2e646d43749f429f0ab4824feecfcbf877",
+        "74686187eb9c9b83157942ee333b33a7e2a12d126dc13bf47f2e72c2475d4fab",
+        "760d73341bee5b247dd19861fc4d295667f8343ef69b800768687f6419f222c6",
+        "93c1027951fce62d615ef7bf99fbaa11878911283a4fe65a2af3171a4d25f0f8",
+        "ac2893067ca60c64589f8dc8e95fc1b28459cf03db7f42a7d2a3e37dc48ed7f9",
+        "b61a96be94cd1b437fba5ad77d8de37cb2020ace4dfe929854340a631e6f2f80",
+        "c149f846651a77c88361fa976431406802bb71bfe23d0d6a790a28d2d78af3a8",
+        "da9bb8fe1ec714ad41b57685e7e6b31d4268fc68affe68099e6e354ec922984f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "be89482e4892bafd4ac1247c1cb9c2b3af5015b7b2299871c5167f1c3d3412a5",
+      "source_jp": "戦闘開始前、味方全体の攻撃と防御+2％、自身が生存している間永続。",
+      "source_sha256": "a2237e993964d1ef58a14fff36f405fc33fe9f0c4f458050318381e83f415a70",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:1/effect_description",
+        "ability:10512/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체의 공격과 방어+2％, 자신이 생존해 있는 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8bf774679af4d9286eee2e8f22aff8bb450c02c438ec69879a88ee071c1011a"
+      ],
+      "observation_refs": [
+        "10bcc220b81ff3dd4c535bf97c6237ddee34e2f4b27fc400babe05c8af6773a9",
+        "2f2899feb3d4c65095a3bd22aba44e86f79cf36730acb901a5cd6d125ec8886d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3edff11ca0a8d4a3e041cfde62fd513e88f664b3a5f08e0af52147889116a7d",
+      "source_jp": "戦闘開始前、味方全体の攻撃と防御+3％、自身が生存している間永続。",
+      "source_sha256": "07e1ff3f942150d9d542f5cab82f8322c0116e6615bb9961d1a89b4c6cc5391e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:5/effect_description",
+        "ability:10512/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체의 공격과 방어+3％, 자신이 생존해 있는 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8bf774679af4d9286eee2e8f22aff8bb450c02c438ec69879a88ee071c1011a"
+      ],
+      "observation_refs": [
+        "1b9c181cce799b393b366dbcd2df85f8282e947ca6b7feaa535017ca325e0518",
+        "8954ad4d4036804700bd8f8df1fb2284dddc915dea7cf6baa1f1072c9c57be90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6843bf626cbffb2489f694a3c134e42891cd7f45b982ab0725008951d265ec96",
+      "source_jp": "戦闘開始前、味方全体の攻撃と防御+5％、自身が生存している間永続。",
+      "source_sha256": "24f3b0cea3dcefa29e490fd1a270201cad4ade351924156ee0e0d4e32e2b690d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체의 공격과 방어+5％, 자신이 생존해 있는 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8bf774679af4d9286eee2e8f22aff8bb450c02c438ec69879a88ee071c1011a"
+      ],
+      "observation_refs": [
+        "2508fd1b489383a3d90e92ea11968af1790115d1062fef830801b809cef5bf7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6fd50e601c3d85943c1b6f79d206af0de85390f4b3282190ca832fdea32878b0",
+      "source_jp": "戦闘開始前、味方全体の攻撃と防御+4％、自身が生存している間永続。",
+      "source_sha256": "656104f372f20411661beed3513dc782bbf8a47e35a616ccfeec0792098307c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:7/effect_description",
+        "ability:10512/level:8/effect_description",
+        "ability:10512/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체의 공격과 방어+4％, 자신이 생존해 있는 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8bf774679af4d9286eee2e8f22aff8bb450c02c438ec69879a88ee071c1011a"
+      ],
+      "observation_refs": [
+        "3015a30082878b4f566c9281918356ee3e2aa7febad55b96393dfeeb70fc7c4e",
+        "9d158a514cac5e981aa4f903649fedf18c4e14e09eb6dcff80b76fc408b88c42",
+        "a9d9d084079227ff287236bac258ee3622489b6149e42bc0d8526dbef1ccf7c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1d4b449366b7a73f111b7df899558469ce275b9acd7553dcd710ac8e2d5af6a3",
+      "source_jp": "戦闘開始前、味方全体の攻撃と防御+2.5％、自身が生存している間永続。",
+      "source_sha256": "ac978253a19b0333cebb9e5eb69c71494081645b43dc4524c929644dce30fb57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:3/effect_description",
+        "ability:10512/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체의 공격과 방어+2.5％, 자신이 생존해 있는 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8bf774679af4d9286eee2e8f22aff8bb450c02c438ec69879a88ee071c1011a"
+      ],
+      "observation_refs": [
+        "9ccd858df99c673f4bf956f312f36b98bbdaaf7f4e9e34568e6c5af6d4d19e77",
+        "bc53313c47d85b85f24f9d15e3e3a1b0207bf676fa8940cf9dbd03e1721b877b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f5646e357d6ce1abb1961637cc6a88f8e672d224f47b42323f04dabfbc136344",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-8％、8ターン継続。",
+      "source_sha256": "ebf70ab980c9b61af6c51f0e93b5969af152d7c7150adbe7b8f603233edaf0ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-8％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "877ab39c47d98703c26cdf1ab479eb95648491ee8df0390b457434a50d0ad03d"
+      ],
+      "observation_refs": [
+        "12f0bf618dd0e394ead289ba8c7128e6aacc01a6bfcf748fecf90410cfd3ada7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d396ad1851e4dcd32f2491cabfa73f67803258acc695f2b527dcee756ef12a52",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-7％、8ターン継続。",
+      "source_sha256": "8cdc3b9c8c72430854960cff4e9d138a8578baf784e37e43adb7aeaa89246657",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-7％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "877ab39c47d98703c26cdf1ab479eb95648491ee8df0390b457434a50d0ad03d"
+      ],
+      "observation_refs": [
+        "180ff5089b699aaedf1443ca839a4dba1d3bf4ac6f4b2cc7512daef759db7982"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "82af7b5295e02371e968aa12dbbf1e44e82fe2c2ab9a2851ea304a44a3484117",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-13％、攻撃-9％、8ターン継続。",
+      "source_sha256": "bb3debf7f671e95e8b836a5ffc06c5cbd2608996c5c1ec89dfef7cb4ad3b1c50",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-13％, 공격-9％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ce92e22bd950614b2d2c84abb7e13a4adad3c1950bad68bdaa4b975d91b3b969"
+      ],
+      "observation_refs": [
+        "819382050ffde4e6231cc8204d9b5019a1130c683a7b956c64c88e980efe05b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0de662a47f275ec4ed0d751d80f3b80d978033c3c4cc1849cf7579b8e9d99851",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-11％、8ターン継続。",
+      "source_sha256": "6cc94b02dedd249affbe22d1a55ceb58ccc80e2fc38b8ac9b5891737ab140b27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-11％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "877ab39c47d98703c26cdf1ab479eb95648491ee8df0390b457434a50d0ad03d"
+      ],
+      "observation_refs": [
+        "840dc13f24da9643f9f589506913ba5980fdd01370047714be1390f4d9dd006b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e7dce5945927ad0ac7b0f506c5ac91895748a8fdb0bb7eb1a230f95d1b240d46",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-15％、攻撃-15％、8ターン継続。",
+      "source_sha256": "2d2d1faa752132408741711c9c3ea732e77d8ecea56e87fa86306825c8af6968",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-15％, 공격-15％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ce92e22bd950614b2d2c84abb7e13a4adad3c1950bad68bdaa4b975d91b3b969"
+      ],
+      "observation_refs": [
+        "a51f2b9ed0a7fe4b535938c985c4f7d33676d1498fb7457448b942213a276322"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "15",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d78c527a6bb2fc3f6847e4f457651e6b933190f9883ce7fd618cd49bc3909ea4",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-10％、8ターン継続。",
+      "source_sha256": "3707602265a52a75a077158e7db82d7d99b3411e384822e7c39eea46a6484d3e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-10％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "877ab39c47d98703c26cdf1ab479eb95648491ee8df0390b457434a50d0ad03d"
+      ],
+      "observation_refs": [
+        "971e2b37e44783987b4d8cc43c8a093016234d7d9a39b1cc4f7f035ba473aebe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b91fddea59cdd59af1e2e0f3133ced3f492f2b7434bee9540cc986f134fa0d8e",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-12％、攻撃-6％、8ターン継続。",
+      "source_sha256": "86cc2d44741c009bb54119c38067ee465301c1bb970d651cfefe937b544af84a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-12％, 공격-6％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ce92e22bd950614b2d2c84abb7e13a4adad3c1950bad68bdaa4b975d91b3b969"
+      ],
+      "observation_refs": [
+        "afb90b5a6aea7c71bf118fa944fa210cadeb3798639b552a1516c4651ae48353"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "895294a2ec9d52852b39db2475b12406e2ecc71032e643a1fb1cce59f3aa3618",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-6％、8ターン継続。",
+      "source_sha256": "cb61c616c98445597c14c09f7b0bdc916ee6984689a57068cc2377244a51750e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-6％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "877ab39c47d98703c26cdf1ab479eb95648491ee8df0390b457434a50d0ad03d"
+      ],
+      "observation_refs": [
+        "c235a35d53e7dbf454e99c3cf32c1261706870b02d7379d7f3d2985b26d6ae62"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c0204bbc466916b83261ba0d7a9f09555be6c753f285d2ddb3e4296ea1eecb44",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-14％、攻撃-12％、8ターン継続。",
+      "source_sha256": "8fd73245df6e8204247cfd6ed11b12dd83c4733a58f7c2089c12b09659fc156e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-14％, 공격-12％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ce92e22bd950614b2d2c84abb7e13a4adad3c1950bad68bdaa4b975d91b3b969"
+      ],
+      "observation_refs": [
+        "e9f4a75b57de2911bfab2c4586403d5e7fffe8a59608d1f114bb6d03b2aad298"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "12",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "102bbb16a6ed1e404735f0b363d98d6d291846f3ab115898886444da6279df7b",
+      "source_jp": "被ダメージ時、攻撃してきた敵の防御-9％、8ターン継続。",
+      "source_sha256": "fbc53afead2bab333765c8525d223a0965bfc5b5c8fde9a0fcb298fbad2e5f04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받을 때, 공격한 적의 방어-9％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "877ab39c47d98703c26cdf1ab479eb95648491ee8df0390b457434a50d0ad03d"
+      ],
+      "observation_refs": [
+        "f4533d7d2b5fcd16993327fe149f477842317cb675bea98d79517c27393140f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ec14c4353d1ca1b7263542bcf48b4cc310a765ec47201407e580f9866a6679a6",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力30％分回復。",
+      "source_sha256": "5d627bbc8b21bb3c0b2dca5a42c042feef2eb2b94b3b9507fa8870f84a6217ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 30％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "4ca890c49542cdf10a5184965a7ea2486eda41ea56326f7df78e8af715b69f1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e2f39e61f7d255d062bef74dacfb4424b4902aca3a93d1534c83f208954506f3",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力12％分回復。",
+      "source_sha256": "0f370f9c5daffa948e68a0b896231dde787404288ab3198e00dd35fce6f40684",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 12％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "1b82821d442936a138b49b666a33304146f406ef470e667d6329dbe7aee49f4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "82209bb27ba75f7ec9b7675339ee7cfb26965c972448d8f6ca70d4a4bd171c01",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力24％分回復。",
+      "source_sha256": "5179e139b18ef8eaa56638a35cb702cb41f4f62754939395fa9ac4228c3b5f87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 24％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "369df606e0039af97e41dcc357685861a3f1dcecd0abb78bd2cb0ddce1b0b504"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2391eb8b6e4090f8b93d500e8c6605971d0caca2a02655e87d5583570f6d0961",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力20％分回復。",
+      "source_sha256": "6f14defc95838b1c0a1c711cd37e5ee2ee9123bf87903b92f4ae3db05f61468f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "5bfbfdae2354de976f1f1cd70900c02d625ddd21a00549c3a6e91e3be0160bcc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "efe3a3aa970b4dbc6541c05e068e5ee090d1a39ada9317761f49ce504e99403e",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力27％分回復。",
+      "source_sha256": "4b0e5871af9c1b9e3562b3e30e985633245455d99e169b8835791edcf3ce14da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 27％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "7a6ef3c13c2c0411b86789de59bf7317683489e0d52e7877a0b60d9c7882416d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c537f75513a33d09c3f4ac8037c1b1e33511f7542c96c90f306db7e13edc0cd",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力16％分回復。",
+      "source_sha256": "8c7c24ec9a0b4e586dc40a640bd878e7e711151b0ddffea21eb78cf79acddcdc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 16％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "a7126619267a07fcbef604c13c9531b686810a06f5ad345ae647aaf5b67c86db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d02c2bc86feae72e62e2c4a0ef76166be6bb3db65a521d091bba7e8ca50237cb",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力10％分回復。",
+      "source_sha256": "9b0a878f01db061a9534a882833f87eba42d076626727ed987d855bbf4e1c568",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 10％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "a90b4a4db71bf64d49c159a46a95ffbe6a3e7f94935c89c2d13aad68b09dede4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ab37f36edb32c9a505bca682f80a1bc4987244b5698073d2faa1b91370d70bc8",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力18％分回復。",
+      "source_sha256": "8137692e925ab2a4269abe7503260e5fabcfa7d141f212916f66b4935dbd8088",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 18％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "c29ad2b77d40301e5da20b0bab534283666e79e9cb0c0a04225f45664057e3aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "30600c28f7d9b0dca76798f61f15892039cacc734dd13bc9dbe254a4e83cbc44",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力14％分回復。",
+      "source_sha256": "93b77b6191af641285a927d06e7d221edf328ed0f217078d607a087dab8baf25",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 14％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "c6d0c8819f9080b99a944a90eb72db7a63053599f34af648c3f845362e2a127a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "87355ceb8cd62e2cb62f734af5a2b34e2095d270e73141d713ca7403a4a9d7e5",
+      "source_jp": "通常行動後、自身の周囲の味方を対象の最大体力22％分回復。",
+      "source_sha256": "cea8b6acb48a7e8519b4ed0950c99b6387e89f92ded00cc84bd90d29936452d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10512/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 주변 아군을 대상의 최대 체력 22％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19e1fce42567db6eaf287ec35bc4208a5c61e25f18ad59e1cf8d61f93fe343cf"
+      ],
+      "observation_refs": [
+        "cd79f9f12f3e5ea1b5e7b5d5b8ca9f6eaca6e297d62009361a1581a48918e806"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

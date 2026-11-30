@@ -1,0 +1,864 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "715e3273a14f035c93fd831216e05e8d976fbbd45bf825a0cc633f8e36d2d339",
+      "source_jp": "ミッドサマー・グラッジ",
+      "source_sha256": "9e305f155e34fa204290ab07997816816e48510ebb5cd43762db21f9705252e3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11102/level:1/ability_name",
+        "ability:11102/level:10/ability_name",
+        "ability:11102/level:2/ability_name",
+        "ability:11102/level:3/ability_name",
+        "ability:11102/level:4/ability_name",
+        "ability:11102/level:5/ability_name",
+        "ability:11102/level:6/ability_name",
+        "ability:11102/level:7/ability_name",
+        "ability:11102/level:8/ability_name",
+        "ability:11102/level:9/ability_name"
+      ],
+      "translation_ko": "미드서머 그루지",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9e305f155e34fa204290ab07997816816e48510ebb5cd43762db21f9705252e3"
+      ],
+      "observation_refs": [
+        "1c44eda11cef30716be731efefbf60dec50f3f90a401e4ea6195e6017f8bc90c",
+        "3db528e2d0d5645d2ccb4cf3f86468aa4c99a07fdc17c5f1ab509bdaccec6c1e",
+        "46da3e69d96bcace3bd1ff8b8911824a735e156f7dd0f951e4a9160c181b6901",
+        "62020e35361440238863ffa8bc3284648bbdd4fdf2495a844d6d3e86e6be48ed",
+        "681587d436c44ea4b5bc0465873cdc7ae3f6116ab3e3627fe57f53070186c2d8",
+        "7938ff91af8425374f2fd00e027beba630874b1dcbe66312a4edbe077944fb7a",
+        "95561b633107365607526212d36a2f60bb16eecfadbc09fd0c06f99a28a55eaf",
+        "ec021e9fede0b4d771e67408c9e83389d254e9262c91e5367e3f139929619f00",
+        "f52866c8429ec5490893d48b9d52c37eb70937ac32199c0cf84385a653ab71c9",
+        "f7852b65c10d622f7382c66383283835adb0be4a0dfc4cb529f244ec86596893"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a9a4d5f0876b0b4a84ec49a3ad5a50294f8c11813b18e0e22fa1f5d5cb3862ae",
+      "source_jp": "戦闘開始前、敵全体に自身の攻撃3％分の寒気効果、15ターン継続。",
+      "source_sha256": "274a2569b4fc8a792eca67a01b5c108bdde5761ec61e554b82da8a06e52b445d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:7/effect_description",
+        "ability:11102/level:8/effect_description",
+        "ability:11102/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체에 자신의 공격력 3%만큼의 냉기 효과를 부여한다. 15턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "922f1e690ae63f8a35180c76c2b234028852d09faaa7e173df094acc5c778adf"
+      ],
+      "observation_refs": [
+        "095a8467c83afabfb16ec232472ad24f9af9589b647af9528cbab0807817028d",
+        "8d45d897c9fa9c3547ff92de5f4c88e9a79e7d738dc9382fbcef76bd59722927",
+        "9799548d9e9fd7411553e5378b1bd09515cc4300d5820d4b602acece5448b7da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "16107fb8292cbfcabc43069bba8fa23fad5b4002d9332d7e908efb3ad56beefd",
+      "source_jp": "戦闘開始前、敵全体に自身の攻撃1.5％分の寒気効果、15ターン継続。",
+      "source_sha256": "22504229a0951d46783cf552141aec4613bf6f598f57dd4ceef2d6eb9a216ba1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:1/effect_description",
+        "ability:11102/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체에 자신의 공격력 1.5%만큼의 냉기 효과를 부여한다. 15턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "922f1e690ae63f8a35180c76c2b234028852d09faaa7e173df094acc5c778adf"
+      ],
+      "observation_refs": [
+        "234a204d089cc31a06ca3c029c1349c11c56722055891f17f51e36dd2563b97b",
+        "e98cfb08bce52851bdc4f096a4f6bd6cdd8c35decd9982736bacc988b04e9a38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7f954e13a2494e11fade79dacc0b1ed3d6b6805c26ef52854257b008d99cf68c",
+      "source_jp": "戦闘開始前、敵全体に自身の攻撃2％分の寒気効果、15ターン継続。",
+      "source_sha256": "c32735205f878fde39b850778a99a5ace8aff0d04afbba4d8329aca38739e371",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:3/effect_description",
+        "ability:11102/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체에 자신의 공격력 2%만큼의 냉기 효과를 부여한다. 15턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "922f1e690ae63f8a35180c76c2b234028852d09faaa7e173df094acc5c778adf"
+      ],
+      "observation_refs": [
+        "580b0b0c71c967d2fe0d094ff7e67503dcd4745689bdcf06acce9ac2391bd3fe",
+        "bb06024a382e870c6fa5708c2dc3e5a21326b95a6800e04e369fcac51e693444"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bc11437169c6052808ceec95e99c860b45cc29e79edbdb977c68c84064d86e0a",
+      "source_jp": "戦闘開始前、敵全体に自身の攻撃2.5％分の寒気効果、15ターン継続。",
+      "source_sha256": "eabd8a83ae06c33ebaa3f6d670ad4871dcfc3e9b95867cd6071efbab5a945c56",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:5/effect_description",
+        "ability:11102/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체에 자신의 공격력 2.5%만큼의 냉기 효과를 부여한다. 15턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "922f1e690ae63f8a35180c76c2b234028852d09faaa7e173df094acc5c778adf"
+      ],
+      "observation_refs": [
+        "8422af8d9830cadb8baae7300e57778ab1da42144b94c1c773861c9ca5d1f7fe",
+        "d882f17f55046127087dc82b9221eec44b458bbd09872af6fb0a5e47de3ccb64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d2977ac97aeb3165c0af0917dc055de312220157ecd52bba97ef72b64d7d9cd",
+      "source_jp": "戦闘開始前、敵全体に自身の攻撃4％分の寒気効果、15ターン継続。",
+      "source_sha256": "b7e5cd66b555205361a085e3db252167f016d333c83ecc677182fc0e28235ebb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체에 자신의 공격력 4%만큼의 냉기 효과를 부여한다. 15턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "922f1e690ae63f8a35180c76c2b234028852d09faaa7e173df094acc5c778adf"
+      ],
+      "observation_refs": [
+        "e86bf42211db10b2be2d4c54e425ffb44c24c9aea1f7123867a4e6f9a7eb6bb3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6837911e5efa9bdd37684bb773603c07ebd069773f1285bd7e50d14236b30d20",
+      "source_jp": "寒気",
+      "source_sha256": "aaee0d1f7bc52f0d53bbd00dde8e723a91a7869474e228047ca3932270947603",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11102/level:1/effect_name",
+        "ability:11102/level:10/effect_name",
+        "ability:11102/level:2/effect_name",
+        "ability:11102/level:3/effect_name",
+        "ability:11102/level:4/effect_name",
+        "ability:11102/level:5/effect_name",
+        "ability:11102/level:6/effect_name",
+        "ability:11102/level:7/effect_name",
+        "ability:11102/level:8/effect_name",
+        "ability:11102/level:9/effect_name"
+      ],
+      "translation_ko": "냉기",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaee0d1f7bc52f0d53bbd00dde8e723a91a7869474e228047ca3932270947603"
+      ],
+      "observation_refs": [
+        "006349b186fc8a4315363fea7831ad4e3b2a00070c010d5f673e5b053cd87b9a",
+        "0b3f39594968849aa0d7d44797dfec925adaa9730ba9ff3312cb0352625f3bc7",
+        "1477cc22b6bc4afcfbf345456ae7741c2ed7b542ddc2c417ef28f4c59bd1259e",
+        "361dab35cc6a2d11d996dc9f21c448d9d5082aba32e078572307d6aa54a50ca8",
+        "40537d63e17a890d8532e0db31a0fc90bb49255e431a1fc344a11ef8b0bb5e42",
+        "5dfd53a6c048ba15b6d398f5c4b83b546335eb609b362e45336beba00d5f6017",
+        "a3b2559bf965fde003b00640f543b812b0d72c6a803a422ff556cba15312f2cc",
+        "c41116de79e3246c83d90a6ed31e41702d4e838d8d234731d65e60d571dde8bc",
+        "c67f415da3ff9035628f51953df331f37c0de6ae99fb08ec96534422c644e06e",
+        "cfaea9da67453c42c154d891d0179941a3c151e81c31005604aabdc3503ac6bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fd5c7c7b93f416ffebb5732f0d455b7f164fd03ce5bb95cb5aa6a915345df5bd",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+8％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "e4d5b9c9619af26d8f18ca2295d13d603bbd3deb6eaeda17615ba340128afbc4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:8/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +8%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "2e34d2a7ca9a5d6e633fe6eec174c2cb4a007a731a4d04f4ab2635bcc81b4c9d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76f11649765f1295bd25dd61f66058b1ae1d03603a130a3e5da4f0922706cad2",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+5.5％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "523c2da36866e7d5d26f75ea8836e4ace93e7e8151e0ecbcd1fc40a25d9a44ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:4/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +5.5%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "30bd8c2e9cfcf3d8a2fc419496c7806f96641b574a71cefbb94026c63fe71387"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7da3d9636002f0db477336f19098b6111197fcb7c7a05f0ae1ce031bbd040c47",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+4％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "3f040e281d2bf8b2d01ee35e4b44e16b133076f6bed9772a19bd69c7ac56a60a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:1/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +4%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "41c570b39a7a2835f4098ae012d2e76e600302ce1c73591aac66cbeaca26ba1d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf9c44919893f5a9654ad9fc8ee4f9f6782878b87425fd3e442a0716e46ad48f",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+9％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "37f61bf5dcbae0ec8320e2c73c9311f1ffc10c3fad113b7587fab6bda0b39e48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:9/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +9%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "475d0d6e8b9e32119b2a43692b726c4b8ac1cd2e35fbd7348bca67bb212b76f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "db9d92d3f5d03365f0a3deca23f78cf81cc1e06fed11a8aaf71460c14b0ed005",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+5％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "ec8eb2981522f0d364528ef19834ab0be7867a3cece0d78737e9162a8f1363d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:3/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +5%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "48006167caa6ae05062f3e5efc7ca31be3d2b19754baa54705f9c3863896e8a9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2c35543b5b37e9155f382eef18259c25ea85ed1481a9e7525f312758ef045e3f",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+10％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "c907b559aee89de9108735657d252cd0165709edb748f6edc8153e5d65f6e04b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:10/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +10%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "7dfaf4d0f70901283abd6581b808192db9574fc466e10d703fc919cee0bce396"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f1ec463a093e362e3a2b595a42eefd0ccb93e709174e7402d59d9c47964ab400",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+6％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "a1bb23af24fa4818de1284d485634752d13f65f38d013519065047c33a799cfa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:5/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +6%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "87fea2e42df3e1d321ba4433efb7b72df46a0a34c5c9d7fc7a13ebc42d727221"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "82fa82bca0c22db4e369fb9e3c53b607cb91cb6f5190bfa05a9a8fa9fd40ce78",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+6.5％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "66d89309af7d586c17893866d9d8db5a0af8b6b4260b96896a2faccb81a3ddcf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:6/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +6.5%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "9604d98296bf6971ec051b619d28616d2c3949504f4c65feddacf945da7e1c82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "474e6b8f67c72e6674d4af12f37110e32ab2f515cc07997afaeed566a06ec4b3",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+4.5％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "3bb6545b9cf74861946bed2e3b378d4dffd952154cfb783d6b9e08720b88cd45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:2/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +4.5%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "9dd86b51371a271c588798adbf4f9225ee3b46f4290103393740dd9f85465f55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b1bb31b36bf3600bdfe28c499b586ab390beaa288676ac49c4adea4dc2aabaf0",
+      "source_jp": "効果範囲の味方の攻撃と防御それぞれ+7％、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。",
+      "source_sha256": "9b46f0194b514e2aab2367e9ecd649689196be9cec84c12a45a6816419ff4d8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:7/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군의 공격력과 방어력이 각각 +7%, 10턴 동안 지속된다. 아군 중 같은 클래스가 3명 이상인 경우 효과량이 2배, 5명 이상인 경우 효과량이 5배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4301cc57af4c1260f7c9bf97dafb2ceb7ca5321843c069d424928f53474d8b98"
+      ],
+      "observation_refs": [
+        "e63f10a258e14715c0f4bc5cc48aa288fa6857b2eadce6f4dd3f37b231a95db7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bbfc58e706e924dd14f50a434e4713639e4af06c85180279a7adb029411bd43f",
+      "source_jp": "効果範囲の味方に対象の最大体力1.3％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果2個解除。",
+      "source_sha256": "f5d29142df11365b0bc2741b7e7c48f6deca786704aa5c3c552c1eff98cee49f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:7/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1.3％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "034f8600db0439d054bf4101cbd57910a0821fd2e91ddb12329e9cce668735ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.3",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cf77476f2e36f3893f3b1703d8ec32899f1b281164b036a2be2f0c7e836a7717",
+      "source_jp": "効果範囲の味方に対象の最大体力0.9％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果1個解除。",
+      "source_sha256": "e1be346646bc438320fbf662a8d44669d0928751e28d2b7d1438e4f3bb8b80c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:3/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 0.9％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "110e80fa96357869c9e693f8022efe95810ce03582f2fa6d2c32677c521deb00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.9",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2bb5c2021dde71c597386649ac42a19651100388423e1481fa909f2b34645e44",
+      "source_jp": "効果範囲の味方に対象の最大体力1.6％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果3個解除。",
+      "source_sha256": "50053eaa725d96bfd1690555ea736e7cac252094854dc264dc97c7fb38c173a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:10/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1.6％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "70f33eeee27c1ac1337342308abb841617057a42fc489a9c276897d3ee9a9344"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.6",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5e66daf9e35add73de557c6a416abd35455a605c12dce4677ec86306b73d9da1",
+      "source_jp": "効果範囲の味方に対象の最大体力1.2％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果2個解除。",
+      "source_sha256": "2080b0f37796cb5f6c237d29c3794bb697cd91639f49ca90a3fa72d1349982d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:6/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1.2％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "1366ee0fbf167121e9696893fa4f82689a83765de4e0a658cf8e384df347516c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.2",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9b9b18055740262cc5198929c52e1e49b46807a7a0debef20395162ff228c428",
+      "source_jp": "効果範囲の味方に対象の最大体力0.7％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果1個解除。",
+      "source_sha256": "63e72fa1414f1a2064357a81692b2715d2cd812d389590fb9041ce26b4483645",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:1/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 0.7％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "57c7b2be8adbe372b89010be86f19a1577363fe7fb6706d37cc4d5d0579bba6c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.7",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "728f4efb7b9380928c357095eeddcb671606db85a8fc0b236786a76141721b6f",
+      "source_jp": "効果範囲の味方に対象の最大体力0.8％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果1個解除。",
+      "source_sha256": "02bbd3ce50c8aa2a58257116a48283aece3ad2cc0d8e171d8483209b94a396b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:2/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 0.8％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "64a373a62c538d1592490ab38f698dc56c5eaf514993f59343018ddd3090d6fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.8",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5c89b9cf92fa0d5151c3cc4b5aadd1f6b746d03e226ba77f3d6fc7e227c574f8",
+      "source_jp": "効果範囲の味方に対象の最大体力1.5％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果3個解除。",
+      "source_sha256": "263268bebea18f157d1291313204cb54ee7611e28015872470cba3fd04d83aa4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:9/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1.5％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "6d4982853aeba867f4f7293997b44af96a81eaa13825dce7011adfd335e8d11d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eef43932b6862d3aa01a09cbf2eaab62e131453f57e47bc2a33c53f829d56171",
+      "source_jp": "効果範囲の味方に対象の最大体力1％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果1個解除。",
+      "source_sha256": "7fb51e64f2130b40ec690e376e6667bb7020b28b75019257b0056e0a80a44a3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:4/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "978bff0bab041ee1e8e415872896e2c50addf235e9d1375906ff051a05d515b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "152cb9f8eb7cb903107b167c666b594ccf0edc4f96db2b10a4e931a20bc9da96",
+      "source_jp": "効果範囲の味方に対象の最大体力1.4％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果2個解除。",
+      "source_sha256": "c4ce74ab16a314c4b27d8f397516b26582792bf01562cea31d3081afa8bf52bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:8/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1.4％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "9a8e1ddfbad58dec01e74fc988dfe44bcfbe71ec223cb48980b3fd147bb358da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.4",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8da90049d99961350efe2f7a9638cb9be89a7624bf00dc9cac8a5be8eef881d",
+      "source_jp": "効果範囲の味方に対象の最大体力1.1％分の継続回復、10ターン継続。味方に同じクラスが3人以上いる場合、効果量2倍、5人以上いる場合、効果量5倍。さらに継続被害効果2個解除。",
+      "source_sha256": "47ceac4391d6827298c9ed7c2367bbb6d3a2113acc94c60c005752cccb99ee75",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11102/level:5/effect_description"
+      ],
+      "translation_ko": "효과 범위 내 아군에게 대상 최대 체력의 1.1％만큼 지속 회복, 10턴 지속. 아군 중 같은 클래스가 3명 이상인 경우 효과량 2배, 5명 이상인 경우 효과량 5배. 추가로 지속 피해 효과 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e833ddba3da6e7e8752561306fb426b8833de6e929d1a727808f8c3a47ed6059"
+      ],
+      "observation_refs": [
+        "d17d1c9a183caec86c4eb6de932861091b99d9e7590bd4aa377f6527ff3d8f23"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.1",
+          "10",
+          "3",
+          "2",
+          "5",
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

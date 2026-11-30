@@ -1,0 +1,664 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "aa0deb674519213e3792d345eb69efc53ece70c54cfa23dde02d928ca8f087f6",
+      "source_jp": "統率された繁栄",
+      "source_sha256": "ab645ee5b504218a14cc6347684b17989c08502cfc80030fa0a24672a2bcb5fd",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12252/level:1/ability_name",
+        "ability:12252/level:10/ability_name",
+        "ability:12252/level:2/ability_name",
+        "ability:12252/level:3/ability_name",
+        "ability:12252/level:4/ability_name",
+        "ability:12252/level:5/ability_name",
+        "ability:12252/level:6/ability_name",
+        "ability:12252/level:7/ability_name",
+        "ability:12252/level:8/ability_name",
+        "ability:12252/level:9/ability_name"
+      ],
+      "translation_ko": "통솔된 번영",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ab645ee5b504218a14cc6347684b17989c08502cfc80030fa0a24672a2bcb5fd"
+      ],
+      "observation_refs": [
+        "05036595c39c589dd001ef38321d32f6ea33257f8a8c7faa920d76ab98f2f20d",
+        "1571ec93c096909d56ceeeebf45fd447b27382d7fbfad66dc615e60d4c4076d5",
+        "267d034283c91bd4c4fdc4c6b3c771466eb5e2123414459abc18328ea8010861",
+        "633d251fc66b73632e1606f1d7530c072ad2d7edfe48b3ccd52c0c6e5d9183df",
+        "965c946f340d4cf149f28b3371f3da3f6f6934f41ca11c9ca1ffb6d8e3657c39",
+        "ad6c8f542ff2298f6e145c05c5529f670cd948e0b1521ed5a82d090ecfdd2bec",
+        "cfdb50ce13514ef36f68cab4e9aed39533870d8d53547c1b4a90cd0a9ef91ed7",
+        "d097e4cfe8a8626ab43bc0c6b833fb4efa18a9e214b8dd9da39c2b56f9af96b7",
+        "e1e7af2c6cbd6f84c70e45d67c53555d153b7b3b2c1eb0588f7b436ee67944bb",
+        "e562f52669bd51c8b05b9a3ea1730e1ca297eb00b5de0ec5b7fd998b9937cfbb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "298c058bb853161a1873570cd13b45922a92478bfa65a0137092f5f77d63872a",
+      "source_jp": "ラウンド開始前、自身の会心率に応じて次の効果を14ターン付与\n会心率40％以上：3連撃、2連強撃\n会心率60％以上：4連撃、3連強撃\n会心率80％以上：5連撃、4連強撃",
+      "source_sha256": "fa6e008dc8048328835ab71a9099d5ed89aca303531cb5dc0f57399798b7f851",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:1/effect_description",
+        "ability:12252/level:10/effect_description",
+        "ability:12252/level:2/effect_description",
+        "ability:12252/level:3/effect_description",
+        "ability:12252/level:4/effect_description",
+        "ability:12252/level:5/effect_description",
+        "ability:12252/level:6/effect_description",
+        "ability:12252/level:7/effect_description",
+        "ability:12252/level:8/effect_description",
+        "ability:12252/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률에 따라 다음 효과를 14턴 동안 부여\n치명률 40% 이상: 3연격, 2연강격\n치명률 60% 이상: 4연격, 3연강격\n치명률 80% 이상: 5연격, 4연강격",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94d515be0e61cc632ea0dcc33d937fad8191d5c0ec3984e54315ca4177d1b941"
+      ],
+      "observation_refs": [
+        "028a14b332ff0904626ba9b12afe3e5a1f6a82319224e5c2a594074f6d9e8f4e",
+        "299eae5dea1ad4455ec3f6173cfe181d215d8f00f0c2fa5c202d8f3136da3072",
+        "3a379637caca0ccd1d4522e1585923d19c1ed792918f51fb297e9a169ebaff5d",
+        "573764ce3f5aceaba366b4785ba6b5aedbf492bbbc8e688202761bea3eb0ea1f",
+        "629b2da55f3134b0850298f82be269e0869a961f1d11247eb8a343e1c9079545",
+        "70e11188d5f5cfc8c4c630227f4134797fa60bfb05fb37fb7d29253af4c97092",
+        "7ac49a3ac6d9b25f328ff9282e784cb7ac154a34828222f903ae04858f7bd517",
+        "b0a5afca71a7729736426ad3dcbbba5f9444942073a91481911a4c7b4a3995cb",
+        "b56ba36546dae2a6f5ded334d38f2228fae54e3a7168b6445345532e3b7a326d",
+        "beff48d5c7210e4c09241c6af1ce3455c01164508eeddbd66a975db8595ba640"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "40",
+          "3",
+          "2",
+          "60",
+          "4",
+          "3",
+          "80",
+          "5",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4e8bf962b7e9dd9594edadf226ecf3945209d625641d0bf10521e950d84613c",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+30％、会心率+20％、50ターン継続、重複可。",
+      "source_sha256": "846dca99ba3d75e38a806ec86aaa22b5f43b7d150614dfbc388db36e0a2343c9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +30%, 치명률 +20%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "1a3e3e45c7ada2d20ecc5846a68743914b925a4b1b9cda2804dfb14221750174"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "658e60c0103dd8e1d1614790582c2571457f297644537c1972350b13c9b59743",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+26％、会心率+17％、50ターン継続、重複可。",
+      "source_sha256": "1691fd9853a41fbc176e97975854ce3a2fe5f5e422fe91e715fc254e869d1cf6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +26%, 치명률 +17%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "0ea459a0e2adb2c05b4efc3953c46dc86528287782189a838cf1592c54165252"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "17",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d1823c0fbabf544828de965538ef3b46e7585383c68689de0e2a1cc8cf1f4c04",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+22.5％、会心率+15％、50ターン継続、重複可。",
+      "source_sha256": "8bfe3265ade95b8fe476c43d50253495200944b19d811432b3cf13e551edfeb8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +22.5%, 치명률 +15%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "2a29d59068a14743bd3a082e8e2f4d81ece2b54ce5b80cdc0fe49ca11249970f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22.5",
+          "15",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "55f75319b81a721645251c14b650aec0f42b175856635c9c74795438b92eab4c",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+19.5％、会心率+13％、50ターン継続、重複可。",
+      "source_sha256": "68fceeaf6426796036b364685da6a446af9311d1da01160cd6fe210db3c84992",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +19.5%, 치명률 +13%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "2b5680e509e7251ec993f299df5e51c469d2e58d2edabcd8e7a598dd3ded0376"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.5",
+          "13",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bb2e22bdd0d6f0c07aa1d73999ad96e2782f5645368c5801127b08dffa986e2f",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+21％、会心率+14％、50ターン継続、重複可。",
+      "source_sha256": "c5dddea8011c175d0fd697911c294766c142c9a0101a3d7980c8a896b8c55d9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +21%, 치명률 +14%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "38db6b294ba6f104b0d0d8740daf13cf7fea109b62d7c99a90dc6a56a4334944"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "14",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b484a2121d5c350443c756e069823be07d72651d354bca8b42a21440f5dfa6c5",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+18％、会心率+12％、50ターン継続、重複可。",
+      "source_sha256": "9d0e0de644936133eb5b5eb4325b4b4f08807b1495300edffc1bba5e2a8c72ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +18%, 치명률 +12%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "4f7e4fb9764119e5ab561d8df0aae613245fef85b2cb7e339acb2c3a6a44d29d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "12",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8bc7e40efef49b6d73e10185af722710c4cad4eed9eae49453e8d0c1c7a83a75",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+24％、会心率+16％、50ターン継続、重複可。",
+      "source_sha256": "deb4a04d83f3680f642d7a8a065fa34141f50e4a66a4eff6f24cf684c7b8e76f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +24%, 치명률 +16%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "ab20c2c851f3f73db29f62dc5230d18423e3d6b0affa134570395b1d49b4608e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "16",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fe49fc852a09d92e48e885155af79dabdbd697052022e7b0d4c2da86cf97cae6",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+15％、会心率+10％、50ターン継続、重複可。",
+      "source_sha256": "c0fcd810ed087e7aea91685975b5715a1fcd1fe488c0d89b823ee8ea06419d81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +15%, 치명률 +10%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "dd355f9d1a4314a12435f0ca67c35024017912776b2e35cc85a879affc0f64cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "10",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "48f8e48fc5ffac368077288b30cd4cc0235d09ca011398dde978f2e07fc9d929",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+28％、会心率+18.5％、50ターン継続、重複可。",
+      "source_sha256": "68bfb4061223f28e816ec01c61a32e0d4ecfb01b7610a83356e98a5e42d26784",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +28%, 치명률 +18.5%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "fb6b86f49d9db876f5ed8613e6933b33a5d0f7d165141085dfc65a3a5f4b16e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "18.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b41ec414e077a34fa1e1bcaeab294b6a3a69f54f1ca895204adae2972f99e0bb",
+      "source_jp": "通常行動後、会心発生時、味方シューターの防御+16.5％、会心率+11％、50ターン継続、重複可。",
+      "source_sha256": "fa27369a2460f70a6ed5c4353d5407cf82f8724a71109fd529fdb9404a754042",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 아군 슈터의 방어 +16.5%, 치명률 +11%, 50턴 동안 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eac4d39dd1eb8ff8ae827141fd308f79a73d36d2c302110dc769cd132b5bd323"
+      ],
+      "observation_refs": [
+        "fbe447ae6fc0767d888d1db9b77af0c5ae77c8dc1c87899f3eb3039f0c19c4eb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.5",
+          "11",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46955faf390f0fb9b6bc6f4f2ab7097d53dc2b7c1a35b217f98e3dfefa3604f7",
+      "source_jp": "通常行動後、対象の防御-8.5％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "15cb6a25295507cf9b3f5511f204703b9f0922fbd5bad9d85c35c551dbd0b65b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -8.5%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "048825dcfbb15674d542417a670660dcddf68f556db6ac535c75eb5c96330cf5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "deb06834fdbe6e3d7608ad4b752403cb481e664a84fe7a0d4663558ad1485ca2",
+      "source_jp": "通常行動後、対象の防御-7％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "bac973dcdb9fe0dfb869a9267e4c63c4272b0c2fa8901d9829ad24331e01c1dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -7%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "07e96e94cbb47da4856ec1eea81a02957e6101db155bcfe226b99afa582d03e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d27cffbac38eb80941345ce92c83b2d4f2bddf5cf1c1032211a24746d4c24f86",
+      "source_jp": "通常行動後、対象の防御-9％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "48ca0f1cbb803591e27844507fa9ac7e332dc9d86856a88d1fc51ddf303239c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -9%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "080e5c977bf0e9abf10203a9738925f24dd9c756eb334becd93980e99b756c0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "38134c28521d3878e4d69ad503373395963b8339eb7dade87aa409eb214f90b3",
+      "source_jp": "通常行動後、対象の防御-6％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "41592c7f77b2a7ab9551d8927a469db07a0fd1adfa2b93916973c262a7371144",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -6%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "113399f0f1be5c96cd0545c19d451e21cc8499b01a8571c741ac99be4bf1a4eb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3429d76a0f769dbb417ccd91793a33cff1d7d0f8f3c9bc20462f6daaf957755",
+      "source_jp": "通常行動後、対象の防御-10％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "325043dbf794bea051f5704f334aae2ddc2f4914fd86fe88aab23a88abe0ad72",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -10%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "3014f8d82a2cd88b02160b52cef96c9d8c9b9400ad912b3b7db4541e54e3e591"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "436311761f9763432b3d199fe6a3a0f0857a1619a8b6cf08b8803c3589b0886b",
+      "source_jp": "通常行動後、対象の防御-5％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "0fcb3f7127e54c6897452c4329374cb2ef34762206a22ddd68425c1c7781974a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -5%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "6994135b65ef371f14906d25bf91cb1f2baf0c359d451ddb4f88804290246281"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c1c2862fbd19bb1e4e5f1973cf9dc46e2335de1b58b9d08a4cf90b9c60a89c18",
+      "source_jp": "通常行動後、対象の防御-7.5％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "da183aa66c09d6f7948e311d09d0b06fdcdb1ea81758856b96669c403ee76597",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -7.5%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "b2fd0dcc7a8987f6385c2bfdc0c31b047edf4934647662d1dd704a7e1e31eb98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1e946aa2ceab91706c3fac557cc6b0e165144232cda6b2a6e23263f36cca773b",
+      "source_jp": "通常行動後、対象の防御-6.5％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "70539bd7e6b65865e51971bc31a89c196971a69b31f20ee38ef06ff7bc7803c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -6.5%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "c3cd047335ebb480a0e0fa506b1818e28aaeccca99555483447ccacdfb1ba168"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c7155748f72a7ee12d969cebf751af56ad16425f67667b83be9a804a5e479a09",
+      "source_jp": "通常行動後、対象の防御-5.5％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "419c730dfb9f0217b8875725896b03f2a8c217c18cd12b9152ea81f15a9ec987",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -5.5%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "cb54d66fb256564cf0ab85a33c674907c5ab5adbf3e7c089e1f630f630e3350f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3adf6515387d78618b36f60be0a6230274af31fa0bf20d0948f8f42dd3724165",
+      "source_jp": "通常行動後、対象の防御-8％、8ターン継続。会心発生時、効果量2倍。",
+      "source_sha256": "ac46940c70d4ba646bc4fd10d297562b57db847efa72303de997f2170370945e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12252/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 방어 -8%, 8턴 동안 지속. 치명타 발생 시 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d55691e10f44a70db52f497e9554434e42d176b782f3e299e10bb683c2bf7ac8"
+      ],
+      "observation_refs": [
+        "ee14ed6170f325f9ec7e7845f4cd97b2be61baa84cb4cb31f7ab3fa33976bdc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

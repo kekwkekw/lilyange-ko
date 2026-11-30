@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "649b99c4a2f6ed203255474e47bbb4dedc456cae6c41d08d6e357f482b855ef7",
+      "source_jp": "リフレックスフェーン",
+      "source_sha256": "c1a6908f72ec934f06f89d8c9111f554e8e70608256143a02ec8a56652124f3f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11021/level:1/ability_name",
+        "ability:11021/level:2/ability_name",
+        "ability:11021/level:3/ability_name",
+        "ability:11021/level:4/ability_name",
+        "ability:11021/level:5/ability_name",
+        "ability:11021/level:6/ability_name"
+      ],
+      "translation_ko": "리플렉스 펜",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "c1a6908f72ec934f06f89d8c9111f554e8e70608256143a02ec8a56652124f3f"
+      ],
+      "observation_refs": [
+        "06a1c56425728267ca53f3481e1ecb9c61985259add146983348cbf0eb1d9264",
+        "0ae5ae404a685e1dff157eeb032f262db59c1580badba999b19fddc6455fc58c",
+        "28b04d580e15b783bbcb3911f45755b95a6c6f749ce4a2d0bbc7a407821fadc1",
+        "363328acaf30c969a4fc0366b62c4f9517d2d3f6efe30943170ed92a63f4ae13",
+        "68f6d93c1f4b1a9b0c6d466c1210a58018bfbf571a3076a694027260cd9e3a69",
+        "bc46f5c6952d9a283abd830d90e8cde7c390c3e5a90aa3fe045668296a41f623"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b09262b28fe42025830ad98a3727507835c62d22f3aabca8d3387b3e06d6a70",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身がこのラウンド中に受けた合計ダメージの40％分の通常追加ダメージ、自身に自身の防御150％分の回復。\n[クールタイム：40ターン]",
+      "source_sha256": "c9bb8327cf3116f7e8e3fa86a4ddb493d91307d8c2dfcbe75d563cc9a238bbab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11021/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 또한 해당 적에게 이번 라운드 동안 자신이 받은 총 피해의 40％만큼 일반 추가 피해를 주고, 자신의 방어력 150％만큼 자신의 체력을 회복.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "50d681809af83735fc9385fe2af692616e1370c0b8ca122f000f526dbb9e297a"
+      ],
+      "observation_refs": [
+        "179a46c5cf95026a38bd35372ee22c0ad9702360baaece4f734580dbb2559578"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "40",
+          "150",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d817b50f5bf96139514c9a72e6963b2121baf50e63934ee3b3caa8ef4b443c35",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身がこのラウンド中に受けた合計ダメージの80％分の通常追加ダメージ、自身に自身の防御400％分の回復。\n[クールタイム：40ターン]",
+      "source_sha256": "206e91fe466cf9c20f69996d33ce30103eda8d8d86ae75f8f4ed048405afcf1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11021/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해. 또한 해당 적에게 이번 라운드 동안 자신이 받은 총 피해의 80％만큼 일반 추가 피해를 주고, 자신의 방어력 400％만큼 자신의 체력을 회복.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "50d681809af83735fc9385fe2af692616e1370c0b8ca122f000f526dbb9e297a"
+      ],
+      "observation_refs": [
+        "4f0f7fee6eb7148e176dbb378008501230a1eaa220061806f3ddfbc32787e851"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "80",
+          "400",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "805a4741d21dfe99f16924dd3ece9f82c114a181bce7f14ca6aa839ea249754d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身がこのラウンド中に受けた合計ダメージの70％分の通常追加ダメージ、自身に自身の防御350％分の回復。\n[クールタイム：40ターン]",
+      "source_sha256": "d7aaffa18a89a0d48ece82cc7ef9b562310defd71a054247213c2104977f4b8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11021/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 또한 해당 적에게 이번 라운드 동안 자신이 받은 총 피해의 70％만큼 일반 추가 피해를 주고, 자신의 방어력 350％만큼 자신의 체력을 회복.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "50d681809af83735fc9385fe2af692616e1370c0b8ca122f000f526dbb9e297a"
+      ],
+      "observation_refs": [
+        "5d136a04c009be7382f84d7988544ea055af3a3facfe4f9a25fa3f78fcc700ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "70",
+          "350",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2564fb3c956497d6252cf5f936cfab080e1b1b7c662e91787ab8a2ce90aa6cfc",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身がこのラウンド中に受けた合計ダメージの60％分の通常追加ダメージ、自身に自身の防御300％分の回復。\n[クールタイム：40ターン]",
+      "source_sha256": "82e58fa3e4ea711d4b85f8c1bd9530218cd115f95b68297c96f21d511a21a4a6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11021/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 또한 해당 적에게 이번 라운드 동안 자신이 받은 총 피해의 60％만큼 일반 추가 피해를 주고, 자신의 방어력 300％만큼 자신의 체력을 회복.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "50d681809af83735fc9385fe2af692616e1370c0b8ca122f000f526dbb9e297a"
+      ],
+      "observation_refs": [
+        "700a21724c1c636bc8a316290da4baf8b31e20d6bb7106f7f3118f8c381f6818"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "60",
+          "300",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2057c8d895d9ab76f160aef4ab7cde00f8625505cad190b3286f89b93aca6f3",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身がこのラウンド中に受けた合計ダメージの50％分の通常追加ダメージ、自身に自身の防御250％分の回復。\n[クールタイム：40ターン]",
+      "source_sha256": "e1f85ccc025df81318413a2a6f026e8e8987206e7570ae41c37c6315c743d3b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11021/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 또한 해당 적에게 이번 라운드 동안 자신이 받은 총 피해의 50％만큼 일반 추가 피해를 주고, 자신의 방어력 250％만큼 자신의 체력을 회복.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "50d681809af83735fc9385fe2af692616e1370c0b8ca122f000f526dbb9e297a"
+      ],
+      "observation_refs": [
+        "8ddd0a37cf5adfa66d4dc9f880ae3c8cdc491cd0c38ddea4261f685cdad6713d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "50",
+          "250",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2bd0faa075637df8477ca2f5d41ad81b9aaa37cfdeb61771f8884eea004d35e8",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身がこのラウンド中に受けた合計ダメージの45％分の通常追加ダメージ、自身に自身の防御200％分の回復。\n[クールタイム：40ターン]",
+      "source_sha256": "c8d0ce3c25c5fac469130435688d7af487f6ef1c8351bc14b2dabca889329f7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11021/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 또한 해당 적에게 이번 라운드 동안 자신이 받은 총 피해의 45％만큼 일반 추가 피해를 주고, 자신의 방어력 200％만큼 자신의 체력을 회복.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "50d681809af83735fc9385fe2af692616e1370c0b8ca122f000f526dbb9e297a"
+      ],
+      "observation_refs": [
+        "f51c1369f91a6998ed5a017d686acf414d83bd78e09be5c6e10f404d97d82959"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "45",
+          "200",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

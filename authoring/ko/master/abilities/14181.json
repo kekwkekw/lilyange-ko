@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "cdc689717988f17c769ff283f18b70e778f6b8f66d0cda279cbcffa59acf7974",
+      "source_jp": "浄祓神楽",
+      "source_sha256": "13304cdc446bd2ae9c3fb80cca47cd932e4565b15843d95f5b08c3d9c63b21c2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14181/level:1/ability_name",
+        "ability:14181/level:2/ability_name",
+        "ability:14181/level:3/ability_name",
+        "ability:14181/level:4/ability_name",
+        "ability:14181/level:5/ability_name",
+        "ability:14181/level:6/ability_name"
+      ],
+      "translation_ko": "정화의 카구라",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13304cdc446bd2ae9c3fb80cca47cd932e4565b15843d95f5b08c3d9c63b21c2"
+      ],
+      "observation_refs": [
+        "25dbacc5fdf6e901c5d3128a9caa3a8b31bf756d6e85fe417a256d493003a881",
+        "397b7e0943189af97950e78346a60fb3b3726b4ba9dbe736a12f07fcd8c673e0",
+        "9676cc44544a1f60964dc6a258f6f5e7c986430456d09c99c194d2e774694c82",
+        "9de1a98f1e8e38d0de204fb59c662e04ed643e72e04dbddd1b8439ef60259cbf",
+        "b744ce72b2f60cab1f0c38cbfd1d2f32f62c8e1f646c587acfdd68a5472f73d8",
+        "c347362bd207a6835c303a34391296496beeb76e5171aa43685412a85d7ef54c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d31aa19000e0580ba69a4bf6ffeb97ba814423c535b8fa5c6826bc4616503ab4",
+      "source_jp": "ルナストライク前、自身の体力を最大体力の10%分回復。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の体力が80%以上の時、自身の攻撃150％分の直接追加ダメージ×1。\n体力が100%の時、追撃回数+2。\n[クールタイム：50ターン]",
+      "source_sha256": "36b08e57aeac0883bbf089b9228aea663d2406abf392ab04c55ac366d96231af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14181/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 체력을 최대 체력의 10%만큼 회복.\n적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 자신의 체력이 80% 이상일 때, 자신의 공격력 150％만큼의 직접 추가 피해×1.\n체력이 100%일 때, 추격 횟수 +2.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f75d09218772e1ac3a547852a43fee27156bcf3115b5c14c6c4507a8b88f1ec1"
+      ],
+      "observation_refs": [
+        "415f49282eaac3c3470d4c56f8ef409b4585342d77a3555c1499d7987b3e7b57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "200",
+          "80",
+          "150",
+          "1",
+          "100",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e99cb9465677b10b68a177b2bdb3a9aa2b4c943aea95504096b7b65f9240593",
+      "source_jp": "ルナストライク前、自身の体力を最大体力の10%分回復。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の体力が80%以上の時、自身の攻撃100％分の直接追加ダメージ×1。\n体力が100%の時、追撃回数+2。\n[クールタイム：50ターン]",
+      "source_sha256": "3e74fcbce3c49c4c146286385cac08abd8b6765fb35770a81425c2fd3e5857d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14181/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 체력을 최대 체력의 10%만큼 회복.\n적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 자신의 체력이 80% 이상일 때, 자신의 공격력 100％만큼의 직접 추가 피해×1.\n체력이 100%일 때, 추격 횟수 +2.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f75d09218772e1ac3a547852a43fee27156bcf3115b5c14c6c4507a8b88f1ec1"
+      ],
+      "observation_refs": [
+        "4280476c29424dd867910cc60c4f1b47c8ecff05a04ae77dfc2d9acf948a4f85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "150",
+          "80",
+          "100",
+          "1",
+          "100",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "78b6aea3d2faf6895044307e22d0390877f713f565df7629142e4d3e3488f913",
+      "source_jp": "ルナストライク前、自身の体力を最大体力の10%分回復。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の体力が80%以上の時、自身の攻撃120％分の直接追加ダメージ×1。\n体力が100%の時、追撃回数+2。\n[クールタイム：50ターン]",
+      "source_sha256": "7465ac80d7e976d74803d2341f79ff3cc9dedcd6d125785374fda35c7497a210",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14181/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 체력을 최대 체력의 10%만큼 회복.\n적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 자신의 체력이 80% 이상일 때, 자신의 공격력 120％만큼의 직접 추가 피해×1.\n체력이 100%일 때, 추격 횟수 +2.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f75d09218772e1ac3a547852a43fee27156bcf3115b5c14c6c4507a8b88f1ec1"
+      ],
+      "observation_refs": [
+        "5416ca517c6037dfc8ad6cbab1bfef2327a21b9ec061c35fe192ec81ea7066ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "170",
+          "80",
+          "120",
+          "1",
+          "100",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "21acb5af4915d477765ddd0147b245690f4e14cb81e5bddf028bb5f6afa71279",
+      "source_jp": "ルナストライク前、自身の体力を最大体力の10%分回復。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の体力が80%以上の時、自身の攻撃130％分の直接追加ダメージ×1。\n体力が100%の時、追撃回数+2。\n[クールタイム：50ターン]",
+      "source_sha256": "9a0f93a711e444d770c5e5884c955c1649e8328a81347b022725a3881ad20e30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14181/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 체력을 최대 체력의 10%만큼 회복.\n적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 자신의 체력이 80% 이상일 때, 자신의 공격력 130％만큼의 직접 추가 피해×1.\n체력이 100%일 때, 추격 횟수 +2.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f75d09218772e1ac3a547852a43fee27156bcf3115b5c14c6c4507a8b88f1ec1"
+      ],
+      "observation_refs": [
+        "b24f172cdfeb4cba57f92c99a5df21aa0f36c654fa5af4026ae0bba09425a5d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "180",
+          "80",
+          "130",
+          "1",
+          "100",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28dbb0fe0b3e0295966ef59d9daa3d65554852938786ef1c044d088133873c19",
+      "source_jp": "ルナストライク前、自身の体力を最大体力の10%分回復。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の体力が80%以上の時、自身の攻撃140％分の直接追加ダメージ×1。\n体力が100%の時、追撃回数+2。\n[クールタイム：50ターン]",
+      "source_sha256": "2df8331cdaa5884282835794a852d95b8ec7f2d521f13f326c7e2c82c0660254",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14181/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 체력을 최대 체력의 10%만큼 회복.\n적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 자신의 체력이 80% 이상일 때, 자신의 공격력 140％만큼의 직접 추가 피해×1.\n체력이 100%일 때, 추격 횟수 +2.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f75d09218772e1ac3a547852a43fee27156bcf3115b5c14c6c4507a8b88f1ec1"
+      ],
+      "observation_refs": [
+        "d0ec2547072be72baeb76a91e0de05e31dbae3a8f834154848c0278c5b3c58e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "190",
+          "80",
+          "140",
+          "1",
+          "100",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "73bb47f1c20df8873229eac8aac50b6799f84d317c92b8bd53ac34ff72d08adc",
+      "source_jp": "ルナストライク前、自身の体力を最大体力の10%分回復。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の体力が80%以上の時、自身の攻撃110％分の直接追加ダメージ×1。\n体力が100%の時、追撃回数+2。\n[クールタイム：50ターン]",
+      "source_sha256": "1fef2d1f98ec19b199728e28fea82122b09ead604f5c8f0074c1ff0a7bc0e7bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14181/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 체력을 최대 체력의 10%만큼 회복.\n적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 자신의 체력이 80% 이상일 때, 자신의 공격력 110％만큼의 직접 추가 피해×1.\n체력이 100%일 때, 추격 횟수 +2.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f75d09218772e1ac3a547852a43fee27156bcf3115b5c14c6c4507a8b88f1ec1"
+      ],
+      "observation_refs": [
+        "d9ff5718cdf15b8ad762438b2796471cef245b1229f68de665e6b66cb090199e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "160",
+          "80",
+          "110",
+          "1",
+          "100",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

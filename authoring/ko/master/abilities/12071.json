@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "685308697248c6e2113859d95cc3ecbf1b67109be1fc003e1360903287e04c30",
+      "source_jp": "CEOサクリファイス",
+      "source_sha256": "94d8fcf6bb0ab7a2b3d57c0b82ddab586df4bd4e27b333c5325294c9defe9f32",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12071/level:1/ability_name",
+        "ability:12071/level:2/ability_name",
+        "ability:12071/level:3/ability_name",
+        "ability:12071/level:4/ability_name",
+        "ability:12071/level:5/ability_name",
+        "ability:12071/level:6/ability_name"
+      ],
+      "translation_ko": "CEO 새크리파이스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "43d23482d9ad65aaf38e56d60f3c7927f5a3dc21e73711eddf8d6b15759c4bad",
+        "54725dbd35afc2d71eb6b990bbc1994a377a2cf63962fe90315f529cc5d313e4",
+        "5a8367c4be39c02f12007f4d6f2fbe440f35686e540f442080b666fe3ebf16d7",
+        "690477903fd6e77fb02040cef39428bec8004159b595465e21fa44d366167aa2",
+        "89db1914b4dc1909e922f0e09e0bc34d51254a9eba4723300931b664bb5d390f",
+        "ba9fad4ad3bd2781a4174491e06498159aa8b481b74d8128e132ed3f77eab117",
+        "e442bbebe2738062cea8182407ecea76cffdbd785d123d052d258ffb0aef623e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "52cc156a91ae748cdba9a4f8e81b1bff24ab59c3eadc919dd4c30a972eb00383",
+      "source_jp": "CEOサクリファイス",
+      "source_sha256": "94d8fcf6bb0ab7a2b3d57c0b82ddab586df4bd4e27b333c5325294c9defe9f32",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12071/level:1/ability_name",
+        "ability:12071/level:2/ability_name",
+        "ability:12071/level:3/ability_name",
+        "ability:12071/level:4/ability_name",
+        "ability:12071/level:5/ability_name",
+        "ability:12071/level:6/ability_name"
+      ],
+      "translation_ko": "CEO 새크리파이스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "43d23482d9ad65aaf38e56d60f3c7927f5a3dc21e73711eddf8d6b15759c4bad",
+        "54725dbd35afc2d71eb6b990bbc1994a377a2cf63962fe90315f529cc5d313e4",
+        "5a8367c4be39c02f12007f4d6f2fbe440f35686e540f442080b666fe3ebf16d7",
+        "690477903fd6e77fb02040cef39428bec8004159b595465e21fa44d366167aa2",
+        "89db1914b4dc1909e922f0e09e0bc34d51254a9eba4723300931b664bb5d390f",
+        "ba9fad4ad3bd2781a4174491e06498159aa8b481b74d8128e132ed3f77eab117",
+        "e442bbebe2738062cea8182407ecea76cffdbd785d123d052d258ffb0aef623e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e64878fad30474790e59af3d82b9dfc330f9cdcec7a0515b6ec1b027c619af64",
+      "source_jp": "相手のバフが4個以上の場合、自身の攻撃を60％アップし、相手のバフを全て解除。自身の攻撃160％分のダメージ。さらに対象に自身の攻撃36％分の通常追加ダメージ。相手がマーキング状態の場合、追加ダメージの回数10倍。\n[クールタイム：40ターン]",
+      "source_sha256": "ebbc1e4b4609fe8f627d2f774aa226f31ecac0d8f7a6e9ac8bcb5a286d6c14ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12071/level:2/effect_description"
+      ],
+      "translation_ko": "상대의 버프가 4개 이상인 경우, 자신의 공격을 60％ 증가시키고 상대의 버프를 모두 해제한다. 자신의 공격 160％만큼의 피해를 준다. 또한 대상에게 자신의 공격 36％만큼의 일반 추가 피해를 준다. 상대가 마킹 상태인 경우, 추가 피해 횟수가 10배가 된다.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58abf4cbce016965f152d6abf9116b1e40d048346dc32ce6df923859d82c7fc4"
+      ],
+      "observation_refs": [
+        "15bc93ae1c6207f1551f2dd93f3799413abe50e9271efab0f2caa1b2179eecb7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "60",
+          "160",
+          "36",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "807192a5fa48c7909c381e60721d87359d94af91f773edcc201c0f7cc8d04edb",
+      "source_jp": "相手のバフが4個以上の場合、自身の攻撃を80％アップし、相手のバフを全て解除。自身の攻撃180％分のダメージ。さらに対象に自身の攻撃48％分の通常追加ダメージ。相手がマーキング状態の場合、追加ダメージの回数10倍。\n[クールタイム：40ターン]",
+      "source_sha256": "93018c6c46d0ba44e5395dd04d771261e448d5040ec7ead9972a91020a56701f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12071/level:4/effect_description"
+      ],
+      "translation_ko": "상대의 버프가 4개 이상인 경우, 자신의 공격을 80％ 증가시키고 상대의 버프를 모두 해제한다. 자신의 공격 180％만큼의 피해를 준다. 또한 대상에게 자신의 공격 48％만큼의 일반 추가 피해를 준다. 상대가 마킹 상태인 경우, 추가 피해 횟수가 10배가 된다.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58abf4cbce016965f152d6abf9116b1e40d048346dc32ce6df923859d82c7fc4"
+      ],
+      "observation_refs": [
+        "53e842098eef10c3ecf77cf3f3e9306ff8fb6e9cf70889be5d3a3152aa090509"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "80",
+          "180",
+          "48",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "923d6a2ecec9256732b7ba10912eaf7413f33b10b974367bb7371fdf1dace8c3",
+      "source_jp": "相手のバフが4個以上の場合、自身の攻撃を100％アップし、相手のバフを全て解除。自身の攻撃200％分のダメージ。さらに対象に自身の攻撃60％分の通常追加ダメージ。相手がマーキング状態の場合、追加ダメージの回数10倍。\n[クールタイム：40ターン]",
+      "source_sha256": "1f370f4a878707765e10ce6a5e5978a3820cc4dd71c7a93c87b7f41c5fd16bc9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12071/level:6/effect_description"
+      ],
+      "translation_ko": "상대의 버프가 4개 이상인 경우, 자신의 공격을 100％ 증가시키고 상대의 버프를 모두 해제한다. 자신의 공격 200％만큼의 피해를 준다. 또한 대상에게 자신의 공격 60％만큼의 일반 추가 피해를 준다. 상대가 마킹 상태인 경우, 추가 피해 횟수가 10배가 된다.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58abf4cbce016965f152d6abf9116b1e40d048346dc32ce6df923859d82c7fc4"
+      ],
+      "observation_refs": [
+        "9e6c5c3320c04ceb24543807f4c2378dee1c8bb44c1d3946194d9fe5f949b47e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "100",
+          "200",
+          "60",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "36536587053c791fa475973b5c7d0ba44d0a0322d4e6360b095efa7ee84ba333",
+      "source_jp": "相手のバフが4個以上の場合、自身の攻撃を70％アップし、相手のバフを全て解除。自身の攻撃170％分のダメージ。さらに対象に自身の攻撃42％分の通常追加ダメージ。相手がマーキング状態の場合、追加ダメージの回数10倍。\n[クールタイム：40ターン]",
+      "source_sha256": "259898fc0ee0c16f19f197b50c29b4fc143c233cbd380dcefb9ac77bf4c654e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12071/level:3/effect_description"
+      ],
+      "translation_ko": "상대의 버프가 4개 이상인 경우, 자신의 공격을 70％ 증가시키고 상대의 버프를 모두 해제한다. 자신의 공격 170％만큼의 피해를 준다. 또한 대상에게 자신의 공격 42％만큼의 일반 추가 피해를 준다. 상대가 마킹 상태인 경우, 추가 피해 횟수가 10배가 된다.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58abf4cbce016965f152d6abf9116b1e40d048346dc32ce6df923859d82c7fc4"
+      ],
+      "observation_refs": [
+        "a65e481bc93ee69f4b11ad85a0b9ab26e1110edc9242875c9657b6142ab940ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "70",
+          "170",
+          "42",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c248856241e8770b8042a7349944f52205486e4afc78dde7adcb9c79d10c8b8c",
+      "source_jp": "相手のバフが4個以上の場合、自身の攻撃を50％アップし、相手のバフを全て解除。自身の攻撃150％分のダメージ。さらに対象に自身の攻撃30％分の通常追加ダメージ。相手がマーキング状態の場合、追加ダメージの回数10倍。\n[クールタイム：40ターン]",
+      "source_sha256": "b823979a1b7b4f954393d73ec5fac86cbd657f9f9545b7cb7e7e26664a32fd80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12071/level:1/effect_description"
+      ],
+      "translation_ko": "상대의 버프가 4개 이상인 경우, 자신의 공격을 50％ 증가시키고 상대의 버프를 모두 해제한다. 자신의 공격 150％만큼의 피해를 준다. 또한 대상에게 자신의 공격 30％만큼의 일반 추가 피해를 준다. 상대가 마킹 상태인 경우, 추가 피해 횟수가 10배가 된다.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58abf4cbce016965f152d6abf9116b1e40d048346dc32ce6df923859d82c7fc4"
+      ],
+      "observation_refs": [
+        "b3e53930f47bb20df10ef26a0d562942d6df4367f9d27306ed2f3597919b12ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "50",
+          "150",
+          "30",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "12a77b32f3ad67178678dafd6d233f26dc17503168061e01e799f46da1ae4ec4",
+      "source_jp": "相手のバフが4個以上の場合、自身の攻撃を90％アップし、相手のバフを全て解除。自身の攻撃190％分のダメージ。さらに対象に自身の攻撃54％分の通常追加ダメージ。相手がマーキング状態の場合、追加ダメージの回数10倍。\n[クールタイム：40ターン]",
+      "source_sha256": "abf7454f8ba6718a41f19240adee76ac3072eb9c2ec1246fe424fe59c83202c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12071/level:5/effect_description"
+      ],
+      "translation_ko": "상대의 버프가 4개 이상인 경우, 자신의 공격을 90％ 증가시키고 상대의 버프를 모두 해제한다. 자신의 공격 190％만큼의 피해를 준다. 또한 대상에게 자신의 공격 54％만큼의 일반 추가 피해를 준다. 상대가 마킹 상태인 경우, 추가 피해 횟수가 10배가 된다.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58abf4cbce016965f152d6abf9116b1e40d048346dc32ce6df923859d82c7fc4"
+      ],
+      "observation_refs": [
+        "dcb10b0d4d0c720d9fe05f8cd19079156c9d67923cf726efce1f4da6f1434847"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "90",
+          "190",
+          "54",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

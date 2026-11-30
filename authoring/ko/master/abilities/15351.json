@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b6185c31920c97171a00aa5709ea5cd8353a164d9bf2d2a3b1b67927eeb6caca",
+      "source_jp": "クリーピー・トリック",
+      "source_sha256": "6e62f65d135067fc0b5b30746308bf0f38369e27c82f2d1385cd71cbdd91f900",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15351/level:1/ability_name",
+        "ability:15351/level:2/ability_name",
+        "ability:15351/level:3/ability_name",
+        "ability:15351/level:4/ability_name",
+        "ability:15351/level:5/ability_name",
+        "ability:15351/level:6/ability_name"
+      ],
+      "translation_ko": "크리피 트릭",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e62f65d135067fc0b5b30746308bf0f38369e27c82f2d1385cd71cbdd91f900"
+      ],
+      "observation_refs": [
+        "11bcf4c4d27a46e0e206c8989c603d42037918365d892883cb343033ade48cd1",
+        "381b8a48d033e86b9f8efe4edbea29e120725be212913fd9977cd22e09a5eef4",
+        "483e242affd1714c26d88acd4adeb77bb5cc415a75aa0c97357a2cfcb8111699",
+        "52afa2da19acf0fa25c59db18fd35d6eaa246ff4785631a235e20232153c2d77",
+        "ad80fbdcbf655e82b7a156c9cb735e1c538c3ab18bab57eb2ebd5cd54c6afb44",
+        "bb4a7e9444e823ddf0ef964f5dd90dcf6270b84a3038f3680d6f32ca4299e00a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5298ab0649a372531b5fb34d73eb6342a615b6a43e59dcec19fe433f1c1fea77",
+      "source_jp": "ルナストライク後、支援対象にディフェンダーが3人以上含まれる場合、\n対象範囲を味方全体に拡張。\nルナストライク後、支援対象の攻撃+90%、防御+120%、会心率+25%。14ターン継続。\n[クールタイム：65ターン]",
+      "source_sha256": "2c72b951a099c131818d996a667021307c0b0cbe44a51a9c7d4194ae4c7b9cd1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15351/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우,\n대상 범위를 아군 전체로 확대.\n루나 스트라이크 후, 지원 대상의 공격 +90%, 방어 +120%, 치명률 +25%. 14턴 지속.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1909581d60d6c1381a7ee6b547e0dc030edbec299ae8cc5ccee434ba29ded7f2"
+      ],
+      "observation_refs": [
+        "0a96d4f67d9a7cc69cad8d2832798ac76c5445ed505766d701512d8a9ed81a5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "90",
+          "120",
+          "25",
+          "14",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d1497a3d02ec9a5b4dd213b22298fc60840c139d924377f8e6a007fab82b8875",
+      "source_jp": "ルナストライク後、支援対象にディフェンダーが3人以上含まれる場合、\n対象範囲を味方全体に拡張。\nルナストライク後、支援対象の攻撃+80%、防御+110%、会心率+20%。14ターン継続。\n[クールタイム：65ターン]",
+      "source_sha256": "b457b10e91b1f92b167a9ac3e639bae7fa1cb240ae2c617d8cb66e1be52299a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15351/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우,\n대상 범위를 아군 전체로 확대.\n루나 스트라이크 후, 지원 대상의 공격 +80%, 방어 +110%, 치명률 +20%. 14턴 지속.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1909581d60d6c1381a7ee6b547e0dc030edbec299ae8cc5ccee434ba29ded7f2"
+      ],
+      "observation_refs": [
+        "279372844cf038423aebd0aa1b5e85c6c515e47ceb12efb73843b8dc99e802d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "80",
+          "110",
+          "20",
+          "14",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9502db07a8544449db0d65f8941b512675ee9fd55440ad5f96292fb4dcfa785c",
+      "source_jp": "ルナストライク後、支援対象にディフェンダーが3人以上含まれる場合、\n対象範囲を味方全体に拡張。\nルナストライク後、支援対象の攻撃+120%、防御+150%、会心率+40%。14ターン継続。\n[クールタイム：65ターン]",
+      "source_sha256": "ed9bde6587766eb9e2a9f6af268cbfa40b64e7392bc3b9c039cc769e8b2c1eb0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15351/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우,\n대상 범위를 아군 전체로 확대.\n루나 스트라이크 후, 지원 대상의 공격 +120%, 방어 +150%, 치명률 +40%. 14턴 지속.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1909581d60d6c1381a7ee6b547e0dc030edbec299ae8cc5ccee434ba29ded7f2"
+      ],
+      "observation_refs": [
+        "4b1ab5d31c377fc50c86c3016285cadccb65f6b8ce1778c52861396b6ae2c42d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "120",
+          "150",
+          "40",
+          "14",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d5f9493e44f637581b94e12f0ab2b38ec13ec63060e1b090b5c78fea1213f30",
+      "source_jp": "ルナストライク後、支援対象にディフェンダーが3人以上含まれる場合、\n対象範囲を味方全体に拡張。\nルナストライク後、支援対象の攻撃+100%、防御+130%、会心率+30%。14ターン継続。\n[クールタイム：65ターン]",
+      "source_sha256": "17df47e0ed4bee21460a296add025151abe05ff35376d87666395f698a13aef9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15351/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우,\n대상 범위를 아군 전체로 확대.\n루나 스트라이크 후, 지원 대상의 공격 +100%, 방어 +130%, 치명률 +30%. 14턴 지속.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1909581d60d6c1381a7ee6b547e0dc030edbec299ae8cc5ccee434ba29ded7f2"
+      ],
+      "observation_refs": [
+        "58016f763d0643817b52077e85899a2a83f04fd43d2ce012354e8434eb08e544"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "100",
+          "130",
+          "30",
+          "14",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bbf175c4ddfc7c2bb5fcc0f5f4f963386cf127a35b9a62815fe679e5203efec1",
+      "source_jp": "ルナストライク後、支援対象にディフェンダーが3人以上含まれる場合、\n対象範囲を味方全体に拡張。\nルナストライク後、支援対象の攻撃+110%、防御+140%、会心率+35%。14ターン継続。\n[クールタイム：65ターン]",
+      "source_sha256": "b6d8d914b251e704edc65d6db37be302e2a6595a38a8c9e44cd45e0039b681cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15351/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우,\n대상 범위를 아군 전체로 확대.\n루나 스트라이크 후, 지원 대상의 공격 +110%, 방어 +140%, 치명률 +35%. 14턴 지속.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1909581d60d6c1381a7ee6b547e0dc030edbec299ae8cc5ccee434ba29ded7f2"
+      ],
+      "observation_refs": [
+        "7a63489e72a7796cc67aefa51fb2ca06c0de57dce84d9c45487680fa9433dd13"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "110",
+          "140",
+          "35",
+          "14",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a8a7c7419f10796810b8a18f7e9cc1fe9308caa8d97ec8435821e5ab0cae877f",
+      "source_jp": "ルナストライク後、支援対象にディフェンダーが3人以上含まれる場合、\n対象範囲を味方全体に拡張。\nルナストライク後、支援対象の攻撃+70%、防御+100%、会心率+15%。14ターン継続。\n[クールタイム：65ターン]",
+      "source_sha256": "afaeff364b7d3633bbf7c2d41b185470e4584d519ca98393a9d46c15a08af901",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15351/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우,\n대상 범위를 아군 전체로 확대.\n루나 스트라이크 후, 지원 대상의 공격 +70%, 방어 +100%, 치명률 +15%. 14턴 지속.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1909581d60d6c1381a7ee6b547e0dc030edbec299ae8cc5ccee434ba29ded7f2"
+      ],
+      "observation_refs": [
+        "891176b2f4ddec725004d43c1fdb1eea60edd34d134a91ccee6209bba85a9c3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "70",
+          "100",
+          "15",
+          "14",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

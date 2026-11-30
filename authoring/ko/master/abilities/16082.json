@@ -1,0 +1,922 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ff5dc1affdf8516152071d594035876898317fde61f89c0eb3c4112cd567189b",
+      "source_jp": "ワタシがAIの王者です",
+      "source_sha256": "493cc042702c37e025dd8781351c92011cc09b418017072a1b6a5381d5c29f84",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16082/level:1/ability_name",
+        "ability:16082/level:10/ability_name",
+        "ability:16082/level:2/ability_name",
+        "ability:16082/level:3/ability_name",
+        "ability:16082/level:4/ability_name",
+        "ability:16082/level:5/ability_name",
+        "ability:16082/level:6/ability_name",
+        "ability:16082/level:7/ability_name",
+        "ability:16082/level:8/ability_name",
+        "ability:16082/level:9/ability_name"
+      ],
+      "translation_ko": "제가 AI의 왕입니다",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "08779047a1d78650d5a6512b64914f1cbd715b3cfb167ec4005482eb8cacb9e4",
+        "15561c7cab2affab2ce75b67230bdaa9f042b833c8a86b17433598a903cc63fe",
+        "395ba661caa07b8a62699c97b2f726c6cc1b7639179618b8a6545fd56ea5291e",
+        "71e9d94ef9e6681842c787aab73eaa8d66b9c45ff8f08cc79b2045f48c2bd344",
+        "967080fdc145afff60d753000aeb88f356b7e092689b7c0a19d33554100a9383",
+        "a3ed5d24f56f18b2bfbd2b2a0617bc93afbfa9a67b620558970b1afeb8ca5cbf",
+        "b132427f3d20d46ef82afcee7d89e72659e103f8f8a1161488c1c9f39115fb8e",
+        "cb46fbf9dbbe61eeed6e7e84b71ba4c24a96d2ddc8e8161ef39fda2f3d95056e",
+        "cd40f1590a7d8545398e07d0a1757143edc67beea089a26358e7819cb14e713f",
+        "d5be1a7b2652609480c106b7eed0b6c987d5b9d0fdf79e8785fbacdd2dc54633",
+        "e6f0ccd868df7f1270568bd4fbc83800c523d059aa9d6b745fb6afc093058184"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f0010e2718a1987463e97642188fe10c5608b6ebefb4f449aaef39aae0b41f5",
+      "source_jp": "与ダメージアップ付与",
+      "source_sha256": "b56a88241f0a038b66f2d4f429e38de91ff5c84cdc81afda1a71e934d12c16a3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16082/level:1/effect_name",
+        "ability:16082/level:10/effect_name",
+        "ability:16082/level:2/effect_name",
+        "ability:16082/level:3/effect_name",
+        "ability:16082/level:4/effect_name",
+        "ability:16082/level:5/effect_name",
+        "ability:16082/level:6/effect_name",
+        "ability:16082/level:7/effect_name",
+        "ability:16082/level:8/effect_name",
+        "ability:16082/level:9/effect_name"
+      ],
+      "translation_ko": "주는 피해 증가 부여",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0b781183600355130d0207fef1a932fa8630b8e1a0e2d65e6cef4ca651cfdec4",
+        "31d939c68444f93d7c909733b3780b54dca6c1f99b7f172d958af12cd32432bd",
+        "766057f810333c6020a120110e6d063cea735aeb8610bcca3789a77d02d76958",
+        "8287bc32d865e192006a2c434fa0f642b4a08c7df747ffe93a0d1bdbc4effa21",
+        "93e47fb1e83438bbc66c78bba061a06c15093d28624b3538fe13124932827075",
+        "9a85ef320351c2bfbfdff44d0ad35749e6ea24b3d848a03110e92415e610ff98",
+        "aafac7f42f84a0a37ce05e7ebcbf305d517cbb9194b799d8170486111bdf10d4",
+        "be4e54fa40b2e6181113a5745ebcecc40163bfe541f9d07282701427e2cb182f",
+        "d9f78329b6bc73328fe02429a4d038be8497207e2f3d441cd65ac12a7ec10722",
+        "f3f42fdd10e724e94c6a2c9ac967da4965b1b8baf2139f26f0bfb73d5a42a0b9",
+        "f89da87ae14101f38858e81d5aa026b5a78f1920b58e6c8acfe4f432979ce96d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf79d7a3d92f8c0f0eb86b8fb596d330d9e65b01a8cc33afe7d372a8583050b1",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+18%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "9ec3251cdf3a53774368bc80913438ab3b6afb5e3b1d8e4f9c268f56d5d89548",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +18%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0589eeb23f72725ecbcbe518e2cf3820fea75c510246c99229ee5e4bc4800000"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a8912c06653374697b67a0ca10e2ee4efddf9c27e0780addfbe8bce5df3c3fb2",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+30%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "147df68fa38d85022b6aa030bbb2b7f92450c6281438b2e3a18eb4529b1bf167",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +30%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0909773bf38269b931119126c88c42a46e5521e7837ab799cb4e26f6dfe8536d",
+        "e9cdcf548a9073e291d7e6a4fc9f6102a661a00e978947fea6cc6ea98c7f03ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4033ccc31d82f415df081ba8701dcc566b1c93db81c51b2657504f28e029f8d4",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+6%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "3bafe7bd74df9b6482c42f5ed9ad568fa4893568331447618893c0b7e7525b01",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +6%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1032bcc17372903237ab34c085a0ddcd9e04861bd87f42440b0d10c2eeac1cc6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "000318362ff85a43c0bc6128b354fff16e6ef59b39d95a0b50192a96ffe9a4ff",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×1ターン短縮。",
+      "source_sha256": "63a9be23f1daa65551713ef0fa819b9cd52a7ca9c3ba9ba3e4dd7dfbde8fe3b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×1턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1478a2c72f36bdb12da42cd18eb7d291f0e7d1dfd986643ba31238406f2dd3b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3cc98831e2d4ba95a4ac980653e7cff36a0e194add020559a56d783e00b0e53",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×9ターン短縮。",
+      "source_sha256": "14dcb8ff5858e1d0b78793f9ee297ae5d5930e4aa8b26effbc438e5140471125",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×9턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "19c5d671e3e147554607d10b37543ed8de3868752f2a741a04fd64d24141f500"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f286b6035124d0d35227e738ad9f9e1d85a60cc89f436da7ba8cb0789583ac1f",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×10ターン短縮。",
+      "source_sha256": "b0bd46f874c5f17ad822b59b7612eb16abb185f7663cc4213b70694e47f71996",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×10턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "22505e2a4d8f422616ee2fd42e867563798ef51f452c93ac278a0904ead96245",
+        "387f415eefc0d52e2da9efa100d36874a16f19ef001a366a8cde1ad9bd17428e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "491d723587e51f28cf968529c0cdf75a0160ee229ef704ad9583bcbb8471c41a",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を20%回復。",
+      "source_sha256": "585118bdd95e983a59dd6c1fbb390b650140478b91fe477744891b6a189d5641",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 20% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2cb124356d211b3fc23a82be3e1b9579436ed2dcf0b6c53eaa47e3415cf14add"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "002dee7867f4e16ce8fafa64608598ab1547670099ddce16246dc748c02dd871",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を100%回復。",
+      "source_sha256": "826c6f8f679248bf8599c7ce6a2593f617312d82ddbb9ecac515bdb252a904bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 100% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "34394ef66c84b616cb77539d7b00497db4d61c1caf01897aeb4a2d869ace5128",
+        "c08439962be1448af3b832f632b15ec13f4766b07a7b1c899fa7d5b3af0a3bb6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ef87b261d59a1f12a289cf8ae6f9bec721814b9df6a17966368b7a43b82586df",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+21%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "fb1a65a0e759b84fe1143ab5623970173907191210061928b769c2a6f67cb3b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +21%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "395b3ed5bb72b65efaaf80cdf25cd963705729216e07464d416431014993e02c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "839b9f0ef115de7574c53f74db67a2247aec6f387f7b5ef0dad04f22c6048a73",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+27%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "74de4314df9ddd3183b1115b110c8a16f734d0d171e465aa71af20864870bb95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +27%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "40c05a314f34520ad89e38cb86e37f476f1296b9fd9c1227ff70207fd85cc9c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1a4eb0807e0b6ea7ad2ed9a6d772cc9574be9225d9741b28fb8df101ddf8f80f",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×8ターン短縮。",
+      "source_sha256": "7696a73b425c572342bcc56778c7a08a63e38395ce88825aacd89952c1598611",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×8턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "491c60b17439bbd69c3b5847ec46a31783f82d4c8c8404fa5588da344dda7cdb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a38bdbe7aed5d2356af5a8907e38170d2cd2f4e39867cd216e3004bf884d5107",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×6ターン短縮。",
+      "source_sha256": "fb1dc6a20719721ec7e843e4d3b62bd89ef7b97721dc7f3efa56c317ce5875a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×6턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4b8f87278260025c1197124091658cd47de6b99d882f30b618aa5a82200170fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8f155a82d633cc0dbedd4360d115eed64f5b93cca285192209c642d2d9b82b21",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+24%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "16ae417bcde5b1952d84ed37444d1f5e96ce41c2ba40969c368c8c7221162675",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +24%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "542116ab51707403715cb051298e0348ee702fc772ddc15194d5611c8f289183"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ed37eaa34e610a9f0d72e6af4b7bfa62587c6903cb11b45704658b6519c223ce",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を60%回復。",
+      "source_sha256": "159e5f3a45754bde64d21ff024f65b18ea28ae89196d722305642aecb3c3fe59",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 60% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "56d024947c91c6696ad4e9daef4a986c7f435ba458c925d2536ca473c68a6dfd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "469e6077a4d8d7c94a7a1cac967576b497f88e94021367f4de1d168134e6e46e",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×7ターン短縮。",
+      "source_sha256": "dc372a53e6467deb32c71bb2f087a6465c1df50999c3727b6beb4ac63e2aa3c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×7턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "628f0509c656b203b95afa19fb4f5598061b29c9cedad4782d019de33373b756"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6c81622378ecff7e5587f74d8d63343533d00b8563af3e77f076f8df58e5884",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を80%回復。",
+      "source_sha256": "15bc124e0217584e733cee5818b667168bd3eac1d1a9a876cd17305192d88619",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 80% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6e55b5937f1f5769bdaa02a2a4905a403a91d479d1c6a5d5205a817f66e12b33"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1ed037431dbda98f4de8a6bda4d1fa52810ddaa82abe797afcae1a04879c6eb2",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×3ターン短縮。",
+      "source_sha256": "4ee2388397dae83f8e9257290003c17c4c82bce6d6a8024d9a0b5f9fd78cbead",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×3턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "816514f74af7095d434d2c790d367483a3d58ed41cd7acfee40bed6099cd1210"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3088744140731d8da0642d50bd0bf39a57d96c33feca5c3098767103ef166316",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×5ターン短縮。",
+      "source_sha256": "77ffb7d694c4d32eb45e227ddae90643014d3571c145278ff08a36056251d1e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×5턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "867aaa8e171abb285296239fd95b25299e1ea9f229c046991cc961e60396067f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d29678d501ce7c55173bc899e80fce71810b9bb94d731531ae08e85ee4c4c398",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+3%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "2572db118aeead7e95bb408b6ab76cd2774a69634d8fee0b4cadb684074094e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +3%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "88d6082279a4c450e963c416461baa747df6b3a92a9fd6d34cafd0b89848c34a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3faea7a20af1b8b603fe79d92086bc1db07c846902e4a9088bd6ab34a3464877",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を70%回復。",
+      "source_sha256": "c97857a30d66ba40487cbdedc424f676859fb99c10ef1b442321bae15e8ef701",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 70% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8ed85512dc3eaf766b94bd448cb4ce4ce85b5e467f06dbd81fd5712fb6e5a9e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4e3eed5f22cf6e010297ff8688af06115c90fadce885069df0dad3d8fe05978",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+9%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "f8d566d21d740d66da0d71f1363138b572d3a78a3a7351be8e0886438e26ed45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +9%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a85122da7e8cf527f5e45926e0534a9814190423f1bc3f83b387f12d0a3d9945"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6880012139fea75e462d61fa80fce422cdd3daf4707a549d952bed81e7309f1c",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を90%回復。",
+      "source_sha256": "6123388b3727d13a484a993c7d3b1da15ca0e51ac0bb88431fda6b3df5b1bc8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 90% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "aa557034b9152bd251710005db0d6cb5de578108e8a5859173ed839fce92828d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d47518f50ace1557effcab4c48d0d23bdbb14a7c3bd192f5214c189c665d1365",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を40%回復。",
+      "source_sha256": "c15bf69daf7bf46aa8bda65d146bd367a3dd3ed7d37e8867d4bc1c63e0389511",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 40% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "acd5e3ca2e6b42c35cc18de50fbe600393d738c543ad42ce64e4663f6cb40a2e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0cab3e39baeb52f1d9e21b6fc218cc21217f4ccdc3e5caa81fae994346211ad9",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を10%回復。",
+      "source_sha256": "bb19e18890dea7029f7d1cf2bc16f103fd873ae7d723310fd1d32af27ed5bb42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 10% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b36d51cdcc509fada48499c5e8c794f9594104e16222b4d9f9084de89895996a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c037a5ee5456f01481292a1fb459d11f470550253d26e65dc746b2f5414d7d2",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+15%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "6eab3ebed9fbd1b0d482758f8d7d287e0da56118c23344165a451212a4f1bc15",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +15%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c4b188e94dbd74aac8ee7c70ce02fbb10397d248915817f894186b42af183275"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4144fb1f5fd4b62669eff348bb7c5aa7d8c10b227672cdc9c3c315cdfdfea5a8",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×2ターン短縮。",
+      "source_sha256": "443bf727d241885a0d4dff10f037124548dfa921c3001f6ec69d82eeced2bad0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×2턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "caacea45cb440ff5e3f3bb055837bebe07f29e14aa2f1b52e505d15bb08c2c94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b2fa4c0ae640978eefcd2988de0e4e524925883c60582ee5969d03f4f9ce0671",
+      "source_jp": "通常行動後、自身のルナストライクのクールタイムを敵の数×4ターン短縮。",
+      "source_sha256": "36a9d5b95d61739e97868c074d643dc6d1666bd7919e4937dca36c990927b1e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신의 루나스트라이크 재사용 대기시간을 적의 수×4턴 단축.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d7c65c7c833890aafa21a449dd75fab964b309bd69e7e17c958f0e444385a214"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2f149b4bf6dc15adf3f373944a3feaaccd117c9fafb686fe95c7d644a0a8e183",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を30%回復。",
+      "source_sha256": "e32970770f61757ba37b0cf966ec57e9541cc26d3eee19d4f5e773f2a34dcae6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 30% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e24337553f9f24a167dc3179ac39d53b78bca629a1782ece85f124ad79be1bc1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b34a1279e5d6c7265b00f1b2a498d1c21e94bc6958096b5a26df3ada6d5ac6a4",
+      "source_jp": "戦闘開始前、自身にガッツを付与。消費するまで永続。\nガッツ効果消費時、自身の体力を50%回復。",
+      "source_sha256": "cf36665d6e19fdf245e7d4418ac40123afbe545a9e0958cec2627328ae95ad88",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전 자신에게 근성을 부여. 소모될 때까지 영구 지속.\n근성 효과 소모 시 자신의 체력을 50% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f575f62a5d18f686bc159393b0ab1d5f5cbd7ba975da102bf38549c1f5cedf42"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "19fa596e42e1c7658595a18dcf11535bee2c6517bf88d24fe91940fa4e69ff26",
+      "source_jp": "ラウンド開始時、自身に与ダメージ+12%を付与。永続。重複可。(最大300%)",
+      "source_sha256": "9cdbd5163b73e6cca38def6216a25ee6821b9f44b4c36ffdf2e95a15613fa62c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16082/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시 자신에게 주는 피해 +12%를 부여. 영구 지속. 중첩 가능.(최대 300%)",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ff0cd7244525a244aaf39e125a87f5932c32d45c4a70a41654a011a83c9a0a8f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "300"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3a392201536d8497ba121a67740fcd3b3ec491f6750e0c5e43acf25bb8c47992",
+      "source_jp": "ワタシがAIの王者です",
+      "source_sha256": "493cc042702c37e025dd8781351c92011cc09b418017072a1b6a5381d5c29f84",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:16082/level:1/ability_name",
+        "ability:16082/level:10/ability_name",
+        "ability:16082/level:2/ability_name",
+        "ability:16082/level:3/ability_name",
+        "ability:16082/level:4/ability_name",
+        "ability:16082/level:5/ability_name",
+        "ability:16082/level:6/ability_name",
+        "ability:16082/level:7/ability_name",
+        "ability:16082/level:8/ability_name",
+        "ability:16082/level:9/ability_name"
+      ],
+      "translation_ko": "제가 AI의 왕입니다",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "08779047a1d78650d5a6512b64914f1cbd715b3cfb167ec4005482eb8cacb9e4",
+        "15561c7cab2affab2ce75b67230bdaa9f042b833c8a86b17433598a903cc63fe",
+        "395ba661caa07b8a62699c97b2f726c6cc1b7639179618b8a6545fd56ea5291e",
+        "71e9d94ef9e6681842c787aab73eaa8d66b9c45ff8f08cc79b2045f48c2bd344",
+        "967080fdc145afff60d753000aeb88f356b7e092689b7c0a19d33554100a9383",
+        "a3ed5d24f56f18b2bfbd2b2a0617bc93afbfa9a67b620558970b1afeb8ca5cbf",
+        "b132427f3d20d46ef82afcee7d89e72659e103f8f8a1161488c1c9f39115fb8e",
+        "cb46fbf9dbbe61eeed6e7e84b71ba4c24a96d2ddc8e8161ef39fda2f3d95056e",
+        "cd40f1590a7d8545398e07d0a1757143edc67beea089a26358e7819cb14e713f",
+        "d5be1a7b2652609480c106b7eed0b6c987d5b9d0fdf79e8785fbacdd2dc54633",
+        "e6f0ccd868df7f1270568bd4fbc83800c523d059aa9d6b745fb6afc093058184"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7fa45833644debc7ba43958d0fee85803f34e33535309c1aba59f4d051bbbad0",
+      "source_jp": "与ダメージアップ付与",
+      "source_sha256": "b56a88241f0a038b66f2d4f429e38de91ff5c84cdc81afda1a71e934d12c16a3",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:16082/level:1/effect_name",
+        "ability:16082/level:10/effect_name",
+        "ability:16082/level:2/effect_name",
+        "ability:16082/level:3/effect_name",
+        "ability:16082/level:4/effect_name",
+        "ability:16082/level:5/effect_name",
+        "ability:16082/level:6/effect_name",
+        "ability:16082/level:7/effect_name",
+        "ability:16082/level:8/effect_name",
+        "ability:16082/level:9/effect_name"
+      ],
+      "translation_ko": "주는 피해 증가 부여",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0b781183600355130d0207fef1a932fa8630b8e1a0e2d65e6cef4ca651cfdec4",
+        "31d939c68444f93d7c909733b3780b54dca6c1f99b7f172d958af12cd32432bd",
+        "766057f810333c6020a120110e6d063cea735aeb8610bcca3789a77d02d76958",
+        "8287bc32d865e192006a2c434fa0f642b4a08c7df747ffe93a0d1bdbc4effa21",
+        "93e47fb1e83438bbc66c78bba061a06c15093d28624b3538fe13124932827075",
+        "9a85ef320351c2bfbfdff44d0ad35749e6ea24b3d848a03110e92415e610ff98",
+        "aafac7f42f84a0a37ce05e7ebcbf305d517cbb9194b799d8170486111bdf10d4",
+        "be4e54fa40b2e6181113a5745ebcecc40163bfe541f9d07282701427e2cb182f",
+        "d9f78329b6bc73328fe02429a4d038be8497207e2f3d441cd65ac12a7ec10722",
+        "f3f42fdd10e724e94c6a2c9ac967da4965b1b8baf2139f26f0bfb73d5a42a0b9",
+        "f89da87ae14101f38858e81d5aa026b5a78f1920b58e6c8acfe4f432979ce96d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

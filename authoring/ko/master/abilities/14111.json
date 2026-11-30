@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2b98a19cf83a843330c4eb5aa91577d453070606b8bc083e1d4bf7a42e3ee1e2",
+      "source_jp": "ネビュラシュート",
+      "source_sha256": "cb60e255f1e6da7243f2a740101672940597b151e40aba79c88ff542c3212bee",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14111/level:1/ability_name",
+        "ability:14111/level:2/ability_name",
+        "ability:14111/level:3/ability_name",
+        "ability:14111/level:4/ability_name",
+        "ability:14111/level:5/ability_name",
+        "ability:14111/level:6/ability_name"
+      ],
+      "translation_ko": "네뷸라 슛",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb60e255f1e6da7243f2a740101672940597b151e40aba79c88ff542c3212bee"
+      ],
+      "observation_refs": [
+        "076e53dfa1da7bcb8ac0571be76361397e34c1d963765fd8080e8e0894141724",
+        "0ac4d86b9e739935612e2cff24fd4e6d5455418250152a7be76a31f1284ab85e",
+        "1973a7f8083a8075dfd645e62017804e43cffd0180ef79c15dd52f9148cd207c",
+        "1ebf20bbbbd61f0edc92ff1a4f66434cdeecb69da7d693a2fdf061b0998abfac",
+        "5ffab83df1dc589dfd827fe218f1e233355bce7d28d15adeb132d59b9cd49e5d",
+        "bf11b0a65e93a80169bc2f5104ae0addb1b84db48df9eaa6eda64f6c243302c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9118164232c312a6b48052bedc51b8f89ef47dbe0eb06301f781a2ee10fad025",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の攻撃120％分の直接追加ダメージ×2。\n攻撃対象の体力が50％未満の時、追加ダメージ数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "107584bac0724f1ddd700d9723d62ba4741fd94e99f322f697e17869366dac72",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14111/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 자신의 공격 120％만큼의 직접 추가 피해×2.\n공격 대상의 체력이 50％ 미만일 때, 추가 피해 횟수+1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "48a2d6a321815cbfd1acea03a3eb0bed0984c428ecc909aa2b98fc8327eb87ca"
+      ],
+      "observation_refs": [
+        "180cda3e7e89376e48e55ffa2e8127a759e610ec2f8e0e65ed834d9019370b83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "120",
+          "2",
+          "50",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f67c53b3825d66e95b8c00ea25494178f0ca4c4bf54624340439a8673f485933",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の攻撃140％分の直接追加ダメージ×2。\n攻撃対象の体力が50％未満の時、追加ダメージ数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "2da811d5f0484c86dccc65f530989a759007e20112c5bfcb0fdd07a025605fb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14111/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 자신의 공격 140％만큼의 직접 추가 피해×2.\n공격 대상의 체력이 50％ 미만일 때, 추가 피해 횟수+1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "48a2d6a321815cbfd1acea03a3eb0bed0984c428ecc909aa2b98fc8327eb87ca"
+      ],
+      "observation_refs": [
+        "2eebca9b89ba49b56b343a454c9505438c167358042ff6fed17fbcf5fef5b3e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "2",
+          "50",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a9ac1f1d26e997e367e858448cf6899fc0531a63a59b4a284c41fada35dabd12",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の攻撃150％分の直接追加ダメージ×2。\n攻撃対象の体力が50％未満の時、追加ダメージ数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "f3b07691909c184d17ca6d4e794f908dccb01d0091511364cd7186acf564e0d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14111/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n루나 스트라이크 후, 자신의 공격 150％만큼의 직접 추가 피해×2.\n공격 대상의 체력이 50％ 미만일 때, 추가 피해 횟수+1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "48a2d6a321815cbfd1acea03a3eb0bed0984c428ecc909aa2b98fc8327eb87ca"
+      ],
+      "observation_refs": [
+        "6fec2a13c7eaa8ceca68af43cec7cb9d6b6eb59f6fe72b50a1ecf385aa9fecc0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "2",
+          "50",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9a9583522165b544b9e7e82f731ea61750455c335b5f108e3c227fc0830a5d0",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の攻撃130％分の直接追加ダメージ×2。\n攻撃対象の体力が50％未満の時、追加ダメージ数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "ff8e00b61284f43e23b14d5cc723dee36e68ba332dba24849df9d1087aa6f99c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14111/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n루나 스트라이크 후, 자신의 공격 130％만큼의 직접 추가 피해×2.\n공격 대상의 체력이 50％ 미만일 때, 추가 피해 횟수+1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "48a2d6a321815cbfd1acea03a3eb0bed0984c428ecc909aa2b98fc8327eb87ca"
+      ],
+      "observation_refs": [
+        "8b1a8d0782207c9f269c20e354dad997d01bf634a17d82063a99e9d1f7b5fbd7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "130",
+          "2",
+          "50",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "375e5561f2ca75bf09866787e369838d8aebcee036209151a1418371afe1fded",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の攻撃100％分の直接追加ダメージ×2。\n攻撃対象の体力が50％未満の時、追加ダメージ数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "614572c0cff5f71a357d5591e7ea662bca3b41cfdce7429e4f287f035beff87b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14111/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n루나 스트라이크 후, 자신의 공격 100％만큼의 직접 추가 피해×2.\n공격 대상의 체력이 50％ 미만일 때, 추가 피해 횟수+1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "48a2d6a321815cbfd1acea03a3eb0bed0984c428ecc909aa2b98fc8327eb87ca"
+      ],
+      "observation_refs": [
+        "9b58389b7468087a52b860f70ef631834223cfc52de0ddc5e57aed9a99b2a46a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "2",
+          "50",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39c78db3494db913eee0a64828bb9a0b5f1944bce6c65c839734e6b827fe43c7",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の攻撃110％分の直接追加ダメージ×2。\n攻撃対象の体力が50％未満の時、追加ダメージ数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "0c325a3411c2a87f573dc44e6800169eee190f54da8510424ce69b87b5af1b64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14111/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 자신의 공격 110％만큼의 직접 추가 피해×2.\n공격 대상의 체력이 50％ 미만일 때, 추가 피해 횟수+1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "48a2d6a321815cbfd1acea03a3eb0bed0984c428ecc909aa2b98fc8327eb87ca"
+      ],
+      "observation_refs": [
+        "cfa41d34555868740f94a3ee130a3c63a2bee1f3319c91a54dfc5b0e4556f126"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "110",
+          "2",
+          "50",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

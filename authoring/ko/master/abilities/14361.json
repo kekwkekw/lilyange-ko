@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "798d464aa59cf7cd5b2e4a5f5730e5c71fcd64269503e90f7e262141f998c8f5",
+      "source_jp": "超圧縮放水双銃",
+      "source_sha256": "a3ed4684de9d4fe7dd9b6ba466ab55873cedc477f253cac71f0045a4a8b3ca9d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14361/level:1/ability_name",
+        "ability:14361/level:2/ability_name",
+        "ability:14361/level:3/ability_name",
+        "ability:14361/level:4/ability_name",
+        "ability:14361/level:5/ability_name",
+        "ability:14361/level:6/ability_name"
+      ],
+      "translation_ko": "초압축 물 분사 쌍권총",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a3ed4684de9d4fe7dd9b6ba466ab55873cedc477f253cac71f0045a4a8b3ca9d"
+      ],
+      "observation_refs": [
+        "56ccfcb7838cc305ed20a5b2c6112fce2697ac6e3ff19b85f7a4affb89081783",
+        "5795f29e982125b9cc696535ec6183c13ecf7972b6f98efd0b88b3f8c2e1313a",
+        "60b3e96f9912f688c6a07f662e03bf0eafd7a9d47466b29607bb5c764d60c8a3",
+        "977aa299bb26fd7b9d1b116b1184dc9a19fd262e57a28ae16c27e9a850f4b99b",
+        "bdbee0bdd387cc3ca4eee2bcf0a35ba5423dcdb975b1a9d646be2fab7ace5a84",
+        "e1831bb4c0057fa5d304a810d53f0a956374b800ecda6e39154f21404c891b25"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "659f2dfa3e0c2e55f2cf59bc84fe080e4cef9319d83c1381081b1c7b844c9f7a",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身が「うるおい」状態の場合、下記の効果を発動。\n・自身の攻撃×55％分の貫通追加ダメージ×4。\n・味方全体の体力をそれぞれの最大体力12.5％分回復。\n[クールタイム：55ターン]",
+      "source_sha256": "837e079becd9fd17d13bc42564c5a72ccb75ffd95203b1cd2e634c217e0718f8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14361/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n루나 스트라이크 후, 자신이 「촉촉함」 상태인 경우 다음 효과 발동.\n・자신의 공격×55％만큼의 관통 추가 피해×4.\n・아군 전체의 체력을 각각의 최대 체력 12.5％만큼 회복.\n[쿨타임: 55턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02408c578f89cb771120b09c66f05a59189e11e91af0cca58c34893bde931ab8"
+      ],
+      "observation_refs": [
+        "006e04e732ecbd2b7f2357703d03d4382413cb189776db9f5c2c4b77fc935dd1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "55",
+          "4",
+          "12.5",
+          "55"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d9ab35a94dcda9f667493a23814782dee6c5f833d5af1d00fd3395f1551c42a",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身が「うるおい」状態の場合、下記の効果を発動。\n・自身の攻撃×120％分の貫通追加ダメージ×4。\n・味方全体の体力をそれぞれの最大体力18.5％分回復。\n[クールタイム：55ターン]",
+      "source_sha256": "dd2cc628e45634a1aa79bac1eb6ee363682633518bf0b6909edc73cd8ea81dc6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14361/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n루나 스트라이크 후, 자신이 「촉촉함」 상태인 경우 다음 효과 발동.\n・자신의 공격×120％만큼의 관통 추가 피해×4.\n・아군 전체의 체력을 각각의 최대 체력 18.5％만큼 회복.\n[쿨타임: 55턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02408c578f89cb771120b09c66f05a59189e11e91af0cca58c34893bde931ab8"
+      ],
+      "observation_refs": [
+        "be9a6637343660dba066d97f35a416ed5d35391be9ff3f2df2154e422fd36ca8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "120",
+          "4",
+          "18.5",
+          "55"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f54d80afd3044381d100d6a590b186912fa4878a5da3af4443b25ace93977176",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身が「うるおい」状態の場合、下記の効果を発動。\n・自身の攻撃×95％分の貫通追加ダメージ×4。\n・味方全体の体力をそれぞれの最大体力16.5％分回復。\n[クールタイム：55ターン]",
+      "source_sha256": "9e2b8a5ea868d7dea63df20a56de4840db0f5c4a4ffb0752659489ed1e78a9e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14361/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 자신이 「촉촉함」 상태인 경우 다음 효과 발동.\n・자신의 공격×95％만큼의 관통 추가 피해×4.\n・아군 전체의 체력을 각각의 최대 체력 16.5％만큼 회복.\n[쿨타임: 55턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02408c578f89cb771120b09c66f05a59189e11e91af0cca58c34893bde931ab8"
+      ],
+      "observation_refs": [
+        "bde618d5df6a30704c79500ec222bcbcb0ecd45b5ed76ac41c1360fe3cce1d74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "95",
+          "4",
+          "16.5",
+          "55"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c7d7f9b0655509f074e9575abf44246375950d9e6399ddf53d01b1b55f038344",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身が「うるおい」状態の場合、下記の効果を発動。\n・自身の攻撃×85％分の貫通追加ダメージ×4。\n・味方全体の体力をそれぞれの最大体力15.5％分回復。\n[クールタイム：55ターン]",
+      "source_sha256": "2300ea23a0038f36a676fadfe71a26fc77b5f36d39099915961e80b3d0970ab5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14361/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n루나 스트라이크 후, 자신이 「촉촉함」 상태인 경우 다음 효과 발동.\n・자신의 공격×85％만큼의 관통 추가 피해×4.\n・아군 전체의 체력을 각각의 최대 체력 15.5％만큼 회복.\n[쿨타임: 55턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02408c578f89cb771120b09c66f05a59189e11e91af0cca58c34893bde931ab8"
+      ],
+      "observation_refs": [
+        "d32f3e7c2d2acc4a2c054369c1af1af83ccd075ab686f47fd798c276b96de476"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "85",
+          "4",
+          "15.5",
+          "55"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e95a33ea0a170a637907eed4f9c62fdd9476971e7b872a34429df8b88e74d4b3",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身が「うるおい」状態の場合、下記の効果を発動。\n・自身の攻撃×65％分の貫通追加ダメージ×4。\n・味方全体の体力をそれぞれの最大体力13.5％分回復。\n[クールタイム：55ターン]",
+      "source_sha256": "3a7eb76832f99c45a81603f9aecde96a8f1de7f82644ee59ea23cc42f16af2bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14361/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 자신이 「촉촉함」 상태인 경우 다음 효과 발동.\n・자신의 공격×65％만큼의 관통 추가 피해×4.\n・아군 전체의 체력을 각각의 최대 체력 13.5％만큼 회복.\n[쿨타임: 55턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02408c578f89cb771120b09c66f05a59189e11e91af0cca58c34893bde931ab8"
+      ],
+      "observation_refs": [
+        "dad391a7a2cfc8534f0cab719b74041e95166263ec8a3be565fed2e4c940ee75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "65",
+          "4",
+          "13.5",
+          "55"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3e242f6e3c5411994ad94c56d663a316ea84826516df135edc3ec4bb7db3fe30",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身が「うるおい」状態の場合、下記の効果を発動。\n・自身の攻撃×75％分の貫通追加ダメージ×4。\n・味方全体の体力をそれぞれの最大体力14.5％分回復。\n[クールタイム：55ターン]",
+      "source_sha256": "48c75ea6342d370cc6f090baa055c3c0a0dba9b5c6bcb1ae2f7b582d522d0298",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14361/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 자신이 「촉촉함」 상태인 경우 다음 효과 발동.\n・자신의 공격×75％만큼의 관통 추가 피해×4.\n・아군 전체의 체력을 각각의 최대 체력 14.5％만큼 회복.\n[쿨타임: 55턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02408c578f89cb771120b09c66f05a59189e11e91af0cca58c34893bde931ab8"
+      ],
+      "observation_refs": [
+        "ec592743b415dda40eaba2a11b213789163582898212442a66fbe16021e498ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "75",
+          "4",
+          "14.5",
+          "55"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

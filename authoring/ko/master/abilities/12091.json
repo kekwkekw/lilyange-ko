@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "cb74889e7212b1c1cb6ea48c7c4f043366f731d62f442f74069c08e99d3a967f",
+      "source_jp": "ホーリーギフト",
+      "source_sha256": "3b25cd0fb19496e58e87542fcaa013d2fa868b61c524ff0e6bceaca0d82b2a1e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12091/level:1/ability_name",
+        "ability:12091/level:2/ability_name",
+        "ability:12091/level:3/ability_name",
+        "ability:12091/level:4/ability_name",
+        "ability:12091/level:5/ability_name",
+        "ability:12091/level:6/ability_name"
+      ],
+      "translation_ko": "홀리 기프트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b25cd0fb19496e58e87542fcaa013d2fa868b61c524ff0e6bceaca0d82b2a1e"
+      ],
+      "observation_refs": [
+        "12203e373a31d5d701a82c60750267908fdac3d1c54aeca54994af04152c131d",
+        "384558f1348922af927a297077b8e340a7d35ede82f5ddb54d481a61d6849800",
+        "7eca465d165c41a9a8e6237634a54116635ade5658820d11db26b5050092e085",
+        "c88eaf4b471eca6aca66f704abb552895971596b9868a78e9756958b3d03959c",
+        "df0b555a7a253914536ecddcab5a39dcb5e06efa47f449d106442faa5ccd6f5c",
+        "ec86be00eac330b544e4e79ae33b3100d48ea5ae0babb6086c1ee1ffbe9344cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d210773acbe165eeb9f9819cc4b1924f45b25044e060bd17cbd9fdbafe0aa467",
+      "source_jp": "支援対象の体力とデバフを全回復。さらに対象に65％のダメージカット付与、4ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "d58ab5f939e0ae53ee627d852f5f1ae5675c7515b976896d6308aeedcebf6ea8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12091/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 모두 회복하고 디버프를 모두 해제한다. 또한 대상에게 65％의 피해 감소 효과를 부여하며, 4턴 동안 지속된다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4dbfdbd5bf1f5e987d4f9938da0970daf8fe96224c12181722d75d6bc7e8920f"
+      ],
+      "observation_refs": [
+        "1a96ad069a978f402de5e99f51e6421c57544313b2c900d532fb426afc76f16c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "4",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e97cf40262fa0f032d1fbf55bc00b1ffa7d230b87e89520b56e0339d822f1953",
+      "source_jp": "支援対象の体力とデバフを全回復。さらに対象に85％のダメージカット付与、4ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "3c9e9c283818b2429829902976ded140e7347792f936ebc277d8d8542f3aaf13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12091/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 모두 회복하고 디버프를 모두 해제한다. 또한 대상에게 85％의 피해 감소 효과를 부여하며, 4턴 동안 지속된다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4dbfdbd5bf1f5e987d4f9938da0970daf8fe96224c12181722d75d6bc7e8920f"
+      ],
+      "observation_refs": [
+        "389947813256b393ab851c1a45a92881cfc6c8c11a363bac91c7cf331e09ed61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "4",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb05a0c3731c0c22dc931e5a1487846d9ee98319cbf0bcf3c5c8d41343a0d9f6",
+      "source_jp": "支援対象の体力とデバフを全回復。さらに対象に80％のダメージカット付与、4ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "cce258ee3891532ae3b65a9decd3a155b107f2118156a49275926cf5307d8e5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12091/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 모두 회복하고 디버프를 모두 해제한다. 또한 대상에게 80％의 피해 감소 효과를 부여하며, 4턴 동안 지속된다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4dbfdbd5bf1f5e987d4f9938da0970daf8fe96224c12181722d75d6bc7e8920f"
+      ],
+      "observation_refs": [
+        "52484f708658ba7f6b2899cd1c0b20d8b10021ac1de62c980b8feb8cc7fad9b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "4",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5c80578baa7d8965f33ea165a59d282fa435475e6b6781cc1470204f7ca25d7d",
+      "source_jp": "支援対象の体力とデバフを全回復。さらに対象に75％のダメージカット付与、4ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "54b6ee2bdca86f574fc56a1a37f566452e9b09f2b93ba46499f861784c4ae87a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12091/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 모두 회복하고 디버프를 모두 해제한다. 또한 대상에게 75％의 피해 감소 효과를 부여하며, 4턴 동안 지속된다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4dbfdbd5bf1f5e987d4f9938da0970daf8fe96224c12181722d75d6bc7e8920f"
+      ],
+      "observation_refs": [
+        "b508d3b0b3749def798893b5b33e1a385cd81ca6936bf0998345fbef5fc411b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "4",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d7573e03534d07ec9d34c8071a63ddf94e498ef4c676bfe28dfd6e52e4aa938c",
+      "source_jp": "支援対象の体力とデバフを全回復。さらに対象に60％のダメージカット付与、4ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "91b70783161992ec980de24121216841afebc7a6b136aeea05976ee2e145f248",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12091/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 모두 회복하고 디버프를 모두 해제한다. 또한 대상에게 60％의 피해 감소 효과를 부여하며, 4턴 동안 지속된다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4dbfdbd5bf1f5e987d4f9938da0970daf8fe96224c12181722d75d6bc7e8920f"
+      ],
+      "observation_refs": [
+        "cc48dcc6ae7c40dbed81b673b565eb64a872bc3459251f360040c56662776555"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "4",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5765f8dc1e44c0498f5c53f8987deb8f14e7c04b533f80a7c98f1dfb71bd2ed2",
+      "source_jp": "支援対象の体力とデバフを全回復。さらに対象に70％のダメージカット付与、4ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "41fc0f0ab2518eb69b6025c1be0733c20026b3ff297f9d62af895a52dd237845",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12091/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 모두 회복하고 디버프를 모두 해제한다. 또한 대상에게 70％의 피해 감소 효과를 부여하며, 4턴 동안 지속된다.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4dbfdbd5bf1f5e987d4f9938da0970daf8fe96224c12181722d75d6bc7e8920f"
+      ],
+      "observation_refs": [
+        "f09bd1dfeeb1056ac628f0cd84f187ec6a5c85d7acc578090bd5b5f63a6b5a5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "4",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a0c858f7ac4401d443bbe72df41042af1ff6808f9bc396a2548c85a712e9c546",
+      "source_jp": "オールイン・オーダー",
+      "source_sha256": "b9db3dc44f0103336fd4e0a1f74f194087b7e06ab293b78e22fe49971080bfa3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15061/level:1/ability_name",
+        "ability:15061/level:2/ability_name",
+        "ability:15061/level:3/ability_name",
+        "ability:15061/level:4/ability_name",
+        "ability:15061/level:5/ability_name",
+        "ability:15061/level:6/ability_name"
+      ],
+      "translation_ko": "올인 오더",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b9db3dc44f0103336fd4e0a1f74f194087b7e06ab293b78e22fe49971080bfa3"
+      ],
+      "observation_refs": [
+        "2b0b08914b1025bce98ca028f8fc1f3b8b00d25d5d6af3509ec70269a3096095",
+        "392ffcef62ff8ce340be241013afc458dbf529ef8163a1b04a9eaa51d1ab6c22",
+        "6e43ff90dc61c65fb32fca2291ecfc7952bc719e937dd4e4de658c94660850ff",
+        "73255d4f3ac604a347045d5c1c852d24521a21c223bae39e1a7ae3d208a0f54f",
+        "e4f2eea7cd136e2ce2112a235a89adce29f028620d83d68b68265ba86bb31e65",
+        "edaae6bb2c7bfd4f447132b032a834288961a1d6a10044148a63003df584084c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5380368438c0190553a0dd39c1aa9eaf221bea13b4c8544d5a1245c58e17d8d1",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・メイン攻撃の対象のバフの数×自身の攻撃30％分の貫通追加ダメージ。\n　(最大2000％)\n・その後、対象の能力強化をすべて解除。\n[クールタイム：40ターン]",
+      "source_sha256": "376e32800c519f78d677c6fd6aa148fb0973237747689f5c92ebdbe4764eb041",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15061/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격 30%만큼의 관통 추가 피해.\n　(최대 2000%)\n・그 후, 대상의 능력 강화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c1a33515cafde42c14e35093370e98b6fcdaa899e00f56d11fd499f8c545084"
+      ],
+      "observation_refs": [
+        "3ea6926fd66f7b10203c87d7b005cdd2a88eaaeb79e48934499657c6772ba03c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "2000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "70f6b1857cc594a641666534c4974abd32f2cb890877f254fdb3bb071745047b",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・メイン攻撃の対象のバフの数×自身の攻撃50％分の貫通追加ダメージ。\n　(最大2000％)\n・その後、対象の能力強化をすべて解除。\n[クールタイム：40ターン]",
+      "source_sha256": "136176c46b781b8c3a6e7acb47d7d78ca4cf3390ae0799a8eb1e94e6988c4b4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15061/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격 50%만큼의 관통 추가 피해.\n　(최대 2000%)\n・그 후, 대상의 능력 강화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c1a33515cafde42c14e35093370e98b6fcdaa899e00f56d11fd499f8c545084"
+      ],
+      "observation_refs": [
+        "462cb940b7dda1c7ec0e5c787df2eb3a6cd20c75a67e522adf4f8d582557ced8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "2000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "238bd6452460cce62a46fc06aecf2474c464953159f2928b586c3f9103afe599",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・メイン攻撃の対象のバフの数×自身の攻撃45％分の貫通追加ダメージ。\n　(最大2000％)\n・その後、対象の能力強化をすべて解除。\n[クールタイム：40ターン]",
+      "source_sha256": "d551e53e77b4b439e2c680cfdd9281772a04fa26b6343201599f85858a3a2756",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15061/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격 45%만큼의 관통 추가 피해.\n　(최대 2000%)\n・그 후, 대상의 능력 강화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c1a33515cafde42c14e35093370e98b6fcdaa899e00f56d11fd499f8c545084"
+      ],
+      "observation_refs": [
+        "5eb1fdb10f528025f5e3b0aa1de342d2dc03ce7969140eac1c6b34b0fbf09c0c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "2000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b24747dcdf906f259be7b616fa3db4f076df29fdeccf16a0ca34dc6732c484bc",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・メイン攻撃の対象のバフの数×自身の攻撃35％分の貫通追加ダメージ。\n　(最大2000％)\n・その後、対象の能力強化をすべて解除。\n[クールタイム：40ターン]",
+      "source_sha256": "1bf8e75790455e8b4439b5d62ca594ff7b84c790e0ba00689e482a9003841f64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15061/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격 35%만큼의 관통 추가 피해.\n　(최대 2000%)\n・그 후, 대상의 능력 강화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c1a33515cafde42c14e35093370e98b6fcdaa899e00f56d11fd499f8c545084"
+      ],
+      "observation_refs": [
+        "c81e02fe2cbbc18bb2b95dc41b2dae4f41c9edc4e86b572679a0230720697ffa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "2000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "64c7a8ac25fa0d67b5580a9ec3615b5a01916b098920ac3ac4025c765b8d28ee",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・メイン攻撃の対象のバフの数×自身の攻撃32.5％分の貫通追加ダメージ。\n　(最大2000％)\n・その後、対象の能力強化をすべて解除。\n[クールタイム：40ターン]",
+      "source_sha256": "86b3e8c0f300b500a6d00f859bc5f46677d56e418a09d2a583f9fb4e2e7b5343",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15061/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격 32.5%만큼의 관통 추가 피해.\n　(최대 2000%)\n・그 후, 대상의 능력 강화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c1a33515cafde42c14e35093370e98b6fcdaa899e00f56d11fd499f8c545084"
+      ],
+      "observation_refs": [
+        "dadc00d31d040110b84de6fe75d7b4ec7e22ea10c8a4cb238fc5b084835e1c06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "32.5",
+          "2000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f65fa8736b3e6e08a206f6ebc63dc95160a6e956fa1b5a076463e2f3465d373f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・メイン攻撃の対象のバフの数×自身の攻撃40％分の貫通追加ダメージ。\n　(最大2000％)\n・その後、対象の能力強化をすべて解除。\n[クールタイム：40ターン]",
+      "source_sha256": "d131db2c0a6f2d4c1693cdbb0252d2aaedbea7fdb3a5d7935a083ee9dd621a4f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15061/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・메인 공격 대상의 버프 수×자신의 공격 40%만큼의 관통 추가 피해.\n　(최대 2000%)\n・그 후, 대상의 능력 강화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c1a33515cafde42c14e35093370e98b6fcdaa899e00f56d11fd499f8c545084"
+      ],
+      "observation_refs": [
+        "e609f4dcee1e709664e3e42d9a800f86fde90b721aa31b38c875cebf8d750caa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "2000",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

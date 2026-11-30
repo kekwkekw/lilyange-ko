@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d60ffbd1dadb91514c429269edb3fcb780fa736c4485e831e62c923f201f8fee",
+      "source_jp": "スピリットアーク",
+      "source_sha256": "a7cd7bb2f79a0d0f80c8fa2ed19c09eb4b5ec98cd9186467367452e40f3b1fcf",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15111/level:1/ability_name",
+        "ability:15111/level:2/ability_name",
+        "ability:15111/level:3/ability_name",
+        "ability:15111/level:4/ability_name",
+        "ability:15111/level:5/ability_name",
+        "ability:15111/level:6/ability_name"
+      ],
+      "translation_ko": "스피릿 아크",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7cd7bb2f79a0d0f80c8fa2ed19c09eb4b5ec98cd9186467367452e40f3b1fcf"
+      ],
+      "observation_refs": [
+        "0f0b63e8f1b9b3be4d669b575be025572d859c879d380d619d746dd15171954c",
+        "37191753b344b0079a099f051292f06c29cab894b3da6cc9f2416d13b16e0b48",
+        "4a70641c64877fb9c76299fb054688cf31c121f63e23b3a39e7b6c1528153e58",
+        "504def0ed2e02cd292d97cd642452b4761953f32a607c1c3f4034a3a3eeba378",
+        "baad5c9a910da5587a8317871631791f345d4626fccdceedb3b7ebfaa6bf0176",
+        "ee0a585b407132a55067b61bf26c6113de04fcca79ffc64de06443a5c132cc05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a38b8d033bb092dcf3f780d1cac9ab1ce6dd79a1131ce6411aae23c9eb53b5c6",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・味方の倒れた数×自身の攻撃100％分の追加ダメージ。\n・敵の倒れた数×自身の攻撃75％分の追加ダメージ。\n[クールタイム：44ターン]",
+      "source_sha256": "86370fec51c71351015089b101e2a516d7212bed033755538711ce62ed50cd57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15111/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・쓰러진 아군 수×자신의 공격력 100％만큼의 추가 피해.\n・쓰러진 적 수×자신의 공격력 75％만큼의 추가 피해.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80d9ece3205ea3d10f444b0665715f714971990b0380813f8bfeebd1392bf8b0"
+      ],
+      "observation_refs": [
+        "7f4b6b9f33b040b2e4ff4ed6ae62afbcd69b6648f00fe10d6a08e837837b3650"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "75",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd73df61cdcead1a94f93ea3f2ccbf42f5371d7b8e219235ee957e414dab27a2",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・味方の倒れた数×自身の攻撃50％分の追加ダメージ。\n・敵の倒れた数×自身の攻撃30％分の追加ダメージ。\n[クールタイム：44ターン]",
+      "source_sha256": "2b247e215d8b54b7205744abc9eb7c08176fc628e61c82bb2fcf6636a9d15963",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15111/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・쓰러진 아군 수×자신의 공격력 50％만큼의 추가 피해.\n・쓰러진 적 수×자신의 공격력 30％만큼의 추가 피해.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80d9ece3205ea3d10f444b0665715f714971990b0380813f8bfeebd1392bf8b0"
+      ],
+      "observation_refs": [
+        "330300bd489e09c17cd813993c53266a1e836582beba00a9f4499fd472f4dff5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "30",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1aae19a376c9393d1625f287e2e5630675a55492cb5156f6310f4019ed02b015",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・味方の倒れた数×自身の攻撃70％分の追加ダメージ。\n・敵の倒れた数×自身の攻撃40％分の追加ダメージ。\n[クールタイム：44ターン]",
+      "source_sha256": "bdee9900323fc2c1f8c3f8881e5202207f6320f0d81381d5d08e69805ba335ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15111/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・쓰러진 아군 수×자신의 공격력 70％만큼의 추가 피해.\n・쓰러진 적 수×자신의 공격력 40％만큼의 추가 피해.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80d9ece3205ea3d10f444b0665715f714971990b0380813f8bfeebd1392bf8b0"
+      ],
+      "observation_refs": [
+        "3864d5c7dc80fed8e5db25bf3adbb5ea31a5efbdec537daa2dd2c3b482329e6e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "40",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e265f1823dcd71eb80b7606bba7a6e4645681fc042ca2a330f6a0d2c9c9ef9c9",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・味方の倒れた数×自身の攻撃80％分の追加ダメージ。\n・敵の倒れた数×自身の攻撃50％分の追加ダメージ。\n[クールタイム：44ターン]",
+      "source_sha256": "190ce48c12ae2df7d94cd8d426a62db788be8e71e11f46e7e96b2edf6b7c9893",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15111/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・쓰러진 아군 수×자신의 공격력 80％만큼의 추가 피해.\n・쓰러진 적 수×자신의 공격력 50％만큼의 추가 피해.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80d9ece3205ea3d10f444b0665715f714971990b0380813f8bfeebd1392bf8b0"
+      ],
+      "observation_refs": [
+        "55d15471004ea7a1d65287bf84cc3b94d8c160e18e765ebcded4b11c9a95d481"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "50",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4db92c45533d301f99cc6ca16e86ff0acc025180f6c4e0ce4b681e5ac0bb8423",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・味方の倒れた数×自身の攻撃60％分の追加ダメージ。\n・敵の倒れた数×自身の攻撃35％分の追加ダメージ。\n[クールタイム：44ターン]",
+      "source_sha256": "305972374cb6399eaf39aba6a0774cd17fdb25d68f962896ca212a9165f705de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15111/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・쓰러진 아군 수×자신의 공격력 60％만큼의 추가 피해.\n・쓰러진 적 수×자신의 공격력 35％만큼의 추가 피해.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80d9ece3205ea3d10f444b0665715f714971990b0380813f8bfeebd1392bf8b0"
+      ],
+      "observation_refs": [
+        "64b346c172b8f53a8fd6420a1b79fe8e2266e5a858bf2b1eb344380ba8082ff9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "35",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d814014c8cb7cea8a1d81d42f2b8db9401be20791232ed4e0e364b34208da37f",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・味方の倒れた数×自身の攻撃90％分の追加ダメージ。\n・敵の倒れた数×自身の攻撃60％分の追加ダメージ。\n[クールタイム：44ターン]",
+      "source_sha256": "c7ea361fad127c1c06665625c189d7c27b511b4d3b5f9348c1a47873d310731b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15111/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 아래 효과 발동.\n・쓰러진 아군 수×자신의 공격력 90％만큼의 추가 피해.\n・쓰러진 적 수×자신의 공격력 60％만큼의 추가 피해.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80d9ece3205ea3d10f444b0665715f714971990b0380813f8bfeebd1392bf8b0"
+      ],
+      "observation_refs": [
+        "d22f6d397b877cb941bf3c83fd9d58d38b5a2ed443fcd442c67d9b684e466b41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "60",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,919 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b691336c3a97a85541177f41a183e307dba168534ea6741f5803cdc7ebe3dcb7",
+      "source_jp": "シールド・コンバージョン",
+      "source_sha256": "12c6e0950a64ab6ee495e9e16b122098944ec57203856a3ed7f093ae3b5309aa",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13212/level:1/ability_name",
+        "ability:13212/level:10/ability_name",
+        "ability:13212/level:2/ability_name",
+        "ability:13212/level:3/ability_name",
+        "ability:13212/level:4/ability_name",
+        "ability:13212/level:5/ability_name",
+        "ability:13212/level:6/ability_name",
+        "ability:13212/level:7/ability_name",
+        "ability:13212/level:8/ability_name",
+        "ability:13212/level:9/ability_name"
+      ],
+      "translation_ko": "실드 컨버전",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12c6e0950a64ab6ee495e9e16b122098944ec57203856a3ed7f093ae3b5309aa"
+      ],
+      "observation_refs": [
+        "0f6c64649050f976aa59d788b6bea04515509e2cf6100d513a8d65225413f824",
+        "306ac07652a7f5292fffe7d5eb10b63493e80b742eff5a90c3677a0d1c636507",
+        "340fb0efbbd742ebd271f0fcc8f0ccf70a233a51337a42fc69f101a90fe73ad2",
+        "461f0fa9e19f4cba7a7d57d5c75e0a7ca03e404b38151ef18e2c2e67fe4d646e",
+        "8c464dc1298734c7678bcb9175252e36e3931e4cc2eb8fd9323757ec419c7003",
+        "9ff566fa89e5b2c6bb0dfb8af9325b9a7fac0f3b9b08d8c11b2f587addab3dcc",
+        "b2369908060edcfb53eec71a117003811a832dfe643f1399dc7cc776709af527",
+        "b6f712eb59da8af717d407f9a01ec3b2ad0de3f4ffc07756ed93ca1cca0a1c26",
+        "c0543c6a656eb8e9c90fbce65c9ebf865139e8515ca98ab7568f3713146a7d1f",
+        "c1cf5f4d3d426bb9ca7c9942c4a5e96ea81f8897579114dd1812e8ad8c502669"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e19e1d3e57a2df9a8b2f869efa40f5363f368f95b96b64814e1c7154ac4b9e88",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力145％分のバリアを付与。44ターン継続。",
+      "source_sha256": "c06d6c9155cf130fa736aef81903b9cfec4e03d465b600f9c7f09bad5b71f898",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 145％만큼의 보호막을 부여. 44턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "09d0f4c457ca12c78896aa74ad614fd6399b2d9f0dd7479487ed888a7aadb8bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "145",
+          "44"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "21731ccd7d185d02ed8db6639c9ef52d8e18dce94ddcfcfcecd05c2bc1a3f4f8",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力130％分のバリアを付与。40ターン継続。",
+      "source_sha256": "73f43217caef95b98aa16bfc333f430cc45fac27117e4216a635e8848dd7ddca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 130％만큼의 보호막을 부여. 40턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "28539d6d6558fada24b8839a015ec761d0814e0726d450c05b4082deaf09a7f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a8094842837bc7aa8083b2072858e8a5f796a9e1529e117eef38d80cfe426826",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力110％分のバリアを付与。36ターン継続。",
+      "source_sha256": "30d6459875571ec81cb5aaaec695c5420159d5e3096b5a44635d954a7a57ceee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 110％만큼의 보호막을 부여. 36턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "47e2e6b3e9b9724b1d02fce0b9cdef6081e32dcb97ebe516d26a62c92fd0d38a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "636a0117446b290c83fa88aabbc1595ba25e22b9de6e7e160275c280822ce631",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力100％分のバリアを付与。34ターン継続。",
+      "source_sha256": "438107bc4d98c694fafed45287c6dd8d13f72a3bad1dc3245bdfd58d7044d34f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 100％만큼의 보호막을 부여. 34턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "7733e57f9e444cd71a5f0346f80038a88b0c7a55071a455d5b635e326a4bfabd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "970131c6b7857fbccf565b9cf6e86f16b90837e6e125fb51da02cecc33afe2dc",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力120％分のバリアを付与。38ターン継続。",
+      "source_sha256": "9272aadf10c66d3743f0f5bbe9644bb521e6cbcb4732f3ee7870315bf848ea63",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 120％만큼의 보호막을 부여. 38턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "7c58bf1b2b1b623cd8918fd9befc2a6c5f2b3eb36ac2c7069b19144d70f933e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "38"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "27f0f21f356f62a95d65d2c739617babc87a46df4184cfa42e46e8ddcf513391",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力150％分のバリアを付与。48ターン継続。",
+      "source_sha256": "4b7a8c96225a50dfc65bb7b409f088d5c126e53d28e6d0a04973c6acd19a7c54",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 150％만큼의 보호막을 부여. 48턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "d46dcc33458d1ffc1905cbbc3a2243e67a0feffabcce020e9b73abbaffb0013f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "48"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d2619775a1adfb8bca5513183fcd0a5a601c3d2c340d7e87e0f14d53e919ff0",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力90％分のバリアを付与。30ターン継続。",
+      "source_sha256": "8f103ff28874a9d11de34415e0d32185169ec787e4d0a466f6c4a0cb2c41cd6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 90％만큼의 보호막을 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "ab580c5c945cfe706ca94dca01bd85005d066297cb34a061cc8f2ca7a01227e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "830abeeae4aa0a1eb898c551a523da9cb79a0ffa234ff7295d9af5b08188065e",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力75％分のバリアを付与。24ターン継続。",
+      "source_sha256": "9e441d72f4d3a7c1063fca637a54f85874826da204bd7543684db1784fd8c805",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 75％만큼의 보호막을 부여. 24턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "bf91ab42a6e5522294c771825524d9ac4a8fc4c4caafffffcb4040c630ae8c05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d328474f67c4068675916b785b87e9faadc68e4edad47c6019e03af571b5bb4",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力80％分のバリアを付与。28ターン継続。",
+      "source_sha256": "7428b4d9b0918f797fd446f5b9235f7a7636b2795f328afebf83879b4ecd1b6e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 80％만큼의 보호막을 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "c298216f509c71ba57c93fa6f0a782edbcbcfa932ba977a2ec6a68abc96e3b03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84ccb91e558aa548063b5508879e028a9485290aadd3bf2f355ceebc322182d6",
+      "source_jp": "戦闘開始前、自身と同じラインの前方にいる味方に\n自身の最大体力140％分のバリアを付与。42ターン継続。",
+      "source_sha256": "6ebf9af6c4f55df4f42186b90d54ccf89df909365df5b356a09fcaffdb4dfda9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 같은 라인의 전방에 있는 아군에게\n자신의 최대 체력 140％만큼의 보호막을 부여. 42턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "043dc6e35698fa1a92157c495f3fb92f634a337263c4fa11fbbf740e8d5f52e1"
+      ],
+      "observation_refs": [
+        "e85a58dfc11c0ff7bae079d832ec1879318ffb76eb50ff8af7d1921bc4c94b40"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "42"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "95d69fde8076acad00afe548f32778fb597628015a7ff375b0ed86ae2f4318ff",
+      "source_jp": "通常行動後、対象に自身の攻撃3.5％分の火傷を付与。3ターン継続。",
+      "source_sha256": "5c0d718a9cee934584db90252d0a03f5529fe615be40c13b247f2cc7e4408b0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 3.5％만큼의 화상을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "12edb9111cad68e0b30d2158835858a7f3fd952cd524b23e477be102909d72cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6626fbc7a7cd764e912e33ac1ee9e62847e7765711c5b189711243b616074f66",
+      "source_jp": "通常行動後、対象に自身の攻撃6.5％分の火傷を付与。6ターン継続。",
+      "source_sha256": "790c6db8fbafdf4644653b2f6f39434ab12d93db2d384407a288ac41f36b6a6f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 6.5％만큼의 화상을 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "30d4101904680f09c976d214cb0a5572573f5220cd92a9817941c3770d91172d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6e747bf6c5b7fd71f64a3c57ee0f8bc1170a1bdd7528d8d169f632b960b34d2",
+      "source_jp": "通常行動後、対象に自身の攻撃4.5％分の火傷を付与。4ターン継続。",
+      "source_sha256": "8c9efc6f1f0ad9384ca2ba641e8c0c188a694046841ac1361c9b95588893e361",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 4.5％만큼의 화상을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "3c57a7c0b468a7e3e5a016a945099e2218d8bdfcf4902dcda8153bc8a9c3e9d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dd68cee8f1a33ae7291fd06f3c93bb5e2dab1905dcd5d88eac8ae7be6ee33345",
+      "source_jp": "通常行動後、対象に自身の攻撃3％分の火傷を付与。2ターン継続。",
+      "source_sha256": "3282999abc0204323796e506d0d71a3bcead34b8163c5c8237dbcd7dd3e91f29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 3％만큼의 화상을 부여. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "91486af608aafdf43f622ba67cae32aa95554d6be040e3daf96ad5aacb79439b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf15940559c0274b3838b41fa54f5b18ce877538239ca9c60e10502c1e5652e9",
+      "source_jp": "通常行動後、対象に自身の攻撃4％分の火傷を付与。3ターン継続。",
+      "source_sha256": "c8d70c0ebcefdaaa85415c52cdc266a33125c144b60c2de53193de37129b83f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 4％만큼의 화상을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "a39a12a46b1264b59814543ebae53a4c77bfadd1caaf116b28693aed61df34de"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e96940a0d229c28b2c9f73d53a88c44e4ed4c54f7140cd4b241768d8686c2518",
+      "source_jp": "通常行動後、対象に自身の攻撃7％分の火傷を付与。7ターン継続。",
+      "source_sha256": "61675a2d84847921cb91752ff85ffeb8e519d7454c91a6ef6087f473e5622639",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 7％만큼의 화상을 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "bcb3dc7a2f6c278b7b15cc43b18c2683c857ef8d6057a942da917068c232f69e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e0f43aa81c920afc6147aae4bea5351e62ce34010521457e35f291a4a8b1ee89",
+      "source_jp": "通常行動後、対象に自身の攻撃5％分の火傷を付与。4ターン継続。",
+      "source_sha256": "b82bae43b966d1ec335297de1e865986580374f5b5c03117878ff753ce9a1703",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 5％만큼의 화상을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "a61c6890235c2fba317929f783efd631926434c0ec5b9c22259f5bb5d2077206"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b0fdd349c149acd91061792e5241d003eaa394aa608ad0995068cf0eec7a1d41",
+      "source_jp": "通常行動後、対象に自身の攻撃6％分の火傷を付与。5ターン継続。",
+      "source_sha256": "485067f57afcd67b9b914e8e05ce318a196e5089cb98e216770fbcbc863ddec7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 6％만큼의 화상을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "bf03756bd9c54bb956819040449ef18e265586ba33e482fdb2e87384ebfdbea3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ccca0f435ed1527ebe96393677bc652ec423dc806612388748a25e1ab917b764",
+      "source_jp": "通常行動後、対象に自身の攻撃5.5％分の火傷を付与。5ターン継続。",
+      "source_sha256": "998758d568ac11bbbd5da75f7f5c3db50c58b80e6e4dcd1fe96213b950ba22dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 5.5％만큼의 화상을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "ea53375ee1a902b868ae59306ede29fbfa86a1cd59b316b860e1184e08a19185"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dcd39526cf364875a55a8163b6b836111b6bc73cc682b4fd1feb35b9e0181286",
+      "source_jp": "通常行動後、対象に自身の攻撃2.5％分の火傷を付与。2ターン継続。",
+      "source_sha256": "e8b7a9a2a47fdb1ed9cb67d9aeadda1a956b86b07970cefea46c1765ad0fc777",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 2.5％만큼의 화상을 부여. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f32ca8e27fe00c7305f7c9a707fe53a581be9808857b85a802d434af38714248"
+      ],
+      "observation_refs": [
+        "f96cafef0598fb80c0b81d3939e1f8702a00444fe8a8e3cf00fcee30462a045e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "94a6851821ebcc18f861bbd460398279a9223548620ada45f4ed65ac6c5d247f",
+      "source_jp": "火傷付与",
+      "source_sha256": "abb7fb1596b2c388eb86c63dcf3ad0943e5255c966c56dbc673be65e3eb0ac30",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13212/level:1/effect_name",
+        "ability:13212/level:10/effect_name",
+        "ability:13212/level:2/effect_name",
+        "ability:13212/level:3/effect_name",
+        "ability:13212/level:4/effect_name",
+        "ability:13212/level:5/effect_name",
+        "ability:13212/level:6/effect_name",
+        "ability:13212/level:7/effect_name",
+        "ability:13212/level:8/effect_name",
+        "ability:13212/level:9/effect_name"
+      ],
+      "translation_ko": "화상 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "abb7fb1596b2c388eb86c63dcf3ad0943e5255c966c56dbc673be65e3eb0ac30"
+      ],
+      "observation_refs": [
+        "002fc15eb29a9ce7e2c27e904ae98340cf49a64b9833494942629cef0eb2103a",
+        "20984aa30aa467ff7ecbf5a6a9d2d2655e7a89e7db1118f3c9a841aa204c7029",
+        "2417f2d8a90788fccc65e1fef9ab78791cb64004f27f1bda409ff8a0030ee59b",
+        "444b58d4cc6d3d4b898e2d2f7b2c3200fb6da9e7c516e0ee5b005bd8d3734dd3",
+        "6221df7690be5f9a28470b2a014678e81006be3214afdb02aafe86a4b90be10b",
+        "aaa672f8a99a3fd7afeaff73cb1908cd05af2170153c6f4fb466f133c342b324",
+        "ac0261d57a37ef355abc4901aa86880249b0248a927e4271924f94dc72a73cd5",
+        "ba50c942edc8fe9102097afeed5606065ca35561d8e940c021c9581ab6e4d657",
+        "f45397854921add68c43128041a36ecffb483edae67dc01db0db31b8de40bcfd",
+        "fe68d3873ec1b727afd3faa83322d95e086383f333c7250d6995484f78def484"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cc5bf116263e6f3a3bf3bae021ab5d52693ebaa7b70bbcdaed2c0698e152f709",
+      "source_jp": "通常行動後、対象の現在体力が42.5％以下の場合、気絶を付与。3ターン継続。",
+      "source_sha256": "a93cf785185bf677076a95f484c463d96404857a839096e3cfedf2589456be11",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 42.5％ 이하일 경우, 기절을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "37489178d569fd69cae06d07055176ea016a06f91a4ce0f3f92e0fb6384b3e77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42.5",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6fffe7661cbbf77923374f0c54624c6b36ee4a7c8054015928b5722ca21bf2bc",
+      "source_jp": "通常行動後、対象の現在体力が65％以下の場合、気絶を付与。4ターン継続。",
+      "source_sha256": "5e03471300b35916956491c2bb1be71f7485eab2244c2741fcceb4aafb6e0f62",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 65％ 이하일 경우, 기절을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "40499708bc6e9b50c5ce6a7536e959bd0dcb286c1fccfdcc264f432b3d1e39c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bc1f7daf266e2cb7e707333a6a83ae162f9289b65c17c567c84c6a948c1cc3e7",
+      "source_jp": "通常行動後、対象の現在体力が50％以下の場合、気絶を付与。3ターン継続。",
+      "source_sha256": "bfea948df6bdd7d36b9478e24b02b05dd678b935fce99f2048c58ecad536ec7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 50％ 이하일 경우, 기절을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "55898325e455e78636297a31949ef37b12b0afa88a293a0729a80b78904432bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e7524d84770395ada39ce26999a45afdd33ee91aaf2e47988e581a2c00619a2f",
+      "source_jp": "通常行動後、対象の現在体力が70％以下の場合、気絶を付与。5ターン継続。",
+      "source_sha256": "ad1cd2f7a5a7c47b466b3c7eb9fdd38b5679e858cd9f5a4c9604e926dc80657b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 70％ 이하일 경우, 기절을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "6b8d5c825287247eaf1e148c6a651d35d3503b7a4409358ae84961292d1af768"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae107f4d0e38c327c8b6383f077ac64af01559b041771768645e0120cea46124",
+      "source_jp": "通常行動後、対象の現在体力が60％以下の場合、気絶を付与。4ターン継続。",
+      "source_sha256": "7ed3248d2f96a72a536b150a2262d5e3f777ba4434dc9558ba505a547eb07ed2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 60％ 이하일 경우, 기절을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "87e1d60d60b833b170b8f2621de7d2ab059df487b0283f5f3a527ad0d3e188c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8b106c1230b687ee870934408682ab41bac86b307feb04ec98a98d55c1f3d5de",
+      "source_jp": "通常行動後、対象の現在体力が37.5％以下の場合、気絶を付与。2ターン継続。",
+      "source_sha256": "41f28fb75671cf05a8a8058fe18aa81ad5a09599821c81ecf30dcc12c9c2a250",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 37.5％ 이하일 경우, 기절을 부여. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "977240decbdf7479376b775baa3062c08c29d7de3128bc3829e5f5b2cecb935b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "00682cf05de7234532e35d665971e377f8477b678e10e3ec489fe4f6e660da47",
+      "source_jp": "通常行動後、対象の現在体力が55％以下の場合、気絶を付与。4ターン継続。",
+      "source_sha256": "5531e93629c8769bfba18dc9da7911b0406aecb88305af0973bb5a75664cd204",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 55％ 이하일 경우, 기절을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "9c4a6232fd0499ab24329a840a9f0fb07762e0c30be000d365ed4d3ada2973f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d9bdb30883213d914d45043df0516ebe41018c6b4cca37598afcec69262ff468",
+      "source_jp": "通常行動後、対象の現在体力が35％以下の場合、気絶を付与。2ターン継続。",
+      "source_sha256": "f255cad56b759b46c917e13ca92337ea767f68ddbb9b162d06fa2f5667360878",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 35％ 이하일 경우, 기절을 부여. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "b09df8cac91ec6762b24f349aee8135ac52a8f6ec7ba5b8cf31b03cfe7677c4b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8298654326576aaaa4f83b6611204a34cd01b645644d5d37c384b5e4f60f2ce",
+      "source_jp": "通常行動後、対象の現在体力が45％以下の場合、気絶を付与。3ターン継続。",
+      "source_sha256": "c54e483654ba9b30eadf9ffa9f469330590a44dc0344fbae37ec22949e5a8e32",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 45％ 이하일 경우, 기절을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "da2906e459dbdffcdbdba3c378221757558b88394d06ac958dfeea23b44b5674"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c62c10a0731419f45a1982cf6370aea76f518ad0a69ee691d2dc0decbebb6c96",
+      "source_jp": "通常行動後、対象の現在体力が40％以下の場合、気絶を付与。2ターン継続。",
+      "source_sha256": "eb6ed0307d7fe189f19329f0d11c9fba864e290574eb46593fa159a95ca219fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 현재 체력이 40％ 이하일 경우, 기절을 부여. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24cb21bcee97e04cc8a613d03320776a8c1684d4a9609b2ce7485fc0753fd9e5"
+      ],
+      "observation_refs": [
+        "e9a11397a4803edf552be77c5d86b6a64660ee5530862a7ea4e695ed37a9dea2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

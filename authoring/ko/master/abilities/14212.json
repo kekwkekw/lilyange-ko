@@ -1,0 +1,867 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a7cb13c41e11bec03e552a114be6f7ac300ea1b3af643452c18acc3c41ebbc75",
+      "source_jp": "とろける甘香",
+      "source_sha256": "79e78e3c1a7740a92978d50773f82221038d9a2d1533b86ddc10cb976ad3b490",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14212/level:1/ability_name",
+        "ability:14212/level:10/ability_name",
+        "ability:14212/level:2/ability_name",
+        "ability:14212/level:3/ability_name",
+        "ability:14212/level:4/ability_name",
+        "ability:14212/level:5/ability_name",
+        "ability:14212/level:6/ability_name",
+        "ability:14212/level:7/ability_name",
+        "ability:14212/level:8/ability_name",
+        "ability:14212/level:9/ability_name"
+      ],
+      "translation_ko": "녹아드는 달콤한 향기",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "79e78e3c1a7740a92978d50773f82221038d9a2d1533b86ddc10cb976ad3b490"
+      ],
+      "observation_refs": [
+        "07dd4fb9b05ab29eaed635a8f5c6f64ebc401ec06aef6b399e8ecaf36d8d918b",
+        "0dd8c4d46e3405a61ffcb8db5f32acff7af8996c722adcf9846a769568b70850",
+        "1799a21fb909e85b8693aaecdc8d767bbcb0da4a90b44d3e4dde5e2f799cfcd0",
+        "1a3e9df07810616873262eab54cc30adb397500d68bf91bf93fe632d990903e9",
+        "2d6afb9b7b8b4aa59117e3a8370592ca3f324bee8ab028a836484bb026b258c1",
+        "91590918dfc6b5b5b401269709c4bd9e72fd02341681be2d431b5fc4e22fe27f",
+        "d7d6991f90613514fcbefadad39206d3aeef90707efab0edab66d7266c6732dd",
+        "e48fa2ca5a023a2f101ccc766a780c4d218004ca376ef4c6c12e622b35c6056c",
+        "e499ccf5340aa97881dd61bfedec2e93b293097e9b224273d73ffb082e20ce4d",
+        "ff5f3d28710c5e1a8e743436b6ea9879eeea014e4045b66ad05e5b75c95f2be6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f7cf92ce398bf0bc97d0e9e03a6cd0899f63137d14c30625ec083da0f9024d89",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n30％分のバリアと魅了耐性を付与。どちらも49ターン継続。",
+      "source_sha256": "49d5127ea3f895b665c067590ca25d258ea7f69617a96ed4d2b380c19adb0fff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n30％만큼의 보호막과 매혹 내성을 부여. 둘 다 49턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "1a7507cee6e9e7bcb1736dc2679f2711bec9a58cb7ebde7dcf47a5016b6d93e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "49"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c30e0ccdc5e70ccbad50939c1e653e1da65a027c841f040935cff43b3c8c0590",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n15％分のバリアと魅了耐性を付与。どちらも25ターン継続。",
+      "source_sha256": "fe58c6bd21bcafad79679d1e8bf250d4e4dc474dfce9b8a4c6b41b0d86a8d72c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n15％만큼의 보호막과 매혹 내성을 부여. 둘 다 25턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "2988f6ee3772aec582ac10d8fde44ce15b15e3637a49ce57e1c6590fc05a529c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c88366a033bb5bedf9ae1ed3a9619e69b1698769840ba96452c9c48b8b6318dc",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n17％分のバリアと魅了耐性を付与。どちらも29ターン継続。",
+      "source_sha256": "ab39dc55938301c39126c9561b6a774dd9aff24c3c1cc3401036154f10079890",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n17％만큼의 보호막과 매혹 내성을 부여. 둘 다 29턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "366860c97adc6424a59db7ec563480d27026481510f1d254713babde974a231f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "29"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9abbb22484c7e1531cee748f9999ad954ab4671289abdf26b04a4c4e691eb4cb",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n20％分のバリアと魅了耐性を付与。どちらも35ターン継続。",
+      "source_sha256": "9ae2de6fc0d5d46e7567112e86e626338fb5ebc0f2bdf9337bfc4d37a5af4049",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n20％만큼의 보호막과 매혹 내성을 부여. 둘 다 35턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "4c61bbe34a72674836a9c75bdad65ccd63d23c84ba9a62fc5aeba5d74c5e0ff4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a75696d2ffb0158a78b93f853b087f7dd7e58e12caa5609aae6037c260be81c7",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n22.5％分のバリアと魅了耐性を付与。どちらも37ターン継続。",
+      "source_sha256": "264993997678e4463bb0d8a8b978c1e197b30f897d042e6cc2d5883d1314678d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n22.5％만큼의 보호막과 매혹 내성을 부여. 둘 다 37턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "58c7563ed313f6de1f9ad9f61bab9a481464e497306122fda091ac8714f64027"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22.5",
+          "37"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "75d88a93500508301d8f112d4a27ca65cf4073d045647dbb5865de77eec686a3",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n18％分のバリアと魅了耐性を付与。どちらも31ターン継続。",
+      "source_sha256": "09d9dbafbc82c125b31f3f6f7b898e982823cef8d2fa29e6c9d57b6c1b5938e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n18％만큼의 보호막과 매혹 내성을 부여. 둘 다 31턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "91d2c90186cc43330da4397ee6db461f349d138377ee87afad434a1910a6c029"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "31"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4cb57fe8b1456ddaf5bc6edd772f0a5b314609b34c0ad21fb052dd4fb2570e2",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n16％分のバリアと魅了耐性を付与。どちらも27ターン継続。",
+      "source_sha256": "c5f588f3d8b7b848ede27703eca2f8539c06101191115057b24bf49be87edb15",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n16％만큼의 보호막과 매혹 내성을 부여. 둘 다 27턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "9b6854dc037e2130ffac4e8317d52525a68b9c343b3d9722b6865ab1e502746b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "27"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3cd215526538d5a84bacf5edb1bccb2beadec458d2cabae6b002e841ac4a9f3f",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n25％分のバリアと魅了耐性を付与。どちらも40ターン継続。",
+      "source_sha256": "4c58d93dc1552a1d0ffeae999ba2611486440cc087d4f4e7fcbde1c29abb76eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n25％만큼의 보호막과 매혹 내성을 부여. 둘 다 40턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "afa7f60c931d885095faa8c01fbd3b83172c81999ca64b9c5ea545e69cd378ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "506a793cb000d670e0a5391edbb84c0fd62cfd77e97804e6920c361a457db044",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n27.5％分のバリアと魅了耐性を付与。どちらも43ターン継続。",
+      "source_sha256": "c6c3347d1d86d3c5e72122101d313b55784e56769ed7e5c5870ec9fbc912a2fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n27.5％만큼의 보호막과 매혹 내성을 부여. 둘 다 43턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "b9e5f2bb80d905f437b1481092ba8594eccd3492db95d4709d711030d5bebacf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "43"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "130d7a2805c40392ccfadbd214dbd1df9f096245f3628150b3c582d1ca27046f",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーに自身の最大体力\n19％分のバリアと魅了耐性を付与。どちらも33ターン継続。",
+      "source_sha256": "0aee3c78af146784be39ff1376228c1494efea1769d630f3380b5f6bfa21204a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커에게 자신의 최대 체력\n19％만큼의 보호막과 매혹 내성을 부여. 둘 다 33턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d42bf340cf3542e22c65feff2bafcda0f0abe5f2ea5cbdfc2c21643e10dcad65"
+      ],
+      "observation_refs": [
+        "cbd3e5bcdf9fdc27979dd42d0ff447fd783cd9c8b91c076dc69676e0a060ad30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "33"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0e75fed6143945c50ff9f8d6e7c0d0604a4789a51af6495b72430df39ee6f22d",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)11ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "44cd3dad7c761d1e45a3c6cf7deb115aee3ded9a6c162d151cd4e4e6d0a4da87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 11턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "3f3f8e1799ca5889ec009ca606d330c1168fb2bb809211215c2941ee2cad04fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c333bb004927c5024144b8c53a9258761c6495c8bf4188eb3efcefa9e011fbb",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)12ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "2293a15f5b77403eb60dec5f958aa3d7183c10c79d1a6f068ffb8114ea5dd663",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 12턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "439bbda5f62a09f7d0ea86f0e44aaf7ae69995c20ff86e001d260cc929b184ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de26c6241d9c04a002153a24458dd25cfbdfa3007e04a062426bd8dae4bb1ea8",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)9ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "4ad746a3b35466e1aa3dd5cf89b68838bac5a81583a41daac88f9f878e8353c8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:5/effect_description",
+        "ability:14212/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 9턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "4d8ccb3a8a9648e432f599f1c0dd470be4b2f02547016152db3357b3f4dd8e80",
+        "c23bb2db08e7cfa69898dbbf3812dd910e348d908d8f42e02f5305a594129680"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3bd003dfdabc86baa72b4fd2ab9f0ae401c353dede5a70b9fe68856342c938e8",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)7ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "0b2461cca137dbb46d1e315c7d9682195f57554626c8793ce80ec7eb0738fc53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:1/effect_description",
+        "ability:14212/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 7턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "6f8d0243d7bb330671312daeb1480ea17fbb047b2a4e787d229debb3d0db2bda",
+        "8e6d21bb88e0c5d0119fcc31e9276f2b22325e1b92ee9ae77526b26f8fdcaa6f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1f5a41bc73672270c9346fda86f1b55fde033bd3f22faa032958f2bf68b350fe",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)14ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "42a9baeafd96f24e05d23fff555064cb51be46d93023d8e384f6376bfc41110f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 14턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "7023772a431ddce54d9f09cd390025541da97da2a0d3a47f46efeb2c4ba272c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a99edb2a16f179817100914fd21692216c85eb06003bcc3574318c7b1b115ca0",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)8ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "0355de20561a56d511a1f30571e7f978229884087347af3fefd866a90d864bb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:3/effect_description",
+        "ability:14212/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 8턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "a7b3d914252ccad10a4de751cfa8114f2ac16da6bb8420807f29222dfb5114e8",
+        "e47c45fd94f7f29d2a7004b77e0ed3ab59b57e6f03883db8fd9738dbced2bced"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd9f588b9297ca6bae4ab0ea532dd4b17c08db60ae0ed4b6ddb6c617b90b203e",
+      "source_jp": "ラウンド開始前、味方ストライカーとディフェンダーの生存数が\n共に多いほど攻撃がアップ。(最大750％)10ターン継続。\n※自身の編成にディフェンダーが含まれていない場合、この効果は\n　発生しない。\n※ラウンドが切り替わると強制的に効果が上書きされる。",
+      "source_sha256": "f3d78ec087e320a87d41e37b1f7aa77329bdf724aa73d07411e1ebe398f3a2cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 스트라이커와 디펜더의 생존 수가\n모두 많을수록 공격력이 증가. (최대 750％) 10턴 지속.\n※자신의 편성에 디펜더가 포함되지 않은 경우, 이 효과는\n　발생하지 않는다.\n※라운드가 바뀌면 효과가 강제로 덮어쓰기 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9c670f73741310670fdc6a91e58029125acd52f280ef628b52b437868cdcd09"
+      ],
+      "observation_refs": [
+        "ffb2472873b7018e5a404b3a83ed941b3ebd9cc5829c4d19370d46d1a5d96912"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "750",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aa7bf54ef8bcfc00f998d0300c89e7224b9b93a4d9740abc8d163ffba2b376f7",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×42.5％の追加ダメージ×5。",
+      "source_sha256": "774599963ecb77033a828b15d85e7d8be377e85b75605bcb0a77493d301b3bc0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×42.5％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "3239c51df68800097265dfe26031cf2e34f3a98db9509108fb4ad87be46418ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "42.5",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "118b6df1d80085707dc3a09fc7a147f926bada6ee7dc9b0a99a3473c5238d333",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×32.5％の追加ダメージ×5。",
+      "source_sha256": "a993ef9b66e3f2ca381fcd79dd8eb7d4dabe22f2d3aa4c062e739c930239ede3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×32.5％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "3f4567c7e65fd4b1167ea6508ed60002d443f5725b965f5cd8dbc51595bcfc52"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "32.5",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81561b85e66f42af7767f76839689708a33fd5361289dc33db7eb559b41a58eb",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×45％の追加ダメージ×5。",
+      "source_sha256": "fb8d5a708e02fc998cfeb64ba3f79f77f5ed8fc7361fbf76e02dc0f7df600f32",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×45％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "4134d219ab96e8ab67967ec41b29768a068c97c9b9fc14e1278b7aeef54b6c94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "45",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b81fa26e0d7c570252454dd3bc3ca2fafdc0df9b6adcffcfafe47d017783f4b6",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×55％の追加ダメージ×5。",
+      "source_sha256": "ff255a0e04ee8b781338496939c974921a1ab6df0407dc97205f1cb6ef8f97a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×55％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "498e83e2d7d0e8e28564e2a89bd177dba94d3bdcdf46bbd2bd1a6a9e8228aab1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "55",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7490857696c99986b8ab974e583b3e5356a7609dd2672e8e7e72503e1f511c02",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×35％の追加ダメージ×5。",
+      "source_sha256": "f6d6a988758a1384eb9fb56ba110bfb4d04c97f0ae0ce0f3841929acae63063e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×35％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "65f94a0ee7f41d63a436777f92b546ba00f420b4eed43c18e4e9bad184e160fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "35",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3556efb93e2407d615fa8d501ebddd3f41b7642112db52768d9a743fc0d12351",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×30％の追加ダメージ×5。",
+      "source_sha256": "2eef7f36f481bae3c8671d37b76cbb9fe1b692fc27ebf593a8ec06388d8c0067",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×30％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "765dabc6bae90395e9583d49713179d6bea065bc0336cee818eec35a4a3e6995"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ad447560d72034b1834593ed5befaa4162cabfeaf60b80b50df0dceb14d80547",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×60％の追加ダメージ×5。",
+      "source_sha256": "6cb3da4d2a0c18280b6625bcb4c005581537f177bba57e355d19f127759c2575",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×60％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "d0ed0597753c13f75c5d77c1a52da7337de886f501371cefdb5242c3bc6c22d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "60",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "771f446deeda9a29aee1344416617359c52eac5c9eec8b46f7e3daf913490541",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×40％の追加ダメージ×5。",
+      "source_sha256": "07b078ef37dd0ab41c90dc389b9201934ce026e31d2de59b478205c37e30c7d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×40％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "b0bb60ee78838c3fb90b4944dba2f1cbdde1f102aea657c57a21a43b51fe99d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "40",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2864fd8ed27367a4858af4a77a7dda2e523f326f9474eff9fcc5b3b5fafe3ce",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×37.5％の追加ダメージ×5。",
+      "source_sha256": "f845324feb9ccc0e8f1223f3ac8912e70d5c1932032225332a6fbb0e96bc2ca2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×37.5％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "c050a804bd43f3b4394ca8573e4336ef9168c238b70175d656c1f86914be115f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "37.5",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3213c2381c655f7a3f51f032dadeabe6c7c37327c8a01ef9cd93025359ec4a3d",
+      "source_jp": "通常行動後、自身のルナフォース2の効果が発動している場合、\n自身の攻撃×50％の追加ダメージ×5。",
+      "source_sha256": "2f2332a2cf55b0e07fb825f834e7abf6c6634e34a2ed54dc291eac075a9d9a04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14212/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 루나 포스 2 효과가 발동 중일 경우,\n자신의 공격력×50％의 추가 피해×5.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4338f1642ce3bb9853b478287db50362bca6f8562ddcc3cedf3f3d290b18782"
+      ],
+      "observation_refs": [
+        "dd8b719ae4f75508464f7d98a037412975ac5675579c5035e62de4ff241a6dea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "50",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

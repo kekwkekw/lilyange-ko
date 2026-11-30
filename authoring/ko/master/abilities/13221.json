@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7e993805459f5834baf3b8e6f925dd5be4d9077ed2e58f47a35203ba8a13183b",
+      "source_jp": "祭を楽しみましょ！",
+      "source_sha256": "3dba93482947dd58c11624369a770595c63f47c01542815a26c666742b782058",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13221/level:1/ability_name",
+        "ability:13221/level:2/ability_name",
+        "ability:13221/level:3/ability_name",
+        "ability:13221/level:4/ability_name",
+        "ability:13221/level:5/ability_name",
+        "ability:13221/level:6/ability_name"
+      ],
+      "translation_ko": "축제를 즐겨요!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3dba93482947dd58c11624369a770595c63f47c01542815a26c666742b782058"
+      ],
+      "observation_refs": [
+        "5974d7a8c4f7b70beceaba2722ba0cc0d1606b31bce07ba5c2288df8a68c093b",
+        "8d8f874331b42a87b627ab0e311978ef961cb75468c3d51367035ae7e5af4043",
+        "9a96712047f61dafbac3840ee1b3eefa0b3f051ea1739b3599fc7a317df3d22e",
+        "abc9e520b07161da81551da994bdc53640af0294b840dadb01d298ec88267166",
+        "d1432e95148c1139adf89105f5b416370eb30c9545b814820518419f3a777cc2",
+        "d1883694e6255a4a160002c5592352e608992842e4f3f1f2c25302887617cf27"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "17ff501bfcdc4832e6a26d21928329e19936313bcf176e41941e00d818fca527",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n対象の攻撃上昇バフをすべて解除し、攻撃強化禁止を付与。24ターン継続。\n対象がマジシャンの場合、自身の攻撃×100％分の追加ダメージ×3回。\n[クールタイム：32ターン]",
+      "source_sha256": "fef6affef82853273ae30d50aecb874d6f90a60a183e00e1d6c626b60872988a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13221/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n대상의 공격력 상승 버프를 모두 해제하고, 공격 강화 금지를 부여. 24턴 지속.\n대상이 매지션일 경우, 자신의 공격력×100％만큼의 추가 피해×3회.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e948bc37953eb5b947598b3834fe565be8de4f1781ce440145205d9a6902ef"
+      ],
+      "observation_refs": [
+        "11315eaa5734cc9ab48a44b86e4bba8ad36b0f549ec63886acc1efc273c418b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "24",
+          "100",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4cc10611a88ad1c92e85af70d564b8a123a4b1dae42a20dbb2eba5e1ce8a5c4d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n対象の攻撃上昇バフをすべて解除し、攻撃強化禁止を付与。14ターン継続。\n対象がマジシャンの場合、自身の攻撃×60％分の追加ダメージ×3回。\n[クールタイム：32ターン]",
+      "source_sha256": "701514375a6ebe04394ea172e48544766ab1c4e2ea4a4e36fdd1adaef9cc0d0f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13221/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n대상의 공격력 상승 버프를 모두 해제하고, 공격 강화 금지를 부여. 14턴 지속.\n대상이 매지션일 경우, 자신의 공격력×60％만큼의 추가 피해×3회.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e948bc37953eb5b947598b3834fe565be8de4f1781ce440145205d9a6902ef"
+      ],
+      "observation_refs": [
+        "5664a025748a70cf497b71c469b4fd4064063958865c57d10ab490ce558f35ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "14",
+          "60",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2cbf052a7966b9ff199f5ae71c74c7d2849950c6d3dc2b842a2f4e9b13465861",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n対象の攻撃上昇バフをすべて解除し、攻撃強化禁止を付与。22ターン継続。\n対象がマジシャンの場合、自身の攻撃×90％分の追加ダメージ×3回。\n[クールタイム：32ターン]",
+      "source_sha256": "a0912778d3e04a55b11c395a25d5a10963082452cc6108b22717bc8a38c37f28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13221/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n대상의 공격력 상승 버프를 모두 해제하고, 공격 강화 금지를 부여. 22턴 지속.\n대상이 매지션일 경우, 자신의 공격력×90％만큼의 추가 피해×3회.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e948bc37953eb5b947598b3834fe565be8de4f1781ce440145205d9a6902ef"
+      ],
+      "observation_refs": [
+        "5d4de470c4ecf91da861f0e01bc633594adf68f02dc687617bffd460ee3719ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "22",
+          "90",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1dcf7657920732218d423937dec1860017267c628603129b59b21b29626de892",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n対象の攻撃上昇バフをすべて解除し、攻撃強化禁止を付与。28ターン継続。\n対象がマジシャンの場合、自身の攻撃×120％分の追加ダメージ×3回。\n[クールタイム：32ターン]",
+      "source_sha256": "b7de829633824d9922d954df30ef9c83bf5edac08e38920c75d844f5f0484cad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13221/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n대상의 공격력 상승 버프를 모두 해제하고, 공격 강화 금지를 부여. 28턴 지속.\n대상이 매지션일 경우, 자신의 공격력×120％만큼의 추가 피해×3회.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e948bc37953eb5b947598b3834fe565be8de4f1781ce440145205d9a6902ef"
+      ],
+      "observation_refs": [
+        "cd85909e4c2beba674515d1a6ad9bed12797bdc71227938881d7265fab34479e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "28",
+          "120",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f92578f7c9f1f83f5d2cc48c7f22061d34d89368f0151f1c8a6ed3c8e6062483",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n対象の攻撃上昇バフをすべて解除し、攻撃強化禁止を付与。20ターン継続。\n対象がマジシャンの場合、自身の攻撃×80％分の追加ダメージ×3回。\n[クールタイム：32ターン]",
+      "source_sha256": "e3115e13134bda956b106c7ba177b1e25568406caf008232f5263e16e5ae44cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13221/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n대상의 공격력 상승 버프를 모두 해제하고, 공격 강화 금지를 부여. 20턴 지속.\n대상이 매지션일 경우, 자신의 공격력×80％만큼의 추가 피해×3회.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e948bc37953eb5b947598b3834fe565be8de4f1781ce440145205d9a6902ef"
+      ],
+      "observation_refs": [
+        "8c5b183c4dc70e8673cf896402019ae5409588e7ad97cf21932c1a99c99cd3b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "20",
+          "80",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "567a587aeffe05b5bd36471ba5fad11e536f839c8a77c08534c57ac4e57cd8c8",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n対象の攻撃上昇バフをすべて解除し、攻撃強化禁止を付与。18ターン継続。\n対象がマジシャンの場合、自身の攻撃×70％分の追加ダメージ×3回。\n[クールタイム：32ターン]",
+      "source_sha256": "74cabc5999f1ddad48c89a8be56bd45232f2817f84631fcb932133044322c21d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13221/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n대상의 공격력 상승 버프를 모두 해제하고, 공격 강화 금지를 부여. 18턴 지속.\n대상이 매지션일 경우, 자신의 공격력×70％만큼의 추가 피해×3회.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e948bc37953eb5b947598b3834fe565be8de4f1781ce440145205d9a6902ef"
+      ],
+      "observation_refs": [
+        "ad46c6fea070df9d9c43faaa12a756dd6a0924784bafa40260ab01cbcaf1335b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "18",
+          "70",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "95841d87135e322ee83147f7365c09e95925158e05425587bf4c642930d26844",
+      "source_jp": "バフ解除",
+      "source_sha256": "c05fe81265f6061fbefadf6d0841d230c14ec27512237a0d1dadb545086ad138",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13221/level:1/effect_name",
+        "ability:13221/level:2/effect_name",
+        "ability:13221/level:3/effect_name",
+        "ability:13221/level:4/effect_name",
+        "ability:13221/level:5/effect_name",
+        "ability:13221/level:6/effect_name"
+      ],
+      "translation_ko": "버프 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c05fe81265f6061fbefadf6d0841d230c14ec27512237a0d1dadb545086ad138"
+      ],
+      "observation_refs": [
+        "1c3449a8066809fdb7ab3215971c24c7a6cc50f625427a800a9401dc9c946c23",
+        "2387852e8210309319a24b18933c67cd67b81f02d7ae32adfbfe823151b5867c",
+        "47c898942f82265e5905e78c586cf467ee12fd58d1d27a4c036272e2673ae295",
+        "545477ba89d90ef95f44ccb5cfdebdf123c89d0223aa794c22a6f374e33dea83",
+        "a7314b0d879ea8adaf28493bd4d8575f7207e417e2c8e6a8e741e44084a96cd4",
+        "f84a5b9df095b285e553644a04b3d2c143dd33b7147165c8713d66d1a18e0afd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0bb3a7cff075d8831ec8e1d39c00f701c14e4928429746fefa603bae30bbb758",
+      "source_jp": "はじける魔法",
+      "source_sha256": "695e889913e4148d42a0c3e327294711e51b1fe05067070ac7dc7ac0be3c1fec",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10332/level:1/ability_name",
+        "ability:10332/level:10/ability_name",
+        "ability:10332/level:2/ability_name",
+        "ability:10332/level:3/ability_name",
+        "ability:10332/level:4/ability_name",
+        "ability:10332/level:5/ability_name",
+        "ability:10332/level:6/ability_name",
+        "ability:10332/level:7/ability_name",
+        "ability:10332/level:8/ability_name",
+        "ability:10332/level:9/ability_name"
+      ],
+      "translation_ko": "톡 터지는 마법",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "065c17dda6921ab5267a8c01a2b9cce96819d55ec0ddf19f188b12ea6d70f1ef",
+        "22ca1d0d5b9e025b18b58834e6a8d3d753a4cf89f9cffc6fe3b4e5a7c47b8564",
+        "509d1d54c4b05c211a43ef81b02f5f263b55c7f4458766b75254221b7c72b64a",
+        "608c0a00e1bdc2e36b09c0a6ef0584611db4b1648ca0dfe586a1ff00ed699a5b",
+        "6dcad3d4ecfda04ad2091df8d40d90872a4c91283dd872755a6b64533267fe09",
+        "b327e6fc7c57c3ae6f8bba0d4e6a1725d7954dcf31dde2b4ce64962c7b40d02c",
+        "bf37d0209acfa9e9c7ef0f52b7e7f5bed651f70daba9029d5685eae0688c898c",
+        "c7c9d85f8c6c53afa18c6258316235609e3c45cfeacecaa4f4b5d49c6542eb98",
+        "cea568d0dddaab4d2a0b658db7ec084aadefb6265d43549663fb9ffef6f3f631",
+        "f3c2438e086f1ab19bac5ead9a464d8db90b99b3bf335a87bc3459c708f7a45f",
+        "f8aff0955af2de699c8a21da096a35019135e74766c9974394dc2401a1f55adb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "058f6a20a83955a04e8bdffa747a131c0e482726c343570e72f5a0e8834a96f2",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ×4回。",
+      "source_sha256": "4e2a1dfad0fe6cf22b4c91e6cdee5ecac84454706ced8087d1c9bc3130ae0cfb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 20% 일반추가피해×4회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1180c34d24d78d7df6083b69d63361e22ef09d71ca32fe5a1435a64a63a043b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6b6da6ffdcc957359fdb65931864d61d7fbf6ec0f90cca8bf8e4cae31657104",
+      "source_jp": "通常行動後、敵に自身の攻撃40％分の通常追加ダメージ×4回。",
+      "source_sha256": "05dbd953604999f6ce36bdab2cdd4ae59e75bae70c3a8065329cec3755418d4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:6/effect_description",
+        "ability:10332/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 40% 일반추가피해×4회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "19388456b40f6a1a48df7ef90dd7712485d6c8188e8bc1a3d61d3fa3713e32be",
+        "62c00a7326d7fca7c15db65646e500aa244183edbf4f09bf15bfdc1bfbcc089c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8f6d34ad484299fa7377a74dad8f1d1dfddc15fef4e2a3157cfd69ee0aad8f15",
+      "source_jp": "通常行動後、敵に自身の攻撃30％分の通常追加ダメージ×4回。",
+      "source_sha256": "e4b4076ce88f712e4b7de5cdcea48686c0aeedf9c48c74bb83357efa40777a5b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:4/effect_description",
+        "ability:10332/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 30% 일반추가피해×4회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1d5e7815372240a251ae98dced592b05772ef062ab68ed15803d0e9c5902f190",
+        "4e362d0294eb889e5f2dea4ec2fc03ebeffd0902f2c615246f508bbd135a57a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e194676835a61527773c9e27d09cd22dda87a8a84bc68576d15411b917bbd675",
+      "source_jp": "通常行動後、敵に自身の攻撃50％分の通常追加ダメージ×4回。",
+      "source_sha256": "9fb31f5e4cf3e729deb88bcc6be9169939cf2bcdb1a231dac4aa7d5c1be6b3f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:8/effect_description",
+        "ability:10332/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 50% 일반추가피해×4회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "84d124665b25ff9c12de89d51ef73bebaed2ae519feb70f6dfcf02f3f2105e08",
+        "f311517e00b19838cdf533fc6c7b46112b6d379e1e107535115fda2f796e3d19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5ca0d45658538e70556e330ed9ed5e8330c35fda20e9dcb8e38958e153607308",
+      "source_jp": "通常行動後、敵に自身の攻撃60％分の通常追加ダメージ×4回。",
+      "source_sha256": "688d94f6a500d95d82f3e736dc766701168cd981b3245376555c597a0309fc46",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 60% 일반추가피해×4회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "851d8c99f7126fc2dbfe0d3df7123d3b9615c60a613590e564c9164e4d0d363f",
+        "85a6c374d5fefea1da8b87d808b07a7475eef071a9b23f970bb4845df65adb59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0a4001dac439ee099cff585b99bb6c9647c502b3bb89a6bdbdea6c0592504d91",
+      "source_jp": "通常行動後、敵に自身の攻撃25％分の通常追加ダメージ×4回。",
+      "source_sha256": "8fc14b92ab389f99fc1a08728cef0af80d0d1aca83f72bb1ca1318dcb6e692bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:2/effect_description",
+        "ability:10332/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 25% 일반추가피해×4회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ad88c382fc5b595981182a9be6156b886392e5f27fcbc4fa088eb193c101ea37",
+        "fcf2b9acb693912630885f6aaaf64571cb0a7d458f5fe7ba5c40b4bd45c2ea25"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3a0a7e49d8dcc7700954a4151376bd8d3f5dda2bc9d7b1638b95931b5250ca8",
+      "source_jp": "はじける魔法",
+      "source_sha256": "695e889913e4148d42a0c3e327294711e51b1fe05067070ac7dc7ac0be3c1fec",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10332/level:1/ability_name",
+        "ability:10332/level:10/ability_name",
+        "ability:10332/level:2/ability_name",
+        "ability:10332/level:3/ability_name",
+        "ability:10332/level:4/ability_name",
+        "ability:10332/level:5/ability_name",
+        "ability:10332/level:6/ability_name",
+        "ability:10332/level:7/ability_name",
+        "ability:10332/level:8/ability_name",
+        "ability:10332/level:9/ability_name"
+      ],
+      "translation_ko": "톡 터지는 마법",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "065c17dda6921ab5267a8c01a2b9cce96819d55ec0ddf19f188b12ea6d70f1ef",
+        "22ca1d0d5b9e025b18b58834e6a8d3d753a4cf89f9cffc6fe3b4e5a7c47b8564",
+        "509d1d54c4b05c211a43ef81b02f5f263b55c7f4458766b75254221b7c72b64a",
+        "608c0a00e1bdc2e36b09c0a6ef0584611db4b1648ca0dfe586a1ff00ed699a5b",
+        "6dcad3d4ecfda04ad2091df8d40d90872a4c91283dd872755a6b64533267fe09",
+        "b327e6fc7c57c3ae6f8bba0d4e6a1725d7954dcf31dde2b4ce64962c7b40d02c",
+        "bf37d0209acfa9e9c7ef0f52b7e7f5bed651f70daba9029d5685eae0688c898c",
+        "c7c9d85f8c6c53afa18c6258316235609e3c45cfeacecaa4f4b5d49c6542eb98",
+        "cea568d0dddaab4d2a0b658db7ec084aadefb6265d43549663fb9ffef6f3f631",
+        "f3c2438e086f1ab19bac5ead9a464d8db90b99b3bf335a87bc3459c708f7a45f",
+        "f8aff0955af2de699c8a21da096a35019135e74766c9974394dc2401a1f55adb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f0d93cadd253428069e33730ee89a279cffc1516cd12a04089a31100ee4192a",
+      "source_jp": "通常行動後、敵のバリア全て解除。",
+      "source_sha256": "64ba4fca760c3d5d804daa8f4a967c45505d046883f55e64fcd980173e2a237a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:1/effect_description",
+        "ability:10332/level:10/effect_description",
+        "ability:10332/level:2/effect_description",
+        "ability:10332/level:3/effect_description",
+        "ability:10332/level:4/effect_description",
+        "ability:10332/level:5/effect_description",
+        "ability:10332/level:6/effect_description",
+        "ability:10332/level:7/effect_description",
+        "ability:10332/level:8/effect_description",
+        "ability:10332/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 보호막을 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64ba4fca760c3d5d804daa8f4a967c45505d046883f55e64fcd980173e2a237a"
+      ],
+      "observation_refs": [
+        "0f50fcfef6e869bd27c715e63b4cd91470001c142e52ebebfaf3c2cb946848df",
+        "2fb891328bd34335bcd2fe7a98d7d14e29e34e1eefc8f4d551aae54a0e67b4a7",
+        "3ba048a3c68520680b69840205c77510035071f82a92707e661bdbc6ed22ae7d",
+        "58d39fd5a062b1838d1700cdad6ca5854d8436057c546140203576cd56ecefc0",
+        "5f80b34b194b816696d565b5acc2b937f937df9103aac193fd360a9105b8c9c8",
+        "7f73b4b09af2d4b93f843735b3fedf1469797b0bb3756ae8dbdea3d49e2223bb",
+        "949e200e4d72a34bd53081d28b4c77afaddd79dd9dd7832e8840de3546209b70",
+        "971c48c1ae5f73de4313fbe4ff08f5eb14b4451c7ea454c5f16b82fcfa1fd742",
+        "a0eb49661e24b9830437165eab565f6881c894ee0d774d306ee030baeae2b6bd",
+        "c73384df9aec9d3d7d55207ea38e3c38bcdd422c93bb153d2e28a3c68339ea80"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f59eb92deb650bf4ae50b904985233278dbda677bab8a11cdb0081a977aee444",
+      "source_jp": "通常行動後、自身の現在体力×12％分、自身の攻撃アップ、10ターン継続。",
+      "source_sha256": "83f670045107cd29f19129d02c3e16e060f8becae4fda5c9a93e62aa1beaa360",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:3/effect_description",
+        "ability:10332/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력×12%만큼 자신의 공격력 증가, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8617943020cafdf9dfa7e2c681210d8cd93c766d22d05c5389abd73011725070"
+      ],
+      "observation_refs": [
+        "06ef8cd1e5ea71138e521546a673c9f6854ad1fb3b5886a62e3df053e4f9553d",
+        "efdef3d00cef22028b82a0740cbf22444f3fec05259ef24f0285eda443af6475"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "13e5a9ed5c6987fd2b2c39116eb4db82608e9abdd2d7e39781069e0493c2974b",
+      "source_jp": "通常行動後、自身の現在体力×10％分、自身の攻撃アップ、10ターン継続。",
+      "source_sha256": "f4d82400d05e806a4455be4ef58d0bbc9dca9109328072782aad72622bd80be0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:1/effect_description",
+        "ability:10332/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력×10%만큼 자신의 공격력 증가, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8617943020cafdf9dfa7e2c681210d8cd93c766d22d05c5389abd73011725070"
+      ],
+      "observation_refs": [
+        "1080c26bce0c9bfc25274316aae9628fc6e324276468a2e86e09f12325226e95",
+        "cd5de90ee94604f9e0ec582fd6ffa03c404b5aa75b74b926a974d26ce08afb94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca79d4d18a33c344bb2c0dba691a0a59693952fa2b2a2b458434a623c45c3b5b",
+      "source_jp": "通常行動後、自身の現在体力×14％分、自身の攻撃アップ、10ターン継続。",
+      "source_sha256": "6164c2beb796d823eb99edd20e318fd18f30ef1c5f3ba1d92a8d85794a587082",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:5/effect_description",
+        "ability:10332/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력×14%만큼 자신의 공격력 증가, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8617943020cafdf9dfa7e2c681210d8cd93c766d22d05c5389abd73011725070"
+      ],
+      "observation_refs": [
+        "1db188332952c17211ce77e5a2c91900c526c816da8985e8ae8d0ffee5776dd8",
+        "dc367b972488fb3f0de317998e552ae3b3cd687dd385f685ad673343b35044f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9a3692fc5064e2252ec4dab724e6af3cac7d848fabfd7efd8e41c5760f536a71",
+      "source_jp": "通常行動後、自身の現在体力×16％分、自身の攻撃アップ、10ターン継続。",
+      "source_sha256": "90240da0948584db535a069ce4518149209850b9df3921bb0b8e92736e0b0b58",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:7/effect_description",
+        "ability:10332/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력×16%만큼 자신의 공격력 증가, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8617943020cafdf9dfa7e2c681210d8cd93c766d22d05c5389abd73011725070"
+      ],
+      "observation_refs": [
+        "2e1d848ee959302987532eb1623e90cec2f5c22e5ec994f25e9787639bec0688",
+        "a5462f13f65b18e4e6f7870b6517a74c872335d8e95255acc1c8110ffcdf9333"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1461def2c29a75ff133617d53ab7cf89491725ce3dc558b7fd2849579d549752",
+      "source_jp": "通常行動後、自身の現在体力×18％分、自身の攻撃アップ、10ターン継続。",
+      "source_sha256": "c661833c1726b22b4b1bca53ed3faf2f1b7c89cc09f15bd621b5bc36085392df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10332/level:10/effect_description",
+        "ability:10332/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 현재 체력×18%만큼 자신의 공격력 증가, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8617943020cafdf9dfa7e2c681210d8cd93c766d22d05c5389abd73011725070"
+      ],
+      "observation_refs": [
+        "3af9648156c0e855c3602463c5e8248c288f61988c206136061852ee250eaff3",
+        "fcb98528c8949ab6c20aad1264c0ebeec589c52bb61edbf159a93fd4b06a09c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "10"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "dfe4a2058be6cd76ab43fd4b2e93a063745e11472677954da6ac517642090c07",
+      "source_jp": "長ノ鉾　蒼穹ヲ穿チテ",
+      "source_sha256": "c5b44b7f6052c379e7b218688b3de92a737f0067f047ba99a24b8cd157510f87",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12141/level:1/ability_name",
+        "ability:12141/level:2/ability_name",
+        "ability:12141/level:3/ability_name",
+        "ability:12141/level:4/ability_name",
+        "ability:12141/level:5/ability_name",
+        "ability:12141/level:6/ability_name"
+      ],
+      "translation_ko": "수장의 창　창공을 꿰뚫으며",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c5b44b7f6052c379e7b218688b3de92a737f0067f047ba99a24b8cd157510f87"
+      ],
+      "observation_refs": [
+        "15e9b8ebe1a1940fd588d2b20c2c7f233771257162363fa287f3a061d2d88849",
+        "1699846906602e4c77b083b91949e8d58511f996fa1eb5d8e73241e9ea8f10d0",
+        "582350c2d45b39a0f2fe2e496284cff2095765e8046578293e0f3130979bfe11",
+        "71dfbf542f7f78052bc8dd12b75cdae91e5b20999b96a753052959d3406d6177",
+        "ca4c8e36a4b11f9fff6ffa40fa756da511168d170029de590a06801a604bef73",
+        "dee42f766bd5c6743fd44bd634b5b6dde75224fa918c251b29216f6fa7102750"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d3cef2df41415a40548a2df11708d17f6443289d7df2e91602079681a0ea3024",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に気絶効果、4ターン継続。対象に自身の攻撃に応じた通常追加ダメージ。\n自身に5連撃効果がある場合：攻撃30％分の通常追加ダメージ×10回\n自身に5連撃効果がない場合：攻撃40％分の通常追加ダメージ×3回\n[クールタイム：34ターン]",
+      "source_sha256": "89788bd9760fbd891d57747f51ba3cebfa1eeb8f2e0da312b1ee3acc73f5587b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12141/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 기절 효과 부여, 4턴 지속. 대상에게 자신의 공격에 비례한 일반 추가 피해.\n자신에게 5연격 효과가 있을 경우: 공격 30％만큼의 일반 추가 피해×10회\n자신에게 5연격 효과가 없을 경우: 공격 40％만큼의 일반 추가 피해×3회\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2606fe081b939ea30fbbcdb115d2dd4e25237ff7728cc9494aae04010460a33"
+      ],
+      "observation_refs": [
+        "07c1a99610f91d8ea80b10710a646633b4eeff0ca58be257b60e7efafb3a7af9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "4",
+          "5",
+          "30",
+          "10",
+          "5",
+          "40",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c21a69972eb7173ebf4e1dd3d69eecd744ebc3673750ad9ddee0f5aad996d404",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に気絶効果、4ターン継続。対象に自身の攻撃に応じた通常追加ダメージ。\n自身に5連撃効果がある場合：攻撃42％分の通常追加ダメージ×10回\n自身に5連撃効果がない場合：攻撃56％分の通常追加ダメージ×3回\n[クールタイム：34ターン]",
+      "source_sha256": "1b2f8599327f9005232210a12571fa10af8b59c02239aa312d02bb78af31d4b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12141/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 기절 효과 부여, 4턴 지속. 대상에게 자신의 공격에 비례한 일반 추가 피해.\n자신에게 5연격 효과가 있을 경우: 공격 42％만큼의 일반 추가 피해×10회\n자신에게 5연격 효과가 없을 경우: 공격 56％만큼의 일반 추가 피해×3회\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2606fe081b939ea30fbbcdb115d2dd4e25237ff7728cc9494aae04010460a33"
+      ],
+      "observation_refs": [
+        "62b68ed4b4c9215506bf5f2c4734f87f9453126fef17a4fab259880cd5dd49a9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "4",
+          "5",
+          "42",
+          "10",
+          "5",
+          "56",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "05c8fd9be6e99644516c2ee980d58c6a94eb3e7f3b73dcc28ad1c934715216f7",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に気絶効果、4ターン継続。対象に自身の攻撃に応じた通常追加ダメージ。\n自身に5連撃効果がある場合：攻撃54％分の通常追加ダメージ×10回\n自身に5連撃効果がない場合：攻撃72％分の通常追加ダメージ×3回\n[クールタイム：34ターン]",
+      "source_sha256": "38d7e3b0c22bd976475f965efb9c98c6e26ba081e5d1864ce1ad5b2dad919a10",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12141/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 기절 효과 부여, 4턴 지속. 대상에게 자신의 공격에 비례한 일반 추가 피해.\n자신에게 5연격 효과가 있을 경우: 공격 54％만큼의 일반 추가 피해×10회\n자신에게 5연격 효과가 없을 경우: 공격 72％만큼의 일반 추가 피해×3회\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2606fe081b939ea30fbbcdb115d2dd4e25237ff7728cc9494aae04010460a33"
+      ],
+      "observation_refs": [
+        "a6879499f61acaa127ac0de147a74bbd102bdb9d56ad91158e46614e1cfbda88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "4",
+          "5",
+          "54",
+          "10",
+          "5",
+          "72",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4b92ddf24e9475d41100b797c7692ffad9a4c0662c7bffab6303bd5fe24407a8",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に気絶効果、4ターン継続。対象に自身の攻撃に応じた通常追加ダメージ。\n自身に5連撃効果がある場合：攻撃36％分の通常追加ダメージ×10回\n自身に5連撃効果がない場合：攻撃48％分の通常追加ダメージ×3回\n[クールタイム：34ターン]",
+      "source_sha256": "ac0b564053383f3751f26e9b4c6d02b2385b44ac6d4cfe68921d4df3fc28815f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12141/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 기절 효과 부여, 4턴 지속. 대상에게 자신의 공격에 비례한 일반 추가 피해.\n자신에게 5연격 효과가 있을 경우: 공격 36％만큼의 일반 추가 피해×10회\n자신에게 5연격 효과가 없을 경우: 공격 48％만큼의 일반 추가 피해×3회\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2606fe081b939ea30fbbcdb115d2dd4e25237ff7728cc9494aae04010460a33"
+      ],
+      "observation_refs": [
+        "bea0561f729b514410460eba19254b248aaa32e7152e12bf34055cc91873d6a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "4",
+          "5",
+          "36",
+          "10",
+          "5",
+          "48",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0f06df193502e74efb0413a0b206f2699caa9114ac1917e49c9a618478aea189",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に気絶効果、4ターン継続。対象に自身の攻撃に応じた通常追加ダメージ。\n自身に5連撃効果がある場合：攻撃48％分の通常追加ダメージ×10回\n自身に5連撃効果がない場合：攻撃64％分の通常追加ダメージ×3回\n[クールタイム：34ターン]",
+      "source_sha256": "5e32f8167925f8be02ba1eecf7a2fda04e5cfdf621e8172a0cab0b3c24429c4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12141/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 기절 효과 부여, 4턴 지속. 대상에게 자신의 공격에 비례한 일반 추가 피해.\n자신에게 5연격 효과가 있을 경우: 공격 48％만큼의 일반 추가 피해×10회\n자신에게 5연격 효과가 없을 경우: 공격 64％만큼의 일반 추가 피해×3회\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2606fe081b939ea30fbbcdb115d2dd4e25237ff7728cc9494aae04010460a33"
+      ],
+      "observation_refs": [
+        "c6855430a8f32ce0706a0dc6de963a648b389e94cb4211985027cddf46c3b2d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "4",
+          "5",
+          "48",
+          "10",
+          "5",
+          "64",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d5d13cbc3b3dd4f6c5092b4785058e4e803fa2f89a6a9e1d106b871fb9df3ff8",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に気絶効果、4ターン継続。対象に自身の攻撃に応じた通常追加ダメージ。\n自身に5連撃効果がある場合：攻撃60％分の通常追加ダメージ×10回\n自身に5連撃効果がない場合：攻撃80％分の通常追加ダメージ×3回\n[クールタイム：34ターン]",
+      "source_sha256": "374f775736d2526343d99ff8e93c7a9007a55b0c7d0ee1c37d8bf4aba405d9f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12141/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 기절 효과 부여, 4턴 지속. 대상에게 자신의 공격에 비례한 일반 추가 피해.\n자신에게 5연격 효과가 있을 경우: 공격 60％만큼의 일반 추가 피해×10회\n자신에게 5연격 효과가 없을 경우: 공격 80％만큼의 일반 추가 피해×3회\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2606fe081b939ea30fbbcdb115d2dd4e25237ff7728cc9494aae04010460a33"
+      ],
+      "observation_refs": [
+        "eb6e4be359303bf5eff51e3373d583c795312f5d5825e21c0dcb2fb4746c06fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "4",
+          "5",
+          "60",
+          "10",
+          "5",
+          "80",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

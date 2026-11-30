@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "35636f3dc1cd09d47d8e760bf978d9ac1a8262773c0e3dbfc7a1db59a9184412",
+      "source_jp": "叩いて伸ばす！",
+      "source_sha256": "0e8ab079e129a22e9b93a40f21948f715e2e3d1f4ed6f4d503953a49b5f99c04",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10032/level:1/ability_name",
+        "ability:10032/level:10/ability_name",
+        "ability:10032/level:2/ability_name",
+        "ability:10032/level:3/ability_name",
+        "ability:10032/level:4/ability_name",
+        "ability:10032/level:5/ability_name",
+        "ability:10032/level:6/ability_name",
+        "ability:10032/level:7/ability_name",
+        "ability:10032/level:8/ability_name",
+        "ability:10032/level:9/ability_name"
+      ],
+      "translation_ko": "두드려서 늘린다!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0610bb9689dd42d7fe8a878d64fda9c689b2fc492051e8bb5e9218477783d903",
+        "229a16df0f8fff3e025a3fbe537896c4ad7c56a1109718fcd123a4aef068a3e9",
+        "2a13a8bbabf68885238b2e8662131630c7a7df1d712d6b0f9165a85d6236e0a2",
+        "52f78ec60712dca0b173aa3b254fc52359b36de141d03062921c2a45855c62be",
+        "5ab54751afc34a9bbdbd088f07885c6a7d25fdeabaef6901150f16a728abfca1",
+        "6e061d26b97ef50f58f3f4487a5215df448d6a5716afa73fb32110ad147131a5",
+        "80876aca1c051d7b4ff3d829950f56791b75b383a1bf5c309dd024f5bdff28ac",
+        "9bc9663803015d405b273361371e892d75439e4d9b7806e01532a6b4da7dad4c",
+        "c2035b515915798ffe4db387b5c53d3f7568cb6f46e9b75c8f8d0654cc1cc22c",
+        "ccdb1ac3010881508aa114ae4a4ba79ca38918cafc1c3620203798f92d8ecadf",
+        "fc4044325ed135f6ea5324a5460e620a040826db2fb4c0abf4dc65971b918567"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "34a79dbd8abbe19710e8819623ab3301c4543f6592eb9d672ba9ae0bd77eafa9",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力1％分アップ、8ターン継続。",
+      "source_sha256": "a8f8173f4efe7e43bdecbe2f0751aeaa36bc2ca82465b226564b9b80182a0cbb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 1%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "42faa29bada3c7b915042457140d73a104d9d3d80f0a5c9cd984872b94c3e632"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b592f9d507595669e00bd7bd8d181b532a432c9e616312b85f82b516851d2d1d",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力1.2％分アップ、8ターン継続。",
+      "source_sha256": "90a22d4e1acc6d77a11c71bc2c84fd1c828890150aff0386fd04a390b607c002",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 1.2%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "60ad0b33b247e82495a27c06759cccbf5f82d33bd5e2ace90ed7144556b186bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.2",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39afdf1b6575d38aff95c36693e7d798b8405464cbaf617fa3f4c6a35dab7414",
+      "source_jp": "通常行動後、敵に自身の攻撃10%分の通常追加ダメージ。さらに自身の攻撃5％分の火傷効果、4ターン継続。",
+      "source_sha256": "5162fb5c2b56bbf32134479b7376b845ea380d3a547bee53066fd429d6902a60",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 10% 일반추가피해. 이어 공격 5% 화상, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "790fc53b4493d40a824c04413348071e5de0c6992be433fd03c62ae65c38a6f3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "5",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e868a7d2bdb68a5316855b967d5dcd6cbf5899710123aaf38cc4ff8385df461e",
+      "source_jp": "通常行動後、敵に自身の攻撃13%分の通常追加ダメージ。さらに自身の攻撃5.5％分の火傷効果、4ターン継続。",
+      "source_sha256": "214aaaa8633a95d19dd7afec5de96aba07a2ba86b7736f3fdb06e207d83bd3bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 13% 일반추가피해. 이어 공격 5.5% 화상, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8ec6b4a03a135b3c9b92744a16395221eeeee0eaa2ec565d1396408adb80b59d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "5.5",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "af343cd888f641baec91bc4350115707916382793347b2df6499ee592c67363b",
+      "source_jp": "通常行動後、敵に自身の攻撃19%分の通常追加ダメージ。さらに自身の攻撃6.5％分の火傷効果、4ターン継続。",
+      "source_sha256": "a7aef506bb9e8cc048b720b34c3965213f64d7f79bf6333455b3016ab632ea77",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 19% 일반추가피해. 이어 공격 6.5% 화상, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1940f9b85b52b00d8d21c3d27f934c6e7e383902627f1c805ea240e640961c58"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "6.5",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a857d1e65a29102a2971fed6cce8b5d8a68e503bd72d5bda53e38584b7711e98",
+      "source_jp": "通常行動後、敵に自身の攻撃22%分の通常追加ダメージ。さらに自身の攻撃7％分の火傷効果、4ターン継続。",
+      "source_sha256": "48272275a9e259bb0364107097fcad01fa51e8d157ec6229fdff69a5a25a963a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:5/effect_description",
+        "ability:10032/level:6/effect_description",
+        "ability:10032/level:7/effect_description",
+        "ability:10032/level:8/effect_description",
+        "ability:10032/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 22% 일반추가피해. 이어 공격 7% 화상, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "27a56a43ccc0013b768a2bb1151eea7b912f1d7a430403f53788813c9ded83c2",
+        "6aecfe4ccdd510339bd15da20e36b4f66c9ac1d2c8c777223ad4c4f9a24ddcc7",
+        "75ae1c6b13a5ec0fd59de644ddbbde1f0609c748d4a3369ae4602d63e33e51f9",
+        "b83c407f04d7946012f570d7e9e78fdc1edb58cc8d8652208f1cd1fb6e355f18",
+        "ec266f04d944ca33e7b3152b22c21039758a51953bd3e6a75cde09c8de149247"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a345c7eb5df806fdece0225c6a487b579e5c19a8d65062926f64158cbd180146",
+      "source_jp": "通常行動後、敵に自身の攻撃25%分の通常追加ダメージ。さらに自身の攻撃8％分の火傷効果、4ターン継続。",
+      "source_sha256": "9d57a34f9c61b2d045f9210d2474a407fae52244dc8d635a4b5272b288db4ecb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 25% 일반추가피해. 이어 공격 8% 화상, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5349593d19408e73ac8bec484dfbed3b65538c1e7fe6ba63179e7596eb5b3ac3",
+        "d92b2175ca138dcc3003ee47ddeeeccf471ef910b204d8193a312ef364972b9b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "8",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6a737d686c10ceaa6def90cb47b0e75b9cbf95c40040a976e46fd50b03db19f",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力2.5％分アップ、8ターン継続。",
+      "source_sha256": "f7e8334c5b6189549f0fd7183a92baf5cee7c565d75f883c050c0e4dc4319be6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:10/effect_description",
+        "ability:10032/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 2.5%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6049c8314b5e7536598aa380689f34cb2e75ada1f68d9b71c43bae5dc254889b",
+        "b44272c0f9ada59489d28ca73d7aa6b3ab7b9469500591fe6cde66aca4298e8e",
+        "ea7796f8cd43286d07d5dbed011f823286a57630084529c3b59a8e80de25115c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8e5aabc5d3842a6300d6a251197208e2c3c9be7a7f5bcc64a6009aa89334ff2c",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力1.4％分アップ、8ターン継続。",
+      "source_sha256": "f6e5ff6974ed6aded9d1518c536b41895c0b74703b37f158feda2731998ab211",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:3/effect_description",
+        "ability:10032/level:4/effect_description",
+        "ability:10032/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 1.4%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7e91d24a45d9121b5c8310aad0ceeffcecb1f008dcedaf0ca4bf647cdb5ea89a",
+        "ba09a78d1cf02415fb07d1a383b47f94ea94e8411399048ed14316a7ca05621f",
+        "da35120182a15a3f58817b9062e85e72be43a4ebbb889fa37c3a35b5cf0fbb26"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.4",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ff888c60cd8fb85e3116f5924696a569ffb101015cc9c573fcf680dab5288e4b",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力2.2％分アップ、8ターン継続。",
+      "source_sha256": "5789856ccc6fe569dbe144791dea94f168916a03e24a6629f6f721db105ede60",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 2.2%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b4b9a9fa6d800ed236a5b47459416b8a9b74799353da7d815818e540a385b7d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dc3498a85cc1e5b5a98d31c1c712db285665656577bdad26babd7a3e1279545d",
+      "source_jp": "通常行動後、敵に自身の攻撃16%分の通常追加ダメージ。さらに自身の攻撃6％分の火傷効果、4ターン継続。",
+      "source_sha256": "4ca88564ba7aed4040c393490f49f46fbf81879edc07335796c3aa041fa0e81a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 16% 일반추가피해. 이어 공격 6% 화상, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c05e027fc60bc403e5ceba8179fa5133ffdd058e324633e59a8d49e3ff11a272"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "6",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dcc2fa4dfd4736435506ab5ec955f75cba8053061d87546f8a929cc28f37b54c",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力1.6％分アップ、8ターン継続。",
+      "source_sha256": "1d684973517e0fb638c0e4c1bad30de3492b01ae38da1813f2a99be0a1b269c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 1.6%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e60b967739e3eb36fa55feab2bb59b146cdc2566436c84ff817b171f187f8ec6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7ec05cdd91caf2be949ff6cf63ed16869f17d4b9ab521acc9c782419b91ea00e",
+      "source_jp": "通常行動後、味方のストライカーとシューターの攻撃を自身の最大体力1.9％分アップ、8ターン継続。",
+      "source_sha256": "5206401f1a67743177904a00886b9b4a481081802948afa488f32c7bb77eab3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10032/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 아군 스트라이커·슈터 공격+자신 최대 체력 1.9%, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f0524ca578a0be4d04baf36c0b2c2407f78f82574b41dcb79f5b5d84020e167c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8258230514985ad5dad052414ef77c4309b5f63e90ba097b02d7716af2630624",
+      "source_jp": "叩いて伸ばす！",
+      "source_sha256": "0e8ab079e129a22e9b93a40f21948f715e2e3d1f4ed6f4d503953a49b5f99c04",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10032/level:1/ability_name",
+        "ability:10032/level:10/ability_name",
+        "ability:10032/level:2/ability_name",
+        "ability:10032/level:3/ability_name",
+        "ability:10032/level:4/ability_name",
+        "ability:10032/level:5/ability_name",
+        "ability:10032/level:6/ability_name",
+        "ability:10032/level:7/ability_name",
+        "ability:10032/level:8/ability_name",
+        "ability:10032/level:9/ability_name"
+      ],
+      "translation_ko": "두드려서 늘린다!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0610bb9689dd42d7fe8a878d64fda9c689b2fc492051e8bb5e9218477783d903",
+        "229a16df0f8fff3e025a3fbe537896c4ad7c56a1109718fcd123a4aef068a3e9",
+        "2a13a8bbabf68885238b2e8662131630c7a7df1d712d6b0f9165a85d6236e0a2",
+        "52f78ec60712dca0b173aa3b254fc52359b36de141d03062921c2a45855c62be",
+        "5ab54751afc34a9bbdbd088f07885c6a7d25fdeabaef6901150f16a728abfca1",
+        "6e061d26b97ef50f58f3f4487a5215df448d6a5716afa73fb32110ad147131a5",
+        "80876aca1c051d7b4ff3d829950f56791b75b383a1bf5c309dd024f5bdff28ac",
+        "9bc9663803015d405b273361371e892d75439e4d9b7806e01532a6b4da7dad4c",
+        "c2035b515915798ffe4db387b5c53d3f7568cb6f46e9b75c8f8d0654cc1cc22c",
+        "ccdb1ac3010881508aa114ae4a4ba79ca38918cafc1c3620203798f92d8ecadf",
+        "fc4044325ed135f6ea5324a5460e620a040826db2fb4c0abf4dc65971b918567"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

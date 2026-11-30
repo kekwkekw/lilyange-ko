@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "21da50b2fccc80f388b3b4dfa770d69ca50308f845706b1a5acf81b757fe2d19",
+      "source_jp": "旗を掲げ灯火となれ",
+      "source_sha256": "2d0a800a96d121f79fa133cb5dd6fa154b9453d4d48d4f2c259f3b4ea6c16162",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10401/level:1/ability_name",
+        "ability:10401/level:2/ability_name",
+        "ability:10401/level:3/ability_name",
+        "ability:10401/level:4/ability_name",
+        "ability:10401/level:5/ability_name",
+        "ability:10401/level:6/ability_name"
+      ],
+      "translation_ko": "깃발을 들고 등불이 되어라",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d0a800a96d121f79fa133cb5dd6fa154b9453d4d48d4f2c259f3b4ea6c16162"
+      ],
+      "observation_refs": [
+        "177e5dbad3f902f156555b01547fc9437dab855f964a8000dcc05730f4ff621c",
+        "198744f459fd1252cfb464e6701c6cea5edd8d4e018415085ae021479263e132",
+        "1a688601956aff425be6b3fb5b7fe2c6d8a17ab233b220dd5eb4d918f116b993",
+        "38a2061de2b6a668c029794b7be61d92c2c61983446b1109a481b8e7f1e9644d",
+        "da9364f65c44e80258dc86070bec43076c00b2e07322653b2dff0783817eba99",
+        "df5609ff386a4f3b8dd928678ee5327a71e630986fc1b5b8bdf6a8bee0a231d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c796be4099532b6b8560f9366ecd9ca1734152c12be2d40c91939c77cd8c3fc5",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃×会心ダメージ×400％分の直接追加ダメージ。対象の体力が50％未満の場合、さらに同等の追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "1201ed76b06755cd22ffdd23731960a5030f113e8337faad20cb1759c207d3d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10401/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼 피해. 추가로 해당 적에게 자신의 공격×치명타 피해×400%만큼 직접 추가 피해. 대상의 체력이 50% 미만인 경우, 추가로 같은 양의 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d20c4deeba9cc0fcb4f765c987aaf8d6ac3f99d3fe56d7393dcbc221bf826f39"
+      ],
+      "observation_refs": [
+        "150ec49c1f7fced8473d73cc419316d2a8680dd6a7ed166074dca49e5e5ecd6e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "400",
+          "50",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d487ce590b763e091c45ac1748aaee9d9fd86b03fe77051c94f966452c935e5e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃×会心ダメージ×240％分の直接追加ダメージ。対象の体力が50％未満の場合、さらに同等の追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "9d7610214c99abbbf6bce8b75ca4f84e53a96a994b934ff3238b88c1350ecb9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10401/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼 피해. 추가로 해당 적에게 자신의 공격×치명타 피해×240%만큼 직접 추가 피해. 대상의 체력이 50% 미만인 경우, 추가로 같은 양의 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d20c4deeba9cc0fcb4f765c987aaf8d6ac3f99d3fe56d7393dcbc221bf826f39"
+      ],
+      "observation_refs": [
+        "345940c333f580b53b0bee5ec652b7b76f1f8dc3d1ac9dd182ae4e1bae8bde19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "240",
+          "50",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d081ce4cac39ec07ce0dcd40d1e8bbbd937176052ce0b85440aa42dd54ffced4",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃×会心ダメージ×200％分の直接追加ダメージ。対象の体力が50％未満の場合、さらに同等の追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "1cb3d435ec2586e1726b929393d1fe0f99b5f6a964265d5d851eb9d9151da697",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10401/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼 피해. 추가로 해당 적에게 자신의 공격×치명타 피해×200%만큼 직접 추가 피해. 대상의 체력이 50% 미만인 경우, 추가로 같은 양의 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d20c4deeba9cc0fcb4f765c987aaf8d6ac3f99d3fe56d7393dcbc221bf826f39"
+      ],
+      "observation_refs": [
+        "5cf1216bcfd6728f40f56ee5f429ce578b00bf1042848b731c7079c64d8305ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "200",
+          "50",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "139fabca45c902dcd74b4609157c874ca41cef4cdb9bb56345c561bdf0350076",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃×会心ダメージ×280％分の直接追加ダメージ。対象の体力が50％未満の場合、さらに同等の追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "c9236a2bd702f8304f56ca50355478e6b1e94af7e5a51b9906b58639c7d927a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10401/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼 피해. 추가로 해당 적에게 자신의 공격×치명타 피해×280%만큼 직접 추가 피해. 대상의 체력이 50% 미만인 경우, 추가로 같은 양의 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d20c4deeba9cc0fcb4f765c987aaf8d6ac3f99d3fe56d7393dcbc221bf826f39"
+      ],
+      "observation_refs": [
+        "67dedc59b41fd1ed311ddef87dd37c0874d02da511f40e458d8060e8bb7ad291"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "280",
+          "50",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "317c5078b14393e4f6fbfb74a968bbc918827f7c17cbe6acc64a8c49a47af40c",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃×会心ダメージ×360％分の直接追加ダメージ。対象の体力が50％未満の場合、さらに同等の追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "e126099a626588376704969498ca83924ec3c82e93a7a9b1ac946eb67bf85a74",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10401/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼 피해. 추가로 해당 적에게 자신의 공격×치명타 피해×360%만큼 직접 추가 피해. 대상의 체력이 50% 미만인 경우, 추가로 같은 양의 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d20c4deeba9cc0fcb4f765c987aaf8d6ac3f99d3fe56d7393dcbc221bf826f39"
+      ],
+      "observation_refs": [
+        "b9581168831611edcaece8aca4771d117d3b857aef4aaae6509b9047608138fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "360",
+          "50",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2a4e5077150af120321e6f03370eb0406836fd27ad9246cc86db824915c13b4",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃×会心ダメージ×320％分の直接追加ダメージ。対象の体力が50％未満の場合、さらに同等の追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "289cb1ed1e010b7bfd1ee7841a952462e8f0533f55abd09f8930e4d69d111daa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10401/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼 피해. 추가로 해당 적에게 자신의 공격×치명타 피해×320%만큼 직접 추가 피해. 대상의 체력이 50% 미만인 경우, 추가로 같은 양의 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d20c4deeba9cc0fcb4f765c987aaf8d6ac3f99d3fe56d7393dcbc221bf826f39"
+      ],
+      "observation_refs": [
+        "e03ad9972c4907d410f7f2dc514521bb926af995ff27ec6a62d997973fa0f298"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "320",
+          "50",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "761ee72c40d10db74e1ba572baa6924147793717f4cd40ab2cc9cc725436125a",
+      "source_jp": "追撃【会心ダメージ】",
+      "source_sha256": "e844b99abb873204b4d960430651cbcf102bd433918272dc8401033164b91ccd",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10401/level:1/effect_name",
+        "ability:10401/level:2/effect_name",
+        "ability:10401/level:3/effect_name",
+        "ability:10401/level:4/effect_name",
+        "ability:10401/level:5/effect_name",
+        "ability:10401/level:6/effect_name"
+      ],
+      "translation_ko": "추격【치명타 피해】",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e844b99abb873204b4d960430651cbcf102bd433918272dc8401033164b91ccd"
+      ],
+      "observation_refs": [
+        "0340184d4be07c29c58edd873abfc90b2c8af44ca01ccdbf13ff7a71b901e92d",
+        "12f78c2c90ccd9ed87b74d5a8f637f67e7e44dd6560939ff1aa034f885e3dde2",
+        "88a92892f268e7fd4689acf942d8d4dc0e95bc66a61d6bf22361a0d1246f724a",
+        "a3995a5f6247353be20963c7e295281cce0da4065254b6b8c027d875e719a776",
+        "eb1039584539928b6bf7db6fa9ab0113ce7d8dba4fe8f432338a58faac75f058",
+        "fbd31c4161fecf9d1f846374ba34ab8a13bf4924c81c1d9b9e4208ba38cb81e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

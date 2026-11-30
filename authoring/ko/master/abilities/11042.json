@@ -1,0 +1,689 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "36387bd631eabaeb4d256b32c8b65a507b9c5cbcced42fbe78e547faa8a4d3c2",
+      "source_jp": "祝福の鐘",
+      "source_sha256": "f7e1dfdea3f9127804652cf34b3b941803481ab0794f341e7603bb9ce838ac86",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11042/level:1/ability_name",
+        "ability:11042/level:10/ability_name",
+        "ability:11042/level:2/ability_name",
+        "ability:11042/level:3/ability_name",
+        "ability:11042/level:4/ability_name",
+        "ability:11042/level:5/ability_name",
+        "ability:11042/level:6/ability_name",
+        "ability:11042/level:7/ability_name",
+        "ability:11042/level:8/ability_name",
+        "ability:11042/level:9/ability_name"
+      ],
+      "translation_ko": "축복의 종",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7e1dfdea3f9127804652cf34b3b941803481ab0794f341e7603bb9ce838ac86"
+      ],
+      "observation_refs": [
+        "19cef5d93dc3c08935dbc8ed9db578c7ed47caa9efe62d2646fa65f8fb63dd05",
+        "4853bd3b99e393f2a290bd1475676216f0e6145c1c9e9ab69c10b723d66b8d6d",
+        "52fa53f8bc692dccc8078e3ab2c04892ec82c81f9ff46658a6645b372e22fb08",
+        "702b149a98a85a189501760553e817709ec1a611c45b8c509be746ae90d7df5f",
+        "7c54f701bdc7020278d1092171fe1a659f3f536a6751d9f8db3929b574113a6c",
+        "9284a86452c5a8f67c2ad12919b1ca3da518eeb1514ba36e799770be526ff64c",
+        "9a29f3912a9011f8c6554f41ed575fe0bb513af4e5c4662af3db80141f37a236",
+        "9fa4eab06bfda5c9475567a9f8cf4491c0c4a53c9279e243187492104b65bfaf",
+        "ca5f397563c1969c7b1c10b9aa70cdac54ac36a693d0e37db11bba9f7675fc04",
+        "e885d51a6948e8b9dd1a2dff7aa5794d002121ff8dc5078bbf05496eb5eb39b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f094cfb3d2818162f4b8f59e6feb17992a1611d9a06663ae146312de4a7b1301",
+      "source_jp": "味方と自身ぞれぞれの体力を75％分回復。さらに味方と自身にそれぞれの最大体力55％分のバリア効果、10ターン継続。",
+      "source_sha256": "bd285752f74f35625b399dccb1b911445b915c931d56e1066b89ab0bf8e7a6f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:6/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 75％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 55％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "023a79b279fc25d121a38243c9df9fa9fe548b53dafcd42dde031d2f74c120d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "55",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21e3dff3de70558444d6d2a5a784b804789c5c7238026e231d6b61dd954c4566",
+      "source_jp": "味方と自身ぞれぞれの体力を85％分回復。さらに味方と自身にそれぞれの最大体力65％分のバリア効果、10ターン継続。",
+      "source_sha256": "c2b0337a6aa5e24d1f5abf99ba13c9d6650f34a99d48b147f4d0c2e93fa787ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:8/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 85％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 65％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "0ea0ce40c484917dd9e47268b0051c40985658f12571280b5fde8a9dcce7c0fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "65",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e6910519f610d992976e56fdfedd6eb833fb32692d5156e7b0c9dd948ff4c2b1",
+      "source_jp": "味方と自身ぞれぞれの体力を80％分回復。さらに味方と自身にそれぞれの最大体力60％分のバリア効果、10ターン継続。",
+      "source_sha256": "716f9c5d7b2bc556c1850a80f0a2893de6022e2de2998a93124efb719e4c443a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:7/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 80％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 60％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "3cccc97ed52bd5363e35a19f43153b5960b2d7b23de75f48bb8cc577b4860e03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "60",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e348a201f45db3d57c151d0e8584153bccf1fd0d9585a838a253e3b8fa981596",
+      "source_jp": "味方と自身ぞれぞれの体力を100％分回復。さらに味方と自身にそれぞれの最大体力80％分のバリア効果、10ターン継続。",
+      "source_sha256": "563fb32c121da79fb2e47a695765c358de37d21a012e1f048a8a942404be8f11",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:10/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 100％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 80％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "713d97e246a358e3d1eac17cec591ea582ee38412661389cda6ec3eacae8935d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "80",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "71d0f4d445b7b6511d16cb1ff31e4c912820f06151a79c710a64cfcce7917fe8",
+      "source_jp": "味方と自身ぞれぞれの体力を70％分回復。さらに味方と自身にそれぞれの最大体力50％分のバリア効果、10ターン継続。",
+      "source_sha256": "4193b77664610a5ba8212b26c0b3db5a0ef97571e076afccb048119bd81ce3a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:5/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 70％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 50％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "9c2cfe80868661b2ea5efad0ae57600c323f3df96d720c84748cfbb5261b4b55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "50",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7bf253b3975b0afa495c4240a578625b9828d2c7199864bee023764cb320b6f9",
+      "source_jp": "味方と自身ぞれぞれの体力を55％分回復。さらに味方と自身にそれぞれの最大体力35％分のバリア効果、10ターン継続。",
+      "source_sha256": "32796eb8b184c29e5a87124b0f2383448440bb2316302db72d6b5d93192ff6a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:2/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 55％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 35％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "a0e4cb1457e6c5b1cc4dcd87d64f58e0ef38eff7856f6b2ec97bc811049b9dfa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "35",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bfe7557ff7c9426d3ceed6693b583575bc55ae9502a5e093af1c3dfee7c80778",
+      "source_jp": "味方と自身ぞれぞれの体力を65％分回復。さらに味方と自身にそれぞれの最大体力45％分のバリア効果、10ターン継続。",
+      "source_sha256": "7683e434fa8f3130ce81e1e953b64935a527ed5f34bf123e9bad7c2c48830ea3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:4/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 65％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 45％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "a2b1517dca457197d73db6a5ed82847fc42d2d0ca88b007d006913a887aec9a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "45",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "371468dbbd51bcdd33fd317d4cb20bc576904ce740611b66a1a075f336747290",
+      "source_jp": "味方と自身ぞれぞれの体力を60％分回復。さらに味方と自身にそれぞれの最大体力40％分のバリア効果、10ターン継続。",
+      "source_sha256": "0f36d88829b2e6c3b8131ed1ac12be6155a396c4aaf042a38589c58adad666c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:3/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 60％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 40％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "ba6039fd80b507cb6571f317082111dbe4d9e7ba982e9afc2debb0936f72192b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "40",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "feb05ff9f4b4f199dd795bcedd5f590f4875540b51aec408bbf961a7746b3772",
+      "source_jp": "味方と自身ぞれぞれの体力を90％分回復。さらに味方と自身にそれぞれの最大体力70％分のバリア効果、10ターン継続。",
+      "source_sha256": "a4a129c3eff9a23028f9bb9d20a3f0cd5d0812e627d4ae8873d63568436b3bd3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:9/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 90％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 70％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "c1c1ef4a078b6cdfbe0bd930709e5c2d2ec4f019bf7f5919b63206ffe5d635c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "70",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b6601857f3fe68ba59c7f79eba7fd3f0356a879d08b65d3a948add958e25f10e",
+      "source_jp": "味方と自身ぞれぞれの体力を50％分回復。さらに味方と自身にそれぞれの最大体力30％分のバリア効果、10ターン継続。",
+      "source_sha256": "fe8e244131d9880866268091d71e537bf6d2847d5a34f9e58140c07da889b465",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:1/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 체력을 각각 50％만큼 회복. 또한 아군과 자신에게 각각 최대 체력 30％만큼 보호막 효과. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "12fb66d90bcf789dacd5d763d3eeddd5bd70e2c969a82dafc8f59b07e278aaaf"
+      ],
+      "observation_refs": [
+        "fdcbd107ae62522ad42ce6fa1a3d9c0920d2b2a9b5274229f94ce2386efbd14c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "30",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "61e8a116edf7369e7e358ff318698cd2c2693f1764a4ee38c4502585e3ce21ad",
+      "source_jp": "味方と自身ぞれぞれの継続被害効果と行動妨害効果を2個解除。",
+      "source_sha256": "9e2d1f6c859319e294cf31afee5cb7144667035c4267792632e564fd6edd3b50",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:6/effect_description",
+        "ability:11042/level:7/effect_description",
+        "ability:11042/level:8/effect_description",
+        "ability:11042/level:9/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 지속 피해 효과 및 행동 방해 효과를 각각 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e553d666b500fe7604180df6d71338426dd37fda7773f03b5b722a8adeb795b3"
+      ],
+      "observation_refs": [
+        "498431d8826bd57b7c9acf9efa65310d2e23c9538c815f4dcd6cf1a3ebfeb4c0",
+        "952f6faacb54fba0d06c648b28a4e9d9f60fbb012b67594a07fd7da3ce98a8fc",
+        "9b361da8339c0a9e9a68749f347535a1c3f6e89d8ec2b02aa06a5404317d5822",
+        "b0deee6d9021234bb97d3ccbe526ce45567603575b7535930f89e37d3a1ee87d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d7c5cbac98dbbe8e2caacb2e1e88b6e93812b5cc4c008c71176289198998ae66",
+      "source_jp": "味方と自身ぞれぞれの継続被害効果と行動妨害効果を3個解除。",
+      "source_sha256": "3c4f7d8f829a66719d8a983c158c500b474c3839e8a5ca3db4397254ad0792af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:10/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 지속 피해 효과 및 행동 방해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e553d666b500fe7604180df6d71338426dd37fda7773f03b5b722a8adeb795b3"
+      ],
+      "observation_refs": [
+        "c6dbae2d78a31a83807517c52a98f44eb8e12ef4c5a15ef02476d8393ef82b7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1f1e50fafb9574319aed71bf0349159088b0401f90c9232600f6ab26e8b0380e",
+      "source_jp": "味方と自身ぞれぞれの継続被害効果と行動妨害効果を1個解除。",
+      "source_sha256": "5dd15db09f2fbd50e94f1c4b771765d4647dad263fa775e4d3aea9f8f9d9eb07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:1/effect_description",
+        "ability:11042/level:2/effect_description",
+        "ability:11042/level:3/effect_description",
+        "ability:11042/level:4/effect_description",
+        "ability:11042/level:5/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 지속 피해 효과 및 행동 방해 효과를 각각 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e553d666b500fe7604180df6d71338426dd37fda7773f03b5b722a8adeb795b3"
+      ],
+      "observation_refs": [
+        "666140dca93f95a8ea8e23ecdfdcf8c27447a2f66a78270e3df849cf79d9095a",
+        "7d314ffc60b3695c03220e79d1839d0acbcc05783a47d2592ec4c6e084fadb72",
+        "9ac2a5029c3e4fe75a46e3adcec7e9ca69cbc8d5a327f50a06b29c059a1bf4fc",
+        "b5558decd1d7975122447149e57e2ccdb0d6d2663347f15062b8fab4ccf016cf",
+        "fe80d9dbabc3b40ef10a02bc2ba2d58749cf94f6662536fcfa2a08deb7417e84"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1f7aed77771aa611a17b3366e8b81a9a482b75b88708ad865bd6586d667c4b28",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+75％、12ターン継続。",
+      "source_sha256": "cbbbbc472e17eb707c4f0b097fee3018ca215d769fef96a91ee596a00dd40351",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:6/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +75％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "074b6104492fe89a00f922badf30c215b223b51327af3ee0a8a69b3f28533337"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54c95fcf88b18d24a4dddfb5c838869da4bac03a71e6d8206cda102a7f4899a9",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+100％、12ターン継続。",
+      "source_sha256": "fd146c3e85f46fea208b829fe82a96c4a78375bde503559c95edf9a2d92e5346",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:10/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +100％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "088627b93502168fbef15cc2d35c8f091b366fdccee13958952b65be452e6bff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9896bd25c7cb1688b8833721b0c416cc1607ad07ab6b524bd2f195a6b0f58413",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+60％、12ターン継続。",
+      "source_sha256": "f21e67937401bbbd59eb0894b69340703ce523113ea72e8b05cfee95c4ccabe1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:3/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +60％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "3e76bafa42552bb1c3ad8478c1a2909e4102303746748de07aaf97a2f4edf91c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2aad1acc907fb874fb7df435e5f221194043a3158d90bb1e6d575b2747c3b469",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+55％、12ターン継続。",
+      "source_sha256": "c2c3025333a2e33fc66774b01ed32ec3790e4183ab7b9289f208b0c0330e843a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:2/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +55％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "80665c856166285bebc8a12af96be9d92fc4ff19889f918f0ae9204bdf2cc8b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d820b57d243e1fb395ed7953fd1b40628de357700925ceb183cbb6ec77bbe8fb",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+85％、12ターン継続。",
+      "source_sha256": "41c0a6d13cb91349f65fdd3955da6e5f023e06fa6c797fee1558377de2a14738",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:8/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +85％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "8abdb4199d10413811fc6f22cebb7cda18f759cd7414d8a564c9523e033e9a62"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "821cb1f43e5a68f457624644db093f2d643aa85af5fa7dda744e6c86e3767f8b",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+80％、12ターン継続。",
+      "source_sha256": "a41ee52cadedd63a5b90b291de787538fd87ab905fd3ae4fc5a8b354215a6949",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:7/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +80％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "d09a6aed5c9e08a3957c21f574b777b7852f86c5e10e26be611eeb22599a837e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "69c8d3486fdb73b79edd8db95afc21c82caf0053d9ff164757e042d162f61438",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+50％、12ターン継続。",
+      "source_sha256": "c6f6b179120a0705928457261bb4544f92847514cbff2721ed40098cd72ff359",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:1/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +50％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "d7ac6ce275be4339c6f3bfe7bf4a95fd8e51075127e634ececfec4621193c3ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8a8d783bd06339d734bcf326e494c035c16e590f771e04cd6c5a72319ede51f0",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+90％、12ターン継続。",
+      "source_sha256": "11a923c71cc1a895dbfa50d69b64a3fd00ea6c82c5dd5a36fb7b6a9930693e3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:9/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +90％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "ddece2a1e329434579479b9dec9084cf52ad4614142908c029c68b988f568c29"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b8266c094474e00cb91a53d5b913696957b8c9702d6129af591102bf1bad635b",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+70％、12ターン継続。",
+      "source_sha256": "47cc0fc80823d7b778e7e3ad26c256e3c40e28cc69573619aba9dca257bb9238",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:5/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +70％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "e2b2aa9d64abe478522bc13b0dbdaaeaa3b1d1a8cf5a3cca33a0b8a827df9736"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2abecfcaad67bba35fa9d8a90c72f33a0eda6a5714e88dbd394094dcf633afdc",
+      "source_jp": "味方と自身ぞれぞれの攻撃と防御+65％、12ターン継続。",
+      "source_sha256": "ee4c161baf3c8431c84ea254f4b0737e71f9206571c3832c7f9b59aa861aefd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11042/level:4/effect_description"
+      ],
+      "translation_ko": "아군과 자신의 공격력 및 방어력 +65％. 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "38850f8300b09e8abe8a7f21aa28ebddc260f9cd1d52934ee97a09f39c5f320f"
+      ],
+      "observation_refs": [
+        "f10ff0da482fe817123e8dce4fe840244470d1c40add0c8e9c966cbea7f9c40b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "12"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

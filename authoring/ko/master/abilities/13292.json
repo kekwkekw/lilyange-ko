@@ -1,0 +1,776 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "031d85c82648a6b55297aa7ea9f76604c2970729a0d6296df040746d5c9d46d5",
+      "source_jp": "アペリティフ",
+      "source_sha256": "d99520694f0b2be443d869d41711b148fe17f4fa922dc2320b7fc66bc0e4f440",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13292/level:1/ability_name",
+        "ability:13292/level:10/ability_name",
+        "ability:13292/level:2/ability_name",
+        "ability:13292/level:3/ability_name",
+        "ability:13292/level:4/ability_name",
+        "ability:13292/level:5/ability_name",
+        "ability:13292/level:6/ability_name",
+        "ability:13292/level:7/ability_name",
+        "ability:13292/level:8/ability_name",
+        "ability:13292/level:9/ability_name"
+      ],
+      "translation_ko": "아페리티프",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d99520694f0b2be443d869d41711b148fe17f4fa922dc2320b7fc66bc0e4f440"
+      ],
+      "observation_refs": [
+        "4412af2e19b2bd753ef76f28d29c9b679266ac55016b0a402e2e4a3323f17f7a",
+        "50d08dc5d80a51d10f7067c9e894ea2d27231d56217d5d65e83eb62d60d90851",
+        "738ed518c27493563aa045fac352deac18963e02528ffb62223f1b4f3f454099",
+        "9b40f9e80db88324539b7e491fa188031f4c21cbf6ffe9b700eeb4048f36bfa8",
+        "a80fd959138d7fade70cf5b957362bbd4aa38426aea4a4095186a74dba5875f9",
+        "ac57bc1593cffb365e4683cdb0245029386a2c9d41652475f4a378a2aa01d6bb",
+        "bc82ef96c136fb1298f99494da1e4d5001f9391b2a0c5d7f77ca4093d8c9c960",
+        "be5264ef3e415202e303c1f9d575809eba7fef9167dac538ba96923195675c69",
+        "d77591725319e73d6087fe3d4abe9c19fd545d144a8bb76fc54e6b5582784603",
+        "e0af82cbdeed236a3dab2ad5c64f7f73a9f2d489b68d6cd733963f16e3594724"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7abbde5c5a8e7548fc8bbc006e8b2d6c6562d3f5233ffa5bb465950e8c4ed7ef",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力42.5％分のバリアを付与。\nどちらも37ターン継続。",
+      "source_sha256": "28977f9d8bd3bffe9acb17a7593b43687effbc19313c9b429e1046ff479d1aaa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 42.5％만큼의 보호막을 부여.\n두 효과 모두 37턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "065ebab4a230dbdc23fb56cf05335c23804ff7e99793f559ffb5c17bd948348a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "42.5",
+          "37"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2b077728147b5f5ad81ff55b8bed6f6b74bb4df764f3c336a00477fe1ec80777",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力50％分のバリアを付与。\nどちらも40ターン継続。",
+      "source_sha256": "e397c75ccf001cbb3570e79ffca085844cc8ef3ab3d8264cb8c607ba710874ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 50％만큼의 보호막을 부여.\n두 효과 모두 40턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "303daa66dce66f303b8325adbf07a44ba0103bfdf930c56f065b3fbcbe53b495"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "50",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ec7a6ac9633a402a8c64d9f1621006e95e83708f1b93e4f964e3bda77bef880",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力27.5％分のバリアを付与。\nどちらも31ターン継続。",
+      "source_sha256": "94a064c8725ae8446510e1bd7a8e944a402a5a4bf86c607cdba4549592cdd10d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 27.5％만큼의 보호막을 부여.\n두 효과 모두 31턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "3a8a9a53bd7d74d41b9fb857e0c21f31063f6826016599a53a27ea1f34ef2101"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "27.5",
+          "31"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "62385c9f8eb9c15506d0bd6f324a04bafbdbd3f96a937cb2e3208f6a332595ab",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力37.5％分のバリアを付与。\nどちらも35ターン継続。",
+      "source_sha256": "8694f1284a229e86ba15072ed7596fd560895821e8c7566cdbf60e5048842bb5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 37.5％만큼의 보호막을 부여.\n두 효과 모두 35턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "54a30aac32bc673931c64390fabd7214aa226720e42979d93dbe4dde4b9030ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "37.5",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f19031fadf3753a57a402f7348e8fbd833d5af3e9137548e8576d16ce9af8f0b",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力25％分のバリアを付与。\nどちらも30ターン継続。",
+      "source_sha256": "4bf09f0b630d2a91726509cf9874f0a485e843a3fadd820edf4ae1f3ebde1734",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 25％만큼의 보호막을 부여.\n두 효과 모두 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "57379399f7c427ebb4f960e51fc832429d22b7581a60c50fdedb0c2aec897274"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "25",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1ae0bde261802a6a75c20a0b0d6c292b7d5586d964e6a17d0a5bb69321c77985",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力35％分のバリアを付与。\nどちらも34ターン継続。",
+      "source_sha256": "31037799c9a6a3e50fb9b2257d1fe197335810a6c7be6a7c7fd7db106f7946d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 35％만큼의 보호막을 부여.\n두 효과 모두 34턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "5f92324b925143634ff9e0513695823055f869300eec3339c075765f0bebdd41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "35",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf5e7d7d97bcf499d8bc11e64008f4574ba0ad32b7aa942a22de320478cf407a",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力40％分のバリアを付与。\nどちらも36ターン継続。",
+      "source_sha256": "60a5dabe26674b35376e30a44651c7b7368a85d2415b862b0869fbaec36024ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 40％만큼의 보호막을 부여.\n두 효과 모두 36턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "76671a104a4679a0db995862cb0798a822be2e281c059008b1d599806ee2763e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "40",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "af37c98f7fdb3b866be108497b4f20ad7c0db4cb64daf4a43c00b97d7471fb47",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力30％分のバリアを付与。\nどちらも32ターン継続。",
+      "source_sha256": "ac8dc1f3e31b4a9487b3d8b8b31e592d05dae66bcdd03c0f2fdfc9b7ca1b124a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 30％만큼의 보호막을 부여.\n두 효과 모두 32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "c945097f1af79cf0f2dbd1dc809fbefc9bd3fbb3586581c06d7e60fdfdc5788b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "30",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a9cbe8ef636a7e3c426ffb0a9bdec98e20dc7dc00a2a9a4868e1c346c618de46",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力32.5％分のバリアを付与。\nどちらも33ターン継続。",
+      "source_sha256": "283918ef0ab82f49070783389c3bfa038cd5e955f6d6c036eb1581a7447634ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 32.5％만큼의 보호막을 부여.\n두 효과 모두 33턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "d5d38f9431465fd6379f71a1a69de1162055b4a7bed8268820a10c95c72d2abe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "32.5",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5411358c727a02f241c9b009e9fc2c3d23758b7b4d3ae079e92f62fa838bfb33",
+      "source_jp": "戦闘開始前、自身と自身の周囲8マスに拘束を付与。\nさらに自身の最大体力45％分のバリアを付与。\nどちらも38ターン継続。",
+      "source_sha256": "6378ef47af40695b9c009a6eaed9c74a6bd22b4c54d623b43f8d747eadeb1613",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 자신의 주변 8칸에 구속을 부여.\n또한 자신에게 최대 체력 45％만큼의 보호막을 부여.\n두 효과 모두 38턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6fe8106d7030c132a6a536d72fbdab3c56402418f5142cd66a5ff3e533cb2232"
+      ],
+      "observation_refs": [
+        "f0b6ac45fd866633fb8b897c34e7832261504e8c0735763c1169d75c70554c45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "45",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2150417e570c9797d872cbdf2a7b8649aacab8fa73e29cc84f130aa3eeea3c5b",
+      "source_jp": "支援対象の被ダメージ上昇+24％、会心ダメージ+75％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "c84ee89a47af6b12ae8d4b03041bf0773ba89795d1123ba598c85df7fff5a396",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+24％, 치명타 피해+75％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "073fff54636deb09b7dbc4fac0cacc4e35390fd1d534e6411e21cb89ef398259"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "75",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "78cfffa21fe6b622f05126e55b8240711a19c03fb5dd64375644fd77612744ae",
+      "source_jp": "支援対象の被ダメージ上昇+26％、会心ダメージ+65％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "e5d06f8883ceeaeda3cf8bb70718762b12c734fdc3c7f863d60dcf4bc1d43cb3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+26％, 치명타 피해+65％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "0e2d13863d33ef4f514803ca66885d1f039ceef2cdee073bfc3ddce7c9e8b91b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "65",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6b56dd6fd379afa43e763b7f31bc5350e157f48f97337c1473bc26aaedd70547",
+      "source_jp": "支援対象の被ダメージ上昇+23％、会心ダメージ+80％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "7588c320adac6419dc3db20735163e567a81f031d62b51aa547630be36e143cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+23％, 치명타 피해+80％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "0e96d434544641fc45800b010cac0331253f8d50ada957603a442d811c73a66b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23",
+          "80",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6aa8f80b483f6001355ef5795059c2546e0b32110a845915b727d231e3ac3049",
+      "source_jp": "支援対象の被ダメージ上昇+20％、会心ダメージ+90％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "f6df92be699f1f3bfa243dcb8d7cbe90e93a86963004b89b713c56a788129e06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+20％, 치명타 피해+90％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "7763362334e4ece8bc2327d914701459608c1a53d00b8b723d0f7ae3f525a354"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "90",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aabc2c388457126df5515a4b7337721f9f5649dba1c98df57d222fda3704b675",
+      "source_jp": "支援対象の被ダメージ上昇+25％、会心ダメージ+70％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "635d17ffd79a4c223411c3877c550455586eeb0b729bdca3f971dd1e0c2fbad9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+25％, 치명타 피해+70％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "43077cd70a8facc740ad9b6cfa8edc0008d3395cf37ffb81403007139bd216a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "70",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a05a40e35d05bc550b85a189dd76092c514018da0d1687e9b5268ef25cd8691",
+      "source_jp": "支援対象の被ダメージ上昇+29％、会心ダメージ+50％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "8ae25c6799ae29831ac9fa483926b5471548c793a22d59fa837d32d644268746",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+29％, 치명타 피해+50％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "74c2dc1f359fb0b379cdbc3832112bcf180c74bbd104527ce5c80da39088993c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "29",
+          "50",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a5a8673c0f0c6f63021190572b94751d8eb3b3b8e9196b488b2835c1242d5384",
+      "source_jp": "支援対象の被ダメージ上昇+27％、会心ダメージ+60％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "b8acd8c692876235bef8cd8df8609a57c61a7cae9bf4fe1e08c3bd10e41a467b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+27％, 치명타 피해+60％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "755000a1b325d7b0304b4fccac6ac29958704aeef709d887211a409fc9821539"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "60",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c4f8f3cc7dea3b3d5265036ee319108aa6156c3570bcff8766f25f2ad5d669a",
+      "source_jp": "支援対象の被ダメージ上昇+28％、会心ダメージ+55％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "88bb85870c2973f80613301a865baa030636b7686d2543eb2d06903eb0f01984",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+28％, 치명타 피해+55％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "88e7c7b4911373104919f1384c7fc9653a2286319f9b1ff1c705051a22fc9499"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "55",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a6cee3c86dede4746c9179d9d8c3fafdd8e27c6f22c777ad3d280a862668453c",
+      "source_jp": "支援対象の被ダメージ上昇+22％、会心ダメージ+85％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "55bf7cf045e0966716088d31811949cb38964bc38fcc350e38a7e0937737a05a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+22％, 치명타 피해+85％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "af0fe81c9441a0859f7639374506e4f6292666783cc7bc317957bf87fe5c1ecf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "85",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "61e192a773ef72efc0288808b8f4e21c4465ff15b1e12440d613da65e01484a5",
+      "source_jp": "支援対象の被ダメージ上昇+30％、会心ダメージ+45％。14ターン継続。\n対象がマジシャンまたは、拘束状態の場合、効果量2倍。\nどちらの条件も満たしている場合は効果量3倍。",
+      "source_sha256": "dff037d51b47862b778374894d5c3a3ec46c71e97812b36c5117d861c5aa5efc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상이 받는 피해+30％, 치명타 피해+45％. 14턴 지속.\n대상이 매지션이거나 구속 상태인 경우, 효과량 2배.\n두 조건을 모두 충족한 경우에는 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ad00a324cb7386d8687552e1e188abf6714092c21d7e2aa13b7524df1049312"
+      ],
+      "observation_refs": [
+        "e0f4e68d1ef7fbd55446f5d9a626994027970e646af875ce2244f4d70e439bad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "45",
+          "14",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c7254dfaebc6dd46dfe92f05435f58415d92eabb75bb34b70b6ce468bd8f371a",
+      "source_jp": "ターン終了時、自身が火傷、猛毒、流血、寒気、感電耐性を\n付与された場合、自身以外の味方全体にもその効果を付与する。\n2ターン継続。",
+      "source_sha256": "65f874ab23bf343bdc492a380adfcc68c6bcbffd3f4eb1af863a74f8e6363f9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13292/level:1/effect_description",
+        "ability:13292/level:10/effect_description",
+        "ability:13292/level:2/effect_description",
+        "ability:13292/level:3/effect_description",
+        "ability:13292/level:4/effect_description",
+        "ability:13292/level:5/effect_description",
+        "ability:13292/level:6/effect_description",
+        "ability:13292/level:7/effect_description",
+        "ability:13292/level:8/effect_description",
+        "ability:13292/level:9/effect_description"
+      ],
+      "translation_ko": "턴 종료 시, 자신에게 화상, 맹독, 출혈, 한기, 감전 내성이\n부여된 경우, 자신을 제외한 모든 아군에게도 해당 효과를 부여.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "224a43327b83db8a047b192e1c86c75f54d2f68163468868f0a5138f865f0283"
+      ],
+      "observation_refs": [
+        "12f53ede71dbd360a731375fb5e057f4d7f397c21f12626d7f891454023e7576",
+        "27d3104f191512fc62cf7b0acaca27dbd22da961ccf0303945295ab8d81021f5",
+        "30f8b3b722eba42d296b03fbb04e919637af536938bc6f774a1efe19640a9a24",
+        "337c15e78a427d233ee8cb6a737ca6bcb761644a883ce3a971c279b74d1c2e19",
+        "3c117350b9e9d9c13a55abce9df9c54440894e0a22f9b643d64d20ca8dd9432b",
+        "4db8dd2bb04ad8e8a20dadd7ad1a0c3d6f4974ccb89635447c46c872cb7f814b",
+        "578628b90996a57e91e1de13faea97514678e48eaf2871fa4418bc0b50ccb11e",
+        "bf84a52172af27a4372f93c5eb3f1c80eee4dd851f12544ff8503fd5c5bc5387",
+        "c1127ea6a575fe9637ed2c69076b82d2b1d9c9e1594f21c4dbbcbf9c2c403e21",
+        "e587fc5cba403b8d7ba1025f45c56b55aa09fc08c0e90055310517163c579b97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8eac43f79f06867e75498ebc3f5ecc18d335219cb24b4c2082e75d3059c561dc",
+      "source_jp": "継続被害耐性付与",
+      "source_sha256": "b880fdacd3444b54e3819357386b5537d34ede833b4b14ee24bb2974c1eab9bc",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13292/level:1/effect_name",
+        "ability:13292/level:10/effect_name",
+        "ability:13292/level:2/effect_name",
+        "ability:13292/level:3/effect_name",
+        "ability:13292/level:4/effect_name",
+        "ability:13292/level:5/effect_name",
+        "ability:13292/level:6/effect_name",
+        "ability:13292/level:7/effect_name",
+        "ability:13292/level:8/effect_name",
+        "ability:13292/level:9/effect_name"
+      ],
+      "translation_ko": "지속 피해 내성 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b880fdacd3444b54e3819357386b5537d34ede833b4b14ee24bb2974c1eab9bc"
+      ],
+      "observation_refs": [
+        "0b495276d175cf81b0a54da4eabbc0aab68148197672545b76d3bc2938fbd52c",
+        "37b53380118d9d6dccc62bd96b30955d55315da25e52bb723cfa6f45a8e1ecac",
+        "516907e1c5c01f500e8b20de5e2fa449dce515e1e48d3f1dab205e4047bc02d4",
+        "571dac4d6e2426aff37317254d15f6379c666467994d92c6be70f1255caae8cc",
+        "6a518ab066f82d62fcf35b305ff843b062b9a480681dac696bd72126add21428",
+        "9ef6cadb8c6950d74cbbcddf0da71593977285dbc0e560bd8087c02e876581b2",
+        "cd9bfae1d38f17b423e9adcd9fcf12b13882c20c6723183c59df1edc497ad1a4",
+        "df56147a0f4ab4813b46bf3ec3c45cac7b414332432ef64e2aa2b65ddced6ba2",
+        "f4d5f7c9eabbc5ad594b1ab2d1e8989d1cb8b31d84b038147d46b1d1dabfd45b",
+        "f99befba810412d67f72e07fd92f5c32968be68098c91ede1fa5c5b15721cbe2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

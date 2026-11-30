@@ -1,0 +1,291 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ff6af415c5063d176bb2162c22275fef79de2fc8b9a66a506f60635562cbac34",
+      "source_jp": "レピュスレギオン",
+      "source_sha256": "989f344e58e8f13dd2271e0f62d4d5e6cfaf7f270b6cd09dff3699bc01e12509",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16101/level:1/ability_name",
+        "ability:16101/level:2/ability_name",
+        "ability:16101/level:3/ability_name",
+        "ability:16101/level:4/ability_name",
+        "ability:16101/level:5/ability_name",
+        "ability:16101/level:6/ability_name"
+      ],
+      "translation_ko": "레퓨스 레기온",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "989f344e58e8f13dd2271e0f62d4d5e6cfaf7f270b6cd09dff3699bc01e12509"
+      ],
+      "observation_refs": [
+        "17f24748d1ec04d47620a68b12a89ba973b831071944db58d2886ee89a07ede7",
+        "2ce3c0af8d735a6e7f0f3fd3a655708e29b15d3e4eacd03987ef04d263a2cbf5",
+        "521341b17cba62fb303b629884a934768e2a1badbb82d035f606f2121e41c3e7",
+        "8be6b78b128943d644024d1bb3c263c66217e10aeaaf174753609ebb6337c691",
+        "c3a00eba528c2cad8784e7b6e51292c0d09a64aa02b8bcdaf8db80f14c18c00e",
+        "f1e499385281d54674add0ea9fc5f185d982ee8f81dd03cd40d30d783bafe6a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "697a2a0eadd1330b4d53a4253ba56409d510871745f2594b6fb93736d04ab7f0",
+      "source_jp": "ルナストライク後、自身の「雪玉」をすべて消費し、支援対象に下記の効果を発動。\n・雪玉の数×30％分攻撃がアップ。\n・雪玉の数×20％分会心ダメージがアップ。\n・自身の最大体力×雪玉の数×6％分のバリアを付与。\nすべて14ターン継続。\nその後、自身に「雪玉」を1個付与。99ターン継続。\n※「雪玉」：自身に付与される固有バフ。重複可（最大5個）。\n※「雪玉」は能力強化解除の対象になる。\n[クールタイム：50ターン]",
+      "source_sha256": "ee4328255e3e3ff7f66bde3af60ac85674be36d6ea21be429f803b1915adb2d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16101/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신의 「눈덩이」를 모두 소비하고 지원 대상에게 아래 효과를 발동.\n・눈덩이 수×30％만큼 공격력 증가.\n・눈덩이 수×20％만큼 치명타 피해 증가.\n・자신의 최대 체력×눈덩이 수×6％만큼의 보호막을 부여.\n모두 14턴 지속.\n그 후, 자신에게 「눈덩이」를 1개 부여. 99턴 지속.\n※「눈덩이」: 자신에게 부여되는 고유 버프. 중첩 가능(최대 5개).\n※「눈덩이」는 능력 강화 해제 대상이 된다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c47d697ec13243921d4182d944b5b5bbb907eee8b2ca00922a638658382da3f"
+      ],
+      "observation_refs": [
+        "1c21654f4070ab183a45c6ed7123ae3b9c88dc40ee0fe36de7e037adf57233e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "20",
+          "6",
+          "14",
+          "1",
+          "99",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0982421851102d8c3a2b875195828b2392cf4b9abd8c8355489ae071e7e16e73",
+      "source_jp": "ルナストライク後、自身の「雪玉」をすべて消費し、支援対象に下記の効果を発動。\n・雪玉の数×24％分攻撃がアップ。\n・雪玉の数×14％分会心ダメージがアップ。\n・自身の最大体力×雪玉の数×4.2％分のバリアを付与。\nすべて14ターン継続。\nその後、自身に「雪玉」を1個付与。99ターン継続。\n※「雪玉」：自身に付与される固有バフ。重複可（最大5個）。\n※「雪玉」は能力強化解除の対象になる。\n[クールタイム：50ターン]",
+      "source_sha256": "fc1ba169250b8fba3d15fbb265e6a4e8f8bcb27c3b1ad2ca2812ec82f74233e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16101/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신의 「눈덩이」를 모두 소비하고 지원 대상에게 아래 효과를 발동.\n・눈덩이 수×24％만큼 공격력 증가.\n・눈덩이 수×14％만큼 치명타 피해 증가.\n・자신의 최대 체력×눈덩이 수×4.2％만큼의 보호막을 부여.\n모두 14턴 지속.\n그 후, 자신에게 「눈덩이」를 1개 부여. 99턴 지속.\n※「눈덩이」: 자신에게 부여되는 고유 버프. 중첩 가능(최대 5개).\n※「눈덩이」는 능력 강화 해제 대상이 된다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c47d697ec13243921d4182d944b5b5bbb907eee8b2ca00922a638658382da3f"
+      ],
+      "observation_refs": [
+        "247760884507f8906deed7eb0c1b343d511cff6e080735c3d8c8c4a71c991b40"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "14",
+          "4.2",
+          "14",
+          "1",
+          "99",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aaf993d7300d4d3d4fdad7507309b7ed0162e106272291c715a8c5a9bdd6024b",
+      "source_jp": "ルナストライク後、自身の「雪玉」をすべて消費し、支援対象に下記の効果を発動。\n・雪玉の数×22％分攻撃がアップ。\n・雪玉の数×12％分会心ダメージがアップ。\n・自身の最大体力×雪玉の数×3.6％分のバリアを付与。\nすべて14ターン継続。\nその後、自身に「雪玉」を1個付与。99ターン継続。\n※「雪玉」：自身に付与される固有バフ。重複可（最大5個）。\n※「雪玉」は能力強化解除の対象になる。\n[クールタイム：50ターン]",
+      "source_sha256": "e6385a460bc7734ca1ec8670308d91fbce50006a19e4c34bac41a3661a9da917",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16101/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신의 「눈덩이」를 모두 소비하고 지원 대상에게 아래 효과를 발동.\n・눈덩이 수×22％만큼 공격력 증가.\n・눈덩이 수×12％만큼 치명타 피해 증가.\n・자신의 최대 체력×눈덩이 수×3.6％만큼의 보호막을 부여.\n모두 14턴 지속.\n그 후, 자신에게 「눈덩이」를 1개 부여. 99턴 지속.\n※「눈덩이」: 자신에게 부여되는 고유 버프. 중첩 가능(최대 5개).\n※「눈덩이」는 능력 강화 해제 대상이 된다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c47d697ec13243921d4182d944b5b5bbb907eee8b2ca00922a638658382da3f"
+      ],
+      "observation_refs": [
+        "83639bb39110bd134b052d32ae671a839991a07235b3420e596966fa1a0b206c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "12",
+          "3.6",
+          "14",
+          "1",
+          "99",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7abd17b6392abe320ea2771fc149afaf2f0b211652fb1242916deed8fbf2eb56",
+      "source_jp": "ルナストライク後、自身の「雪玉」をすべて消費し、支援対象に下記の効果を発動。\n・雪玉の数×20％分攻撃がアップ。\n・雪玉の数×10％分会心ダメージがアップ。\n・自身の最大体力×雪玉の数×3％分のバリアを付与。\nすべて14ターン継続。\nその後、自身に「雪玉」を1個付与。99ターン継続。\n※「雪玉」：自身に付与される固有バフ。重複可（最大5個）。\n※「雪玉」は能力強化解除の対象になる。\n[クールタイム：50ターン]",
+      "source_sha256": "3d411104f13e5a911eca51575d2d8bf8202e46810b3c0f0c23bf00ccb608bddf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16101/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신의 「눈덩이」를 모두 소비하고 지원 대상에게 아래 효과를 발동.\n・눈덩이 수×20％만큼 공격력 증가.\n・눈덩이 수×10％만큼 치명타 피해 증가.\n・자신의 최대 체력×눈덩이 수×3％만큼의 보호막을 부여.\n모두 14턴 지속.\n그 후, 자신에게 「눈덩이」를 1개 부여. 99턴 지속.\n※「눈덩이」: 자신에게 부여되는 고유 버프. 중첩 가능(최대 5개).\n※「눈덩이」는 능력 강화 해제 대상이 된다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c47d697ec13243921d4182d944b5b5bbb907eee8b2ca00922a638658382da3f"
+      ],
+      "observation_refs": [
+        "af59df896221ce9c298c23eb7a76db0997f9b5ec179c72f1940ee1ff91fe334f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "3",
+          "14",
+          "1",
+          "99",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8810adff05d0712a166b9cd93cf41c6d4f30c5474ad1583271e348bad25e4afd",
+      "source_jp": "ルナストライク後、自身の「雪玉」をすべて消費し、支援対象に下記の効果を発動。\n・雪玉の数×28％分攻撃がアップ。\n・雪玉の数×18％分会心ダメージがアップ。\n・自身の最大体力×雪玉の数×5.4％分のバリアを付与。\nすべて14ターン継続。\nその後、自身に「雪玉」を1個付与。99ターン継続。\n※「雪玉」：自身に付与される固有バフ。重複可（最大5個）。\n※「雪玉」は能力強化解除の対象になる。\n[クールタイム：50ターン]",
+      "source_sha256": "ff23bb68fd4a671c95b41ae60ff4da00a776214d7c8879dfccf88c9407bdf995",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16101/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신의 「눈덩이」를 모두 소비하고 지원 대상에게 아래 효과를 발동.\n・눈덩이 수×28％만큼 공격력 증가.\n・눈덩이 수×18％만큼 치명타 피해 증가.\n・자신의 최대 체력×눈덩이 수×5.4％만큼의 보호막을 부여.\n모두 14턴 지속.\n그 후, 자신에게 「눈덩이」를 1개 부여. 99턴 지속.\n※「눈덩이」: 자신에게 부여되는 고유 버프. 중첩 가능(최대 5개).\n※「눈덩이」는 능력 강화 해제 대상이 된다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c47d697ec13243921d4182d944b5b5bbb907eee8b2ca00922a638658382da3f"
+      ],
+      "observation_refs": [
+        "afefd905083df91e2a8508a5c56474f8898fafc19c3ec832bc9c5e862fbdfcf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "18",
+          "5.4",
+          "14",
+          "1",
+          "99",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "217edec4cc94149a322e55835a1859be4d3c4f68736adf6c13d16347a0fd5453",
+      "source_jp": "ルナストライク後、自身の「雪玉」をすべて消費し、支援対象に下記の効果を発動。\n・雪玉の数×26％分攻撃がアップ。\n・雪玉の数×16％分会心ダメージがアップ。\n・自身の最大体力×雪玉の数×4.8％分のバリアを付与。\nすべて14ターン継続。\nその後、自身に「雪玉」を1個付与。99ターン継続。\n※「雪玉」：自身に付与される固有バフ。重複可（最大5個）。\n※「雪玉」は能力強化解除の対象になる。\n[クールタイム：50ターン]",
+      "source_sha256": "8ff1a36b21b280c3cfbb5cdbbc1e0f4c04faf2085e58c61df1d05d0292017ecc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16101/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신의 「눈덩이」를 모두 소비하고 지원 대상에게 아래 효과를 발동.\n・눈덩이 수×26％만큼 공격력 증가.\n・눈덩이 수×16％만큼 치명타 피해 증가.\n・자신의 최대 체력×눈덩이 수×4.8％만큼의 보호막을 부여.\n모두 14턴 지속.\n그 후, 자신에게 「눈덩이」를 1개 부여. 99턴 지속.\n※「눈덩이」: 자신에게 부여되는 고유 버프. 중첩 가능(최대 5개).\n※「눈덩이」는 능력 강화 해제 대상이 된다.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c47d697ec13243921d4182d944b5b5bbb907eee8b2ca00922a638658382da3f"
+      ],
+      "observation_refs": [
+        "f9b76380271d4c24509290a5f3aec021d219ba8090475bdd1f628f7779a7f583"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "16",
+          "4.8",
+          "14",
+          "1",
+          "99",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

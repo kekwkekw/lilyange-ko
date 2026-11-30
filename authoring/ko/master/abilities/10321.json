@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ab8e8165ac7b9184b98cc0f028128f3ee94e5248fea5b80d8b7e616592be6ccf",
+      "source_jp": "スピリットオブアンビシャス",
+      "source_sha256": "31054bc583156b74fc03099a450192f37d4a77a38e2b00f363af58ef5e04d483",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10321/level:1/ability_name",
+        "ability:10321/level:2/ability_name",
+        "ability:10321/level:3/ability_name",
+        "ability:10321/level:4/ability_name",
+        "ability:10321/level:5/ability_name",
+        "ability:10321/level:6/ability_name"
+      ],
+      "translation_ko": "스피릿 오브 앰비셔스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0c367a3e60035b0031a8464cf9e3af01c188cf931adbf475e163bd8127eb2d19",
+        "6de8a6166a9434b92feff0593a93e1df167eb1d5361500bac6460e4ef8f70e59",
+        "72cd89090c1075557c473c3bf7d452339c33ef7dac875f67b0d669a724029501",
+        "750800665abea69595828da7edb21a5c8dc11f842226b50f481db44961275565",
+        "ad20b719c063203a96a27c774e9098770751391955f71be41269b433fa1e08d8",
+        "b797cf23000493bd80070c5b1f97a28930287ed2e714daab1ff111bccebb9ad5",
+        "d0f980fecc28434eef7aff3c566caad3b6d1fba9d015bd3281d783a45bdbe154"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e9935aaad29356940d43c7aaca729c9e49bf26f704daabfb2d12ba2a0af76eaf",
+      "source_jp": "スピリットオブアンビシャス",
+      "source_sha256": "31054bc583156b74fc03099a450192f37d4a77a38e2b00f363af58ef5e04d483",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10321/level:1/ability_name",
+        "ability:10321/level:2/ability_name",
+        "ability:10321/level:3/ability_name",
+        "ability:10321/level:4/ability_name",
+        "ability:10321/level:5/ability_name",
+        "ability:10321/level:6/ability_name"
+      ],
+      "translation_ko": "스피릿 오브 앰비셔스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0c367a3e60035b0031a8464cf9e3af01c188cf931adbf475e163bd8127eb2d19",
+        "6de8a6166a9434b92feff0593a93e1df167eb1d5361500bac6460e4ef8f70e59",
+        "72cd89090c1075557c473c3bf7d452339c33ef7dac875f67b0d669a724029501",
+        "750800665abea69595828da7edb21a5c8dc11f842226b50f481db44961275565",
+        "ad20b719c063203a96a27c774e9098770751391955f71be41269b433fa1e08d8",
+        "b797cf23000493bd80070c5b1f97a28930287ed2e714daab1ff111bccebb9ad5",
+        "d0f980fecc28434eef7aff3c566caad3b6d1fba9d015bd3281d783a45bdbe154"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cee4ee9a4674c165eeb904e4c129e2e897d896708aedcdeedbd8253b177623f9",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の最大体力10％分の通常追加ダメージ。自身に最大体力25％分のバリア効果、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "9003a3eba4042a0c86a9310072a94a58088fd990b03c5ca2a87d896ade7a307c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10321/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 해당 적에게 자신의 최대 체력 10%만큼의 일반 추가 피해. 자신에게 최대 체력 25%만큼의 보호막 효과와 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bb37a99747624abe186224d4e017f2862a9a2e921b2f173fe207ad024a4bb5"
+      ],
+      "observation_refs": [
+        "035ecbba835c4d196e077a7c6af08a065c51e4f6931e766f74c960e8ca76f9c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "25",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3435abe9b8ef7787a4595d0e4a96fa686971447e549703d36c33e76e238df3ca",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の最大体力30％分の通常追加ダメージ。自身に最大体力50％分のバリア効果、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "61a15a56c6e2a16ee0971c1234c071aa17dbc57bb44ee059b28ac28e24f88f90",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10321/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 해당 적에게 자신의 최대 체력 30%만큼의 일반 추가 피해. 자신에게 최대 체력 50%만큼의 보호막 효과와 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bb37a99747624abe186224d4e017f2862a9a2e921b2f173fe207ad024a4bb5"
+      ],
+      "observation_refs": [
+        "05b183d3fdd6b9b57ef36621ac8793c84434476bb57c719199c0fac2ab880961"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "30",
+          "50",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "220d5d45ad0b5be3dd179ff343276c0ca64425fcba40750037c30d2bbdd0f615",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の最大体力26％分の通常追加ダメージ。自身に最大体力45％分のバリア効果、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6543ace1b875537166e6305945ce167b05b88bb5696caa3d344779d6cbd7b2bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10321/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 해당 적에게 자신의 최대 체력 26%만큼의 일반 추가 피해. 자신에게 최대 체력 45%만큼의 보호막 효과와 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bb37a99747624abe186224d4e017f2862a9a2e921b2f173fe207ad024a4bb5"
+      ],
+      "observation_refs": [
+        "4003540068812e47db971a978a4ecd59a3727708ea2165bcffd6455b7498bd2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "26",
+          "45",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d1e971c1004b2722851479b38d124b9b82724c7f74bd157fbadccc8640b55223",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の最大体力18％分の通常追加ダメージ。自身に最大体力35％分のバリア効果、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "185367e50d391e3700b40be89ea4bd5036d095ed8d881e4e6c74bdbd5faddaba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10321/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 해당 적에게 자신의 최대 체력 18%만큼의 일반 추가 피해. 자신에게 최대 체력 35%만큼의 보호막 효과와 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bb37a99747624abe186224d4e017f2862a9a2e921b2f173fe207ad024a4bb5"
+      ],
+      "observation_refs": [
+        "5b532d3a0c3b2f18635e0ef084026745ab8b416d6bfcddddec88c6fd819c12f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "18",
+          "35",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c48d1c180b03790012ec08bfb9f0e89f0aae34bac6794d2c516451bcb5c408a1",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の最大体力22％分の通常追加ダメージ。自身に最大体力40％分のバリア効果、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6b5033b77307b428565eabc4b096c327b69f9cc0d5c032e361e81e1190ad9207",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10321/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 해당 적에게 자신의 최대 체력 22%만큼의 일반 추가 피해. 자신에게 최대 체력 40%만큼의 보호막 효과와 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bb37a99747624abe186224d4e017f2862a9a2e921b2f173fe207ad024a4bb5"
+      ],
+      "observation_refs": [
+        "5d9d51f16576c0b73adfac994b17f2f52881b7a5ba9275bd8a3b6708470b503f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "22",
+          "40",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7569f45b17fb7fcb46b8d1cdcbb646cf1fe73715723d476f62b569ca8b958a4e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の最大体力14％分の通常追加ダメージ。自身に最大体力30％分のバリア効果、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "5db952135e31a7efe50ac2ff170fe99c9a85556f7487924ebeef66eba787ffc8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10321/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 해당 적에게 자신의 최대 체력 14%만큼의 일반 추가 피해. 자신에게 최대 체력 30%만큼의 보호막 효과와 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bb37a99747624abe186224d4e017f2862a9a2e921b2f173fe207ad024a4bb5"
+      ],
+      "observation_refs": [
+        "725f267558da890182b6b998b14b764ed7cb9a1b757d867bd9c670c0dbe3349a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "14",
+          "30",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

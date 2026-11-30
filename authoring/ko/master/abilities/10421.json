@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8e603ce3ce57a8102e6b4b2ca2a785b0baef9ec93ec4eb31b293af297038b7e0",
+      "source_jp": "亡国桃姫戦艦砲発射！",
+      "source_sha256": "52829231dcd6904a4e763fb528e564ae2779f97cea35d47c5b51c649037f62a7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10421/level:1/ability_name",
+        "ability:10421/level:2/ability_name",
+        "ability:10421/level:3/ability_name",
+        "ability:10421/level:4/ability_name",
+        "ability:10421/level:5/ability_name",
+        "ability:10421/level:6/ability_name"
+      ],
+      "translation_ko": "망국의 복숭아 공주, 전함포 발사!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52829231dcd6904a4e763fb528e564ae2779f97cea35d47c5b51c649037f62a7"
+      ],
+      "observation_refs": [
+        "0001f5c69775779d18b9a4221a1a8f6d4b809062cb68edd5a5e4b24422a38a92",
+        "227fc1fccb8e0c5237eb308ec7d9ff7fa016b7bcabb815795ba733bdd0021cb6",
+        "34c304eedc22a94514c07831dac029a48d061bd91499ddb2d55ec3acfab13494",
+        "8cfc1107fbbd847ca19ee74f650c78039c5151b87133d8f2534d27e2418e8102",
+        "a35a05d93174d8cdb345140d6e4c561f28f42b26136f1f45f76f1c585a2f3fec",
+        "b52c5072000bb90bb2bd148f520e76640f4d1cd4a0ae9e261a10d677a7981b92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fca005384d9363b24b9f66e0683443845bb13254b60269d958a35267a19dc0b5",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵の防御-24％、攻撃耐性-8％、能力強化効果3個解除、能力強化バフ禁止効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "33d0ead33c362e0c3a8094c2497e1cfe5855ca71eab10033652ea2316d02be5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10421/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 추가로 해당 적의 방어력 -24％, 공격 내성 -8％, 능력 강화 효과 3개 해제, 능력 강화 버프 금지 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dc9c4f50076dd1d7d4df255884be0bd7684c3470c8baeaffae27812dfe2c45ce"
+      ],
+      "observation_refs": [
+        "315cacd514704f7390df203671ad26fe9cb49eb9e42d512da698bbafafb48965"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "24",
+          "8",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b0e7e08293fc7fe6cef1abb7891c56e1da862e065bd82a1db6f5f6ac61836d24",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵の防御-30％、攻撃耐性-10％、能力強化効果3個解除、能力強化バフ禁止効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "f58c88eb920a58b0046e249c33e86985710a659a3d743a91b9689a2d69f537fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10421/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해. 추가로 해당 적의 방어력 -30％, 공격 내성 -10％, 능력 강화 효과 3개 해제, 능력 강화 버프 금지 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dc9c4f50076dd1d7d4df255884be0bd7684c3470c8baeaffae27812dfe2c45ce"
+      ],
+      "observation_refs": [
+        "3f849d388fe4316dd975be0e43f7831b42936cd1ed95304cda672d6bf2cebe21"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "30",
+          "10",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cfd2a123b58e5be73c7d2f159504f1f4bdce49fe6f463a2717b67dfad1a509af",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵の防御-21％、攻撃耐性-7％、能力強化効果3個解除、能力強化バフ禁止効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "cd8679046e790e35953fc0493bfc58f642fb2645694172f157eb0870971bf105",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10421/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 추가로 해당 적의 방어력 -21％, 공격 내성 -7％, 능력 강화 효과 3개 해제, 능력 강화 버프 금지 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dc9c4f50076dd1d7d4df255884be0bd7684c3470c8baeaffae27812dfe2c45ce"
+      ],
+      "observation_refs": [
+        "4f6dee7a9188a625c3e7f00d73327ebcbdb97de5755c50e407e31b3ab4ed9fc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "21",
+          "7",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ebc00dc0016f640087923772a7756825a36f30f4a911233716d6479cea16dbe",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵の防御-27％、攻撃耐性-9％、能力強化効果3個解除、能力強化バフ禁止効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "19aa2793a961092557df2ce0faccab9436c123490bdda2bbf06678fbdf34544c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10421/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 추가로 해당 적의 방어력 -27％, 공격 내성 -9％, 능력 강화 효과 3개 해제, 능력 강화 버프 금지 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dc9c4f50076dd1d7d4df255884be0bd7684c3470c8baeaffae27812dfe2c45ce"
+      ],
+      "observation_refs": [
+        "c19b22b4c16b75d6727db650750d3f671c8a8373311ce81d407825abfb46578d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "27",
+          "9",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b4ead06015579a0a3d43fe304ee59aaec1f090bbbf0c081512e6a4d0aca3166",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵の防御-18％、攻撃耐性-6％、能力強化効果3個解除、能力強化バフ禁止効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "4d24f3e5d3f3a86f9764dcbd5ed6f2a1bc20906a9ac7b06b005e9901e644a76e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10421/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 추가로 해당 적의 방어력 -18％, 공격 내성 -6％, 능력 강화 효과 3개 해제, 능력 강화 버프 금지 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dc9c4f50076dd1d7d4df255884be0bd7684c3470c8baeaffae27812dfe2c45ce"
+      ],
+      "observation_refs": [
+        "f4ccbf5a6a775f414548109958409d82547a7012e5aaef94ac06cf684c3a84bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "18",
+          "6",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "583b50d0349d3d8557774bac332daaaa32fb4a437018c814e7a34b3bee83e2d0",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵の防御-15％、攻撃耐性-5％、能力強化効果3個解除、能力強化バフ禁止効果、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "c0f7112f336cf2b5579a53a88d029860114560117291823f20a5ef69b2c31df1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10421/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 추가로 해당 적의 방어력 -15％, 공격 내성 -5％, 능력 강화 효과 3개 해제, 능력 강화 버프 금지 효과, 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dc9c4f50076dd1d7d4df255884be0bd7684c3470c8baeaffae27812dfe2c45ce"
+      ],
+      "observation_refs": [
+        "f60ee716be936bbb42dfaafd9d459f391dc9ce55117e349d2ab23f8f6cbbd60c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "15",
+          "5",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

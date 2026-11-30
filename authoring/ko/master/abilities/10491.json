@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ba55f33aaf307c212b6c78c5353fff3edee9dfba95f1e0b72dcceac1e3e78a5e",
+      "source_jp": "熱刃の舞",
+      "source_sha256": "3ed671d719d12cb10a7668cea0abdaef8ffbf7e8d9b1ee97f1b4704601f37b7b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10491/level:1/ability_name",
+        "ability:10491/level:2/ability_name",
+        "ability:10491/level:3/ability_name",
+        "ability:10491/level:4/ability_name",
+        "ability:10491/level:5/ability_name",
+        "ability:10491/level:6/ability_name"
+      ],
+      "translation_ko": "열인의 춤",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3ed671d719d12cb10a7668cea0abdaef8ffbf7e8d9b1ee97f1b4704601f37b7b"
+      ],
+      "observation_refs": [
+        "28fa53c0d85122f13cef80d8e983a35ca6abc0d757cbdf6d7af8d4c3b9564b78",
+        "4b4e38db6d9c090cfde7b95449b05b71e69730304625b005bbb55e5e57e32ee8",
+        "50df0d51d1361967a4f9b263cf9f7ca999fb195a6a97108d62dc14e62eeded3a",
+        "656981cb1dee64273fabbb4b56ecbaee45fde803877e1b49c3aadbb39057bfbc",
+        "68f530b021d10efe46fbbd571812f0793b4105383bd678e969b25717823c54f9",
+        "6efc1f1a1be96f723ff508beba1e96ac06195e2d251ea2eb0baa2291388f3d3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d76c7e2f73d3884bc880b6243ca6ed93037911b236118c926c62947a602a150c",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃×会心ダメージ×100％分の貫通追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "9eff92af0b0ec4cb14f7656564b6004a162d7f5656af7bb192999635df1bdb4e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10491/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 대상에게 자신의 공격력 × 치명타 피해 × 100%만큼의 관통 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bac2fb287dbb15aecc28d9db8ebfe36988f89f7dcf4cab3ea96ff1020823a3cb"
+      ],
+      "observation_refs": [
+        "20d584b765b8cfe014c5fa61b68adb036c4b691698d1cb57d623d8895fe06fb0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0c5fb7f2cfbe011a17459af07bbc3aef99370132dbca84bca7b731baed752541",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃×会心ダメージ×120％分の貫通追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "aa726ae287a4164ed28d567cf0fe71c66226f55ff63d6e774972cd267ea6b162",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10491/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 대상에게 자신의 공격력 × 치명타 피해 × 120%만큼의 관통 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bac2fb287dbb15aecc28d9db8ebfe36988f89f7dcf4cab3ea96ff1020823a3cb"
+      ],
+      "observation_refs": [
+        "234616e500bb87eb260b7f56598701e478824ead9e00e5d765abd6e2e1417711"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "120",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a8de5404da4ae1f8a5bcdcd10c94eb3fac1f7e24b749645160ad0b0ffca9d97",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃×会心ダメージ×200％分の貫通追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "9a1f6e67453547df26669e4f0f9bf8d93310397578e5cacc8c0439062b0513f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10491/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 대상에게 자신의 공격력 × 치명타 피해 × 200%만큼의 관통 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bac2fb287dbb15aecc28d9db8ebfe36988f89f7dcf4cab3ea96ff1020823a3cb"
+      ],
+      "observation_refs": [
+        "31fe33a24cee8bcea201bb8d94147036cd4a9f83e4f53a515e5a58f1647f2cd5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1ff45045c7ae5d2130a4f6f466ec1282ea9f9279c46857a4d9b2313a058f2991",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃×会心ダメージ×140％分の貫通追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "b45a06ca5bfc64467fd31167dc8fcde70856513904cd32709cfff58c403c7a4e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10491/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 대상에게 자신의 공격력 × 치명타 피해 × 140%만큼의 관통 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bac2fb287dbb15aecc28d9db8ebfe36988f89f7dcf4cab3ea96ff1020823a3cb"
+      ],
+      "observation_refs": [
+        "a2e259f6e1fe85cb891787d1d550f8e1bbc697fbf1dee41506e00f8b607a5a6f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "140",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5676e366169430e85d02e0df5dc0dd5fab5c437d044ed73eec876222d8b792b4",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃×会心ダメージ×160％分の貫通追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "411fb84de19f1d6bb1c2932e92ee7efd57d41c4bd92557508812545ae56f943c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10491/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 대상에게 자신의 공격력 × 치명타 피해 × 160%만큼의 관통 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bac2fb287dbb15aecc28d9db8ebfe36988f89f7dcf4cab3ea96ff1020823a3cb"
+      ],
+      "observation_refs": [
+        "ae398cda26805f821119732a1a078a93a2f23ec3eeaa031bf0ab9acb5fa33fd3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "160",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ac1e614d9a0a90bc7da66c9ceb91c488e4a1ba7d722b7c651c8c9e31c14ee42",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃×会心ダメージ×180％分の貫通追加ダメージ。\n[クールタイム：35ターン]",
+      "source_sha256": "5f25b2cbfff2f99bfa02169d0491a7ba7cd1957487a8c39d309acba47d881641",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10491/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 대상에게 자신의 공격력 × 치명타 피해 × 180%만큼의 관통 추가 피해.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bac2fb287dbb15aecc28d9db8ebfe36988f89f7dcf4cab3ea96ff1020823a3cb"
+      ],
+      "observation_refs": [
+        "e597c6e4c744c9935bc6cddf6c60bbaa6f3cf4a7c7dd8d118d471eb8f89668a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "180",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

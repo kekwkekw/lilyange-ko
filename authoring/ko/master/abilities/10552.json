@@ -1,0 +1,877 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1000ed2035edc9128d15d17bec15e79eeb9cc30c58d7bf72a3a38ae2f594bbf8",
+      "source_jp": "適応するカラダ",
+      "source_sha256": "5375a8d602d47d43886d234d6714a86c90cca7ed8831b522e482a95773351647",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10552/level:1/ability_name",
+        "ability:10552/level:10/ability_name",
+        "ability:10552/level:2/ability_name",
+        "ability:10552/level:3/ability_name",
+        "ability:10552/level:4/ability_name",
+        "ability:10552/level:5/ability_name",
+        "ability:10552/level:6/ability_name",
+        "ability:10552/level:7/ability_name",
+        "ability:10552/level:8/ability_name",
+        "ability:10552/level:9/ability_name"
+      ],
+      "translation_ko": "적응하는 몸",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5375a8d602d47d43886d234d6714a86c90cca7ed8831b522e482a95773351647"
+      ],
+      "observation_refs": [
+        "2c82c5c31c8dac134206a8789a262506756fa564279767d86d26e0016dc4b5a1",
+        "2ef1afcfae6d48d2797e98b06adbee60852b92d0cb4a9cd4761fe80cf8c7d17d",
+        "303a61268073c94afbc4dbadbbada69e38e49a68ea5e37286a491fa6ca3864c8",
+        "434c60f3e7f2ef1bdae124797968ea5f6afa649f3cf8dafab79b3ced8c6cf7da",
+        "5142c159c4d4d07b85dbc04495cb686a03049027d9e178f6f889bc5f282337fb",
+        "8d9f1f6834d5f058a34ad79ee3c287a181380e7c5c61f7bd2edd3c5661e7c9ff",
+        "8fb7045dce90a784bd7ce4880808912707b84d05839faec34db4e9c8ae3a5b85",
+        "a768dfe2eb186a7c93845b4d83c16719a18403d03ab465f96d37544fd6ebb589",
+        "d40c0b141afb2e5281065e8c8e0cda6da52aacdff9f9f7d3e32837c92198d4d7",
+        "dd103d3580d05fd4dbd96e9d20db3e534eaf6a2db5937c0d449299cc6ca6fb77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b2bf5932a66445ab73181f8acda2a648667f8ac22a246f5ec6cf49ee45db05ec",
+      "source_jp": "戦闘開始前、味方の回避+7％、30ターン継続。",
+      "source_sha256": "9a8d815c3fb31e7e5ec87271d25e22ebb6161460a40fa0be33b7fc346da398c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+7％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "08e14ab4738484a748bea8149672626702bc25b1362a01e4ffe6bc3f328da40f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "08eb92fdee56c592a1cb50767d7ef94367e2f9f7ace1b4d556ef8620fce6795e",
+      "source_jp": "戦闘開始前、味方の回避+9％、30ターン継続。",
+      "source_sha256": "1e3f9ced7e45fec20b3b6582ee8b99d8ab9e3fef1a3dd9f1a1268ed80df500fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+9％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "0cc70208b0806edc4ff6ba6660c66a48ea7f50d9aa37c3269da9b2900040151f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "50f8c9036c59540ad12bc7c103cee49c823a0a83ec6151b2cbdada65cf0a2930",
+      "source_jp": "戦闘開始前、味方の回避+5％、30ターン継続。",
+      "source_sha256": "50af8f3ff6362503cf38181b3851f9ba07f3adbd10f24d678cc1f73e501a654b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "330d9be1e0150ccaa22dfb7a60b968d7a6be4c0a6c4175b88c6185f1adbe0f0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "445702307f7d98a18e8bed912941b60e3fdfa65d54847bbc9f8ef139d27cbafa",
+      "source_jp": "戦闘開始前、味方の回避+8％、30ターン継続。",
+      "source_sha256": "5beb2271abdf3cdc73be9059e3098470c9a2ba22bc9d8658433913097e4a38b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+8％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "47a9b263516e8f1ea75a47a1add6784b5cc24e7c42442434e623448f106a4cd0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4c5f3b6bc3323260327af7c288e65e969d742fd051c20d124dafd511748f1e3d",
+      "source_jp": "戦闘開始前、味方の回避+10％、30ターン継続。",
+      "source_sha256": "f95c113ff5e42f7c1fdaf8ad4c55233a51c18b86566a112d65dff3a3c37c08d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+10％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "4db3226e73fdb98bd6fd12b1b0974b5a1985871ad14a46e9973cfd36fc286492"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d9dc49e18d3d1dfb77ff5a8cb4cf82a11351097ace183c821a1975e6c9140f13",
+      "source_jp": "戦闘開始前、味方の回避+6.5％、30ターン継続。",
+      "source_sha256": "b4bb57d3d5277c2fcde0da3346aac07c40e2182e7e28680e1cbb3b4f1ad73117",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+6.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "646c31fe1d97622c121a26a4e589b63ab79b817bd16792ac4ad4866b1b536c56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4595c332743dde590fc66bc34698005d0e58ed608a73c38b3b2ff4e48c4865c3",
+      "source_jp": "戦闘開始前、味方の回避+4.5％、30ターン継続。",
+      "source_sha256": "2f33fedfc308df9cbcc01a6bdb0c97ab2742dc70a90cc597ed065424082c1236",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+4.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "d64d41e7b4af6e3ef95011de358063ab01c0d9e6c1ca76786753047489270af7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f3fc663b9bb280371f0d64db193797abc448ddfce509a12b45b1624f6db75c4",
+      "source_jp": "戦闘開始前、味方の回避+4％、30ターン継続。",
+      "source_sha256": "44bdc2417990cc79bac2df31b0432ca2de629e34b5cafb0f9703e3a00f2f8bc2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+4％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "d93ab10eec90fbdb4c4ae8140902acfe02a5118626a9541b4fb83ff6786032bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0d8e092b19a7b1f0cfec95ed01cbd2263cfd687ca17b045e46cd443172c1f9da",
+      "source_jp": "戦闘開始前、味方の回避+6％、30ターン継続。",
+      "source_sha256": "331844151eb66e47d3ebdba948370b339b919bd38448585aa65d9ce688f515d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+6％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "eab50a8233b45a749f6a5cea3e5fb0b26139072ad6c1f818f32aa8401547db1c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "95ab253aa71407e23df24a50de660020da96b9bd9b0bf674200a0425356e8f7f",
+      "source_jp": "戦闘開始前、味方の回避+5.5％、30ターン継続。",
+      "source_sha256": "9f7d1d53ee04d3884b583e2f396b70fbeead9e27f76c96d7e9879ca8496638de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 회피+5.5％, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ead6da7cb8c47588f86f2f8048094d26cd12082e4253e95d72b76ca2c92801b9"
+      ],
+      "observation_refs": [
+        "f4c1569283a8878dde71f0a1b2c70bfa554ea9958efc7628adc3a1e4b1e18a45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "06c6f6de4c2023db8ea7e8777414636082cd348f9666ddcea746baa2a7cac96b",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×2.8％分アップ、1ターン継続。",
+      "source_sha256": "fb2cc5945cedbb056a1b2faff069288ce422a12a0e47da200672722a42727e15",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×2.8％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "17e54741cb604d46a1ae7a219cc5bd82162c1fe0de1ead696af1cc03ac854ddc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.8",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "02ddad83c51c9f0dc2438e16dcf7d69e5fbbd30c4cf3229db9acf83c2ed1ab20",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×5％分アップ、1ターン継続。",
+      "source_sha256": "c6c5871d63fcc83039b056bd14609232b334a8d58353b59502a68d5aac76843d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×5％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "38587976f524141ed8d6ca7044cbcf415f7625dfbafa0da9c2c63ee12f53068e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f242d3f70002f48112dc48287383b895d87b31e863109084572bfc546ae897c3",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×4％分アップ、1ターン継続。",
+      "source_sha256": "de8d6b2a077d5b4a41f66868679022f2c83929cf1678298c5d0a5977dd287369",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×4％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "67da78c7571088535f974b03e4c7f17b2fd09432f43b5d4358e3800ed6ba8a2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "134311443db5cfdea90b61fb1a7d5f17ee49cabb7b251fa7015b615c68ca9724",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×2％分アップ、1ターン継続。",
+      "source_sha256": "2665396137ab96e652fb49e8ad593a7d6d780942aedc3049fb8a164e1fa28a37",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×2％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "694b67488e7ffda680d444754918981991ed66da951377cbb1c6a26d8218f74f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0944dea3ed56d7fd27bd29ef58af59d0fded8fe2e406ef66c4738449140843ad",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×3.1％分アップ、1ターン継続。",
+      "source_sha256": "eb2f2bafff54e30bb42fe57c0c23dd4ef196f9d952f1ba712725424f0867a89b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×3.1％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "6cacec90c6acbecfa03c07aa7f7648882257126241d58cf3d85e3749c68e526d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.1",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca370f1b036cabf67454905c3f41c9676d8eb47cf7e12f124b22ffd8f1213edd",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×2.2％分アップ、1ターン継続。",
+      "source_sha256": "f969bffacb2cbdffa673b85b1567fd203336d474b9daec242a095c1e4bb59ae7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×2.2％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "c040774cf05161cd8ddef8849737fde5320923c69e7dea782e302ca74f6f503e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f5a28dca1e7b8ea09962b1660859cc8e3265c99ed3cf654e31db754aef25fbc3",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×3.4％分アップ、1ターン継続。",
+      "source_sha256": "5c536ca114af5d6ee7d309fc3dc598d00d470be08f607514a0ecf255922155e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×3.4％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "d4123171dc8fe06632613a210b3c8f16c3f25ba25971af15ef1a28ac65de51c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.4",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12ceb9280bfea583d9d822bfc253f64b84e0a9da276b4444633914dea889a0ed",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×3.7％分アップ、1ターン継続。",
+      "source_sha256": "e9abde6a174432e12eedc87008d52796d8167306d8e43c1d18ef2c745dc071ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×3.7％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "d4b166ca2a6209e39f8f3da7e654953acbe387f043f3a32f997c3e57b314253f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.7",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "385d0d89bc93e3ef8998e2b0a409bcc7def720dc60297684637e8952f902c245",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×4.5％分アップ、1ターン継続。",
+      "source_sha256": "d6d41f804cbce07665b366da838f53dff6842350d377d6dd7261c520aea6677e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×4.5％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "f442a71c6a844ef5bc2e0ca5326d761df4d198e06e2878f10f8b4d32831f5e9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d85e00b00f81747d8c1cd93c7f953cba45efc8e1ae3b1fe64c10e3eb8aa5803a",
+      "source_jp": "通常行動前、自身の攻撃を生存している味方の数×2.5％分アップ、1ターン継続。",
+      "source_sha256": "8a864775608fad41aef658ff0cff7aba2cc494fb2d107bde43f4e325ad8f78ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 생존한 아군 수×2.5％만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32c06ae884846dd4a1bbca4cf54e90c7ad2bc3b1bed3d18d568704b42122af2e"
+      ],
+      "observation_refs": [
+        "f892b0a2880b966b1de3946e3dde48d6ed4a3d7f2e07f5b6a800199be8404e47"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4c616e50913c6ea440f750ee22d5c7cd2679348c9b2ed16e1cdfbbc646993aef",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-7％、8ターン継続。さらに対象に自身の攻撃14％分の通常追加ダメージ×2回。",
+      "source_sha256": "6c84741fae594853c5f121a67b20087236fa58079c176226f6875c01bba358c7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-7％, 8턴 지속. 추가로 대상에게 자신의 공격 14％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "230cafdc7be19515ff52dfb6cfe7b2072a53037d63e8cbfc46ea31e64a28baf9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8",
+          "14",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b7d908182785e330f873d144fcde5b434ba92ad72197c72f56df32169924d1fe",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-12％、8ターン継続。さらに対象に自身の攻撃30％分の通常追加ダメージ×2回。",
+      "source_sha256": "0d191db6bd24bc5ddf2bf4f40096393b30469c666036ff3f3129fb864f72ac54",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-12％, 8턴 지속. 추가로 대상에게 자신의 공격 30％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "56050646ef3cfb99890a7fe40faf16fbc0d40c0a7b3adc7fd4b9e083e392f75a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "8",
+          "30",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44a901e1d7a6ef56a091b3c7856dcf00398d4d37045d0ec6f80a4e7265db1b96",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-9％、8ターン継続。さらに対象に自身の攻撃22％分の通常追加ダメージ×2回。",
+      "source_sha256": "3b6fbaa28ebb84887b57320975f5832c17f5ea08a602f67521aa5008c55b1cdd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-9％, 8턴 지속. 추가로 대상에게 자신의 공격 22％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "62be2644dcdd12af91a480befae5ed5da0c7d899554b7b226f6e1a575b987a74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8",
+          "22",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f71e50a4a754e38008e6ec84d800b0d5b8328142886db35395c23835b5119f05",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-7.5％、8ターン継続。さらに対象に自身の攻撃16％分の通常追加ダメージ×2回。",
+      "source_sha256": "778ee17f7f7dd9c2a311665283e393c7cf9baed2513a22f12b64cc779ef5107b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-7.5％, 8턴 지속. 추가로 대상에게 자신의 공격 16％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "9e264ba6b230fbe9e39667e2b5181acfcc1e47dfc247947d52bc1ebeca75163a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8",
+          "16",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "701e406451d66a3d775a07df1805fcb46ba7204077f502940118ff0f355b52d7",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-11％、8ターン継続。さらに対象に自身の攻撃27％分の通常追加ダメージ×2回。",
+      "source_sha256": "aeb9a9b0c2a46bf25e6afe4baef7c79a280f1137c19e510100f1882069ece69c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-11％, 8턴 지속. 추가로 대상에게 자신의 공격 27％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "b1653a87d7fe1beedafa71ecadee876d3504c6fb0aebdd8eb966e4a94709b6b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "8",
+          "27",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "747f4acc381fbd80a25fffe2ecb7b8856c1ca80660a33f58a14bfc80ecadb902",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-6.5％、8ターン継続。さらに対象に自身の攻撃12％分の通常追加ダメージ×2回。",
+      "source_sha256": "530e96feef16e524b71c6ef67711079f04a782bf3e849dee33ea2a768da7cf77",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-6.5％, 8턴 지속. 추가로 대상에게 자신의 공격 12％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "d18fe60c93731870b00f26dd0c8d5aff9ea47a5ee849c25ca5ee045d320d9329"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8",
+          "12",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9cca9f387dd98e0614f96593075a8eba05efbda4f09087dd314be2376845f18e",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-10％、8ターン継続。さらに対象に自身の攻撃24％分の通常追加ダメージ×2回。",
+      "source_sha256": "72f5d13032f144dc737d55ddbab5e5eb0cccabdb262003e62ed9f3256f78aa50",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-10％, 8턴 지속. 추가로 대상에게 자신의 공격 24％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "d7dfa24a2affccfcb14ae0a65f2c7e584c11b0dc1463f9fe1877001befdfb848"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8",
+          "24",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "489e960d1dd443a0e28ad079dbe4d6c7b53116148789241c21d66f2f00327c89",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-8％、8ターン継続。さらに対象に自身の攻撃18％分の通常追加ダメージ×2回。",
+      "source_sha256": "9047023e0d51a4cc9a4751b9c10fa847f57a73c95971bf9f7e1f118accc90652",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-8％, 8턴 지속. 추가로 대상에게 자신의 공격 18％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "e456e0e49c1e549b42b3d68dd823543a875f1b5607f049e61ac76d7b9c8427d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8",
+          "18",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8aea34139faefaca52b7a8356d5bb2d1f99e9104b83f351fd8f4972453decb7b",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-8.5％、8ターン継続。さらに対象に自身の攻撃20％分の通常追加ダメージ×2回。",
+      "source_sha256": "e3fe5fbe163ccde6226b1d3fc14433d24aaa4695b7635dae7572b4c4fee1f6d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-8.5％, 8턴 지속. 추가로 대상에게 자신의 공격 20％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "ecc2e7e8ec51999361e74746e7a40bce9973e66da77f8dbde75ed9a7ce8b438d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8",
+          "20",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b73d687b10e27b125a0646848d90202a4660d42c58a0937b8e428b045763cf8d",
+      "source_jp": "通常行動後、敵に魅了効果、攻撃-6％、8ターン継続。さらに対象に自身の攻撃10％分の通常追加ダメージ×2回。",
+      "source_sha256": "07894bd618a8cd447502d78d9ee07862250eafcb44863f300605cdc7a2cf940d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10552/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 매혹 효과, 공격-6％, 8턴 지속. 추가로 대상에게 자신의 공격 10％만큼 일반 추가 피해×2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "29a65cd65227772b9d595e6c0ee4116bb560f341ec19e30642bada2de71c4529"
+      ],
+      "observation_refs": [
+        "fef38e92b6103a3d3d508d24f937be538f483ce16d18a927fc4dd01224f208a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8",
+          "10",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

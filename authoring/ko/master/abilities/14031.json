@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "72189d525de868236f4a048a46c5edef96144ffd8b385c98ee562094ad7116d9",
+      "source_jp": "ジオメトリーパス",
+      "source_sha256": "dff45e1fdfb800d5c9103d868169123bf09f3502a3b30204a17ee6e3dddd39a1",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14031/level:1/ability_name",
+        "ability:14031/level:2/ability_name",
+        "ability:14031/level:3/ability_name",
+        "ability:14031/level:4/ability_name",
+        "ability:14031/level:5/ability_name",
+        "ability:14031/level:6/ability_name"
+      ],
+      "translation_ko": "지오메트리 패스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0a41a10c176768083fe7678e94e8f9f093b15df81978110c7b7887b42168ebfc",
+        "28c2ee22ea25afe880be883f9c15fa2c90693e1196ebd157eea0b0448ffadde5",
+        "61f89bbdc481722b6276b8621fb33a0fcdd9d2bff511b557f282d64b8082e847",
+        "978beda06341f25f3c0ef1bfaa71d52f85e9c199b98627b291f82aca548bb223",
+        "9ccd8b1366a955053e01a43a50cd8cc5f56469b99a532d25f6c733ec5ee0c8ad",
+        "b64afb6b72536480f514fbee2b124094a4186fbaf33cf231bd96c8b18a6816a1",
+        "db855c6432794ac5e68598e6d69cc17e08ac75c61c6f6da3468215ed088fa948"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "423c42ac87b76c1cf93cdefd97fab737106fcc0c6cfd461597249e36fc846941",
+      "source_jp": "ジオメトリーパス",
+      "source_sha256": "dff45e1fdfb800d5c9103d868169123bf09f3502a3b30204a17ee6e3dddd39a1",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14031/level:1/ability_name",
+        "ability:14031/level:2/ability_name",
+        "ability:14031/level:3/ability_name",
+        "ability:14031/level:4/ability_name",
+        "ability:14031/level:5/ability_name",
+        "ability:14031/level:6/ability_name"
+      ],
+      "translation_ko": "지오메트리 패스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0a41a10c176768083fe7678e94e8f9f093b15df81978110c7b7887b42168ebfc",
+        "28c2ee22ea25afe880be883f9c15fa2c90693e1196ebd157eea0b0448ffadde5",
+        "61f89bbdc481722b6276b8621fb33a0fcdd9d2bff511b557f282d64b8082e847",
+        "978beda06341f25f3c0ef1bfaa71d52f85e9c199b98627b291f82aca548bb223",
+        "9ccd8b1366a955053e01a43a50cd8cc5f56469b99a532d25f6c733ec5ee0c8ad",
+        "b64afb6b72536480f514fbee2b124094a4186fbaf33cf231bd96c8b18a6816a1",
+        "db855c6432794ac5e68598e6d69cc17e08ac75c61c6f6da3468215ed088fa948"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1ee9cd59ca901da74d008e41f297c48c8fd623a206298ccdc53ddfdd0d0d2e7d",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n会心発生時、自身の攻撃90％分の追加固定ダメージ。\nルナストライク後、対象に暗闇を付与。12ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "3281867e84b92c702266b40902614edde5475de03a6cd59a5ba6958378eb8099",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14031/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n치명 발생 시, 자신의 공격 90％만큼의 추가 고정 피해.\n루나 스트라이크 후, 대상에게 암흑 부여. 12턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78b62209a8f77c14df8ba9e6999baf856cd54279a7b64663525011546bb0e3e4"
+      ],
+      "observation_refs": [
+        "0918f0d83d04488783841b1d84cc8cba0006133ad6d61323b3e7e0794d773b25"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "90",
+          "12",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24467fadfa8f8306a5daec200b65536f69bbc850bdd18afa36ac70d15a126a8f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n会心発生時、自身の攻撃100％分の追加固定ダメージ。\nルナストライク後、対象に暗闇を付与。13ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "21865c40cd741b7950d0a59773a5999ee7ee7e5e169f43f6302a37b366b480e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14031/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n치명 발생 시, 자신의 공격 100％만큼의 추가 고정 피해.\n루나 스트라이크 후, 대상에게 암흑 부여. 13턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78b62209a8f77c14df8ba9e6999baf856cd54279a7b64663525011546bb0e3e4"
+      ],
+      "observation_refs": [
+        "2d270fa75bb583a987bec7d42fadcf5e674044c7a9748ec6e96b18e2fb684625"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "100",
+          "13",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a1b0ddf7fd796dfec563bfcee2ba04ccb18a7bca1c5d976a682e1bd4676941e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n会心発生時、自身の攻撃120％分の追加固定ダメージ。\nルナストライク後、対象に暗闇を付与。15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "a8fcb978ff344c2ff4c976fec92816b69c6bc6a2b07eb8ec06555620db6817d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14031/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n치명 발생 시, 자신의 공격 120％만큼의 추가 고정 피해.\n루나 스트라이크 후, 대상에게 암흑 부여. 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78b62209a8f77c14df8ba9e6999baf856cd54279a7b64663525011546bb0e3e4"
+      ],
+      "observation_refs": [
+        "5da1651f04166734552de0cae1be52e4b99d2dfb5d878341110710199f29bfab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "120",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df88e90f2155cdcc3d2cc2686251e011beda10500d073f3a4c2412bd2fd26a79",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n会心発生時、自身の攻撃80％分の追加固定ダメージ。\nルナストライク後、対象に暗闇を付与。11ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "3689196b54f84b5f52659dd9b2e8b29a139f7873143fdc9c6d8bbfbfeedda4d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14031/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n치명 발생 시, 자신의 공격 80％만큼의 추가 고정 피해.\n루나 스트라이크 후, 대상에게 암흑 부여. 11턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78b62209a8f77c14df8ba9e6999baf856cd54279a7b64663525011546bb0e3e4"
+      ],
+      "observation_refs": [
+        "52963129d1a36535a75ce158810e6d7d5df376c5461c6001f17c372c5e7bcb1d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "80",
+          "11",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "992a6f9f9297b026616aded03f30a531206d6f498af4311db29de8f2d99ced19",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n会心発生時、自身の攻撃70％分の追加固定ダメージ。\nルナストライク後、対象に暗闇を付与。10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "2e490a37da7b8047fe012983796eaae0735b2f233a203fcedde9faa4a949d807",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14031/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n치명 발생 시, 자신의 공격 70％만큼의 추가 고정 피해.\n루나 스트라이크 후, 대상에게 암흑 부여. 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78b62209a8f77c14df8ba9e6999baf856cd54279a7b64663525011546bb0e3e4"
+      ],
+      "observation_refs": [
+        "ab9d7c9985405974adcc0487aedf0939ff2cc7194f790673f506c6879191f559"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "70",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ca0cb8f4c0c74b9f4d0a6c1f6efcd0f699be6771d5e732ac6feb29b703b0dd4b",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n会心発生時、自身の攻撃110％分の追加固定ダメージ。\nルナストライク後、対象に暗闇を付与。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "a2008234ba823609e4dc6a2815b673a604d5d824869462f8a7e91fed696fe2db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14031/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n치명 발생 시, 자신의 공격 110％만큼의 추가 고정 피해.\n루나 스트라이크 후, 대상에게 암흑 부여. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78b62209a8f77c14df8ba9e6999baf856cd54279a7b64663525011546bb0e3e4"
+      ],
+      "observation_refs": [
+        "d49a02375e59f61179b68b1b974bc530b6d220708d18429470bc351cda3bb42b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "110",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

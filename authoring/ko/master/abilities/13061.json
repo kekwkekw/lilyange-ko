@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3a25153c4b61a61c9b7ea81bf2b1cc3a0cf31a17d093545abbb507dd4bc6f2ff",
+      "source_jp": "グライド・リズム",
+      "source_sha256": "bdd89ec063f81df176e2933ce99fe866da118253be3fb2845c2dc2265483bc04",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13061/level:1/ability_name",
+        "ability:13061/level:2/ability_name",
+        "ability:13061/level:3/ability_name",
+        "ability:13061/level:4/ability_name",
+        "ability:13061/level:5/ability_name",
+        "ability:13061/level:6/ability_name"
+      ],
+      "translation_ko": "글라이드 리듬",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0431797c846ccfd30ea0fb08dddd8ea8fe2e2ea7f725d61f3b8f5b91b421ad2b",
+        "0c64b40b83468bebbdcba07e17ba8bf168b5c92a0131f65a94ad3aabad98b7b8",
+        "5678558e6ba5184b66a50a0f42af7f5a7aa5e28fdba8c21ce061778de5d1b779",
+        "6d25de20a6990bf0624216ee7012016c1f2dcb0f856afdd8d6ee4ccf6f60d226",
+        "703bbd2adec765fb500f68e41b72a5e73e807208449d37e37e9bb27873909db3",
+        "82060f5d366ff706cfd06d69cdfd7581a28ef9602f1aedd7038af8eb3eba10ec",
+        "af423580394f187671c325c2ddf260477488f0f359f1e8db707ba6c50e418112"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "38a73f23f286095f868ade43a9f68ea4008aa7095b76bbda6b83e272bc3ad6ce",
+      "source_jp": "グライド・リズム",
+      "source_sha256": "bdd89ec063f81df176e2933ce99fe866da118253be3fb2845c2dc2265483bc04",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13061/level:1/ability_name",
+        "ability:13061/level:2/ability_name",
+        "ability:13061/level:3/ability_name",
+        "ability:13061/level:4/ability_name",
+        "ability:13061/level:5/ability_name",
+        "ability:13061/level:6/ability_name"
+      ],
+      "translation_ko": "글라이드 리듬",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0431797c846ccfd30ea0fb08dddd8ea8fe2e2ea7f725d61f3b8f5b91b421ad2b",
+        "0c64b40b83468bebbdcba07e17ba8bf168b5c92a0131f65a94ad3aabad98b7b8",
+        "5678558e6ba5184b66a50a0f42af7f5a7aa5e28fdba8c21ce061778de5d1b779",
+        "6d25de20a6990bf0624216ee7012016c1f2dcb0f856afdd8d6ee4ccf6f60d226",
+        "703bbd2adec765fb500f68e41b72a5e73e807208449d37e37e9bb27873909db3",
+        "82060f5d366ff706cfd06d69cdfd7581a28ef9602f1aedd7038af8eb3eba10ec",
+        "af423580394f187671c325c2ddf260477488f0f359f1e8db707ba6c50e418112"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b682f912179454e5af42720f61d42af77f7de15dc9853c86cff128077388e96",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。自身に行動妨害耐性が付与されている場合、\n自身の攻撃力×80％の追撃。自身に継続被害耐性、封印を付与。\n30ターン継続。\n[クールタイム：24ターン]",
+      "source_sha256": "f67065274fd08137ee9e7c206cc7f9165215ef936da5294909458b6af606f135",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13061/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 자신에게 행동 방해 내성이 부여되어 있을 경우,\n자신의 공격력 ×80％의 추격. 자신에게 지속 피해 내성과 봉인을 부여.\n30턴 동안 지속.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c9a1eacde38519a3dc12072256dc3d1c1a9a1af79051cf3355bc4e5f1dc3922"
+      ],
+      "observation_refs": [
+        "05eb4f9f63a1e423ee91d4498dcadaabe0658d7567ced71f5dc2501868b46a4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "80",
+          "30",
+          "24"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14c518bfdd72f91b05324578e55a3f27b43df8660f76506dc4e5f1f61d0145de",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。自身に行動妨害耐性が付与されている場合、\n自身の攻撃力×180％の追撃。自身に継続被害耐性、封印を付与。\n30ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "ea95b28e3bfc8954a992c66093569a0fed01692e42992a29bf86881a9472b096",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13061/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 자신에게 행동 방해 내성이 부여되어 있을 경우,\n자신의 공격력 ×180％의 추격. 자신에게 지속 피해 내성과 봉인을 부여.\n30턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c9a1eacde38519a3dc12072256dc3d1c1a9a1af79051cf3355bc4e5f1dc3922"
+      ],
+      "observation_refs": [
+        "d6663d1c862bbf2f87ab98daebdd29e1ee3fdaf1a18bbbe577173d03753ab803"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "180",
+          "30",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d0d761cbad50e3c4ee4cc1519c73553a6006e82b6bb17538071376ec4506852",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。自身に行動妨害耐性が付与されている場合、\n自身の攻撃力×160％の追撃。自身に継続被害耐性、封印を付与。\n30ターン継続。\n[クールタイム：21ターン]",
+      "source_sha256": "7674aae9a7af7c3032cb162d6b5e3b99ba7bf66d552bacbe808edfe61ceb96bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13061/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 자신에게 행동 방해 내성이 부여되어 있을 경우,\n자신의 공격력 ×160％의 추격. 자신에게 지속 피해 내성과 봉인을 부여.\n30턴 동안 지속.\n[쿨타임: 21턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c9a1eacde38519a3dc12072256dc3d1c1a9a1af79051cf3355bc4e5f1dc3922"
+      ],
+      "observation_refs": [
+        "2ce6d6503eed7ef47905172a806b03c5d7e762be416e1ce2ade538d716359479"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "160",
+          "30",
+          "21"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e40c82faf54f7c8c7357293890e98e8a545b3de1d1b2fb776a5868029bbe7f15",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。自身に行動妨害耐性が付与されている場合、\n自身の攻撃力×120％の追撃。自身に継続被害耐性、封印を付与。\n30ターン継続。\n[クールタイム：23ターン]",
+      "source_sha256": "a8d136c58465c0f1c6e1af83e61aaf2accfb4a0a5ba407eb9f00c7d1bbf56825",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13061/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 자신에게 행동 방해 내성이 부여되어 있을 경우,\n자신의 공격력 ×120％의 추격. 자신에게 지속 피해 내성과 봉인을 부여.\n30턴 동안 지속.\n[쿨타임: 23턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c9a1eacde38519a3dc12072256dc3d1c1a9a1af79051cf3355bc4e5f1dc3922"
+      ],
+      "observation_refs": [
+        "2d7593d107f46c6d8b423cd0ee9a7c1396debbbdc533fa67f3fdb5ca838f9b78"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "120",
+          "30",
+          "23"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6dc79bb12048cc307fbfa9d83f83a89ab17af00e8d54b33bdbf445735410b34e",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。自身に行動妨害耐性が付与されている場合、\n自身の攻撃力×140％の追撃。自身に継続被害耐性、封印を付与。\n30ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "84c8bcc1ec503e48e9e9b970f54be5571608992a1f86573793af0edf6d2b79b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13061/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 자신에게 행동 방해 내성이 부여되어 있을 경우,\n자신의 공격력 ×140％의 추격. 자신에게 지속 피해 내성과 봉인을 부여.\n30턴 동안 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c9a1eacde38519a3dc12072256dc3d1c1a9a1af79051cf3355bc4e5f1dc3922"
+      ],
+      "observation_refs": [
+        "c4c6342bf7c726c51552ec6dc6fb11159802ee6a6d082ede0a8af90ad1a300f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "140",
+          "30",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bc2d9dfb7c43221238040656995617338f1e7a8ffaaf3563461dbfeebe2cbe9e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。自身に行動妨害耐性が付与されている場合、\n自身の攻撃力×100％の追撃。自身に継続被害耐性、封印を付与。\n30ターン継続。\n[クールタイム：23ターン]",
+      "source_sha256": "62b8dd138978bf1e989ed3d23046839560083a4fc9a31191fa66b8d4d2650dab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13061/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 자신에게 행동 방해 내성이 부여되어 있을 경우,\n자신의 공격력 ×100％의 추격. 자신에게 지속 피해 내성과 봉인을 부여.\n30턴 동안 지속.\n[쿨타임: 23턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c9a1eacde38519a3dc12072256dc3d1c1a9a1af79051cf3355bc4e5f1dc3922"
+      ],
+      "observation_refs": [
+        "c7a5b2860c2c552fea53d719964b6d6487c1684fc0faee0016bf875ffc95b167"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "100",
+          "30",
+          "23"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

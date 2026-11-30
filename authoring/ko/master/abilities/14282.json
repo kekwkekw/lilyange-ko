@@ -1,0 +1,1056 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "cead10859870b6f592a78b46e5e33f9c71cbb943e4dc24ee41e5720add3d6abb",
+      "source_jp": "兎子捧舞",
+      "source_sha256": "93ae25b763d0b356afea2fa503b0b10cc4ac1e9ce5e15ce45666f2098005bb88",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14282/level:1/ability_name",
+        "ability:14282/level:10/ability_name",
+        "ability:14282/level:2/ability_name",
+        "ability:14282/level:3/ability_name",
+        "ability:14282/level:4/ability_name",
+        "ability:14282/level:5/ability_name",
+        "ability:14282/level:6/ability_name",
+        "ability:14282/level:7/ability_name",
+        "ability:14282/level:8/ability_name",
+        "ability:14282/level:9/ability_name"
+      ],
+      "translation_ko": "토자봉무",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "93ae25b763d0b356afea2fa503b0b10cc4ac1e9ce5e15ce45666f2098005bb88"
+      ],
+      "observation_refs": [
+        "012b07d3adddb55148245568fe4c9974d9f6ce630dd318772a97659d45c9c902",
+        "1de3e0c9a057033440df51ab7e364c2d5d417c04a67a05e9fe2eea0ecb78c8b8",
+        "372e1ba3c131139c00b6e29b8640f5a13911250e2a43cca165b02eeabfab4314",
+        "6c6090fe3f930ed8708633a154f8b244eb009a5d0190197631eb67b45d6247ad",
+        "a40f8ce03a21f5cc7357fe524ebfb6c36660ae1ae089f5e3f878bb75a5b382f0",
+        "ac8fb0313c404c8ec2588e33041e85fb661a47af8574696a7487887808af6d22",
+        "b22fc5c8300285a9553a9cddb6a62ba73b6f1b9321d8ef6288b242575b1bb1c7",
+        "b633d7d292c3e9cc80db498fb556a710c2ae967b24a68171b7b3d1f17288e5b0",
+        "c1f0fd57e9a72658e3550de24d7596d6be16c7eea5dc770f916257db558796e2",
+        "f473c4733152797c9d85bf0f9e35c8b7bdb34af157f627b4573b56885579c56b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2400357dfb575fb4a5fd9f965cc1c4c6d3a35b23759effed659bb5056f8d0a38",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを8ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "e1be08574316ba5dbab5d362e0c2f38c0372fe921c39878780f4c939335c5e94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 8턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "09f7b35eadd9d898a0421169a3ee0c97afc7ec823f0e1add1d83439e2839ffbf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "8",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fce94b3616691eb17d1d1ff89349227b99916821faa1baaa938e5ae64c108e13",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを7ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "c1a4f86423758c2d3412d5f4f895888446cb954aae7cd220dbca08315885e538",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:7/effect_description",
+        "ability:14282/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 7턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "2b6a75cb98dbc5f3ce40b477d9b5bcf943626f9e12f26899880b0576fc6e971a",
+        "45d3afaa0775208bc50977af61f80f7d068d11dc44bc2524de0761c7c56a8849"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "7",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "40952be74d1e758f09037ac4d71ce95f713b2ca075173df6577ee9c4818a322a",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを2ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを1ターン短縮。",
+      "source_sha256": "4ae1522511c3293bb57b37df0264d90962cafbdfa849fd62aaf44a824e274e5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 2턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 1턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "5d1fa622e672b7db08d77fc2301db96f7d4c732808ef6b548957b2ccd446c361"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "50",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1ae49316662c6d6a5372fa8c6e430f03e603b345f1c6749c7c3553152349b2ee",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを5ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "1ec592215eedc21a967dde12fd5c1fd8996308f8a504d0f90dc941e10064e2fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 5턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "71a0378fd3c92279e04c5676ee512cfef8643a46378fb01f39b5250fa7439c4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "5",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e644fef4285f9ba8d1155b62d5d4e2a415da45b04c28bd468f781a9651f814e6",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを10ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを3ターン短縮。",
+      "source_sha256": "c652978cc18df30477337aced118ec82465442cbbaab6cace2a43d8881bf4ba8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 10턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 3턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "85e50e92f57e5b138b1bae326a8bd7e4ae17382a532484c9934733704fa6f65e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "50",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "572c3b7bb36318f38022a5addd677341357d8d7c8a697f12f57396a3875bb32b",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを4ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを1ターン短縮。",
+      "source_sha256": "df00f806a6a7be893b641f89bfdb4e9fc79fbb10c4430d680186dd379311e401",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 4턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 1턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "8c1f0bf3deec716aedb977e30a93b39e07b5255980ae7969e23e6e160ca7c4b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "4",
+          "50",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "592ce24a29f5b98fe7681585e5116d092244594ca1c1635c3632c429a6cc5c9a",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを6ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "36d1b9e8985dcd7be0bb718548aed45bfc1caf9727307e7ddf877724c5f5cbaf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 6턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "9d11c7e54a7a5a323b72b3f21b4391d9a8540005b12e6d9e3d0e2dece0905e3a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "30f3a9f1fd2261bbe5b2bead0267a69ed44f98a8fddbe23968c75adae76b80e7",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを4ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "08a9969e8d715847eef79b0f654f025abc27e540aa3b283dfeea64d673b537db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 4턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "afca8e281a221563fffd9175a2c056295143900c42720403b9e8ae7dc27979eb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "4",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5611328f3aa9f6859e1854500227c5f711877c985d49af2ce1ab11569a2e84af",
+      "source_jp": "ラウンド開始前、自身の会心率が50％未満の場合、\n自身のルナストライクのクールタイムを3ターン短縮。\n自身の会心率が50％以上の場合、\n自身を除く味方のルナストライクのクールタイムを1ターン短縮。",
+      "source_sha256": "56d24ff4a85fd6694c6ff1ffeb1e65a692df4ab57901abc0e6249c57664d6d29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률이 50％ 미만이면,\n자신의 루나 스트라이크 쿨타임을 3턴 단축.\n자신의 치명률이 50％ 이상이면,\n자신을 제외한 아군의 루나 스트라이크 쿨타임을 1턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32b0937a24fcab39860b368e779f1072ab294a6133e10b9183ba4a85d4ba2200"
+      ],
+      "observation_refs": [
+        "e89bc920b839fbe970e77ba1fec9b1d6fe9b2f03ed8f757950ec371157555546"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "3",
+          "50",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3526265e366d5730cda2281a47f5d4774759882d624264f51256ecb6e9cba2a",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力20％回復。\n・50％以上：対象にそれぞれ最大体力5％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "891e43d5a2858b969f2a586f9145fcb8d499df3d0d65e9a876741ddc1bd866c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 20％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 5％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "02d505e95d6dec7503db3026a5e4d9f04d360b30a310cfd201c1cdb6a395ebff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "20",
+          "50",
+          "5",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ec4b88f469851a20c9f7e157158ab4cd32643f814dff8e6ff45cb91fdfe936db",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力32％回復。\n・50％以上：対象にそれぞれ最大体力7.5％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "222513d56c2837f7ba52d1afe892ceab9172671060469688501b3364a45cb518",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 32％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 7.5％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "179bfc9f8fe3f2c76e1be7499e66dd807bbb3fefc70049a7ed7158b66af38b0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "32",
+          "50",
+          "7.5",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "157952c2222c6f93f479c609e7b8bd5551ca2a2290358c255e61ce95b0f3e70a",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力27.5％回復。\n・50％以上：対象にそれぞれ最大体力6.5％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "c3a7e17bd75aea82606ed590129649a726d3d1db4589481b75a0d9ab7f310ee4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 27.5％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 6.5％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "9e5059707fcbe3904fef4eeb4f1a9cdeaa960f039c74404e6fbbe79e04dd05bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "27.5",
+          "50",
+          "6.5",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc87a0b3a06b1139bcd8ca6ed0da3c7ad15c6a66127c0333643bdac267bfe826",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力34％回復。\n・50％以上：対象にそれぞれ最大体力8％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "72f8bc670a57d301fccc0f19ec2b318b1b2062b11156a945ac070627b7da7bfb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 34％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 8％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "a92a4c629f5e53c09d03c95f92204e82bf7b8de44d7df975abf459f72d11c195"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "34",
+          "50",
+          "8",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a68a5d931cd41ad7abf273d5a354bb035101a73c8ebfe7b9d373a7c39e641e09",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力30％回復。\n・50％以上：対象にそれぞれ最大体力7％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "cb566b66061db9b4c3f3a020fb791c90df6457e5dda9d6383573bdc4b18d0eee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 30％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 7％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "b0adca73a21a9fdd3a3184189c63a4a2a08d71740f2261a801576a271e23dd68"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "30",
+          "50",
+          "7",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "872e940d700d110995db2604d364923fe27688651ed567182a8fa3f9743fd976",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力36％回復。\n・50％以上：対象にそれぞれ最大体力8.5％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "026d484d057f556a8cbde779790c8ec840d7167521d54f6e65b03568d1119868",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 36％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 8.5％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "b0e17f8fa5711a87328785c556e64e4e93168e348daa406ff57aed53b83af0d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "36",
+          "50",
+          "8.5",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e57fed09b6197341a6ea2f242aa6ff81f33c01dc163c47c28be4ea6a8fc6f8e4",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力25％回復。\n・50％以上：対象にそれぞれ最大体力6％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "4ea9c6c32ca22f808d2e3fff46d37d3092cbf5737662cd30da6ee79d0ff8ae34",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 25％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 6％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "c35c67b0ff8c1ef3c6ba6e35799a639836e42c06b4b34ad3fcfed7b8d2bb6554"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "25",
+          "50",
+          "6",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b8303f281a3c5fa2ee78befc774da4a80cbedd4cb4195b0ee18d040e03f8fb6",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力40％回復。\n・50％以上：対象にそれぞれ最大体力10％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "3fa41c9e721968c1f3ec21a510ea2eaca0171606a6b72eef1924cee2482d608b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 40％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 10％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "c8f4f4d54d86fd25519e63be22cd6adcdb2b03f0e2d1465c9b5a45f5f80308b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "40",
+          "50",
+          "10",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1be070be36b70f17c59e03c4df3a3705912aaba7524d1f6e1ddd75fcbb1fec8a",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力22.5％回復。\n・50％以上：対象にそれぞれ最大体力5.5％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "85332b4615aeffb3865c1e4820ff852e8e206681eff65ccb1b0bb40ff16751b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 22.5％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 5.5％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "c9d5f48bae126be2f8772974d7633c98e2120d040f33af4237654ab40ee4070a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "22.5",
+          "50",
+          "5.5",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ca3d31ffad97268b3308f1816ab279252c64ba978379a0b17b1fe876a3078a3b",
+      "source_jp": "通常行動後、自身の会心率に応じて支援対象に下記の効果を発動。\n・25％以上：対象の体力をそれぞれの最大体力38％回復。\n・50％以上：対象にそれぞれ最大体力9％分の継続回復。7ターン継続。\n・75％以上：対象の会心耐性+7.5％。10ターン継続。\n・100％以上：対象の攻撃耐性+7.5％。10ターン継続。",
+      "source_sha256": "e1f8876ddcb6ca6c5b63577287656d7707ae02ce38ca55b556a65b2d57f05c16",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 치명률에 따라 지원 대상에게 아래 효과 발동.\n・25％ 이상: 각 대상의 체력을 최대 체력의 38％만큼 회복.\n・50％ 이상: 각 대상에게 최대 체력의 9％만큼 지속 회복 부여. 7턴 지속.\n・75％ 이상: 대상의 치명 내성+7.5％. 10턴 지속.\n・100％ 이상: 대상의 공격 내성+7.5％. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e0ec9ed09761e75ab16d9bae3cba03b44a1481b7b38f951021b503fe93ca4fab"
+      ],
+      "observation_refs": [
+        "f4ab0946c3f8b3ede272da75138f57d8e15c229e8bf07b659bb6ffa23f8c8e8b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "38",
+          "50",
+          "9",
+          "7",
+          "75",
+          "7.5",
+          "10",
+          "100",
+          "7.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52a2763dfd2bc2f53596cfc5b25fb7bfa26379477290e830a4145c520751d4ac",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。24ターン継続。(1回のみ発動)",
+      "source_sha256": "416061fbab57ddac81d3c2f3a842fe0c9021f4e913985c329a9fa3d79d61fdae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 24턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "086d07010ca88c399916cfe4a64f6626875609cb88d748c5f9b2a28ab4c22b30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "24",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c9817a05548a724e6a3047063d8cf94e87447abe837360addfde99f4e2c946ee",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。26ターン継続。(1回のみ発動)",
+      "source_sha256": "349abbfc6892a16cf888ec70e3c3d41d21b56ef759db9d3c2904c0022b33ff51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 26턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "104887effa059c42d8704ed2a4bca8cdb752d2e0b83aaa0d4116561a53466919"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "26",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "974b490662f9571e5d4afd52c2d5a5e3313af68790b2fb21bbf9204b65cb980d",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。30ターン継続。(1回のみ発動)",
+      "source_sha256": "4f167468ff9be74ab590a7f92f8747720e0e7c0191b70042ee92063e5069efed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 30턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "4dd0aa5803f720ecc5ce07e2e30abd130d505788d98caf0a3fef20098587ae02"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "30",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cc84ec096fc749ea127ba7fb35339aca972750380139ec8990eb2ef7ed3c916d",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。32ターン継続。(1回のみ発動)",
+      "source_sha256": "f7ade18043dce96cf297a01f1f5ee926978b1d372b4ceb9a417f8bcf7e373903",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 32턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "51f52f55a8d0e11ead6d6d7d9707704d1ca9a8d9760a18c7ce5e82fac9f868da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "32",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4eb7ccb5f940b55550ae4a439191910cc121a8ccaa82d68a722107bbbbb03866",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。33ターン継続。(1回のみ発動)",
+      "source_sha256": "11ec0b99d92857de01037beef5494e8383d346b796f8cc620a9d04a8a13e25f7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 33턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "6154f0d43418bee2bd5240375fa28b527b4921d3c2431f3d963e7e86f370689b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "33",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "669f035bdecde3a8d8841962fe47cacb807eda9a51607351fd8abb6f8545ca10",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。22ターン継続。(1回のみ発動)",
+      "source_sha256": "1104ad9c350592c1e24f55bca64069001c8732779f613b51be0c62298e51ae31",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 22턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "63a260bafdaafbad45a8eb9fac0b0f0433586dd1e9e15d755ae8e761e8a9b254"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "22",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cc5e01e32a7b128aedcc1598b1529130e7db5655921bed9a927bc527f106bd3",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。35ターン継続。(1回のみ発動)",
+      "source_sha256": "3f624aaefa29faef75600e4db541ccef5a90cb1464f881bd898f59ae48743a28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 35턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "e5b7f30af12c4c602a461f5ca140d9177f99aa1e7ad0bcdf39e65d2f6f86afd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "35",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bfb79234d9c226fda23ee7f82890191764819f42ea04389152cd7580b27668f1",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。31ターン継続。(1回のみ発動)",
+      "source_sha256": "68f9e88ca8e7487f7a79a6dc24842094b750d70ee1090a48b7294478b9633e82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 31턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "a0c5aa5a0b14a9d1e015b37329353465bdf2f3edc07f3c9040c0732f38687a56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "31",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "49636b5b0b7c9eaa2ee9819f2ba25b7495b2bd10a10bc433967c598e98bedcfc",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。20ターン継続。(1回のみ発動)",
+      "source_sha256": "2cb0ef0a6ef8011a0b9742ed912bbd835fc66252d0471a129074501daaf51383",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 20턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "a360920490cba15f0509c0985aca07e25d93657016f13e73ffacce73a18ee60f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae2f7aad2e5aadfab6bdd7faa8449b15c281a715c9a207af8db3b2df72aa2e03",
+      "source_jp": "味方のルナストライク後、自身の体力を50％消費しその体力分の\nバリアを味方全員に付与。28ターン継続。(1回のみ発動)",
+      "source_sha256": "146301a0279336c40381c52d47f59975784f4c983845959883916f146aa34c1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14282/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 자신의 체력을 50％ 소모하고 소모한 체력만큼의\n보호막을 모든 아군에게 부여. 28턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7c1b3956908dad163fdf4b8edf9d58e097e977c200b14875217640aeb540b7a"
+      ],
+      "observation_refs": [
+        "b151377470aedce658b5907a23b996af239f8afaf7e1fc733c643d55f8f22b19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "28",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

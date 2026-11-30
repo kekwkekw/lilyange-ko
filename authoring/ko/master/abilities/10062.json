@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5fed05e6f203a9b5cc9342c17a7ebe1cd7b12cd1e9e52ddc08c382cfeda3a99c",
+      "source_jp": "オランディ",
+      "source_sha256": "d5f70a7288de38304226da26283a31e8e117e3e869e79d4c2bd389a65ea644c5",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10062/level:1/ability_name",
+        "ability:10062/level:10/ability_name",
+        "ability:10062/level:2/ability_name",
+        "ability:10062/level:3/ability_name",
+        "ability:10062/level:4/ability_name",
+        "ability:10062/level:5/ability_name",
+        "ability:10062/level:6/ability_name",
+        "ability:10062/level:7/ability_name",
+        "ability:10062/level:8/ability_name",
+        "ability:10062/level:9/ability_name"
+      ],
+      "translation_ko": "오란디",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2517a937ccd9a91ae16e9d9d8ae99b8de551b3025be550b00be636af11a34987",
+        "3c99938bf910ef362e9a6a428d6bf1e1ef5b799fbacc6c050954805fe70eb15d",
+        "3d7fd5d86e6901419333c98607ff72ee310dcf37dde407776fa993b63314e320",
+        "644beaba0ba5603776231a275138665ae8e8a9d6dcd0de364860b3f64f568ed6",
+        "6b106c842d05f17cf91223ca4db91db03ea9bf6791cd57360ef92df16012e43d",
+        "73f3f7382bd1fe59c630742f42f910abcd482d3a34bd9718a5e93747c22cc454",
+        "76f16081c9545d5e3f6497ae77c84c451dfa969f9a8edc9283877de194378725",
+        "7d1a9b02ea214209e36731b8a0375b3228cda8e682b23dee21f009de3971bb5e",
+        "7d71cd9fbfd55575075641011b37caae70b5f34749dc6b7b6790f452486085ca",
+        "84a489c85ab679f838ce9f43b66bfdee21f2fe5ab430c910bc6de95e72c22c6a",
+        "d82f1c6616e8c0081f79249d83afdcc93acc87df12d110b84d2d441d172abc3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "11c4b256b9b0886e93cfbbdb42a3f526982add12346485ec3f54dc9f11fae024",
+      "source_jp": "通常行動後、敵に自身の攻撃10％分の通常追加ダメージ。さらにその敵がアシスターの場合、自身の攻撃55％分の通常追加ダメージ。",
+      "source_sha256": "86581a36596f21ac890a2f65d1bf443162b8137ca49719050a5ba83fdc2e620c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:1/effect_description",
+        "ability:10062/level:2/effect_description",
+        "ability:10062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 10% 일반추가피해. 적이 어시스터면 공격 55% 일반추가피해 추가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1f9b53b5cba922da39c13358a22fedb392dcd8bcaf8029a4335acc0798221345",
+        "e9397a49fddf3187e3347341fc74d2b3fa65c2046d8a7b28b47b256c4cbbd524",
+        "eae582fc010a1f326b848698d7eae89b5973d0d36507ccd08a6143ae0dd3021e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "55"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "714f27e49e8538365c62f60548c40dbb0594a7b3d2d09d81088b701448781702",
+      "source_jp": "戦闘開始前、自身の会心率+2％、さらに自身と同じラインの相手のアシスターの数×2％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "4a7e844dfe823a86704e5016e0c88def1bd76ac8a39a0eed777057becd278ea4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:1/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+2%, 같은 라인의 상대 어시스터 수×2%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "74d0b6a67fb52dbd41f359d48258189185191b1945ac4d927d876ceab339d6f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2492de2ff5b8b1f73376c5f2eb635ef34f111209c8e579f0669f8548238a1d75",
+      "source_jp": "戦闘開始前、自身の会心率+2.5％、さらに自身と同じラインの相手のアシスターの数×2.5％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "d1108fa6ef12c748122ff081088ceef1774ffae818f71735b3d7e8b1078d77ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:2/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+2.5%, 같은 라인의 상대 어시스터 수×2.5%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e3f906c3c00e536e4beb910a758f5515d62db8705d2f51a97c34b157ef37a278"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "2.5",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c968d47bad5f17c4b803350dc589e2d9eafb662e6a6d6ee34d1050f9029c676",
+      "source_jp": "戦闘開始前、自身の会心率+3％、さらに自身と同じラインの相手のアシスターの数×3％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "515ca3d9296eb8eb385064766486ca420be1e23f8d653376800277cbe91bba2c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:3/effect_description",
+        "ability:10062/level:4/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+3%, 같은 라인의 상대 어시스터 수×3%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "05474b5f133b1056166ad018ae8a49e7c506867c429eeab22aa52f7d5cd88f5f",
+        "3585e606b2681b11eb2685e101ce8d71ee872aa9f092bc1a24f563e3e8de582b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "62e49f8bd849543b635a00398af8bb9e87b8623fdd3edc17f0e1e1f0d5399455",
+      "source_jp": "通常行動後、敵に自身の攻撃16％分の通常追加ダメージ。さらにその敵がアシスターの場合、自身の攻撃88％分の通常追加ダメージ。",
+      "source_sha256": "d1f79cd76c0127c20dbac65f54ceeb8ae7a315e520ab057d765ad4700e4af216",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:7/effect_description",
+        "ability:10062/level:8/effect_description",
+        "ability:10062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 16% 일반추가피해. 적이 어시스터면 공격 88% 일반추가피해 추가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "05e8041d3757f28cb492b9dc2b8da3529e15f448c0dc52a35c89650b9884153a",
+        "4659262c1226713089cd4609313747dfaaa488cb1ad720ddbc3781874dea48e7",
+        "682f543f0e4d8700f73b78747f8f3d4ef36797b5c184a28932cfa4232811d5ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "88"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "93fafd472c4e7834e5f3c700cc3e266d9978651861d3a30653b016b289b61c85",
+      "source_jp": "戦闘開始前、自身の会心率+3.5％、さらに自身と同じラインの相手のアシスターの数×3.5％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "31991d45726a08ba4b57335086f12158020f3d8094980e88b397e6cabd66ab13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:5/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+3.5%, 같은 라인의 상대 어시스터 수×3.5%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0fa9abdb408328fa345d8b0cbaac7e15b6f562be71d2a710754b01f5d4c95d5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "3.5",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46a828e46961fc3f33f212b3d47fe598b5b977ea2e74e31aad1c97aa83411ace",
+      "source_jp": "通常行動後、敵に自身の攻撃13％分の通常追加ダメージ。さらにその敵がアシスターの場合、自身の攻撃66％分の通常追加ダメージ。",
+      "source_sha256": "c084f8ed2732121924caea36d6f1f77e8bc10c66b6d84b4e2835b36e97ef1362",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:4/effect_description",
+        "ability:10062/level:5/effect_description",
+        "ability:10062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 13% 일반추가피해. 적이 어시스터면 공격 66% 일반추가피해 추가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3113a83ffc783c343ab7b38ae37eaca5a562ca7336e1406d72b3873c50795e8c",
+        "8eec508019766b09cd29bff54dc1edbd5ad102b1d306a0e26af874deb3412979",
+        "ddc924ab09ee7d01208a0ad7d4c59b117d4f994832239a2364627236eed47a33"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "66"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2359ee80af85eaf0330c4c35ba5bd213ebfbb7942d77eb0bb09a70c2cb7741cb",
+      "source_jp": "戦闘開始前、自身の会心率+5％、さらに自身と同じラインの相手のアシスターの数×5％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "bc1bd06a161ed6e56c9890e4e0c5c0bb141b6727638b40fb063fdeed35bb346b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:10/effect_description",
+        "ability:10062/level:9/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+5%, 같은 라인의 상대 어시스터 수×5%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3765d5f9cd55d8e8c07721948d5f63631c6404bdbe3c763dfe06c02a4a88eb81",
+        "56c5daeaaa440525a02073fff4b4651ffc65b0ecd7034307680a97c2cbec29fe",
+        "63c621d547fccbd251b1ad57177f7606d8604f81eb750466022f23db9ba3847b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "880d750efb3525c90f2b78703e3c9e4cdaf4ba34104ee5dd364b8f99e1349b9c",
+      "source_jp": "戦闘開始前、自身の会心率+4.5％、さらに自身と同じラインの相手のアシスターの数×4.5％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "2df17da3466164fe5f0bc7aebbf78833502b72766eff627559fdc89408793315",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:8/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+4.5%, 같은 라인의 상대 어시스터 수×4.5%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6819429ca40863361c6a210edb88c948a90ad17c181d73142d30f75b6d199b1c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "4.5",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3fb6d86ece0ce30c1dac3e2348951e066e2e86281bf689c1b5d7d8867d506d13",
+      "source_jp": "戦闘開始前、自身の会心率+4％、さらに自身と同じラインの相手のアシスターの数×4％分、自身の会心率アップ、25ターン継続。",
+      "source_sha256": "ce8a780bd46b6e3ca25bccddcf397724b3006e6ab1298339db03810a9ecd5105",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:6/effect_description",
+        "ability:10062/level:7/effect_description"
+      ],
+      "translation_ko": "전투 전 자신 치명률+4%, 같은 라인의 상대 어시스터 수×4%만큼 추가 증가, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "90143a91d63928a9b5b069e96a5dacd5b88b6d2a12be951067d0d510856f7eeb",
+        "cd4e8fac71c0c27443ae1139e6f01c96fbaa531cbd79991449b8069aef85b4c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "4",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7d877507a90b8ed7aa140e5a48c8971dccc41f0018e7fdf3955563c25d18b3e2",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ。さらにその敵がアシスターの場合、自身の攻撃118％分の通常追加ダメージ。",
+      "source_sha256": "8b07394f7ab1582ccf29e6f88bc201264438cf7616e498dae87909c02ab29793",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 20% 일반추가피해. 적이 어시스터면 공격 118% 일반추가피해 추가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a8ef96174a808985ec1ab0fdaba54cdd054dc05d135e885e2f59db479f375859",
+        "d945a91e005088dede1a1cff682cbef2aaf7483695e1f4c824b3df5b3e0ada50"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "118"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3b3c0b1cb1bd9e447a565faaa0288d1707a53e9603bbb5b85a907776829f836",
+      "source_jp": "オランディ",
+      "source_sha256": "d5f70a7288de38304226da26283a31e8e117e3e869e79d4c2bd389a65ea644c5",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10062/level:1/ability_name",
+        "ability:10062/level:10/ability_name",
+        "ability:10062/level:2/ability_name",
+        "ability:10062/level:3/ability_name",
+        "ability:10062/level:4/ability_name",
+        "ability:10062/level:5/ability_name",
+        "ability:10062/level:6/ability_name",
+        "ability:10062/level:7/ability_name",
+        "ability:10062/level:8/ability_name",
+        "ability:10062/level:9/ability_name"
+      ],
+      "translation_ko": "오란디",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2517a937ccd9a91ae16e9d9d8ae99b8de551b3025be550b00be636af11a34987",
+        "3c99938bf910ef362e9a6a428d6bf1e1ef5b799fbacc6c050954805fe70eb15d",
+        "3d7fd5d86e6901419333c98607ff72ee310dcf37dde407776fa993b63314e320",
+        "644beaba0ba5603776231a275138665ae8e8a9d6dcd0de364860b3f64f568ed6",
+        "6b106c842d05f17cf91223ca4db91db03ea9bf6791cd57360ef92df16012e43d",
+        "73f3f7382bd1fe59c630742f42f910abcd482d3a34bd9718a5e93747c22cc454",
+        "76f16081c9545d5e3f6497ae77c84c451dfa969f9a8edc9283877de194378725",
+        "7d1a9b02ea214209e36731b8a0375b3228cda8e682b23dee21f009de3971bb5e",
+        "7d71cd9fbfd55575075641011b37caae70b5f34749dc6b7b6790f452486085ca",
+        "84a489c85ab679f838ce9f43b66bfdee21f2fe5ab430c910bc6de95e72c22c6a",
+        "d82f1c6616e8c0081f79249d83afdcc93acc87df12d110b84d2d441d172abc3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

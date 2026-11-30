@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a5edf7704bb1be6b30cc454d33a5719e9ca4774be8eb0deaf3e230d637a737a7",
+      "source_jp": "ネラティブ・カタルシス",
+      "source_sha256": "58fa8cb942624ab81f7fc4546e3a8f55ad84f30bb3dd85ac92b50c74047845ce",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13302/level:1/ability_name",
+        "ability:13302/level:10/ability_name",
+        "ability:13302/level:2/ability_name",
+        "ability:13302/level:3/ability_name",
+        "ability:13302/level:4/ability_name",
+        "ability:13302/level:5/ability_name",
+        "ability:13302/level:6/ability_name",
+        "ability:13302/level:7/ability_name",
+        "ability:13302/level:8/ability_name",
+        "ability:13302/level:9/ability_name"
+      ],
+      "translation_ko": "네라티브 카타르시스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "58fa8cb942624ab81f7fc4546e3a8f55ad84f30bb3dd85ac92b50c74047845ce"
+      ],
+      "observation_refs": [
+        "1528724fa252bfc940f873d95d2a40627d65f82219d1f63a61ef2d36b513fd53",
+        "1ad086b785793ffd75d021b35d7140955f3c0276f0c28f587b94bbd961cd4b8f",
+        "1c806b0e4b79b3a09965c9bbda39160cf8e84b3678f6005d148eabbfd15366f6",
+        "20449efa6c75e039a27f38ffc0ffb0b4034c28f5b0cbc97d385274cf013a15de",
+        "6c5909330e1e09b1e1252d4da7fa42bb7598ebc649e23567bfd30771443cc94f",
+        "871e2ea6b74879a7cd8acdb0f8028759dd9ff8581e9e6f529401121790c760fa",
+        "a588d0cd7a2282f51336d79df24e3720a7942af2f9798d3a42a6e485341b93b3",
+        "b0ec7e4f49b6a1da279ce291d641d87d8460f85575445ae3d5b40e6dbdff76b9",
+        "c586d6a0aed13250b4d22500a5819c3225826cef41857bed480e2b4de5f9d272",
+        "db1b93259d530e4614852032eb67c2fda368f41744f4ccdf4f6a70be1d1133c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a0c340c8211233ec57ada0766a27bcb91a3f57596d2cde5b1e6888ca04922719",
+      "source_jp": "ラウンド開始前、最大体力57.5％以下の敵すべてに魅了を付与。\n7ターン継続。",
+      "source_sha256": "1b1ca4e8a3d109107b47dbbbfda677e20e61985a7d26a9cec4de246f4956dd75",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 57.5％ 이하인 모든 적에게 매료를 부여.\n7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "2b87ea09051a1d428c9068ba80a8ac91df5037c082a41b8be2b4d51f2364aa88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "57.5",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3aba5231ef1b0079547480b5cf331debb0efe39c5a8dfef9a8ff239342949056",
+      "source_jp": "ラウンド開始前、最大体力50％以下の敵すべてに魅了を付与。\n6ターン継続。",
+      "source_sha256": "b1be23d369bfa3b5961802ea08c3f43a394fb4189e9e851877298d1daa70dd55",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 50％ 이하인 모든 적에게 매료를 부여.\n6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "30fc9a8a3330bf401d4f8d55a79fdbb96555fe04abb9df6414dd27186d48170e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5df91e5aab7b7960c0d0d4bfbfe426e1cd67fb88b4e2a2d0470ef742da35a37f",
+      "source_jp": "ラウンド開始前、最大体力70％以下の敵すべてに魅了を付与。\n10ターン継続。",
+      "source_sha256": "531750c3782e6de509b48c45d799ac64ef35021ad85cd3efecef4e84465a7a66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 70％ 이하인 모든 적에게 매료를 부여.\n10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "728ca56649ba7a9811ebf5215bc03b8d7d6cac4f4493769de0c84bae728ccfbc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9fb3c289f134215975660658f5e65c1f0e023b79e5b706af9b5b450f3152c0a5",
+      "source_jp": "ラウンド開始前、最大体力45％以下の敵すべてに魅了を付与。\n5ターン継続。",
+      "source_sha256": "a8be26cc8ef998d4b5d7840b122876daf2b9f5b8d10004b956d68de1813e1f2c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 45％ 이하인 모든 적에게 매료를 부여.\n5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "519245c4c276d35d5d150c14fb24855c2558fe5642250815a485942d8374aaa4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "87efa520499c26a2ce65dc83090a6625913e44b0d57d7f079b5946608e76b832",
+      "source_jp": "ラウンド開始前、最大体力62.5％以下の敵すべてに魅了を付与。\n8ターン継続。",
+      "source_sha256": "3325a9736bc27489e5da5b94aaee1ce859ed3f2acb304741a6acf8ffe8c17929",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 62.5％ 이하인 모든 적에게 매료를 부여.\n8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "71d23cdf926c27bdd8092950e12f490d9e8ec01445bd0af75b1134c7dde958d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "62.5",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d2c22ff811b1800609a3b946a0f4eb0c2684e4adb741ceca9b9016512b691dc8",
+      "source_jp": "ラウンド開始前、最大体力47.5％以下の敵すべてに魅了を付与。\n5ターン継続。",
+      "source_sha256": "791f8f71b47515e3661506bf794d9daefcb3e37efdd6edf5e7d3ad2d3c2f6591",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 47.5％ 이하인 모든 적에게 매료를 부여.\n5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "7838e93275efaea7ec34dac25251ea54ffad180ec68f940b597cdd573a9c321f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47.5",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b24c0ba06726fc866174a9c5d369a944c524d305e6d4dd81d43943772f7d33c0",
+      "source_jp": "ラウンド開始前、最大体力60％以下の敵すべてに魅了を付与。\n8ターン継続。",
+      "source_sha256": "0bcf727d56b7c7c0969ac49acdfc89ca8d1c95a7d02d58a2d83c733875780b5e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 60％ 이하인 모든 적에게 매료를 부여.\n8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "c86b54214421ab2ca49a35b06f66e9a7960bd6d7a22bd0075da54c323dcf2724"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "edb8e8aac45e7afa60988dd55b189fd41e25a0b58b6b37b7de91983ebfbd026d",
+      "source_jp": "ラウンド開始前、最大体力65％以下の敵すべてに魅了を付与。\n9ターン継続。",
+      "source_sha256": "9547968981b537a86fe1aa96ec674d7c40cdcf2486a1b2e375c149d1b9177d32",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 65％ 이하인 모든 적에게 매료를 부여.\n9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "cce8ca48720cbf7bbbe0a3b89ac579661255835b6f7b85e29c9a2b445fe04db9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "9"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "18bbdacd7ba03fffc1a875242e0d9543bf46694b45f4681576f047d7d7f6f84b",
+      "source_jp": "ラウンド開始前、最大体力55％以下の敵すべてに魅了を付与。\n7ターン継続。",
+      "source_sha256": "544be38c1fced86193eb3a4e090e6cbf4ef819bc90e43f7e4f045d81eacc3876",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 55％ 이하인 모든 적에게 매료를 부여.\n7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "e0cd6ea69302295c76efa60327ed5cee99041436a529d8262e73fe191e506135"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d30563d174a4874dc770a56bfa0ba6a606215df633de4ef9df8744784508d6b2",
+      "source_jp": "ラウンド開始前、最大体力52.5％以下の敵すべてに魅了を付与。\n6ターン継続。",
+      "source_sha256": "8b41fe50d8854250ab88d9534cbddc9fb73f4f35a12ba5edeb0fc9d40fc0c673",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 체력이 최대 체력의 52.5％ 이하인 모든 적에게 매료를 부여.\n6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8b755ee7983810c01a832dd548872add174d2a91f13a4edcfccac21424e2ed18"
+      ],
+      "observation_refs": [
+        "f5c67dac713f255cd2662acc342e3daf007702b08942cfcdfc6193ec82401762"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52.5",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df72e9f5f3b5354c9eb0fc707bd7fc0f89ca73a415c4f609f05fe0ff2b933d46",
+      "source_jp": "魅了付与",
+      "source_sha256": "5061cfff2580ca23d0a351703c50b22628ebbc2a1cb5a4d77e01f85bb7263f1f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13302/level:1/effect_name",
+        "ability:13302/level:10/effect_name",
+        "ability:13302/level:2/effect_name",
+        "ability:13302/level:3/effect_name",
+        "ability:13302/level:4/effect_name",
+        "ability:13302/level:5/effect_name",
+        "ability:13302/level:6/effect_name",
+        "ability:13302/level:7/effect_name",
+        "ability:13302/level:8/effect_name",
+        "ability:13302/level:9/effect_name"
+      ],
+      "translation_ko": "매료 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5061cfff2580ca23d0a351703c50b22628ebbc2a1cb5a4d77e01f85bb7263f1f"
+      ],
+      "observation_refs": [
+        "01dfa4b57cfb189f3df9d2916f42494a9fe3dc74e2d9b98fefeac43f7515b0a9",
+        "2575d697300e15255723f2426af677b4db3b9fa2175c77a44f9249fefcd16906",
+        "86368bd5cfbea6e94a29b5169754326cf98eb6272c4512dcd3ba39af2ef67631",
+        "8c4604ce2b5b030ff1d8268bfe7b9fa1307c6e9062441d2337e71ae63e76f5e2",
+        "a43374ab4baeb1c18af40c47af80a3f1de55cd8066c54fab4b1148e3dbc1a3ef",
+        "a99ebaa4f290ce7c449707a715dd8dae55e9ce3df53db99a7eaaaffd0f03640e",
+        "dff3def4efb539a98903b7da10852a3e5b35b85aa6d3a56f43cd568f07d83c4d",
+        "ea37dc82fe6cb4bbe558e966987cc3de835f32127d3bfd7e9e337e37d8535595",
+        "eb1bfd8e671c42fd076d23665a5b36072623480c7f3a700a614b988c50aecff1",
+        "ee148b8cb2db6f002a75bed9b5184f2218348417b728b0d45aa828cfa82de4c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c99f4e09dfd8838afc77332792df280ca9b52b6b833becd908fe147fd99be29f",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×38％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "305c1b173271cdd29134009b8be984d73a10bbe017b5b4f4cafab474869c8a39",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×38％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "0e58e11f674261c08ce3107423e308cf5d3e12e0bd4037d3b9dd63f09894a4ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ce8fe2c6a82c7a38d765d385e3aeb0d6c15b29b6f100ea512bf54fbfe9d0b9b",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×36％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "cc3b328d0e518db68292e811426b7ec501ff1ce3139c7b7acc7ff612e193219f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×36％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "192d0549da50d605885d1146095d3eb65e58555fa5fcfcfd201d7fbc616bb106"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "91e6762969071f784278c4ca1e3d4d86e60b0a92acb78e1683b43110dbad9ad4",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×42％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "ba6ac1cb57d01c34b3ba80da1bb8ffcd97ce90af858554479e1501df26f7d29c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×42％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "2dac17831164e6ce256e85873c3dce28ac09a848be00f9118a50488b5a5bee50"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3526980f2a20b624140e9532d5ac044e617c58cda63309f77c9f20e9368828a3",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×34％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "40c7ccd4636ad697b2a68d3928847173b1d4fccd51488fd24ad1b0807b418f23",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×34％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "3478aa410796df18f58952a7836283e59db64ef2cd45a01aadb076a09a7de76d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b00b0efea75a28750c8178943ccfc259d58d0870500e10bd8a8f48a9c7298e74",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×32％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "54fee7707a6dd3c6b0245975746b15270a5b0d18dd4d8e98ecc4e954300ce921",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×32％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "378a6c26393ca1c5f426e79023bbe72cbf438a0cce745c49d0bd60d8f6521c78"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c9ab064dc2fffaf1fe850a524869ba804fdd02407f5e406c95601f00855cd379",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×44％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "8728d54510a22c8a1863ab34dd57093a40be1da4cd29659251a42d2a6bd491d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×44％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "4ac0ab037b68f0f666d1199d048b5d5b96b1cb22a82661dd9ae5084c3a121ddf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23f89b10669b12ca5a8905d092610ebb0b525024e99b3b54e42d8eab18d2267a",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×40％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "3076ce682257ac44466f6a66a81b4f0d05e98bf1e432204cb90f5ea24e74f47d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×40％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "551e40d7ce97df2baa7f1f43f911bec6703b9638951fd8da149b95ac04d1bb95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b023c08dfaa9744a97409b8b7ee8282725139122ebc5b6b59ec55667bdbc7043",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×30％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "f3646e3f3a4a85fdd1dcab204012db8b0c805074a6ba311c8dc3d900fc84b2cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×30％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "684e4d4ce23b2743cec24ae96c2d16f6b27f64684e64aa8d09d9ba704a569f4f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e423eacaedeb3353c5dab7ef562be92ce063143a68fae1413bf988c184da814",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×46％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "b6e17e876be92cac7b73931d23e3b3f0ecd2c4b89412851df6a6a6737eca1d43",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×46％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "79438f72f2b033a7e190e2903e49c61a515aef76f4f7cf6bff5e585b25960a55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "61c045f66bbe2e70e26f40e6b11d9e7bff0f8b06534f7bf023a4cb2547405376",
+      "source_jp": "通常行動またはルナストライク前、メイン攻撃対象のデバフ数×50％\n自身の攻撃がアップ。2ターン継続。\n※最大500％アップ。",
+      "source_sha256": "4c795d1b273873080dfb71b3196a6e660414f51ef64599b4ce6deac8242a29d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 또는 루나 스트라이크 전, 주 공격 대상의 디버프 수×50％만큼\n자신의 공격력이 증가. 2턴 지속.\n※최대 500％ 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83cacf809731e03582f78db8c117ff4946cf6fced28333013dde3f05e45cc737"
+      ],
+      "observation_refs": [
+        "f47f253f58a4bec61b13e3bc835c3cb12c5d2529a9531b94ef3a76d53647f95e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "500"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f0c10e4f4ad2f231fafc0dde286725c3a6231c88d606c9023f27c126eada0df",
+      "source_jp": "通常行動後、対象の攻撃-24％。12ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n6ターン短縮。",
+      "source_sha256": "117ba93140b165c25ae2e5ee0e8dab0fb4cb8b7945510f3c42f999ae078b5b39",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-24％. 12턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n6턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "071f64cadeadced0121e02aa07c8919a1a458f18e7e564bbaa488da136ae358a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "12",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1ccf1e7a200c31ef506b0774faa73411175f239d085026fd6e5be9c7482ba2fd",
+      "source_jp": "通常行動後、対象の攻撃-30％。15ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n7ターン短縮。",
+      "source_sha256": "9ae21902dc60cf9f50ba7edbffe6a0e20652d376672cc0504e2664d8889a7f14",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-30％. 15턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n7턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "139ca890200710c5ec912088292000a6f4001376e2c18ff256c2cff2441dc606"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "15",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "efba4778682bb022deaa19976c6c55d7ccf2a3fd6473f80285b52720c620e12f",
+      "source_jp": "通常行動後、対象の攻撃-32％。16ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n8ターン短縮。",
+      "source_sha256": "5d1f70a57a81eb6751ca08be20de7b401f1ef5c18cd79314de906ff9de2d9ba7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-32％. 16턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n8턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "1ebfd605a5b2bd23b690dbe882347b46fab2a29da72974b3fbbcd901f2d3f291"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "16",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4b1883be756b42fcf2c6887ec61ada76e147f895115bd425a1afd99df1133c3",
+      "source_jp": "通常行動後、対象の攻撃-34％。17ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n8ターン短縮。",
+      "source_sha256": "12a69f2f9344c9ae57e1ff2602e30e78081daa76b3d2dc43d9e6258dfb006db0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-34％. 17턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n8턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "26123e3b445ae90b89e758dca78155e82ad608bd3cb4c2ecf6d8d5e754b68349"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "17",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1637f6d14ed4682348a84871216f4b06e81e0a719669930d3b02c9039cf58730",
+      "source_jp": "通常行動後、対象の攻撃-28％。14ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n7ターン短縮。",
+      "source_sha256": "92694204baa81fec04b69d512d094ab1f069e697b7459aeffd2e0ad174503c77",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-28％. 14턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n7턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "56fa2cb4efce9c6260fe7a8e52cd8d3f5c5e16ca160405cde02a8d214aa9f090"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "14",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "45d007baff2d42c21f547655855ede831d9c25c8a6dc4e3876cd016df63dec7b",
+      "source_jp": "通常行動後、対象の攻撃-26％。13ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n6ターン短縮。",
+      "source_sha256": "e26851d091466048fcc69b790f8980520ae8a43ba920c1a7e76ffa2892a0f1d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-26％. 13턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n6턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "643059e9a1c605e89ad1391f23efa9560ddc43931488dbd5f16a3db48c822e61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "13",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c89baa75676291fb317c342deefc19682f721fde491e740b7df5b5120de2e32f",
+      "source_jp": "通常行動後、対象の攻撃-40％。20ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n10ターン短縮。",
+      "source_sha256": "31e381473f134ebbb58a6c69f3e22bce7a9f77e4818c8233ca509e660c4e2a19",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-40％. 20턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n10턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "6e665832ab7d96ab671d08f8df6b56a75668b22c20cfcef07bfc64f817d8ec1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "20",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d62a611d7dc26778ae595e3c179cae8e86d93d6137a2af326905e706e18910c",
+      "source_jp": "通常行動後、対象の攻撃-20％。10ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n5ターン短縮。",
+      "source_sha256": "ac06539d125c2f4ee59267eec2d856f7cb371b3a874b6fee3e1d08de13b4a39b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-20％. 10턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n5턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "86849ed11137908f8215359ebbac0329f8f98bbaec4aec0a87abb40d3738198c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff93588ff169d9a68d935f13340deed5eddc447f43d8a3635fdb7524f4e131f5",
+      "source_jp": "通常行動後、対象の攻撃-22％。11ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n5ターン短縮。",
+      "source_sha256": "29d6acaafab35aa64fbe384be3f039d939a35815207c12466897d4c4b75e85e5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-22％. 11턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n5턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "9aa4b4a049e197680ecec101bfe5a983fd37642bfbe824f9bbe05a1eb04b975f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "11",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b56e4c71c02bc0c7251b6e7a1e3ca4fed85a8bc426b9fb74abb229578b23e8a4",
+      "source_jp": "通常行動後、対象の攻撃-36％。18ターン継続。\n攻撃対象がマジシャンの場合、自身のルナストライクのクールタイムを\n9ターン短縮。",
+      "source_sha256": "21c690adfd5b3992e8e3ac2cf00c0b65338055046fff211049fdceeb63977ddc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13302/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격력-36％. 18턴 지속.\n공격 대상이 매지션인 경우, 자신의 루나 스트라이크 쿨타임을\n9턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "765eaf9b3aa8337bb42e054aea932ef134c1c81bef6f8bdce6c3ee2a1376224d"
+      ],
+      "observation_refs": [
+        "dfebdbd87f00b8e1f066be486f1bbedcc9eb07e93f27f6723b0bf0386fb39957"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "18",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

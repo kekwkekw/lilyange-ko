@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "045b59f2d64cde2cd9c7cbd3203a345d710bdd58ea8533ed03f7bfcd113d7a83",
+      "source_jp": "マリオネットジェイル",
+      "source_sha256": "de88ef49dd18b187d76f8c31ff0b6411d88026003e3c0551d0784568ec212bd2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11051/level:1/ability_name",
+        "ability:11051/level:2/ability_name",
+        "ability:11051/level:3/ability_name",
+        "ability:11051/level:4/ability_name",
+        "ability:11051/level:5/ability_name",
+        "ability:11051/level:6/ability_name"
+      ],
+      "translation_ko": "마리오네트 제일",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de88ef49dd18b187d76f8c31ff0b6411d88026003e3c0551d0784568ec212bd2"
+      ],
+      "observation_refs": [
+        "3c143f3b2e21bc6c530dcb3064acd2f5aa8c0cbdcad17c76782712659bf2acb9",
+        "425205a2db051fade014a8efb11493e9f043919c9bfdac102c664feee5098491",
+        "7108dc447d0aadee5b1904994228db8f27a716045171b07967024f949a0322a1",
+        "bcc65e595c31c1b1f4bc3e94688e7a00453b8ff9f0791fdd4fb058e134b12745",
+        "d263d2570f480b89bec7a8ae5c8c2c9ca4a38bab5482d679e8d77a51b39cf0fb",
+        "f72bb122654724cdce94e3159cae2496efc3b2a1b71dc95458027f479d174a7e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "755da16bdaa8658b6c5eb81f8f0eb515e781f07eea02367f73576f0bcd14ab77",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に幻覚効果、対象の攻撃+60％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "2bbcf5bc9857cda47b30435c29b70961794980ef0e239370185e24f62d802aab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11051/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해. 또한 대상에게 환각 효과 및 공격력 +60％. 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "63af21a79f15978fc0525e711d45a8f9b66d4761fcc022988bd0260432efb5bb"
+      ],
+      "observation_refs": [
+        "0804abc6a9dcc34238fc94acbf6f547e649275ff5e2fef80ddc8e5a375dbaa39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "60",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "04241c0d94b0253a8342bfb5a388208ff5ca15b938bd6873ec3a070ef5b52aee",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に幻覚効果、対象の攻撃+35％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "0733a8b5d37e01331c1e91d84a1f67575bcfb57bc143c1cf29e5a57dcac09e33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11051/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 또한 대상에게 환각 효과 및 공격력 +35％. 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "63af21a79f15978fc0525e711d45a8f9b66d4761fcc022988bd0260432efb5bb"
+      ],
+      "observation_refs": [
+        "0fc4dd51b1b3a8c1f9270c0a08190cbbf4c96cc7d04f561a7a2dd19ac570f9d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "35",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4dbf503ae1944a27a4fe5124464ab0b78faa4e3285ba377d6a80f1737b088d7f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に幻覚効果、対象の攻撃+45％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "24f45d2cb7e4f4fcf5336805cac4ecddc7b9a1c2a1775460b1d0a72d5b222fd8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11051/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 또한 대상에게 환각 효과 및 공격력 +45％. 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "63af21a79f15978fc0525e711d45a8f9b66d4761fcc022988bd0260432efb5bb"
+      ],
+      "observation_refs": [
+        "2cd2cfeae574e913d21897c45a043aac102ff519337ab6d9df9c2c9b89a5122c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "45",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "96a943a3705b4b7689cf6e723e5d694df1f0384f0381ad4aa3702b82bccede89",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に幻覚効果、対象の攻撃+50％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "28c461d1f745e97b9553ddea6e43ad6325f20542778a586331c383bd73e76150",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11051/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 또한 대상에게 환각 효과 및 공격력 +50％. 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "63af21a79f15978fc0525e711d45a8f9b66d4761fcc022988bd0260432efb5bb"
+      ],
+      "observation_refs": [
+        "5792ea0f60216ab1895c8edcfcd7ad924e895dcbf29c84df0a9060a8ff60d632"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7e658c6e2514d546c4164b0fb3a90abf2819f285821a8f8c149958970f6b404e",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に幻覚効果、対象の攻撃+40％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "36f9818640db1bf61d4f8a079b6e1b4f02540ebbff14ab667d021ac6d4958c53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11051/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 또한 대상에게 환각 효과 및 공격력 +40％. 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "63af21a79f15978fc0525e711d45a8f9b66d4761fcc022988bd0260432efb5bb"
+      ],
+      "observation_refs": [
+        "595380a3fe7ee7783f94c02d47cdb87316bb93a2e7f847147a31527febe1c399"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "40",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d939b4e6230fa0ddfdbd9a6b10c8e4801d41b49f582355c1256b4b4bbeda42f",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に幻覚効果、対象の攻撃+30％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "305071e64aac17e2e3103002367eb57a71469c25c3ee817ad93b51b96415b262",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11051/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 또한 대상에게 환각 효과 및 공격력 +30％. 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "63af21a79f15978fc0525e711d45a8f9b66d4761fcc022988bd0260432efb5bb"
+      ],
+      "observation_refs": [
+        "ef54a6ccae41d7b59554006909c60dd1bbe971beab56f0ade34d97f1bee075ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

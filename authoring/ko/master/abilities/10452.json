@@ -1,0 +1,867 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "4f302c7fb809f9e2f835f7f88d186186ee2d7065e3a943d267b80cc8afad5512",
+      "source_jp": "影に潜む者",
+      "source_sha256": "75fd516def08766c53642c9b82b81449d6eee94193faa16b330c3bacfb8dbfe9",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10452/level:1/ability_name",
+        "ability:10452/level:10/ability_name",
+        "ability:10452/level:2/ability_name",
+        "ability:10452/level:3/ability_name",
+        "ability:10452/level:4/ability_name",
+        "ability:10452/level:5/ability_name",
+        "ability:10452/level:6/ability_name",
+        "ability:10452/level:7/ability_name",
+        "ability:10452/level:8/ability_name",
+        "ability:10452/level:9/ability_name"
+      ],
+      "translation_ko": "그림자에 숨은 자",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75fd516def08766c53642c9b82b81449d6eee94193faa16b330c3bacfb8dbfe9"
+      ],
+      "observation_refs": [
+        "18d4c5d5c176217c6765007fac27881abcc6077aacbfc447743e59ba89c9a552",
+        "1d46abe262a1df49f625f2962e4a5a0fca5cef91e815adabaa72054f073f3f9d",
+        "27f81fbc83e2088d9cfb9a14d30e723de09ef07c36dd9adfc1ad723d42b0bf05",
+        "28931f7c6f2a3d92c92375984c99a2cf377357ece182a6ad3f518f7d71141c39",
+        "8ae7b615a2fc96c5e81ef365f23a4509d92ff497cf362ff591150c79c220bb80",
+        "8ea9e04a0a3a5c32d0b4d0797918031b5cc454eb5b34a8c7019b8fba7e1d1387",
+        "8f4ebad82915d4a4679c2e91f9f0bacdcdafeed508a154590cee4db194d4c427",
+        "939caaebb533b118bba473932072b3c11dd6ec30a9aa4047c7a2df2f5cbc5c1c",
+        "ce3f87b40230b42e020573e37516eba8b4160e2078cdd40861297aedb1c53719",
+        "ebb928f2f3412b4ace6598f9ab466fd33debc84f508f7f2802a4480290990f06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f4efa3aadddbb994da086bcaba8451366671d7c4b6108ff5e826ab7a2c60e0ba",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+35％、回避+22％、全て永続。",
+      "source_sha256": "aa0e9e74e8ffc38542a71438eb0ae57f05bc86330a4412dc45d7353f69bb7e08",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +35%, 회피 +22%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "2a563f132f5cd5373ecf1e2f3a781f36429b15cb887cbbd180e0b21cab974f5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "22"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e374cc1d62beb7380a6ad23deeb4464ddd9c44f47c0e93d1deac7157586d834b",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+80％、回避+45％、挑発無視効果、全て永続。",
+      "source_sha256": "e720cd4e46acad543e6e236ca70143f0203cdb0f5b207a372bc69ba7aed60a88",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +80％, 회피 +45％, 도발 무시 효과, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1eff9d6562376fe50f1fa26fc0599787ce5ef048a96e952a358d6f3c228c1a16"
+      ],
+      "observation_refs": [
+        "509badbfa80d6038acc6c54be7ea2ebf070573ea72411b116c4171fa54c9d99d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "45"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1e518409e8cdad1458556983f5bdc0a3ba7d6fa2dc776ce133e619154356c18a",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+40％、回避+24％、全て永続。",
+      "source_sha256": "3e5548ce1a863951cbbf24806dfa1c638a91592d7fa4f68edd94538603ef7432",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +40%, 회피 +24%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "46ac87077f864af2a2951ec6be4ac95a82026180f0aa7bfed2e21cea8b2343fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "24"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2f9cfb8d3a94495da613e68e6d3c04cf3e3ae4b9282fc99148d6c113971510dd",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+65％、回避+39％、全て永続。",
+      "source_sha256": "7fef5eebbf7fe5094c2dbaea369afd1089a83383704c6537603815ec5b690e52",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +65%, 회피 +39%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "6b3b38d94a43d19306ac582b076499e4b27e65cbda8bec56238ee3e4a667da17"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "39"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b76156b0f862be8428b4d3cc410a5d327818ee54cd09ce14c3d2e956552c06de",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+60％、回避+36％、全て永続。",
+      "source_sha256": "e2d58be4677e1fe6019d525cfdbcebb0945487bdab0cdbf060a531666824a123",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +60%, 회피 +36%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "923e6de16d881a913970d055424c451b52a90da228a8a7d054512e4b8365e61e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "36"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "05abf0b64596fba26395d1da38c3acdc41cb228aa9fda13ef717d15d81246d0c",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+50％、回避+30％、全て永続。",
+      "source_sha256": "2d730c1f372913ccd817954b368233dc8919d093c6ed07c918b39676d0f88a44",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +50%, 회피 +30%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "aca2fbfadd6b112e0c067ffe60ed8c7738dbf8fe7e5c76fc18d4392d3389bd3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f6b002305a5639a74a36d3cb49eea939a579052f44b7700c38c3c8ec6c2cdf74",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+45％、回避+27％、全て永続。",
+      "source_sha256": "af972360dfdb204a5283764cbaa45659ab679a526eb0aa96dcf229b00e7a3721",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +45%, 회피 +27%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "ae5f597ae4b082d39e92c06430320de40818070c924b112df90626a1b128011f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "27"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d8a3eb326ecd73db8a92d6590ec6f44c9ff8463d278a513074d64874ec3cf251",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+70％、回避+42％、全て永続。",
+      "source_sha256": "3ca1c7b3a2fa42029acf8d571ef9995471059bf854d6505fb8b62135d7ba22d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +70%, 회피 +42%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "cab14152e8d01bd67b8f4f4769eed7b32eef91da976d7df0fa8fb1a0a64b421a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "42"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e5a9e10224f2f8e7546ac5dd4ffebaa0ad5685a1c6d885a88c21e40f5b7ff439",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+30％、回避+20％、全て永続。",
+      "source_sha256": "94e48d309dd7bd93e9975cd510ea077278e84800191ebb2b1a2f32598d88717e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +30%, 회피 +20%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "e4bb201b44f062a9fef52b7d6bf036890c31d612cf5e9257f9f745a1d17d2392"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5e8534d538be607b24a43545917728f6a7bf7cbdba3974e940d93242a9c48cec",
+      "source_jp": "戦闘開始前、自身に連撃効果、会心率+55％、回避+33％、全て永続。",
+      "source_sha256": "90d056042270e0fd2c765c00b93d5cb377b9e664776659fe534dc3cfba3d7469",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 연격 효과, 치명률 +55%, 회피 +33%를 부여하며, 모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4a86282773573eda7edbf4e8dde704b4cf12358a762766a2b78a2aa828bb83aa"
+      ],
+      "observation_refs": [
+        "e82bd50207d3b4eb1cb71f2ed00751b2a58f2bcf800e870bc660ccd46db43899"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "33"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2cccfe9dbae86080eb2ace602830bd087aef723a5beb3aadaf8b52c65eba3763",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+150％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+10％、永続、重複可。",
+      "source_sha256": "56ec089a6f0f9f3941675ab67effca6bbbbce0baa0dcb91427c8b1f4121b05cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +150％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +10％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "358200c77bb0f1eecbcf9de271d123962adb485ce323cdb622c77a994d91e8d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "1",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44a959de5964e42ca272ebcc24cd0bca5de6e4eb5488a303455d6102c14cd1e7",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+130％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+8.5％、永続、重複可。",
+      "source_sha256": "bb6c6289c9cf142c898907ba3551fc739dce3e395c3e8752170f4e40cec13f17",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +130％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +8.5％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "2c9605bf5ba32218afcba93d970dbdf2c189d103b310c7d4b176b98b602863ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "1",
+          "8.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "36eb95b31f45207ea12c67462304859185d99eef569cfbd05b5cdd369d8222fc",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+90％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+6.5％、永続、重複可。",
+      "source_sha256": "ada329a8f800f1f0ab342499832eca70b1d12b9e5868716971b125ebcd141bd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +90％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +6.5％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "30880a7a502522a3ab8fbd784abd1842c6a34e48e308a83c714b08b6b0b6cb96"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "1",
+          "6.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "db94e5fff233415596357dd8eecb24622d8177ec1f4b96c1b09f5704e824e563",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+120％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+8％、永続、重複可。",
+      "source_sha256": "861701dceed4c3c50e5dc29c27b140cf81e13bd5dd63e8bb7123ba47a022d6f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +120％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +8％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "33baa6c099fdf2783fa297e13d57550a255ac759c747e28aa59e0d1d8c4ae6a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "1",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "daf9db21874716e223d030f217ab8735b433a4f35e18f4e94bfcdda44321a6f2",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+80％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+6％、永続、重複可。",
+      "source_sha256": "2bf3a407ce14b2fa079f252a826557b1b2b9e22ecff2e9e04c26c629e94ce4b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +80％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +6％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "688c9d02f2979e957350f498cb7bcea549dcbbd0d5226e7fd736f3138b09c241"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "1",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6f44f85e3d8301718f3ccccd0882e68c209f9e38381b73d31bf1e1f092e2a4eb",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+100％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+7％、永続、重複可。",
+      "source_sha256": "1368e1a14d05125b05a1106e3b7f334f8d7948437fcb3d32a064fedfcbc5d869",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +100％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +7％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "976548401cf2ecf7f933ba73045caaeb32e1021740ddf139b8a3d2073cf0937b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "1",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1180c3912b3b9c0bb9af532d6b81a58c6cf92fe6177a0a35e8355f16928f8bba",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+70％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+5.5％、永続、重複可。",
+      "source_sha256": "e554043200e7fed325f089eb71f0e2f42c1dfdb06f0d2e8309ad82194d2d1c30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +70％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +5.5％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "9f86eb097196b21221f52baf8364488d6308e041a1ca6d1cdae628edd1a4b5ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "1",
+          "5.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cab2e5b7abeb16d6e5ae5a361b1e522a267a44f936884a2c119780f19e82a521",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+110％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+7.5％、永続、重複可。",
+      "source_sha256": "2a7b1932bd0ce471e8f0df1046dc321e3faaae31425e3a728c0032291150ede7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +110％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +7.5％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "b72d399b949c2d648b809cb4cb027bfb07b0f5ae586ce4c7812008eb8afca780"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "1",
+          "7.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4f1d49693aa04ca9e6837b8029bca762f977ad5a3316b6e5054cd143b367ec3",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+60％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+5％、永続、重複可。",
+      "source_sha256": "66adace572e2c40d9d348cea77d6e6a1789200b9f9858a163c157f1553c8da2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +60％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +5％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "e3b9d17b132342226213c08bfa6f4368e6cf41dc79a78bbb5b8a00db109ba53d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "1",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f598cbcf426a89cedbe5f49940dbac7f5dbd2cb29ef93151a94ebd400834ff07",
+      "source_jp": "通常行動前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+140％、1ターン継続。また、敵が戦闘不能時、自身の会心ダメージ+9％、永続、重複可。",
+      "source_sha256": "c93733c67e0bd1c9b4e9a12cb54c0a81dc8eb54b46fafd76368c09ba0b412c06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +140％, 1턴 지속. 또한 적이 전투 불능이 되면 자신의 치명타 피해 +9％, 영구 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23c0ac72c658b73f198768ba1918ed6c933f327f312c31d04b74b3e1553b7115"
+      ],
+      "observation_refs": [
+        "efc0b28269b70639548ff432ffb65750524596887a2cf3aecbfc4394b503a073"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "1",
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba600b2d4451f168ae049121d60c8f5096ef75dc28488b6563d3bcdeed47d411",
+      "source_jp": "通常行動後、敵に自身の攻撃2％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "5431b09193faec51c84f3467068aad29011b3e8aaee2d8a7ec9b64b7f949219b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "03b9d8b33799f666b6c77236b34560b26ae02326fe46d1b15f856e2643aa9fc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9798f3304e4f1d2f8a6c02f552104c90699a16b395f1c31945109df9232fe028",
+      "source_jp": "通常行動後、敵に自身の攻撃3.2％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "ee077512c2ced1828b6e1b8a2c64e6233a9061f2438ba8fd7433320640a044c7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 3.2%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "1c955bfc66766252d733c3b807dbd2bb6a3549642328f46d091f6f4b2d8f7602"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.2",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c45c4b515e41d83b77962d6c8c31b35805cdf11693440180989fc57caa644488",
+      "source_jp": "通常行動後、敵に自身の攻撃3.7％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "fedc86bef06eece6279a16512a885f1126667a593c3e5b462499bf7951579eb0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 3.7%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "2d89c3a71b03ee1482769786bab80efbf178b3dc9531b2bd2405896d712e03b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "910ce40f9029d10b990a9272297e76282d4e3625a23db2675fe86ff2c5354e6b",
+      "source_jp": "通常行動後、敵に自身の攻撃4％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "f02a14f70f9127410c36b1c64b88065af2f70813b4a7b3457ac9c7b82307b321",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 4%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "92522de22be69420ccd8083746bf6dd5c2218223a2b302c5a2b0e86acc2b7c5c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5654c0296e50d120ead001e567e77666d5868c320551363bf4c9ae469f8a3501",
+      "source_jp": "通常行動後、敵に自身の攻撃2.2％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "9b5ae0dc8d7fa6a9d9828db4d80622cedc7af1a9b4917a416078535abc95ce83",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2.2%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "4b3705f5b1b74cffa8f935fbb33a0aac77eddd1007b1afb7a719d23d75dbc50d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "32bd387de86ae1394a0ed271b1a7de22b4301452345f171ed5d68f116e331152",
+      "source_jp": "通常行動後、敵に自身の攻撃3％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "06d50d3efe43fcbd3a0b3754e5669a908d486d978d0a7725b3c5a2ab20fac11a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 3%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "73ed68369c87c9c70939f73c8119fb4598e280599bb472cc85eb2699817681e8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae9c0e54d0cd8eac5cf9270de76fdc3f47af5052a7b54d7df49c9d2dfae8b2f7",
+      "source_jp": "通常行動後、敵に自身の攻撃2.8％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "ce79fe86c07c579c7b26a2f4dcb7ce041a06392c3a8639c0241a8e7cc7a0294a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2.8%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "84dc3674ba39e85a887499ed43612ec52690c45834d650db8e7d38957396bc2e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f35e28f3c2e9988fca8b86a5ab52a30e9e89a9ad0b1df9a23ab49e3ca2b1d4a",
+      "source_jp": "通常行動後、敵に自身の攻撃2.6％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "de2f07859e482a9e64d4cd77ef87b1db682e484413d53d385ade63c0ec55decd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2.6%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "af67c1ea301156b543b66a21dbb904ea677753c2f004c190b5a26499842c75fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d54089b2f6be1c3362b4519666977557ba5313ccff18eba7c1ae09e36194c68d",
+      "source_jp": "通常行動後、敵に自身の攻撃2.4％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "939b46f396a2efa5f6034308256b65e3c364bdbc88291a0a6ee2fc1f2b61e550",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2.4%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "b226ae20918edb35fd874f7d409feb4d034e7db4d4ecd334b2f9b0e4c278618d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "935d342076f9f4f51a5f5ab84433ff38503c8f08ecab4ad6722352d84c64a4e8",
+      "source_jp": "通常行動後、敵に自身の攻撃3.4％分の流血効果、永続、重複可。さらに対象に拘束効果、8ターン継続。",
+      "source_sha256": "5cd3b75e9a435288050ffe2dec95fa4f247ce4375d9dadd11f9d7d235f5fc891",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10452/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 3.4%만큼의 출혈 효과를 부여하며, 영구 지속되고 중첩 가능. 추가로 대상에게 구속 효과를 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d81d7f3b0cd5e98c7de30932b7aae2ad135cfd7975200f5b9a732646221a44"
+      ],
+      "observation_refs": [
+        "cb3af7aabf2b806608f2af5ce56031101b395b813877b512c297c3b5b090d9ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.4",
+          "8"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

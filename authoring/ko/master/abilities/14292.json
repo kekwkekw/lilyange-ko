@@ -1,0 +1,487 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1b8755eee0148bf529d809e22d6e9a30c8e0cc461754d6a55fb11421d0e63369",
+      "source_jp": "花詰派創始者",
+      "source_sha256": "6bbc5f31f09d855362e1d6331503af6e6206eb153dac9690f1b51c91814cdebd",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14292/level:1/ability_name",
+        "ability:14292/level:10/ability_name",
+        "ability:14292/level:2/ability_name",
+        "ability:14292/level:3/ability_name",
+        "ability:14292/level:4/ability_name",
+        "ability:14292/level:5/ability_name",
+        "ability:14292/level:6/ability_name",
+        "ability:14292/level:7/ability_name",
+        "ability:14292/level:8/ability_name",
+        "ability:14292/level:9/ability_name"
+      ],
+      "translation_ko": "하나즈메파 창시자",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "6bbc5f31f09d855362e1d6331503af6e6206eb153dac9690f1b51c91814cdebd"
+      ],
+      "observation_refs": [
+        "899f894f2f347861d6a0efad56decb33a7f974ceeb7e7fd7e80c560cf88582c5",
+        "a14e601ca1c18e9895bca13fa4739322b296f5e16f88c7e8205f6df687587043",
+        "a156cda3b208ac74fd2fc5b07c068a02ab9b85fda906812a5788bdc0df6ca2b1",
+        "a6262b355eb4bbbf5f6d01ad4ecaa38891f1eff779055ac53a89d9ac643e57be",
+        "bdaf95dd872fb30a359e1da373a8550cd09bc6ae21b9f3ecad48ac1a472c36fb",
+        "ca5c47463f89d31df28d25693e903dbd452217c6d72948a330baca4aab053cb3",
+        "cb5ae6d0dd4066ba1920533fc5bfb025ef702c978235288af08947d66faa849c",
+        "ce9981c83ab54c02674473e89cc8cf12e71ab9eb0e3a714b7e01e93770aeafa3",
+        "dee78a809e591c8133581c9e4d7e064940e652fbf976a59704147c598918bbde",
+        "f5ed5212dce892f69c9be4c9642036e122ebf53e33f323ff32125a7eec514583"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "542645a09036e751be0444bd50a0340e99469acf6a13f8ce645a3001df2a0518",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・敵と味方の数が共に多いほど自身の最大体力がアップ。永続。\n　(敵味方が共に7体の時+98％)",
+      "source_sha256": "d49a3159676c015604e000854a97335ae7a283d8de8955751906f8732f80b55f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:1/effect_description",
+        "ability:14292/level:10/effect_description",
+        "ability:14292/level:2/effect_description",
+        "ability:14292/level:3/effect_description",
+        "ability:14292/level:4/effect_description",
+        "ability:14292/level:5/effect_description",
+        "ability:14292/level:6/effect_description",
+        "ability:14292/level:7/effect_description",
+        "ability:14292/level:8/effect_description",
+        "ability:14292/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과 발동.\n・적과 아군의 수가 모두 많을수록 자신의 최대 체력 증가. 영구 지속.\n　(적과 아군이 모두 7명일 때 +98％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1622d7ec9ed0cd4e9591aa49029ceeb69b2ef350e70826830dfd5fa9818d170"
+      ],
+      "observation_refs": [
+        "1188f0bc20f90af6db92d699d889d51d7fa4076fc6293e0b5354aad1b6c4ce3c",
+        "322dfbc0c766e109339f7325ea2d268c7ef2c144f949e180c270e729847789cb",
+        "4c033051366fd05538a4132ee5efae3348331b76e48683de7217b2cfc4ca4741",
+        "712056ef4493d51c51561da31fd611381307b85b4c2da18bfa952cb21c3627fa",
+        "83a2e1b49291d58efab2b67a103b01a3845859da7318fec5511453dc0a41179c",
+        "996a54630b08a797958828635f051a505d95fef3d6ee5c7330e277df6f273c38",
+        "cc71eeaae0ffa4433f8af2bf339bc6281be2d3b2dd4d6000bb91a5e0f68b00c7",
+        "cf019083906854cdd3ce05ddfce5d96febc5b165d0d16e868c8ca19b5c8c8b79",
+        "e4785fad340df72fb30752f07595c6c9c884c20614f4d8da16e7a4f243720ebf",
+        "e6569d8de5c380c2aac535bb249369f6194f40a196019bb0bd8db990c69e2eb3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "98"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cce5a9218fa90d85871d5716351ec9b4150a5697d6cfbf03966b01e4774941ed",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・自身の現状体力の50%を消費し、消費した分自身の攻撃をアップする。\n　14ターン継続。\n・自身の体力を全回復。(1回のみ発動)\n・自身の最大体力10％分回復。",
+      "source_sha256": "37e26d76f06c44a1ee28914d53493468d38a3481f19c9f2eba9b06b4b6412fd8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:1/effect_description",
+        "ability:14292/level:10/effect_description",
+        "ability:14292/level:2/effect_description",
+        "ability:14292/level:3/effect_description",
+        "ability:14292/level:4/effect_description",
+        "ability:14292/level:5/effect_description",
+        "ability:14292/level:6/effect_description",
+        "ability:14292/level:7/effect_description",
+        "ability:14292/level:8/effect_description",
+        "ability:14292/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・자신의 현재 체력의 50%를 소모하고, 소모한 양만큼 자신의 공격 증가.\n　14턴 지속.\n・자신의 체력을 모두 회복. (1회만 발동)\n・자신의 최대 체력 10％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9241c6182b70390e55b36c45889f36f2f2eb6b5b1c7f6a00c0ea40e768de6ce4"
+      ],
+      "observation_refs": [
+        "2a44f91d2d2bf4bfc595c7ce20d61e6ff0ee45f68214cbb1a790dd165b68b1c5",
+        "5b343cc704a8f47d5a8a5a3f3ab639f43782cc2aeabb6c1d23d04352c435029d",
+        "7112cdf1a48ad871b3c50bb581ec84a169c9a0fe0ee4e91ea3777bc4917d4054",
+        "9c9955f7e321616e24d554bfa0760c409bd0afb7cd0a9cb7dddd9e2696fab5d1",
+        "9eefd6bcabcf8846464e9c36c1fa281075896b8fa9e29aee48920cfc7dbf33a9",
+        "d3b2990fce25acdbc3753c9138b8281c7e3545bb3957a9dd342347e9793f1801",
+        "e5beb0702d0f4610790cc3b793518344e4b1d34f1cd880cee6f69a328435b2fc",
+        "e7176e2843a0db92c983ecc2dd7f4527ed860e7b1e10a611cf8a92e259764dc5",
+        "eb0e91ca07385d65af14a7120d1a9b8ca8ab939a9615702ee12c0cc24f9381f3",
+        "fce0793cd8b2d3880ceb93652684b50611ff513904b185cae017bb00e97c10f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "14",
+          "1",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a970098cd88b8a4893c225b6f15667f17e16fd92a2dcd27e52da99d70eac7cc5",
+      "source_jp": "通常行動後、自身の攻撃60％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "72bcf844546ac2decfd988eee0b108dd0c451a595b57c95b289cc07cb3334132",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 60％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "2d87ee4ee2909775009170ba8a903caca4d97151bfca30d4854b952c927dab71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba8c84483c189083c9a0710cbe7b7f71572fbd66b1304d4ba8a50dc19f71a60a",
+      "source_jp": "通常行動後、自身の攻撃70％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "d433171beab22cf21e958aff82649eb7ef89c432f8f05a2c01e5787d41ba5cf8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 70％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "36ae79c617fb4a66fa915f6acea149193aaccaf75c7235e04afc2d5c4ba4b395"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76006e21b668a97bf6009754e75adfcfa1a59d2c3aa6415283c0bc561d3d468a",
+      "source_jp": "通常行動後、自身の攻撃10％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "90756aa29382189454e26c1419e7590384dcff61e00c9eeb6c443711cc05d12f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 10％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "4fcbdc0e568364865cf544c17e57bc5d2790501d539b0ca14070d4895f602079"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ef262d77bc4ebdafc76f38a84854c1d8956566d95e5528a1b851fba526fa19b",
+      "source_jp": "通常行動後、自身の攻撃20％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "430be7a03cdeb2845aab1dd69e4bfe260fbbe9dadc4a2f397bc04556652d8d8b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 20％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "59a8c8f8674e5f7978900d06b30dc2430ca51789f0ec868f83dfefcfe1dd6f1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1e197ec8c6cc1222f5d616bb0037692b1f3653c83df53c49005dfe240ed55765",
+      "source_jp": "通常行動後、自身の攻撃90％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "4b05d5664b5cd76b5b73b2cbbfc0e98f3fad552c2e183dbddde15465087a2ee8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 90％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "795861d087d6862a75400ed1bf469600425cad4c00c3302e8f23b4ab2161ea64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8a1b7983288b2f31390c904f72ba9155e0841c5b01e2fe084f1cd3a916f26af",
+      "source_jp": "通常行動後、自身の攻撃100％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "e5e8361d84cfb0c875c47d815597b461ed82df5bfcb880815c496373a644af19",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 100％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "7ef05c24a703cfe4afd050bb6a936af06110c91c7c27ee197645aceb26176cf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab1d3eac8b442524afc2f27b7197d11a082ea33334b8adcb37f8ce5835995b91",
+      "source_jp": "通常行動後、自身の攻撃40％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "b327262d4640755a1d34abe7734b1f9130b0884c34b6251aa5f7af93fd51bcd6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 40％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "8de77396fa575221e189f9bc942ac60d4df5de451311ce3a9263bc7a015b2286"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cca8fc8cb125c5c5e78ad46cf9666130fe26cb2f72c8188c0d38a714a7258164",
+      "source_jp": "通常行動後、自身の攻撃50％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "531dc331eafab6bf375e9858f3c02adef700384bd6903a5f206e68eb3b5e6b37",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 50％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "9ed0f73ec944a056724b191d00739ab642a9ae1e7fc34404b1e4aaabdeb31855"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d753107603efa4edb9a0c4a0481246ec8e0ed9e85cabad2fde3ce5f9a2912774",
+      "source_jp": "通常行動後、自身の攻撃80％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "236f9e8da299ff0b0b5aaa5f2a7554b16eb488c585f4882704d20c97558229c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 80％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "ad33f27b85b300101f5df82b9a7c0f0cf6d52b7b72f1afaf0a92d6caf48b8b37"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "192cdf09af96b155cbfee2bd633c9cbeb70117ace97e283ff3cb8631e2aa667f",
+      "source_jp": "通常行動後、自身の攻撃30％の追加ダメージ×4。\n自身の体力割合が80%以上の時、追撃回数+2回。\n100%の時、さらに+1回。",
+      "source_sha256": "805bc86c6308a579ea2925b2120122f68f23052d92181e279b5cda1fac932db5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14292/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격 30％만큼의 추가 피해×4.\n자신의 체력 비율이 80% 이상일 때, 추격 횟수+2회.\n100%일 때, 추가로 +1회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1ce1e95e48405d90add0397f9c6a71a23f79eaac2ef7e4acfb68a7448be5fcbc"
+      ],
+      "observation_refs": [
+        "f6cceecd5682e1e9786551b71055d3448d4ec0a643bbfc074e7aeaabbf04c660"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "4",
+          "80",
+          "2",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

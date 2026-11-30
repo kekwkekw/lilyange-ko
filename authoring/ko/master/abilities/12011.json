@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "96929007ea90c5f0aad519ce1196a21621075efb3431a5fdb474343d9a66188c",
+      "source_jp": "パピートゥース",
+      "source_sha256": "8ba20b9ab27e0c1eef918cf8b8c236faa2222fcb40f82b6c2a46f184a0d69ba0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12011/level:1/ability_name",
+        "ability:12011/level:2/ability_name",
+        "ability:12011/level:3/ability_name",
+        "ability:12011/level:4/ability_name",
+        "ability:12011/level:5/ability_name",
+        "ability:12011/level:6/ability_name"
+      ],
+      "translation_ko": "퍼피 투스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ba20b9ab27e0c1eef918cf8b8c236faa2222fcb40f82b6c2a46f184a0d69ba0"
+      ],
+      "observation_refs": [
+        "27a52bcbb33ceac7240df77d7072380252e91f374feeeb8408bfa54ccc9aa087",
+        "3b01765675c300d324bc82830e42f97cb43cef1c0ba5f629a6bd9541f45fcab3",
+        "860a9c871b4ef2f3cac44e20ccaa42850b1a5a01af5e66719ba36576ec9393c0",
+        "b27aea6f15b22e819cb50e2761cd820e78b30cdbfca8935f38976c75e0bcfcbd",
+        "cad1fbd18e918932c3b4f5d2c0bdfbea46df4d0d36f7e876c8996cf82ccd2feb",
+        "fd4751f0f320fd611d825fa149e737a6ea9fe9ab56d2dcf029907855d5dd36cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "78dd2b4f1a4e5c48dde9d5d8ef16fe3d724424f19e5e5658cf2613bc729a4ded",
+      "source_jp": "敵の攻撃と防御-12％、攻撃強化禁止、防御強化禁止を付与し、敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃170％分の通常追加ダメージ、自身の攻撃×敵のデバフ数×42％分の通常追加ダメージ。自身の攻撃+40％、12ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "c8f6490f7e0190d396015366403b66d818cc1cbf436a574bf4c0a6ee16b60042",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12011/level:4/effect_description"
+      ],
+      "translation_ko": "적의 공격력과 방어력-12％, 공격력 강화 금지와 방어력 강화 금지를 부여하고, 적에게 자신의 공격력 180％만큼의 피해. 추가로 대상에게 자신의 공격력 170％만큼의 일반 추가 피해, 자신의 공격력×적의 디버프 수×42％만큼의 일반 추가 피해. 자신의 공격력+40％, 12턴 동안 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a4fe3e8e5591e5d1c308195d237fb73a7c3fe9c8559f5d188002b8b3fca28977"
+      ],
+      "observation_refs": [
+        "0fc07fd6d6ca9d8715ef3e5265e82202c7f44aea74f42c6d2fdbecd77e488d99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "180",
+          "170",
+          "42",
+          "40",
+          "12",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2aa0ac4a4bcd6cef1e1f4e7e343d8afa4da77ca8b9a842e5ece2975e671c2da",
+      "source_jp": "敵の攻撃と防御-9％、攻撃強化禁止、防御強化禁止を付与し、敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃140％分の通常追加ダメージ、自身の攻撃×敵のデバフ数×34％分の通常追加ダメージ。自身の攻撃+40％、12ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "63775ab744af93e3b6eb887a024f19a9591f5771643afc155d8fa558b1923559",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12011/level:2/effect_description"
+      ],
+      "translation_ko": "적의 공격력과 방어력-9％, 공격력 강화 금지와 방어력 강화 금지를 부여하고, 적에게 자신의 공격력 160％만큼의 피해. 추가로 대상에게 자신의 공격력 140％만큼의 일반 추가 피해, 자신의 공격력×적의 디버프 수×34％만큼의 일반 추가 피해. 자신의 공격력+40％, 12턴 동안 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a4fe3e8e5591e5d1c308195d237fb73a7c3fe9c8559f5d188002b8b3fca28977"
+      ],
+      "observation_refs": [
+        "436f2e1c25429c7f90b65022bfd41cf4408a3840ed77a81371e699df00b0fe3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "160",
+          "140",
+          "34",
+          "40",
+          "12",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "70bca9e99bd53da3d6c5824dd8c41dbbe869fb4f4685d324430754aefe4815f0",
+      "source_jp": "敵の攻撃と防御-15％、攻撃強化禁止、防御強化禁止を付与し、敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃200％分の通常追加ダメージ、自身の攻撃×敵のデバフ数×50％分の通常追加ダメージ。自身の攻撃+40％、12ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "9bba2a679e0771b2e43f667949a28ccd8d8955f7a47b421cc43f8077aafe7264",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12011/level:6/effect_description"
+      ],
+      "translation_ko": "적의 공격력과 방어력-15％, 공격력 강화 금지와 방어력 강화 금지를 부여하고, 적에게 자신의 공격력 200％만큼의 피해. 추가로 대상에게 자신의 공격력 200％만큼의 일반 추가 피해, 자신의 공격력×적의 디버프 수×50％만큼의 일반 추가 피해. 자신의 공격력+40％, 12턴 동안 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a4fe3e8e5591e5d1c308195d237fb73a7c3fe9c8559f5d188002b8b3fca28977"
+      ],
+      "observation_refs": [
+        "9f12418d540956f043cde6dc4549db7728b67da4f967b2f0d82ca7a99b435c4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "200",
+          "200",
+          "50",
+          "40",
+          "12",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a25b4f9acef0e0f3bc32edc7fb9d798c046afe4f0825b6adebedde2039538bc",
+      "source_jp": "敵の攻撃と防御-7.5％、攻撃強化禁止、防御強化禁止を付与し、敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃125％分の通常追加ダメージ、自身の攻撃×敵のデバフ数×30％分の通常追加ダメージ。自身の攻撃+40％、12ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "ae9f43d56cfda89a1a2f4e017769e184fa9acc4c6e09bc2f848cd0d0aed6b22d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12011/level:1/effect_description"
+      ],
+      "translation_ko": "적의 공격력과 방어력-7.5％, 공격력 강화 금지와 방어력 강화 금지를 부여하고, 적에게 자신의 공격력 150％만큼의 피해. 추가로 대상에게 자신의 공격력 125％만큼의 일반 추가 피해, 자신의 공격력×적의 디버프 수×30％만큼의 일반 추가 피해. 자신의 공격력+40％, 12턴 동안 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a4fe3e8e5591e5d1c308195d237fb73a7c3fe9c8559f5d188002b8b3fca28977"
+      ],
+      "observation_refs": [
+        "613b7ee02985b3feeb9383018aa765ce261db88cb9394c0c639139ffb7068122"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "150",
+          "125",
+          "30",
+          "40",
+          "12",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "16b2084b574da6ff50a3839cd29b387491cea92199ec02d4fb90614d3d731ab4",
+      "source_jp": "敵の攻撃と防御-13.5％、攻撃強化禁止、防御強化禁止を付与し、敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃185％分の通常追加ダメージ、自身の攻撃×敵のデバフ数×46％分の通常追加ダメージ。自身の攻撃+40％、12ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "5f6753e4d8b38bc1675257107d5cd9d7f40597e11354e39fa553a7caf63b3edf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12011/level:5/effect_description"
+      ],
+      "translation_ko": "적의 공격력과 방어력-13.5％, 공격력 강화 금지와 방어력 강화 금지를 부여하고, 적에게 자신의 공격력 190％만큼의 피해. 추가로 대상에게 자신의 공격력 185％만큼의 일반 추가 피해, 자신의 공격력×적의 디버프 수×46％만큼의 일반 추가 피해. 자신의 공격력+40％, 12턴 동안 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a4fe3e8e5591e5d1c308195d237fb73a7c3fe9c8559f5d188002b8b3fca28977"
+      ],
+      "observation_refs": [
+        "93ca772dc11e0d4764dd831c2170cb74fa9875af0200aa85014bc749e6603ec4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13.5",
+          "190",
+          "185",
+          "46",
+          "40",
+          "12",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23d06b3546481e338a3d4830f85ef8053a637c8ebdfa4623202adba23cdd900a",
+      "source_jp": "敵の攻撃と防御-10.5％、攻撃強化禁止、防御強化禁止を付与し、敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃155％分の通常追加ダメージ、自身の攻撃×敵のデバフ数×38％分の通常追加ダメージ。自身の攻撃+40％、12ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "4df954f981b3b4710ce2b35ed6575fc7c1d84472b1ce839a92189e0d78a3afb0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12011/level:3/effect_description"
+      ],
+      "translation_ko": "적의 공격력과 방어력-10.5％, 공격력 강화 금지와 방어력 강화 금지를 부여하고, 적에게 자신의 공격력 170％만큼의 피해. 추가로 대상에게 자신의 공격력 155％만큼의 일반 추가 피해, 자신의 공격력×적의 디버프 수×38％만큼의 일반 추가 피해. 자신의 공격력+40％, 12턴 동안 지속.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a4fe3e8e5591e5d1c308195d237fb73a7c3fe9c8559f5d188002b8b3fca28977"
+      ],
+      "observation_refs": [
+        "af13f2ed832905dcb25a6f5befb6cbc063c64ed816c41f12e490b34f5e0f4101"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10.5",
+          "170",
+          "155",
+          "38",
+          "40",
+          "12",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "08812efbed29c951279f1f4e8694cc4a913c505a32aeced1dd3ae00d4c39d8ad",
+      "source_jp": "御利益じゃぞ！",
+      "source_sha256": "bf5c74ab203251169e2016b779010dfa66025f882e455ad5c8cee0319dea8e26",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14172/level:1/ability_name",
+        "ability:14172/level:10/ability_name",
+        "ability:14172/level:2/ability_name",
+        "ability:14172/level:3/ability_name",
+        "ability:14172/level:4/ability_name",
+        "ability:14172/level:5/ability_name",
+        "ability:14172/level:6/ability_name",
+        "ability:14172/level:7/ability_name",
+        "ability:14172/level:8/ability_name",
+        "ability:14172/level:9/ability_name"
+      ],
+      "translation_ko": "효험이 있느니라!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf5c74ab203251169e2016b779010dfa66025f882e455ad5c8cee0319dea8e26"
+      ],
+      "observation_refs": [
+        "0a488feaeb46748b2a55234217968962de12f3f830c967b4daecab4f81b64ace",
+        "1c4006d793dbabef7573f042371c79a490e972f813be871c20bcd6f59366b243",
+        "28adac8e5eedb7bc4f2adb7c40db40cd0de7c24c3556ee5b73d60125d9404ab8",
+        "379071d213f285c4756000a95509aa33a1461e89b2d2dbfd276d81b902312e55",
+        "4b25cca7f65b7286f1323a9b2e94398acaa29475fe3e7cf046242ff4d246ddaa",
+        "55067500912c781ae190c3036136fea14d0aed8cb86208ccf3cb6e35a837d774",
+        "8fc11a0aba621c5696a53ecc06537c9dacebe180d20b4a8e3e97cdaf0e41c67e",
+        "ca2185012172dee0ba4a24c62d4503d9fe9d3bfc51fa44e666afaf9d4c3341e3",
+        "dcae8591ca365cf8a4b3f65dba95a9a643448b40be59a8f0e616c44b7c004fd6",
+        "ff43c03c171848c489a3402e48fdfcadf150cbc99e88c49695ed9d9514334aca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "09e1ae4d3630cec8b1f652778baec5e9ed105318c30680114d3f578b88668b4f",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+75％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "eaa605f26aec67f9b9c4e860a463b8162a22c6b81e8247218a9bdbe45f5e1d2f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +75％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "118d2a4da3add7bf13a0878d8e3ed427c33a4f992506a842f3f872dda4676d27"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "75",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf96cb86dc0ed338d64d0719eb154099b2b1c44b078bb1cc51ac3793c8afdf9e",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+100％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "9c0cd66240aee2f4e400e9dec508f45d0a59a334cd3f5e47d265c436c0a05bcc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +100％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "892d0463c227c1a0782a9043e666e695604e3390b25109d7a4ef6eab218d4796"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "35ff870c8f240ce0b320a5a4d3f05aeece42e6cd38d136f820744e9f2bfdacd3",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+85％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "9492397f040a54893f20b4d0f8b33d35efaeb6327f59ece69cec9e14ed268819",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +85％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "948b6fc8feb8d7515626f1bd016249d4a5c9a89e5b8dda4cad856a7c55741f90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "85",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2ddc6115641e1602514f44ac0181b0efad7f67c332ec72d25e3a6429abc31bb5",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+55％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "3969843ff975c7447dcacc4d67ad3f13d1ae22206446f62d0f51a019511e16b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +55％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "a322f455cf632051465aae15fbe6e2b01def24f6f725ffebe5e06c9aa4a040a9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "55",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4eb0203b56cb61f0bd1d03bc156b53646467fd9c89ea2fb22e67c3d4a292ef7b",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+80％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "cc0617d9f40aac6b5c08c64b98ba2448e3b39db99b36295e424394d90e0d5c65",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +80％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "a76aa2f9e52c0adbffae6729654d2ace12c3f589c8b83c0b8d84329ce82fd7a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "80",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b06656cf6f210c424d6d41572f09c7287da668f4a77c80c7a3b8cc9530d6ac0e",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+60％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "533023b5dbd2c94e5a3c8cd728f13d6c1b620ba457ca730b4ef6fc390e2957e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +60％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "abcc4738a1ba9f806098f6254e98742f45d4fcf378db34c5c120e8f4d088ae16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "60",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d1242e7dde0e2d8c787918bf470fd8b92bfc64cbde520a23538f0c9b12d7db5a",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+65％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "b4746f487fe6654ca81609caf6245f8b3a2780183f7f27010e31ca21577bd172",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +65％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "be88bed66c5fd945df96fba1c482d201308e8e7e1209ee61f0267216d9778e54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "65",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "578db6457dec8086b02dc38b60e38f1bd62e5188481f06d448fe548619399e5b",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+50％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "f0647a897e898fbfd8184cda6057102b6fb68285b8c822aa371db9b7cc31ee3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +50％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "dd4df023a2a506ebd08d918d6d74abca42b815e5854693f7f625fcc10f9c76c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "50",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d700db69189b9f7e34cd6fb68185f43cfeb1f5195a5b568cd0bb14051ac5ef1",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+70％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "db0c188a4a87b2e0ee970e7867cac1db3fe95dc2f7ede3bb3270970960b618d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +70％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "e2c9a99e97ed1ce6c297e2c9db01d0d3d2b43b034edac94bfe5449b6bda640f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "70",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bd807137a289f2955282061663d89826ec167fd81d8c631ec815d6f44b266855",
+      "source_jp": "戦闘開始前、自身にガッツを付与。90ターン継続。\nガッツ消費時、自身の攻撃+90％、さらにヒットシールド(1回)を付与。\n永続。",
+      "source_sha256": "c1e33968abdad982c3d3278f528d2278db89969ceb8e90618fbcb9a1a7117347",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 근성을 부여. 90턴 동안 지속.\n근성 소모 시, 자신의 공격력 +90％, 추가로 히트 실드(1회)를 부여.\n영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41493296c676fa4bcce2781bac32cf5afafc2455a49533986f88503b31d40dc8"
+      ],
+      "observation_refs": [
+        "e6229936f47f97fb0d36f753963197990d952f4868ad64b7367a858592c71d6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "90",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0dbd0deb1cac44f5a4c020bb282302b68348a615ced73f4fa605c8ec509af73d",
+      "source_jp": "ガッツ+",
+      "source_sha256": "a20efe88fec4b2c61596f8047fed3471cf8f4457f86aa78ff1bd6ad5b8cf62e0",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14172/level:1/effect_name",
+        "ability:14172/level:10/effect_name",
+        "ability:14172/level:2/effect_name",
+        "ability:14172/level:3/effect_name",
+        "ability:14172/level:4/effect_name",
+        "ability:14172/level:5/effect_name",
+        "ability:14172/level:6/effect_name",
+        "ability:14172/level:7/effect_name",
+        "ability:14172/level:8/effect_name",
+        "ability:14172/level:9/effect_name"
+      ],
+      "translation_ko": "근성+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a20efe88fec4b2c61596f8047fed3471cf8f4457f86aa78ff1bd6ad5b8cf62e0"
+      ],
+      "observation_refs": [
+        "06563503d56c5f5455158af171f3d677455f044d0b0eb2ddee911ebc581a9272",
+        "0c55d9ee162575bb2d1f40376856e89bfaafc1e3b45b2addbec65038e0b3e8e0",
+        "11e0dda68c533d14f7e67c0e3975a2892d80883fdc6840d594375a6ece24699a",
+        "14a6b4bbb8101a63a0e512841f64264b9cd859e0bddaa525eb7b129b0e0a999c",
+        "35d236c06b2088aeb490df86a4d8428a1e84be2c0a3b39c71b0b8d3cb2164884",
+        "6bb3faf6ef6b2caf6f654683d9f161f7112f4f5830ddbe88fe5c37f8c1f284d4",
+        "885256dd7634ea38307320656853b8bf4012418fb2fe6566acc1f195b5e0915d",
+        "8939fc4aaaf33aa6d339796feb5aee923354333f04f8c4097309d14afd46cb10",
+        "8b9499f180d52b0bcc4764bff84fa7b3744621a73b075ad2dbe887167d702514",
+        "fa266339142d119e610444653fe78135a088db700b08694b84c197b34882bf66"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b2eef8359c42a2aefe13991c149691b2d391dafecf9655f0b82c500f4d847298",
+      "source_jp": "ラウンド開始前、敵の数×固定値400自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+40％。\nすべて11ターン継続。",
+      "source_sha256": "2b748b52fdf1b0ab152b01f2c7bb929d39763cf23bf13313af780646477fc4b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 400만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +40％.\n모든 효과는 11턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "2b6340055cc5dbe9b7acd173c8d1d12f4b22c7a4fedb442bdd78983152deec97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "2",
+          "40",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a74342fc6c5094015f313e02ebf75d8283e57b2f0e63d21c6602830600eda52",
+      "source_jp": "ラウンド開始前、敵の数×固定値375自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+37.5％。\nすべて10ターン継続。",
+      "source_sha256": "e965f0a0a454bb608b8ee728c524d27a36bcf1337479dc4cca9cbb57d481bafb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 375만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +37.5％.\n모든 효과는 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "3c78538ac1045c96a2279147cbeff0c214f016a09e2ca3ae4151351b047f8bcf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "375",
+          "2",
+          "37.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "438aefdafa3ddd7c4ba9312c3f8fb1612dccb2ff3c6777bce5d0347907a06e9b",
+      "source_jp": "ラウンド開始前、敵の数×固定値325自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+32.5％。\nすべて8ターン継続。",
+      "source_sha256": "44bacf4e55321255518a8b9f54c9027c83b12de2fba76f1410745b22a3f411ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 325만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +32.5％.\n모든 효과는 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "3e05d154de292fa8713c09d48fa13886da51224f6521619f7f723149e7c375ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "325",
+          "2",
+          "32.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7862a2e5f93529f1a3aae906d79ac96a06937f2fbdb82b5a740763cf2b34276e",
+      "source_jp": "ラウンド開始前、敵の数×固定値275自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+27.5％。\nすべて6ターン継続。",
+      "source_sha256": "292c5ccd0a53bd642ad503d57f7c0ae2bc46f6b9bed2272057342e5ae67c465c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 275만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +27.5％.\n모든 효과는 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "6869b6f4c488b8ba4ac837c8a4a88e73c32c1b97e9addd6043571f6937d4c374"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "275",
+          "2",
+          "27.5",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "729e1f3a3da1f2aa3d492593832318130269f395ec9beb9810c7ca9867899200",
+      "source_jp": "ラウンド開始前、敵の数×固定値250自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+25％。\nすべて5ターン継続。",
+      "source_sha256": "e1e39be4a22f8a5439249bf467a5bca52ad7da29eb23584bd5565e51953cc77d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 250만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +25％.\n모든 효과는 5턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "69c5fd33e8373cf65dd7506a70242793c1244537ceac663643ea6c47a58c0bbb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "250",
+          "2",
+          "25",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a99036c37892d978a71c6893cc19e9c2a29871c1d2d4410bbed3c6ece36c86ac",
+      "source_jp": "ラウンド開始前、敵の数×固定値500自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+50％。\nすべて14ターン継続。",
+      "source_sha256": "1d09f5ef10d2bf309f4a3813c07bb347a6dfa607e636235a44702fe639851b57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 500만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +50％.\n모든 효과는 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "b24435a5fafce7615538091ec9cd863769d525eccba246e45cfc82b1f4300bbd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "500",
+          "2",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7e27848390ee1218f4bb4ac84b011a8ed4014180bf3b180aca17210aebc159e4",
+      "source_jp": "ラウンド開始前、敵の数×固定値450自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+45％。\nすべて13ターン継続。",
+      "source_sha256": "956d3818f343d2e791e949912a9dce704c97f16656cdbffb71b94b11fcebfd35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 450만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +45％.\n모든 효과는 13턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "a5578d92ca7ea04d3b9366029051e2a6c1b0318e36c675398580f65956740a88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "450",
+          "2",
+          "45",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d9e0a519af69f7d0e6fc9a836a75471b2b2193d016391d13be9c25062bbc137",
+      "source_jp": "ラウンド開始前、敵の数×固定値300自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+30％。\nすべて7ターン継続。",
+      "source_sha256": "98bbd8ea99b23d9d4b523e86ccd2963afd97cc13843d9b5c1ad9cb468b6785eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 300만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +30％.\n모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "bf0047630f3f607483b477da9f0b0e0716c1463f6edfed18ec74233167821f78"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300",
+          "2",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b7b4419b19ba7b29b2d21277f823e93eeeb4b4a964c0a330b94457785d31136",
+      "source_jp": "ラウンド開始前、敵の数×固定値350自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+35％。\nすべて9ターン継続。",
+      "source_sha256": "f871fa02ef84de08e8865e4a256ba6d562806dbda380924eed3bac887a09db47",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 350만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +35％.\n모든 효과는 9턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "df9f390f5b810f17c39293b749ff21fab08a63299637bdf1ab29aac6c86792e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "350",
+          "2",
+          "35",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3f62181dd9f6cee961d0581e073dbe17a6ef193d3840f55c32ccfb370fd385a",
+      "source_jp": "ラウンド開始前、敵の数×固定値425自身の攻撃がアップ。\n敵の数が2人以下の場合、さらに会心ダメージ+42.5％。\nすべて12ターン継続。",
+      "source_sha256": "73b844fe6e2795c86cacd4639dc60032367bc0fad0ccf8cc46bb520e43cdeb8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 적의 수×고정값 425만큼 자신의 공격력이 증가.\n적이 2명 이하일 경우, 추가로 치명타 피해 +42.5％.\n모든 효과는 12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "53ee60a87b66b8f6084fae4182e27f4775c41f90c7adfc27ad15d245719d25a7"
+      ],
+      "observation_refs": [
+        "ece18eccadaeb2caf712dbdedd2b6b1f05f0182302184510efc033404d67d648"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "425",
+          "2",
+          "42.5",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "117f6e79a2201323744698e2e60aca3aea06d111df9e77f2934206a2f5b6f3c4",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×20％分の追加ダメージ。",
+      "source_sha256": "7b53ba0c7a538e4868d3d878f1fe79aadaefd42766200651a5a733ec41e44580",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×20％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "04663fd8adda53d4e6238428322cf7a637b38c31602baf4105840109eebbbdde"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cddfbebcba1149c3541b2315b79f27b7bfc8ec14d408ac4e1fe7c827f0d34beb",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×24％分の追加ダメージ。",
+      "source_sha256": "70fa3c93fb25540897bd5930db1add6df8bd7797530c4ca1afbc4e1c91028859",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×24％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "21ec46265e98c5dfc3b9693363f7d37a304852bc243ece1108740f4d4afa6b74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81a7c81b19a01125ec71970d13c075a3dff620a37d89394a4c4eeca56e990590",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×22％分の追加ダメージ。",
+      "source_sha256": "b6a269254345c4bdae0da6a532b6ec2bc3363cfa5211655771d6affa2d293cf3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×22％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "365784346d8b0f7bdc9c9066212fec344fa991a2b297326035c91178da9eeded"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "92269bc2ab46488a15430c3f5f34fc455a79cb586ddeb86d3b38dc0a33d99035",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×25％分の追加ダメージ。",
+      "source_sha256": "45b8af35a0da8b2c6748724c88a73233fa0205802b4732e86cfeedc7ad452479",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×25％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "36838810ab166883aeb38ab5167fef100556f6656340c675c538fe50431443d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "88ca87ec5d35b46f9607afb3418dbf117da77e4ccf1bffa9221aeb23683d6ce1",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×26％分の追加ダメージ。",
+      "source_sha256": "5a076e65c19ea5c9640b2e928e803caaee3ad82f0a4f0908e0ab7b9a17b5dad9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×26％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "64b1e7ebd689166ba7b0955bf1b35e3b2b71a3e6b816dffd38c140b8bca75571"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ae183abbc7c5a4e8bf7c02fdaa688096a3c05702e7e5cdf8e89823511a1af68",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×35％分の追加ダメージ。",
+      "source_sha256": "f69e9e5cc4a19fdb7d4b309b0d6c769f08ea143832a4800cb28bbf2ca85c695b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×35％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "6d3f0cf3ce5fbdcc7b3ee60bcc95d839037682d18872af1fa2053e395d9e8f06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3d811e25bc3cc68e40cc1386e44814209d50fe0fe91945f47c3149600d9c3ec3",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×21％分の追加ダメージ。",
+      "source_sha256": "8b9ce481c1a90e1a575b515a94759e0b7453f7b655f60cd7318029a741d06d21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×21％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "8741b7751dd770686bfb6c068920f6490b09beaaaa817b379651dc35f8e87898"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a259ed45229cff510baefffc4dcb116f091b2814e809ab0de9a8e355532d2ace",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×23％分の追加ダメージ。",
+      "source_sha256": "14dd0b0e9128c7384825b98e2b5d51bd8215d7b1e60b699265fbc2d9206565a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×23％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "9fb4ae962d633d135ecc37653e322f9d4b449d0fbc77604c12142bf412ecfc3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97d6b44446be888ca53b0b9bd1b80b585d47c48c1b4d3565764fab2e68e316ca",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×28％分の追加ダメージ。",
+      "source_sha256": "faf58a2434e5e2b036e7a737a0b420d7266a42adaf762e8a330bb9b4d0ff32e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×28％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "a82088a22f438d3a037d952250ddccaebf21e9d53cf0b5c0000a7f30b9e185e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3ead22fd938809f971d6d1ba04b5bd403c4e52a3c8a3bd452d6688ade996481a",
+      "source_jp": "味方の通常行動後、直前に味方が攻撃した敵をメイン攻撃対象として\n自身の攻撃×30％分の追加ダメージ。",
+      "source_sha256": "01e110205e76ce2c0b8b9c26fab583ecf258c55df6079d32c8ffb2dabff40c07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14172/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 직전에 아군이 공격한 적을 주 공격 대상으로 삼아\n자신의 공격력×30％만큼의 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2d88a777648fb1deec15b21592975911062476071607aae08cc6bc39c065f84b"
+      ],
+      "observation_refs": [
+        "fb59623a2865d0942f746186ed446dfd664ff588a774f4448e7934f6ee587eee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

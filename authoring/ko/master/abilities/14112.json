@@ -1,0 +1,897 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "706af69ecf972654faeb67af1333104c6d08f1dc0b828227947434d98e71cecd",
+      "source_jp": "信頼の縁",
+      "source_sha256": "2b79e177e6f40e6378218a641df352a260f3270be7c1f56f006d9d0637872bfd",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14112/level:1/ability_name",
+        "ability:14112/level:10/ability_name",
+        "ability:14112/level:2/ability_name",
+        "ability:14112/level:3/ability_name",
+        "ability:14112/level:4/ability_name",
+        "ability:14112/level:5/ability_name",
+        "ability:14112/level:6/ability_name",
+        "ability:14112/level:7/ability_name",
+        "ability:14112/level:8/ability_name",
+        "ability:14112/level:9/ability_name"
+      ],
+      "translation_ko": "신뢰의 인연",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2b79e177e6f40e6378218a641df352a260f3270be7c1f56f006d9d0637872bfd"
+      ],
+      "observation_refs": [
+        "1f9fe8008287225a03d159731f35c4e8960530ea127b45e22c27bc723639dc0b",
+        "2d390d2451c7e2342225ede4b0d1025a912ef217f265281ab594ba9f0012dc46",
+        "36a54725ca3acd95429745cb91946899d84bd3171c66841077032171453111a9",
+        "37277fa7b3bb280f1e892675d212b31c327b5f803cd12a028e55cf553b70eb5d",
+        "6172b25fd76924bc44676a7929214244c3225ff000d1862a23e3951a035b6bc1",
+        "7371537021b11266063e8b84137119e20daf808abd046035d5ff317cb1c50e6c",
+        "7e1f58f0c3125d5987b258fc5400e82b34c116a2992c06d7065865a182643fdc",
+        "8ab12491edecc29422989c8cd615b19bfab9062e2ba47d235f5ccc18733597b5",
+        "ef5f98b2201981201677e988ad780ee820baba0412f91642ee72a14bbd0c85eb",
+        "ef7e3bc4049eb1c842fb657a3cd9aea4e70bc92e9774ee3c3421c5e4ea97596e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f8783912cc50e464300eac1313fa7181e2565af5995588903b8eb02b1adee028",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値600のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "ad974f97206221e4f15e576bfcd0f289b9a7ef12c52dd407598fd78e46aa5f09",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 600의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "107c1376f91356b3420d88c2747af136065c5ddb8a5a84a10c5ecf57a95fa4fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "600",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0426ff84928effe6f2cd0574d8e6a35fd0c44081ed82ee2e09771d808977159b",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値200のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "0689c7982f9364353c9eacb80cdbdc34fa3f8d8d3f09acb536dc1bd6657a7434",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 200의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "1b6df7c106e4e59572b4a4f576a18e66c759cd11522f58f8ba167c715d8cc7d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4e63b6e3435f990ac65f3b7b40d687ec2acc9bd9d14c5e105fa391a0bb931dfb",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値500のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "9946433c032270f6d660bf208b3124bb94435382bff5eadb92fd2d15a859580c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 500의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "219658de8f1c8f7ceb4f0c4a4bebd0499e15ed8add8f7eaf81b7576fbe66021d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "500",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7097a74fc4597fe561da45cc3e46a02dfc18b3087850effa708ee8e51e7f8587",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値700のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "dd512db552330b0cbf9cadf77809b5f7989cb45660885b3fb14d3ad8f8502d8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 700의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "9edefd8130d01f316039e4cdc9417589a5261d7d1d97c381417a3ecab24cf34e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "700",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dc1dddf2d9eea2694df92573e34313aa5fdd9669808d9781b73aafdabf4c6b41",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値300のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "e91f52142fb5c3d479f6efe0084ef8faae47ef1cdbaa84674e2d127bb87b8afe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 300의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "3bc55022e3a07f550c16d0b68286fd1ada554ed0d525fd8802a4af12f58e8e73"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cc0a9b10547f64f32b6c0dbf95ce7af0f07d2d22994bbc00e2550ebf3c039b7d",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値450のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "712dc302a904f7f080a94d679554642e898d36788a02696c8e139cd2b3b40798",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 450의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "5f620ba66534ad4869ced553af802fa861a89997b35174a432d4b79e1748b9dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "450",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5679528d549620b1296a5649c31e0e5a1499469bb8a6ec32a4bf86c5fde7acc1",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値250のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "9131e5f61854a193f750368f317a49e22247606abb0515315b7be89afd36c563",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 250의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "8f9118737a7d7653ceaedaebbb33c01beddf472184578870f17c5860a2760a44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "250",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1f3ffbeb68a356589068f3d9c860e9f5bc556e3388ebd8275a4c7428826dd1e",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値400のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "ee81a8f90ed77906511ed64830cf5e5c5533ad64b90588d009d2ba61f95aed89",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 400의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "b06dd6a88413164cf5b0af8d9a2e3bf51f77aca59a9bd39a057371c1d54d9f61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4a09a948b4016d732a773d288ed2ea166eb2515e929e683adb3f477fe488e52",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値550のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "a8296afdc2e074c956e1382e1ffe39c2a2c3fa41914b0797c8316ad5b01ca8d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 550의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "bdf512db5026e0b8d27e38f786becb1b296fa1d0c4ad1d19239dd2fa42dd788a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "550",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8431aec52cecb1643cd63adcda787c274e4c17531f6b68904db934b1af883af5",
+      "source_jp": "ラウンド開始前、味方ディフェンダーに、固定値350のバリアと、挑発を付与。5ターン継続。",
+      "source_sha256": "90b1c33c32bb1719a8476156a36da7fee1a3a351a7ba5ba21969e22f8edaa176",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더에게 고정값 350의 보호막과 도발을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7158bf6dae87a2891bec76292ce0a2b879dc530f4d362648cd639fbcc333a3fc"
+      ],
+      "observation_refs": [
+        "c033424d7a2ef9d1be7c5958344e33f4c9edddf0624edc54be579e2442b61fcf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "350",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41390f4705696b210e4060a87c025e7e46ae26883103be2eeec109f9f6f9b95a",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+20%、会心率を+10%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "95d6e311307616405e89e5c90c54326c395bc15d7a24adc99d61dd7ce5e8fb3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +20%, 치명률을 +10%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "82ce5b10d10203c5356baeaac933662614863e6355a544879f6ef7fee7e8fd63"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "20",
+          "10",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8feceea12e1d0c00528f2df4109e74d0c163b97d25c7c8d24039fa657eb7f656",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+12%、会心率を+3%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "6a75ac9e0a9b2d2fe39b3a5266d408f348496a5248c4f84b8150e6e75c4e4841",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +12%, 치명률을 +3%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "170fcce8adb00a11ae100eceb9628ae3d161cbe216058c743e4738d0523dcb0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "12",
+          "3",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ef59d95f6ec857c4ed5adcf4622fba7faf1e7e4f978063873622734d6e8c2551",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+14%、会心率を+5%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "04a9d3fc796b0d0e6cdc2f2ebf7de6ca7823f4e95bc8bc47a88bb1f0c7655996",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +14%, 치명률을 +5%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "25b4f80e37ad3d24eeb77db8222bb24c063c8d23fd9c48b087ebbbb57e91059d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "14",
+          "5",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e7ee07a0166785dcc38928ded7fab7898f93392572bedc614a7c944b643f4e98",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+16%、会心率を+7%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "ade7a760458d963735f9ced9bf73f4ee2e5d8092605d42b4881f4df3371907b1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +16%, 치명률을 +7%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "29ce9a69f3cbe9f416848c9ab24b0249dea0d7dbc90394bcd7b7af66d10d19a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "16",
+          "7",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7526a30165b4602fe646dc109a9fb012639d1f73a1bb7f90bd101ebdb4e84204",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+11%、会心率を+2%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "e561a5148872502893c4ac1a24272382aefa209ce92fb12973dcc7479fb5eec2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +11%, 치명률을 +2%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "91fa85081ed9581ebe65da59affb8ec3f01de77771b3df8432fa72beef400c57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "11",
+          "2",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cfd436bd5064a10db6f29df0bfc06d21448eec6611567705e12ff95baf31265e",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+17%、会心率を+8%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "de1b0fb003ac7390718d299ff09914d42733db0cebc299b1666b1207cc2a6c90",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +17%, 치명률을 +8%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "9f21b543588378e5e6d80358ca06b599e10890b2f4dcf7a7c73e0d69370ec055"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "17",
+          "8",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c79c076445c61dcadff6e76f68b7252ef53d212122268fa7f50bf402a8fd915d",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+15%、会心率を+6%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "5fff50825252d9eb8c23563da9dfda7c1ad3103c5e5bdb45a892c5f05ce6cd45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +15%, 치명률을 +6%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "e48679a3bd4bfe241d11700b4d722ffad0e82a6db096936b0610c4fe733b70c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "6",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a719d104292b547ec44c1911b9c1068bcd955da691e6f4e244d6bf8aab28cc6",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+18%、会心率を+9%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "ea574e581edf592ca7f56f032ce6ef3f594697358ade76e2ecc4c9a46f82236a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +18%, 치명률을 +9%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "f0be62118186081a0ffd96f842cd6eaa333cc0507ef81e5f33c2602fec187805"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "18",
+          "9",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "96455f5daadd598d776eb5f288a566ec821f1efe036fe89f9f3a6330bac14e3f",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+13%、会心率を+4%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "87d8e3532c8e7e5cfb312f25ee37ebc2bb47055b17474c8f8ddc691c3b92b710",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +13%, 치명률을 +4%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "fd234062e9541dd552bea4b9a1b81d6188af9912c08fd2892ba7f6bfa0da7704"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "13",
+          "4",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b32d467f9115a98ee819e25a55ab47000f7304f445d84a11db0ba3dbe1dfbb7",
+      "source_jp": "通常行動前、自身と周囲8マスの味方の会心ダメージを+10%、会心率を+1%。6ターン継続。\nさらにルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "942b309109162da173744a9e79b3f9a4435392dea4d5662993ea882ee22f40fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 전, 자신과 주변 8칸 아군의 치명타 피해를 +10%, 치명률을 +1%. 6턴 지속.\n추가로 루나 스트라이크의 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d13286bc9feece54b2b86e1a1fd9ddd51c7670cf62f218116c1d7b071b8a5596"
+      ],
+      "observation_refs": [
+        "fdb8ed2aaed66214db74f37b006d47257a75a4a459cd92104f5d49636efd4a04"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "10",
+          "1",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e33a77286697fd31f87b22c51c03e5371a0f0c23bf57247681ce1da87f535d3f",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃125%の直接追加ダメージ。",
+      "source_sha256": "d5fbc90cdb7edb9eb230588c0873de22fe0e58014fcefa75d383cb3bf3b854a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 125%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "09c7bf200df4f9be18fce18e24879150aeec3b79643037d243ab5f9d6119ca0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "125"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6ed2ed8aca4f3c19cecd7a53e22c4c8d026552ac29d1832ba53801416a2a0cca",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃120%の直接追加ダメージ。",
+      "source_sha256": "b408168ab02c1a7b9faa921901543f79e5f298377eed7420703ca545c9518455",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 120%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "0d11691c61075836bb12c16921ad3201820a1ba84e17de0b1a6b0ccd4c06acae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8d4ceffa8988e793799562b49f632b6cd957947d4018de917447c4daabc40bb",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃105%の直接追加ダメージ。",
+      "source_sha256": "4c413fb17493cd87e260dacbc7b4bd86f918c8d949d5b6014c20e980691d9986",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 105%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "14b22ab2994178113ca08522d374eeb76d260ef3b2939ea585cfcd91f72ea3cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "105"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b3bf6b0961c027702d41e7fef9cef0ae129de440942123fdf7b41931b41cf14",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃115%の直接追加ダメージ。",
+      "source_sha256": "f67b8219d10c6871d54b0dc15fe84f0abb467438211331498271cbe47a3cbb5c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 115%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "35d4668ff225bb3e81c254d8f4cb216c8787ceb6ae3736f8d803259cb8468172"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "115"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "63d88f262e59044cfb29537bcea0d958e9e3ec527bc15f66b8c59c956afbbc2f",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃140%の直接追加ダメージ。",
+      "source_sha256": "ec7b940d5a86f99c18951c4dcce172ec9cab204ec5a3b71823e3a21f20e92cdf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 140%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "40ebb299a31b274a6b6b231ebe2de8d1007bceedf612dfb7826cbe3995ff2ca6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "008862bc9503b08c21d7a504f6eaca722c523646498246f1ac19a0bad91df0d7",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃100%の直接追加ダメージ。",
+      "source_sha256": "89f5befcbb0acc14221c12800fd0fb7622e9f355f6ec602482b6d6221898f0a6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 100%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "4289b6a013f8cf79eef9482afb34b4f65872861ecd6378cebf46f4e23cd128f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "71f84e543a438d387e721836ea6d6305a06f67c1c594b9f7786d9082a7dd9ce5",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃135%の直接追加ダメージ。",
+      "source_sha256": "754ccd946c19426ff3c5868416a376398a9eec606ff9e24b7d64fc5b92884623",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 135%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "456c9dd5318053db95631860e0a6a9f9307db7783c565cb3d4f83dde700d49dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "135"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "22be03a7d170d41efde330c2a1e1c77b477991f35303709ba43bf43c34e2f415",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃130%の直接追加ダメージ。",
+      "source_sha256": "b6925210bc55a18929ea5ad07a32962a1afcad5376ea364b4f3ee53a167565b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 130%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "86ae2155a6382d1bc5f2e52a0060bb00c1954bf2729072b3ffe6b0330d96c637"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8c74cbc9dded4079ff05fb401defc71672c1d1cdce20aa62af7f87c31ae8f0e4",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃110%の直接追加ダメージ。",
+      "source_sha256": "da3b2220e2bf3895cf8f535707bf89c2f200c5671b873f3a99e9ded1717429d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 110%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "8b10d5561673efce2f565ad4def2b8db9138870f66ad368092ba4085a30d2111"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4301889b14ab0a214166b0b27b50ca22adc3ed83fb7e7685566e8764ba193317",
+      "source_jp": "味方のルナストライク後、ルナストライクを発動した味方のメイン攻撃対象に、自身の攻撃150%の直接追加ダメージ。",
+      "source_sha256": "1f005a9f35784e2a0f00fc659e710aa1fd5d9ae9cca90b149d425727c09d6e01",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14112/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 루나 스트라이크 후, 루나 스트라이크를 발동한 아군의 주 공격 대상에게 자신의 공격력 150%만큼의 직접 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c8c00b9a31e197aba1b3e78867a1fbe31801f360c324cb20fd33f19a3a18d93"
+      ],
+      "observation_refs": [
+        "afeca866378bb815b5110d6ee95f81b22b81e29cd94ee1d57f69c8c163708203"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

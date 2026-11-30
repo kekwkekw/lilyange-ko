@@ -1,0 +1,718 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "57166e8d0b12c5e27d3c7624cc767e02f1a58d17332b55ece9ab527319ad601d",
+      "source_jp": "魂々闘法",
+      "source_sha256": "92bc8a9728745a491eb662fa39c987150439f5b9fac1e3105cdc835fabb41ef7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13252/level:1/ability_name",
+        "ability:13252/level:10/ability_name",
+        "ability:13252/level:2/ability_name",
+        "ability:13252/level:3/ability_name",
+        "ability:13252/level:4/ability_name",
+        "ability:13252/level:5/ability_name",
+        "ability:13252/level:6/ability_name",
+        "ability:13252/level:7/ability_name",
+        "ability:13252/level:8/ability_name",
+        "ability:13252/level:9/ability_name"
+      ],
+      "translation_ko": "혼혼투법",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "92bc8a9728745a491eb662fa39c987150439f5b9fac1e3105cdc835fabb41ef7"
+      ],
+      "observation_refs": [
+        "1eb4dfb2c953e1040387aa6728d817fc411e065b2caad25babe09cda6d4118ad",
+        "22dde01764b54fc8599e513112534c7f6f7e1df77195ab5671148e31675ee73b",
+        "288a602631ace643a91a96f035adf532b251410f085ff8061cbbd288636b54e7",
+        "2ff6b3b1497da81ba059db437f59f3267e9e717edce5b56d4aa5f98b6296511c",
+        "35d4fe3de784c5f2fb4bb2594e2b18651d150ddb5690ca0b32123c078b34550e",
+        "763969277df72d17e24b5f0be848a344b3391a527462f432b23b94d1882853af",
+        "7dd4440c5ec14f0baffb4fdd8b12049bf1ce8dd922ebc8946be9f148fb63e862",
+        "d2d214628dff16994b3196cb4041a483ed1c27049ea96f07bb49c05eec8d2488",
+        "efb3212317f13bdc1a1e36ca7f35d11d9739698c9dda9f245abb08cb16780b96",
+        "fc7429d57055ed5422f3281bc89e061b0748a46af9e1c43d4e27e16b794d5a9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb958a63d6451318c2a31a223892e84d838f2ce19ca17d9a9240506757e9c86a",
+      "source_jp": "戦闘開始前、自身に挑発を付与。50ターン継続。\n自身の体力が50％以下になった時、\n自身の挑発を解除し、挑発無視を付与。永続、\nさらに自身の防御-99％、攻撃+150％。永続。",
+      "source_sha256": "c5d1f4ab8e3776e1acfdaf426220c8cd69a70dcdc57a3b353f0564c854051894",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:1/effect_description",
+        "ability:13252/level:10/effect_description",
+        "ability:13252/level:2/effect_description",
+        "ability:13252/level:3/effect_description",
+        "ability:13252/level:4/effect_description",
+        "ability:13252/level:5/effect_description",
+        "ability:13252/level:6/effect_description",
+        "ability:13252/level:7/effect_description",
+        "ability:13252/level:8/effect_description",
+        "ability:13252/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발을 부여. 50턴 지속.\n자신의 체력이 50％ 이하가 되었을 때,\n자신의 도발을 해제하고 도발 무시를 부여. 영구 지속.\n추가로 자신의 방어 -99％, 공격 +150％. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "babf2a6da596720554773a7437c93f6131f1caf63d97a404b65f758d609649ff"
+      ],
+      "observation_refs": [
+        "1ecd55bdec0ce33320b6f63d50001cc94837617a617582ad15e6687692e71af3",
+        "23730a0a7fd33a1b662a4df920dc2573a1375453244cb4d43e4f4b04de59ddfa",
+        "2dd2b5951875e5619c7b3ebb12351307fa1658cea2bf69dafb7740098961a709",
+        "4ec91876a6d1bcaa5b2b70bb1fd7ae2f0005742902ec4f8fd596f4523e213f00",
+        "580e7cba8a76be34895a91396d8ad878908ef391bba11cd528eb2d14705e2f82",
+        "74c01b2b370a9a8f41a563ecdbadd2ce5bf227ad8baf49578c874fcf2a09452b",
+        "9f0a9e212e3659e6c83b3fa2b9a184e946ed118598df5c4e76a9a958500e14a1",
+        "bd4eefe57e4240abe37ff02886bfca6cc3252745d2b3235af2a3d49314e15a8a",
+        "d34845c3a484cc9ddecfe8533d29f6808db95b3a1a48e12bac3eb455d4a75285",
+        "e448b93f2b9e55ec94334dabfe5ebbc68dcc4865ffc7cb11937ba2597480ca96"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "50",
+          "99",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "faee99d1e1ed3845cbced9a25871cc2d0520dff78da462a746c3c37412b20744",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+1.6％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "d7aadad6f494b233d1c0ab17f0aae9e9b96c21563fa6761f4b145c5d57be0e8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +1.6％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "1627b49bdb9c9191999aa1e516d34e12fcca50b610720db4cf802cf0cbda8681"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1.6",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a40ee23e156deed02dc63c8aae2074a8a8dd92f2a5264a34ad05175681edd235",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+2.4％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "7530f8ab537df146d6adc034ee05ccbce33d1342042fc6e7db13e48833a276b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:7/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +2.4％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "2a2625ba8b7adb7c02f3462c42dff9d01338e585b9eed3e05ff70309228ad606"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2.4",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7e424dcf54429f5fbd30a5a38a11c4da48e18d1ac2a5073a1bf9ac34faacb571",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+2％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "caffd117037adfb10c8e94c356c008492a3936499d96c844a5a4eb1319a8485e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +2％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "3474cb858417aa3111ce6e0d6d1a8174d752b16d86e473d875745c8b9acf2017"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6316953c2abb9321c520783c83d6c48843a27cd2722d9f1cbb3b3c22d74b363d",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+1.8％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "57294f3dac861dece016ae9f9e8ea58e12d1699f09f8afbe60614312d74d9bb7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +1.8％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "927b24858ab79adde94207275857f698ad9ba6af711031824c9a9fccb2165a00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1.8",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e6985baf2eedbc91c8394893972d9cb0f358cb22cf894dbeba4d43190d445eac",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+2.2％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "eb79b6cd3f5880ba95641cc99221f611f88449ca51110f3d80070a3455344a2f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +2.2％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "93cc4ef4cf990e9cde80f6e74c37f5eb86fd35fcc9d59c3d51bc71984d1e5f6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2.2",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1377c871e407a91114eedd6125f2908a1689c70ba20cc43eeea7edeaec3c2be9",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+2.8％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "898b002f946c09f986e80c1edefecb7b9e5d666bf482ffbaa01d6e465c93b2ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:9/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +2.8％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "9fd6ef773ff76a18911dfbeac77b34c6ac2b490a7c8a8109e49c47d242f08e50"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2.8",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4dc96f9025f66aa7a63b59891bfab445699d2dddd8eba84aebfa0b064e0bd925",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+3％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "d81efef97cf2a00dac3058b997b57b1c22412b907b31f39b547872093e76799f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +3％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "a19cb798a7580a051bb9eff7b844227f2b7622860572f6f5866729df6f43bdf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "3",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "85f82b052f74fbfb5a4735e7a8ce6d0a46fa4c9332bbc34e471d43213cf82255",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+2.1％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "839b4921b77d4b746386023cde50a7c11ccfebbcad334f9d784b3250df40fcdf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +2.1％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "a33aa8eccecff65afb7397f757a66e4bdec5aaeb6fd5cd6e5e49a913f00aba9f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2.1",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "651166ac75cd3a735616d7714a36ff8705e78f3111f107ba4cdd33dab818f2bb",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+1.5％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "5c4618c868dbd9d73d9a9c8ca1611aa2b0016d79cd81af751f9c270dfdc8ef0b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +1.5％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "a7750bbb6a0587edc654fe4854850ee7c4cc06fc3dafca0f51ed5f297d7dd4e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1.5",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf7e8d6448847290608160e53e12c454afa8a3a9b3f90620809ad30eec48ecff",
+      "source_jp": "味方の通常行動後、自身の体力が50％超の場合、\n自身の回避ダメージ軽減率+2.6％。28ターン継続。重複可。\n(最大で+50％)",
+      "source_sha256": "280064f4fc8320d54fc4d0f76191f78bedd6b137218060012e04675f1a1ae5d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:8/effect_description"
+      ],
+      "translation_ko": "아군의 일반 행동 후, 자신의 체력이 50％ 초과인 경우,\n자신의 회피 피해 경감률 +2.6％. 28턴 지속. 중첩 가능.\n(최대 +50％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae6a3f33aee203efac2a01138fe41c1032ad0054444533d736bb97b621a87ca4"
+      ],
+      "observation_refs": [
+        "b3a3afb78ea7ce6ee92dcdfeaa4a916b1f2191b74a1607e3fc83b4b9e53fc808"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2.6",
+          "28",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "efcdb596341735356261ed71b008c1293f861b1efc68cd647f3b687e711fc72e",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×55％の直接追加ダメージ×2回。",
+      "source_sha256": "0c3a0b420ddc87314feb02c1f4bdad06261d0ccd2f70820d49f5e472446e36d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×55％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "1c9c6b57652fdfb567dfda395b4b7c2197d0a0843811f5c67a4e1caf8790afe5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "55",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "65e3cb026e02be392af2022b426bb86793c88a888775acd64e6c32a4c3453168",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×70％の直接追加ダメージ×2回。",
+      "source_sha256": "c57c21db53b044d425e30151d9065993fc89072d3d06517f7079bdd17c6c28c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×70％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "4cc71fd38dd9a6671f7ab25a0db17e2d436a521dfeded329b88d106afc7f0b7d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "70",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b7b5dd25aac5cb42af75e9ed003ec5488dc5547e6e1ffe6b7ccbbcea55562350",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×40％の直接追加ダメージ×2回。",
+      "source_sha256": "fea61aaddb41af388683e929a819f0c331368cf90e79b2b05e86d2a3d7654c91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×40％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "4d0d5e29464ef78d766150df62f23a578ab34e527b77660d4c2ac34f103a26d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "40",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a104cd1ed79180d9ecba582ce67f7734ad61df3eb759719f67f3c91318af1dd7",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×65％の直接追加ダメージ×2回。",
+      "source_sha256": "7d8c55e52797cd00df41aff5f86c4ec11ff2f4a8c580903f5b339bb43fc61ec3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×65％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "57615705012e4f75824fca636f17d366ea118b81d963fc0394de33f01c91015b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "65",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4243c3710b8341c12918756fffe60402bd10a9d392661d54e59af08e9873183",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×50％の直接追加ダメージ×2回。",
+      "source_sha256": "88337e17e6d3e77d04629a3c667a691a09f7d1f92aae6e02853488fef30a13e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×50％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "79035c0c29c18d115cc785401f66dc423b9d2d6c454198f4ad4c2f0fea27a90e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "50",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d180553d7ff6bab954259d89620df617c9a3addc46fb8f8fe28fce206101b7a",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×80％の直接追加ダメージ×2回。",
+      "source_sha256": "e3abdbd499a5b1c53945ee58d38e4b3b87bebba96d3134b213fa7929cc5f567f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×80％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "f6dea816ae73d31458b52ca2680eaf2acec74d869b1872d4dc06d5761edfb1e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "80",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e312974e0241d9e5433540f17abd4db9ad9eb7ef1f00c6cd3797743d72b1ed5",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×60％の直接追加ダメージ×2回。",
+      "source_sha256": "fc32d45d605a90a276891498662ff19fa63c81f1a03c58b15bf11332c2a78070",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×60％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "b079d5081dc13dec2814be2510c85c8db14f2bd20b347296ad3576bc1fb74cc0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "60",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "daa4cdd19088908273042680be33af1c7eb45d34de60e4bc76961e91589133a1",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×35％の直接追加ダメージ×2回。",
+      "source_sha256": "ff5d73dddad1c229a0edb19d824b7c7dcf5f34c6a60623377ff78cdbcbc1a256",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×35％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "baefcc4fde9ddcb4e2b2b20d85e6b95593e3c7cbda5d826bdfa1527f50dc9eef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "35",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "91c5a7da7df070489feb41289d2d0652043f45a4cc9fbe5eb5a32b40353db1e3",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×45％の直接追加ダメージ×2回。",
+      "source_sha256": "748849c392ebdd8e1ef5197af31c1052e5ff02ca3551ce6840775f0295bbca92",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×45％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "d011980f0d3f5cbc914a72dcf69e378ac0eca12dfb42815b492e24ed21359418"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "45",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9775debcb8b3608868b700037d1e4b5caecd28f57c59d5a7f461f4169e45dc01",
+      "source_jp": "通常行動後、自身の体力が50％以下の場合、\n自身の攻撃×30％の直接追加ダメージ×2回。",
+      "source_sha256": "16f7fec8815a79bdffd997f22f0ae663adfbe04fffcf0a6ebf9c2c0267b62792",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13252/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 체력이 50％ 이하인 경우,\n자신의 공격력×30％만큼의 직접 추가 피해를 2회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7336f089ffb921362ead97bbdb58ff55d4c24b498b71cb6a723aba8ec3e914ee"
+      ],
+      "observation_refs": [
+        "d496ba47104eda86aa70ac42ca11703ec0c2daf71f9728682a8e3a41fe9473fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c67bf7d04be7d952a1f0ace32d6d7619a69a888990667cbba9797384418d42e5",
+      "source_jp": "桃印神凪刀",
+      "source_sha256": "626d081e4291528f848ca5f72eed1a7afabcda5c5266690ab2f3336b634cda07",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14171/level:1/ability_name",
+        "ability:14171/level:2/ability_name",
+        "ability:14171/level:3/ability_name",
+        "ability:14171/level:4/ability_name",
+        "ability:14171/level:5/ability_name",
+        "ability:14171/level:6/ability_name"
+      ],
+      "translation_ko": "복숭아표 신나기검",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "626d081e4291528f848ca5f72eed1a7afabcda5c5266690ab2f3336b634cda07"
+      ],
+      "observation_refs": [
+        "43badf570e1d23a9db0181c3d44a175142833ef7c26706e42fd6a3ffca6c0b46",
+        "678c2c688305b76b1361cf1d9ce441e11d6e231ddde426fafc35988cfbe797c2",
+        "7069845a2c92808f4f25897c43d84fb0fee77319faeaa3d8150b254fada37410",
+        "a5811eaa51f2c8b4c2a57df5f152e1309edb8cae64bb4d2d8f9d96982faab24d",
+        "a87968cabee6a706210fac72a9a3acab2ad6f19962328577da0f44c912a084e1",
+        "e580c32134d7464a8f94c25d7fdc8200cd713415f0f8f6189c2a94f930b2aaf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8abf9ce2904e937d24edc6615e0a3a94dabcfcce166d87ad3a5885e2ff3e2620",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n自身の会心率が50％以上の場合、\n自身の攻撃×120％分の追加ダメージ×2。\n自身の会心率が80％以上の場合はさらに追加ダメージ回数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "416824b9c89945066d63858d3c87a3e431ea05540b5006de1befbb7ffaa1a67f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14171/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n자신의 치명률이 50％ 이상일 경우,\n자신의 공격력×120％만큼의 추가 피해×2.\n자신의 치명률이 80％ 이상일 경우 추가 피해 횟수 +1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d452563dfee6d59e0b4640d35a3db1162f12f19fbca0208c9640856c2c9db9"
+      ],
+      "observation_refs": [
+        "2c4b8d5f07280acddfac7d5c2d0857ffe40308ed3a77f6b716f1376a8080f9b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "120",
+          "2",
+          "80",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e4b633a0119d8bcdfbe18548eb9fe5aa5ee1712cb2d0b5af39a13b4a6025061",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n自身の会心率が50％以上の場合、\n自身の攻撃×100％分の追加ダメージ×2。\n自身の会心率が80％以上の場合はさらに追加ダメージ回数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "abcbaf5a162bcaf548c2dd6b8d4e984cbb14f2d9f9696cb110f8d4f27270e11b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14171/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n자신의 치명률이 50％ 이상일 경우,\n자신의 공격력×100％만큼의 추가 피해×2.\n자신의 치명률이 80％ 이상일 경우 추가 피해 횟수 +1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d452563dfee6d59e0b4640d35a3db1162f12f19fbca0208c9640856c2c9db9"
+      ],
+      "observation_refs": [
+        "6c213c53834bb6495ed65568b5d00df90dd2fb679dd4f7ffd9830be8da606b88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "100",
+          "2",
+          "80",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bcd94ccc560772148c122a4c2d97a0239de390470113bb462252a145fa48d7cf",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n自身の会心率が50％以上の場合、\n自身の攻撃×90％分の追加ダメージ×2。\n自身の会心率が80％以上の場合はさらに追加ダメージ回数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "3544ff3baa8d15af652583cd93e59c2cc12c30c8270f0c10ca8c188c7f1a9e12",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14171/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n자신의 치명률이 50％ 이상일 경우,\n자신의 공격력×90％만큼의 추가 피해×2.\n자신의 치명률이 80％ 이상일 경우 추가 피해 횟수 +1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d452563dfee6d59e0b4640d35a3db1162f12f19fbca0208c9640856c2c9db9"
+      ],
+      "observation_refs": [
+        "7d558fc7c4d2291b5f79c686d00a7fc35c3adff41c206cc1d8675865eefbff4f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "90",
+          "2",
+          "80",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "271a4a123a7041115fc60a9e068436d4a40a06469b414c29c0f09dfce95f2a6c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n自身の会心率が50％以上の場合、\n自身の攻撃×80％分の追加ダメージ×2。\n自身の会心率が80％以上の場合はさらに追加ダメージ回数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "8765a09947b283cc6ff4ff7c753c4182a3bbc3ff4eb94defc832a187dfdfe010",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14171/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n자신의 치명률이 50％ 이상일 경우,\n자신의 공격력×80％만큼의 추가 피해×2.\n자신의 치명률이 80％ 이상일 경우 추가 피해 횟수 +1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d452563dfee6d59e0b4640d35a3db1162f12f19fbca0208c9640856c2c9db9"
+      ],
+      "observation_refs": [
+        "8f2668b7f74db03bdba587e6a6230ee5450978f7dd553cbb9eed3227cef04b17"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "50",
+          "80",
+          "2",
+          "80",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c72cc2ca8e32c2fd729e59f90bdf0957b1f9c5f2722dc9c67ca0ea7559e123b7",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n自身の会心率が50％以上の場合、\n自身の攻撃×60％分の追加ダメージ×2。\n自身の会心率が80％以上の場合はさらに追加ダメージ回数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "26a2d719264b17de42e42dccf637a56f7d52ee15369feae0c222a93cfcf9c294",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14171/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n자신의 치명률이 50％ 이상일 경우,\n자신의 공격력×60％만큼의 추가 피해×2.\n자신의 치명률이 80％ 이상일 경우 추가 피해 횟수 +1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d452563dfee6d59e0b4640d35a3db1162f12f19fbca0208c9640856c2c9db9"
+      ],
+      "observation_refs": [
+        "c93667747f8765031aaa55a12193aac2caf4809317a42333e67f9a373c41922e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "60",
+          "2",
+          "80",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6beda89bfb1eeb6342d961bb43e8e2dba82d704448de4a8d8de56154166c5736",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n自身の会心率が50％以上の場合、\n自身の攻撃×70％分の追加ダメージ×2。\n自身の会心率が80％以上の場合はさらに追加ダメージ回数+1。\n[クールタイム：30ターン]",
+      "source_sha256": "550abff53d619ffcf4b383d0218190ceea451e80d0abc060fc986e7df85b8d64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14171/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n자신의 치명률이 50％ 이상일 경우,\n자신의 공격력×70％만큼의 추가 피해×2.\n자신의 치명률이 80％ 이상일 경우 추가 피해 횟수 +1.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1d452563dfee6d59e0b4640d35a3db1162f12f19fbca0208c9640856c2c9db9"
+      ],
+      "observation_refs": [
+        "e0fbc617cd7cfc07f3c75332de1f9097f64916aa0ee269c6f72217015e4fb576"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "50",
+          "70",
+          "2",
+          "80",
+          "1",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

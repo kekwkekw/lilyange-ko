@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "49c747c068230049b3512adab9b7c3ed0a33e132689fc8022cc9ded923eec185",
+      "source_jp": "ふわめろパンチ",
+      "source_sha256": "29fe4a587b5fbd393ffccd28207418b12d343b59b0bcc0fd90142767aedfec27",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10481/level:1/ability_name",
+        "ability:10481/level:2/ability_name",
+        "ability:10481/level:3/ability_name",
+        "ability:10481/level:4/ability_name",
+        "ability:10481/level:5/ability_name",
+        "ability:10481/level:6/ability_name"
+      ],
+      "translation_ko": "폭신달콤 펀치",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "018e182d5bd4c1624851d00385f29789f4083ef7aed8fdd1940a3ad9fe866fcb",
+        "3257e62015ad363335659926e85b2133a76e31b1413bb448eddb51cd0cc4f923",
+        "64e47a3f90fb26a31a5511d019d8766d9c121d82b04f02cd1bb645eabf5445d0",
+        "a28b376069b0ed9abe5eb84c8f5b5b6ffe84c4d570c84249b9a671686d3112aa",
+        "a99a8fe351784cbcc594d60595a7635a52e82157d9c317da33b9d60ab423137b",
+        "bbd1365a276d1819fac5a0ccf3d56248831461b9bd1b54e37d90deee4267c4ab",
+        "feb6c40473a7d5dbb51a40888a55b1b757a259291f0fffc8947c95e85e79e205"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e327cba575eba80c891d1db848b34e6c678ebf95c9d80b04af21788bd89fa30e",
+      "source_jp": "ふわめろパンチ",
+      "source_sha256": "29fe4a587b5fbd393ffccd28207418b12d343b59b0bcc0fd90142767aedfec27",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10481/level:1/ability_name",
+        "ability:10481/level:2/ability_name",
+        "ability:10481/level:3/ability_name",
+        "ability:10481/level:4/ability_name",
+        "ability:10481/level:5/ability_name",
+        "ability:10481/level:6/ability_name"
+      ],
+      "translation_ko": "폭신달콤 펀치",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "018e182d5bd4c1624851d00385f29789f4083ef7aed8fdd1940a3ad9fe866fcb",
+        "3257e62015ad363335659926e85b2133a76e31b1413bb448eddb51cd0cc4f923",
+        "64e47a3f90fb26a31a5511d019d8766d9c121d82b04f02cd1bb645eabf5445d0",
+        "a28b376069b0ed9abe5eb84c8f5b5b6ffe84c4d570c84249b9a671686d3112aa",
+        "a99a8fe351784cbcc594d60595a7635a52e82157d9c317da33b9d60ab423137b",
+        "bbd1365a276d1819fac5a0ccf3d56248831461b9bd1b54e37d90deee4267c4ab",
+        "feb6c40473a7d5dbb51a40888a55b1b757a259291f0fffc8947c95e85e79e205"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6750320ad632bfb76bac098683cbfd13f5eb9b3f4e1c5b628ce8e00d2f31eedb",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に魅了効果、攻撃-18％、9ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "51dd3a6e8569e30543725424ec89e84ed6ff81edf5d4e38b887e46d33b64dd6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10481/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 해당 적에게 매혹 효과와 공격력 -18%를 부여하며, 9턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b40f6226b7c1d8992ac051355b7700b78a2f9603c35f13de8f1d4ae52c33b745"
+      ],
+      "observation_refs": [
+        "073576ed59e02f535007a8848daa8f540d5c3308e89b3a400e5d58d7b0a2b99a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "18",
+          "9",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80c002d2f36b2e3fb51d34a1fabc8f4431c4505285ea8c9c2fbf336d275158a4",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に魅了効果、攻撃-20％、10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "866dd24c02e378be549bf11cbae45ec321430455c7dd316c24c130c6c579f880",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10481/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 해당 적에게 매혹 효과와 공격력 -20%를 부여하며, 10턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b40f6226b7c1d8992ac051355b7700b78a2f9603c35f13de8f1d4ae52c33b745"
+      ],
+      "observation_refs": [
+        "bebe80a62864f4039f78074b934534115e5a8e18b59726509505786c3ce0242f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "20",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4bca21c6aef2ff2f9438629949ee6dfac63ec53b3ec3b948192ef7d4bb970326",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に魅了効果、攻撃-12％、6ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "cdbe3bbe744c8bca9ca78e4cfb7642174b24ed48a3ee117383e9197df195d344",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10481/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 해당 적에게 매혹 효과와 공격력 -12%를 부여하며, 6턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b40f6226b7c1d8992ac051355b7700b78a2f9603c35f13de8f1d4ae52c33b745"
+      ],
+      "observation_refs": [
+        "94e55fd8852ad923c389c0ef53eb97db62460a8753c4c8b26185f2b01d5aa364"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "12",
+          "6",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a89285532c4f2bbad4a4e235ed90e2b791e30928e0595b24c1c2422bc08d070",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に魅了効果、攻撃-14％、7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "4224b13c84933dd3153b52b33b4970c3f5c40bc9a95727f4aed89bde38d3fd3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10481/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 해당 적에게 매혹 효과와 공격력 -14%를 부여하며, 7턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b40f6226b7c1d8992ac051355b7700b78a2f9603c35f13de8f1d4ae52c33b745"
+      ],
+      "observation_refs": [
+        "9f46198a4ad50b128c43d1dee017288eac9eb2806d11dc1657d1e61b7d594df3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "14",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f23ebb9265a7b3d91e819b8866b476552d54439038306732e5bbff9a4ef414c6",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に魅了効果、攻撃-10％、5ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "73bf204ef46bd172b3f190a8e205f66fc2ba1019d962ea4b6f6c49702881960c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10481/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 해당 적에게 매혹 효과와 공격력 -10%를 부여하며, 5턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b40f6226b7c1d8992ac051355b7700b78a2f9603c35f13de8f1d4ae52c33b745"
+      ],
+      "observation_refs": [
+        "e79e847da244f45f6b33e80ea301eb827b89b3ad852cdd61a342844a426aaf88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4dd21863778a1f3baf97649e0836d15d8e386aded98f58bfed85dcd1dd22a91c",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に魅了効果、攻撃-16％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6960a62f58689a4e99d7d7e19548afc1090572b294c6eb7d515906873438f131",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10481/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 해당 적에게 매혹 효과와 공격력 -16%를 부여하며, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b40f6226b7c1d8992ac051355b7700b78a2f9603c35f13de8f1d4ae52c33b745"
+      ],
+      "observation_refs": [
+        "f1ee35dd861aadf278511c31ee17d9581e0ab1e2fb48d5456f9c65a9607a5a51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "16",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

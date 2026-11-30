@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "878c924ac9b2db9d6aa3bee7f1a0bc6b5997bfcefd9716e5f4fcd33987a1740d",
+      "source_jp": "お仕置きよ！",
+      "source_sha256": "6deda79e4f57cf02376c625657f0b4a7221954af7a4456c7209febcf4285214b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15171/level:1/ability_name",
+        "ability:15171/level:2/ability_name",
+        "ability:15171/level:3/ability_name",
+        "ability:15171/level:4/ability_name",
+        "ability:15171/level:5/ability_name",
+        "ability:15171/level:6/ability_name"
+      ],
+      "translation_ko": "혼내 줄게!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6deda79e4f57cf02376c625657f0b4a7221954af7a4456c7209febcf4285214b"
+      ],
+      "observation_refs": [
+        "014bd84746ee499bf54ec724cf2285b62fbb6d5e0df4596f8473636006c277c8",
+        "72d9ee56857f72cd9684046b096ea67aa14ebc54ef712014568257e49cd0daba",
+        "7712fcdd629f095e8d33ec10f48ad4cdae4cccd1e10db61a5128c2592f416adc",
+        "91e19768ec72bcda8ebabdc93d14565026a842c39a152eb32a8b6800d36660d3",
+        "c2221d9cef61af557d0591ea1344566f1a422eaa8c3b5f74d5d6039836736f95",
+        "f4a38d6a4543af586bcfd079cc43b4f90a334c5d630fca0b504c3cb4d7247699"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54d610c616eaf99a3239b6e608c21ecf7dcd72f36b056add197a12d267c74268",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・自身の攻撃70％分の追加ダメージ×3。\n・敵マジシャンに魅了と拘束を付与。どちらも7ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "06223953ce7b5c7765910140c5e59a699a63956d787c1968dd8de4ec0b3f081f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15171/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 대상에게 아래 효과를 발동.\n・자신의 공격 70％만큼의 추가 피해×3.\n・적 매지션에게 매혹과 속박을 부여. 둘 다 7턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "372b25a910fcbbff4ada6c447959a7507b68886e4c0505e1111e6215e9c2343c"
+      ],
+      "observation_refs": [
+        "7ac2a342e4f1bcea33677309cd3be5b9d65c102f40759f435c061446a68e1516"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "70",
+          "3",
+          "7",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "95ddea94f58743576e6f2eaa4d0d99b0e3230a28907042852b7342462065e79c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・自身の攻撃80％分の追加ダメージ×3。\n・敵マジシャンに魅了と拘束を付与。どちらも8ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "0ed6f6874d4dc13f8298b09e598bf7ced8eef72f63875b159751b14d3fc15265",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15171/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 대상에게 아래 효과를 발동.\n・자신의 공격 80％만큼의 추가 피해×3.\n・적 매지션에게 매혹과 속박을 부여. 둘 다 8턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "372b25a910fcbbff4ada6c447959a7507b68886e4c0505e1111e6215e9c2343c"
+      ],
+      "observation_refs": [
+        "88b57262efd4ae20a39e65719d1ea9bdf95e3dfe2d26cfee3df27374b9ab9aca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "80",
+          "3",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "451419e16758688e7519b5518c5118214949a40be34453a245be5801f9f6c630",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・自身の攻撃120％分の追加ダメージ×3。\n・敵マジシャンに魅了と拘束を付与。どちらも12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "6bf757fe9d3f39a2fb9b4e246c0dd880628e9475745ab97331a9b20704d35530",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15171/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n루나 스트라이크 후, 대상에게 아래 효과를 발동.\n・자신의 공격 120％만큼의 추가 피해×3.\n・적 매지션에게 매혹과 속박을 부여. 둘 다 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "372b25a910fcbbff4ada6c447959a7507b68886e4c0505e1111e6215e9c2343c"
+      ],
+      "observation_refs": [
+        "b75bd6da165b898abba29de3663eab3e0ddcc9fd7d9f41a43e4c57e484d85a3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "120",
+          "3",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f3616995935059b5a23015f27fb6ebce1fe4457d0cc0ceca481ddffa4eb8e3af",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・自身の攻撃90％分の追加ダメージ×3。\n・敵マジシャンに魅了と拘束を付与。どちらも9ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "1a4ba4bd0d6e134f11f8073609214514293cffac84f1c6e88a2f69a6a137c1e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15171/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n루나 스트라이크 후, 대상에게 아래 효과를 발동.\n・자신의 공격 90％만큼의 추가 피해×3.\n・적 매지션에게 매혹과 속박을 부여. 둘 다 9턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "372b25a910fcbbff4ada6c447959a7507b68886e4c0505e1111e6215e9c2343c"
+      ],
+      "observation_refs": [
+        "a118e49b29b0f8a0b43f441e44f6cc3e692faa4920dfba8354d6eb8bdcf2a2c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "90",
+          "3",
+          "9",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "343b0420e4e24b9a8c3af36bbb908ef2dd18a8095d028092cf4a67e16ccc96ad",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・自身の攻撃60％分の追加ダメージ×3。\n・敵マジシャンに魅了と拘束を付与。どちらも6ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "ea89805135cd7f9bc2c244df0b674114cd0da3002884a04781cd78675957d3b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15171/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n루나 스트라이크 후, 대상에게 아래 효과를 발동.\n・자신의 공격 60％만큼의 추가 피해×3.\n・적 매지션에게 매혹과 속박을 부여. 둘 다 6턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "372b25a910fcbbff4ada6c447959a7507b68886e4c0505e1111e6215e9c2343c"
+      ],
+      "observation_refs": [
+        "d6d6850b23c317773e496de646d957088ddbde9f4dedf8ef3549f59b9497e0cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "60",
+          "3",
+          "6",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39b79878c603018e70a04a272432aa78f20dd83598da867c07c429bdb36449d8",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、対象に下記の効果を発動。\n・自身の攻撃100％分の追加ダメージ×3。\n・敵マジシャンに魅了と拘束を付与。どちらも10ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "6fe2967a6c76c67c71d787aeb9c024abffdd3ceff942137e10533ff9e3f5a62b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15171/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 대상에게 아래 효과를 발동.\n・자신의 공격 100％만큼의 추가 피해×3.\n・적 매지션에게 매혹과 속박을 부여. 둘 다 10턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "372b25a910fcbbff4ada6c447959a7507b68886e4c0505e1111e6215e9c2343c"
+      ],
+      "observation_refs": [
+        "eab85a34c9be10b2efedf0a3aa8b58a4e217ee7047965358150ca210502f3e21"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "100",
+          "3",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

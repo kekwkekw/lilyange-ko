@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f4b0e157d30e389ebfb1874b9f9f4ab98925d72fdaad7140de454f59c8c3df53",
+      "source_jp": "妹は最強なので誰にも負けない",
+      "source_sha256": "0c9a2c6f1b5c3f9e408de9ef99e6af01ed79820efe38dc32a6ff8f2ad504ed40",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10151/level:1/ability_name",
+        "ability:10151/level:2/ability_name",
+        "ability:10151/level:3/ability_name",
+        "ability:10151/level:4/ability_name",
+        "ability:10151/level:5/ability_name",
+        "ability:10151/level:6/ability_name"
+      ],
+      "translation_ko": "여동생은 최강이라 누구에게도 지지 않아",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "018dfc693c43a93d805c94da1a7a7bece9fbeea4bb51f2a1b262cbbfac1d38c8",
+        "0890ee32605b026886b86e58047a4bbe142a0ed49be72a829501b4efdf220881",
+        "2cb08557854788f655e4181459a0eca28116c7f2383f2bb1fc7ce7397e452dd4",
+        "38b55f9837074df620b9e8b0624aa9767a8e095c9dc84d1758d34fe5518ff9ee",
+        "5312b7b618fd6d76203add6927acc66b8dcafbf9a151c21ed6c955fda8abb01f",
+        "bcb76c13c1961bc6a710d9afb04ea3f9d99c4eca8679aedc48aba234b433a826",
+        "ec3f433221ab5fbea534e80983636aeddf5ae031b9b8a7c0e948ad7f7b4ae287"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76883bb506eb95d6942262775203ac160d262c6c6da3a063a47c072bacc0fe38",
+      "source_jp": "味方に自身の攻撃80％の回復。さらにその味方の能力弱化効果を3個解除。\n[クールタイム：15ターン]",
+      "source_sha256": "2ac780e3dd32c318a8495eef5ccab12579559e7c0269dc32d9254acc4803c1ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10151/level:2/effect_description"
+      ],
+      "translation_ko": "아군을 자신 공격 80% 회복. 추가로 능력약화 3개 해제.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0da118250b9b6ab13b7db149f404dcc4de4bee929b800638ac75fcca49b8a6b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c5010973bf2356ae4bac32db231cc0a78598816aef88e627a0c9a90433ae7338",
+      "source_jp": "味方に自身の攻撃70％の回復。さらにその味方の能力弱化効果を3個解除。\n[クールタイム：15ターン]",
+      "source_sha256": "9e45778bbfd26f8fd8458a75dc7d409eeb946c2d422a6e11b64d101953ed2c98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10151/level:1/effect_description"
+      ],
+      "translation_ko": "아군을 자신 공격 70% 회복. 추가로 능력약화 3개 해제.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "29aa4a742cad6070eb6a785c31d4fe294ade4c6d72c05784f7126f81c7289c68"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39bf8bf6418bab585e06639631c45e10fc1e8a33debe879a44eee6b8b599812c",
+      "source_jp": "味方に自身の攻撃120％の回復。さらにその味方の能力弱化効果を3個解除。\n[クールタイム：15ターン]",
+      "source_sha256": "84500f5c60f7da60160a13bfddfc864e55abb24e6f8ea9942f3b3b1b090bfa0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10151/level:6/effect_description"
+      ],
+      "translation_ko": "아군을 자신 공격 120% 회복. 추가로 능력약화 3개 해제.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "25a01fe3a02894fe8756d325a2f0193affb4551d0fd99e8ec440200dbfe45d3e",
+        "7f8e1612b60f9f033d64ba5e107b0de8098c900b9b1cafd007b3ecea3f1f85d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4b7cc970d683ccaf8f780eac60b3337bc93e5c0af9126e8130651026b213c89b",
+      "source_jp": "味方に自身の攻撃100％の回復。さらにその味方の能力弱化効果を3個解除。\n[クールタイム：15ターン]",
+      "source_sha256": "2e39eb6b43d7834ef53d46abfbce63f4f3ef9876f94ed3f423cd71756042ba63",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10151/level:4/effect_description"
+      ],
+      "translation_ko": "아군을 자신 공격 100% 회복. 추가로 능력약화 3개 해제.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "29069aa52eb602d1b51bfe147aeb54096ffaf4abc4bef11babd3204e4a3831f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d0b641f8aec7c5aa990b8be958a5b8adfa5c081db15a5df063b2b811e1d6bbda",
+      "source_jp": "味方に自身の攻撃90％の回復。さらにその味方の能力弱化効果を3個解除。\n[クールタイム：15ターン]",
+      "source_sha256": "657262f38e9989c4144e7228baf156c52c0beb45eaee94db2d9b977666a4edaa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10151/level:3/effect_description"
+      ],
+      "translation_ko": "아군을 자신 공격 90% 회복. 추가로 능력약화 3개 해제.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "74e90d6284d37338d86414598670ead4122860b8c2400ec1d153d1b61c6fc619"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e743d2521753d6f85e29e931d1a98318e069f6804efe74e7c6331773d0cc1b84",
+      "source_jp": "味方に自身の攻撃110％の回復。さらにその味方の能力弱化効果を3個解除。\n[クールタイム：15ターン]",
+      "source_sha256": "e162305f808bdee03aa02d50a087587e0d5bcf8d1072f2a88d4320ed9355e51a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10151/level:5/effect_description"
+      ],
+      "translation_ko": "아군을 자신 공격 110% 회복. 추가로 능력약화 3개 해제.\n[재사용대기:15턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d353c8e016555e6fef7859e458c78e2b48dcb9fbd385fa6485b310f25f487890"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2086a2fb60a9899b465a51853169796bd4962a4250a3d3c1b8402dc19cfb5b4",
+      "source_jp": "妹は最強なので誰にも負けない",
+      "source_sha256": "0c9a2c6f1b5c3f9e408de9ef99e6af01ed79820efe38dc32a6ff8f2ad504ed40",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10151/level:1/ability_name",
+        "ability:10151/level:2/ability_name",
+        "ability:10151/level:3/ability_name",
+        "ability:10151/level:4/ability_name",
+        "ability:10151/level:5/ability_name",
+        "ability:10151/level:6/ability_name"
+      ],
+      "translation_ko": "여동생은 최강이라 누구에게도 지지 않아",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "018dfc693c43a93d805c94da1a7a7bece9fbeea4bb51f2a1b262cbbfac1d38c8",
+        "0890ee32605b026886b86e58047a4bbe142a0ed49be72a829501b4efdf220881",
+        "2cb08557854788f655e4181459a0eca28116c7f2383f2bb1fc7ce7397e452dd4",
+        "38b55f9837074df620b9e8b0624aa9767a8e095c9dc84d1758d34fe5518ff9ee",
+        "5312b7b618fd6d76203add6927acc66b8dcafbf9a151c21ed6c955fda8abb01f",
+        "bcb76c13c1961bc6a710d9afb04ea3f9d99c4eca8679aedc48aba234b433a826",
+        "ec3f433221ab5fbea534e80983636aeddf5ae031b9b8a7c0e948ad7f7b4ae287"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

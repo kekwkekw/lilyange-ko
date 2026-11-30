@@ -1,0 +1,866 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "96347a2c339980403f59c59c31c0abcaf691fee513f70413f8a1d32f4d296fce",
+      "source_jp": "ちあ・わーく！",
+      "source_sha256": "5d1093ca3f7c295bbc9345c9378b9bbd69661e2ccc3d7324c842aead7f0c0acb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13052/level:1/ability_name",
+        "ability:13052/level:10/ability_name",
+        "ability:13052/level:2/ability_name",
+        "ability:13052/level:3/ability_name",
+        "ability:13052/level:4/ability_name",
+        "ability:13052/level:5/ability_name",
+        "ability:13052/level:6/ability_name",
+        "ability:13052/level:7/ability_name",
+        "ability:13052/level:8/ability_name",
+        "ability:13052/level:9/ability_name"
+      ],
+      "translation_ko": "치어 워크!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d1093ca3f7c295bbc9345c9378b9bbd69661e2ccc3d7324c842aead7f0c0acb"
+      ],
+      "observation_refs": [
+        "02a2b53048c63150bafc5dac8473aa13f498280282c9beb8f64b29fa0141b867",
+        "4a13e6703477e126a557903f5ddc8981edca1f064f73a371287539919078fc56",
+        "4c558407b24f24925d0c71eabcf5a9de50d46947219d84e9f60a7ef4086150d5",
+        "612be6b7ac82cb98746efbab795addc7e7a7a1240e4db8d95856b79318da1829",
+        "7b6b27403bbcf18c37f4ee9b5cc9fcd297e23b442499ce73473e969c4a856e42",
+        "83173041a274f66b6c78e6460fb27c12e9175d4ad7ce202c725b194738262769",
+        "94711bd312610f5606c429acd5309a7883bd4a10683b39bb56652e1b1a6b2823",
+        "e1ea3cdf51f22402530e2ab45d7fe8445e63b3b2c6bb5d800112ca4dfa68c774",
+        "ea98581859c4dcecf6bba6d1e165b6c87882e8d345b99a0462bc7d7484107967",
+        "f7ec8dc3b76d08a108e4211b5a915cbad9e9b9800a87e49881412d37025ef1b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "83d3e5b927c72b6834eedd4436c158919f7fc0f9f241272979c6a9c2caa0b27c",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを6ターン短縮する。",
+      "source_sha256": "6132b4f40b90515d0b32f8a0af501f7871bcb45c09bf58c035398aedd3635137",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 6턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "105c5cc034acf50d4dd451459e9a133b7ee6ae1fe856faa0de56e7b1e27270d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8352c4af87caaf4202f517c86f4816bf0e7ef92be5964b6202250bd51bc39bcb",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを3ターン短縮する。",
+      "source_sha256": "500698c89b436f1d981558e16a11e9cdc9baa1a1756db16c369e6999fbe08bcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:4/effect_description",
+        "ability:13052/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 3턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "1f68f3821c58addbf5312e1caf4105f38677f8cb5641bc1416aac76acac097d5",
+        "3fc0761b08bc4413e8580d0219df3ff1d428d80081557a2095dfcd3152d1e883"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e7a4b18beabf8b4c700b0c6f3d85aa3cc77d2db668810ff3a227af443c891b2e",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを4ターン短縮する。",
+      "source_sha256": "62eb2e552f7f2a76dde73b09c5f4156c80097b86332d350f70536ec814f6be6e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 4턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "35511d3d1bf997435da1327c0adee810920012d16e405f5584a329f3585cc82f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c0e499a1aada791316bafe88f0e8296250514caae1c51acbc8e3875389c7d9a",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを7ターン短縮する。",
+      "source_sha256": "6ece4979f1b13155a004583ba007c78073238d9b5a1c07b48a12c80e173d3239",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 7턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "933d764c727b734b8a20d1423d0ffb0255e5b69a474a2403217521a20357cf2b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a31db14402ef2bd7c055c9e6a5a552ae1254380c06aecf0ba181dc4a1f4c251",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを2ターン短縮する。",
+      "source_sha256": "364d6297ddd3c600171ec3af3746e16382388afa022048e6b76c1f42720247f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 2턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "84552053b71340ccb265e9cd0e1df186e4db7964463a701a9572355909b02fff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7581d0d8e75802e3ea60b8a5e2c71deae2ba2c9a48942bb20b204c769e0fd76d",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを1ターン短縮する。",
+      "source_sha256": "ce7b368fd7416693a288cff23e86034917cb8ec98dad6f147b1a5fdf68bfe540",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:1/effect_description",
+        "ability:13052/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 1턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "aa9118c60ea819ec6a1d6cdc076cb7042300543f101fc81d681693a7e5eec7c5",
+        "c5c1f7552f643114903140866f07b878935a40366af4058310510639e580b5f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f8c56cf9824632d4c6a247c3e4f30385e8f106f22d76a71fc90b4d30cf6b9776",
+      "source_jp": "ラウンド開始時、味方のアシスターが3人以上生存している場合、\n自身のルナストライクを5ターン短縮する。",
+      "source_sha256": "45ae0701ec0ef5ce77d1b094c4c38cb0c2e543ffab1df1ca4755af19e9c24c81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:7/effect_description",
+        "ability:13052/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 어시스터가 3명 이상 생존해 있을 경우,\n자신의 루나 스트라이크를 5턴 단축한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f57a08bf63d07fae0c04b2caa2bfca915b0a4ebef03791c252de84181948c3c"
+      ],
+      "observation_refs": [
+        "b45f1051746d655c7725835cc8bc461dc51b539135aa26469e3defdd5726f9e3",
+        "bc34084bd6e9bbc119b32860ab2332a56d44e13d117ca33d8f750a91c80c2c92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a43f9d1cab00eefaf34ab518fd8df225f6d6557924a18d35f0740cf0edbec3db",
+      "source_jp": "支援対象の攻撃を+47.5％、会心率+11.5％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "0826a79b2d7783711d02f59e8a0aade33c87f572d881ecc0dc7800710ac98f1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +47.5％, 치명률 +11.5％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "2f23a577bbfa6935b25b63ec09e3a44cb2f3baf862ef5e86274f3bbb6593d821"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47.5",
+          "11.5",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f1cc7949f6e351b256b9b45854e0346479f6fd9a9c401f31342013489a468a1",
+      "source_jp": "支援対象の攻撃を+30％、会心率+10％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "3cbe366c50d09f67911d61f5926ce7f7dd30c4f9217681d558028c7a1f825168",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +30％, 치명률 +10％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "42fbc03e2f1ab0ece1ee326fee17af29f9c7ab8eeadc8578c59c57f00174d013"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "10",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bed6d19c247fc0c7819384a4aaf2865e5e4c5d90eab878ddfb75f4baef9fcedf",
+      "source_jp": "支援対象の攻撃を+50％、会心率+12.5％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "f4fdbed22595590d351c1ef2700fc745163e85cde30d9c82e7c869702664b511",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +50％, 치명률 +12.5％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "67b738d3e3419ac3adcd4bdb49e042ab14f2799777b4300bf51c034a860e1285"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "12.5",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "503fe68150c435b80672b9e6617048e39cddc3549e15bd24ea3ec21ae94c2ec7",
+      "source_jp": "支援対象の攻撃を+40％、会心率+10％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "4c0a5af505355b506cd47ec9e6269296d572ff191a581ea6eccf9d24bcf4c167",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +40％, 치명률 +10％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "69e95035d4ed886709a90603430eb00e7fde790175d3848586265b2660fbf68b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "53dac6bdb8b4c0d82fe300c67b7f8ec293a4375e79ad26291bb63e7b823d6be4",
+      "source_jp": "支援対象の攻撃を+27.5％、会心率+5％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "82d85173907d56124300f705ab0f1a85969575799b7b96fee696583f655c1f8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +27.5％, 치명률 +5％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "ab6389b7e0a75402cac233d8feb84fa04188cced00e9cd006f91d74114ade401"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "5",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8246c8daa99d08e9295b98fdb12cce1e3389a6d031dfee2643a985113a66088d",
+      "source_jp": "支援対象の攻撃を+30％、会心率+8％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "32790acc37a505de9635ff4be74ca565da6d269400c3112fd4bc8232f66b5cda",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +30％, 치명률 +8％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "c23b71d1f9a692cae71c511765ba1860f889b0883a967979b15879862bffbf2d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "8",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8564bb0321a44bd42a1168813d46b66239f65113d99b3296fb9c61fb0723f237",
+      "source_jp": "支援対象の攻撃を+30％、会心率+7.5％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "2e6b8ab7b873c90681ef987e2fcd5c095074076f55b125d5537974d11dafeec1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +30％, 치명률 +7.5％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "e6bd46f5ce935c567fa76da4eeb7569df7fc630a3b926c67365f046f770f57be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "7.5",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ea94b666de13d0b4500947a093a79d55e7f002a979d72914e93569544e09f8cb",
+      "source_jp": "支援対象の攻撃を+30％、会心率+9％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "248c169e68b1f7fb55eee45931b06d9aebdadc8d72e8509d1be45ab922688503",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +30％, 치명률 +9％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "f2f8151448343c8fda6504fa49941cc14cbd720f82a4b5602786196871129f3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "9",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a37b93960f42b6c1168246102ae371aac7d97bd91298abacafc6e50de56d33b",
+      "source_jp": "支援対象の攻撃を+25％、会心率+5％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "d70972de078018679a3cbdb10a33df29b32355d8e83afa7cb868e5a3a995e629",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +25％, 치명률 +5％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "f9f1c353d593ebffda6e3a97a4e127967a215ca62a44516896827fc015438878"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "5",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "779729b80e7f1c2c0f28cc4883e390f402de0164d833e3e29619a9d34336930e",
+      "source_jp": "支援対象の攻撃を+40％、会心率+11.5％。\n味方のアシスターが3人以上生存している場合、さらに魅了状態を解除＆魅了耐性を付与。すべて7ターン継続。",
+      "source_sha256": "6c67c5277d0614942f377afbcba561515a06687af1870a40dce8c447f8ae5fca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +40％, 치명률 +11.5％.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 매료 상태를 해제하고 매료 내성을 부여한다. 모든 효과는 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c00847ba00a59bcece786fab082ff57ea5face8e06c7aa87ed5c032196c88df5"
+      ],
+      "observation_refs": [
+        "fef74771c75ea415f980987a774ebf1345fed60949d4fa745c17ff35339042cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "11.5",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf5d7f09472d03ff572d8d15246c3734cc8f67a6d9e8d44969756b8f38ab64ef",
+      "source_jp": "支援対象に自身の体力の35％分を回復。\n味方のアシスターが3人以上生存している場合、さらに17.5％分回復。",
+      "source_sha256": "e0f64b8b256521a9809a0a80bedba7b8a275fd27890f58b1067f928a8dca2f33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 35％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 17.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "0a197f24d4677f5f65ceb32b4738b6db0faba98c7a37d3f4bcd58bec9d1ca868"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "3",
+          "17.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a83e0d94e2398b5c83f49d19de2ca2862ebf6907337e41b7b78acfe30eea45b3",
+      "source_jp": "支援対象に自身の体力の40％分を回復。\n味方のアシスターが3人以上生存している場合、さらに20％分回復。",
+      "source_sha256": "90b6b92a66845c7a6bb2532eda15b8a397ad44ce79bdce5b183498d136dade7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 40％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "1c33d1e1f23578491b75c27c1d2451c45c1d7dfa2910d26e967428950cac2032"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b58ef561cd938c3bf4bf699c7b2e806fe63fd36755dde6a71c3f7bad279e9db",
+      "source_jp": "支援対象に自身の体力の50％分を回復。\n味方のアシスターが3人以上生存している場合、さらに25％分回復。",
+      "source_sha256": "0aa18272f2724f7ef67200daab51adbecf1f919220518dd797e35d4a25e8c031",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 50％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 25％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "1fe486c6cd4b0cf38f1ddbcb9447b4cb650f4c5dc5bda93d989648ab52aac85f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d219d736a9c8c5819cbe35743a5cd1242c2359a8bd8f33550351912ea699fa0",
+      "source_jp": "支援対象に自身の体力の42.5％分を回復。\n味方のアシスターが3人以上生存している場合、さらに20％分回復。",
+      "source_sha256": "6e34d6f2fb1464c80eaf8cc2980053331b59ccf13bda39d627b826619be213df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 42.5％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "211f2102264bd52f51ab2b3c4655a9997f4e510c4eda3554cb511313d15c3621"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42.5",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "18220d22618fa608c6af49685a32f06749a47345535ae8ea929bc5877ca83e25",
+      "source_jp": "支援対象に自身の体力の30％分を回復。\n味方のアシスターが3人以上生存している場合、さらに12.5％分回復。",
+      "source_sha256": "f8b82133db0bf01bde15329eb59cf38559431f2e86844a2771ebc1551ea8fc67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 30％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 12.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "31e32dc4e16509f6b9bb5634f4bbf197978289230e23555f39a7ec00563c6701"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "3",
+          "12.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "799d8f6b3d012957799dc576f50757241403f5406917e92704855d45331e7ebd",
+      "source_jp": "支援対象に自身の体力の45％分を回復。\n味方のアシスターが3人以上生存している場合、さらに22.5％分回復。",
+      "source_sha256": "1fc151dbe5db74f866821deb8dce26046a3e68c66800610bd64404b814ef29ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 45％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 22.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "346567a0b3335a3169bfb0c0ac5d7f5edc26cdb065226a77884613cf2869b61a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "3",
+          "22.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1de14b7ccea3e0b6c208a06c95d551831c555e226431dd57bba34d32cf81136c",
+      "source_jp": "支援対象に自身の体力の30％分を回復。\n味方のアシスターが3人以上生存している場合、さらに15％分回復。",
+      "source_sha256": "b3e3f3e64bb2f7a6b3f84c98be6819a9f51b0fe396553fae389ce8dc977a75c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 30％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 15％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "9040d2f3a80d8d65286b4dea3cf574189ad5f2829f5558fd5a72f25e69955e15"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "162342241662fb0277759f3cbae1f34782b80dd0bc911c1e7fbb7de7868e2373",
+      "source_jp": "支援対象に自身の体力の25％分を回復。\n味方のアシスターが3人以上生存している場合、さらに12.5％分回復。",
+      "source_sha256": "3c21dcd5990cc3ee3c7cb45908e826fa1a69b8c9431e8dc73adfc094719f3997",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 25％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 12.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "c3e7459623ecc66ca13d31425967a3ce26fa30d6e788f89a5aad6dd350721949"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "3",
+          "12.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6540a22d8d82bb7ac6eb0c6cbab49e814d82ee143fa6b101d71e90103f1060e8",
+      "source_jp": "支援対象に自身の体力の42.5％分を回復。\n味方のアシスターが3人以上生存している場合、さらに22.5％分回復。",
+      "source_sha256": "403f81942f49a3f9253d5040ff043b9750c22a796af98520f44d766c5d09e3fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 42.5％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 22.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "c8df2f2965ecb2a6df489f9280016048b8a75596d9a55e3feda70350f0e1b25a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42.5",
+          "3",
+          "22.5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9de2967bcdeac7f0048f781f16ed147177f81ca9d47cad42ebedbe33fc49542f",
+      "source_jp": "支援対象に自身の体力の35％分を回復。\n味方のアシスターが3人以上生存している場合、さらに15％分回復。",
+      "source_sha256": "97cee727d3d7d26066adccd999cb9e7f51683f9dc8a3808c56015a1485b7b96d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13052/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 자신의 체력의 35％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 추가로 자신의 체력의 15％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdcce21a787dfaca630a33647238808f60aba32f21ec939af85a458294a5b7f2"
+      ],
+      "observation_refs": [
+        "e9b8521e377b6d153f687deb2f6743555f738f5cc13a364de07ec2c757de3195"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "3",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f23fd9313f2c23a8568f4119d6a8006a08a576d01bc5d29fa5a2c4dcee59db84",
+      "source_jp": "鳳照華",
+      "source_sha256": "ca4a1d16a3f19a39efd0cdec7182f99ac0b8fe983e22facfcf2c9daf1fa01b1a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11082/level:1/ability_name",
+        "ability:11082/level:10/ability_name",
+        "ability:11082/level:2/ability_name",
+        "ability:11082/level:3/ability_name",
+        "ability:11082/level:4/ability_name",
+        "ability:11082/level:5/ability_name",
+        "ability:11082/level:6/ability_name",
+        "ability:11082/level:7/ability_name",
+        "ability:11082/level:8/ability_name",
+        "ability:11082/level:9/ability_name"
+      ],
+      "translation_ko": "봉조화",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "ca4a1d16a3f19a39efd0cdec7182f99ac0b8fe983e22facfcf2c9daf1fa01b1a"
+      ],
+      "observation_refs": [
+        "12f03b6393338ea4f285f02fed5c9a16ed0a5b82a48103221d720356983142b0",
+        "30948ba32fcf1e4e2c7268204cd95389f9153ec767e981412302f55a8f04da0b",
+        "9304f1bbb572eb0dc958f6215e79805fb91f3c077d6e87e86151db7c1485d857",
+        "a0865bff0ea9b6b7b45ae379ea2d0305d1cd4784d9feb9b26d3adfdffafd58be",
+        "a9c5f85971af93e055068780b1aeb87e5cfe13451c816c6ef8d70bc266bd83aa",
+        "ae278c861be6c3f638fe8c7cf051f4bcef73224a00295c3ff62580e2ce35a438",
+        "b006332aea003cdacaa018958df3119062c4a9932618450bbc18c27861acfbef",
+        "cd9ba88a22d73353f5b70812b4b4cb26f58fad761586e1d86eb91a5956fb6305",
+        "d1aa173a43461ed881fa4f28cf1a8ef646992277f2e64839b8605dbac885a156",
+        "df490dcd2826c767c585d79974a86cafe78baf333ff576677a1691315e973eba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb7eea8d8d8916d03348d2476f12808c7cc0d39a2b1e145f9f9d84c279e68db8",
+      "source_jp": "戦闘開始前、味方全体に自身の体力8％分の継続回復、暗闇耐性効果、40ターン継続。",
+      "source_sha256": "0a3055b35b5cb97e35773f2361bd29e9fd2b8d14c62606c75b4c7e06e007ea94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 8%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 40턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "0d14bd6caba92db05a036c26145ed603091db0d2bbba56532b9bf533956a907f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "999308de801961592319ae398ba28471c81af92371c0a604451b7b10dc48f1ae",
+      "source_jp": "戦闘開始前、味方全体に自身の体力5.5％分の継続回復、暗闇耐性効果、30ターン継続。",
+      "source_sha256": "f30beebe3cbe85b30689e3cf9425dd068086931924c90c4345f103f4b588bfb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 5.5%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 30턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "27f9091d163885aae28c14b8933e5753cfaabad3f31801643c3c957d18a07a84"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3790cb13f906da521aef991feb2cc176f62bce3af2b3e6648169f305e851b2c",
+      "source_jp": "戦闘開始前、味方全体に自身の体力9％分の継続回復、暗闇耐性効果、40ターン継続。",
+      "source_sha256": "a3dab9d938d626573a3058866b0f7f5c267d1d2c2085e842e12983b8220f6804",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 9%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 40턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "42b5ec9b5794c193ee9918f5cc8c9b1825f0d96fab443c1668387c30c0e4c863"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3283627dee2739b95c7c8fb9f4b5b84182ad8c2982b112f06336b6666c444126",
+      "source_jp": "戦闘開始前、味方全体に自身の体力5％分の継続回復、暗闇耐性効果、30ターン継続。",
+      "source_sha256": "21ba6ba3c7f8b9f406303f4db10289e2e310c0f68202914a8ac2dcb8441b653c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 5%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 30턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "48a73541f6504ccdf3364e7918a4c1154df075b173bd5274752877c908a4041d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9e66527fdb60031c460e621f33d7252a2a123a804fea6a1c687356a59800c390",
+      "source_jp": "戦闘開始前、味方全体に自身の体力10％分の継続回復、暗闇耐性効果、45ターン継続。",
+      "source_sha256": "afd5fb5e0d8454331738b6d09974c07be6e831d8cf24d69b50cfe06769f12f9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 10%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 45턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "678fc649918c867e766f774a753e85877c909f4fc5790002fd4503b9e95e8a0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "45"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "745249fe35c9077f5e208c4268eb129808c673d41a68c5c339f638ccb1a8e648",
+      "source_jp": "戦闘開始前、味方全体に自身の体力4％分の継続回復、暗闇耐性効果、25ターン継続。",
+      "source_sha256": "ca819a510cd655c61a65e07dcd9e851a0f1fe40365c7d72570094bcfa7f5db59",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 4%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 25턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "935366f89099bfb63898b6be7e9b1f837065d324994237ee38d1add29335ed5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8514da0d62b14c051ba1128e8da7e8aa4db923c60584149aa9359f7294696ae",
+      "source_jp": "戦闘開始前、味方全体に自身の体力7％分の継続回復、暗闇耐性効果、40ターン継続。",
+      "source_sha256": "0add663207a54af6596867bef4a7a808b320fedf0be6ceeb4cf69242eefc97ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 7%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 40턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "9d184a7b0dfb1df4fe75dd5b6dac5f8962e1155bf2812ab05fc5080afed025aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76aa6832d1678006c21867dadabb966ddb1b36e346e434525c4321ef35f4ba0d",
+      "source_jp": "戦闘開始前、味方全体に自身の体力4.5％分の継続回復、暗闇耐性効果、25ターン継続。",
+      "source_sha256": "7e31ef3dfb4a62a5f8f440bf6efcfa6720bbb3bbddd26633fef27177b3ab1f90",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 4.5%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 25턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "ca8a368708d8cf22a6b6e59cddf3f4ab8d6f3f7aa6d36e7bd57eb8ba1523eb9d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5ec6938e863c8c9b8258366177b13830e2ee0950053f905f67fcaffd1f87b034",
+      "source_jp": "戦闘開始前、味方全体に自身の体力6％分の継続回復、暗闇耐性効果、35ターン継続。",
+      "source_sha256": "b5203d224e3d005de93ac01b27cf1f10aeb2ccca18fcd6133931c2b9fa03ef5f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 6%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 35턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "d8b2b9cf27bbd2355d0cb821585b69eeb5e4dcfaae7a42c5a06745b6dbe9e0bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "35"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "16e676682ff0d0b95491a1d6806a9df1cba8008aa1d23b06c3aa9bf7e19c226c",
+      "source_jp": "戦闘開始前、味方全体に自身の体力6.5％分の継続回復、暗闇耐性効果、35ターン継続。",
+      "source_sha256": "ecd2483fe4439911a383737bae618da80102a9cf46918bcde8f2678b9a852a68",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에 자신의 체력 6.5%만큼의 지속 회복 효과와 암흑 내성 효과를 부여한다. 35턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "19d1e2e5e32a6a617480dc75a61bfe099b1d2806ab8c4da3a83fd2c78350f4cc"
+      ],
+      "observation_refs": [
+        "f103826da8d438897e755a461f57b827577bcb0b0f624f7ba3e757cbeac978a9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "35"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39365d383c937a1ed280cbdb175df02240b7aa86864bf6c695806a50d242200c",
+      "source_jp": "通常行動後、敵に対象の攻撃24％分の通常追加ダメージ。",
+      "source_sha256": "dc7c79921655d3a41c4b1b43d12cb999ddd624387f975e80e97c1531ee147fd2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 24%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "06d9d42bed746cc661bca614b39fa6cf061213c1ce731abd1408401636035ce4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "968909c10f7edba6776bc8ed583debbdae96fa0205022cf9b43c002b751f3694",
+      "source_jp": "通常行動後、敵に対象の攻撃20％分の通常追加ダメージ。",
+      "source_sha256": "7cc63fd5eb29b708f67277f846ddeee5eb285568029a9e6f66c8fa590b5af9e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 20%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "158299ad995737e9610959fde9e1653a468f13dc6810d1c4373811eeb1d52de9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "395eec5a3fcbc69fa810bbc7d7e57059717f8f8a9fc1c058effc9d2112290d69",
+      "source_jp": "通常行動後、敵に対象の攻撃30％分の通常追加ダメージ。",
+      "source_sha256": "a97cd6af28274f421651c2137c4899f9d02aa71c39c10d2d9466e85bbd4f0dd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 30%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "40156a048f4febb4630cccdc3acd4d1c156ebbe45d793aaeb02e90191b168808"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9073d2a63c751ac89180852d7d6857c24a2b8f1b6752f51286e666ccd2377d3e",
+      "source_jp": "通常行動後、敵に対象の攻撃18％分の通常追加ダメージ。",
+      "source_sha256": "d72ec214cd11568b8101446918d90585c667bfa92fa8099c1a22d5ce2463c9a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 18%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "772297e8e8ecc8c52edf7f957c5d63370f8d0599e3b96e68fe31a77a8883f63d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3b01fe54dea6347576b09af331959943dfc84f55c3dce404bdf83d4ea9ce3ddc",
+      "source_jp": "通常行動後、敵に対象の攻撃22％分の通常追加ダメージ。",
+      "source_sha256": "54006b85f6f771c0817e40be3fddf03dcae4da067f40b819be9bf7df40d5551f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 22%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "97d94cd5338efe3077319891387f35880b5f1b18601a7c63a9f0dbaaa9fa0a91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9c1078231e8d97d2fe00c167666df77771e2b6c10b46edc69046ef46261694d2",
+      "source_jp": "通常行動後、敵に対象の攻撃12％分の通常追加ダメージ。",
+      "source_sha256": "5b87bc245ebb6f1666186264a81db5c50c4431d1097dd229e048708c12a3523b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 12%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "a3fc2f9bdbe08c3e9cb716fb75707ac3b79f9c33def545193877eb60ceeae076"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "852fa2f0c38d095080e8fa72377bd994e08b6343f1ce73cab35c74a0d6a33e59",
+      "source_jp": "通常行動後、敵に対象の攻撃27％分の通常追加ダメージ。",
+      "source_sha256": "0e96b98ae4f5c53531d44410299eb1cb3203da3fc89103bdc97431291e063667",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 27%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "a5f7964c400ad3522ddae60ce5556aa52f305ad6718d1e75b20e72302a75a08b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e234ec9329b800a99f47d089c545580f5b8898e6d1688c73568f086552e177e6",
+      "source_jp": "通常行動後、敵に対象の攻撃16％分の通常追加ダメージ。",
+      "source_sha256": "d997d11dc19757e2d45cdca75eba848efed4932d2ab810d2d8ff86ffe6aacff2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 16%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "ac4c6715a83f332e8a2daebea536e5b471767bde07fdf5597ade251ef1585855"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "231a9f25478d5fc05af697ac07333ee0077f3462a314e415520ad28af56b2fe9",
+      "source_jp": "通常行動後、敵に対象の攻撃10％分の通常追加ダメージ。",
+      "source_sha256": "cc917dce74095208be54399c9615894779e1267b9229a47ecbb2444f98fc2270",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 10%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "cfe1b04b50b2499f7cdd85bf37c8844f24738aa73cf7f0cf2d3238c880196691"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f5c077eb8640fceb99a39ddc3ee5bfa51d64fe2f535afecdb83eeff69b88ee0",
+      "source_jp": "通常行動後、敵に対象の攻撃14％分の通常追加ダメージ。",
+      "source_sha256": "7984581fe3bdbde5b68984a18927352cce855b41192e60f9411f550e4a70c595",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상의 공격력 14%만큼 일반 추가 피해를 준다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91aab7d616d32bfbb8b39943e699ab229d713fef1b2b832d45f50812c281b9d7"
+      ],
+      "observation_refs": [
+        "d02c56d9e369065425cc526106661186d6de2388a1b92d33d98d174502659843"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84a918412a60f4d56d7c3d5cb2ec34109f79ba8c0c2e51749bd047f6ea405ceb",
+      "source_jp": "通常行動後、敵の能力強化効果3個解除。",
+      "source_sha256": "94022dfe7fea5dcc1d3376ef7db1ef6123cff724c2bffbf54358e6895fdc1392",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:10/effect_description",
+        "ability:11082/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 능력 강화 효과를 3개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55f9a11b8ce08196170543697dd80b6321f75cb45f52c43ba948ba4b7ec3f5c5"
+      ],
+      "observation_refs": [
+        "0eaa97460d5f13597a2f5ead5200fa2df74ce65b9bd3b200e8e0d21e2d1913b6",
+        "e956c18acb2291a586a671797c0c718012bf35ea0f7ef6e6d740da395d06e8ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4235e0ca248a5643fd108630b0a5a6c95f8ba33ef0501fec6448d123804c39a2",
+      "source_jp": "通常行動後、敵の能力強化効果2個解除。",
+      "source_sha256": "191e9c2052b682e0f7c72db300ea43dcd2c66f83aae1b8a50a9065aa45c7f90c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:5/effect_description",
+        "ability:11082/level:6/effect_description",
+        "ability:11082/level:7/effect_description",
+        "ability:11082/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 능력 강화 효과를 2개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55f9a11b8ce08196170543697dd80b6321f75cb45f52c43ba948ba4b7ec3f5c5"
+      ],
+      "observation_refs": [
+        "110260a8c9368eff35cc9de8678bfc7883c65cc49ede6feb39d38810d7a15100",
+        "1bc4367f96ebdfc5d8d6d281e3dbc78801e164d8001aad5cccf9cca61f56ac01",
+        "2398d8bd82288fcf5053badceb8a2be5ac8ec73d656853599ff2cf4ee6a9d7e7",
+        "cdc2e2edade7809841e1d32df447ea2dd25163f0732864b077685f35d8faa3c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "79d44775b21474acaa50054399bc72822003e95339be597eafa5c9c8cb294562",
+      "source_jp": "通常行動後、敵の能力強化効果1個解除。",
+      "source_sha256": "b7e23564f8c2a9dbae393f64957e3e6dde13303ba54a809a651541573854c45e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11082/level:1/effect_description",
+        "ability:11082/level:2/effect_description",
+        "ability:11082/level:3/effect_description",
+        "ability:11082/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적의 능력 강화 효과를 1개 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55f9a11b8ce08196170543697dd80b6321f75cb45f52c43ba948ba4b7ec3f5c5"
+      ],
+      "observation_refs": [
+        "3384bf95fbd797a0335b6bbe2bc5c869a6e756a548004db5f1dff9b7efaad0f6",
+        "605280ffc3fb01bb98297b156e2caf70bbc9f2e0e6d9a0ac0305146fe0cb3599",
+        "a8225462477bc3a89c4b496c919fd80429ecd4703a1ff7b932687b1ad84555fe",
+        "c4062b38a1a6333ce8718de33cccf85f58d44558332f9e6ffaee5664f619c9b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

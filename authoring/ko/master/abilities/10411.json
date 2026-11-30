@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d530bb1eee93d09ff3c48e483cd718e91112ab7fbbea7bd1bec247190c297467",
+      "source_jp": "薬草学の本領発揮",
+      "source_sha256": "ccea1752ddd1234ce5338e241f965603211cc47580649df55e41b75f7cd4aeea",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10411/level:1/ability_name",
+        "ability:10411/level:2/ability_name",
+        "ability:10411/level:3/ability_name",
+        "ability:10411/level:4/ability_name",
+        "ability:10411/level:5/ability_name",
+        "ability:10411/level:6/ability_name"
+      ],
+      "translation_ko": "약초학의 진가",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0094399989a6071a0a528edc6c02608fdb35d3af3da8f35b7d20179868899cab",
+        "2af52bad17f87b4a93cc026bcbde3aadf5757f1dc971b8c372cf06157bbb4d5a",
+        "6a683d484bad308eb5ababe34629f694ace0230d88ba72339a320294ebfb2e93",
+        "8bb0d5d32bdc64ef522a4e70e3ebe80c53f8386ac774e60f1ba7fcc9f4a670e6",
+        "9bd2f0c415a24420254f9360a861377211a1677d501eae19e87f9c0758707534",
+        "b406c27a287d68c02aa4b2a5a0e5f950925500881aafa1778b3d7de19dadc9f0",
+        "eec03af6acd1c5ab04010fc5840242abf560b901c3de7baad0ef5685c67e46b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65fc19264f7417e5681a79b6433b822de544de5b47a2a2139cb4513585b1a178",
+      "source_jp": "薬草学の本領発揮",
+      "source_sha256": "ccea1752ddd1234ce5338e241f965603211cc47580649df55e41b75f7cd4aeea",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10411/level:1/ability_name",
+        "ability:10411/level:2/ability_name",
+        "ability:10411/level:3/ability_name",
+        "ability:10411/level:4/ability_name",
+        "ability:10411/level:5/ability_name",
+        "ability:10411/level:6/ability_name"
+      ],
+      "translation_ko": "약초학의 진가",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0094399989a6071a0a528edc6c02608fdb35d3af3da8f35b7d20179868899cab",
+        "2af52bad17f87b4a93cc026bcbde3aadf5757f1dc971b8c372cf06157bbb4d5a",
+        "6a683d484bad308eb5ababe34629f694ace0230d88ba72339a320294ebfb2e93",
+        "8bb0d5d32bdc64ef522a4e70e3ebe80c53f8386ac774e60f1ba7fcc9f4a670e6",
+        "9bd2f0c415a24420254f9360a861377211a1677d501eae19e87f9c0758707534",
+        "b406c27a287d68c02aa4b2a5a0e5f950925500881aafa1778b3d7de19dadc9f0",
+        "eec03af6acd1c5ab04010fc5840242abf560b901c3de7baad0ef5685c67e46b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e1bce26e16fd2715cca7be60b32f5110f4f74011c5f004fa75d0d8023f194381",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃100％分の固定追加ダメージ。自身の攻撃8％分の猛毒効果、暗闇効果、15ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "36a88b3f777e52070738fa1a5584f989a80948e3190a6ec509d6af138bf22b0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10411/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 추가로 해당 적에게 자신의 공격력 100％만큼 고정 추가 피해. 자신의 공격력 8％만큼의 맹독 효과와 암흑 효과, 15턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62c6a9eca92ae38c24156361ada40be0337cd89d9294d7792879a8d3af68a864"
+      ],
+      "observation_refs": [
+        "06d10b3c1f1e8379c27ac8ef1a88d31465bc24d56bc051587e3eaf8e94b66bca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "100",
+          "8",
+          "15",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf56bb0232a0c80b512ece1503ef870b994618e8c85c062e4a5f2d17fbcb4163",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃90％分の固定追加ダメージ。自身の攻撃6％分の猛毒効果、暗闇効果、15ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "3f0470eeda91fab9fa5f2985ca5002da7460369da71f24a53f2377e951d14ce1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10411/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 추가로 해당 적에게 자신의 공격력 90％만큼 고정 추가 피해. 자신의 공격력 6％만큼의 맹독 효과와 암흑 효과, 15턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62c6a9eca92ae38c24156361ada40be0337cd89d9294d7792879a8d3af68a864"
+      ],
+      "observation_refs": [
+        "15ab7ff6cb5820d65f14af8c5c57bc42875f40ed790d2374550579231c26877e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "90",
+          "6",
+          "15",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b5e83f6b8afb1b9f7ba8738d604a3769a847cd4473e7202abc6f2b33da9e7458",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃120％分の固定追加ダメージ。自身の攻撃10％分の猛毒効果、暗闇効果、15ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "4b46f4ff2dc407c6a7e3bf211a5f2578cff06ab0dc6702561b5de91448fd8025",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10411/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해. 추가로 해당 적에게 자신의 공격력 120％만큼 고정 추가 피해. 자신의 공격력 10％만큼의 맹독 효과와 암흑 효과, 15턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62c6a9eca92ae38c24156361ada40be0337cd89d9294d7792879a8d3af68a864"
+      ],
+      "observation_refs": [
+        "470045bff92148a6e33165023393a86a571b076a392575f605f497a0ab6cb11a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "120",
+          "10",
+          "15",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab423b29e5e398e30811a7f2dba3d4b0840e358d5b0cb24f76f3cad5f3600761",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃60％分の固定追加ダメージ。自身の攻撃2％分の猛毒効果、暗闇効果、15ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "56d1e021805b1647e0ebcf47d6440e827fb587c10830206f8f0cfbdf4e42a196",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10411/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 추가로 해당 적에게 자신의 공격력 60％만큼 고정 추가 피해. 자신의 공격력 2％만큼의 맹독 효과와 암흑 효과, 15턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62c6a9eca92ae38c24156361ada40be0337cd89d9294d7792879a8d3af68a864"
+      ],
+      "observation_refs": [
+        "5186e333137217ca3d2d8e3069ee1d6b0df3bbfacd3a9c3807f83a54f3069990"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "60",
+          "2",
+          "15",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5c2588058091ee1b23129d051932a84d8096a937acb630744a19161c913e7d90",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃70％分の固定追加ダメージ。自身の攻撃3％分の猛毒効果、暗闇効果、15ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "948407bb7b096ae9bf8a212e2fd91ad9b1054aa7ce12468fcd3ef4a7048e453e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10411/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 추가로 해당 적에게 자신의 공격력 70％만큼 고정 추가 피해. 자신의 공격력 3％만큼의 맹독 효과와 암흑 효과, 15턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62c6a9eca92ae38c24156361ada40be0337cd89d9294d7792879a8d3af68a864"
+      ],
+      "observation_refs": [
+        "9a2f14fe3b993e33196c8aa3a9e89e4da0c06ecf5cb5ef892b1298f9d0344791"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "70",
+          "3",
+          "15",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "26e5b78bf1d63b5af1d01ad36861619d4c0eaf232529d064396ad56f33e62c71",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃80％分の固定追加ダメージ。自身の攻撃4％分の猛毒効果、暗闇効果、15ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "f160cbffe3906049eb9265874bc7868e6783d0acba3717ca0fc73996ab617d2d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10411/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 추가로 해당 적에게 자신의 공격력 80％만큼 고정 추가 피해. 자신의 공격력 4％만큼의 맹독 효과와 암흑 효과, 15턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62c6a9eca92ae38c24156361ada40be0337cd89d9294d7792879a8d3af68a864"
+      ],
+      "observation_refs": [
+        "fb9fb9c02a6cd8602b6a771eb1fff4066cafd5081b04920bc4a5acbb49267757"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "80",
+          "4",
+          "15",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,867 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3e4c6790bd297f91ad66ababc7875b3c073dfd0e78f0ddc4ae2ff1f78be2a799",
+      "source_jp": "軍律統率",
+      "source_sha256": "4627491c2b8c6c62c60a3976c46474b29902d805656443f648c8cf80595c90df",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13042/level:1/ability_name",
+        "ability:13042/level:10/ability_name",
+        "ability:13042/level:2/ability_name",
+        "ability:13042/level:3/ability_name",
+        "ability:13042/level:4/ability_name",
+        "ability:13042/level:5/ability_name",
+        "ability:13042/level:6/ability_name",
+        "ability:13042/level:7/ability_name",
+        "ability:13042/level:8/ability_name",
+        "ability:13042/level:9/ability_name"
+      ],
+      "translation_ko": "군율 통솔",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4627491c2b8c6c62c60a3976c46474b29902d805656443f648c8cf80595c90df"
+      ],
+      "observation_refs": [
+        "18497e39f8f9b2ae99caed83d4373b93c9e591cc59d4ad5b93f6e060e487f8b5",
+        "3a658cc6a4a53c4f53d292a31d8e1f4e7159f309b3e4f6bb50779980e9ac5c4e",
+        "5959bac7916a40eb36188b59894964a6a79e09cf2d8edbdcc59aacf090508aab",
+        "5b3836253df05173844cc76e531c6253b2445a5fc035d3d1c833c09730a5f11e",
+        "783d8b3ab754e305a8710e0679ce36989e7028ba1ac1b361c2c540295c8de0db",
+        "821635a2b67a52746d926f990f9f770da63004b7b5e711eaee1d3bd2731f0112",
+        "9b55324b93b6f32bccdd6b7a9480f3189596e606df07913664b5ede5ad81f7ee",
+        "c9d982449e1e8844bd91f759d8750b2d4d6e31068a0f45fb89954e885e9ff571",
+        "cf38b627aa4c06d1e90698b7e6c5103e81d24d678a3faf90b6b044a0ffcb8427",
+        "f031c1fc8b0fa4e77e794e9e913ad399d352042299ac0be7dc7a0865649e7ef1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5549fac08bfecee360ba2c50e224f7b8d2ebdb4ddd98749ad16523e78b18c434",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量70％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "388e6c01c21fecc2ba9d5beb9ba4560450c98e4d77edd70774a871db20b4cb33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 70％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "12d9314508ba89f7d202ca9d939e540003b8b060afbcc0eb613e5aec72a4efb2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "70",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c77105440cf2fc13ee9b507a590037bdeeb39ae6416a19827eb5799ed03a4dbf",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量75％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "ac0e350688a9d6e2e794263b784063ceb4e5bf13e36368536a21c611dbb43abf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 75％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "22cdeb1cf251f6572fbc73a08bffc024c3c4accb9d7e63ebce6a700175cb20cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "75",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7410276d0b8af289bfed062399221c8707b7d69490a7548243fc227ce09cf6aa",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量80％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "29434b43c981e018e7bfa027e7dfe4c120313b1929e0d06c38fa6c91f574000a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 80％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "237ffc6dac5a1f24d03ad272b29f25e56a7d1682985e4058764b81d9487cc942"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "80",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b570dc513fc6742a1218425031c41886ef02d6da00cde2072948c66ed85a6b3",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量100％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "91883d2ff8aea0d0e4ba805786cdc489a55b2a4f632338a656e3e4e813793e24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 100％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "532025e7f1f130172b7447382fcd0d5097e01f4ce38ac5e8c561fd8f1a23863e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "66914b63cea8b99b5cbf45bd5be11a27dd48f80792951b6a5576cda208e005b8",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量50％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "b4d3180efa393fe5399d6f09c71586e59ef257e290f2029da7845b0f39888a21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 50％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "4cd99625823f4a131982d7ac1756354182155f7e232120bc62cae2b2e9853c81"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "50",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "80fe257cf669bc4ccf6185a256d594acd4b92a43c217a8b9b10f69a1e3130041",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量85％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "200755f6a501596bb16123d8b98473cd6ddc31a4c6427186ccfda898ab4e3ede",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 85％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "6b959cef9f8c1871f974e55a0aa38b0935a3cce326eb13e357de6ee5ae774a31"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "85",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "31913e1f4f2f39927f18c5d788daf8004f12c475baba4fb556a2ff3cf2c5900a",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量90％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "c482f502b6953184c23ce052c5ac9b84f9f5b9d90c931f1331ce78eed4c8c144",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 90％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "a28d9c0080565cfc0c7bf532742b1d302c02590ff2458c2177b7728fb5653231"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "90",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "01e4c35c0285671ad3e8183aa3515589f0f7856e396c45ff479b364a4c9caa23",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量55％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "159e7e82a7a38847912695c86c27c7ca6ec6483a2df047f58215f2eb4f1e11ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 55％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "a37ec007ab959459c845af35a06f4f61a5c31aa951a60bcf3cc01a889cd16a4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "55",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "60e81194c45339276c9aa08084d4fe8e9656626eebd5cf9c9a4630f0614a8ba8",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量65％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "9033f356c5373604083cb87c249521581af5d23c050e1abc8d1493141236c041",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 65％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "b42971fcc870c571f72d50124c3ed3c3914f81c4546f75ba3cd9bfd6f0ee06da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "65",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b4c0d1dee73e8f887f8797da79bd4fd71c486107ce41916e408d23d16064b7c5",
+      "source_jp": "戦闘開始前、味方全体の体力を最大体力の50％消費、各々が消費した体力量60％分の攻撃アップ、40ターン継続。",
+      "source_sha256": "840185bed377a8a9b980aa193353755bd2c907e7f847dd0764153dc00ac55cf5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체가 최대 체력의 50％만큼 체력을 소모하고, 각자가 소모한 체력량의 60％만큼 공격이 증가한다. 40턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe6234ed55566777a117fda6bbbc133378381a9b479cac2c203a92dba192ae4c"
+      ],
+      "observation_refs": [
+        "f6012331e477f035ba9a90e9f8cc5a7248fe478391e3735062b2acd577496e61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "60",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "62f05eede1b0ba3cd548597013e7291717e87b741ba660ccc6ba32441e746e80",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量170％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "026ddaab8503ceb90e5d1794f0875e5d4fa1811e523cc6722ddf29ec4f0f45ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 170％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "2f0dbf822bc143b54dfa94a2f30ed198bfff81b55aa3a3407d94ee99a22bb964"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "170",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2ea8d5c1815a629980713b5dff41d3f9c9b8b7df0dd6ca515b7ef22d5172bfd3",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量185％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "b49fd8c5b8db1a0eeb74d92461ca0797b8effd476c6b00fd5b51ef6317613c2d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 185％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "3842c4886fd388ef8c43577b8395dd19543eaf058c0fda2b4105b8bbaef0f990"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "185",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25ae850ab38f707fdedaebf31f6e2a893d68759fb9dc34f28c42ca3b4199852b",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量200％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "798d057bd733b609c390d901aa10e0eb88db85d1aec9e84cac2e45afd41b73db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 200％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "4335c6f0017862240a4cc1ee436e1a03babcfbd41f0c14c3276b619351babb65"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "200",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba77b0554b3f2f8c21ce96e4ad070f7f421b6e4fd8674d9e54895c08b52fc9b9",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量130％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "c6ee2fec97896451229eff578fcfeb84bf92ff16ce0cce0490ab801e2159deaf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 130％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "56278d23a32ea4aeef891d06b826b90f59cf026bac8b32f2633bdfdf1cb50821"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "130",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a6d7299bd4abbbb17978f489aa03037f21548bee77d4084f1b7cfe85d357d1db",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量140％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "e082443cc715151b4fa5681a16339bd784740390409dfd0bada189d3b6631556",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 140％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "6e7e3f66fee3f09c2108c0403e4de082f8d092dd92b4b4d1b2a030b23a1cf052"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "140",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b4c1ef3d4dd8bd6931853f6e4a43243d3b012a8e71ff2cd6d203be3375551a8",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量100％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "e2ebf7d781f1309ec3a12976fcf855c42b44cc3dabc177a46dc46e9d447c4840",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 100％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "9e1ba93c0ea871a14a3c8e874be889d59246bc6b5b38ee80789ef0a136cea3d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "100",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1510b0fef0a3425bfc23712673f0be516b0375312cd695fcae5c0c3042d96d66",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量150％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "8420b50172cc741f24d778329a5e18fffeff9e2bf80be481586fca1ee8210f22",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 150％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "a6290e66a2ef24a857c2ca2eb21021a3d4619c24c9917b037e2e8f8908d34d61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "150",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bcd9cb9078305cf2091bbab05f5e7322d087e1a1e14296bbc18a04cd58366aff",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量120％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "97f88e6ffa2b313b098ce229d20223a26b66694a8698f0c26a1d6199e33b7f5d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 120％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "ba22d16086923e80ebd2508bdcb06b4428ac4da48daa271c6bbe89b1823be05d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "120",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c73233d00d1d3cff5850b5570249ac86fb813037e2a62e1be12b1cd02d4a1074",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量160％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "bbf5d7989fec5655530a326082dd7db385904e9f6960325b88ff08d93868ee58",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 160％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "c2310bb9192f640bdb126f6e03ade0d9f29c790849c0d736ab6c1c2b4186719f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "160",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8516d3aaa32d72046d559c18f5e453e0787e883a278a04a2b46a678bdfe53a32",
+      "source_jp": "通常行動後、味方全体の体力を最大体力の10％消費、各々が消費した体力量110％分の攻撃アップ、20ターン継続、重複可。",
+      "source_sha256": "4bbe91cc823de4746fe4d0b236ff0f8402052e778f0875988ea6debbc0edee26",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체가 각자 최대 체력의 10％를 소모하고, 각자가 소모한 체력량의 110％만큼 공격력 증가, 20턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "34ce3f32f6022fa3745ecf24fb34506b7e2160d45f8ce9329a8f62c8be64127c"
+      ],
+      "observation_refs": [
+        "d4604c59d60001976a656ad31f44512416bfc3754aec12389d9dfaabb2c964ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "110",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca9586f6796a00a14c5aafde398eff6a8dccd50c76292d2ffa9b851039f90065",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×83％分の通常追加ダメージ。",
+      "source_sha256": "b2e1129523794762437272321c414ae6350dc67f79caeb3d40c91b3652cec7d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×83％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "1325e1457d2e2f8513a639b3bf0dc0907600a6b881d0871fd61651b687d9398c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "83"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3c1dbf2749c00590f46a829464f7a6e594bfdd54e8d00f431bd2ac16116b18e",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×99％分の通常追加ダメージ。",
+      "source_sha256": "702b8b592e9bd6de2ccc0a6fec673608e828200fd303bb8a7db0124d7d250c67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×99％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "2f2d21376c2034b56c2c3061095b58e6783fcc3888bc9b31277e4c886e9b86cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f7d2d26f5fe0a98f13540190ad3a7d50f231208843dcf4febc40f00f6082ad2f",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×107％分の通常追加ダメージ。",
+      "source_sha256": "5296061dd9785b9537b0e8a63bcc760274c16237ca5cf570495a92026178dc54",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×107％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "692c12cbf5b22e40cd08d8a904365c2317650492fde27bdfe6b5b664ffa9f224"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "107"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54fe951b5259ca7fdf99beb52fe3d16114594a511068d2b51ac4885b580077a0",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×132％分の通常追加ダメージ。",
+      "source_sha256": "5f9bfdeaaf9dbce824e0f6b6cc8ce0640b5871447adfe0de9a4223387938b68e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×132％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "6fcfa3b867584570d98637396c66794d7bd8de355144d93a9fff51b9f8fd0644"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "132"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "808d9ee2ef03c879172a2962c12a52ab6553851247766282768df04b05a4d82c",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×75％分の通常追加ダメージ。",
+      "source_sha256": "ed2bfa23fa7d752ebde9fbc000f913a9fbfc2d3f18c7695f0ffd2f9fd6b9234d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×75％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "7ce21786446f0a06e6e891b4d965b136d2534888e044bad37c7ac8d00e660bae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44e5ab77b4f948e5a12a0ae2cfc7bdad605652fe603233c8c7f5cbdfd460a501",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×91％分の通常追加ダメージ。",
+      "source_sha256": "031a01423c6b2488d273c659f45375b08038d7a75bf6d91ebf55a67bd984bca1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×91％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "83e9d5fcfd126c75a234936bd3f80143e8889e5064e137758cab6f1126eeb5e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "91"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e2c3560412921b3b4c000f91c669abbc185a50de54fb190fe3f4c42cf9abef38",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×115％分の通常追加ダメージ。",
+      "source_sha256": "d027b6f52f6e42561ed50873dc5470efc7c163d23748dbb92e4d2368559895ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×115％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "864bf8d378cc40256d23b4cf112f26704d184a4316e70e0ec31008e1776c899c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "115"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "444da065c31bb4342ea314ee7caa005455fdb30be7f7a71d62cefb87050e180e",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×150％分の通常追加ダメージ。",
+      "source_sha256": "7aa319e25c41dd56ef6ee185736e87e32fdc7495f1f1338b62483661cfad5dac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×150％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "91c42d52fd04c1b3cf88c5f8d59e9ca868b2b875ffeb7387707911b7eff66b87"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "82154c8342a0a93d2dcfc2f507a0fbd70095918877aa6fc4f5503024468e3f93",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×141％分の通常追加ダメージ。",
+      "source_sha256": "a9dc0a608ae9776c7af746a5a2ad9322770a72e5ddfadeca162b8a6ae50b3142",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×141％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "940247f03b88987e0669ae13c6a725ad557974fc427dbdee87dd8ca3022d652b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "141"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "437d419cb1d427953d41ecb6a2916a912053f7c6e832e4e14ac3f0c808adbea6",
+      "source_jp": "通常行動後、対象に自身の攻撃×自身の減少した体力割合×123％分の通常追加ダメージ。",
+      "source_sha256": "e76d5c3bdd09fcea81cfe3249813074242665d40570dadb2be3e9232e916e562",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13042/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력×자신이 잃은 체력 비율×123％의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ed377180e64ae6d5169605e9e399da5867331d3c6ffeff41e9c80ff35cbe51f"
+      ],
+      "observation_refs": [
+        "ccea8d373ffb07925ba40dd2975fe5dd88570039f197748e697c25ab99100f29"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "123"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

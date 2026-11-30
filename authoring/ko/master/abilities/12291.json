@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b3d81dcc040174be966d1b2c5dad4a418d2135738b7d1a057c09a95b398985ee",
+      "source_jp": "スウィート・パピー",
+      "source_sha256": "bd337ccb9b2b28aa12573601cf11ea1ed83b84996581530f7a57dd00cc6d27e0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12291/level:1/ability_name",
+        "ability:12291/level:2/ability_name",
+        "ability:12291/level:3/ability_name",
+        "ability:12291/level:4/ability_name",
+        "ability:12291/level:5/ability_name",
+        "ability:12291/level:6/ability_name"
+      ],
+      "translation_ko": "스위트・퍼피",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd337ccb9b2b28aa12573601cf11ea1ed83b84996581530f7a57dd00cc6d27e0"
+      ],
+      "observation_refs": [
+        "0a1aab3b1d10a5269d3d63491b84fdcbe8d7ee21fd9a7d079cf89adc50b601da",
+        "353d44f22e003996355b2c1af82947fb3bb85b61c29bf86ffa379daf122093fd",
+        "bb953b622000cfe212c7bf35a02941e771de3291f094b4d80bcfda86b8ec1ffe",
+        "ca632450f98c7fd759e8130d18eec5fdf937bdb482abbd619b69ee221edbeba4",
+        "edfdb879a3a140c3631c47d2ebf8910160215b1c846f562142e53fa0cfd1827a",
+        "ffee4fa152cd0f63054a28666fca8e09e061490e5804e58e01b1fb8ed0137481"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cbb01855d8cc4d634e89bc3a677a97f27753ffa5cfb3f2366e8e162a3983574a",
+      "source_jp": "支援対象の攻撃を20％×対象のデバフ数の分アップ、会心率を10％×対象のデバフ数の分アップ、与ダメージを10％アップ、8ターン継続。さらに対象の体力全回復、能力弱化効果全て解除。\n[クールタイム：40ターン]",
+      "source_sha256": "376484cb9d3925bf6a6a1505218649b38f6ed35632a8b80d537de0d3c615f35f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12291/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 20% × 대상의 디버프 수만큼 증가, 치명률을 10% × 대상의 디버프 수만큼 증가, 주는 피해를 10% 증가, 8턴 지속. 또한 대상의 체력을 모두 회복하고 능력 약화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10267f1c923d828f6c4d748953782f0704c58f5be7d85b6a88ce504da5772a17"
+      ],
+      "observation_refs": [
+        "19f5a0b34ec24d4210ad9a59c0ec75cc17486b356242685f5eb9be688a051d99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "10",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28d4173199a04653f0a2670230604a71f772b216f012eb2944ae1dbfd79c10db",
+      "source_jp": "支援対象の攻撃を28％×対象のデバフ数の分アップ、会心率を14％×対象のデバフ数の分アップ、与ダメージを14％アップ、8ターン継続。さらに対象の体力全回復、能力弱化効果全て解除。\n[クールタイム：40ターン]",
+      "source_sha256": "a2a561df6d65b96c9c2cf849051bfa21659bd34cd2aa433b76e019b7b73fe5b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12291/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 28% × 대상의 디버프 수만큼 증가, 치명률을 14% × 대상의 디버프 수만큼 증가, 주는 피해를 14% 증가, 8턴 지속. 또한 대상의 체력을 모두 회복하고 능력 약화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10267f1c923d828f6c4d748953782f0704c58f5be7d85b6a88ce504da5772a17"
+      ],
+      "observation_refs": [
+        "a440e6b64256c95b96f04fedd0dedc16fc148abd4c1562abd3764b87ce4be2e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "14",
+          "14",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "331f505075aeb3cdb54cb7546f93fa3a55b666f002bb51792ff96bfd2c157552",
+      "source_jp": "支援対象の攻撃を36％×対象のデバフ数の分アップ、会心率を18％×対象のデバフ数の分アップ、与ダメージを18％アップ、8ターン継続。さらに対象の体力全回復、能力弱化効果全て解除。\n[クールタイム：40ターン]",
+      "source_sha256": "9ba9a92fa65ad8160a6b4c462d86347de14f76e4697cc3e1aeeef1aef68839d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12291/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 36% × 대상의 디버프 수만큼 증가, 치명률을 18% × 대상의 디버프 수만큼 증가, 주는 피해를 18% 증가, 8턴 지속. 또한 대상의 체력을 모두 회복하고 능력 약화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10267f1c923d828f6c4d748953782f0704c58f5be7d85b6a88ce504da5772a17"
+      ],
+      "observation_refs": [
+        "a841abf5af756c3b6992437a40aaa732af8b68cd5af24546058a224ab703db44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "18",
+          "18",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd0a49fcb25b4a693f4141138a9a65501d04b2c3409e97fe0fffcf619340b807",
+      "source_jp": "支援対象の攻撃を24％×対象のデバフ数の分アップ、会心率を12％×対象のデバフ数の分アップ、与ダメージを12％アップ、8ターン継続。さらに対象の体力全回復、能力弱化効果全て解除。\n[クールタイム：40ターン]",
+      "source_sha256": "69161cb841cbee6e66c3d2f266717a5ca6865d43166f0f5151ce8f1e53f976bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12291/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 24% × 대상의 디버프 수만큼 증가, 치명률을 12% × 대상의 디버프 수만큼 증가, 주는 피해를 12% 증가, 8턴 지속. 또한 대상의 체력을 모두 회복하고 능력 약화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10267f1c923d828f6c4d748953782f0704c58f5be7d85b6a88ce504da5772a17"
+      ],
+      "observation_refs": [
+        "b5dc024f477e1b53f02f743e7ca59ec26c8d4dac1cfab4e6ac2271a8486ccff8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "12",
+          "12",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8dba0b2507f2b10dc3618810d5259d6b1434132435fbcd047a10e7c1205f2fb6",
+      "source_jp": "支援対象の攻撃を32％×対象のデバフ数の分アップ、会心率を16％×対象のデバフ数の分アップ、与ダメージを16％アップ、8ターン継続。さらに対象の体力全回復、能力弱化効果全て解除。\n[クールタイム：40ターン]",
+      "source_sha256": "87b71ecd433a5b21a07b3c479c77280e9cdea9be963e91f4fc523a2dba8f4349",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12291/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 32% × 대상의 디버프 수만큼 증가, 치명률을 16% × 대상의 디버프 수만큼 증가, 주는 피해를 16% 증가, 8턴 지속. 또한 대상의 체력을 모두 회복하고 능력 약화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10267f1c923d828f6c4d748953782f0704c58f5be7d85b6a88ce504da5772a17"
+      ],
+      "observation_refs": [
+        "cbae0e5287cadf8d9066bcb119cb250e971c678e3433c36a761b11e89f536852"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "16",
+          "16",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ea8b6c5b4b18e30a2e551e9b2d9ed74a17e1a3455a8c6236983bef7df7ccbfbd",
+      "source_jp": "支援対象の攻撃を40％×対象のデバフ数の分アップ、会心率を20％×対象のデバフ数の分アップ、与ダメージを20％アップ、8ターン継続。さらに対象の体力全回復、能力弱化効果全て解除。\n[クールタイム：40ターン]",
+      "source_sha256": "fd849d1c52a0230988a134d7886a89dd90db930cc50a040c9505e1c4735658a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12291/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 40% × 대상의 디버프 수만큼 증가, 치명률을 20% × 대상의 디버프 수만큼 증가, 주는 피해를 20% 증가, 8턴 지속. 또한 대상의 체력을 모두 회복하고 능력 약화 효과를 모두 해제.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10267f1c923d828f6c4d748953782f0704c58f5be7d85b6a88ce504da5772a17"
+      ],
+      "observation_refs": [
+        "d668890b060f2a3ad0275e6692397a16e3e70f933df1fe526a1d6024b8ba66d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "20",
+          "20",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

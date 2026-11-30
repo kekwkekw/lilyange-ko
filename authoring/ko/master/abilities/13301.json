@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "fed9741c4e73a21265b481e8dceff55a255e073e84e1194a2131f0c775e1ae2a",
+      "source_jp": "リバーサル・ロジック",
+      "source_sha256": "35599c85b6f7b833d07280ed0b8607cc68b4e855dbeacbda106361d60a8f9056",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13301/level:1/ability_name",
+        "ability:13301/level:2/ability_name",
+        "ability:13301/level:3/ability_name",
+        "ability:13301/level:4/ability_name",
+        "ability:13301/level:5/ability_name",
+        "ability:13301/level:6/ability_name"
+      ],
+      "translation_ko": "리버설 로직",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "35599c85b6f7b833d07280ed0b8607cc68b4e855dbeacbda106361d60a8f9056"
+      ],
+      "observation_refs": [
+        "126ee5ad4654fbe7929ce78c80d3ba7291a562b5fed8b1c84df534c688bb5987",
+        "3aa1eae6393a7e3a1dec177450e2d61d5a61e3eda625582a8daa9d3a8af8eb37",
+        "73620b4cf08dee6e831ed85caaff46968c39b00fdc7450580d64a14ac420b8ee",
+        "8d8a287027f56ea3af6cfbe64847a1318e67d933a447bf86866e1c866ae4f2f4",
+        "da2af097015266293b814ae21618dc35f1493b4df7c224187b5db639f0ffe9cb",
+        "dbc4f350d8dddab3f56022b6aaa674f3d656484e4090468a00f735f65535a77d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4e458e15ca40914c7a23929cfbeab4353a1b9bfe03e754d9d40a48a15d4cd969",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n対象が攻撃弱化状態の場合、自身の攻撃70％分の追加ダメージ×5。\nさらに、自身の攻撃5.5％分の火傷を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "50b13abae915ba4cae5a01c43233cdd9f8a3825ee44c15afdd662e9bcc14e6fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13301/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n대상이 공격 약화 상태인 경우, 자신의 공격력 70％만큼의 추가 피해×5.\n또한 자신의 공격력 5.5％만큼의 화상을 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d636dcb234dc78e07219d8136525a3ca6c997b0ef43cd252b798d553f438840"
+      ],
+      "observation_refs": [
+        "116810945e41b0e4bc6aa754d117da0ceee7df208d3cec338ec23a161960a059"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "5",
+          "5.5",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "023b425c14bba5ced9c4fe3185fb55c3a48607cb357508ecd929ba837429a767",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n対象が攻撃弱化状態の場合、自身の攻撃80％分の追加ダメージ×5。\nさらに、自身の攻撃6％分の火傷を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "8e0d6cf57c608d4ffec74abd87e9ccef5acb77c0db49ca51cfc3c67280b57d83",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13301/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n대상이 공격 약화 상태인 경우, 자신의 공격력 80％만큼의 추가 피해×5.\n또한 자신의 공격력 6％만큼의 화상을 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d636dcb234dc78e07219d8136525a3ca6c997b0ef43cd252b798d553f438840"
+      ],
+      "observation_refs": [
+        "4d4b128adf08330787f6201f7edd01def85f2e00026b58c69ced92e305a8ee10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "5",
+          "6",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4b00cf0d05e273e164eb3bf2ed6ead85c68e381f529178341ef663d83ab895b",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n対象が攻撃弱化状態の場合、自身の攻撃60％分の追加ダメージ×5。\nさらに、自身の攻撃5％分の火傷を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "2ccd83818f0f6c90ce99b183b31f676b6246738223be0e9c6111b8e2599df11f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13301/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n대상이 공격 약화 상태인 경우, 자신의 공격력 60％만큼의 추가 피해×5.\n또한 자신의 공격력 5％만큼의 화상을 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d636dcb234dc78e07219d8136525a3ca6c997b0ef43cd252b798d553f438840"
+      ],
+      "observation_refs": [
+        "7f0f554367fd2e4b2a7b2adbcbec1b39c5194574b73f2102316f2ef9145b3d1b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "5",
+          "5",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "87bb2294908d7577b0be52919678d12e2dcd470e00d68ac10f2334dbbe6cf3a7",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n対象が攻撃弱化状態の場合、自身の攻撃100％分の追加ダメージ×5。\nさらに、自身の攻撃7％分の火傷を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "3c9d44ce3a8fb505a9a494c648eb87d8c737d8aa9c2fa918d00a5813f5fd5eb5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13301/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n대상이 공격 약화 상태인 경우, 자신의 공격력 100％만큼의 추가 피해×5.\n또한 자신의 공격력 7％만큼의 화상을 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d636dcb234dc78e07219d8136525a3ca6c997b0ef43cd252b798d553f438840"
+      ],
+      "observation_refs": [
+        "85caa86ba878acd753d16c66afdb8e8e5e954325ea8ec5768cb7d0b0906d6b32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "5",
+          "7",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9dc7dad81997acbb0b078051bce460f24ad69eae5d40e758566ab95d38976e88",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n対象が攻撃弱化状態の場合、自身の攻撃90％分の追加ダメージ×5。\nさらに、自身の攻撃6.5％分の火傷を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "4adb2f65ca32cd001797de5bd5c9f3756d9560a7e99b44c2ee1db3729567ff9b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13301/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n대상이 공격 약화 상태인 경우, 자신의 공격력 90％만큼의 추가 피해×5.\n또한 자신의 공격력 6.5％만큼의 화상을 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d636dcb234dc78e07219d8136525a3ca6c997b0ef43cd252b798d553f438840"
+      ],
+      "observation_refs": [
+        "9427b5fd0906cb07603e86246180678e2165d4e8bb4fa1e5ef5516aea372bc5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "5",
+          "6.5",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a3e47564001e4a3f3debd9c6cc73c17937c5befaf42597fa9b3978839394fb34",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n対象が攻撃弱化状態の場合、自身の攻撃50％分の追加ダメージ×5。\nさらに、自身の攻撃4.5％分の火傷を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "5ab78c66b03e8529bb462c033eee2c6e89713a7712099976e62d80855c5a407f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13301/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n대상이 공격 약화 상태인 경우, 자신의 공격력 50％만큼의 추가 피해×5.\n또한 자신의 공격력 4.5％만큼의 화상을 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d636dcb234dc78e07219d8136525a3ca6c997b0ef43cd252b798d553f438840"
+      ],
+      "observation_refs": [
+        "f169cb521c42c0f48b9cc2e0c8ce5cf1e2c9868f8da336a58d0b3375bbf0301b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "5",
+          "4.5",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

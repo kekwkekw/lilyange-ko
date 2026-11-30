@@ -1,0 +1,553 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "afaa43e4d659f558158bb69585a82d1d904740efdf634020c1fb41b1de7335d9",
+      "source_jp": "ペズドラド・ディフェンサ",
+      "source_sha256": "a5d07ff88940f8ac0d4e05526f452712189b343b467c1f89c3b6f1e4ef3b1985",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11142/level:1/ability_name",
+        "ability:11142/level:10/ability_name",
+        "ability:11142/level:2/ability_name",
+        "ability:11142/level:3/ability_name",
+        "ability:11142/level:4/ability_name",
+        "ability:11142/level:5/ability_name",
+        "ability:11142/level:6/ability_name",
+        "ability:11142/level:7/ability_name",
+        "ability:11142/level:8/ability_name",
+        "ability:11142/level:9/ability_name"
+      ],
+      "translation_ko": "페즈도라도·디펜사",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a5d07ff88940f8ac0d4e05526f452712189b343b467c1f89c3b6f1e4ef3b1985"
+      ],
+      "observation_refs": [
+        "069bb596849620187477c9fbe94b737abf2fdea023f686fceb76ac75ece53612",
+        "0cdcd0e0b71063e13c21bb18abaaa7671c21f7e8e63eb6e2b14eebe1a90a9513",
+        "2bafc293834191d8d8c9132c7403f65b788db2e86cbec75b29bbb6b6984605a2",
+        "39f07f4d7992aadce69a929d9d87266797d022a8350d7bb6cbcc547862203747",
+        "46f065a5f033a935b6fe11d58b9d72d05965974303c063e05fdffd6dbf2f372f",
+        "54b6708cdc442317d25d150e19360c69bb683574e9e6db65ccf2abc15760fc6d",
+        "5c1c01de50a3debf0bd965d6a1d3378e3b5786b354c31475a7643e85ec78caaf",
+        "68306e73ffb0ac84906e3a0765b9a413341acbbfe79dfed74a8a7ea71eaaeac6",
+        "822343f8749c7d26738e3188501763906a6ff1fe86a01469162ce9a6fe99b67e",
+        "f2e2444824b6a9514395bcf99708e3ab47e0bb5c565813e3ee43d56aca50f2db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fe9becfefcc2cc0908a2061229336258d6209b0b06f8542245d6bac6b23e0ca5",
+      "source_jp": "戦闘開始前、自身の防御を敵の数×1％アップ、永続。",
+      "source_sha256": "f4c3be3c0a6c6f853549c61c3059db6a91b5f8262535e6acf70cd0ad70d81698",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:4/effect_description",
+        "ability:11142/level:5/effect_description",
+        "ability:11142/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 방어가 적의 수×1％만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "921def58481ec8abd928d89530b2e3c7b4c19e0cb63e935bfb24ae5c7493d2bd"
+      ],
+      "observation_refs": [
+        "2048d18b8d09760d044532d66a253880998a28612d7f43ccee4a7803c7097490",
+        "61891de752e2cde810772e33beeb9ebcfb690e2b930039f10f81d24330aaf1ac",
+        "f9797528b3f27820eed94a31c5ca430855958c34fec20e42cfa4b890bf792eb0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aa47b32dd90780d1cfb5d269d86ee72a59e9c0befadcabc27bdf81bc101fc052",
+      "source_jp": "戦闘開始前、自身の防御を敵の数×1.5％アップ、永続。",
+      "source_sha256": "a0553c6de07267477f98a5e12a6e8b093f956f83f7cc8f2fa0297d4594c19843",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:7/effect_description",
+        "ability:11142/level:8/effect_description",
+        "ability:11142/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 방어가 적의 수×1.5％만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "921def58481ec8abd928d89530b2e3c7b4c19e0cb63e935bfb24ae5c7493d2bd"
+      ],
+      "observation_refs": [
+        "559d1a2d8a3869bece633fe40c27b803decd67d65847b268b3e9045634ac510a",
+        "a7825692f0398f866c866f0ee0b763ade78913d772f80a64f19af57260e4652b",
+        "c2d72e73bd57b80145ab5e687a35642d32e6aab9ff55adc683a6c3505ffff6fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0867c9f1b52b5558e07a6569655fc52208ad59f904de356b5a85780f173c2e6a",
+      "source_jp": "戦闘開始前、自身の防御を敵の数×2％アップ、永続。",
+      "source_sha256": "6c4c6038646371422e366ea1eb795208befbb1a7de0846d01523ed80f53f9e91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 방어가 적의 수×2％만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "921def58481ec8abd928d89530b2e3c7b4c19e0cb63e935bfb24ae5c7493d2bd"
+      ],
+      "observation_refs": [
+        "7dafd03d5f2f143da03847cce2ff930ffbb866748cd473384b9b14122d9e8837"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b013f0775134edf40bf34e064d3d23b308df52d24bc9aa4dffb2c37ebeeed303",
+      "source_jp": "戦闘開始前、自身の防御を敵の数×0.5％アップ、永続。",
+      "source_sha256": "0a846feefc090292acb9f32191350755444b506d29a03a28df818bd7eb130d45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:1/effect_description",
+        "ability:11142/level:2/effect_description",
+        "ability:11142/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 방어가 적의 수×0.5％만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "921def58481ec8abd928d89530b2e3c7b4c19e0cb63e935bfb24ae5c7493d2bd"
+      ],
+      "observation_refs": [
+        "8d3280f1651aad5539b85d9212bd880691d332ffe5689335d86cc424e5549a9d",
+        "9d7983f6953eed0f5280533cf5c7d51cc15aed4f75b28c42f5859c7a44baabd8",
+        "a64351e1a1b07dc7a9d233226af55ef755867f1788d2b68c744a8478a44cb78d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9e71c79dc74efbd4b8eae1e23948a6eabcba0f96034938e4df453768f53102be",
+      "source_jp": "通常攻撃前と被ダメージ後、自身の防御+2％、40ターン継続、重複可。",
+      "source_sha256": "54e9e09eae90d4a0644b48cb90154ea819d266592aca314d60c2abfc32f3161f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:1/effect_description",
+        "ability:11142/level:2/effect_description",
+        "ability:11142/level:3/effect_description"
+      ],
+      "translation_ko": "일반 공격 전 및 피격 후, 자신의 방어 +2％, 40턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e5e862ba5e1b458e8f9564be79e9c5e63c99b6c4309ea1634dd774486eba5c"
+      ],
+      "observation_refs": [
+        "08dc6dc696130006ca577cb41110a123c116a8af70c0e216aa6e2f298f5472b6",
+        "2b8dfcd0a38fc3c616b203b927226f939f0c33e453920504eaefefc448f1bec2",
+        "7200acf87291b9e9828bbce5ded63dd1eaa20526638221d57bfa10082499b6f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a5fbf3b72bb5ca3e1035324c04865fd794e95167bb8d07dd2b613abae4eed161",
+      "source_jp": "通常攻撃前と被ダメージ後、自身の防御+3％、40ターン継続、重複可。",
+      "source_sha256": "3c72e2d046442da0b5cfe7d6163041988445276185ac17205a32ad7c65dfecf5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:4/effect_description",
+        "ability:11142/level:5/effect_description",
+        "ability:11142/level:6/effect_description"
+      ],
+      "translation_ko": "일반 공격 전 및 피격 후, 자신의 방어 +3％, 40턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e5e862ba5e1b458e8f9564be79e9c5e63c99b6c4309ea1634dd774486eba5c"
+      ],
+      "observation_refs": [
+        "2763eb79bd91c091f7c1fa047196ab9b4abfc1f48f315062231d45d40c3d25a9",
+        "2b7b5d99b036d3e28d70bc60debf6f9a0cd0cb8635aba479b75644999ea368ea",
+        "c1f38c96751df39c10dd2a0ad39e0d73b0b5bc6447aca14454dad2c38f78d0fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "734148fbda385653ecaf81013d4fbe99b5f641cf815014f17aa354982097d19e",
+      "source_jp": "通常攻撃前と被ダメージ後、自身の防御+5％、40ターン継続、重複可。",
+      "source_sha256": "8b3758b3cd7a9d9601f3d488c6b27f21aceac0a0d5f48155fbc5fe14187035b1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:10/effect_description"
+      ],
+      "translation_ko": "일반 공격 전 및 피격 후, 자신의 방어 +5％, 40턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e5e862ba5e1b458e8f9564be79e9c5e63c99b6c4309ea1634dd774486eba5c"
+      ],
+      "observation_refs": [
+        "954adbbcce9e5bef432e97fb4f8facb3c64b8ffc52086ad135f388cdc7b2dcf5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "629e56ed28315b47d027d9bdc48791a3ed83bf3fc26f12152a3484545b053f8e",
+      "source_jp": "通常攻撃前と被ダメージ後、自身の防御+4％、40ターン継続、重複可。",
+      "source_sha256": "0ce0526931c4615a1fb992fe61b808cad951fa736924e5b92cc63245155f6dcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:7/effect_description",
+        "ability:11142/level:8/effect_description",
+        "ability:11142/level:9/effect_description"
+      ],
+      "translation_ko": "일반 공격 전 및 피격 후, 자신의 방어 +4％, 40턴 지속, 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e5e862ba5e1b458e8f9564be79e9c5e63c99b6c4309ea1634dd774486eba5c"
+      ],
+      "observation_refs": [
+        "b8c5f31cbd1be0261e81f5e377b7b55ad32c93f4437848075f81902d0f6facfd",
+        "eda2e61bed7abdb1256dda97159132037c958442fe3995dd0d5285cc99eea888",
+        "f998a411e23151004b935f87dff1902b329641263a32d8371b04798dffa7c623"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d359942612533c5a8359c956327b63f7352db316b0674a4850c003766d92d400",
+      "source_jp": "通常行動後、敵に自身の攻撃38％分の通常追加ダメージ。さらに自身の防御140％分の通常追加ダメージ。",
+      "source_sha256": "5cef0bf4a1c85a5dfc72cc7633a647a78e15c8f889ea265162626ebbdc980331",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 38％만큼 일반 추가 피해. 추가로 자신의 방어 140％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "11d891f349234bbc52ab59c7e72c030f117c9022e41016d8cf874921b313a98a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "140"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "74a34bf526e927bbedb492973f2d78957f2e25d3124c0adb51d19de7ddab127e",
+      "source_jp": "通常行動後、敵に自身の攻撃32％分の通常追加ダメージ。さらに自身の防御110％分の通常追加ダメージ。",
+      "source_sha256": "8dad9bff1fe22d88f32d5f3ff1340a2fb3ad1eb4b363c5e3827cfe396ca0d517",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 32％만큼 일반 추가 피해. 추가로 자신의 방어 110％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "1a9f89e43fabf5e1676a659f7204b4dcd5e74b41b050cad2a879c9fee38f599d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "110"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "58a5c43a7838579191e4f4b69835d2d64b078a80616d1790b0161717db5c145e",
+      "source_jp": "通常行動後、敵に自身の攻撃50％分の通常追加ダメージ。さらに自身の防御200％分の通常追加ダメージ。",
+      "source_sha256": "33d828e3ab7c04ed25dc478208d80827c4425abf6ea295e55a67e7d56622fdcf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 50％만큼 일반 추가 피해. 추가로 자신의 방어 200％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "7db811e6c2b3fdecdcdb9e83f860540ec0d7eb050eed264ef29d23f1e1c4f32a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "200"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "58b8dc8829639d75cef2b6311552a0f625a740e0118c31e594e7ef8ed03312e5",
+      "source_jp": "通常行動後、敵に自身の攻撃30％分の通常追加ダメージ。さらに自身の防御100％分の通常追加ダメージ。",
+      "source_sha256": "83f8030852bb69da811e73f2649465d51be7670d5566470fe4c953570ef9d7a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 30％만큼 일반 추가 피해. 추가로 자신의 방어 100％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "80dbf69496990e9ef1a64e3ff0a78cad91619be1ed7fde22b01afac114b69fa9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1b7352253b9f75e8db8987764e8f85d358587d84a9bdeda495f25f71077f2756",
+      "source_jp": "通常行動後、敵に自身の攻撃34％分の通常追加ダメージ。さらに自身の防御120％分の通常追加ダメージ。",
+      "source_sha256": "98c67b0023058587c6da10f16ee8223a7f5dc44eede421c8d2147948a682b797",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 34％만큼 일반 추가 피해. 추가로 자신의 방어 120％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "9414d12bef0aa6a739b78f187332b97758a49d1da6879facdcd402d92e6ebf9f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "120"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e79b214753ce0fc818b71eef541769cab696a4507fd03803004b0f92dbb5fa8",
+      "source_jp": "通常行動後、敵に自身の攻撃42％分の通常追加ダメージ。さらに自身の防御160％分の通常追加ダメージ。",
+      "source_sha256": "7067edda91bce76a17685667514afb1427f947b8f6423adb1624470073601b43",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 42％만큼 일반 추가 피해. 추가로 자신의 방어 160％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "a6f12014e47d428c859d9b203df1b6c3a71b564847abafbddcc43c4b4bd98ae9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "160"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8c513ead4e61b09e23f15e0205bb316fcc90d0ec7fd913bd821adf2542229902",
+      "source_jp": "通常行動後、敵に自身の攻撃40％分の通常追加ダメージ。さらに自身の防御150％分の通常追加ダメージ。",
+      "source_sha256": "d95be278a2199c1a1ad44c4bbb31ce01a8304de41e18281e5c67e3259943aaf7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 40％만큼 일반 추가 피해. 추가로 자신의 방어 150％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "a9b0c90b7b9c3e35d761828bed772b37935d3e89c35f9592022989d6432c2bad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "150"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "71881f5c2e4bd9dc59049fdcc23bf8afc19727d429558d00ba8d0b9baa92bf13",
+      "source_jp": "通常行動後、敵に自身の攻撃44％分の通常追加ダメージ。さらに自身の防御170％分の通常追加ダメージ。",
+      "source_sha256": "572e1e10c3abaf2b03a80888e29eb18c4730942b488acb2d13e6abd9350d37b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 44％만큼 일반 추가 피해. 추가로 자신의 방어 170％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "b1bbba3646c984e62f9da064e45bb8d37476291e524e646c4f4258c053d8f764"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "170"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3491d9b480c18a546e2774ed5f3e69bbf9669634e46cbd2061893a42d135d7cc",
+      "source_jp": "通常行動後、敵に自身の攻撃36％分の通常追加ダメージ。さらに自身の防御130％分の通常追加ダメージ。",
+      "source_sha256": "d98a027dd941ecfe3c6894cc231a1fd2c463f0095028e8529e3e480b1721b37d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 36％만큼 일반 추가 피해. 추가로 자신의 방어 130％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "d9b7c8b3fc27a0089213524ed70761464c61d678daf331823f4557ddb12c75d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "130"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c544d4256ee976a24e4088d0fbd7f30932385acb4f3eb48e60a31a6545cf7999",
+      "source_jp": "通常行動後、敵に自身の攻撃47％分の通常追加ダメージ。さらに自身の防御185％分の通常追加ダメージ。",
+      "source_sha256": "30c885d872527872e81dcb1d0b68db949806c137993dff490ce9f95c4e454566",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11142/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 47％만큼 일반 추가 피해. 추가로 자신의 방어 185％만큼 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7ee687fb908090bf05294130da1b532d69b92906a1cf365f8853cd913a2e4e54"
+      ],
+      "observation_refs": [
+        "ff6d696ab1bbd95eec7104bd36a1b58fa7f62ce9869fb2866c0aa172edc752a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "185"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

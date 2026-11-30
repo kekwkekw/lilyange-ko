@@ -1,0 +1,744 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f733029e3d32ac6b0aeb8309fa01dbcc198df1c58b1b6611301f76966ef262be",
+      "source_jp": "おしのび遂行中",
+      "source_sha256": "c2e3f5d725659b72633c57788ef2544553c6c8f259d1653f14d8e14a4245a3bb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15252/level:1/ability_name",
+        "ability:15252/level:10/ability_name",
+        "ability:15252/level:2/ability_name",
+        "ability:15252/level:3/ability_name",
+        "ability:15252/level:4/ability_name",
+        "ability:15252/level:5/ability_name",
+        "ability:15252/level:6/ability_name",
+        "ability:15252/level:7/ability_name",
+        "ability:15252/level:8/ability_name",
+        "ability:15252/level:9/ability_name"
+      ],
+      "translation_ko": "남몰래 임무 수행 중",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c2e3f5d725659b72633c57788ef2544553c6c8f259d1653f14d8e14a4245a3bb"
+      ],
+      "observation_refs": [
+        "265b8e0c28e614ad1fb7a038a19f4a30d84910ba1f94717abc87e0b430bcc082",
+        "2fdc5abc443c62b2c8bae145db67b46fb8810f3e7a340d8f0f9b916dcc2da8e9",
+        "3842b06f08878dc45b872a84c9468c68d4ff81d6ac0a5a79932ef65720b3a425",
+        "45dc637398000bd7af50abe6792a748291653ad6523b037bd6985b620c1de103",
+        "4b6b433c3e9ea9b410bd64f3f67264216236563090e961c8f7db24e71cf08da6",
+        "5a6487ca9d6bb48af1280236fbe2b6c3ca31eb39bc932f41b23687591d3241cd",
+        "5ce590f2dff4c0dbb35d2c46ce93b94c1c54a9c66262027e35dd63391a5d3dbf",
+        "c55cd8ad63f40f12a87c8235acba2cf18908f498dbe918b2df100252317a403d",
+        "e7d09c7248db1852730eaaefcfd996db445d5377bb712a55c54b5234c50c5c89",
+        "ee0f29a0e30764d7ffd5100228365cade18b725156099dc34961d2721f47ca1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "da740c85bd4104c51940bd2d488dbd39794f18999ebfe81783c602c77b3f9359",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。7ターン継続",
+      "source_sha256": "ef95450351b188708ce59b48b702aea71a8294846f67de2e354da5e6576212de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 7턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "26c0887bb9b2707b7278f756712b5626a4927a96c59ca4bb9986f5df4ed56019"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d2f7ec0c24de93fac93a0df7808b90ee6d10a6cc6083461846e6155c9f68e609",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。8ターン継続",
+      "source_sha256": "c2285e8733b944a6a808691f184e2b0775e3f3b8d8c7ace634dc5157d74fcb24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 8턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "5ca779e1ff583b23c6ee5630bb6775df9209c41c1f5a790197bd9e2129baf8d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca89b680e95591b5db02d52891ec382f4381ce02c437e2eac3d737e53ff37528",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。14ターン継続",
+      "source_sha256": "a3af1212f811327fc979e8895dcc3bbebeacaf8609225f16b7eff668d4dc6bd1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 14턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "5f8791b728c2264eadf2f06b8e825df42f7ad57b22b17f27d1e0bcb05ed5d133"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1510f2a7ec5ed3ce8082a4ed27bfc8f6b782d70a4985bccd2b8cbe16fbedb5f8",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。10ターン継続",
+      "source_sha256": "3e49392cc50b24f64f57b94e43e3e64aa4e52d2180da7c75bb1ed6ca49b2eaf1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 10턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "8b9998caab412d45873ccd6b262c127551be04454a4369df8665e9ba545b96e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2dab4e36bbec9cc83858f3cfa62c9a3eff211d6c75e1771b36e8e0dcaefbf4e1",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。6ターン継続",
+      "source_sha256": "5b053d37780bd61964b8851a0f81f6187305e91b86ee4e46a5817b868160b480",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 6턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "9567497e9695e551f2ad376de21fe19f79d027bb7bcff07c1b43c40cfa29c1a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8810dc28dbf93b05ea7c3a5d24cf5faf800fb845c292cf8292bd0596a677d675",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。11ターン継続",
+      "source_sha256": "ad9a9faf3115a09d0644945a4be69f24faba8c350376db1d1be3130c7b7fab72",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 11턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "c243c683e7bc7d80c8a8c95870773081f669b0d4e0c7d8e359d954db54ed469a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7d14358d204a626fe10b9419dd90fb0f7550dd437d383d7a417d8fd42fbbd7b3",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。5ターン継続",
+      "source_sha256": "66042dc9b573f11b09e35ff0151116f74e2c71140c55b109c04dcb5418e3e46d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 5턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "d7bb77a20239224ef1dfdae106d31dc8dccc12a8ee0262d65684f0e3029189d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7e71455b8cb1d40146264cf4a1e4648ea93752ae71cebb42580ec4a49569097a",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。9ターン継続",
+      "source_sha256": "dddce6ec792db70844241d3fe0318b0af39213181c35f9596053dd904ccfe122",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 9턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "dcfeb865ed93ffa982be227e4a2a7cc6ee753cea4cfa21af707ab58756b87c94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f6a4247b3072e1746f9773d0aed90a7068df36f45359ac8060111a2af8faaae6",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。13ターン継続",
+      "source_sha256": "bebcf9bbabf61ae951993a43af6048900249789473058a787bc8c00697ea7607",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 13턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "fcac53f62e955e19dc4c3235a061837ca94e8ea814edf899524b251e2fe372b9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "13"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ac70ca235335a2804e6f392851e9c3c3a5052dfa80dbcf8ad8747168ee76d731",
+      "source_jp": "ラウンド開始前、生存している味方の数が2人以上なら、敵全体に魅了付与。12ターン継続",
+      "source_sha256": "f167b9457cf219aa9f7fd543e14e1581d7c7d67c331a840c119270ea823f8983",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 생존한 아군이 2명 이상이면 모든 적에게 매료를 부여. 12턴 동안 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67519aa13576c692acaca7e0d850607bc11ee74ded5a6e518dc49c4c4a9e14c3"
+      ],
+      "observation_refs": [
+        "ff10b269d0d6c0adb37c4e10716d07c46c28a1fa4f22b24054efbe44400560ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b6d70b3c2c4818bb2e63bfaaf250243492145ede178515eb4b8b9d01331f82d9",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+70%。99ターン継続。重複可。(最大500%)\n・自身の会心率+17%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "c066bb34e45bd958ca774033a2e92b0846951693fe4f348c3348969352f29be5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+70%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+17%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "07d240bccb58da2839cb1e8d6bab987ba69104de564a068f998d2800352f62f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "99",
+          "500",
+          "17",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "33e157898cc5da7f541c7b73f931ad8ac30b2388677d88425deeeab6eb115647",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+40%。99ターン継続。重複可。(最大500%)\n・自身の会心率+14%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "3befbfa41e88b6a6502a9cb1deceb18879c5c538ddd718b1471284331d60572c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+40%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+14%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "50a133997367626a90f0474f265dc0ea272f7a7052b142a011c0bfa80af6d292"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "99",
+          "500",
+          "14",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "beffd81a5c8701b3d9347943d167d645b22166e36217b66e7eae4837a05fd9f9",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+20%。99ターン継続。重複可。(最大500%)\n・自身の会心率+12%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "b681c8bbb534bc470c8c17b79e9f45d736464e93d2787e02c837f0c9a35cdf77",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+20%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+12%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "5d731ab01cd30f517902ee1b6cdd3eeb4cc26884a3f616a16eeb973ae9cf69ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "99",
+          "500",
+          "12",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "090540bba8b2cbe28b0bdedd35866aa7520c211999946db6e7aa5501e24c57eb",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+10%。99ターン継続。重複可。(最大500%)\n・自身の会心率+11%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "e760050929648727191a8239daae43e16ffb29b0846f54162bd34e6f5907029c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+10%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+11%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "670f946579d87c6fc6293628b71dc6a903b2d8e278c62ef84acafcd9fd1a708b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "99",
+          "500",
+          "11",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "78298aee489806a22db93718cc90be9433422d6726af122b3ea6db565746129e",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+30%。99ターン継続。重複可。(最大500%)\n・自身の会心率+13%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "ab61434dbf57a0b639fc0137f15e9ae18bbbd97237977d575248ff69b3007550",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+30%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+13%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "7261f820177ae91fa3b4e3d6e4bff6fdd18529ff8225e4b521dff36a4b3b8065"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "99",
+          "500",
+          "13",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "916f6b728f5304bdba7ba0d329094d474411a98f65a4e35c7d1bef4f30633c60",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+80%。99ターン継続。重複可。(最大500%)\n・自身の会心率+18%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "ff43ca3d1330b881824aee9b5d4f3bd328da5387175f2e12301dc58e8dca6af2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+80%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+18%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "9e1613193af9a6659f8b2cbd1402ef0701e82446ec630e9ec6fd17c18242f5ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "99",
+          "500",
+          "18",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2c7d9b616599f8783f9ff0951c09aa5e36da62770478b53bade716500d494f79",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+100%。99ターン継続。重複可。(最大500%)\n・自身の会心率+20%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "2f0ed5eb897a1c7f3f405615a6b98dbc161c3133cc3b86a9aa1383533a55b1cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+100%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+20%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "a7dbc3b2ee6bcf2e5abb9c0871a4877156c2d2f53406465e7f18d34ea66cbf88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "99",
+          "500",
+          "20",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9b13d5d00571fa6ce391938ff03f70716fb0444ca735513c469650fdd8af33a",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+50%。99ターン継続。重複可。(最大500%)\n・自身の会心率+15%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "414f40ad0d6cfac9eac435136936dd231bd4d09e29166aac6903a494d6902039",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+50%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+15%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "bbd64f66a2a2dc5f3d366ece88fcbc438386684df82914c83b67ccfd1faab7a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "99",
+          "500",
+          "15",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "85671a6f971bb8f689dac268a4e7fe2cef0025c1d1c40743cdab59114f62d4f9",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+90%。99ターン継続。重複可。(最大500%)\n・自身の会心率+19%。99ターン継続。重複可。(最大100%)",
+      "source_sha256": "9797a920964dec1771a1c3350ffad7e5134f62430d4b08cade373a236835b4ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+90%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+19%. 99턴 동안 지속. 중첩 가능. (최대 100%)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bc3ac745045d232471c68202b819553e8c11e2730be6f37951573b141b9fe765"
+      ],
+      "observation_refs": [
+        "c381b3558d45f66fe7901de609675fa14eef5dc5e0ab4254996b1b278bad6372"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "99",
+          "500",
+          "19",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "43220b823b57584b6c18b2de7ba31548b261d401e848d327c7ce476e9276f2dd",
+      "source_jp": "通常行動前、以下の効果を発動する。\n・自身の攻撃+60%。99ターン継続。重複可。(最大500%)\n・自身の会心率+16%。99ターン継続。重複可。(最大100%)\n",
+      "source_sha256": "2d78a0b21427ce0044974c04a03054235c414e319b7d4cf40c127f16199ceb77",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과를 발동한다.\n・자신의 공격력+60%. 99턴 동안 지속. 중첩 가능. (최대 500%)\n・자신의 치명률+16%. 99턴 동안 지속. 중첩 가능. (최대 100%)\n",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "152d6dd0f48837ba151cbd643795d0c57b727c219fb9076464ec21753f3067ef"
+      ],
+      "observation_refs": [
+        "ec7ab874966a439e99c20eee7b9b6bc8bea7eef8b7c7df5b4bf393f63836fdf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "99",
+          "500",
+          "16",
+          "99",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d594c2eb066f6ac6f8f71647d9a707801ed06d418be4d1f0ee7c204369ab2292",
+      "source_jp": "被ダメージ後、自身の能力強化をすべて解除",
+      "source_sha256": "ad11e8f6c1a55fe77d5872eaec9cc13870916f04730a989e4410df6554744ec6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15252/level:1/effect_description",
+        "ability:15252/level:10/effect_description",
+        "ability:15252/level:2/effect_description",
+        "ability:15252/level:3/effect_description",
+        "ability:15252/level:4/effect_description",
+        "ability:15252/level:5/effect_description",
+        "ability:15252/level:6/effect_description",
+        "ability:15252/level:7/effect_description",
+        "ability:15252/level:8/effect_description",
+        "ability:15252/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 능력 강화를 모두 해제",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad11e8f6c1a55fe77d5872eaec9cc13870916f04730a989e4410df6554744ec6"
+      ],
+      "observation_refs": [
+        "1006383cfc6d4a2ae0230e36233c6674f19baddf00b5e262e125f01f801150ec",
+        "19d2372a967029cec08be809b4981413bcfac8dafc7d47364285c13e1a1bc079",
+        "49d03674353595180a1eb3924284a7d913d33592280bbf30dc21bfaf3b9e3bac",
+        "4f8a9468fcdc9431543455d755ac7226b5cc091fa47e0743e29700d0ae31fbfc",
+        "5060e0bbf9d5672d1cebffe0a81f4e1d63e19812a2864c971cfbe9232d53d290",
+        "90e58814ee1501673cfbdc4bb181ff81eaa62d9eaabf6214222f5cdc17afdf1b",
+        "c6909f5a0abed712c534c4db2b0e600911f36b38fb1dfa7843d4b3a498614c12",
+        "d21f9762f80a188664df5885d4833da2e034e74a967beb1fbc9842b713ee85f3",
+        "dd3608dee73d724742b0e75fed71bc7cde22f130f0976806f76069245a4bc873",
+        "f9035badd53fd26c3deeb444eaf010ddd45ef8a0850676ad62f042e2d81ad394"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9d1c8d6f86e2a042468d70754639915d6e0f61c02a0191d1de61763fac8511c5",
+      "source_jp": "能力強化解除\r",
+      "source_sha256": "fd749554be38f2e23b5f22baff1f553eabebe315d941559e5b7caf7b49a49922",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15252/level:1/effect_name",
+        "ability:15252/level:10/effect_name",
+        "ability:15252/level:2/effect_name",
+        "ability:15252/level:3/effect_name",
+        "ability:15252/level:4/effect_name",
+        "ability:15252/level:5/effect_name",
+        "ability:15252/level:6/effect_name",
+        "ability:15252/level:7/effect_name",
+        "ability:15252/level:8/effect_name",
+        "ability:15252/level:9/effect_name"
+      ],
+      "translation_ko": "능력 강화 해제\r",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fd749554be38f2e23b5f22baff1f553eabebe315d941559e5b7caf7b49a49922"
+      ],
+      "observation_refs": [
+        "1dec4202d76ced8a30bd6e5fdc639e61aacb07dbbdac38bf6bd3884e8441e47c",
+        "1e366fd041b8409a4b07429fa4ef40a9474d97c9c12212395a781d770685f980",
+        "30f7ba026def86354fb74ce6a281d8c1c8be52a6164e4c2ba544f255f5442625",
+        "455bfe38ec1d5e34083551cfa267aa349a4e434d2cf5a052f719a985478abace",
+        "619cca56ae0de15ca22a4748b1649f89ba1d22040620636341c63904ba8fb0c6",
+        "a05d0f6719e1ff7cdeee8e9887520cc3679fd454936f64d485587e5c9a685871",
+        "aaf7d4cac6b57d630b7ed5aeafd5bd52f0f9795666cea9eeea63bc8acad39bdb",
+        "d1f63883adef6cc7b617afb792b3f9beae47e0c7a473eddcbbed8f1b5457c284",
+        "f33942adb98dbd4cf7009f45568ed7ec86b12d7629f7ebc0e1e9dd74e6612a66",
+        "f64ae24c558d94c1903061a922dc124f462aa71511444656902f25c35c954e8e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\r"
+        ]
+      }
+    }
+  ]
+}

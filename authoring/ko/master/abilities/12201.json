@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "05980e0f94390ff8cadaf9292309e7cc6eb4c99723c24c98cd9487979ff4a8eb",
+      "source_jp": "ノワール・ペネトレイション",
+      "source_sha256": "94e794fbecc6cc398553c5839d56525ada2d9c719f08dcab6aa3cb0ce45c2522",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12201/level:1/ability_name",
+        "ability:12201/level:2/ability_name",
+        "ability:12201/level:3/ability_name",
+        "ability:12201/level:4/ability_name",
+        "ability:12201/level:5/ability_name",
+        "ability:12201/level:6/ability_name"
+      ],
+      "translation_ko": "누아르 페네트레이션",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94e794fbecc6cc398553c5839d56525ada2d9c719f08dcab6aa3cb0ce45c2522"
+      ],
+      "observation_refs": [
+        "3db2f110bbfda0c33a9721f55e18b41da93b1588af43ac0262875a12f5a1e8de",
+        "5ecdbed9aa856f23c88651560b3f1102e745a312070def2dd6a00e96bb35f8d5",
+        "90e05a98f0f17eaf3b6c818ce0e1938a14e9957139aa2785d15997e0c0beaa70",
+        "9275c8791aec0945e29b18ed583df11cfb176cf999dfb54e1e04f43c0cf2b508",
+        "ba842d5bb6afdad91ffe55b2561c9c7fae533c596593a7e6cefdacb9ff8d046d",
+        "f1a1cd539c19bec6f71ae004a39ad270252225cb6d793c8510e92e9a0f0df7d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bee488f85e7ee02a0132f77e99ac7ff5b0bffdd3f788ac9933944447c058bd5e",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃80％分の貫通追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-12％、12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "d051aa6cad7e96d133213bee8aad4f7718e10c5ab0fae629dcf1465eca59b0ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12201/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 대상에게 자신의 공격력 80％만큼의 관통 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-12％, 12턴 지속.\n[쿨타임：16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b4f9387486b976942b9515dc05094dd4a4da56e855b1b1eb23b118faeb743fd"
+      ],
+      "observation_refs": [
+        "00fdcdd40fe72f2e35dff3f920b7a38f5dd807594d97f92683059b8b53ee0bab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "3",
+          "12",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d4d68b8ea47e12105ea51ecbe5832cd06f689261f9193f33ef8cfaa0484efbd",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃100％分の貫通追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-15％、12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "9168237864cab24847e427f1868319b47517ed0679a34d97ca7976ed67c8edcd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12201/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 대상에게 자신의 공격력 100％만큼의 관통 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-15％, 12턴 지속.\n[쿨타임：16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b4f9387486b976942b9515dc05094dd4a4da56e855b1b1eb23b118faeb743fd"
+      ],
+      "observation_refs": [
+        "759c6b6e29b7b901253b2033b7138b3532be28105939f4677449b1f23bde50ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "3",
+          "15",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc51c689ecf7eb04226f64038d96ab9497ca345d898af909a95ce873d589612c",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃50％分の貫通追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-7.5％、12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "ff39f0c719ca432152661240af9efeb8dd30eed32df1912169b5bfbeaa76b875",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12201/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 대상에게 자신의 공격력 50％만큼의 관통 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-7.5％, 12턴 지속.\n[쿨타임：16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b4f9387486b976942b9515dc05094dd4a4da56e855b1b1eb23b118faeb743fd"
+      ],
+      "observation_refs": [
+        "55f406d2ac12a26c4e65ad07875c5732fc158c591d43e2e32e09534bccd92f9d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "3",
+          "7.5",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3e41d1c10a47a0cc7842b8d1c9bc72ba0ae11b469fe65e23c3342b6214eaf256",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃90％分の貫通追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-13.5％、12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "b66e2e2ac468a3066cbdd762d28949b16de43d5c38c6b211363ff8e1b17836e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12201/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 대상에게 자신의 공격력 90％만큼의 관통 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-13.5％, 12턴 지속.\n[쿨타임：16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b4f9387486b976942b9515dc05094dd4a4da56e855b1b1eb23b118faeb743fd"
+      ],
+      "observation_refs": [
+        "96b690e3c06677e47eea520c67fc24dfed9f5539c6d527a11154856a129e3693"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "3",
+          "13.5",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0c6f9da4b5eaf91aa4ce192f2f56d4bd06c829d1dc8badaa4a51a3757ff768ea",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃70％分の貫通追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-10.5％、12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "720c732e47baaa7e06ea63cb2aefe670d44fdbcccee3f4ae1439100c14282c27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12201/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 대상에게 자신의 공격력 70％만큼의 관통 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-10.5％, 12턴 지속.\n[쿨타임：16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b4f9387486b976942b9515dc05094dd4a4da56e855b1b1eb23b118faeb743fd"
+      ],
+      "observation_refs": [
+        "ce874749150134cd47880fbd3615f3bff2ba21938ee2b4a2a02f3921e50029ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "3",
+          "10.5",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "860ccfdec36b5e803322d2b568adf979046c5965e0b0bca218b923ff18401c8e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃60％分の貫通追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-9％、12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "60bd3f203ac93782f2618d5b053728dd1a549659d4ae0e2b8fc447421247c34e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12201/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 대상에게 자신의 공격력 60％만큼의 관통 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-9％, 12턴 지속.\n[쿨타임：16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7b4f9387486b976942b9515dc05094dd4a4da56e855b1b1eb23b118faeb743fd"
+      ],
+      "observation_refs": [
+        "d35c310ab79b245f21415d5d946479880a6a2f055443d0b7b977ca256f2e8796"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "3",
+          "9",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

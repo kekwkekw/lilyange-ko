@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2fd0a98468fe9eccd726ad6095fd5e7c7a43d21911bbc0895a86097ba4ed814e",
+      "source_jp": "レッドマジック",
+      "source_sha256": "1a55c3963215b41ed4a041eb11e70852a1dd60f046de54aeb05c43c49694fe5c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15301/level:1/ability_name",
+        "ability:15301/level:2/ability_name",
+        "ability:15301/level:3/ability_name",
+        "ability:15301/level:4/ability_name",
+        "ability:15301/level:5/ability_name",
+        "ability:15301/level:6/ability_name"
+      ],
+      "translation_ko": "레드 매직",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a55c3963215b41ed4a041eb11e70852a1dd60f046de54aeb05c43c49694fe5c"
+      ],
+      "observation_refs": [
+        "2232c95f6bb96853e5d3f8ba6b05c1914299506a9a3ebea9cc673687c5bfa20f",
+        "2767d2cc6bc91372e8f434efbaa11adeaa7bb6dec07da8654c7e279a00fae06e",
+        "4dbfa4688cc59208837f203ddcf52b81c08b7bf278490b693566409ececa3508",
+        "5cfd02b1e246477848c121ffed2e9b889027021d2dbd03d1e1b83cd372347fc1",
+        "aa5b6a47075016f1f47a42564c05488275bea3a41748ea1e9a126f5eef7cb2e7",
+        "d24ef780d652d630a079f092fae6a08e3f94d42784066f3c3f00651be1afdad5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e22207e0a4a3fd430d3dd982d4cb8f993e3da7e6d2c1c0954aa3ef0281a7c170",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の体力を現在体力の20%を消費して、\n以下の効果を発動する。\n・敵全体に今回消費した体力量×6%分の流血付与。30ターン継続。重複可\n・攻撃対象に攻撃-30%。14ターン継続\n・攻撃対象に防御-30%。14ターン継続\n・攻撃対象に会心率-30%。14ターン継続\n・攻撃対象に会心ダメージ-30%。14ターン継続\n[クールタイム：50ターン]",
+      "source_sha256": "8071a2f979397bdbab8af546f6235365c59cf6bf0ea82b160e1fc1737973c344",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15301/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해.\n루나 스트라이크 후, 자신의 현재 체력 중 20%를 소비하여,\n다음 효과를 발동한다.\n・적 전체에 이번에 소비한 체력량×6%만큼 출혈 부여. 30턴 지속. 중첩 가능\n・공격 대상에게 공격-30%. 14턴 지속\n・공격 대상에게 방어-30%. 14턴 지속\n・공격 대상에게 치명률-30%. 14턴 지속\n・공격 대상에게 치명타 피해-30%. 14턴 지속\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18ee4f13739ce13701bfed2aab6b81063df84981096683de2fea65cbd0dbabf3"
+      ],
+      "observation_refs": [
+        "a0b9d422b33101fdfca4f633be880e43fe13416bcb1ca0c0d2ef010dc4592ba2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "20",
+          "6",
+          "30",
+          "30",
+          "14",
+          "30",
+          "14",
+          "30",
+          "14",
+          "30",
+          "14",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ec0bc5448230e545bbe725b6f76bc2f0b5cd09d0c635f6e9644c0f32108a0b63",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の体力を現在体力の20%を消費して、\n以下の効果を発動する。\n・敵全体に今回消費した体力量×5%分の流血付与。30ターン継続。重複可\n・攻撃対象に攻撃-29%。14ターン継続\n・攻撃対象に防御-29%。14ターン継続\n・攻撃対象に会心率-29%。14ターン継続\n・攻撃対象に会心ダメージ-29%。14ターン継続\n[クールタイム：50ターン]",
+      "source_sha256": "77de5a685f79a88b48689e1543333de1f8f71a7a8aa0de983d3ee6553f7c3806",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15301/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해.\n루나 스트라이크 후, 자신의 현재 체력 중 20%를 소비하여,\n다음 효과를 발동한다.\n・적 전체에 이번에 소비한 체력량×5%만큼 출혈 부여. 30턴 지속. 중첩 가능\n・공격 대상에게 공격-29%. 14턴 지속\n・공격 대상에게 방어-29%. 14턴 지속\n・공격 대상에게 치명률-29%. 14턴 지속\n・공격 대상에게 치명타 피해-29%. 14턴 지속\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18ee4f13739ce13701bfed2aab6b81063df84981096683de2fea65cbd0dbabf3"
+      ],
+      "observation_refs": [
+        "582b9cfa00977fe2666f3f41fcd63a48e58384ea505451df8fde69bf2c017674"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "20",
+          "5",
+          "30",
+          "29",
+          "14",
+          "29",
+          "14",
+          "29",
+          "14",
+          "29",
+          "14",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "56c33b3412214198596c0cb1fe71be5860003d7d42d6aaa407cbb275ebf92645",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の体力を現在体力の20%を消費して、\n以下の効果を発動する。\n・敵全体に今回消費した体力量×2%分の流血付与。30ターン継続。重複可\n・攻撃対象に攻撃-26%。14ターン継続\n・攻撃対象に防御-26%。14ターン継続\n・攻撃対象に会心率-26%。14ターン継続\n・攻撃対象に会心ダメージ-26%。14ターン継続\n[クールタイム：50ターン]",
+      "source_sha256": "1b564cd41bcaf24d4f45739304902ab4324fdddec3a2770c09072e7312b79316",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15301/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해.\n루나 스트라이크 후, 자신의 현재 체력 중 20%를 소비하여,\n다음 효과를 발동한다.\n・적 전체에 이번에 소비한 체력량×2%만큼 출혈 부여. 30턴 지속. 중첩 가능\n・공격 대상에게 공격-26%. 14턴 지속\n・공격 대상에게 방어-26%. 14턴 지속\n・공격 대상에게 치명률-26%. 14턴 지속\n・공격 대상에게 치명타 피해-26%. 14턴 지속\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18ee4f13739ce13701bfed2aab6b81063df84981096683de2fea65cbd0dbabf3"
+      ],
+      "observation_refs": [
+        "656d4781dc48e178d4a0f8803e9218d9c98f43fa5f231a4441542ab40ae3d680"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "20",
+          "2",
+          "30",
+          "26",
+          "14",
+          "26",
+          "14",
+          "26",
+          "14",
+          "26",
+          "14",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f33b5098d78ec78adfe2c722cb9188a31ccf8ab42358f2b90762e3175b1e1524",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の体力を現在体力の20%を消費して、\n以下の効果を発動する。\n・敵全体に今回消費した体力量×4%分の流血付与。30ターン継続。重複可\n・攻撃対象に攻撃-28%。14ターン継続\n・攻撃対象に防御-28%。14ターン継続\n・攻撃対象に会心率-28%。14ターン継続\n・攻撃対象に会心ダメージ-28%。14ターン継続\n[クールタイム：50ターン]",
+      "source_sha256": "58e80eda2e852076f51a1af964c6297918163cf918d44a7099d5c5d2f366eda8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15301/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해.\n루나 스트라이크 후, 자신의 현재 체력 중 20%를 소비하여,\n다음 효과를 발동한다.\n・적 전체에 이번에 소비한 체력량×4%만큼 출혈 부여. 30턴 지속. 중첩 가능\n・공격 대상에게 공격-28%. 14턴 지속\n・공격 대상에게 방어-28%. 14턴 지속\n・공격 대상에게 치명률-28%. 14턴 지속\n・공격 대상에게 치명타 피해-28%. 14턴 지속\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18ee4f13739ce13701bfed2aab6b81063df84981096683de2fea65cbd0dbabf3"
+      ],
+      "observation_refs": [
+        "6ca1ff6c015ed9356aacde54ea519f13f74294f724d6f6a7c13f150bdcf3033c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "20",
+          "4",
+          "30",
+          "28",
+          "14",
+          "28",
+          "14",
+          "28",
+          "14",
+          "28",
+          "14",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8426046f45b89c52483f1db792256d10a7b5a91076badfcb7b7b47f984fe1d43",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の体力を現在体力の20%を消費して、\n以下の効果を発動する。\n・敵全体に今回消費した体力量×1%分の流血付与。30ターン継続。重複可\n・攻撃対象に攻撃-25%。14ターン継続\n・攻撃対象に防御-25%。14ターン継続\n・攻撃対象に会心率-25%。14ターン継続\n・攻撃対象に会心ダメージ-25%。14ターン継続\n[クールタイム：50ターン]",
+      "source_sha256": "2e245f509c4e3b8a65c4ce3dde16a7b17291a619fb2f9d39310dc37fa2142d0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15301/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해.\n루나 스트라이크 후, 자신의 현재 체력 중 20%를 소비하여,\n다음 효과를 발동한다.\n・적 전체에 이번에 소비한 체력량×1%만큼 출혈 부여. 30턴 지속. 중첩 가능\n・공격 대상에게 공격-25%. 14턴 지속\n・공격 대상에게 방어-25%. 14턴 지속\n・공격 대상에게 치명률-25%. 14턴 지속\n・공격 대상에게 치명타 피해-25%. 14턴 지속\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18ee4f13739ce13701bfed2aab6b81063df84981096683de2fea65cbd0dbabf3"
+      ],
+      "observation_refs": [
+        "72e568ba63873a89e868638bd923f13c53ccdaa4f0d57c23594665edb414b1c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "1",
+          "30",
+          "25",
+          "14",
+          "25",
+          "14",
+          "25",
+          "14",
+          "25",
+          "14",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c303458b1f7492b5c484e1119be7cf43c25a15ffa9d4dcb99922353842d3ea80",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の体力を現在体力の20%を消費して、\n以下の効果を発動する。\n・敵全体に今回消費した体力量×3%分の流血付与。30ターン継続。重複可\n・攻撃対象に攻撃-27%。14ターン継続\n・攻撃対象に防御-27%。14ターン継続\n・攻撃対象に会心率-27%。14ターン継続\n・攻撃対象に会心ダメージ-27%。14ターン継続\n[クールタイム：50ターン]",
+      "source_sha256": "0d73ec7d2c02c5636e5d1d237bbef101bccb818eaf0fe88ad52c4521d5bcdfa5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15301/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해.\n루나 스트라이크 후, 자신의 현재 체력 중 20%를 소비하여,\n다음 효과를 발동한다.\n・적 전체에 이번에 소비한 체력량×3%만큼 출혈 부여. 30턴 지속. 중첩 가능\n・공격 대상에게 공격-27%. 14턴 지속\n・공격 대상에게 방어-27%. 14턴 지속\n・공격 대상에게 치명률-27%. 14턴 지속\n・공격 대상에게 치명타 피해-27%. 14턴 지속\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18ee4f13739ce13701bfed2aab6b81063df84981096683de2fea65cbd0dbabf3"
+      ],
+      "observation_refs": [
+        "9b4ca620e2f40a4135246e18c084a30689f59b4cc4d33d2050835416d4673130"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "20",
+          "3",
+          "30",
+          "27",
+          "14",
+          "27",
+          "14",
+          "27",
+          "14",
+          "27",
+          "14",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "70f3bc09abf3cd7a72d82e655bf874a2f14436ec1e8494380d2b389c5779b6c6",
+      "source_jp": "オブスタクル",
+      "source_sha256": "f35bf4a47f8f0247d49eeeeb7bd03095d2a05b94ce85ac72730aa1401b2d9a87",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12292/level:1/ability_name",
+        "ability:12292/level:10/ability_name",
+        "ability:12292/level:2/ability_name",
+        "ability:12292/level:3/ability_name",
+        "ability:12292/level:4/ability_name",
+        "ability:12292/level:5/ability_name",
+        "ability:12292/level:6/ability_name",
+        "ability:12292/level:7/ability_name",
+        "ability:12292/level:8/ability_name",
+        "ability:12292/level:9/ability_name"
+      ],
+      "translation_ko": "옵스타클",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f35bf4a47f8f0247d49eeeeb7bd03095d2a05b94ce85ac72730aa1401b2d9a87"
+      ],
+      "observation_refs": [
+        "13f42c8eabd3ce93d86000ad4e3c9bcf1b0c323bdee85fac4fc39fccf05a4197",
+        "14226594630b9c7b9c7c33913d2691ef7fcfafac4d37fd91aa2797a70973797a",
+        "41e68500fcf6c4df26aa89d3d20301a1510088818d11b91625c23207e73712a4",
+        "4f3798337f12bf552ac6e922a075223a1be9fea900c358be7fd54ac18e7f0319",
+        "558dfbc35686f4d262a8134d9efffaa58dd41c2c6fd35028627111fb6f2bc013",
+        "6a7c6da8761fc32eae185b748e929319b28433009d8a4edae7f6f4164dc13100",
+        "90fcd20c97b0eb71c851713614c1c720f158f4a2dc5dabdf7d0ce9b75aede7d4",
+        "94594f6d1d95a53c870ba50eb0674430762d889df954abc9c4bb64c5be0a1d70",
+        "dac59f31bd16f2b02ace8424b8997f1c89289aef894b43fb5a8afcd8d0997fc0",
+        "f47a4cc5088a5a626a79f75bb951fccc34012160a712d2b9009f779528da0f64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1764b4be0c6747e468e65182c0054cb7fefb643237c20f85ca1141841c1c7f5",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を12％ダウン、20ターン継続。",
+      "source_sha256": "933e5a418b581063133d1ffa8fbca0e6d8b3d8e637bd6a395c0982ffef6252b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 12% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "0ab0b6811cc0e674d7323218dec3a282359c812ccfcbbfd4a204f44d55e2b017"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "05fa8c617d79c800480fc26f22c6cbc11c2d09c24c48f5b693fd27831a95df6c",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を15％ダウン、20ターン継続。",
+      "source_sha256": "907cff454793c16d07262169393d2308792f427f94801c3d54ace53b96345e37",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 15% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "24db417fd61566b74267db9af2c6f52f5af46a0b3ff21c3941e2ce9346a9f4db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9a61c2c9dae1faa4d9e8dc85452c21719830f589138569dbd177c1e7b5e4a465",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を13％ダウン、20ターン継続。",
+      "source_sha256": "432f04d1970cb6eb42c7ea69a355a9ad04ba1112adb88d1b9c7d314a1867e41b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 13% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "2d2c1fa5484426124c78d9ed904cc64dc98d936e0e6ca76a685c0b799424c691"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ffe719f5bcb1ce8d898a149c37abe867b2aef789fbab3982a0c84d6c99285598",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を10％ダウン、20ターン継続。",
+      "source_sha256": "05eebb4a068dbf908f765af5d1b2db1729d0ceb3f4c9ea1a3a6969093c30a8ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 10% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "6ec876f0311c2ca9f10f91ad7184d4279fb6af171723aa60a8824a5a03dc50be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5d9b49d79a995fa5fa3b225a8823a3c504c2895d2826733ac068eec3afe6bb69",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を20％ダウン、20ターン継続。",
+      "source_sha256": "5d2fd856b3bbd0ab2cb10043a2594a93e9fb3aa565333b4dc4acbd3707108e87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 20% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "7ba9f281d554f903a4b2c4148a73a9bef9f77a024f7195422f4b9d58546055e8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7f1722a46737359b5d148bcb34a343d147f7ac57edec3b28d2e8d151d31df319",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を17％ダウン、20ターン継続。",
+      "source_sha256": "306a3eb1394be430b2c0d1e63e64187d9fa1ca0d27e769e338ce6400c0b9db44",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 17% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "7f15609eaa9ab87c4d0f8fc70e7d14d66bd27cecdb0e04500a28413c22620df7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "37c92b0880ec500ff08e66e24f95db2778c77a8dd3298b433bc374115a0d6c0d",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を14％ダウン、20ターン継続。",
+      "source_sha256": "249349d7113cc5686ae5b565f11b6e737dcd5bf5140b5a956a34183eb5493fe6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 14% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "84e024bc49f94fe7cb4604f534f25bf1b8f5b88802d2a74b47f29ae6345b510f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d241db9c58e86590703b9f6e389c19e4ff326bbd09372525f1c7ccab3f6c3f0e",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を18.5％ダウン、20ターン継続。",
+      "source_sha256": "2825f7590ebfcfc95a0adf3c3ea3afd250e24ff684b7eb8530e7401842a5d3cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 18.5% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "b19d70d4e4f7900c27363a2b3fb0bdbec51f3391a6c97637854bb8d5d7ea0e80"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf04459c93c3fde0ccc1fa7d24d9ccdbf0680aef1e94479afbafdbb36b28756c",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を16％ダウン、20ターン継続。",
+      "source_sha256": "4919f2feecd1eb4d17a224c3a3317fcbebeca35019bb76561be79ce9614b4d6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 16% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "b65221acef765f4bc2520c5d80abf47f7d089ce435e49c8afe75cea79f910abf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "15fb6fdfc5594106f45f1954d2b9b152196c8f24f0dfcaec8d888e0c01090628",
+      "source_jp": "ラウンド開始前、敵味方全体の攻撃、防御、会心率を11％ダウン、20ターン継続。",
+      "source_sha256": "25075dc7c5b9caac0a50d1e4a30f0c158412b3d6d917037713d1525f14b2632a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전 적과 아군 전체의 공격력, 방어력, 치명률을 11% 감소, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd60e9be3080cb3047dfe517d83d3157f27642d0442a02ee1c4e0cbaa4e1719"
+      ],
+      "observation_refs": [
+        "cefe28882a3fe48d34c402ff55ed98213428c9b1e0b8273dedc5668761897c1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aba87fbd0fcd5ef6cc9df4245855b3e3bb7c9bc13d2c0bfbe9e625819ba9b7e4",
+      "source_jp": "支援対象の攻撃を10％×対象のデバフ数の分アップ、会心率を5％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "393a0b09a2c88aac28d1acdc85e9d2a0a856298000b60c67db2811b855b6728e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 10% × 대상의 디버프 수만큼 증가, 치명률을 5% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "11a6be7837945dca8f8c3ebcdd447f2cf1a287c1d53a53ffc070ec28e75e4cf4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3ef49c8f033caf3248cc33811790f4405e06a1747d6d19d2876399b1242737a",
+      "source_jp": "支援対象の攻撃を15％×対象のデバフ数の分アップ、会心率を7.5％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "ba65e648ab930b58056bdb0a700ffd9d425c3d7dd2b1f30b88be355022034c2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 15% × 대상의 디버프 수만큼 증가, 치명률을 7.5% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "1c518a6a08ed9c277b9ccc01b47845a90fec5aeb77a273ac8813980131816c0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "7.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54ab781282587bcbe08f922c51815e2c70529336740619ea843b99b6a003a6ec",
+      "source_jp": "支援対象の攻撃を12％×対象のデバフ数の分アップ、会心率を6％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "ec2fa575c0564c51a6ae512363639775f487b0926d7a9968558b86800e04c31c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 12% × 대상의 디버프 수만큼 증가, 치명률을 6% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "3268db127edc8457011582d6391298abf01edb0cd0256e88d6a1e40cf2e916ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "75b7502935491c4a070854d9656bd9f5a61d44eb79fb61b823e8b7975b767964",
+      "source_jp": "支援対象の攻撃を11％×対象のデバフ数の分アップ、会心率を5.5％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "4ae99856a92f71c02cb271a6a5252ed5b3eabdac60a1b6bee02f341c953c85c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 11% × 대상의 디버프 수만큼 증가, 치명률을 5.5% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "40c85331eedc72fefa6c2b0447564652e72d3ce41dd2ed206d2580c648132cde"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "5.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b57c49f019fdd04423cac70f64f205e92ceb611dc81da4c36a43f607b1409c8f",
+      "source_jp": "支援対象の攻撃を18.5％×対象のデバフ数の分アップ、会心率を9％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "30c973cbe6de24fb146bc4f842754acb9fc4e6b81374ce68d21c50d321520a02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 18.5% × 대상의 디버프 수만큼 증가, 치명률을 9% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "46f1af22a4a55365ff5abb8009bda59cf62f034854dc31ccbdfd936f4ac71144"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "910109dbe4dace9c87dcd74aa628db21c9d657a92be5b7548843e90356d49dac",
+      "source_jp": "支援対象の攻撃を17％×対象のデバフ数の分アップ、会心率を8.5％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "ee8770c1f20ae513ae2a5b7d9a70de51290518f614e667bca3487abb61bef973",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 17% × 대상의 디버프 수만큼 증가, 치명률을 8.5% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "7995821ce4c3f6751f10db96c2bc6335b9c10d5586405d030c8dd55163063bd9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "8.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b6a4eb8ccf9c2a7f51c593516590c10123192ed20c069c6c7c89a4f4bca3021a",
+      "source_jp": "支援対象の攻撃を14％×対象のデバフ数の分アップ、会心率を7％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "eee42ca21b0a62040b3d82f8d5c34198c7d6413a394febb992732b2a09acc235",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 14% × 대상의 디버프 수만큼 증가, 치명률을 7% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "84620af067b505e185f86aef4d444c6a6abd6f37a5d496434fd033b618ea91fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f37cac192902bd00f29ea8a74c47ea91bddb10e517783e1064bedf24ed909a68",
+      "source_jp": "支援対象の攻撃を16％×対象のデバフ数の分アップ、会心率を8％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "d68500aede74497a7b0c5f39a3630c8bcce3b46012585b4264596ba6cad1341f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 16% × 대상의 디버프 수만큼 증가, 치명률을 8% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "cb0958d47c53de267da435add7e4c6d39c81629d9b496614db851d183f7d53c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "470ade629cd4e103ab0595b1423e477e0b2435bb8ada5e73960a3c22e2f23202",
+      "source_jp": "支援対象の攻撃を20％×対象のデバフ数の分アップ、会心率を10％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "055cda1d1858095e4a226b81173e90cdd231a94e9e8097244e6ef83270c3ece9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 20% × 대상의 디버프 수만큼 증가, 치명률을 10% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "f15f4b16caa3a1510e072b17953bb41b9ca830fdb1ad9e0183d2b843a3515f69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "db4e75e8200b9cefe22d2f4213d4dfe76cb8867f24b57f9fb278d80df38b5e2a",
+      "source_jp": "支援対象の攻撃を13％×対象のデバフ数の分アップ、会心率を6.5％×対象のデバフ数の分アップ、8ターン継続。",
+      "source_sha256": "b1d6b7953a138df92a07adc3d9048abebd3a04b1ade9b647c423aec2e4e1f841",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격력을 13% × 대상의 디버프 수만큼 증가, 치명률을 6.5% × 대상의 디버프 수만큼 증가, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd5944b7cb2870b4623e72bb59b50e4fb792087347e7cefe2993ef483bf74a1e"
+      ],
+      "observation_refs": [
+        "e7e8d204c70f6656f82b5163feb91290ee79566392489f9115e3092292e03461"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "6.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c8f5bb8bfbeb89edecd851cdcc54b4f340614a91f8cb533d15fe0f196377a9a2",
+      "source_jp": "支援対象の与ダメージ7.5％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "005fe48d88e340e90b971a7c90df0aa77ce4f33a83e04c6b640a0ad6e81a2f9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 7.5% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "27ebac6fff25d58370c7103f77ad7b71d79d233dd5c14232a00518f4ea8cbef1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5580858636f21b88b2c0c0eb588d77662ac5f1fa5a3dcf51edef6d9a9310a12a",
+      "source_jp": "支援対象の与ダメージ9％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "f7732aefee8815fd196835cb363298f70946c39e0df4ee86c9e80fdad6902ad5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 9% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "4260154e2c9c6a08540d0f19d7bb22527d790e8a0d2768d6b109815865602287"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "71170f83a5bca957ff2750ef932b5be3af7b4c202c123528945173da2dbc7bf2",
+      "source_jp": "支援対象の与ダメージ8.5％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "6bc3208c2fb84e69322ff333c44f24ddb64d515fbbbccbbdbdae6b3f171c9cbc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 8.5% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "46a95d28d900b0036d58437f7c2f2cab28a54c6c8ae350f4bc1a5f0ac0dbb774"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "afc018def3730ed6bdcc85280d8f89eb810b61d5b390474379426ba8b921b59f",
+      "source_jp": "支援対象の与ダメージ5％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "cbed37be49f4738d43b8c80005a4c8eb07e82c6aec0eacad39be3ee093e45e98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 5% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "481a3e4fa36c98d0c441cbda423cfcbd7c08408c517319d5583bc710100ed482"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae93db1d631dc5681735ab8df99a615bb599a08b1782b9f5a143aac5bbb6320e",
+      "source_jp": "支援対象の与ダメージ6.5％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "c812167bbd9a13646fcee5d01252d845e7df54d82136402c5d3ae11ee5d78a3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 6.5% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "73300fc675cfa932d182bb8c540099f0c595e6119498c8c3e8548ef10604eed8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ce487aac420be19feecb7216b0bfb19ea6c056aaf6465cbb35425bd93ffc69ed",
+      "source_jp": "支援対象の与ダメージ8％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "8c1610b4d764a86864c7ba48f1860b9a758ba694501b546d4158bfc8cd2e1164",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 8% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "79eaf90a3bc335816a675834ab08f01fdfe32bf55ad6275fb512ebcfd3358e23"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e3a0b096cc0ff4e476f7654690d07f5e72391ed5e0d1991af8c156c83a1e4b81",
+      "source_jp": "支援対象の与ダメージ5.5％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "29147a710c05e49fc4c18fb774d8e5de9e2f7dcee4c208498506de7cad320b6b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 5.5% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "93fd4a9e13fd475018b2ac0c93ec00afc1c9f7c84065d5a2be7aaecc023a4717"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5df49c4bcb27b0a9ee52e62e4186f25698604a2d87e8396a0104e9bcb8b1ac0c",
+      "source_jp": "支援対象の与ダメージ10％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "80be2af6000b987290eacb7a3962954073867297eaff991c913806c00de74719",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 10% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "96040c109d5d8233ce28edeacbbaf5a195b4e9946d1fb81d40b594b9cab95a45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0102a030cb3131498cff6aee6d0ac7cc5f90dae9482aee0f664c6d684981083e",
+      "source_jp": "支援対象の与ダメージ6％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "f861c39fabc19de6f46ff57c5f0e6992139b05186aa7db95d4add4cab7e2ea49",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 6% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "96c1d05799ed8e95ebb925977d2e93b34db5de97942784ca60193f63ab47324c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9093867ae9af4bb77526e4764ef161a08bfe18a690a52193c9543e43517ab495",
+      "source_jp": "支援対象の与ダメージ7％アップ、8ターン継続。さらに対象の能力弱化効果全て解除。",
+      "source_sha256": "95dfa4fe94f10d3d3de2e33a4078ad79d7f8e8f1016567e32417eeefa64ea34e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12292/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 7% 증가, 8턴 지속. 또한 대상의 능력 약화 효과를 모두 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e55bcb3714ad838721d013b3af237fdc511f80f44a7a02fbecb5bd746d1573b4"
+      ],
+      "observation_refs": [
+        "da239b7eded57ff641b609685123bf3629a00ac30081f260446dac8944646bab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bd2a7645c8153fa331c88d203569da8f00494fff1ca1b91e07eaea4a4a894e58",
+      "source_jp": "与ダメージ上昇＋",
+      "source_sha256": "ff41f1ce6eea13489168931b2bc62afdc1e93825e032e5ff06fd804d47e8a426",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12292/level:1/effect_name",
+        "ability:12292/level:10/effect_name",
+        "ability:12292/level:2/effect_name",
+        "ability:12292/level:3/effect_name",
+        "ability:12292/level:4/effect_name",
+        "ability:12292/level:5/effect_name",
+        "ability:12292/level:6/effect_name",
+        "ability:12292/level:7/effect_name",
+        "ability:12292/level:8/effect_name",
+        "ability:12292/level:9/effect_name"
+      ],
+      "translation_ko": "주는 피해 증가＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ff41f1ce6eea13489168931b2bc62afdc1e93825e032e5ff06fd804d47e8a426"
+      ],
+      "observation_refs": [
+        "1225e4ff6cec99627f36e20638e71a88f1be778a2d822d0e9d7e4b2c1e012692",
+        "18b7e011b804d05f61c2efcba407dfd8bc9343c1da1da9fa216d772500273a31",
+        "2018f29b206abdb7fa26bc9a6c50297f6b7f5d515ecd46c8175265aaed033c92",
+        "38b8d02a0b3c0cea87cb2fd425a6b06aedea46d7ae87fa2f77ed47dd19904b0e",
+        "38df5e2e7cc76b977acedcaae303c882d512a23af6cffe6a8c84c4f40c28ff5e",
+        "4db348d077a296edf3f4f87aaae822af9b02d09fbe4d317389209a63f12bcb2d",
+        "4ebed2c5f13960984ba6f57a37fed0a320c172b822b6cc585a641e72fb19d79a",
+        "b5ea74425ed06556d60e65b92f27ef42ceaa78b5cdb3d9d76f3252843d498afc",
+        "b9b11195858097d10fad4fcd84aa45629e89097b11edc1d5b5c0b4dcfc1da367",
+        "d93defccd96009a77f99c4aeeeb79247d9a6339fab652c48ef27785e8ea19cee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

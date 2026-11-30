@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3885d115336346b47432d238ffb964246f071eaccc87f82915df15ad310b2831",
+      "source_jp": "パーティクルダスト",
+      "source_sha256": "b8734da6de1de782688eb10eee0510eeb89328939e3b39d04621ed3a1b6e969e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12301/level:1/ability_name",
+        "ability:12301/level:2/ability_name",
+        "ability:12301/level:3/ability_name",
+        "ability:12301/level:4/ability_name",
+        "ability:12301/level:5/ability_name",
+        "ability:12301/level:6/ability_name"
+      ],
+      "translation_ko": "파티클 더스트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8734da6de1de782688eb10eee0510eeb89328939e3b39d04621ed3a1b6e969e"
+      ],
+      "observation_refs": [
+        "07f8467ef1761cb0816ab4c54dd96d6ea10114519610657863f4c6899f405333",
+        "155f01cc87ea03919208b68f0d2b8f0c3b30184206fc96d1b4b05273b6f5d1e1",
+        "3c8b5eb22cdbe62802ef75bb81e72eebe380d06338803d453ee81cef78c9209a",
+        "809f2166ea0ff5349a84bf848e3abe20cc540e2f4186b779a80b1193f39da234",
+        "bf84fdf54126a2337674d5dca1aec8dc61fb9c213282b163d7519bd4426884c6",
+        "e68e0d798fe8e98d69cbe8cfe8b3e5c1d6638c4bda9512c90eccec91e721ebfe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7330f6a5e1bbae1364c2d449d0d871da693d2d95f58e5f2001d5600016a0fd99",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃56％分の貫通追加ダメージ×2回。対象が暗闇状態の場合、追加ダメージの回数3倍。さらに自身と同列前後2マス内にいる味方の会心率+21％、15ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "f205459a7b3cc3e4c696bf15569177cafd5a571e09cefe17652ad41cb020fd8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12301/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해를 준다. 또한 대상에게 자신의 공격력 56%만큼 관통 추가 피해를 2회 준다. 대상이 암흑 상태인 경우 추가 피해 횟수 3배. 또한 자신과 같은 열의 전후 2칸 내에 있는 아군의 치명률 +21%, 15턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae47547f243ed1b0fcca8c082ee6599ee18fda085fe007adb1732f0e6d216578"
+      ],
+      "observation_refs": [
+        "1fa97eb5abcc84f161a8d02364269cd4c788cdae6000250a47f85e16774b2730"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "56",
+          "2",
+          "3",
+          "2",
+          "21",
+          "15",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e3c12fde588f8a005fe8e3d848d1caa0d1672866c9773f42c0a6ac7891a16d8",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃40％分の貫通追加ダメージ×2回。対象が暗闇状態の場合、追加ダメージの回数3倍。さらに自身と同列前後2マス内にいる味方の会心率+15％、15ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "6cf4468e806ccd65d271d0041605a62a9cc86959d8992e0d6a7b8989358c71fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12301/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해를 준다. 또한 대상에게 자신의 공격력 40%만큼 관통 추가 피해를 2회 준다. 대상이 암흑 상태인 경우 추가 피해 횟수 3배. 또한 자신과 같은 열의 전후 2칸 내에 있는 아군의 치명률 +15%, 15턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae47547f243ed1b0fcca8c082ee6599ee18fda085fe007adb1732f0e6d216578"
+      ],
+      "observation_refs": [
+        "50cdc9fb67c08481fc7b6f812cef1c6f85205c1c4185487b30e4ca79756cd77c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "40",
+          "2",
+          "3",
+          "2",
+          "15",
+          "15",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bee1582b7e78f5552e49f77dbeff7a3cbb3ad1a4023ff41ee47eb198e74961c3",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃64％分の貫通追加ダメージ×2回。対象が暗闇状態の場合、追加ダメージの回数3倍。さらに自身と同列前後2マス内にいる味方の会心率+24％、15ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "1d80ed2c29bfc74bb2d0bede2baa9c4b35e63873da976cb6db23e6ab7137d4d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12301/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해를 준다. 또한 대상에게 자신의 공격력 64%만큼 관통 추가 피해를 2회 준다. 대상이 암흑 상태인 경우 추가 피해 횟수 3배. 또한 자신과 같은 열의 전후 2칸 내에 있는 아군의 치명률 +24%, 15턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae47547f243ed1b0fcca8c082ee6599ee18fda085fe007adb1732f0e6d216578"
+      ],
+      "observation_refs": [
+        "707b2c7a59c3b4060a31f90d002cba656e338b684d820d24af7d74f6d5048e10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "64",
+          "2",
+          "3",
+          "2",
+          "24",
+          "15",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d19edf4dce215e8154b46821ab9d81fc34b1495013d9d41329efd26af0743280",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃80％分の貫通追加ダメージ×2回。対象が暗闇状態の場合、追加ダメージの回数3倍。さらに自身と同列前後2マス内にいる味方の会心率+30％、15ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "687fcdd678dd049e6fd29435166fee2cd032c98c53c903c9da5aa47461dbfab2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12301/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해를 준다. 또한 대상에게 자신의 공격력 80%만큼 관통 추가 피해를 2회 준다. 대상이 암흑 상태인 경우 추가 피해 횟수 3배. 또한 자신과 같은 열의 전후 2칸 내에 있는 아군의 치명률 +30%, 15턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae47547f243ed1b0fcca8c082ee6599ee18fda085fe007adb1732f0e6d216578"
+      ],
+      "observation_refs": [
+        "c701a941626ef9f763d9ec7fbb4851b6d1856ea3792b2e29b8f7e88feec8cb20"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "80",
+          "2",
+          "3",
+          "2",
+          "30",
+          "15",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "63ade8484bb6a265450c090893cf6eecf9ee99b62255af31bc536ac2f6637d8d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃72％分の貫通追加ダメージ×2回。対象が暗闇状態の場合、追加ダメージの回数3倍。さらに自身と同列前後2マス内にいる味方の会心率+27％、15ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "651853a692857e094146caa331ae3eb61f972764a3abfe49dbb22393f505da70",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12301/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해를 준다. 또한 대상에게 자신의 공격력 72%만큼 관통 추가 피해를 2회 준다. 대상이 암흑 상태인 경우 추가 피해 횟수 3배. 또한 자신과 같은 열의 전후 2칸 내에 있는 아군의 치명률 +27%, 15턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae47547f243ed1b0fcca8c082ee6599ee18fda085fe007adb1732f0e6d216578"
+      ],
+      "observation_refs": [
+        "de8564c9515ee9c7a85eab68e10dc9322e87fe49b868861f360f2b3ad6938a06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "72",
+          "2",
+          "3",
+          "2",
+          "27",
+          "15",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee4abf6be015bd511fd2b181831bcb0e08aedba93d8f8872f7b7e8c0957c90e5",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃48％分の貫通追加ダメージ×2回。対象が暗闇状態の場合、追加ダメージの回数3倍。さらに自身と同列前後2マス内にいる味方の会心率+18％、15ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "b5c477dba4a4f9702a236b5d118982bb9234e39b7dd22508080d4f160797b337",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12301/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해를 준다. 또한 대상에게 자신의 공격력 48%만큼 관통 추가 피해를 2회 준다. 대상이 암흑 상태인 경우 추가 피해 횟수 3배. 또한 자신과 같은 열의 전후 2칸 내에 있는 아군의 치명률 +18%, 15턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae47547f243ed1b0fcca8c082ee6599ee18fda085fe007adb1732f0e6d216578"
+      ],
+      "observation_refs": [
+        "f80e618ad7bdd60ca238d04092c72e3c7f1ab15487d12e1cd5e48a9a41268a61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "48",
+          "2",
+          "3",
+          "2",
+          "18",
+          "15",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

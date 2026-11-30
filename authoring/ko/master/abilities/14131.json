@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ebda1633db9a8d5a377b77a130a564df8d328582679fb48987ee364230db5dc4",
+      "source_jp": "インペリアルコード",
+      "source_sha256": "90273fa28065dbbe2d85c1a1ac25e099cfc85a1e52c2c6eb582f2bc4caa29b60",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14131/level:1/ability_name",
+        "ability:14131/level:2/ability_name",
+        "ability:14131/level:3/ability_name",
+        "ability:14131/level:4/ability_name",
+        "ability:14131/level:5/ability_name",
+        "ability:14131/level:6/ability_name"
+      ],
+      "translation_ko": "임페리얼 코드",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "17f3740c20d94edce4adf633d1b226f105918395e4f6f15562817533a5e75076",
+        "17f51a73af1ccbc4c21580a364326c4b417e10c4feaf67f0830f6ea7ddf73f4c",
+        "1ecedd5a216a276c3cd67102d882ad5e850c479583b94da4b0f531687eff7064",
+        "30775362aa870e1af725072a421a0690e19588051f50cde7ae228706e5234d08",
+        "681620c1495623913ba30bbd1637bb679b12ee3750077a2fffbd8bc0770bece2",
+        "6cd9450ddd1cbbec0c1f23e4d43cb3f12a8c886debd45a568cd8dded89615a57",
+        "e89ca63fc38c38ba497d32bf8e089304d2cea1613b684f792101879d9220b0f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4f5cdf4a83c21b8dc556231e5d26372aae54e879e2c564f273b18782ea3cd8ae",
+      "source_jp": "インペリアルコード",
+      "source_sha256": "90273fa28065dbbe2d85c1a1ac25e099cfc85a1e52c2c6eb582f2bc4caa29b60",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14131/level:1/ability_name",
+        "ability:14131/level:2/ability_name",
+        "ability:14131/level:3/ability_name",
+        "ability:14131/level:4/ability_name",
+        "ability:14131/level:5/ability_name",
+        "ability:14131/level:6/ability_name"
+      ],
+      "translation_ko": "임페리얼 코드",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "17f3740c20d94edce4adf633d1b226f105918395e4f6f15562817533a5e75076",
+        "17f51a73af1ccbc4c21580a364326c4b417e10c4feaf67f0830f6ea7ddf73f4c",
+        "1ecedd5a216a276c3cd67102d882ad5e850c479583b94da4b0f531687eff7064",
+        "30775362aa870e1af725072a421a0690e19588051f50cde7ae228706e5234d08",
+        "681620c1495623913ba30bbd1637bb679b12ee3750077a2fffbd8bc0770bece2",
+        "6cd9450ddd1cbbec0c1f23e4d43cb3f12a8c886debd45a568cd8dded89615a57",
+        "e89ca63fc38c38ba497d32bf8e089304d2cea1613b684f792101879d9220b0f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "875a343da3d4a91d8e0e9ab5cc44722b82fef2d03bfc8136fe4d609c8bab33a1",
+      "source_jp": "支援対象がストライカーの場合、支援対象の攻撃+115％、会心率+46％、\n会心ダメージ+92％、15ターン継続。\n味方ストライカーが6人以上の場合、効果量1.5倍。\n[クールタイム：60ターン]",
+      "source_sha256": "21f1c5ac3c6182de8427139b89b437b337b0db575655c31fd0458930c82c72c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14131/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상이 스트라이커인 경우, 지원 대상의 공격 +115％, 치명률 +46％,\n치명타 피해 +92％, 15턴 지속.\n아군 스트라이커가 6명 이상인 경우, 효과량 1.5배.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55a92c108d50125817f3dbcbf5e277bce583768edb4a10e765642388c420a6d9"
+      ],
+      "observation_refs": [
+        "0291674cd6039506eb91b155a9e1797e0ce179ff61feb3fb19023966d5624096"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "115",
+          "46",
+          "92",
+          "15",
+          "6",
+          "1.5",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2dcb82490e3a31b2d06a1dec58c5b494fd79a0922ac02ca1aa9a95db11ef1930",
+      "source_jp": "支援対象がストライカーの場合、支援対象の攻撃+75％、会心率+30％、\n会心ダメージ+60％、15ターン継続。\n味方ストライカーが6人以上の場合、効果量1.5倍。\n[クールタイム：60ターン]",
+      "source_sha256": "7984e317289b596132be8e20dd765584c66649182c5f4af024033a0923aeb37f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14131/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상이 스트라이커인 경우, 지원 대상의 공격 +75％, 치명률 +30％,\n치명타 피해 +60％, 15턴 지속.\n아군 스트라이커가 6명 이상인 경우, 효과량 1.5배.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55a92c108d50125817f3dbcbf5e277bce583768edb4a10e765642388c420a6d9"
+      ],
+      "observation_refs": [
+        "1b9b9b014d5cc8ca691cd6a773d8df0f7d2c2e2a3b9c8bf3c5ae28567f3b86dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "30",
+          "60",
+          "15",
+          "6",
+          "1.5",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "817d86f21496cdd2505eccf0b106a0c6751d03e3e86b1042df93905c74581e6a",
+      "source_jp": "支援対象がストライカーの場合、支援対象の攻撃+105％、会心率+42％、\n会心ダメージ+84％、15ターン継続。\n味方ストライカーが6人以上の場合、効果量1.5倍。\n[クールタイム：60ターン]",
+      "source_sha256": "6c28d377114d3c722d0c70d1ee7c65ca080b79f9bdf70e9c6826721e775820eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14131/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상이 스트라이커인 경우, 지원 대상의 공격 +105％, 치명률 +42％,\n치명타 피해 +84％, 15턴 지속.\n아군 스트라이커가 6명 이상인 경우, 효과량 1.5배.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55a92c108d50125817f3dbcbf5e277bce583768edb4a10e765642388c420a6d9"
+      ],
+      "observation_refs": [
+        "31f243131466692c2b23ba01f5aa7639b572e6efbd36296b39d5b14240a64293"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "105",
+          "42",
+          "84",
+          "15",
+          "6",
+          "1.5",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "18d9124d3e10a90e4cb5fedc4595054b45f2fc3f7ca35e213018d28f8954e2a6",
+      "source_jp": "支援対象がストライカーの場合、支援対象の攻撃+95％、会心率+38％、\n会心ダメージ+76％、15ターン継続。\n味方ストライカーが6人以上の場合、効果量1.5倍。\n[クールタイム：60ターン]",
+      "source_sha256": "89a1b5c46ec4c26b4bfe101c2e69ab597d3ef8614a53c5a5e27d851f657500ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14131/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상이 스트라이커인 경우, 지원 대상의 공격 +95％, 치명률 +38％,\n치명타 피해 +76％, 15턴 지속.\n아군 스트라이커가 6명 이상인 경우, 효과량 1.5배.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55a92c108d50125817f3dbcbf5e277bce583768edb4a10e765642388c420a6d9"
+      ],
+      "observation_refs": [
+        "e2acf4251b105cd9c35f9217205dcbb1bedc09fc88646a5f2beea4a310c67ecf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "38",
+          "76",
+          "15",
+          "6",
+          "1.5",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b775dc3d459e1e911af6620386734931f8462a035f763d1056f8a68adb58dfa1",
+      "source_jp": "支援対象がストライカーの場合、支援対象の攻撃+125％、会心率+50％、\n会心ダメージ+100％、15ターン継続。\n味方ストライカーが6人以上の場合、効果量1.5倍。\n[クールタイム：60ターン]",
+      "source_sha256": "cb90010547080be79f4531e25273baf927e59f745650094fa1df2d5875fa2b48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14131/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상이 스트라이커인 경우, 지원 대상의 공격 +125％, 치명률 +50％,\n치명타 피해 +100％, 15턴 지속.\n아군 스트라이커가 6명 이상인 경우, 효과량 1.5배.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55a92c108d50125817f3dbcbf5e277bce583768edb4a10e765642388c420a6d9"
+      ],
+      "observation_refs": [
+        "ff69f10e85bc2dc2b0acd1f829f209f41ffc83cfb11f2543586b5fb9e4c39628"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "125",
+          "50",
+          "100",
+          "15",
+          "6",
+          "1.5",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ea45dc180165b25e6eb7e9972f6761a145e840a276b281ca9b59630f4aebfa3a",
+      "source_jp": "支援対象がストライカーの場合、支援対象の攻撃+85％、会心率+34％、\n会心ダメージ+68％、15ターン継続。\n味方ストライカーが6人以上の場合、効果量1.5倍。\n[クールタイム：60ターン]",
+      "source_sha256": "c462b15f5f27c770076b9aa6c9374b21654e4e6b3e274c4a3b917b0948bbf6f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14131/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상이 스트라이커인 경우, 지원 대상의 공격 +85％, 치명률 +34％,\n치명타 피해 +68％, 15턴 지속.\n아군 스트라이커가 6명 이상인 경우, 효과량 1.5배.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "55a92c108d50125817f3dbcbf5e277bce583768edb4a10e765642388c420a6d9"
+      ],
+      "observation_refs": [
+        "fb0d906c8424593bceb65ae2751ab2f8c93505e5489594dee5461c2dc3fd15c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "34",
+          "68",
+          "15",
+          "6",
+          "1.5",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

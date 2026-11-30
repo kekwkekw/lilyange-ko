@@ -1,0 +1,814 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b218f26c02ceb99c05daf1493f01ed19f3199a78f37d69a40d3069ad16d43d71",
+      "source_jp": "そうる・でぃれくしょん",
+      "source_sha256": "0030b72fd0dff470350c9c968f536fbd74ffbbe2ab5930dc572acb171cb7ba7e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11122/level:1/ability_name",
+        "ability:11122/level:10/ability_name",
+        "ability:11122/level:2/ability_name",
+        "ability:11122/level:3/ability_name",
+        "ability:11122/level:4/ability_name",
+        "ability:11122/level:5/ability_name",
+        "ability:11122/level:6/ability_name",
+        "ability:11122/level:7/ability_name",
+        "ability:11122/level:8/ability_name",
+        "ability:11122/level:9/ability_name"
+      ],
+      "translation_ko": "소울·디렉션",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0030b72fd0dff470350c9c968f536fbd74ffbbe2ab5930dc572acb171cb7ba7e"
+      ],
+      "observation_refs": [
+        "0702f2410f9ecd6f961b19346e066deace29530a7417fb19af58e8c756c24005",
+        "10e690a55e470c17fb38d7c6f2854744cfdbbfb9763c26458ace83d9cebb7d85",
+        "4bff6a68ca94fffee5a597f83515903307917c2e622f25be332787379638ecba",
+        "4f850bf1305f324692fdc200bf1a5ed99ae1ed662518a2880eaf777bf4a07efd",
+        "80976d6a037941b55f989a18a3dc12a4db0753d42aa2c43ee2e7e7dcf6387245",
+        "9c0112f7aa32b0858e0074901678127b4af1ece3bdd6d153017b2012164cb563",
+        "bd5925da59df598c964625ce890d47cdd860cdd2f762362881abc2606daa4133",
+        "da0494ae72a17c865b125281c0d4859f6b8aaf4f267f26b0ad181373615e8f51",
+        "f0318cd52d1d4bf19e7e105e18d31030ad80f845e8c7af8c0380d413e1e5dcc9",
+        "fe40003a9ab57837a23d079ccc8f7c5b17654d467bd385cea4ad1a65f7981ec4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ee11430d147ea50c1a42f5acce9332e1572804851030ce5c622b9d2ec620649e",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.11％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+25％、永続。",
+      "source_sha256": "82e1d975cec90b2aebae75cda6f514254fe1b53690318393c9750a34e71267c7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.11％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +25％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "3715b543c76960922e0b3c7cba84ba4bc441790025be8291737bc15969fb64f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.11",
+          "100",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d495d1e6bada23588fecbe5223aa4bd86fab19c051507ebbd062df3173e30fc8",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.08％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+10％、永続。",
+      "source_sha256": "cd6b6e71e669b50e81d607b40c91be336d61d428c0a29fe1237e057dd01c30fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.08％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +10％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "1d9b83c0aa49be60c72f176c28af56366593bbb18588402e91a2f93bd2a6b5c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.08",
+          "100",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1d0a3807de294203242275b2d7ae78bb49331233323c85b4b25b9629a8aabe01",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.06％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+5％、永続。",
+      "source_sha256": "5e43e89773a78a7fc40e0cf78312a17a595f2a26f5269ee47157053e8f41ec33",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.06％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +5％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "524dbe4d8f30a07726868c40d10a8f283d8fa6668ea98b4730e232c6b599a470"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.06",
+          "100",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "79f310d151ba50f793e23ddccc6bbb6cae21b29c2bb1f3c08c546ea06362d974",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.05％分アップし、自身の防御-100％、永続。",
+      "source_sha256": "7e0ee4a04cdae6f8eadd4e217e6014a07db652074cca7e496a54556a15793a31",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.05％만큼 증가시키고 자신의 방어 -100％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "24bc057ad0fd76a6c189089c8d424215aa090717d31cdc4c8eb1acff90889c24"
+      ],
+      "observation_refs": [
+        "578e1352bc5dd70b187d3ccfd8b1d16b81a872d933b8278f8b1389d710f6d627"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.05",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dcf055dd99df8421116baadb147051633e300ae67d93a766b9814a66a5137d01",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.1％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+15％、永続。",
+      "source_sha256": "2f175f04a9cbe9622e0b3888463ad9c552190639960743828d9bdbe9f0b68dae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:6/effect_description",
+        "ability:11122/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.1％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +15％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "66a97c69240711cc07787dd2885dfaa6a8ff61ed2d4b4299dd2ea036d2547686",
+        "ef7d2a1daee7acf7350f88516227b9ad90ac74c2603a3ae27c792be797cd7b65"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.1",
+          "100",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "282f7fb16675a4bfb1df2cc2836507c3a248fd77fc3c3fe06ea57dfd3f2c5802",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.09％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+10％、永続。",
+      "source_sha256": "cb5c3bb8fb1e419ee75f33f33ef814dcb4f8f67c5653f2e4e4573c582ac6b6e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.09％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +10％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "9c0924cedba0b0d8a5bc479ac771227996db83651850385432695bb6dc7a4255"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.09",
+          "100",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6721c6e16374f318092be333504dcd8c87ce74ee4787326d6ca792deebd3391f",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.1％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+20％、永続。",
+      "source_sha256": "1f5e14db68d4fb29f2dd3bec1781a6099dcfacfa4c7793a4d72d2a8d9984a121",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:8/effect_description",
+        "ability:11122/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.1％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +20％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "acb82a5de44be328c8ec3b9bdfb6cc7e97d2787fee87b916577d6f4087864f96",
+        "b43bb97c0b309b5c88d0c568beca8837842b9be6ff526044e3eaddd192e1d838"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.1",
+          "100",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c415f682c6b1f94c58e090eaddb9356412a327c02014f12d0dbeaf491a0ab8e3",
+      "source_jp": "戦闘開始前、自身に挑発無視効果、自身の回避を自身の防御0.07％分アップし、自身の防御-100％、回避発動時のダメージ軽減率+5％、永続。",
+      "source_sha256": "fbb61923cf5396b2649926065d33a5496ed5da065434a5cc2aac1798d2212db5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 도발 무시 효과, 자신의 회피를 자신의 방어 0.07％만큼 증가시키고 자신의 방어 -100％, 회피 발동 시 피해 경감률 +5％, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11a16828a9a1df30534299d578ef6dd6edce8473b4f7fcbdbee55de0a18b8ec1"
+      ],
+      "observation_refs": [
+        "ee89eb019bfd74dacbd9405bad7ce86f814ccbf305dc4796c3fc86d6d600ddf1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.07",
+          "100",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "72703f9a3db69284c055adc60d73c4d1d1278df7d2acfb6c0b144f73420fd6f7",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×900分アップ、1ターン継続。",
+      "source_sha256": "9152a4c2c99a3628c0dc1dae01a7a7bb6416245d636f700f2680179cfdaea08e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×900만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "07470d2999aeb34773039930f3b1251e028c7ad8a76e691da5100de33bf22e63"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "900",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "990a6f752966233f4fc8e1f4d440de08a3e875dd4b24eac01379895ad3ab7571",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×200分アップ、1ターン継続。",
+      "source_sha256": "2ee5acf75a9bf801e85003b2ba1ff7bb16471f6a5a63682aefd60d98a5c2e369",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×200만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "1bad9ec392e3913f53812899ec20aaef029057928e854b81c8d241ca1fa187bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ce4a7eba1b48608747b9c3b947db8e56ff2eacf8b33d585747e391cd9dca6c9c",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×500分アップ、1ターン継続。",
+      "source_sha256": "113c508cba92067f685714950d0a2393cea60409ea856f3f66e76250b91c987e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×500만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "34ffc64a9dcc0ad9d63b79bed07d33da488b09e95c399e24feb81832d65056a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "500",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "64e4f8bc211f3bce29c1efd30d11d98801ca38bbc481369618803fe7142bbcc8",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×1000分アップ、1ターン継続。",
+      "source_sha256": "891f534dec43a7d5336d6a8c8a14f6d93c042268dbde7e15d1217540e05486c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×1000만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "8ff10ad7b1eff3b6a30231bc6aed59fd6bab213718014a84fd875cb7c4ad13da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1000",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a15830be3bb9d108fc8696f716ba390cb7f497f3b29d4ceec6c755041d5bf12c",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×400分アップ、1ターン継続。",
+      "source_sha256": "543a89e7e6e8bb44a43c5b15e335845fecdc72b3c69aa41fda6ba8c4345322f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×400만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "63595a252d24de357f72b5591f27e8c6e3457e96ed40bc7fd00e7248e499ac02"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a30374df9f1fed8a60537b765fa5c62f587727096ae86691337274e485a549cf",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×700分アップ、1ターン継続。",
+      "source_sha256": "dc723df78484e5c06159c87baed6e2b620283a6f74442c4132c3d48c35ecdd6f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×700만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "9f2be30bb25a5684ec40f250e64c04970f4548c07d3d3c70551b0c94e69b8b95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "700",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "634d20ca40e31bf237d5d202a17bd203362afc3d59245ca4a3000f54fa28ec5e",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×300分アップ、1ターン継続。",
+      "source_sha256": "6b004a439c749ba6453a78724560e1edeafee1b5b4f9496b44087f04a1e7d2a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×300만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "acc5de1193715eca6d2219f02018f93c6f3806f42aaf3339342209a07abe129a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9759867832d663be67c9d7f704151d4f9925f3ec0537f32eef104b8976db3e4a",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×100分アップ、1ターン継続。",
+      "source_sha256": "b5df31395a824d05d0973557480f1205d898e33c0367713580bf16a535543cde",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×100만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "be25de6fd69e6af45b5570efaae4b127c0f753a7d53dbee1921269ab19a3f1cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "63cd481a6c959f6e8267cd48a44cb67d3b05a5c17bd8d3f0988ba6b500cbe3c6",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×600分アップ、1ターン継続。",
+      "source_sha256": "8486492fd87d3c4c0937f74ab83b7d14a64ba1d40007377924f7d37576d4c720",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×600만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "e10e1687bc016f5ff67fdc2555bf2dc44c28026d7423bb3044b7607bfe177f95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "600",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9acea6921360a843d96d61e3d07b272bd42a1f4414286d9e93f3e285019005a8",
+      "source_jp": "通常行動前、自身の攻撃を自身の回避×800分アップ、1ターン継続。",
+      "source_sha256": "e06b4124937d0da061a49f0b6a08b9aaa9e9d235a83ebfa2881d82287a7a9c68",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 공격을 자신의 회피×800만큼 증가, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4fb899eda9e582808b1d59ac9b441fd85602ca32e711d3bb69a98f12dfd96d34"
+      ],
+      "observation_refs": [
+        "e7e302a5d48e3e7f702fa2addac66fa7a8d286ed04ca777054bb94f8d081ccd8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "800",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b05406aefca0652952130bc2ed09baee6a54c7a5b2cc73a7bbf034a9b67c549b",
+      "source_jp": "通常行動後、敵に気絶効果、3ターン継続。さらに対象がマジシャンの場合、自身の攻撃32％分の通常追加ダメージ。",
+      "source_sha256": "7ea21d5cb076aefa38419e8caa2bb96a795de2cba7092a2bb789d685d30d7a79",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 3턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 32％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "2dd38d2cb0161c1fa984525762b86b9654837394da12820fec7ed6fcac8e8d33"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "32"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "af59f7592d2d2a29e7bc9ef2567ffe450e56b4137b8419cd8d593c83a4c59bd0",
+      "source_jp": "通常行動後、敵に気絶効果、2ターン継続。さらに対象がマジシャンの場合、自身の攻撃27％分の通常追加ダメージ。",
+      "source_sha256": "d0eed454a81f3ef1a1e683703b5fb38b3876285bc3e29f687459c4d608189f1d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 2턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 27％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "4aa2b2b170de0aca2dbbfa2341a5b6797c342741a2e2d6039e5acc9a63d40261"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "27"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "132eef2c97e70284736b9ae393a56ddca33f4eaf67adec8c18bed89e392c2986",
+      "source_jp": "通常行動後、敵に気絶効果、3ターン継続。さらに対象がマジシャンの場合、自身の攻撃38％分の通常追加ダメージ。",
+      "source_sha256": "1e4d89e599fb02c45a2bafc7e4e8b39fbfebd1471596c2bd8c0d92ce0dc73dfc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 3턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 38％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "4d39bf005da75b080ba99144353974d4eaac99d32e2fd170b09fc30de86d0ab5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "38"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d1aabd3419442296619f8972cb755bb1b2fe63fdf2486adf3f86747db233871f",
+      "source_jp": "通常行動後、敵に気絶効果、2ターン継続。さらに対象がマジシャンの場合、自身の攻撃25％分の通常追加ダメージ。",
+      "source_sha256": "88da195a84947e8032dc02d53a7f9966756e6ee0183ac20669b073d2161f08fd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 2턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 25％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "5aae84b983dc08aac770f6144396807430c55fbf3b2120254d8778bd26e6552b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e6c69aafa2ced84aa9a90ae7bc1aa27b3d7da6d1f0f8f976cad3c699dc346126",
+      "source_jp": "通常行動後、敵に気絶効果、4ターン継続。さらに対象がマジシャンの場合、自身の攻撃41％分の通常追加ダメージ。",
+      "source_sha256": "996cb312e3e6dafb58a27c78e15f5b1392c4d99ca4c7b139dac331b723288031",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 4턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 41％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "5ca700f4bf2af26dbc787ad793cf75de6ff928ab4976e39c7e68ae2dc985877f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "41"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b1dfb664ae1182d5b062e75a1cbda80b6618694b2f38141a1de2892a36f3e9e",
+      "source_jp": "通常行動後、敵に気絶効果、4ターン継続。さらに対象がマジシャンの場合、自身の攻撃47％分の通常追加ダメージ。",
+      "source_sha256": "057e293d9126ad78379e404784444cde3217aa3f2428fbd8293651c618c3ae1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 4턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 47％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "93ee79b252641ba2796b17199974d5cb08d4a980eb379c63c4c0554478d4d686"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "47"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3520a63ffee577506a4df986a3bfdfe33a8b7136da3c7ec811eac037f63afebd",
+      "source_jp": "通常行動後、敵に気絶効果、2ターン継続。さらに対象がマジシャンの場合、自身の攻撃29％分の通常追加ダメージ。",
+      "source_sha256": "d7a5ac00f5243d93d54d6fb5e873633c8ad7a82fb08877c51c7bc0ce51597c8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 2턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 29％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "bc9b95824df81bfef0051f2f553266a326c50a1fded42ae6c4495494e4095261"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "29"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "47bbd2c32786c00e54f654bbca11f1595505f5ee3e3d3f12b0578819227c2960",
+      "source_jp": "通常行動後、敵に気絶効果、5ターン継続。さらに対象がマジシャンの場合、自身の攻撃50％分の通常追加ダメージ。",
+      "source_sha256": "59201a093046d83d270fe632e7c54de3a88f50b9cc6d2639e9bd4b168d253516",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 5턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 50％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "f836c343d1d5a7f6c6985cd295ae87d809c94448d73ede21e70a8064d9f18753"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fad7052418febbe81baa7d023f850797ead383654e92696968cf709d29ddbbf7",
+      "source_jp": "通常行動後、敵に気絶効果、4ターン継続。さらに対象がマジシャンの場合、自身の攻撃44％分の通常追加ダメージ。",
+      "source_sha256": "9b3ecccb9b567aae29f9d967cbf073072b1575be66431534890806821e82bad8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 4턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 44％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "e6a82f00d72ec060b5555f442ade76a7c65ebec042faa1027e6e17a58363148a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "44"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b1c024d625f4e0101423316ce2ed405e5ed524ed13c79898b881066038ee5aa1",
+      "source_jp": "通常行動後、敵に気絶効果、3ターン継続。さらに対象がマジシャンの場合、自身の攻撃35％分の通常追加ダメージ。",
+      "source_sha256": "95ef0bd7c994411029c977ad3e3f2b5d147d87c8e4f76a939d9bd3546ddf3633",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11122/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 기절 효과, 3턴 지속. 추가로 대상이 매지션인 경우 자신의 공격 35％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a1f83c2bdd1212cbfe0409be368812d4af89240dd399cbac8635aa9bb4845e27"
+      ],
+      "observation_refs": [
+        "edcc1b1e3a7107fefb633505f439fa366f57c144c9e5e103fb4cb650b1d6d86d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "35"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

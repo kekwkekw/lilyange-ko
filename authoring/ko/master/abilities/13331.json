@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "01301cd191b4724efce5b8f243a89d9636868a413f9e739273b71c48f04aa7a1",
+      "source_jp": "けーやくせいりつ！",
+      "source_sha256": "816e6d0aa882dc35b9159051061007fa2a7bfd551a8b0343b2ff0c08b3185908",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13331/level:1/ability_name",
+        "ability:13331/level:2/ability_name",
+        "ability:13331/level:3/ability_name",
+        "ability:13331/level:4/ability_name",
+        "ability:13331/level:5/ability_name",
+        "ability:13331/level:6/ability_name"
+      ],
+      "translation_ko": "계~약 성립!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "816e6d0aa882dc35b9159051061007fa2a7bfd551a8b0343b2ff0c08b3185908"
+      ],
+      "observation_refs": [
+        "449d8bc6d90f752745776e9035c3f85fd865589dc307bfdb5d3758e39845bfe5",
+        "56d8f9086278b845b37e07517b3a2af1beb43a5cd2aecb5c6bf4fd122d995868",
+        "624292ecba936b34ac049ee7e006a04cf4d146e1ec5ff012d415994f2aa1d61e",
+        "dec62f2543e839e81f1813134d88523ac6e12ca33cee9570b7ae84c3a8826258",
+        "df072a65f25d68536c4ebaad9a2f0ee8badfdcb52f19c65c636eead428f747da",
+        "f3ff7bf8282822495c299668315c6793a724ad4c865f2a38c7a709816d11bd18"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e7b84a64830db5e0193215ed6f768e6d8e3dfef77d5be774e4c3e03711ccb422",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n対象に幻覚を付与。11ターン継続。\n味方にアシスターを含まない場合、自身の攻撃×100％分の追加ダメージ×3。\n[クールタイム：50ターン]",
+      "source_sha256": "85fd690dba864ed6f5ad2987f86516cecda0c802faae17a658a7f6e31ca72fe0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13331/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n대상에게 환각 부여. 11턴 지속.\n아군에 어시스터가 없을 경우, 자신의 공격력 × 100%만큼의 추가 피해 × 3.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ed84691d41f276d05b279ad651e2958ed397ac3d239f05a4fdfdc0073a9105"
+      ],
+      "observation_refs": [
+        "271e8a0c04ba4ffee3340e182b8b9e9b325dc904f6306d2066f2d120c1b12e1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "11",
+          "100",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4f611bf8cdd9b6c903cad461ed593d3302b1d2398599c7acfb3168555087169c",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n対象に幻覚を付与。6ターン継続。\n味方にアシスターを含まない場合、自身の攻撃×50％分の追加ダメージ×3。\n[クールタイム：50ターン]",
+      "source_sha256": "3b0600efa6ad7d358220dfae1fe61e18c89c0896d66e764a79b4ed49d8d4f9f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13331/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n대상에게 환각 부여. 6턴 지속.\n아군에 어시스터가 없을 경우, 자신의 공격력 × 50%만큼의 추가 피해 × 3.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ed84691d41f276d05b279ad651e2958ed397ac3d239f05a4fdfdc0073a9105"
+      ],
+      "observation_refs": [
+        "4201c2aeb3fce382260a6e9a5e77fac7846d7401333d654b91e5c355263d40c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "6",
+          "50",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2408b08c9529c1ec32fe0ecb5205e68927e5cc093687b9735ee44aea19d7aa38",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n対象に幻覚を付与。9ターン継続。\n味方にアシスターを含まない場合、自身の攻撃×80％分の追加ダメージ×3。\n[クールタイム：50ターン]",
+      "source_sha256": "fb33a626fdcf3bae4857455473cf734aff4bc6989366df788d01dcba51f07115",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13331/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n대상에게 환각 부여. 9턴 지속.\n아군에 어시스터가 없을 경우, 자신의 공격력 × 80%만큼의 추가 피해 × 3.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ed84691d41f276d05b279ad651e2958ed397ac3d239f05a4fdfdc0073a9105"
+      ],
+      "observation_refs": [
+        "67e72fef8b6f64d3ae18b14c69fc2986ba8cda8166c6c7c2f15d61906a860e43"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "9",
+          "80",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0c8e40ece747a992272029c07f493e7d6219c596d03dcbd69bc546988433baec",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n対象に幻覚を付与。8ターン継続。\n味方にアシスターを含まない場合、自身の攻撃×70％分の追加ダメージ×3。\n[クールタイム：50ターン]",
+      "source_sha256": "c9cd79ee55efed4478ac82708cdbc15bf492d1e29707c6450c62354dbe66cfcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13331/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해.\n대상에게 환각 부여. 8턴 지속.\n아군에 어시스터가 없을 경우, 자신의 공격력 × 70%만큼의 추가 피해 × 3.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ed84691d41f276d05b279ad651e2958ed397ac3d239f05a4fdfdc0073a9105"
+      ],
+      "observation_refs": [
+        "6851a563ce55f9bdab412e7efd0fc052d69feb8675bc382d6c7c164594c6c4c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "8",
+          "70",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "166795355ab7ce162bfe1f04821010eb1d702015b7b216af45627845b755c0de",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n対象に幻覚を付与。7ターン継続。\n味方にアシスターを含まない場合、自身の攻撃×60％分の追加ダメージ×3。\n[クールタイム：50ターン]",
+      "source_sha256": "e7ca8110f34ed0df9b9d6853ee815d87ffba8c1bef72c57ac1e213b02f05a03c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13331/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n대상에게 환각 부여. 7턴 지속.\n아군에 어시스터가 없을 경우, 자신의 공격력 × 60%만큼의 추가 피해 × 3.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ed84691d41f276d05b279ad651e2958ed397ac3d239f05a4fdfdc0073a9105"
+      ],
+      "observation_refs": [
+        "a56aa8a1d1a77ccd574954e011cceb286e49272eaac59a4a9e4855d1b93a0648"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "7",
+          "60",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9fa5793183134362bbb80c7efa46a2d79de0f1216cae4d77e3f2f0367b5d07c6",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n対象に幻覚を付与。10ターン継続。\n味方にアシスターを含まない場合、自身の攻撃×90％分の追加ダメージ×3。\n[クールタイム：50ターン]",
+      "source_sha256": "be2532ba6ce5f4c2c2ab8ae6fce0f1d6961b7a355b5387016b529ec368f5acfa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13331/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해.\n대상에게 환각 부여. 10턴 지속.\n아군에 어시스터가 없을 경우, 자신의 공격력 × 90%만큼의 추가 피해 × 3.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ed84691d41f276d05b279ad651e2958ed397ac3d239f05a4fdfdc0073a9105"
+      ],
+      "observation_refs": [
+        "df84c5dc7e699568673f247e90198f0e00f0f0009e63b21568d554490d4c925b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "10",
+          "90",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

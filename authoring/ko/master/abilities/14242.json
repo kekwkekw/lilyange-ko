@@ -1,0 +1,801 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e8c547555458c8844a647c81471812f6d120f45d5d76890d04e31befe9a1d132",
+      "source_jp": "アソート・フォーメーション",
+      "source_sha256": "ece63b027a69d5bb601967336cd650259d8c29aaae6e4296754ef9c627499690",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14242/level:1/ability_name",
+        "ability:14242/level:10/ability_name",
+        "ability:14242/level:2/ability_name",
+        "ability:14242/level:3/ability_name",
+        "ability:14242/level:4/ability_name",
+        "ability:14242/level:5/ability_name",
+        "ability:14242/level:6/ability_name",
+        "ability:14242/level:7/ability_name",
+        "ability:14242/level:8/ability_name",
+        "ability:14242/level:9/ability_name"
+      ],
+      "translation_ko": "어소트 포메이션",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ece63b027a69d5bb601967336cd650259d8c29aaae6e4296754ef9c627499690"
+      ],
+      "observation_refs": [
+        "091526cdf03d60cd45b434a6d554c7472376fec559f4e4c9972f70e6cbccca36",
+        "0aa71d82deb4217663da9e400331afa6130d8a05b02cc30f3cc38ac317c34cc6",
+        "158cce3fe33b84e5bce7373da500d1dd11da3ea410676f05944355b8a00fe040",
+        "28a88179d5bd3799c2874db1c7c83a77a93bff99cfcf86a6c08236c28b3f848b",
+        "47e503d9630175cb110f64d67c079b4727d2ca86d03ef65afe5402307ea3a3b5",
+        "57cf457dc88077493722ade1b3a21a4c13d2c404cdf3730a81a4f9303892a8bd",
+        "78d574c2adea397c423b8f8cfa0f6c1ac28c850827a88dfce07e93332e1e56bf",
+        "9c5f06abcd976fe7ba737c1405bf1804d1ce7512af83c0c0bcfaf082c30a7196",
+        "9c9630dd8760bc615d6c97e616e8590426a46acf4a8f455c3106cb7849734313",
+        "a5a0c60ba78c1369b28613286bd28e7b27ea12e591924ecc5bb9ac62adb73f82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "88466eea7115137ed48bc9528a7473c504a9af7d8dee06a9f0d077ff5426c8ee",
+      "source_jp": "戦闘開始前、味方ディフェンダーとストライカーが多いほど\n自身の最大体力がアップ。永続。",
+      "source_sha256": "f6bdf4db1b67083c422036129af1f67fce44c5fd71bfaa45a2df52446e3eea1b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:1/effect_description",
+        "ability:14242/level:10/effect_description",
+        "ability:14242/level:2/effect_description",
+        "ability:14242/level:3/effect_description",
+        "ability:14242/level:4/effect_description",
+        "ability:14242/level:5/effect_description",
+        "ability:14242/level:6/effect_description",
+        "ability:14242/level:7/effect_description",
+        "ability:14242/level:8/effect_description",
+        "ability:14242/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더와 스트라이커의 수가 많을수록\n자신의 최대 체력이 증가. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f6bdf4db1b67083c422036129af1f67fce44c5fd71bfaa45a2df52446e3eea1b"
+      ],
+      "observation_refs": [
+        "507bf7505e02179ddf9671f1219cbe7c786551350cd7e9fe70cd2cf3cefc908b",
+        "64288e8a7e0d1dc8dc777edf7c707decc4e703d1688f70864ba2645a19595459",
+        "6d1585450944530c61ee1b5ad6d0e78797434cdce91f0ca12dee2b16d6cb1dc9",
+        "8f1e50b2dfc00c8857c267e4d6cd00cbfe6701bad2e84874b0b6753f4856da6c",
+        "9c7bf4ae446360218ecfbf2a6b1991f8cff2af3e22c75f3f6ba74d65249ce397",
+        "bc26d0ac09ee0db450d51c7b4d9d62bd76b870e61405397becf502c201139097",
+        "c2cf49a8b2f9d94c30d69e872be4afefbe318a43611e0013167811b0ba9e0871",
+        "e2d21246cddc5006192c383199076f0f30415cad484c77f8ea66fa2317aac6e5",
+        "e48ef49120e05ecef45b236f65e4fb5511bc852b0348b4e80300320c71a7f772",
+        "f92585abad2b2102ee8041cd51188b70de625f9fa6296bdd4abfd7a47d29f978"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e67b72c275446e38bcf9a4de84621f86ef4c36aa8d3e0ba66a6e90ccb3961a91",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.2％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.2％自身の会心耐性がアップ。\n　上記2つは8ターン継続。",
+      "source_sha256": "20c44501c46b525c5f375843a6e30ae506476fe6a0edf1b77732bf8590372203",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.2％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.2％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "28e38de79edd7111ecd906500c80342fc63197bad6a6456765d3b7306e49c754"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.2",
+          "2.2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0ee1a08184a0e1a4814071797332131ba1fc2cebc0529e63149a3de5662c0c82",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×5％自身の攻撃耐性がアップ。\n・味方ストライカーの数×3％自身の会心耐性がアップ。\n　上記2つは14ターン継続。",
+      "source_sha256": "a1b5aac432af95eebd635bec3aa343f72b24095d73004ab349d4b0d81488d1e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×5％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×3％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "3eea2a185019bb94d39e2e4de781d65bc0ff7ea05c3ae7907e02401d55b5c45b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3",
+          "2",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1d3b99de965892613e7d352ac5b7c922a3a5de92e110e0beb2c297d4b1776298",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.5％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.5％自身の会心耐性がアップ。\n　上記2つは10ターン継続。",
+      "source_sha256": "3230bf29fde256a9bb8f6fd4348629098fa73c057d56b14705f1532f9e559763",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.5％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.5％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "650ce9d38d5232ecd651584e28a987ce846ecd6afa29fbdce6cdd9305a3b37bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "2.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "878f685218c41a0896f012603480784385e7cfb33c922c5c6b638c99553c7a54",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.4％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.4％自身の会心耐性がアップ。\n　上記2つは9ターン継続。",
+      "source_sha256": "034fe182067849af33c01cf425ac5260d1d59fb3e7e7a897409e10c8ce542fe8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.4％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.4％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "665a15b4deba9420a67dd24b7dc754846d7510c253319c466d2ba6fe43a0d340"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.4",
+          "2.4",
+          "2",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d56868302dd118617fe3d04e823c5515bff5fccabf471555adb84b2dd09df50f",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.8％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.8％自身の会心耐性がアップ。\n　上記2つは13ターン継続。",
+      "source_sha256": "49e2e1c27072cea1936458e435e6a4dff0bf399a4f020fa7d4cb4b9be1f4ee04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.8％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.8％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 13턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "71ed5c6ca5d9214a092086b7307f606746baafcee521369b89c6977d3f9b10a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.8",
+          "2.8",
+          "2",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3239350a6d08b3e87bdda1a15761fee0a1bca871b1c28b42e582af37b92a8475",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.7％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.7％自身の会心耐性がアップ。\n　上記2つは12ターン継続。",
+      "source_sha256": "f8ea0d7e41d3f0e6856a5e26d6dd656092c11af4878f903409e4f27e31aac909",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.7％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.7％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "8687ff31169d1627370c070dc92c459289e59c51b79af6227706e08ce410787c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.7",
+          "2.7",
+          "2",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bd7273ecdf423bfaa3cbfc6c5705b240fc6c840c0ea8b91acac003fc088c636c",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2％自身の会心耐性がアップ。\n　上記2つは7ターン継続。",
+      "source_sha256": "6290ea58751aac8e039ee9a76121aadd976ae29d4672afee0ae02d4eb7160013",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "984afa50e385f8efeae47ca1f048c4ef4d63200b98fb2605c99abcfddff49f6f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "2",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e35531e0367628905ac406e82ed22d368c56189191139904381b3de12a39ec3e",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.1％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.1％自身の会心耐性がアップ。\n　上記2つは7ターン継続。",
+      "source_sha256": "5a2c72eb72e91977faa9cbf20742424a3f35c0eef5edf25740da34e61d18e535",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.1％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.1％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "b3a4493f98684dccfee685445732445be74db0b936fc17f4ea70af8900f31a44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.1",
+          "2.1",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "58c1169ffd8be5c4c5a1bb60d092fcda6dc6c97ff4d99eba5c5e6b8911a2c3f2",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.6％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.6％自身の会心耐性がアップ。\n　上記2つは11ターン継続。",
+      "source_sha256": "0c76c84dacee8eb52a2ecef2f6376023fa7e6be47a4c1e62298b0f671f4ef85f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.6％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.6％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "c6ae4c19fc0c5ad17f935a1b2bec51c9305715457116c17024f190d464ecfc1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.6",
+          "2.6",
+          "2",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c9ae7b0912ab4919216c8cba43cd59a55e09330bd7dddd857c6b4dcb12c66f0a",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方ディフェンダーの数×4.3％自身の攻撃耐性がアップ。\n・味方ストライカーの数×2.3％自身の会心耐性がアップ。\n　上記2つは8ターン継続。",
+      "source_sha256": "25abad9ac4481571f3689220e76b8239193c52b534d10eaf497120fed7b9b7b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과를 발동.\n・아군 디펜더 수×4.3％만큼 자신의 공격 내성이 증가.\n・아군 스트라이커 수×2.3％만큼 자신의 치명 내성이 증가.\n　위 2개 효과는 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "31bed7e4b18f183975e7fc20c467a19c881a8d593d6b02fc39504dab1e33ba05"
+      ],
+      "observation_refs": [
+        "e9ad853167a742bd160ee7f408a6ee2b885e8e887f3f2718373886697960c1b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.3",
+          "2.3",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b30aa29ffa5fe9801460291d007d2d2029950a56486247566e9d866e2770c5a",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。11ターン継続。\n・自身の体力を受けたダメージの32％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "767fac99b6e39b6300920cae9c2ca80eb0d56a4bd0ef98c7f643c84236f2731f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 11턴 지속.\n・자신의 체력을 받은 피해의 32％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "018757c46f17753d965714a14a129ee9c5aeb43e1c1bd6a10501a7b7c5df2ac4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "11",
+          "32",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "260c48ff705b68bde9fafd2bccc986dd88e040c10d88edada17cbc4c038e0cc0",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。8ターン継続。\n・自身の体力を受けたダメージの26％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "e65a7823219045745c04093705e69e59fe2a1cb7cfa2ba33fde2f7bafa389dcf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 8턴 지속.\n・자신의 체력을 받은 피해의 26％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "0963e7ade88c8ac6e9200b88faa5585962b2ae220223ed038049fd97115031d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "8",
+          "26",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ab69069c678ae479e28029da41c569c7bc4b9a1ede2afc5590af9e0d77d9546",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。9ターン継続。\n・自身の体力を受けたダメージの28％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "898e0e4e27255e3ca5bb894899a7beae8360e6011bb50967678f7854a0c5eb43",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 9턴 지속.\n・자신의 체력을 받은 피해의 28％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "12c4af057de03320d9860ff7bd6d491356bb8ea9f608d33c6c90739386ece573"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "9",
+          "28",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cbec20bfeeff72d6dd16df754778170a859115ed66126aa35dc54d24a83189d5",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。12ターン継続。\n・自身の体力を受けたダメージの34％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "d2b99430b98fe1c508e12c73e52663022f735a8026b7847519fe9bdde0fbce0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 12턴 지속.\n・자신의 체력을 받은 피해의 34％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "2792ed18aa27851df65846c89452e84c75c932c4e22daad33cfe3b07c6727ed7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "12",
+          "34",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b1bd58733000b6ae34d05438a679766b7ad899ebf3ff3ac29c1ec15574c8a940",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。7ターン継続。\n・自身の体力を受けたダメージの22％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "2ce69f57037a29fe79e818342689dad9dc512f75f8d8c39b3253f906e6bc274a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 7턴 지속.\n・자신의 체력을 받은 피해의 22％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "4e80647df41d35cec9e83295502af6fbad51b912c654789e2da1d79b9b9526de"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "7",
+          "22",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "966baaba60bca90cb300d7cf9418d48ba8a5daed19c2c445b1a0ef342b5567c7",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。14ターン継続。\n・自身の体力を受けたダメージの40％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "001d3d78de02c1efd97580a493a840679e410e5c2b994cd9e80409d9388af757",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 14턴 지속.\n・자신의 체력을 받은 피해의 40％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "f8ab8c1d3b341667ebb73e8ad0d3547d4a2c0ff18dea780624880b09243e69e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "14",
+          "40",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc2a7c430107459dafb86f8d8d8af3c0e29dab5f9eb2fe35d6f316f9cbe7ed93",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。8ターン継続。\n・自身の体力を受けたダメージの24％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "09eb13b23b96b38fbe3e7d8b65dde949f941e3e7b7173c8c5a398da682757712",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 8턴 지속.\n・자신의 체력을 받은 피해의 24％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "6d5325e84f6a3105281ea78a6e42e6d552d8abf9245b8ec8834d9e9f296d7703"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "8",
+          "24",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7f7aebe1406d080b07c035318aede56cae51548b103d95b34896e43f80e4b0c",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。13ターン継続。\n・自身の体力を受けたダメージの36％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "cb09ce8c69b99d8097244bb5f4dec3c49635dfa368553e0a20bcbde71718dde2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 13턴 지속.\n・자신의 체력을 받은 피해의 36％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "739e4e6ca90a1fdc8eee75c8151afc1eb89f500b026ba75f47ef444aa5704878"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "13",
+          "36",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9b7c564356e695fd3802d6c00362c2e965642e331ad5fb97f48c99cd62364ae",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。10ターン継続。\n・自身の体力を受けたダメージの30％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "45c37114a91caa632cfd20435020bf9919ec364d729885d534b322ab3cace90c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 10턴 지속.\n・자신의 체력을 받은 피해의 30％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "a8010b8cb6db85422d9e815eb11a2b00d94c2a1e6d630f4cea9353891efee0ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "10",
+          "30",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d676334a01bca1cb947a44a0141d66a1987178e0310388469c43cd53953ca82",
+      "source_jp": "被ダメージ前、自身とその周囲8マスの味方に15％分の\nダメージカットを付与。2ターン継続。\n被ダメージ後、下記の効果を発動。\n・自身に挑発を付与。7ターン継続。\n・自身の体力を受けたダメージの20％分回復。\n・自身とその周囲8マスの体力を固定値750回復。",
+      "source_sha256": "9e110fcb2469958a90d6475cd548d2d79d071bd6c0f22da9b0e3a9cd259ffb17",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14242/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신과 자신의 주변 8칸에 있는 아군에게 15％만큼의\n받는 피해 감소 효과를 부여. 2턴 지속.\n피해를 받은 후, 아래 효과 발동.\n・자신에게 도발을 부여. 7턴 지속.\n・자신의 체력을 받은 피해의 20％만큼 회복.\n・자신과 자신의 주변 8칸에 있는 아군의 체력을 고정 수치 750만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f5c604707cb53171762d2d44ab473b91e85af39a615957741f7793013e2b344"
+      ],
+      "observation_refs": [
+        "dbb25080991102764873a41277bdc3711608c7a2d1bfdc19bcad1f572b61f210"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "15",
+          "2",
+          "7",
+          "20",
+          "8",
+          "750"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

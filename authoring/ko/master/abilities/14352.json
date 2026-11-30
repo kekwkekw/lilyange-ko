@@ -1,0 +1,793 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "964bfe66e479ee6cc2e9bdedade25512a710d44468cf9b202347a4050cc09aa6",
+      "source_jp": "癒やしの白百合",
+      "source_sha256": "c0c000f5cb9fb09831e2b31a9a566a504c96009c0c433f0c4bc48f478286d2f0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14352/level:1/ability_name",
+        "ability:14352/level:10/ability_name",
+        "ability:14352/level:2/ability_name",
+        "ability:14352/level:3/ability_name",
+        "ability:14352/level:4/ability_name",
+        "ability:14352/level:5/ability_name",
+        "ability:14352/level:6/ability_name",
+        "ability:14352/level:7/ability_name",
+        "ability:14352/level:8/ability_name",
+        "ability:14352/level:9/ability_name"
+      ],
+      "translation_ko": "치유의 흰 백합",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c0c000f5cb9fb09831e2b31a9a566a504c96009c0c433f0c4bc48f478286d2f0"
+      ],
+      "observation_refs": [
+        "020004fd0369fc6ae158cbba7dbac2af7d263742bd088482420a93b65ee5a916",
+        "0a590bef186e5d674de78fd56320310c5fff0dc5f5ad7f33bed191847957b26c",
+        "48b6ef1809bf7c11247dceb25132cdf56662c86e233b9dfb993bcede02e744d9",
+        "5eca2e8507a55c0d104f65887e07e3c81fafaf53428d94f1d308e87bb26df9a4",
+        "66ab0d51629a3317b8537117efa009c65644242bf35c38b6648b2997774ff569",
+        "7f7c253b44d8fa6baab84c1549796e9d2ba95b0f867b722135ac30e9e580a65a",
+        "9e2df6a5b6162163a5019679a8e3b634a4f0da3951d1e298366881b9e33576e0",
+        "ca7f156aee572795458f3704144f6a31d63947df06c323344a0ff38a7afe01ed",
+        "ce6671a62a83f860337a0f57423b7215576c03ea1a0e05be231ca62d96a1bc36",
+        "de7fde1e1853ad2587a022705b631dd7ef9c90a18afebe23b32e0929ee83591f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f048943748349083fec2ce1160ac1f9b45cfa78d39ba30fc2ea07221aabe3da9",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-30％、会心率-30％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "07b2a2215c72d8f23fe2847f78ce3fb11d10bfd5c0c898829a8ec4abf7dc1afd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-30％, 치명률-30％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "f6de979b5d825c7e880f25aa20dc8de90b27fd9e58e30a075112a6eb3c493d86"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "30",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "411e5fe29e62be8be1f1769022ce6c5740dfd4404951777985264d102bdbcc43",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-12.5％、会心率-12.5％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "908fdc388a8ce62c9ef705367be12b114c007f0d00a4a4f51e8d625a098871c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-12.5％, 치명률-12.5％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "3a554cd2e2028ffdc77f3a3cacf03fc925585e1b0b5ff6946223494b6d379d7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12.5",
+          "12.5",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cf727fc43ccce398d89a7eb220ca0c3bbbfd46ef5e87e73c7a8cb7867b4651b0",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-20％、会心率-20％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "e3a6c390c7d9d81b37d464cb02c1f905ed46120d579e5077ec5c87146308d9cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-20％, 치명률-20％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "42000aaa8e1d9cb4bf228497c7b736e8f3109ec4927c987a2cd9d6d7ba4bf2da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "397c18bb3256d2f9ed53b884acda29ea0c7204138d58c197433b9d6d64f60993",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-26％、会心率-26％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "31240c27cdcbebbf6c5fd2bacd13d948a9a35a69f9c24df393a54628cce7380c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-26％, 치명률-26％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "5282ab13c785a4c3864890bb0200c54f699ba514ad45391f8d22f98cbc71c843"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "26",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "05178ed5b3f00de9d82442015315ced005db234332f297da2461e953061f93e6",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-15％、会心率-15％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "83eba7cfa6cb96a4344e5a10d9a48562739a7ba30313dc394cd24b3557c7393d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-15％, 치명률-15％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "5c0f8b93776b366d526911539b3a27889005a25f1e1cd4f161c4d0ebde694c91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "15",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b64326a4e78317ac4dfda24d636fc0331aad3cbc09bb934487b1defd0328bb41",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-22％、会心率-22％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "ba399dbd1fc2cac9f461a4524246b7ccb840538eb7c065fabd701298285f9953",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-22％, 치명률-22％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "80b9e10c653786ca978018618449b103ed6df574c8c79e8a438c97ad0920e0c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "22",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "073a647e13de3ab634cf06d6c5c4cdeabc5cc923e4866e2f2aeed5e905b7b6ea",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-24％、会心率-24％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "23229742efb02cbd84894e3b33df9b7ff13d56cbc6f11b721bb6b7b69a5cd5df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-24％, 치명률-24％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "994d6c8584a23ab0d849ab1f9b5880d70638cde5aec0cc552c9fec717bb58ba2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "24",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cc072b2b6d3ae785ff84d43c7aec7b06c834fc3cafc755a88cffb0f49286c205",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-10％、会心率-10％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "4a2df64b546c720f368aad243ae947d59c0cd768738b9ae28868481f44ec7821",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-10％, 치명률-10％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "9da4f4dcc9e570dfa119f28d2e234a663e4c756f96d1bdef77c1326f22848552"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "daaeb90104824b1a6d29846e6193f3d347be0a674556265dec5f612df9c858d0",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-17.5％、会心率-17.5％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "8a0a0dd56ec1990b0ac4ab59cd44a8f9e722a5e427a496efae16bebf657f8b34",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-17.5％, 치명률-17.5％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "c28c83155b149dd6369398fe74da77068e1cc75a602fc331d2f37e84020bd945"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17.5",
+          "17.5",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8aec0a0b428716f5af42f35c1743aaa9a29f49942bb64279f3c9ff09a6c7d1d5",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・猛毒状態の敵の防御-28％、会心率-28％。30ターン継続。\n　重複可。\n・味方全体の猛毒状態をすべて解除。(2回まで発動)",
+      "source_sha256": "910621182d3138c50967e9f6a9a8eb02311d80b7c6494986b65f0ca7922bd133",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・맹독 상태인 적의 방어-28％, 치명률-28％. 30턴 지속.\n　중첩 가능.\n・아군 전체의 맹독 상태를 모두 해제. (2회까지 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c067ad5edf265541d28e0251f761aaa189a6ad464ac12b58b45449563c29a946"
+      ],
+      "observation_refs": [
+        "dbe88826e31a40cf4b76d284c270102a9c422ba9cd77570af57875bab0b771e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "28",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba3ee5d2403c7c0bd6b93adb365462a0c2b9e0ae0d94030f5ed31b16299bef97",
+      "source_jp": "敵の通常行動後、行動した敵に「カルテ」を付与。7ターン継続。",
+      "source_sha256": "485914e8c06ccfef860d78a460e88a0df634e09270a47007d5e863d2c9c0ff53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:1/effect_description",
+        "ability:14352/level:10/effect_description",
+        "ability:14352/level:2/effect_description",
+        "ability:14352/level:3/effect_description",
+        "ability:14352/level:4/effect_description",
+        "ability:14352/level:5/effect_description",
+        "ability:14352/level:6/effect_description",
+        "ability:14352/level:7/effect_description",
+        "ability:14352/level:8/effect_description",
+        "ability:14352/level:9/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 행동한 적에게 「차트」 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aaf15f02940fdbb97a89a36fda5aee50282f154740549e56e2fddb490f682dfa"
+      ],
+      "observation_refs": [
+        "1e9e7bc621afc85b6657e90f1093221f0bbca4b0c0b4f80a7066f6e6c52f3875",
+        "45aeae263a794b2bd5fc2a6a1ef857fa45cc1902fa174b097e7992d3a9bae6d2",
+        "62c6f02a91ac979b9814d3e2c3a16cd9ac9f961226cc2358c70f116309d68149",
+        "7383e282d7af77da1cf579a7ef645a8764478eb9428f237cd15c2d6ad039b64f",
+        "89a7dd98cd426bfe82a4929a35d59f48aec9fdc10e39cceef5889199843c469a",
+        "c500818f8cb8bf4b5a4ec45a58dde97c9426f41b62d0444a132e13dd783be64b",
+        "c51751623c09c47337c46ecb9280f345d4b65f215a9f52c21bb2e0ff3af42fb0",
+        "e593472431eb69aa3210392d8f59657644f08fa9c9b45a3f74018aafad091f19",
+        "f180eb985fd74bdb3eeb906be044221bf347a5266faef4de9b2ec6868e2abb44",
+        "fbb61913da3489c68cafbc2dabc64f1234747e7fae7e5755543a94e2b3b35c6f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "be6331a4b42a26ee60b395fee21f9891eef556d0cc1732d25f02854b50c70d9d",
+      "source_jp": "カルテ",
+      "source_sha256": "6821193dcfc34dca3c503d38029003429b8cce4fa1493be59edf23cdc60bb49c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14352/level:1/effect_name",
+        "ability:14352/level:10/effect_name",
+        "ability:14352/level:2/effect_name",
+        "ability:14352/level:3/effect_name",
+        "ability:14352/level:4/effect_name",
+        "ability:14352/level:5/effect_name",
+        "ability:14352/level:6/effect_name",
+        "ability:14352/level:7/effect_name",
+        "ability:14352/level:8/effect_name",
+        "ability:14352/level:9/effect_name"
+      ],
+      "translation_ko": "차트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6821193dcfc34dca3c503d38029003429b8cce4fa1493be59edf23cdc60bb49c"
+      ],
+      "observation_refs": [
+        "01ec49f1076010727d276a83e06fa94e2e4e7f7d1b22f66e762b25126344b58c",
+        "1c012fc3741fc1c9470330cb73f9552b12a41d7a9cf260762bb38cddd430f9da",
+        "5590b00ef2704e4cb4e173daefb9e905d9ae0e3759c65a4b84921d8c15d3dd46",
+        "8f1d4199274534276e1f97a7849f47f698fad715d991c667d8a77e2c981a14f6",
+        "9d7d6e57aba786f3145a574ebc1e5972cf4e1820cd1c42dec540d58e5c60a917",
+        "9ed6e0545055c74dd38f96e2d453cf42f37d134fd28190c396762c73a8680168",
+        "ae1306dafc2b39655a7f6858ed254d325ec3a5b6e9c87fced4731f17ecbdfa4c",
+        "e3d40f959876abd24371d02beb2c411c08c59da61d763b5791bb358f84597f4e",
+        "ebcb9bbb4c51edca7c04dde34e319dac723459f79c2d5d677ede2442832e7cfc",
+        "f1105ce84c172678ababf3de7a2888271bb1f2661f6bb63ad4794a0f9913ac95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "615bc4e530c68355776f326eb0bf6862f340f9b8a1cc09dce561a77bc21b58a6",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃120％の追加ダメージ×2。\n・自身の最大体力2.2％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "f708e16939549bc0405aa2cb7f162b616759f3927e4d0c2c5efb81af49406a21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 120%만큼 추가 피해 ×2.\n・자신의 최대 체력 2.2%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "0cf7a47dd70577ccbbaef677f1427c89c971df2622e39b29c9318ea22f7bc64d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "2",
+          "2.2",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d9e3907dbc2156df129130a36d7e4d29d805444216dd9c06ccdae41db3909e8a",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃130％の追加ダメージ×2。\n・自身の最大体力2.3％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "bd349f85b49784cfc7ef090757d35b9a16ecccd99d9715bb84517218a790f190",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 130%만큼 추가 피해 ×2.\n・자신의 최대 체력 2.3%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "2e9142e5979394215c5cef4e74f7076821f888c5b72ef55d8b663472dbfc415b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "2",
+          "2.3",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5c66362c9c46351c29b0478f47bded3a9236cf31a9de15461da4635caf32aeee",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃95％の追加ダメージ×2。\n・自身の最大体力1.9％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "3400b6da1daaa1f911b0894df0695d117570fc86c974680cc1cd5388f41ed11b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 95%만큼 추가 피해 ×2.\n・자신의 최대 체력 1.9%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "3f350ad79733f310dc725ce80292bcf8f61aeac45f1540b40b9aeff78617d9c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "2",
+          "1.9",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0752167b62769f87f479dd5a38edd841c73d6ac02e0179bcb1817c5323d57222",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃110％の追加ダメージ×2。\n・自身の最大体力2.1％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "9dee5a54a55a2bef4f4d86721c30a70cdf6852546c03a06daadbad8e10829729",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 110%만큼 추가 피해 ×2.\n・자신의 최대 체력 2.1%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "49a2c211ae280be7a7f93c5d529834bf65eb382675f1d7671a5e85589b4c5b97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "2",
+          "2.1",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "22d3c2808b80b7ea26951a49a452a80c46ed256bcdce617a5d7d70b5e558696c",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃75％の追加ダメージ×2。\n・自身の最大体力1.5％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "a54d1b0780e91250a5aa43570207cc902fc1ecf186882cde8b1daef080a126b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 75%만큼 추가 피해 ×2.\n・자신의 최대 체력 1.5%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "5d11833086bcd81830d73f08437772a90368f03c56e7e89668f0ec1f69345f2f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "2",
+          "1.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ebe5ebe129bc120bff33f7fee1132febd7c9deed79b51b4da4654ee7dc732d27",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃90％の追加ダメージ×2。\n・自身の最大体力1.8％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "27199fe1c99f2f3b0b282ec0c6998b5261dcd3e0c44e8fd97f7facbf887cef7b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 90%만큼 추가 피해 ×2.\n・자신의 최대 체력 1.8%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "72988327ffc79c1d15f045fe61ef3ccfc5e7778c55d98f4c6504f5143be2de80"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "2",
+          "1.8",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81df2be54f405c94d5a4209526d88f8a93febfb5f5461704538379a0c085369f",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃150％の追加ダメージ×2。\n・自身の最大体力2.5％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "31734749aab1b17a1565ec029429a7a5055c8efb436e82b7c8a71563fc398169",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 150%만큼 추가 피해 ×2.\n・자신의 최대 체력 2.5%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "76d07fc5373cc29639a97401559628b45d93ae996611a4ae3edbceafbb0c48ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "2",
+          "2.5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3a6ef015d7448ad9d5d21cbb5420e933beac3b69df007d527b066ee240401ac8",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃100％の追加ダメージ×2。\n・自身の最大体力2％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "a2a96a647a19161d42b2d0f9b4403ee30c2dab7146108456ca19b3f5927c24d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 100%만큼 추가 피해 ×2.\n・자신의 최대 체력 2%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "9c0d3ea5b803b18cd1f94a36146f0a2407310c6288b484480ee74c3c4f31f744"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d17ce2525622e7e85b28be90682916f86562ebdfdbb3f9364d21babfb03d1b34",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃85％の追加ダメージ×2。\n・自身の最大体力1.7％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "706fe6710387939f648484cd97a697a46a6a849fbff57a9cadc9ff689bae17f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 85%만큼 추가 피해 ×2.\n・자신의 최대 체력 1.7%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "e485000ddf6f39194fd46e24a54b811ad545f86b53f4058123b0c81f8feccd36"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "2",
+          "1.7",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77ae25a225ead1dfd30155a0ac1b7e8afc25bf48de27a940d9e998e939304d7b",
+      "source_jp": "通常行動後、「カルテ」を所持している敵に下記の効果を発動。\n・自身の攻撃80％の追加ダメージ×2。\n・自身の最大体力1.6％分の猛毒を付与。10ターン継続。\n※上記の効果はチャージ中でも発動する。",
+      "source_sha256": "71500df5242a571e0ce39f3b7eda24d1dab0fceac764176f69b16c9c1e0b83ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14352/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 「차트」를 보유한 적에게 아래 효과 발동.\n・자신의 공격력 80%만큼 추가 피해 ×2.\n・자신의 최대 체력 1.6%만큼 맹독 부여. 10턴 지속.\n※위 효과는 충전 중에도 발동한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "703f363cd4b5e3b561f1dc4678ae32d9410955ac78e131b4b5083aab82fafd0d"
+      ],
+      "observation_refs": [
+        "f5f64566abdd5108261bbf2457acbc101753a5dc84c8721e7cc3fda49c4af6a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "2",
+          "1.6",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

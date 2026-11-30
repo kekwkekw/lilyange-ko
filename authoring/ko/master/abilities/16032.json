@@ -1,0 +1,1019 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f0ee4d59d8d85346274fa2e771fa0c87ad66c895bb199d1b13c66859921c487c",
+      "source_jp": "三王権限",
+      "source_sha256": "0297e1382969ad93a8dd806b99b7771685f241bb25e4705dd7e8e1fc487066b5",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16032/level:1/ability_name",
+        "ability:16032/level:10/ability_name",
+        "ability:16032/level:2/ability_name",
+        "ability:16032/level:3/ability_name",
+        "ability:16032/level:4/ability_name",
+        "ability:16032/level:5/ability_name",
+        "ability:16032/level:6/ability_name",
+        "ability:16032/level:7/ability_name",
+        "ability:16032/level:8/ability_name",
+        "ability:16032/level:9/ability_name"
+      ],
+      "translation_ko": "삼왕의 권한",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0297e1382969ad93a8dd806b99b7771685f241bb25e4705dd7e8e1fc487066b5"
+      ],
+      "observation_refs": [
+        "005ab6df110483cb4ab9ef16928ff7ae0ac2706739a4664b231a8a2e8a0f40d2",
+        "292dd4351096bf4bb69783275f39dda322d291d2329b0c017c8fb50370ae46fe",
+        "371b7cc574b751b7313242bccba14ab8adb5a10f10b3b57bb1cbaf80fe2902f3",
+        "41ea70f3b5d9087a41a975564305e9fbca4802df6ce11a2544c3e0eeaeafe4bb",
+        "79c2e8e1f3b5dab378335c87397f7588f5070295210eceb9fc879195f0ef85ec",
+        "8d2802d8d3ffb6b39facd4de2b1d703cfac3d4d077c499c2ac3213bf9c517317",
+        "a08a33710f12c94c2fe3a4980f55968ca80c4c3f4d54232a3892ea6ffeb7a84b",
+        "a37075e30cc527537553c6a8fcc37a101f8b7b1a125cbd5f206c90f745ac5a15",
+        "b29abddb1766fd27b2e8ee88e18454a78a41d401d624100c0061891be032054a",
+        "d9a707dab8d5f09cdc051c7b45a3109345e5a89ca71422006817a7b6b2d2ceca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9bc6499d16159388ebf5953b02d7b2b23d2a72f1d4d6abe8e4e9ddab630b50f5",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+90%。20ターン継続。解除不可\n・自身に攻撃×90%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+45%。20ターン継続。解除不可\n・自身の会心ダメージ+45%。20ターン継続。解除不可\n・自身の与ダメージ+27%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "f2d64aad71e29903c58ee5df2a9e633afeacd04d0b5bf5307033fe0e71e3ef40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +90%. 20턴 지속. 해제 불가\n・자신에게 공격력×90%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +45%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +45%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +27%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "151a26674f894456df70978fd20a6288de34124a80db3f2c829eb0aae40186d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "20",
+          "90",
+          "20",
+          "45",
+          "20",
+          "45",
+          "20",
+          "27",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4cc1d43d5be3d315fa466621023366d043b40938c7a60f314f24b18e48118dbb",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+40%。20ターン継続。解除不可\n・自身に攻撃×40%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+20%。20ターン継続。解除不可\n・自身の会心ダメージ+20%。20ターン継続。解除不可\n・自身の与ダメージ+12%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "384462f3e7dfb80b4b7f949394003e157e7c4b5a02770441e00188003abd135b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +40%. 20턴 지속. 해제 불가\n・자신에게 공격력×40%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +20%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +20%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +12%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "42ca3e392ad33c28802b4a2790ee6b59738c50b87017f2267f1467f8698c4c70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "20",
+          "40",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "12",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e0491e247472638b7e05ae211796401bf807fa2f0fdcce277c00ff58ee4a9845",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+70%。20ターン継続。解除不可\n・自身に攻撃×70%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+35%。20ターン継続。解除不可\n・自身の会心ダメージ+35%。20ターン継続。解除不可\n・自身の与ダメージ+21%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "e71765b08e140961d5f0944b8274581e279914b8a7f49746cef16c0dce0c033c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +70%. 20턴 지속. 해제 불가\n・자신에게 공격력×70%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +35%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +35%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +21%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "5c1748eb86c6f7ecae72c2885b8d8cd508e012671b2b4ecf117de833857c05e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "20",
+          "70",
+          "20",
+          "35",
+          "20",
+          "35",
+          "20",
+          "21",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf1f3406be5d41185205edc488d345de39a7b38eec73dc117e416c1f31ef1148",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+10%。20ターン継続。解除不可\n・自身に攻撃×10%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+5%。20ターン継続。解除不可\n・自身の会心ダメージ+5%。20ターン継続。解除不可\n・自身の与ダメージ+3%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "3dae15ab5b55094af7a57bf76a93977c586c7931f6a85517ea9d0ad0b03958b1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +10%. 20턴 지속. 해제 불가\n・자신에게 공격력×10%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +5%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +5%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +3%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "608c6935e1898527fdb58d751a4a534f9862109c318f07127223bdbe1c14eb47"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20",
+          "10",
+          "20",
+          "5",
+          "20",
+          "5",
+          "20",
+          "3",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8fb07eed97e1c57edb1a1614860450e3d2731a18b8e8dd65a81e9ad8a738e4a1",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+60%。20ターン継続。解除不可\n・自身に攻撃×60%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+30%。20ターン継続。解除不可\n・自身の会心ダメージ+30%。20ターン継続。解除不可\n・自身の与ダメージ+18%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "940f6a748881c7aefaa590d4d2fcad7c00fbd266e2895f77b618f7a4da22fddc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +60%. 20턴 지속. 해제 불가\n・자신에게 공격력×60%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +30%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +30%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +18%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "6cc9b739f943176ef0467b7c2a1769ea5667eaaf0da61a698ec82404bfd97456"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "20",
+          "60",
+          "20",
+          "30",
+          "20",
+          "30",
+          "20",
+          "18",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57674e59cf006edf49a9b1493e700275c872274cb3fef55bd39f43348bd2cc84",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+50%。20ターン継続。解除不可\n・自身に攻撃×50%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+25%。20ターン継続。解除不可\n・自身の会心ダメージ+25%。20ターン継続。解除不可\n・自身の与ダメージ+15%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "555db2f4984944cb2652d0dbad3880bf97e35ea639d9016f2dd34b764937b0c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +50%. 20턴 지속. 해제 불가\n・자신에게 공격력×50%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +25%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +25%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +15%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "785112156dbf60d21ac3adee6fb224aa8ea097081fb73aaee0931182505c208b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20",
+          "50",
+          "20",
+          "25",
+          "20",
+          "25",
+          "20",
+          "15",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "50c721e7e615bf5e706219bef5707ec1e0ee8580bb75bdf741e850f2ba342ef7",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+30%。20ターン継続。解除不可\n・自身に攻撃×30%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+15%。20ターン継続。解除不可\n・自身の会心ダメージ+15%。20ターン継続。解除不可\n・自身の与ダメージ+9%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "035b16875fb97dcbcde1946f4546fee739f8732cd51f35faeb8f069435a0e8ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +30%. 20턴 지속. 해제 불가\n・자신에게 공격력×30%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +15%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +15%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +9%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "7bf4b096e9b5f27fe4894b943d02347abe804683e046fa1703fd50ccbc06ccc6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "20",
+          "30",
+          "20",
+          "15",
+          "20",
+          "15",
+          "20",
+          "9",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ccd69c351166f2eda7ba23ec591f8e88aaf77bb200b06888f6d16ff8fa5b8ec",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+20%。20ターン継続。解除不可\n・自身に攻撃×20%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+10%。20ターン継続。解除不可\n・自身の会心ダメージ+10%。20ターン継続。解除不可\n・自身の与ダメージ+6%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "c698cc503d6fb61521f742e420238b30cc94f95472515d303e590f077828ded7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +20%. 20턴 지속. 해제 불가\n・자신에게 공격력×20%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +10%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +10%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +6%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "95ae51de6e0df99ecff64bf2f61e265cfc479839c305057179a2abb85082e650"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "10",
+          "20",
+          "10",
+          "20",
+          "6",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "643b81bf9c561178776776544806835b2c380a6306c62a1b442f7e2728b8c8a3",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+80%。20ターン継続。解除不可\n・自身に攻撃×80%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+40%。20ターン継続。解除不可\n・自身の会心ダメージ+40%。20ターン継続。解除不可\n・自身の与ダメージ+24%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "056a956c1d58621ed3e35bdd31290eabc5e2827237c7ed85a052e9072227d33f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +80%. 20턴 지속. 해제 불가\n・자신에게 공격력×80%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +40%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +40%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +24%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "993538e48e3ffba915f9645ab01a992de45f3445043da80f3917b6baa3cd6093"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "20",
+          "80",
+          "20",
+          "40",
+          "20",
+          "40",
+          "20",
+          "24",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76690f4f81b1b8f5407cad325a1d1f427d38e66f9443c22d102ba2aaf16599fd",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の攻撃+100%。20ターン継続。解除不可\n・自身に攻撃×100%の反撃を付与。20ターン継続。解除不可\n・自身の会心率+50%。20ターン継続。解除不可\n・自身の会心ダメージ+50%。20ターン継続。解除不可\n・自身の与ダメージ+30%。20ターン継続。解除不可\n・自身に2連撃を付与。20ターン継続。解除不可",
+      "source_sha256": "a49beb8becb6f672ead8fe2edf6690727552940e8517cef6f1ae1724b7ab84a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 공격력 +100%. 20턴 지속. 해제 불가\n・자신에게 공격력×100%의 반격을 부여. 20턴 지속. 해제 불가\n・자신의 치명률 +50%. 20턴 지속. 해제 불가\n・자신의 치명타 피해 +50%. 20턴 지속. 해제 불가\n・자신이 주는 피해 +30%. 20턴 지속. 해제 불가\n・자신에게 2연격을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ba1c1981718c573a6f5e5ea0c5d31c22c6a80f75ce9f9fd785148bb8e56954de"
+      ],
+      "observation_refs": [
+        "a5c151b370b64ed438dc1db0e2b2d30c28ec28de25665081e185a8254f10b4a0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "20",
+          "100",
+          "20",
+          "50",
+          "20",
+          "50",
+          "20",
+          "30",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98aee5cad18f9c3177a1b36b7d6450ec5e7261129833588684f3f3d539a0e0f1",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+30%。20ターン継続。解除不可\n・自身の回避+30%。20ターン継続。解除不可\n・自身の攻撃耐性+6%。20ターン継続。解除不可\n・自身の会心耐性+6%。20ターン継続。解除不可\n・自身に6%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×3%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "c905aa2874b39159ab43153c1354d02aa5137b555e5f75b0b73ca088eabb1656",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +30%. 20턴 지속. 해제 불가\n・자신의 회피 +30%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +6%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +6%. 20턴 지속. 해제 불가\n・자신에게 6%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×3%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "45ea83479798dbb081e1ee508ddb8a22d5ac4f45fecea58e9a912c4025ba69c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "20",
+          "30",
+          "20",
+          "6",
+          "20",
+          "6",
+          "20",
+          "6",
+          "20",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1137e3524ec029f0864ef8b0c1e4b39ae8e00545ceadd8fd287d4dd74cb0622f",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+90%。20ターン継続。解除不可\n・自身の回避+90%。20ターン継続。解除不可\n・自身の攻撃耐性+18%。20ターン継続。解除不可\n・自身の会心耐性+18%。20ターン継続。解除不可\n・自身に18%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×9%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "440bb4a2bb2c8ab171401cc5b32ecfbf4075b32546021c1b3ec54eda0ceebfb8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +90%. 20턴 지속. 해제 불가\n・자신의 회피 +90%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +18%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +18%. 20턴 지속. 해제 불가\n・자신에게 18%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×9%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "5c399cdf93e71128d636982f275fb0fe5517b886c848731a2dd1599fd16d63e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "20",
+          "90",
+          "20",
+          "18",
+          "20",
+          "18",
+          "20",
+          "18",
+          "20",
+          "9",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f6426cb26285b9cf0f93f6fd917f6a31512b36e000b72d1502a02b85e8dc4107",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+100%。20ターン継続。解除不可\n・自身の回避+100%。20ターン継続。解除不可\n・自身の攻撃耐性+20%。20ターン継続。解除不可\n・自身の会心耐性+20%。20ターン継続。解除不可\n・自身に20%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×10%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "37b77d289ca66fa54efb741e02d6fbf34175fdca9318fbd34f4944b80b354c2f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +100%. 20턴 지속. 해제 불가\n・자신의 회피 +100%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +20%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +20%. 20턴 지속. 해제 불가\n・자신에게 20%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×10%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "679323faad1971b46762aa9bddef97fef5567f0cc74a6ece1e98d8c0860e9666"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "20",
+          "100",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "20",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b365b7ef229848036fcff539ce9b078bc15b8388eefd530a5b02a67705f114a",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+80%。20ターン継続。解除不可\n・自身の回避+80%。20ターン継続。解除不可\n・自身の攻撃耐性+16%。20ターン継続。解除不可\n・自身の会心耐性+16%。20ターン継続。解除不可\n・自身に16%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×8%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "eda21ab06e9f6fa4e7ecb4b1d5d8c5b7f842e077cf202213975e3804a463345e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +80%. 20턴 지속. 해제 불가\n・자신의 회피 +80%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +16%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +16%. 20턴 지속. 해제 불가\n・자신에게 16%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×8%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "9fd432e32f16ba57c0959abd0528608e2992a711246b8251113a7fcc2b0e3485"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "20",
+          "80",
+          "20",
+          "16",
+          "20",
+          "16",
+          "20",
+          "16",
+          "20",
+          "8",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3012f8a0797e3b57c348a9fca3e861e49afd89b6538031226633ae316bebfa29",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+60%。20ターン継続。解除不可\n・自身の回避+60%。20ターン継続。解除不可\n・自身の攻撃耐性+12%。20ターン継続。解除不可\n・自身の会心耐性+12%。20ターン継続。解除不可\n・自身に12%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×6%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "8a823ce3ad5f0280564dba08e1448bd81c10c55306be48630961eb6b1662e369",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +60%. 20턴 지속. 해제 불가\n・자신의 회피 +60%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +12%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +12%. 20턴 지속. 해제 불가\n・자신에게 12%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×6%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "b1fee3e37bbcb3e62b59c4f0b385347d96b396ea5768665415f5702f0db70dfb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "20",
+          "60",
+          "20",
+          "12",
+          "20",
+          "12",
+          "20",
+          "12",
+          "20",
+          "6",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a3e7b5f75382a2a80386ca17472e5044428140e4cb10ce861f5de524dfa5d09",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+10%。20ターン継続。解除不可\n・自身の回避+10%。20ターン継続。解除不可\n・自身の攻撃耐性+2%。20ターン継続。解除不可\n・自身の会心耐性+2%。20ターン継続。解除不可\n・自身に2%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×1%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "3391cae2282fd1d13b07aa8f5920a85f0094fff4ac06abc4c84f757182eb2dae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +10%. 20턴 지속. 해제 불가\n・자신의 회피 +10%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +2%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +2%. 20턴 지속. 해제 불가\n・자신에게 2%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×1%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "c1a003ee8aa7b582994b490688e427c909d0428e7c50b587aab2227a7533b67c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20",
+          "10",
+          "20",
+          "2",
+          "20",
+          "2",
+          "20",
+          "2",
+          "20",
+          "1",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d0cf3889315d6f088d5c73c178595c881b4bfa57238f7b3438a8471ad2bd3210",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+20%。20ターン継続。解除不可\n・自身の回避+20%。20ターン継続。解除不可\n・自身の攻撃耐性+4%。20ターン継続。解除不可\n・自身の会心耐性+4%。20ターン継続。解除不可\n・自身に4%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×2%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "3739d08b9b4931f14901397aa4e35634014b2715ce92f64da1d050acef5e3cce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +20%. 20턴 지속. 해제 불가\n・자신의 회피 +20%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +4%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +4%. 20턴 지속. 해제 불가\n・자신에게 4%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×2%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "c25fe65222301e33bc1144594fc7e66aa611b5ca084abf523e07815aa4716dd5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "20",
+          "20",
+          "4",
+          "20",
+          "4",
+          "20",
+          "4",
+          "20",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d837271c43502d3b351b9b560a6af01a881877a8ce782ea09cc228e1f92ba53c",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+50%。20ターン継続。解除不可\n・自身の回避+50%。20ターン継続。解除不可\n・自身の攻撃耐性+10%。20ターン継続。解除不可\n・自身の会心耐性+10%。20ターン継続。解除不可\n・自身に10%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×5%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "c9b1d28beeaf067032b478c90a7c7cb06e6e4ff1b686608faf889ad3db28a8ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +50%. 20턴 지속. 해제 불가\n・자신의 회피 +50%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +10%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +10%. 20턴 지속. 해제 불가\n・자신에게 10%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×5%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "e16b94764e6530816c9061711bb9f4be5fd465b8c8bd7441954c19193a30f34c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20",
+          "50",
+          "20",
+          "10",
+          "20",
+          "10",
+          "20",
+          "10",
+          "20",
+          "5",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae7c03f136c5043e326a5afef3775a36b1b70458ebb74b9c6755caa6516e4748",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+40%。20ターン継続。解除不可\n・自身の回避+40%。20ターン継続。解除不可\n・自身の攻撃耐性+8%。20ターン継続。解除不可\n・自身の会心耐性+8%。20ターン継続。解除不可\n・自身に8%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×4%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "cfe6c75b20edda56766c83146cd0583bb43da59e19123f661b40d41bae0e43a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +40%. 20턴 지속. 해제 불가\n・자신의 회피 +40%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +8%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +8%. 20턴 지속. 해제 불가\n・자신에게 8%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×4%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "fc2d3fe5f5a2c3dbc95b330bb4c5970f59c816b74193e3ca9beb5abe8a8fc60d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "20",
+          "40",
+          "20",
+          "8",
+          "20",
+          "8",
+          "20",
+          "8",
+          "20",
+          "4",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "73d494cf3383fb601597b1933d34fabf7efd262237c172abefdaeb40e38024c4",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身の防御+70%。20ターン継続。解除不可\n・自身の回避+70%。20ターン継続。解除不可\n・自身の攻撃耐性+14%。20ターン継続。解除不可\n・自身の会心耐性+14%。20ターン継続。解除不可\n・自身に14%のダメージカットを付与。20ターン継続。解除不可\n・自身に最大体力×7%分の継続回復を付与。20ターン継続。解除不可",
+      "source_sha256": "b8ace699f12be99033953666106eef2a15d3082e3a8ebd2789a87b4c00d26205",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신의 방어력 +70%. 20턴 지속. 해제 불가\n・자신의 회피 +70%. 20턴 지속. 해제 불가\n・자신의 공격 내성 +14%. 20턴 지속. 해제 불가\n・자신의 치명 내성 +14%. 20턴 지속. 해제 불가\n・자신에게 14%의 피해 감소를 부여. 20턴 지속. 해제 불가\n・자신에게 최대 체력×7%만큼의 지속 회복을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f37c14a9d3633560c8d84cbd9344371bfe9cba28f748e2ed4352ebb530d77e06"
+      ],
+      "observation_refs": [
+        "fdb8723d2351ad9b411577f308074420bc3a41028c19796d13c8f1e500730978"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "20",
+          "70",
+          "20",
+          "14",
+          "20",
+          "14",
+          "20",
+          "14",
+          "20",
+          "7",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "42d24f1dc4b64c5f7d662f85e19d833c6194ea65680079bb79e99d35f8aeada5",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に能力弱化耐性を付与。20ターン継続\n・自身に挑発無視を付与。20ターン継続\n・自身に封印を付与。20ターン継続。解除不可",
+      "source_sha256": "3adcf998eb360c5e01219451cee68a1938214ea2ce8a7b57f40f87a966636139",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16032/level:1/effect_description",
+        "ability:16032/level:10/effect_description",
+        "ability:16032/level:2/effect_description",
+        "ability:16032/level:3/effect_description",
+        "ability:16032/level:4/effect_description",
+        "ability:16032/level:5/effect_description",
+        "ability:16032/level:6/effect_description",
+        "ability:16032/level:7/effect_description",
+        "ability:16032/level:8/effect_description",
+        "ability:16032/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 능력 약화 내성을 부여. 20턴 지속\n・자신에게 도발 무시를 부여. 20턴 지속\n・자신에게 봉인을 부여. 20턴 지속. 해제 불가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80aa9b90f484effb4f097b353c4994d70e4d8f01d37bcf1e9c8d32e397be81ed"
+      ],
+      "observation_refs": [
+        "1adfebefcf695b632af17b475503ad8e1ed309a64ee0e0dd8216c1ec0512d990",
+        "1f3b68080022a0805d1cb17a9a5d9920dfd4df6887736982da395b8056ada8a6",
+        "68e06a71152be5e97a286a818f1c1adb93932d34b62ca824efd3d110e478be02",
+        "6c711f9b46cbd0370589a7af66a1d9bf34d7b1734790fc664fcef340c8402b89",
+        "97ffe03a410be71d028c092882ec70d1ffeb595e48a1a4f58323325d3132c6f4",
+        "a2afa367d0af085d82e253bc9d5884fb6beb9f5848dd780e07e5bf0d9a2f78c7",
+        "a629a545de8963d3308413ea23ec84d76ca0d9bb22986fd0889b3981540a869f",
+        "bd8b6ce2ba021f40ecaa60a4c72c885366246fa916e204755711cbc41eaed175",
+        "e2a3545a755578bcf1728d815b037a4ff3bd37a506b25853120c647871f1870e",
+        "fe8ef87810625f7f7989a31c958c09b2ade81e42726c253734392c1f022f5146"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d2504bb732430422e8f37840fd494d6e94e9dd79ab936dcf660570adf195613",
+      "source_jp": "能力弱化耐性+",
+      "source_sha256": "f0e0f84d305838943b45ec9a20a3c911ad6f2125b84301f72a0222aa7a7feefa",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:16032/level:1/effect_name",
+        "ability:16032/level:10/effect_name",
+        "ability:16032/level:2/effect_name",
+        "ability:16032/level:3/effect_name",
+        "ability:16032/level:4/effect_name",
+        "ability:16032/level:5/effect_name",
+        "ability:16032/level:6/effect_name",
+        "ability:16032/level:7/effect_name",
+        "ability:16032/level:8/effect_name",
+        "ability:16032/level:9/effect_name"
+      ],
+      "translation_ko": "능력 약화 내성+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f0e0f84d305838943b45ec9a20a3c911ad6f2125b84301f72a0222aa7a7feefa"
+      ],
+      "observation_refs": [
+        "2aa26876a38062e46de44aa9bd9c0feed11f1150674084fec1d01ba797ed548f",
+        "2c59ae5d27eda5d4f443705dc6b28f495d9952a990150729b2a2298447c65068",
+        "2e014c8cf8c3d08769219925f391492f1c368f7d9fa140ec3eec34eda3d48814",
+        "388797cfdb5b8f775919caeecf4f9e691fbccffb8a7ce4cd3ac5972cb19e4695",
+        "3ae059e96336a82a0977e3a7799e95b811f9a6b6e4a90b101ebc7dfbe8e9f80b",
+        "669560d0db55996a0d7906a24761dc67a66f65486b8f9024f19643642bb3e2d7",
+        "67920b57f7c63b94aef2c5c230ea5e23f5db16e8eef1a1159a7039f063b3009e",
+        "6bcd1d38ee6efe45e68c4b2f1fe6121e4690c69469ad5f9acfbe3b32196143a9",
+        "747d409e2be6681aeebcda94dcc387f636502b72dea8df3c7208a8e44f7abc85",
+        "9e3f12456aee8ce51951650385826bba59e9e6358dc67c727b7daa6bff5c4c46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7f98b3bd9ece70024f7cd5c701fd109138baa60a04930df35e7f4c96c6eca161",
+      "source_jp": "退魔灯籠",
+      "source_sha256": "1a092cb2975427b65aeac34cfd6802d08ed3aee9a41570995c238d0e397ce376",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16011/level:1/ability_name",
+        "ability:16011/level:2/ability_name",
+        "ability:16011/level:3/ability_name",
+        "ability:16011/level:4/ability_name",
+        "ability:16011/level:5/ability_name",
+        "ability:16011/level:6/ability_name"
+      ],
+      "translation_ko": "퇴마 등롱",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a092cb2975427b65aeac34cfd6802d08ed3aee9a41570995c238d0e397ce376"
+      ],
+      "observation_refs": [
+        "023ebc21297ccf2c0025ef9ad5c9d0faa3af1dcb32fec8fa5b20a9b5a7549341",
+        "1c9f9681e5da6144352dfd54fc95ea05ed7f8ab6b17e7cd2c4aad259ead1a868",
+        "22fd3ce792407ee43032645b19c094f57c521478f3d5383afa16e2487223f9c6",
+        "5f8980f88ff2f7d778fadbb82be6e2150d601d26bf154cc8846f21d94f8afeea",
+        "7fdfe741bd51bbf356a1e3e7ebd3306b6e5dd5d61bf9f107ff086732372091c4",
+        "8b32b74b7f482a267bbe1b01c5ae378762886e22c23bd3e682ba4d719ebeacf2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "87500a87542fabbddcd586c20a505234fdcdee8d8722e7565206fcebf3f69d47",
+      "source_jp": "ルナストライク後、味方全体に対象の最大体力×150%分のバリアを付与。50ターン継続\n[クールタイム：80ターン]",
+      "source_sha256": "20126310f54ba3581eca9320ee2684adc96332a249345383b78f550c656e58cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16011/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 아군 전체에게 대상의 최대 체력×150%만큼의 보호막을 부여. 50턴 지속\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "460b934ac23171c708bdb5989a7a0ff71554e0dc09374e3514b059f5a7d4baf7"
+      ],
+      "observation_refs": [
+        "e19c8f56f5bace6a9ea24fad5b4ce27a4035bcb20947ba39424dfb8b400f6d04"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "48b4b2b684ad826daf0f215164dc9cec03f7157c1e010fb7f99584f442b42e1a",
+      "source_jp": "ルナストライク後、味方全体に対象の最大体力×130%分のバリアを付与。50ターン継続\n[クールタイム：80ターン]",
+      "source_sha256": "347f06b4646e7eb8a54d7b326d5b7d50f5043d6a38c491871e51a66c6d860774",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16011/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 아군 전체에게 대상의 최대 체력×130%만큼의 보호막을 부여. 50턴 지속\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "460b934ac23171c708bdb5989a7a0ff71554e0dc09374e3514b059f5a7d4baf7"
+      ],
+      "observation_refs": [
+        "713b8da05d8e2bc7692b654139dc70e4f9509a0f1d7a9991a9fe672eed556a57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "50",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "03e79c655b0aa6a72f9bd2c5a684edc4fd42948b37a05c8ea6a9c1ac5d7bfc94",
+      "source_jp": "ルナストライク後、味方全体に対象の最大体力×100%分のバリアを付与。50ターン継続\n[クールタイム：80ターン]",
+      "source_sha256": "eff24be8e436a96a99e691a22aa5dcecd5a7454fe4a264c75be7195d75e1f747",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16011/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 아군 전체에게 대상의 최대 체력×100%만큼의 보호막을 부여. 50턴 지속\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "460b934ac23171c708bdb5989a7a0ff71554e0dc09374e3514b059f5a7d4baf7"
+      ],
+      "observation_refs": [
+        "9a8004485c8f7268cde544ae0012cfa409fbd0952d1efa6e82b2ba1696cc9333"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "50",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d25af032638b5e46fc02314e864c846d3abbdbb0922b13d9b96b73c10b19ba18",
+      "source_jp": "ルナストライク後、味方全体に対象の最大体力×120%分のバリアを付与。50ターン継続\n[クールタイム：80ターン]",
+      "source_sha256": "65e9e5ad81b7f649a436111f11ced30490a7e7e460bbc4ad6fa6ebca6b2a337f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16011/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 아군 전체에게 대상의 최대 체력×120%만큼의 보호막을 부여. 50턴 지속\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "460b934ac23171c708bdb5989a7a0ff71554e0dc09374e3514b059f5a7d4baf7"
+      ],
+      "observation_refs": [
+        "abbbf0cad66a00251f3f46072492899bf2dbc378d30d75ea074c81bc44d4d8c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "50",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bcb866aa0c0f09ba4ed79319152ab51a74173e70cd641521647623317c16fd4a",
+      "source_jp": "ルナストライク後、味方全体に対象の最大体力×140%分のバリアを付与。50ターン継続\n[クールタイム：80ターン]",
+      "source_sha256": "a1de3a073dfb38a3b94b0c62f84109572b34a1911a5103c6bcfea2cfa5449db9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16011/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 아군 전체에게 대상의 최대 체력×140%만큼의 보호막을 부여. 50턴 지속\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "460b934ac23171c708bdb5989a7a0ff71554e0dc09374e3514b059f5a7d4baf7"
+      ],
+      "observation_refs": [
+        "c5bc30161f08e01e3dd58d0fde39e86d96b24bce2797f5c2243e8d63483c08ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "50",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24be7f6405a5da0b4c64c4335c0fc41c1e26b9f522512829a67129893e51e92b",
+      "source_jp": "ルナストライク後、味方全体に対象の最大体力×110%分のバリアを付与。50ターン継続\n[クールタイム：80ターン]",
+      "source_sha256": "ef80ed5a416bb3320d4ba76f8e73f55003ffb470cd8ab7376a8ee8d71d94a8ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16011/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 아군 전체에게 대상의 최대 체력×110%만큼의 보호막을 부여. 50턴 지속\n[쿨타임: 80턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "460b934ac23171c708bdb5989a7a0ff71554e0dc09374e3514b059f5a7d4baf7"
+      ],
+      "observation_refs": [
+        "d467c6c1b2376013019707811e3f29ed3ca5b65682213cab0cfd1c14f7026703"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "50",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

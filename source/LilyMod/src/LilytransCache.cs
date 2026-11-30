@@ -1,0 +1,1374 @@
+using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.IO;
+using System.Net.Http;
+using System.Security.Cryptography;
+using System.Text;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using System.Text.RegularExpressions;
+using System.Threading;
+using System.Threading.Tasks;
+using MelonLoader;
+using MelonLoader.Utils;
+
+namespace LilyMod
+{
+    public class LilyModConfig
+    {
+        public const string DefaultCdnBaseUrl = "https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main";
+        public string CdnBaseUrl { get; set; } = DefaultCdnBaseUrl;
+        public bool EnableDebugLog { get; set; } = true;
+        public bool EnableApiTranslation { get; set; } = true;
+        public bool EnableUiTranslation { get; set; } = true;
+        public bool EnableScenarioTranslation { get; set; } = true;
+        public bool EnableImageTranslation { get; set; } = true;
+        public bool EnableAuthCapture { get; set; } = false;
+        public int TargetFrameRate { get; set; } = 0;
+
+        // Network stability (Addressables AssetBundle timeout/retry/concurrency)
+        public bool EnableNetworkStabilityPatch { get; set; } = true;
+        public int AssetBundleTimeoutSeconds { get; set; } = 30;
+        public int AssetBundleRetryCount { get; set; } = 3;
+        public int MaxConcurrentWebRequests { get; set; } = 8;
+
+        // Dialogue window opacity & transparent text readability enhancement (GCMod parity)
+        public float DialogueWindowAlpha { get; set; } = -1f;       // -1 = follow in-game WindowAlpha slider; 0..1 = override
+        public float DialogueAuthorNameAlpha { get; set; } = -1f;   // -1 = follow window alpha; 0..1 = override
+        public bool EnableTextReadability { get; set; } = true;
+        public float ReadabilityAlphaThreshold { get; set; } = 0.85f; // auto-apply when window alpha <= threshold (1.0 = always)
+        public string MessageTextColorHex { get; set; } = "FFFFFFFF";
+        public string NameTextColorHex { get; set; } = "FFFFFFFF";
+        public string OutlineColorHex { get; set; } = "242424EB";
+        public float OutlineDistance { get; set; } = 2.0f;
+        public float FaceDilate { get; set; } = 0.3f;
+        public float OutlineWidth { get; set; } = 0.3f;
+        public float OutlineSoftness { get; set; } = 0.01f;
+    }
+
+    public class ScenarioFragment
+    {
+        public string LineHash;
+        public int Mode;
+        public string GuardSha256;
+        public string TextKo;
+    }
+
+    public class ApiTemplateRule
+    {
+        public string Id;
+        public string Endpoint;
+        public string Method;
+        public string[] Paths;
+        public string SourceRegex;
+        public string KoFormat;
+        public Regex CompiledRegex;
+    }
+
+    public static class LilytransStore
+    {
+        public static MelonLogger.Instance Log;
+        public static LilyModConfig Config = new LilyModConfig();
+        public static string RootDir => Path.Combine(MelonEnvironment.UserDataDirectory, "LilyMod");
+        public static string LocalCdnDir => Path.Combine(RootDir, "cdn");
+        public static string CacheDir => Path.Combine(RootDir, "cache");
+        public static volatile bool CoreReady;
+        public static volatile bool PendingFontReload;
+        public static volatile bool PendingImageReload;
+
+        public static long Hits;
+        public static long Misses;
+        public static long GuardMismatches;
+
+        public static string FontFilePath
+        {
+            get
+            {
+                string local = Path.Combine(LocalCdnDir, "fonts", "NotoSansKR-Regular.ttf");
+                if (File.Exists(local)) return local;
+                string cached = Path.Combine(CacheDir, "fonts", "NotoSansKR-Regular.ttf");
+                if (File.Exists(cached)) return cached;
+                return null;
+            }
+        }
+
+        private static readonly HttpClient Http = new HttpClient { Timeout = TimeSpan.FromSeconds(60) };
+        private static readonly string[] CoreFiles =
+        {
+            "translations/ko/ui.json",
+            "translations/ko/names.json",
+            "translations/ko/api_dict.json",
+            "translations/ko/api_templates.json",
+            "translations/ko/scenario_index.json",
+            "fonts/NotoSansKR-Regular.ttf"
+        };
+
+        private static volatile Dictionary<string, string> _ui = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static volatile Dictionary<string, string> _names = new Dictionary<string, string>(StringComparer.Ordinal);
+        private static volatile Dictionary<string, string> _scenarioIndex = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        private static volatile Dictionary<string, string> _scenarioSha = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        private static volatile Dictionary<string, Dictionary<string, Dictionary<string, string>>> _apiDict =
+            new Dictionary<string, Dictionary<string, Dictionary<string, string>>>(StringComparer.OrdinalIgnoreCase);
+        private static volatile Dictionary<string, List<ApiTemplateRule>> _apiTemplates =
+            new Dictionary<string, List<ApiTemplateRule>>(StringComparer.OrdinalIgnoreCase);
+        private static volatile Dictionary<string, string> _apiCrossFallback =
+            new Dictionary<string, string>(StringComparer.Ordinal);
+        private static volatile string[] _wildcardRootKeys = Array.Empty<string>();
+
+        private static readonly ConcurrentDictionary<string, Dictionary<string, ScenarioFragment>> _scenarios =
+            new ConcurrentDictionary<string, Dictionary<string, ScenarioFragment>>(StringComparer.Ordinal);
+        private static readonly ConcurrentDictionary<string, byte> _scenarioFetching =
+            new ConcurrentDictionary<string, byte>(StringComparer.Ordinal);
+
+        public static void Initialize(MelonLogger.Instance log)
+        {
+            Log = log;
+            try
+            {
+                Directory.CreateDirectory(RootDir);
+                Directory.CreateDirectory(CacheDir);
+                LoadOrCreateConfig();
+
+                string sourceDir = File.Exists(Path.Combine(LocalCdnDir, "manifest.json")) ? LocalCdnDir : CacheDir;
+                LoadCoreFromDir(sourceDir);
+
+                if (!string.IsNullOrWhiteSpace(Config.CdnBaseUrl) &&
+                    !string.Equals(Config.CdnBaseUrl.Trim(), "offline", StringComparison.OrdinalIgnoreCase))
+                {
+                    var syncTask = Task.Run(SyncFromCdnAsync);
+                    if (!CoreReady)
+                    {
+                        // Give first-launch core download up to 10s without cancelling on timeout
+                        syncTask.Wait(TimeSpan.FromSeconds(10));
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Error($"[LilytransStore] Initialize failed: {ex.Message}");
+            }
+        }
+
+        private static DateTime _lastConfigWriteUtc = DateTime.MinValue;
+
+        public static bool TryReloadConfigIfChanged()
+        {
+            string path = Path.Combine(RootDir, "config.json");
+            if (!File.Exists(path)) return false;
+            try
+            {
+                DateTime mtime = File.GetLastWriteTimeUtc(path);
+                if (mtime <= _lastConfigWriteUtc) return false;
+                LoadOrCreateConfig();
+                return true;
+            }
+            catch { return false; }
+        }
+
+        private static void LoadOrCreateConfig()
+        {
+            string path = Path.Combine(RootDir, "config.json");
+            if (File.Exists(path))
+            {
+                try
+                {
+                    _lastConfigWriteUtc = File.GetLastWriteTimeUtc(path);
+                    using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+                    var root = doc.RootElement;
+                    string cdnUrl = GetStr(root, "CdnBaseUrl", LilyModConfig.DefaultCdnBaseUrl);
+                    if (string.IsNullOrWhiteSpace(cdnUrl))
+                        cdnUrl = LilyModConfig.DefaultCdnBaseUrl;
+                    Config = new LilyModConfig
+                    {
+                        CdnBaseUrl = cdnUrl,
+                        EnableDebugLog = GetBool(root, "EnableDebugLog", true),
+                        EnableApiTranslation = GetBool(root, "EnableApiTranslation", true),
+                        EnableUiTranslation = GetBool(root, "EnableUiTranslation", true),
+                        EnableScenarioTranslation = GetBool(root, "EnableScenarioTranslation", true),
+                        EnableImageTranslation = GetBool(root, "EnableImageTranslation", true),
+                        EnableAuthCapture = GetBool(root, "EnableAuthCapture", false),
+                        TargetFrameRate = GetInt(root, "TargetFrameRate", 0),
+                        EnableNetworkStabilityPatch = GetBool(root, "EnableNetworkStabilityPatch", true),
+                        AssetBundleTimeoutSeconds = GetInt(root, "AssetBundleTimeoutSeconds", 30),
+                        AssetBundleRetryCount = GetInt(root, "AssetBundleRetryCount", 3),
+                        MaxConcurrentWebRequests = GetInt(root, "MaxConcurrentWebRequests", 8),
+                        DialogueWindowAlpha = GetFloat(root, "DialogueWindowAlpha", -1f),
+                        DialogueAuthorNameAlpha = GetFloat(root, "DialogueAuthorNameAlpha", -1f),
+                        EnableTextReadability = GetBool(root, "EnableTextReadability", true),
+                        ReadabilityAlphaThreshold = GetFloat(root, "ReadabilityAlphaThreshold", 0.85f),
+                        MessageTextColorHex = GetStr(root, "MessageTextColorHex", "FFFFFFFF"),
+                        NameTextColorHex = GetStr(root, "NameTextColorHex", "FFFFFFFF"),
+                        OutlineColorHex = GetStr(root, "OutlineColorHex", "242424EB"),
+                        OutlineDistance = GetFloat(root, "OutlineDistance", 2.0f),
+                        FaceDilate = GetFloat(root, "FaceDilate", 0.3f),
+                        OutlineWidth = GetFloat(root, "OutlineWidth", 0.3f),
+                        OutlineSoftness = GetFloat(root, "OutlineSoftness", 0.01f),
+                    };
+                    return;
+                }
+                catch (Exception ex)
+                {
+                    Log?.Warning($"[LilytransStore] Invalid config.json, using defaults: {ex.Message}");
+                }
+            }
+
+            Config = new LilyModConfig();
+            try
+            {
+                using var ms = new MemoryStream();
+                using (var w = new Utf8JsonWriter(ms, new JsonWriterOptions { Indented = true }))
+                {
+                    w.WriteStartObject();
+                    w.WriteString("CdnBaseUrl", Config.CdnBaseUrl);
+                    w.WriteBoolean("EnableDebugLog", Config.EnableDebugLog);
+                    w.WriteBoolean("EnableApiTranslation", Config.EnableApiTranslation);
+                    w.WriteBoolean("EnableUiTranslation", Config.EnableUiTranslation);
+                    w.WriteBoolean("EnableScenarioTranslation", Config.EnableScenarioTranslation);
+                    w.WriteBoolean("EnableImageTranslation", Config.EnableImageTranslation);
+                    w.WriteBoolean("EnableAuthCapture", Config.EnableAuthCapture);
+                    w.WriteNumber("TargetFrameRate", Config.TargetFrameRate);
+                    w.WriteBoolean("EnableNetworkStabilityPatch", Config.EnableNetworkStabilityPatch);
+                    w.WriteNumber("AssetBundleTimeoutSeconds", Config.AssetBundleTimeoutSeconds);
+                    w.WriteNumber("AssetBundleRetryCount", Config.AssetBundleRetryCount);
+                    w.WriteNumber("MaxConcurrentWebRequests", Config.MaxConcurrentWebRequests);
+                    w.WriteNumber("DialogueWindowAlpha", Config.DialogueWindowAlpha);
+                    w.WriteNumber("DialogueAuthorNameAlpha", Config.DialogueAuthorNameAlpha);
+                    w.WriteBoolean("EnableTextReadability", Config.EnableTextReadability);
+                    w.WriteNumber("ReadabilityAlphaThreshold", Config.ReadabilityAlphaThreshold);
+                    w.WriteString("MessageTextColorHex", Config.MessageTextColorHex);
+                    w.WriteString("NameTextColorHex", Config.NameTextColorHex);
+                    w.WriteString("OutlineColorHex", Config.OutlineColorHex);
+                    w.WriteNumber("OutlineDistance", Config.OutlineDistance);
+                    w.WriteNumber("FaceDilate", Config.FaceDilate);
+                    w.WriteNumber("OutlineWidth", Config.OutlineWidth);
+                    w.WriteNumber("OutlineSoftness", Config.OutlineSoftness);
+                    w.WriteEndObject();
+                }
+                File.WriteAllBytes(path, ms.ToArray());
+                _lastConfigWriteUtc = File.GetLastWriteTimeUtc(path);
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[LilytransStore] Could not save default config.json: {ex.Message}");
+            }
+        }
+
+        private static int GetInt(JsonElement el, string prop, int defVal)
+        {
+            if (el.TryGetProperty(prop, out var v) && v.ValueKind == JsonValueKind.Number && v.TryGetInt32(out int res))
+                return res;
+            return defVal;
+        }
+
+        private static float GetFloat(JsonElement el, string prop, float defVal)
+        {
+            if (el.TryGetProperty(prop, out var v) && v.ValueKind == JsonValueKind.Number && v.TryGetSingle(out float res))
+                return res;
+            return defVal;
+        }
+
+        private static void LoadCoreFromDir(string baseDir)
+        {
+            var ui = LoadStringMap(Path.Combine(baseDir, "translations", "ko", "ui.json"));
+            var names = LoadStringMap(Path.Combine(baseDir, "translations", "ko", "names.json"));
+            var (scIdx, scSha) = LoadScenarioIndexWithSha(Path.Combine(baseDir, "translations", "ko", "scenario_index.json"));
+            var apiDict = LoadApiDict(Path.Combine(baseDir, "translations", "ko", "api_dict.json"));
+            var apiTpl = LoadApiTemplates(Path.Combine(baseDir, "translations", "ko", "api_templates.json"));
+
+            var (apiCross, wildcardRoots) = BuildApiIndexes(apiDict, apiTpl);
+
+            _ui = ui;
+            _names = names;
+            _scenarioIndex = scIdx;
+            _scenarioSha = scSha;
+            _apiDict = apiDict;
+            _apiTemplates = apiTpl;
+            _apiCrossFallback = apiCross;
+            _wildcardRootKeys = wildcardRoots;
+            CoreReady = ui.Count > 0 || names.Count > 0 || scIdx.Count > 0 || apiDict.Count > 0 || apiTpl.Count > 0;
+            ImagePatch.LoadFromDisk(Path.Combine(baseDir, "translations", "ko"));
+
+            if (Config.EnableDebugLog)
+                Log?.Msg($"[LilytransStore] Loaded core from '{baseDir}': ui={ui.Count}, names={names.Count}, scenarios={scIdx.Count}, apiDict={apiDict.Count}, apiTpl={apiTpl.Count}, apiCross={apiCross.Count}, wildcardRoots={wildcardRoots.Length}");
+        }
+
+        private static async Task SyncFromCdnAsync()
+        {
+            try
+            {
+                string baseUrl = Config.CdnBaseUrl.TrimEnd('/');
+                using var manifestReq = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl}/manifest.json");
+                manifestReq.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
+                using var manifestResp = await Http.SendAsync(manifestReq).ConfigureAwait(false);
+                manifestResp.EnsureSuccessStatusCode();
+                string manifestJson = await manifestResp.Content.ReadAsStringAsync().ConfigureAwait(false);
+                var remoteFiles = ParseManifest(manifestJson);
+                if (remoteFiles.Count == 0) return;
+
+                bool updated = false;
+                bool fontDownloaded = false;
+                int downloaded = 0;
+                foreach (string relPath in CoreFiles)
+                {
+                    if (!remoteFiles.TryGetValue(relPath, out string expectedSha)) continue;
+                    bool isFont = relPath.EndsWith(".ttf", StringComparison.OrdinalIgnoreCase);
+                    if (isFont && (updated || !CoreReady))
+                    {
+                        LoadCoreFromDir(CacheDir);
+                    }
+                    string dst = Path.Combine(CacheDir, relPath.Replace('/', Path.DirectorySeparatorChar));
+                    if (File.Exists(dst) && !string.IsNullOrEmpty(expectedSha))
+                    {
+                        if (string.Equals(Sha256FileHex(dst), expectedSha, StringComparison.OrdinalIgnoreCase))
+                            continue;
+                    }
+
+                    byte[] bytes = await Http.GetByteArrayAsync($"{baseUrl}/{relPath}").ConfigureAwait(false);
+                    if (!string.IsNullOrEmpty(expectedSha) &&
+                        !string.Equals(Sha256BytesHex(bytes), expectedSha, StringComparison.OrdinalIgnoreCase))
+                    {
+                        Log?.Warning($"[LilytransStore] SHA-256 mismatch for {relPath}, skipping.");
+                        continue;
+                    }
+
+                    AtomicWriteBytes(dst, bytes);
+                    downloaded++;
+                    updated = true;
+                    if (isFont) fontDownloaded = true;
+                }
+
+                AtomicWriteBytes(Path.Combine(CacheDir, "manifest.json"), Encoding.UTF8.GetBytes(manifestJson));
+
+                if (Config.EnableDebugLog)
+                    Log?.Msg($"[LilytransStore] CDN sync complete ({baseUrl}): downloaded={downloaded}, tracked={remoteFiles.Count}");
+
+                if (updated || !CoreReady)
+                    LoadCoreFromDir(CacheDir);
+                if (fontDownloaded)
+                    PendingFontReload = true;
+
+                // Background image sync (uncancelled, 0 overhead when images.json is empty)
+                if (Config.EnableImageTranslation && remoteFiles.TryGetValue("translations/ko/images.json", out string imgSha) && !string.IsNullOrEmpty(imgSha))
+                {
+                    bool imgReady = await ImagePatch.PrepareFromCdnAsync(
+                        Http, baseUrl, Path.Combine(CacheDir, "translations", "ko"), imgSha).ConfigureAwait(false);
+                    if (imgReady) PendingImageReload = true;
+                }
+            }
+            catch (Exception ex)
+            {
+                if (Config.EnableDebugLog)
+                    Log?.Warning($"[LilytransStore] CDN sync failed: {ex.Message}");
+            }
+        }
+
+        public static bool TryTranslateUi(string jp, out string ko)
+        {
+            ko = null;
+            if (!Config.EnableUiTranslation || string.IsNullOrEmpty(jp) || IsShortAsciiOrNumber(jp))
+                return false;
+
+            var ui = _ui;
+            if (ui.TryGetValue(jp, out ko)) return true;
+
+            string norm = jp.IndexOf('\r') >= 0 ? jp.Replace("\r\n", "\n") : jp;
+            if (!ReferenceEquals(norm, jp) && ui.TryGetValue(norm, out ko)) return true;
+
+            string trimmed = norm.Trim();
+            if (trimmed.Length > 0 && !ReferenceEquals(trimmed, norm) && !IsShortAsciiOrNumber(trimmed) && ui.TryGetValue(trimmed, out ko))
+                return true;
+
+            if (_names.TryGetValue(jp, out ko) || (!ReferenceEquals(trimmed, jp) && _names.TryGetValue(trimmed, out ko)))
+                return true;
+
+            var apiCross = _apiCrossFallback;
+            if (apiCross != null && apiCross.Count > 0)
+            {
+                if (apiCross.TryGetValue(jp, out ko)) return true;
+                if (!ReferenceEquals(norm, jp) && apiCross.TryGetValue(norm, out ko)) return true;
+                if (!ReferenceEquals(trimmed, norm) && trimmed.Length > 0 && apiCross.TryGetValue(trimmed, out ko)) return true;
+            }
+
+            return TryTranslateUiPattern(trimmed, out ko);
+        }
+
+        private static readonly Regex RxPartChapter = new Regex(@"^(\d+)部(\d+)章(?:\s*(.+))?$", RegexOptions.Compiled);
+        private static readonly Regex RxStoryNum = new Regex(@"^ストーリー(\d+)$", RegexOptions.Compiled);
+        private static readonly Regex RxPrologueNum = new Regex(@"^プロローグ(\d+)$", RegexOptions.Compiled);
+        private static readonly Regex RxSeconds = new Regex(@"^(\d+)秒$", RegexOptions.Compiled);
+        private static readonly Regex RxMinutes = new Regex(@"^(\d+)分$", RegexOptions.Compiled);
+        private static readonly Regex RxHours = new Regex(@"^(\d+)時間$", RegexOptions.Compiled);
+        private static readonly Regex RxUntilDate = new Regex(@"^(\d{1,2}/\d{1,2}\s+\d{1,2}:\d{2})\s*まで$", RegexOptions.Compiled);
+        private static readonly Regex RxRemainDays = new Regex(@"^あと(\d+)日$", RegexOptions.Compiled);
+        private static readonly Regex RxSuffixNum = new Regex(@"^(.+?)(\d+)$", RegexOptions.Compiled);
+
+        private static bool TryTranslateUiPattern(string s, out string ko)
+        {
+            ko = null;
+            if (string.IsNullOrEmpty(s) || s.Length > 60) return false;
+            string half = NormalizeFullWidthDigits(s);
+
+            var m = RxStoryNum.Match(half);
+            if (m.Success) { ko = $"스토리 {m.Groups[1].Value}"; return true; }
+
+            m = RxPrologueNum.Match(half);
+            if (m.Success) { ko = $"프롤로그 {m.Groups[1].Value}"; return true; }
+
+            m = RxPartChapter.Match(half);
+            if (m.Success)
+            {
+                string rest = m.Groups[3].Success ? m.Groups[3].Value.Trim() : "";
+                if (!string.IsNullOrEmpty(rest) && _ui.TryGetValue(rest, out var restKo)) rest = restKo;
+                ko = string.IsNullOrEmpty(rest)
+                    ? $"{m.Groups[1].Value}부 {m.Groups[2].Value}장"
+                    : $"{m.Groups[1].Value}부 {m.Groups[2].Value}장 {rest}";
+                return true;
+            }
+
+            m = RxSeconds.Match(half);
+            if (m.Success) { ko = $"{m.Groups[1].Value}초"; return true; }
+
+            m = RxMinutes.Match(half);
+            if (m.Success) { ko = $"{m.Groups[1].Value}분"; return true; }
+
+            m = RxHours.Match(half);
+            if (m.Success) { ko = $"{m.Groups[1].Value}시간"; return true; }
+
+            m = RxUntilDate.Match(half);
+            if (m.Success) { ko = $"{m.Groups[1].Value}까지"; return true; }
+
+            m = RxRemainDays.Match(half);
+            if (m.Success) { ko = $"{m.Groups[1].Value}일 남음"; return true; }
+
+            m = RxSuffixNum.Match(half);
+            if (m.Success && _ui.TryGetValue(m.Groups[1].Value, out var baseKo))
+            {
+                ko = $"{baseKo} {m.Groups[2].Value}";
+                return true;
+            }
+
+            return false;
+        }
+
+        public static bool TryTranslateName(string jp, out string ko)
+        {
+            ko = null;
+            if (!Config.EnableUiTranslation || string.IsNullOrEmpty(jp) || IsShortAsciiOrNumber(jp))
+                return false;
+
+            if (_names.TryGetValue(jp, out ko)) return true;
+            string trimmed = jp.Trim();
+            if (trimmed.Length > 0 && _names.TryGetValue(trimmed, out ko)) return true;
+            return _ui.TryGetValue(jp, out ko) || (trimmed.Length > 0 && _ui.TryGetValue(trimmed, out ko));
+        }
+
+        public static void PreloadScenario(string scriptName)
+        {
+            if (string.IsNullOrEmpty(scriptName)) return;
+
+            bool isOnline = !string.IsNullOrWhiteSpace(Config.CdnBaseUrl)
+                && !string.Equals(Config.CdnBaseUrl.Trim(), "offline", StringComparison.OrdinalIgnoreCase);
+
+            if (TryLoadScenarioLocal(scriptName, out var loaded, out bool hashFresh))
+            {
+                _scenarios[scriptName] = loaded;
+                if (hashFresh || !isOnline) return;
+                // Local cache exists but stale vs scenario_index.json sha256 -> refresh in background!
+                if (_scenarioFetching.TryAdd(scriptName, 1))
+                    _ = Task.Run(() => FetchScenarioFromCdnAsync(scriptName));
+                return;
+            }
+
+            if (_scenarios.ContainsKey(scriptName)) return;
+
+            if (isOnline && _scenarioFetching.TryAdd(scriptName, 1))
+            {
+                _ = Task.Run(() => FetchScenarioFromCdnAsync(scriptName));
+            }
+        }
+
+        public static bool TryTranslateScenario(string scriptName, int lineIndex, int inlineIndex, string incomingText, string playerName, out string ko)
+        {
+            ko = null;
+            if (!Config.EnableScenarioTranslation || string.IsNullOrEmpty(scriptName) || string.IsNullOrEmpty(incomingText))
+                return false;
+
+            if (!_scenarios.TryGetValue(scriptName, out var frags))
+            {
+                if (TryLoadScenarioLocal(scriptName, out frags, out bool hashFresh))
+                {
+                    _scenarios[scriptName] = frags;
+                    if (!hashFresh) PreloadScenario(scriptName);
+                }
+                else
+                {
+                    PreloadScenario(scriptName);
+                    Interlocked.Increment(ref Misses);
+                    return false;
+                }
+            }
+
+            string key = $"{lineIndex}:{inlineIndex}";
+            if (!frags.TryGetValue(key, out var frag) || string.IsNullOrEmpty(frag.TextKo))
+            {
+                Interlocked.Increment(ref Misses);
+                return false;
+            }
+
+            string normIncoming = incomingText.IndexOf('\r') >= 0 ? incomingText.Replace("\r\n", "\n") : incomingText;
+
+            if (frag.Mode == 0)
+            {
+                if (VerifyGuard(incomingText, normIncoming, frag.GuardSha256))
+                {
+                    ko = frag.TextKo;
+                    Interlocked.Increment(ref Hits);
+                    return true;
+                }
+                Interlocked.Increment(ref GuardMismatches);
+                return false;
+            }
+
+            if (frag.Mode == 1)
+            {
+                if (string.IsNullOrEmpty(playerName))
+                {
+                    Interlocked.Increment(ref GuardMismatches);
+                    return false;
+                }
+
+                string templatedRaw = incomingText.Replace(playerName, "{PLAYER_NAME}");
+                string templatedNorm = normIncoming.Replace(playerName, "{PLAYER_NAME}");
+                if (VerifyGuard(templatedRaw, templatedNorm, frag.GuardSha256))
+                {
+                    ko = frag.TextKo.Replace("{PLAYER_NAME}", playerName);
+                    Interlocked.Increment(ref Hits);
+                    return true;
+                }
+                // Tag-safe fallback when playerName is short ASCII (e.g. "e") inside rich-text tags
+                if (incomingText.IndexOf('<') >= 0)
+                {
+                    string safeRaw = ReplaceOutsideTags(incomingText, playerName, "{PLAYER_NAME}");
+                    string safeNorm = ReplaceOutsideTags(normIncoming, playerName, "{PLAYER_NAME}");
+                    if (VerifyGuard(safeRaw, safeNorm, frag.GuardSha256))
+                    {
+                        ko = frag.TextKo.Replace("{PLAYER_NAME}", playerName);
+                        Interlocked.Increment(ref Hits);
+                        return true;
+                    }
+                }
+                Interlocked.Increment(ref GuardMismatches);
+                return false;
+            }
+
+            Interlocked.Increment(ref Misses);
+            return false;
+        }
+
+        private static string ReplaceOutsideTags(string input, string needle, string replacement)
+        {
+            if (string.IsNullOrEmpty(input) || string.IsNullOrEmpty(needle)) return input;
+            var sb = new StringBuilder(input.Length + 16);
+            int i = 0;
+            while (i < input.Length)
+            {
+                int lt = input.IndexOf('<', i);
+                if (lt < 0)
+                {
+                    sb.Append(input.Substring(i).Replace(needle, replacement));
+                    break;
+                }
+                if (lt > i)
+                    sb.Append(input.Substring(i, lt - i).Replace(needle, replacement));
+                int gt = input.IndexOf('>', lt);
+                if (gt < 0)
+                {
+                    sb.Append(input.Substring(lt));
+                    break;
+                }
+                sb.Append(input, lt, gt - lt + 1);
+                i = gt + 1;
+            }
+            return sb.ToString();
+        }
+
+        private static bool VerifyGuard(string raw, string norm, string expectedSha)
+        {
+            if (string.IsNullOrEmpty(expectedSha)) return false;
+            if (string.Equals(Sha256Hex(raw), expectedSha, StringComparison.OrdinalIgnoreCase)) return true;
+            if (!ReferenceEquals(raw, norm) && string.Equals(Sha256Hex(norm), expectedSha, StringComparison.OrdinalIgnoreCase)) return true;
+            return false;
+        }
+
+        private static string ResolveScenarioRelPath(string scriptName)
+        {
+            if (_scenarioIndex.TryGetValue(scriptName, out string mapped) && !string.IsNullOrEmpty(mapped))
+            {
+                return mapped.StartsWith("translations/", StringComparison.Ordinal)
+                    ? mapped
+                    : $"translations/ko/scenarios/{mapped.TrimStart('/')}";
+            }
+
+            int idx = scriptName.IndexOf('_');
+            string group = idx > 0 ? scriptName.Substring(0, idx) : "misc";
+            return $"translations/ko/scenarios/{group}/{scriptName}.json";
+        }
+
+        private static bool TryLoadScenarioLocal(string scriptName, out Dictionary<string, ScenarioFragment> frags, out bool hashFresh)
+        {
+            frags = null;
+            hashFresh = true;
+            string relPath = ResolveScenarioRelPath(scriptName).Replace('/', Path.DirectorySeparatorChar);
+            string localPath = Path.Combine(LocalCdnDir, relPath);
+            string cachePath = Path.Combine(CacheDir, relPath);
+            bool isLocalOverride = File.Exists(localPath);
+            string path = isLocalOverride ? localPath : (File.Exists(cachePath) ? cachePath : null);
+            if (path == null) return false;
+
+            try
+            {
+                if (!isLocalOverride && _scenarioSha.TryGetValue(scriptName, out string expectedSha) && !string.IsNullOrEmpty(expectedSha))
+                {
+                    hashFresh = string.Equals(Sha256FileHex(path), expectedSha, StringComparison.OrdinalIgnoreCase);
+                }
+                frags = ParseScenarioJson(File.ReadAllText(path, Encoding.UTF8));
+                return frags != null;
+            }
+            catch (Exception ex)
+            {
+                if (Config.EnableDebugLog)
+                    Log?.Warning($"[LilytransStore] Failed to parse scenario '{scriptName}': {ex.Message}");
+                return false;
+            }
+        }
+
+        private static async Task FetchScenarioFromCdnAsync(string scriptName)
+        {
+            try
+            {
+                string relPath = ResolveScenarioRelPath(scriptName);
+                string url = $"{Config.CdnBaseUrl.TrimEnd('/')}/{relPath}";
+                using var req = new HttpRequestMessage(HttpMethod.Get, url);
+                req.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
+                using var resp = await Http.SendAsync(req).ConfigureAwait(false);
+                resp.EnsureSuccessStatusCode();
+                byte[] bytes = await resp.Content.ReadAsByteArrayAsync().ConfigureAwait(false);
+
+                if (_scenarioSha.TryGetValue(scriptName, out string expectedSha) && !string.IsNullOrEmpty(expectedSha) &&
+                    !string.Equals(Sha256BytesHex(bytes), expectedSha, StringComparison.OrdinalIgnoreCase))
+                {
+                    Log?.Warning($"[LilytransStore] Scenario SHA-256 mismatch ({scriptName}), skipping.");
+                    return;
+                }
+
+                string json = Encoding.UTF8.GetString(bytes);
+                var parsed = ParseScenarioJson(json);
+                if (parsed == null) return;
+
+                _scenarios[scriptName] = parsed;
+                string dst = Path.Combine(CacheDir, relPath.Replace('/', Path.DirectorySeparatorChar));
+                AtomicWriteBytes(dst, bytes);
+                if (Config.EnableDebugLog)
+                    Log?.Msg($"[LilytransStore] Fetched scenario '{scriptName}' ({parsed.Count} fragments) from CDN");
+            }
+            catch (Exception ex)
+            {
+                if (Config.EnableDebugLog)
+                    Log?.Warning($"[LilytransStore] Scenario CDN fetch failed ({scriptName}): {ex.Message}");
+            }
+            finally
+            {
+                _scenarioFetching.TryRemove(scriptName, out _);
+            }
+        }
+
+        public static string TranslateApiJson(string endpoint, string json)
+        {
+            if (!Config.EnableApiTranslation || string.IsNullOrEmpty(endpoint) || string.IsNullOrEmpty(json))
+                return json;
+
+            string epKey = NormalizeEndpoint(endpoint);
+            _apiDict.TryGetValue(epKey, out var dictPaths);
+            _apiDict.TryGetValue("*", out var wildcardDictPaths);
+            _apiTemplates.TryGetValue(epKey, out var rules);
+            _apiTemplates.TryGetValue("*", out var wildcardRules);
+
+            bool hasExact = (dictPaths != null && dictPaths.Count > 0) || (rules != null && rules.Count > 0);
+            bool hasWildcard = (wildcardDictPaths != null && wildcardDictPaths.Count > 0) || (wildcardRules != null && wildcardRules.Count > 0);
+            if (!hasExact && !hasWildcard)
+                return json;
+
+            // Fast pre-check when only wildcard ("*") rules apply: skip JSON parse if no wildcard root key exists in response
+            if (!hasExact && !HasAnyRootKey(json, _wildcardRootKeys))
+                return json;
+
+            try
+            {
+                JsonNode root = JsonNode.Parse(json);
+                if (root == null) return json;
+
+                bool changed = false;
+                var apiCross = _apiCrossFallback;
+
+                void ApplyDictMap(Dictionary<string, Dictionary<string, string>> pathMap)
+                {
+                    if (pathMap == null) return;
+                    foreach (var kv in pathMap)
+                    {
+                        var map = kv.Value;
+                        if (map == null || map.Count == 0) continue;
+                        string pathKey = kv.Key;
+                        bool allowCross = IsCrossFallbackPath(pathKey);
+                        string[] segs = pathKey.Split('.');
+                        ApplyToPath(root, segs, 0, val =>
+                        {
+                            if (map.TryGetValue(val, out string ko))
+                            {
+                                changed = true;
+                                return ko;
+                            }
+                            string norm = val.IndexOf('\r') >= 0 ? val.Replace("\r\n", "\n") : val;
+                            if (!ReferenceEquals(norm, val) && map.TryGetValue(norm, out ko))
+                            {
+                                changed = true;
+                                return ko;
+                            }
+                            if (allowCross && apiCross != null &&
+                                (apiCross.TryGetValue(val, out ko) || (!ReferenceEquals(norm, val) && apiCross.TryGetValue(norm, out ko))))
+                            {
+                                changed = true;
+                                return ko;
+                            }
+                            if (allowCross && _names != null && _names.TryGetValue(val, out ko))
+                            {
+                                changed = true;
+                                return ko;
+                            }
+                            return null;
+                        });
+                    }
+                }
+
+                void ApplyTemplateList(List<ApiTemplateRule> ruleList)
+                {
+                    if (ruleList == null) return;
+                    foreach (var rule in ruleList)
+                    {
+                        if (rule.CompiledRegex == null || rule.Paths == null) continue;
+                        foreach (string pathPattern in rule.Paths)
+                        {
+                            string[] segs = pathPattern.Split('.');
+                            ApplyToPath(root, segs, 0, val =>
+                            {
+                                string normalized = NormalizeFullWidthDigits(val);
+                                var m = rule.CompiledRegex.Match(normalized);
+                                if (!m.Success) return null;
+                                string ko = FormatRegexTemplate(m, rule.KoFormat);
+                                if (!string.Equals(ko, val, StringComparison.Ordinal))
+                                {
+                                    changed = true;
+                                    return ko;
+                                }
+                                return null;
+                            });
+                        }
+                    }
+                }
+
+                ApplyDictMap(dictPaths);
+                ApplyDictMap(wildcardDictPaths);
+                ApplyTemplateList(rules);
+                ApplyTemplateList(wildcardRules);
+
+                return changed ? root.ToJsonString() : json;
+            }
+            catch
+            {
+                return json;
+            }
+        }
+
+        private static string FormatRegexTemplate(Match match, string format)
+        {
+            if (string.IsNullOrEmpty(format)) return match.Value;
+
+            // Support Python/JSON style {0}, {1}, {2}... mapping to regex capture groups 1, 2, 3...
+            if (format.IndexOf('{') >= 0)
+            {
+                string result = format;
+                for (int g = 1; g < match.Groups.Count; g++)
+                {
+                    string token = "{" + (g - 1) + "}";
+                    if (result.IndexOf(token, StringComparison.Ordinal) >= 0)
+                        result = result.Replace(token, match.Groups[g].Value);
+                }
+                return result;
+            }
+
+            // Standard .NET regex replacement syntax ($1, $2...)
+            return match.Result(format);
+        }
+
+        private static bool HasAnyRootKey(string json, string[] rootKeys)
+        {
+            if (rootKeys == null || rootKeys.Length == 0) return true;
+            for (int i = 0; i < rootKeys.Length; i++)
+            {
+                string rk = rootKeys[i];
+                if (string.IsNullOrEmpty(rk) || rk == "*") return true;
+                if (json.IndexOf("\"" + rk + "\"", StringComparison.Ordinal) >= 0)
+                    return true;
+            }
+            return false;
+        }
+
+        private static bool IsCrossFallbackPath(string pathKey)
+        {
+            if (string.IsNullOrEmpty(pathKey)) return false;
+            return pathKey.IndexOf("ability", StringComparison.OrdinalIgnoreCase) >= 0
+                || pathKey.IndexOf("passive", StringComparison.OrdinalIgnoreCase) >= 0
+                || pathKey.IndexOf("ult_", StringComparison.OrdinalIgnoreCase) >= 0
+                || pathKey.IndexOf("skill", StringComparison.OrdinalIgnoreCase) >= 0
+                || pathKey.IndexOf("equipment", StringComparison.OrdinalIgnoreCase) >= 0
+                || pathKey.EndsWith(".name", StringComparison.OrdinalIgnoreCase);
+        }
+
+        private static (Dictionary<string, string> CrossFallback, string[] WildcardRoots) BuildApiIndexes(
+            Dictionary<string, Dictionary<string, Dictionary<string, string>>> apiDict,
+            Dictionary<string, List<ApiTemplateRule>> apiTemplates)
+        {
+            var cross = new Dictionary<string, string>(StringComparer.Ordinal);
+            var ambiguous = new HashSet<string>(StringComparer.Ordinal);
+            var roots = new HashSet<string>(StringComparer.Ordinal);
+
+            if (apiDict != null)
+            {
+                // Only unambiguous translations may cross endpoint boundaries.
+                void AddEntries(Dictionary<string, Dictionary<string, string>> pathMap)
+                {
+                    if (pathMap == null) return;
+                    foreach (var kv in pathMap)
+                    {
+                        if (!IsCrossFallbackPath(kv.Key)) continue;
+                        foreach (var pair in kv.Value)
+                        {
+                            if (pair.Key.Length < 2 || string.IsNullOrEmpty(pair.Value) || ambiguous.Contains(pair.Key))
+                                continue;
+                            if (cross.TryGetValue(pair.Key, out string previous) && previous != pair.Value)
+                            {
+                                cross.Remove(pair.Key);
+                                ambiguous.Add(pair.Key);
+                            }
+                            else cross[pair.Key] = pair.Value;
+                        }
+                    }
+                }
+
+                if (apiDict.TryGetValue("/character_ability_info", out var skillMap))
+                    AddEntries(skillMap);
+                foreach (var epKv in apiDict)
+                {
+                    if (string.Equals(epKv.Key, "/character_ability_info", StringComparison.OrdinalIgnoreCase))
+                        continue;
+                    AddEntries(epKv.Value);
+                }
+
+                if (apiDict.TryGetValue("*", out var wildMap))
+                {
+                    foreach (string p in wildMap.Keys)
+                        AddRootKey(roots, p);
+                }
+            }
+
+            if (apiTemplates != null && apiTemplates.TryGetValue("*", out var wildRules))
+            {
+                foreach (var r in wildRules)
+                {
+                    if (r.Paths == null) continue;
+                    foreach (string p in r.Paths)
+                        AddRootKey(roots, p);
+                }
+            }
+
+            string[] rootArr = new string[roots.Count];
+            roots.CopyTo(rootArr);
+            return (cross, rootArr);
+        }
+
+        private static void AddRootKey(HashSet<string> roots, string pathPattern)
+        {
+            if (string.IsNullOrEmpty(pathPattern)) return;
+            int dot = pathPattern.IndexOf('.');
+            string first = dot >= 0 ? pathPattern.Substring(0, dot) : pathPattern;
+            int brk = first.IndexOf('[');
+            if (brk >= 0) first = first.Substring(0, brk);
+            if (!string.IsNullOrEmpty(first))
+                roots.Add(first);
+        }
+
+        private static void ParsePathSegment(string seg, out string prop, out int wildcardDepth)
+        {
+            wildcardDepth = 0;
+            if (string.IsNullOrEmpty(seg))
+            {
+                prop = "";
+                return;
+            }
+            if (seg == "*" || seg == "[]" || seg == "[*]")
+            {
+                prop = "";
+                wildcardDepth = 1;
+                return;
+            }
+            int firstBracket = seg.IndexOf('[');
+            if (firstBracket < 0)
+            {
+                prop = seg;
+                return;
+            }
+            prop = seg.Substring(0, firstBracket);
+            int pos = firstBracket;
+            while (pos < seg.Length)
+            {
+                if (seg.AsSpan(pos).StartsWith("[]"))
+                {
+                    wildcardDepth++;
+                    pos += 2;
+                }
+                else if (seg.AsSpan(pos).StartsWith("[*]"))
+                {
+                    wildcardDepth++;
+                    pos += 3;
+                }
+                else
+                {
+                    break;
+                }
+            }
+        }
+
+        private static void ApplyToPath(JsonNode node, string[] segs, int idx, Func<string, string> translator)
+        {
+            if (node == null || idx >= segs.Length) return;
+
+            ParsePathSegment(segs[idx], out string prop, out int wildcardDepth);
+            bool isLast = idx == segs.Length - 1;
+
+            if (string.IsNullOrEmpty(prop))
+            {
+                // Pure wildcard segment (e.g. "*" or "[*]")
+                ApplyWildcardLevels(node, Math.Max(1, wildcardDepth), segs, idx, isLast, translator);
+                return;
+            }
+
+            if (node is JsonObject obj)
+            {
+                if (!obj.TryGetPropertyValue(prop, out JsonNode child) || child == null) return;
+
+                if (wildcardDepth > 0)
+                {
+                    ApplyWildcardLevels(child, wildcardDepth, segs, idx, isLast, translator);
+                }
+                else if (isLast)
+                {
+                    if (child is JsonValue jv && jv.TryGetValue(out string s) && !string.IsNullOrEmpty(s))
+                    {
+                        string replaced = translator(s);
+                        if (replaced != null) obj[prop] = JsonValue.Create(replaced);
+                    }
+                }
+                else
+                {
+                    ApplyToPath(child, segs, idx + 1, translator);
+                }
+            }
+            else if (node is JsonArray arr)
+            {
+                for (int i = 0; i < arr.Count; i++)
+                    ApplyToPath(arr[i], segs, idx, translator);
+            }
+        }
+
+        /// <summary>
+        /// Descends 'depth' wildcard container levels supporting BOTH JsonArray elements
+        /// and JsonObject property values (e.g. passive_list[*], character_equipment_list[*][*]).
+        /// </summary>
+        private static void ApplyWildcardLevels(
+            JsonNode container,
+            int depth,
+            string[] segs,
+            int idx,
+            bool isLast,
+            Func<string, string> translator)
+        {
+            if (container == null || depth <= 0) return;
+
+            if (container is JsonArray arr)
+            {
+                for (int i = 0; i < arr.Count; i++)
+                {
+                    JsonNode elem = arr[i];
+                    if (elem == null) continue;
+                    if (depth > 1)
+                    {
+                        ApplyWildcardLevels(elem, depth - 1, segs, idx, isLast, translator);
+                    }
+                    else if (isLast)
+                    {
+                        if (elem is JsonValue jv && jv.TryGetValue(out string s) && !string.IsNullOrEmpty(s))
+                        {
+                            string replaced = translator(s);
+                            if (replaced != null) arr[i] = JsonValue.Create(replaced);
+                        }
+                    }
+                    else
+                    {
+                        ApplyToPath(elem, segs, idx + 1, translator);
+                    }
+                }
+            }
+            else if (container is JsonObject obj)
+            {
+                // Snapshot keys so mutating obj[k] on leaf strings never throws collection-modified
+                var keys = new List<string>(obj.Count);
+                foreach (var kv in obj) keys.Add(kv.Key);
+
+                for (int i = 0; i < keys.Count; i++)
+                {
+                    string k = keys[i];
+                    JsonNode elem = obj[k];
+                    if (elem == null) continue;
+                    if (depth > 1)
+                    {
+                        ApplyWildcardLevels(elem, depth - 1, segs, idx, isLast, translator);
+                    }
+                    else if (isLast)
+                    {
+                        if (elem is JsonValue jv && jv.TryGetValue(out string s) && !string.IsNullOrEmpty(s))
+                        {
+                            string replaced = translator(s);
+                            if (replaced != null) obj[k] = JsonValue.Create(replaced);
+                        }
+                    }
+                    else
+                    {
+                        ApplyToPath(elem, segs, idx + 1, translator);
+                    }
+                }
+            }
+        }
+
+        public static bool ContainsHangul(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if ((c >= '\uAC00' && c <= '\uD7A3') || (c >= '\u3131' && c <= '\u318E'))
+                    return true;
+            }
+            return false;
+        }
+
+        public static string Sha256Hex(string s)
+        {
+            return Sha256BytesHex(Encoding.UTF8.GetBytes(s ?? ""));
+        }
+
+        public static string Sha256BytesHex(byte[] bytes)
+        {
+            using var sha = SHA256.Create();
+            return Convert.ToHexString(sha.ComputeHash(bytes)).ToLowerInvariant();
+        }
+
+        public static string Sha256FileHex(string path)
+        {
+            using var sha = SHA256.Create();
+            using var fs = File.OpenRead(path);
+            return Convert.ToHexString(sha.ComputeHash(fs)).ToLowerInvariant();
+        }
+
+        public static void AtomicWriteBytes(string path, byte[] bytes)
+        {
+            string dir = Path.GetDirectoryName(path);
+            if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
+            string tmp = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
+            File.WriteAllBytes(tmp, bytes);
+            File.Move(tmp, path, overwrite: true);
+        }
+
+        private static bool IsShortAsciiOrNumber(string s)
+        {
+            if (s.Length > 12) return false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if (c > 0x7F) return false;
+                if (!char.IsDigit(c) && c != '.' && c != ',' && c != ':' && c != '/' && c != '-' && c != '+' && c != '%' && c != ' ')
+                    return false;
+            }
+            return true;
+        }
+
+        private static string NormalizeFullWidthDigits(string s)
+        {
+            bool hasFw = false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                if (s[i] >= '０' && s[i] <= '９') { hasFw = true; break; }
+            }
+            if (!hasFw) return s;
+
+            char[] buf = s.ToCharArray();
+            for (int i = 0; i < buf.Length; i++)
+            {
+                if (buf[i] >= '０' && buf[i] <= '９')
+                    buf[i] = (char)(buf[i] - '０' + '0');
+            }
+            return new string(buf);
+        }
+
+        private static Dictionary<string, string> ParseManifest(string json)
+        {
+            var result = new Dictionary<string, string>(StringComparer.Ordinal);
+            using var doc = JsonDocument.Parse(json);
+            var root = doc.RootElement;
+            if (root.ValueKind != JsonValueKind.Object) return result;
+
+            void AddEntry(JsonElement el)
+            {
+                if (el.ValueKind != JsonValueKind.Object) return;
+                if (el.TryGetProperty("path", out var p) && p.ValueKind == JsonValueKind.String)
+                {
+                    string rel = p.GetString();
+                    string sha = el.TryGetProperty("sha256", out var s) && s.ValueKind == JsonValueKind.String ? s.GetString() : "";
+                    if (!string.IsNullOrEmpty(rel)) result[rel] = sha;
+                }
+            }
+
+            if (root.TryGetProperty("core", out var core) && core.ValueKind == JsonValueKind.Object)
+            {
+                foreach (var prop in core.EnumerateObject())
+                    AddEntry(prop.Value);
+            }
+            if (root.TryGetProperty("images", out var img)) AddEntry(img);
+            if (root.TryGetProperty("font", out var font)) AddEntry(font);
+
+            if (root.TryGetProperty("files", out var files) && files.ValueKind == JsonValueKind.Object)
+            {
+                foreach (var prop in files.EnumerateObject())
+                {
+                    if (prop.Value.ValueKind == JsonValueKind.String)
+                        result[prop.Name] = prop.Value.GetString();
+                    else if (prop.Value.ValueKind == JsonValueKind.Object && prop.Value.TryGetProperty("sha256", out var sha))
+                        result[prop.Name] = sha.GetString();
+                }
+            }
+            return result;
+        }
+
+        private static Dictionary<string, string> LoadStringMap(string path)
+        {
+            var dict = new Dictionary<string, string>(StringComparer.Ordinal);
+            if (!File.Exists(path)) return dict;
+            try
+            {
+                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+                if (doc.RootElement.ValueKind != JsonValueKind.Object) return dict;
+                foreach (var prop in doc.RootElement.EnumerateObject())
+                {
+                    if (prop.Value.ValueKind == JsonValueKind.String)
+                        dict[prop.Name] = prop.Value.GetString();
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[LilytransStore] Failed loading {Path.GetFileName(path)}: {ex.Message}");
+            }
+            return dict;
+        }
+
+        private static Dictionary<string, Dictionary<string, Dictionary<string, string>>> LoadApiDict(string path)
+        {
+            var result = new Dictionary<string, Dictionary<string, Dictionary<string, string>>>(StringComparer.OrdinalIgnoreCase);
+            if (!File.Exists(path)) return result;
+            try
+            {
+                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+                if (doc.RootElement.ValueKind != JsonValueKind.Object) return result;
+                foreach (var ep in doc.RootElement.EnumerateObject())
+                {
+                    if (ep.Value.ValueKind != JsonValueKind.Object) continue;
+                    var pathMap = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+                    foreach (var jpPath in ep.Value.EnumerateObject())
+                    {
+                        if (jpPath.Value.ValueKind != JsonValueKind.Object) continue;
+                        var trMap = new Dictionary<string, string>(StringComparer.Ordinal);
+                        foreach (var kv in jpPath.Value.EnumerateObject())
+                        {
+                            if (kv.Value.ValueKind == JsonValueKind.String)
+                                trMap[kv.Name] = kv.Value.GetString();
+                        }
+                        if (trMap.Count > 0) pathMap[jpPath.Name] = trMap;
+                    }
+                    if (pathMap.Count > 0) result[ep.Name] = pathMap;
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[LilytransStore] Failed loading api_dict.json: {ex.Message}");
+            }
+            return result;
+        }
+
+        private static (Dictionary<string, string> Paths, Dictionary<string, string> Shas) LoadScenarioIndexWithSha(string path)
+        {
+            var paths = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            var shas = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            if (!File.Exists(path)) return (paths, shas);
+            try
+            {
+                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+                if (doc.RootElement.ValueKind != JsonValueKind.Object) return (paths, shas);
+                foreach (var prop in doc.RootElement.EnumerateObject())
+                {
+                    if (prop.Value.ValueKind == JsonValueKind.String)
+                        paths[prop.Name] = prop.Value.GetString();
+                    else if (prop.Value.ValueKind == JsonValueKind.Object)
+                    {
+                        if (prop.Value.TryGetProperty("path", out var p) && p.ValueKind == JsonValueKind.String)
+                            paths[prop.Name] = p.GetString();
+                        if (prop.Value.TryGetProperty("sha256", out var s) && s.ValueKind == JsonValueKind.String)
+                            shas[prop.Name] = s.GetString();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[LilytransStore] Failed loading scenario_index.json: {ex.Message}");
+            }
+            return (paths, shas);
+        }
+
+        private static Dictionary<string, List<ApiTemplateRule>> LoadApiTemplates(string path)
+        {
+            var map = new Dictionary<string, List<ApiTemplateRule>>(StringComparer.OrdinalIgnoreCase);
+            if (!File.Exists(path)) return map;
+            try
+            {
+                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
+                if (doc.RootElement.ValueKind != JsonValueKind.Array) return map;
+                foreach (var el in doc.RootElement.EnumerateArray())
+                {
+                    if (el.ValueKind != JsonValueKind.Object) continue;
+                    var rule = new ApiTemplateRule
+                    {
+                        Id = el.TryGetProperty("id", out var id) ? id.GetString() : "",
+                        Endpoint = el.TryGetProperty("endpoint", out var ep) ? ep.GetString() : "",
+                        Method = el.TryGetProperty("method", out var m) ? m.GetString() : "",
+                        SourceRegex = el.TryGetProperty("source_regex", out var rx) ? rx.GetString() : "",
+                        KoFormat = el.TryGetProperty("ko_format", out var kf) ? kf.GetString() : "",
+                    };
+                    if (el.TryGetProperty("paths", out var ps) && ps.ValueKind == JsonValueKind.Array)
+                    {
+                        var pList = new List<string>();
+                        foreach (var pe in ps.EnumerateArray())
+                            if (pe.ValueKind == JsonValueKind.String) pList.Add(pe.GetString());
+                        rule.Paths = pList.ToArray();
+                    }
+                    else
+                    {
+                        rule.Paths = Array.Empty<string>();
+                    }
+                    if (!string.IsNullOrEmpty(rule.SourceRegex))
+                    {
+                        rule.CompiledRegex = new Regex(rule.SourceRegex, RegexOptions.Compiled);
+                        string epKey = NormalizeEndpoint(rule.Endpoint);
+                        if (!map.TryGetValue(epKey, out var bucket))
+                        {
+                            bucket = new List<ApiTemplateRule>();
+                            map[epKey] = bucket;
+                        }
+                        bucket.Add(rule);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[LilytransStore] Failed loading api_templates.json: {ex.Message}");
+            }
+            return map;
+        }
+
+        public static bool ShouldTranslateApi(string endpoint)
+        {
+            if (Config == null || !Config.EnableApiTranslation || string.IsNullOrEmpty(endpoint))
+                return false;
+            string epKey = NormalizeEndpoint(endpoint);
+            return (_apiDict != null && (_apiDict.ContainsKey(epKey) || _apiDict.ContainsKey("*")))
+                || (_apiTemplates != null && (_apiTemplates.ContainsKey(epKey) || _apiTemplates.ContainsKey("*")));
+        }
+
+        private static string NormalizeEndpoint(string ep)
+        {
+            if (string.IsNullOrEmpty(ep)) return "";
+            ep = ep.Trim();
+            if (ep == "*") return "*";
+            int q = ep.IndexOf('?');
+            if (q >= 0) ep = ep.Substring(0, q);
+            if (!ep.StartsWith("/")) ep = "/" + ep;
+            return ep;
+        }
+
+        private static string GetStr(JsonElement root, string name, string fallback)
+        {
+            if (root.TryGetProperty(name, out var prop) && prop.ValueKind == JsonValueKind.String)
+                return prop.GetString() ?? fallback;
+            return fallback;
+        }
+
+        private static bool GetBool(JsonElement root, string name, bool fallback)
+        {
+            if (root.TryGetProperty(name, out var prop) && (prop.ValueKind == JsonValueKind.True || prop.ValueKind == JsonValueKind.False))
+                return prop.GetBoolean();
+            return fallback;
+        }
+
+        private static Dictionary<string, ScenarioFragment> ParseScenarioJson(string json)
+        {
+            var dict = new Dictionary<string, ScenarioFragment>(StringComparer.Ordinal);
+            if (string.IsNullOrEmpty(json)) return dict;
+            try
+            {
+                using var doc = JsonDocument.Parse(json);
+                JsonElement fragsEl = doc.RootElement;
+                if (doc.RootElement.ValueKind == JsonValueKind.Object &&
+                    doc.RootElement.TryGetProperty("fragments", out var fe) &&
+                    fe.ValueKind == JsonValueKind.Object)
+                {
+                    fragsEl = fe;
+                }
+                if (fragsEl.ValueKind != JsonValueKind.Object) return dict;
+                foreach (var prop in fragsEl.EnumerateObject())
+                {
+                    if (prop.Value.ValueKind != JsonValueKind.Object) continue;
+                    var f = new ScenarioFragment
+                    {
+                        LineHash = prop.Value.TryGetProperty("lh", out var lh) ? lh.GetString() : "",
+                        Mode = prop.Value.TryGetProperty("m", out var m) && m.ValueKind == JsonValueKind.Number ? m.GetInt32() : 0,
+                        GuardSha256 = prop.Value.TryGetProperty("g", out var g) ? g.GetString() : "",
+                        TextKo = prop.Value.TryGetProperty("t", out var t) ? t.GetString() : "",
+                    };
+                    if (!string.IsNullOrEmpty(f.TextKo))
+                        dict[prop.Name] = f;
+                }
+            }
+            catch (Exception ex)
+            {
+                Log?.Warning($"[LilytransStore] Failed parsing scenario json: {ex.Message}");
+            }
+            return dict;
+        }
+    }
+}

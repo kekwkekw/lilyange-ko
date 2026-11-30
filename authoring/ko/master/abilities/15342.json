@@ -1,0 +1,835 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "081495e8e6422fbc0fa20c2b7b8130ef2ca991e446ba4c3c0adab998273423e5",
+      "source_jp": "連なる盾",
+      "source_sha256": "b2b44f1e9fea1548b71fb8f4209b9516b1597d6eb14e91dbf08250dfd1999543",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15342/level:1/ability_name",
+        "ability:15342/level:10/ability_name",
+        "ability:15342/level:2/ability_name",
+        "ability:15342/level:3/ability_name",
+        "ability:15342/level:4/ability_name",
+        "ability:15342/level:5/ability_name",
+        "ability:15342/level:6/ability_name",
+        "ability:15342/level:7/ability_name",
+        "ability:15342/level:8/ability_name",
+        "ability:15342/level:9/ability_name"
+      ],
+      "translation_ko": "이어지는 방패",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2b44f1e9fea1548b71fb8f4209b9516b1597d6eb14e91dbf08250dfd1999543"
+      ],
+      "observation_refs": [
+        "13efbb7060c7913a6a9232b52f00ac3f55eb7c9b57681ba31ce57691f4bfecfa",
+        "3293b648393a569016ef1942a5795e147b8d5ccda2ccd0cd4edbad533f263dd9",
+        "46cf9c84fd72e660f836443749f1e3c9f0dac4720a43bdef0e99a56f78349eb3",
+        "5e61cbd77c5f27a32cdb1b37f8521782f518940e5b01c635a94a156376985599",
+        "716cc8c9643dbff5f1de1f6c528ee5eafa27291512e9192cff662f52715d2d5e",
+        "74a18315ca31dc0e28a6f57d94bd8f8b6394da008faeaf6f5f4995851318dec6",
+        "988ab2e7638f28535a8ab55bd6fc50d0ebadfeb8f7342f3779e2ef050885f4b4",
+        "d281e2b74ff9c4bea7f0043501e8e4c6adcc2893fa558056ee129fe3b5b2d992",
+        "d2b7fd767448a669419793b15bd475da5f54f97e528a88c88921932e8d1bf5c9",
+        "e4f3b29a385dc67d620113619727733a730510a7b6d0666983edd81534573482"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "30a6a32bf60ee923221b9f961aa842407b6a63e3590d720cd35d8a515b26715f",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+38%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "31ae091819d092f1cf88ddaef7746328ee33e27f85034f24cbabcc6dc82d4636",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +38%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "008ff395ea9e7ae07af8db56cc8506bfcfc163a0bf8b21472438ca92d489e348"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76648761b6ba722c6036e9ff7af1b1ef0a651096eccd63687ee8cb2d51e7d7d0",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+70%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "e8df385fa743de5faf26efbf1e49b0e6f9593b464e99a9e6fe576fa9ed9c7664",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +70%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "2b67a25ff06a2d924fc267273f2c594db2d149757d10fcbe4b0e46a568df509e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a1b4e71520b0c0fd274e14c2a1498763fb0f6beb6b15472ebedc44614192afc1",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+100%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "6d7c905926a8b91cffa8e72bf90d4f04760edd19691f76dee5541ce3ab54f400",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +100%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "724460436285ae812c797670dc275c675f17222c6b5971100ec48cb3e969bc72"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "905052872567ab5427a3e453f0fb26950ada430aacb191302bd642716aa62080",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+45%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "86002adbe40db9e17f7104af5d39918cfa9988a4cb8c6ab4f3e3ad8c814f268d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +45%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "7b2782838217cd4f747d117dc1e945b0f57e151be2d6a3da9eadd7eb5b28e607"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "93a134770513c7191dc2be0c0b0218466c3ae80723c5752c15952c12d91634a5",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+60%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "4e75f2bfdec37cf1da2634cfa3bf0121425f830f62ee1c7e5a20df1cbdcc7118",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +60%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "ac4b82c403ca0cd3478e643902111e80570ff3c63052e2c87cc67508f45e49ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "420eb12bb229b1b965aff52415e4035f7b6c4b3fa41dd81d861541e71bef1468",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+80%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "5c07f5a041798ab6d0d4fd031d39933aa5db5afe7addce26edad803a81fd2b35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +80%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "b9fdbb6c07f67b4af95e167215dd1555172f381dbe89af8ad625e27935744056"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ceed1d50ded231bf1513625ac24be89a11ccf1432b9c9c29822505a597a64ca4",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+40%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "3ae5e952a490bdc42d8b2f50859cece38eb9a380550942ba1ae44db39b750006",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +40%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "bbbc596817397d3d1b676cd566cc442a6222b5cf5492bb00774ba39d7426cb56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d9a6d7320bf4db0c7565b25011468d5d8637b97aa1099bd969e9fca1cba5280f",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+90%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "929d7da94522f3acc3d090e92ec6070e50534e236d46c6bf2f9276e89e833c64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +90%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "c550d03d34840ce4a1171be0e7811bcbd161080e183cb76b4422a1100ac73852"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0364e9a922e47d4a234e5142a6a6ac0649739dac91dae6c681a10cec1b730d2d",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+50%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "00cd06cfe6db00e8e366ebd262cfa4762dd7f412952f77161f5ab396ad5db490",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +50%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "d63018e4d0d07ab99c33b2b1b1764175b16e16cc90f43a41f6bc4c02fdedf959"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "09f39f4e0fc008cfc8d6c52cfe51c4c1cfc754097588e3f827d21ac7193e7a8b",
+      "source_jp": "戦闘開始前、味方ディフェンダーの攻撃+35%。99ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "af70c3af47b6d9a95676190fcd990918f6650c63e703cd0907683f4ccb585014",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 공격 +35%. 99턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f9e0b4eaaa67655cd3af28bfa34b0269d7085629a13918eae5c03167121528d6"
+      ],
+      "observation_refs": [
+        "e46f13ea940e23a6fdc5df95563d5e9e5839e06dc04ee9fa6e8fbbdf2bfe1d59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "99"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0ddf2b7be182f871953d12b929a5744d58991348faa13c8e7e40d534936c0f5b",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+9%。攻撃+12%。重複可。28ターン継続。",
+      "source_sha256": "1f36410cdf167357d33491929634001a13f15a7af8e3ca623adbab12c54632c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +9%. 공격 +12%. 중첩 가능. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "2049772fbc560fc5884b364f0aa460f44ccf0e4501137f0ef0556f9646c1920d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "9",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76b7b0fae4c7e7cda2298f63bff4c481f1c0577f677b1bc7f583b85ef9d28072",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+10%。攻撃+13%。重複可。30ターン継続。",
+      "source_sha256": "a85694c5d117f47a98fab439cd98e5db1218d929ec16942ff7c001e04a856911",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +10%. 공격 +13%. 중첩 가능. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "30c35343389ca8dbb4453e9d6d8cf5897a3f1c7aca8c62c03d5fa661027adbba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "10",
+          "13",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d0ccde50b12914d31cd613360288e71398f017b5b7f43e1dd85db3b58f4c674d",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+15%。攻撃+18%。重複可。42ターン継続。",
+      "source_sha256": "b97ae19b7d2e82e680e32de48c47346b92a3e3c6ff4548455f81b95bf9407ee6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +15%. 공격 +18%. 중첩 가능. 42턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "61de4b8e66558ff2153f11a63ada1438536bc3b997b034f0464dc7f700a4cbe6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "18",
+          "42"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0acd9bbc1c30e3feb4ec2497a599558601a61a4e6ba4d87a45ea981156408fb6",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+7%。攻撃+10%。重複可。26ターン継続。",
+      "source_sha256": "727fd25e2f94d88955989416e35ab7959f77bf900d3740b85571d28567bef543",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +7%. 공격 +10%. 중첩 가능. 26턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "8d21d91e9ea5f861907408008dadd0365db4b9a7b7d9e4d093a7fa3bf7f131b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "7",
+          "10",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b5578ed54ba6ff57eb7e61535d57962c2a17f1d7a6bef0f0d417534a25fb3a34",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+8.5%。攻撃+11.5%。重複可。27ターン継続。",
+      "source_sha256": "2ae4ada5bd58f0d80b3f14fe90fee55dd63d4112a4a295d055bbeb8342dda20a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +8.5%. 공격 +11.5%. 중첩 가능. 27턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "97aaaaebd5442757cd0488876f11dacd8c4f5f7ef735181f8224b2d6da1e1fc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "8.5",
+          "11.5",
+          "27"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0245f46d8472092cb31c407683c3828b3e755a2875bb7450e2b4f0f35911f7e0",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+13%。攻撃+16%。重複可。36ターン継続。",
+      "source_sha256": "238f5a459cf4b21c30abf7c6c7fc4e2734f97fd439fbf31b574ebe27c2019c3e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +13%. 공격 +16%. 중첩 가능. 36턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "a59ab4e315f2e77c1d43db9a5c63f1e5e7f742ac0eb56d01037b9082522b2fa1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "13",
+          "16",
+          "36"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c4da06c64fb100eb5779e3f4a9fb9c9833b2a3ab40c7d5c3110efbeedc73b789",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+14%。攻撃+17%。重複可。38ターン継続。",
+      "source_sha256": "0cc0b5c6433f9cff83e3a5b412ad01c3a3af96963b85b3ad36480f83208cb435",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +14%. 공격 +17%. 중첩 가능. 38턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "dc35b2fee498f5dad0a0eebb8992b90ec2785a777dcfeb89e97e79c92ac6b461"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "14",
+          "17",
+          "38"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4708e666506ecf94ebc983083db26490b5548a862b6c0bba30fa3e33ddf0eb12",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+9.5%。攻撃+12.5%。重複可。29ターン継続。",
+      "source_sha256": "5cd2bf38f971d30dc89db7ff73d959fd8ad11d26a3585a72c4affe1d2f67d90b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +9.5%. 공격 +12.5%. 중첩 가능. 29턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "ddf46523e514b9fb313c0b6910a334b4433e76ac337d07f16e0aa6902f53d15c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "9.5",
+          "12.5",
+          "29"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cbf0d3266f65f0d6873f872952ae63259531e4a9d23d074c05c54eb4a09decfb",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+11%。攻撃+14%。重複可。32ターン継続。",
+      "source_sha256": "187bf8d4ab365deba85d9772daa2d3a8112783178344ed5324dcdbf0b0c3d03e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +11%. 공격 +14%. 중첩 가능. 32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "e0cf91c50693e072c35be4b959a5f957bae08a81c433d43c96244ab7053f597b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "11",
+          "14",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1cf2a20b0a625aa6aa2e5ef7d50086130dc1dd966763a398f12a03bf67fc3f52",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが2人以上の場合、\n味方ディフェンダーの防御+12%。攻撃+15%。重複可。34ターン継続。",
+      "source_sha256": "1dc1e14f4e8b11f3010c4fe61dd776467c5754219808f9a1c5a317cf9bfdc6a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 2명 이상일 경우,\n아군 디펜더의 방어 +12%. 공격 +15%. 중첩 가능. 34턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "314ff6d05ed12359dd45579453b4fe5ed15121bd6a78691ed6529f149aeded3f"
+      ],
+      "observation_refs": [
+        "f2947c5af7b705fc40ade7d219d8ca94fb46c8eeca42fb8e872543af9c7e7a31"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "12",
+          "15",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0dfb56f7acc0616269970c50154212a8624b99bffc7531e6a556fde7ca6f7946",
+      "source_jp": "通常行動前、味方のディフェンダーが2人以上の場合、\n自身を含む味方のディフェンダーに2連強撃を付与。7ターン継続。",
+      "source_sha256": "dfe4a1c0d2ee3381f79e244b9a7bc8c9dbdc8eb40545d0e8235499da8765f156",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:2/effect_description",
+        "ability:15342/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 디펜더가 2명 이상일 경우,\n자신을 포함한 아군 디펜더에게 2연 강격 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6314f4f819d326309e365a5e8fea79a42f2edc2e8b923541fd4419faab58c9b8"
+      ],
+      "observation_refs": [
+        "01b9488f2d9d3b8ce16258d04b9367e2e9be4daf40a5f42cef3bec5f4adb658c",
+        "753dbf43498c345042f1a14dc5bc1a7e21af3a303018bad3aac3e4f0b3bdb363"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f29802cb00c8f29b6048b8d51b87f3afffecdd5df6cd0e195cd6de61dda67c60",
+      "source_jp": "通常行動前、味方のディフェンダーが2人以上の場合、\n自身を含む味方のディフェンダーに2連強撃を付与。12ターン継続。",
+      "source_sha256": "1a86ba1863abd52aa250f33b3e6d392725490707c2981ecc225c759407e955b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:8/effect_description",
+        "ability:15342/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 디펜더가 2명 이상일 경우,\n자신을 포함한 아군 디펜더에게 2연 강격 부여. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6314f4f819d326309e365a5e8fea79a42f2edc2e8b923541fd4419faab58c9b8"
+      ],
+      "observation_refs": [
+        "1933548ce56b62a73a991d7f7f2424c4346187dac95b7d26681aa5a10b8ac2cd",
+        "3e93f55da1481e786b51bd899bc6770bcf6a081c76c6e6a9390ffd2015b2687f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a0ba85b9892e2340cd89334611b623eacb920ba9c949b26d5cd413b5b328840f",
+      "source_jp": "通常行動前、味方のディフェンダーが2人以上の場合、\n自身を含む味方のディフェンダーに2連強撃を付与。6ターン継続。",
+      "source_sha256": "e53f03e5b58bb8477607dee9bb1d898a7e5b1743f52eff15309a8e5879017e18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 디펜더가 2명 이상일 경우,\n자신을 포함한 아군 디펜더에게 2연 강격 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6314f4f819d326309e365a5e8fea79a42f2edc2e8b923541fd4419faab58c9b8"
+      ],
+      "observation_refs": [
+        "1d6c4aa3f5f228c28f0864d8cac98dd35d89ad99b8ee94407a32e1da34b72fd8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "69d913215d2874bc594f7d5bc380fb3404418cea6cf151c76089623c5a18dbbc",
+      "source_jp": "通常行動前、味方のディフェンダーが2人以上の場合、\n自身を含む味方のディフェンダーに2連強撃を付与。10ターン継続。",
+      "source_sha256": "97cad337c939e522a1ddc7ae459754a70de41ae5a19a441cc26340235c0f056c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:6/effect_description",
+        "ability:15342/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 디펜더가 2명 이상일 경우,\n자신을 포함한 아군 디펜더에게 2연 강격 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6314f4f819d326309e365a5e8fea79a42f2edc2e8b923541fd4419faab58c9b8"
+      ],
+      "observation_refs": [
+        "267419cfb20256ef4a81447a405dba8ace9ea81b18594427d8ef9d6fb9df0154",
+        "5b712a1e48278881eaaabfd867269e15bc0487f43afa546d36215a317ac83137"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8f5a8c6c0161eb6eacda24a4c3ad1a149efd2814d32e7b2b91c2bd9c69f0d79a",
+      "source_jp": "通常行動前、味方のディフェンダーが2人以上の場合、\n自身を含む味方のディフェンダーに2連強撃を付与。14ターン継続。",
+      "source_sha256": "be5f670cbaba4fddb2ea5ae720c377d3944e2cd4805b010a70595ffa9c0db5ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 디펜더가 2명 이상일 경우,\n자신을 포함한 아군 디펜더에게 2연 강격 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6314f4f819d326309e365a5e8fea79a42f2edc2e8b923541fd4419faab58c9b8"
+      ],
+      "observation_refs": [
+        "f58102955c3dfc040d76d685b363922ab6bed1050035b8a93974021c094d0b72"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98628cea368025307f4403b0f91a592593ef9df584bb64af7402c19b169f01db",
+      "source_jp": "通常行動前、味方のディフェンダーが2人以上の場合、\n自身を含む味方のディフェンダーに2連強撃を付与。8ターン継続。",
+      "source_sha256": "b57bce9517335f645f03f1fc40b114a0e35a8a848dcbe2b5d27a656271e47f36",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15342/level:4/effect_description",
+        "ability:15342/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 디펜더가 2명 이상일 경우,\n자신을 포함한 아군 디펜더에게 2연 강격 부여. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6314f4f819d326309e365a5e8fea79a42f2edc2e8b923541fd4419faab58c9b8"
+      ],
+      "observation_refs": [
+        "c680c435752f5e1e0f1b035b258d11d2af9b41e689ad6bc9ebff9f6f795a86cc",
+        "f94a0966ae455bc841db036b86f2955dadb6176633c0efdb3a511ab0d49f211b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

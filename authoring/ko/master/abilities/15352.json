@@ -1,0 +1,1007 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e445bbc59faf8764323b95dcae6d858f0f710a4abbf595da76f1337bafa31c39",
+      "source_jp": "タングル・ハウント",
+      "source_sha256": "5f2fbc37a8e6c73936db602a0c13f3bfe84661aa4598baa630c034f15bc2128f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15352/level:1/ability_name",
+        "ability:15352/level:10/ability_name",
+        "ability:15352/level:2/ability_name",
+        "ability:15352/level:3/ability_name",
+        "ability:15352/level:4/ability_name",
+        "ability:15352/level:5/ability_name",
+        "ability:15352/level:6/ability_name",
+        "ability:15352/level:7/ability_name",
+        "ability:15352/level:8/ability_name",
+        "ability:15352/level:9/ability_name"
+      ],
+      "translation_ko": "탱글 하운트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f2fbc37a8e6c73936db602a0c13f3bfe84661aa4598baa630c034f15bc2128f"
+      ],
+      "observation_refs": [
+        "04ad87101662a741d86b09f7a7b38e02a5b497174d62833c067b41a97adad24a",
+        "15fbbede9199b748ea579903f034bbbf523f8ccf8eaf4d5ecda34a5edbf5caa9",
+        "1d526db8f15924b6b11421f4cc4971d8252eb7d7684b5b35a557d57f58320fb6",
+        "30a27f1062ce3f2c9cda82c7e7880a5fa76ed503a5ae80e5e263f2f95dc56ca3",
+        "847f2ee8650e3432ef580bc67bb835765f2c4e38bf2b1c0385c28bd5a928b991",
+        "89c0dd48755dcfb21c4fc5d55c57b981da6d45a674c83aaee6fd50267955852d",
+        "8f37ac9052021bf838cee2ae13009a9f587fdc347d77ae014668eab5dea75c2a",
+        "af65d3064eeff2e138a5199a1f4c7989e56a59aa4f05ee5d0c8550c45ed81a7b",
+        "d3a36c4e20f418b1d24df1eed8ecc0fc5d1f9fcf351a8c77bfe1c5acc683a5e8",
+        "fd36da7cd64b7f2d6f7cccdf88ff1373dccc721ef5b4c4ab01ae30befd1d4965"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8207118e8ce114c567b8b7b71069bf379109d5e137d1b112049103e5ccdbd6c4",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の14％分のバリアを付与。28ターン継続。",
+      "source_sha256": "da7f759afbc4563ac56915d30e61d6958dd27618cd41fd35fbf323b27f7b1b15",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 14%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "164acb27baba0548bee38122a65d2431cf3b4bc0d3099d03fec7fa0602850e7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "14",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b23cb50bec9752771c0958c959cff908f0fea646888d6bdfcbcc34f5ace8afc6",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の20％分のバリアを付与。28ターン継続。",
+      "source_sha256": "7c70ec82e54461fc6f25afcdbcd42405ba05c2515e78450de28d5717fdb058d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 20%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "333d915fc3acfcb791b1de7e1d6164e10f3ba55725a1070434d4f17c84b5205a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "20",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "92a45a0cab737e0cab35e8f895a9aa3b937371fd16abbf3b63b4ec5b5bd409e6",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の6％分のバリアを付与。28ターン継続。",
+      "source_sha256": "1a98c86714ac182185da202a9fc74a2f0a36699992b3507b1d358739532fe0aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 6%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "34248076d7463fb66ff1fa0c08518372bec6d827ccbcf30221fdaa9f8011a5e8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5ab4e0eac0472b206da4cdffeb771c5910a18392e225ccfea0b05b05967711e6",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の8％分のバリアを付与。28ターン継続。",
+      "source_sha256": "dfb5b2be9dd2608e56af8a2733447ac3ba5d772c54e1398e013795f882d772a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 8%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "860a84b80d6089f3b4bbe43f02882355dd4bfb4686c491a6246f2cc1cad42787"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb9ffcb8b0e4518a08d8f2a081c1c61d203e44d5669f6fb997ceadcb805dde6e",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の18％分のバリアを付与。28ターン継続。",
+      "source_sha256": "9620b3a1a42596f33bd829e5415d13a5bb750b59052b43d6f02d25848e0541d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 18%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "a1826d812879d589d3e15f852c1c79cd926aece2a9f38b7a97b57ec28d7ec510"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "18",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "446da48050a03e35d32e99282dde80c51f9cbac7e6b510ab99d738444f102629",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の7％分のバリアを付与。28ターン継続。",
+      "source_sha256": "7020f0179636794ab7653a8ab35fd549f29ab331c3becf874d5301ee15d8be81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 7%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "a613ec276458c4e4bfc1b565654a49046a4751bb85aa2e30580addcea122689c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fa21d4f42c990f4c6fef54516e62e2db8826f76c7dc06a704424781b27125ae6",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の10％分のバリアを付与。28ターン継続。",
+      "source_sha256": "ede032992e3ac07b30f776fe4301ccb7ddaa6e3a065a213c74d2099672808f49",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 10%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "be68b50ef92f8dd43b2ef9873cb317805d882a89a0adaae869609338f8db263f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "10",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8119306580054c18c2dece8486122f454cbaa98d58ca81bddf95d5a6a484743f",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の12％分のバリアを付与。28ターン継続。",
+      "source_sha256": "9f50a0cfd497263b48e21e2347d1ef29cc2ab50c2ea4ca1ce47b542a8a7268bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 12%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "c166c13913094cb062291ed196200faf0d5d588b8977886794e2ed7db063944b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "12",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b9306e6b991cca8da6b23f3dc9966b6ced693a080b4ebfd556fa70f1724b206",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の16％分のバリアを付与。28ターン継続。",
+      "source_sha256": "0e299c29cc7905e3c4d054e474561a4cd684e58f61146cd8450d8a32d0347c1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 16%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "c16c2b94eb02f184ea75938f60695899e01cb2aa2575128ae1f13efd1bb2c821"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "16",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d2f58a707935b56c836c3e3f4379f09b5c05a2e3fa3dd8cfd18b71045dd1b1c9",
+      "source_jp": "戦闘開始前、味方ディフェンダーが3人以上の場合、\n味方全体に自身の最大体力の9％分のバリアを付与。28ターン継続。",
+      "source_sha256": "2e6634cfee15e6efc717b9cff97b8e616de866d420341183186f88ab3229d222",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체에게 자신의 최대 체력의 9%만큼 보호막 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fbf518ad47b5f521963dc0bebf2a5457984ade12d5ead36dfd6c899501e18c71"
+      ],
+      "observation_refs": [
+        "f557d95d6a28be10b7a7e4baf9fa62ecb190f29d2a3c6ef6bc973523a7bfd48b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "9",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff8db066fc7bf4b73d7dfbfa08162c7ebce9cc99696bc713d471148e3b8e3e7d",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+20%、会心率+2%。10ターン継続。",
+      "source_sha256": "4bc1525ae2f88d939bf46406f8d9ce74bd8ed9aa75484c1e24b3b460355acc91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +20%, 치명률 +2%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "116505474c3f156c02c8d5984babeabac50b4335a6a5c6a83b6c37076a348e66"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "20",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fab82fd75ecaeb8601989078bd9d18f6f11f3b06db253aeea4be1c9f4af46285",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+28%、会心率+5%。10ターン継続。",
+      "source_sha256": "d9b6acf7a275a5d8e12959edb994d3df3cde62d94fe27c9286ccd407d8dcc8c7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +28%, 치명률 +5%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "1705e2c77d14cb6239aba624059e68a718c6b791565f22e3f2bb34b4c3c57bc8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "28",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57999f6d96e8b9319e2623fe0f3eefb80c0c1ba5ee433759ef7b9791307e40ca",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+40%、会心率+9%。10ターン継続。",
+      "source_sha256": "8ce17695e73b2c59d2b86496763976fa1b7d5ac37a226e511d9230476aae5a86",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +40%, 치명률 +9%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "35830e713db4f6922eaa72ad04e44bb1e6041582f01d57153d7dcb7e1d92182b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "9",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "749642e3e7e16e9ed278541f10b80deec5cd9c78b4c620a98145167bf951ffa1",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+55%、会心率+15%。10ターン継続。",
+      "source_sha256": "dea995c60104476b690d6a7b4aa9afce86f3c4f055cc2f7c9ab00bc970bf0eab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +55%, 치명률 +15%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "ba0c62a80dc644d859139a53c3248c6415566ea8137b301915b630cefa3b2af6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "55",
+          "15",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "59e0c4aba67fd03b29c8ddfbcaa04c827556eb8d204cab79be3ce4b5129a6659",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+45%、会心率+11%。10ターン継続。",
+      "source_sha256": "52be2e60b5d93e049bfdf3bc09a4053f593b6ba598c48f77a1a577af3226421f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +45%, 치명률 +11%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "43684f7ab821b3da70d023ca48e5903a4c5e6e77eef31591faabff01c3c0d064"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "45",
+          "11",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06357b9dcd405cc1101d0b06dc4ee5a0a409095c17b964ab226570a1b717ef89",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+50%、会心率+13%。10ターン継続。",
+      "source_sha256": "ddedc64e6d16c571ee04cf0c77f1c3b24074419c858796b3def408b02d8c83fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +50%, 치명률 +13%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "5b96ae58d81e781fe9c0c6f67afeb8a0a1ab7841d8f88cf278ad6315dba2cc36"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "50",
+          "13",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9e1a7b9d3b6e421bc77ad2447a5cf1120e8800000a1be710b2a1456f23f94386",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+35%、会心率+7%。10ターン継続。",
+      "source_sha256": "de7e2632d4f97f7efea84475fe3eb5a2fe9f023e16c682058017f45418ec9ea6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +35%, 치명률 +7%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "84e6c38968ae24a90ad26f921db49948837f6ceb3b1f846be3386d427e4ada1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "35",
+          "7",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "463b4bb750c2c41d9a88714257b9f9b7767c4341b6e71c7f4d8a2bee4f46ee92",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+23%、会心率+3%。10ターン継続。",
+      "source_sha256": "2bc694498b10574efc5154ab40cb221833eb7c5c4a0e019578ff8da618e60528",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +23%, 치명률 +3%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "b2a470bbf6300860cda85da11ed7ba819e8b844cae7e4331d7ac3294c451b563"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "23",
+          "3",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b9cdcf4d25783e88448edcb9320da66319484fd970ac7bb5fbba39e015df48e3",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+26%、会心率+4%。10ターン継続。",
+      "source_sha256": "112ba35d0ae3743c99c0549ac37865faeca40d6a325d87011a82b2ffb6443951",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +26%, 치명률 +4%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "c97929790ab5ffb0c2fb2bee4436ff8449286af9ae0f7a256cb163c34e29e2be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "26",
+          "4",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5ab8874b0f848fbf9f663d3d59b089eb49ca4d6be92ba9b23ad0e71980834577",
+      "source_jp": "ラウンド開始前、味方ディフェンダーが3人以上の場合、\n味方全体の防御+30%、会心率+6%。10ターン継続。",
+      "source_sha256": "6a14e9c6f1547d28ab35f09d55027ce4a074c72bfb2763687cfb2cb382dbbac3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더가 3명 이상일 경우,\n아군 전체의 방어 +30%, 치명률 +6%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2ed38ef5088b4bf3f5357920095fa710f559387b9d9249057edecca69ea264e"
+      ],
+      "observation_refs": [
+        "e5ffa870a592e17bf11ea076afa454d883c71c3da8896e1d67b6f0dadc9ac779"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "30",
+          "6",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "338ac61af0d9b3eba7646c6e41acb57e345ec410c4478b4a6b2968aeaab698b6",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+55%、防御+26%。14ターン継続。\n・敵ディフェンダーの防御-26%、攻撃耐性-9%。8ターン継続。",
+      "source_sha256": "09ef86104433daff436dcafa24aee7cb73dee83812b0e485ed7e46fe12de4a97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +55%, 방어 +26%. 14턴 지속.\n・적 디펜더의 방어 -26%, 공격 내성 -9%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "2585c6aadc766fe347469d0a8a985e85a3b1977628440ba14323917da0ae2784"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "55",
+          "26",
+          "14",
+          "26",
+          "9",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a552b4b509cc2c1bc7defd15109ca081b71556466370dc4df67281b95a7a1b3",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+30%、防御+18%。14ターン継続。\n・敵ディフェンダーの防御-18%、攻撃耐性-6%。8ターン継続。",
+      "source_sha256": "1f30944c4c012ae2a9ff99d003ddce24a600e6204b68664bade254f382235ae6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +30%, 방어 +18%. 14턴 지속.\n・적 디펜더의 방어 -18%, 공격 내성 -6%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "37dfd249c7d3385009376f146f7c7156603c17e9f5419f36b1e24e5011efa80a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "30",
+          "18",
+          "14",
+          "18",
+          "6",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3ae71ec800af1cf94d982035c7eadf7e494710c3b1d7685e10915e1f3cf6f169",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+20%、防御+15%。14ターン継続。\n・敵ディフェンダーの防御-15%、攻撃耐性-5%。8ターン継続。",
+      "source_sha256": "16887351c075a393b6331912322d842dd50734b747b56d91ddbadec98a39d4a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +20%, 방어 +15%. 14턴 지속.\n・적 디펜더의 방어 -15%, 공격 내성 -5%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "3ba461c8a8d46407c40396cc7401ad808b95c4133fe3b209ad883d751d93e49a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "20",
+          "15",
+          "14",
+          "15",
+          "5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e45c26fec3b01f6a091cc7295f10a460fef2e01e58c52fb65574672195e7eda3",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+75%、防御+30%。14ターン継続。\n・敵ディフェンダーの防御-30%、攻撃耐性-10%。8ターン継続。",
+      "source_sha256": "17b4b68900fedf4c3c8103eb306052e471174fc37dc4f98302a8b9937407a4e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +75%, 방어 +30%. 14턴 지속.\n・적 디펜더의 방어 -30%, 공격 내성 -10%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "b25dd44cb5da8a985665b93b9fc933aa174488a59ea985b5022592cb95fd5905"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "75",
+          "30",
+          "14",
+          "30",
+          "10",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d30d1157d1dee9e16d4050e595e5319d39f79d7f87db6b0140297345ca7b6f4c",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+45%、防御+22%。14ターン継続。\n・敵ディフェンダーの防御-22%、攻撃耐性-8%。8ターン継続。",
+      "source_sha256": "bd74e5bf5024a2400aa9ef7374edaf04e232ad14d0f1722b7d30c97d5fd83d57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +45%, 방어 +22%. 14턴 지속.\n・적 디펜더의 방어 -22%, 공격 내성 -8%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "59e5044863bfbe2468e1ccf67786a01442d920c72a7b5fdacf95ad6ef9c79ab1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "45",
+          "22",
+          "14",
+          "22",
+          "8",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7e76d989be477a1b8f2aa8d96e2c8dcd940675cc1419ad0583cec5fe6f1c3bfd",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+40%、防御+20%。14ターン継続。\n・敵ディフェンダーの防御-20%、攻撃耐性-7.5%。8ターン継続。",
+      "source_sha256": "ab0820de20104540fbff2fa0563f1399013720a830caaff175abaecee2d029a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +40%, 방어 +20%. 14턴 지속.\n・적 디펜더의 방어 -20%, 공격 내성 -7.5%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "5bd074c2339fb8bb93af42cdd6ff0beb05c3222bf4cbcef2cca0ccc58e8471b9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "20",
+          "14",
+          "20",
+          "7.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a0a840ca49b2fffb72d9b574ae3c8ef2be3a88f553f1cd1e2a3a61251e265650",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+65%、防御+28%。14ターン継続。\n・敵ディフェンダーの防御-28%、攻撃耐性-9.5%。8ターン継続。",
+      "source_sha256": "edc4b403863908c14a4394028992fc0933fa98fe847aa4f648dafdaa3ae86a4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +65%, 방어 +28%. 14턴 지속.\n・적 디펜더의 방어 -28%, 공격 내성 -9.5%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "857433a6f22c36e8ffdbbeef4125b11e23e6e4914140608fc92ba6a39ac9482d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "65",
+          "28",
+          "14",
+          "28",
+          "9.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9acddc2b937ba1eaeb180bd272ea7853ffb62b37c82b097117bbd4623848318",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+25%、防御+17%。14ターン継続。\n・敵ディフェンダーの防御-17%、攻撃耐性-5.5%。8ターン継続。",
+      "source_sha256": "eb49ae216f02eab23237450f107142afa29c355f9efc33ed8df177baad2c4015",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +25%, 방어 +17%. 14턴 지속.\n・적 디펜더의 방어 -17%, 공격 내성 -5.5%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "be049236d629bcf67901e0781be4ec627144fdf7632e827a9608998729a599b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "25",
+          "17",
+          "14",
+          "17",
+          "5.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6e187b03c7876a558fa1bb0a641dcc10b2f18bfd600ebc81602351d8f994ae94",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+35%、防御+19%。14ターン継続。\n・敵ディフェンダーの防御-19%、攻撃耐性-7%。8ターン継続。",
+      "source_sha256": "e0107ecad261b7ca85f0b057808bfa5d2a046b457723d20e93eaf708184417a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +35%, 방어 +19%. 14턴 지속.\n・적 디펜더의 방어 -19%, 공격 내성 -7%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "deadcba8c031fd3d0149459556231dd408f57093ab35ff64a516f8d1ccdb8ba0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "35",
+          "19",
+          "14",
+          "19",
+          "7",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6acaf4c75b154846a4aaabd06fbf56dbcf948a1eab22b270dcc95617b28e105f",
+      "source_jp": "通常行動後、支援対象にディフェンダーが3人以上含まれる場合下記効果を発動。\n・支援対象の攻撃+50%、防御+24%。14ターン継続。\n・敵ディフェンダーの防御-24%、攻撃耐性-8.5%。8ターン継続。",
+      "source_sha256": "cf67ba7daf567b2501f1702d7d696e0fe4df773019a8fb9d1c6c13732c17b341",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15352/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에 디펜더가 3명 이상 포함되어 있을 경우 다음 효과 발동.\n・지원 대상의 공격 +50%, 방어 +24%. 14턴 지속.\n・적 디펜더의 방어 -24%, 공격 내성 -8.5%. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bf435dbd91617733d3a1c34c087032e70566e98215cbfc1245d55c90913711"
+      ],
+      "observation_refs": [
+        "ff5bfe09b043ed423676f8177bead8320e64afc238be38994c0b1b0ecb5ae7d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "50",
+          "24",
+          "14",
+          "24",
+          "8.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1f16954d63c4bd18e9639f02c961d2d073b5cb02a86bc7ab6918c9419a4eb2b0",
+      "source_jp": "クリーン・ナイト",
+      "source_sha256": "67074c16691e6a1c6b91fb455ab2a4e848f72363b228c5f113b64104beb72e51",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12111/level:1/ability_name",
+        "ability:12111/level:2/ability_name",
+        "ability:12111/level:3/ability_name",
+        "ability:12111/level:4/ability_name",
+        "ability:12111/level:5/ability_name",
+        "ability:12111/level:6/ability_name"
+      ],
+      "translation_ko": "클린 나이트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67074c16691e6a1c6b91fb455ab2a4e848f72363b228c5f113b64104beb72e51"
+      ],
+      "observation_refs": [
+        "45cfe5c3668ddf6efa6041c480965c7fa0f5a38b4406b9cd2498d44717df08a8",
+        "46eba9d04fba69893e3ea3555fd49d37f998e6c9d90e5896f8a8b7cf08e19a2d",
+        "552fe2865899ffa983b49ede7db967d5eebcfa2a543cb779695d3ab6fcfb5a19",
+        "58902b3740217de536555b70f251a0a05f743e9c06cb2349e17ca6a948363769",
+        "bcf995c167ed69a472e78f40a76aecd06693da1ba08c5ef72e301aabe31e90df",
+        "cab0abc2982bc24997e262394d97871e3b6ebdaae005fc3fc82bef827e7285d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c46ff88673c94a6768a5fa2f9c6997ef27da5668d147c2a7bae73a5365e9e428",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃135％分の通常追加ダメージ。自身の体力が80％以上の場合、追撃回数+1回、自身の体力が100％の場合、さらに追撃回数+1回。自身に高速詠唱効果、12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "88e63fdaa4e479c23b5a5cb3ae8d3d0835074b9e800fe8580c8328203f700fbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12111/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력 135%만큼의 일반 추가 피해를 가한다. 자신의 체력이 80% 이상일 경우 추격 횟수 +1회, 자신의 체력이 100%일 경우 추격 횟수 추가로 +1회. 자신에게 고속 영창 효과를 부여한다. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2e9105b4314e1aa29404b55da64fbfafe31047819a8bfc749317e59b2dd755f"
+      ],
+      "observation_refs": [
+        "13aa61cd925c4cfcd2a2da6421d2737ef65fbb796774a1f3d36c7bfc7787008e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "135",
+          "80",
+          "1",
+          "100",
+          "1",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "79631c2dceb0bd5cc14fb4c2a9022d29ab6e182cecbe93b08725caa15d956bd1",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃105％分の通常追加ダメージ。自身の体力が80％以上の場合、追撃回数+1回、自身の体力が100％の場合、さらに追撃回数+1回。自身に高速詠唱効果、12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "7d7a8bf8c95d3dc6ad218886609cce2c9c37ffc6148c1b8613178cc8ed840247",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12111/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력 105%만큼의 일반 추가 피해를 가한다. 자신의 체력이 80% 이상일 경우 추격 횟수 +1회, 자신의 체력이 100%일 경우 추격 횟수 추가로 +1회. 자신에게 고속 영창 효과를 부여한다. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2e9105b4314e1aa29404b55da64fbfafe31047819a8bfc749317e59b2dd755f"
+      ],
+      "observation_refs": [
+        "44ae6d70a9f968c42e2389499e3bc04cda8e0539403a65d0e0f3b8aa42b3ab94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "105",
+          "80",
+          "1",
+          "100",
+          "1",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a5b819808a2f6ad0bb53594983b8cee434cb50ccfb38c2b680a6d7c6b94d9342",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃120％分の通常追加ダメージ。自身の体力が80％以上の場合、追撃回数+1回、自身の体力が100％の場合、さらに追撃回数+1回。自身に高速詠唱効果、12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "34a9b878643300ff6d6bef47b7cfeceb807d2c119a2a5ada7906703602ee6b80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12111/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력 120%만큼의 일반 추가 피해를 가한다. 자신의 체력이 80% 이상일 경우 추격 횟수 +1회, 자신의 체력이 100%일 경우 추격 횟수 추가로 +1회. 자신에게 고속 영창 효과를 부여한다. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2e9105b4314e1aa29404b55da64fbfafe31047819a8bfc749317e59b2dd755f"
+      ],
+      "observation_refs": [
+        "4571ab8ceba726c6520503bad0cb4d73f94a4668cdcb75e98e673217c3bad4f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "120",
+          "80",
+          "1",
+          "100",
+          "1",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "17da9a0ca76cf8de45d2bf57debfa36a6f3b00a1dd1b410f358961dcbef3bd81",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃150％分の通常追加ダメージ。自身の体力が80％以上の場合、追撃回数+1回、自身の体力が100％の場合、さらに追撃回数+1回。自身に高速詠唱効果、12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "38a39914559a1aecea7d866e7efd6d4fc372cf63079b2046c6da72f030ac43e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12111/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력 150%만큼의 일반 추가 피해를 가한다. 자신의 체력이 80% 이상일 경우 추격 횟수 +1회, 자신의 체력이 100%일 경우 추격 횟수 추가로 +1회. 자신에게 고속 영창 효과를 부여한다. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2e9105b4314e1aa29404b55da64fbfafe31047819a8bfc749317e59b2dd755f"
+      ],
+      "observation_refs": [
+        "bdc423ae4233088d344794d950e5852b6d5e5923410404c09fe9086b1c09c3e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "80",
+          "1",
+          "100",
+          "1",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "971699b074ecb6e014131c1322fcd3d8ea79beb97a53d3d661a5311e4b848aba",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃90％分の通常追加ダメージ。自身の体力が80％以上の場合、追撃回数+1回、自身の体力が100％の場合、さらに追撃回数+1回。自身に高速詠唱効果、12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "0d1960cdf987033c0224bb65f28f49070f6be05c111f7939849c8c0fa5020def",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12111/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력 90%만큼의 일반 추가 피해를 가한다. 자신의 체력이 80% 이상일 경우 추격 횟수 +1회, 자신의 체력이 100%일 경우 추격 횟수 추가로 +1회. 자신에게 고속 영창 효과를 부여한다. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2e9105b4314e1aa29404b55da64fbfafe31047819a8bfc749317e59b2dd755f"
+      ],
+      "observation_refs": [
+        "64cee6d7aef71d7fc2d055ca768fb1a6761f8bf4d1a66d318e94583aeaed49d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "90",
+          "80",
+          "1",
+          "100",
+          "1",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c3990b21ca463d7372641c05cd3b04fafc7fd8140baeaf8febef5f343d3c2b40",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃75％分の通常追加ダメージ。自身の体力が80％以上の場合、追撃回数+1回、自身の体力が100％の場合、さらに追撃回数+1回。自身に高速詠唱効果、12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "262d345e533fe7c6f656ed70ce3c6c70c312932f969965a3ddc2857960753a06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12111/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해를 가한다. 추가로 대상에게 자신의 공격력 75%만큼의 일반 추가 피해를 가한다. 자신의 체력이 80% 이상일 경우 추격 횟수 +1회, 자신의 체력이 100%일 경우 추격 횟수 추가로 +1회. 자신에게 고속 영창 효과를 부여한다. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b2e9105b4314e1aa29404b55da64fbfafe31047819a8bfc749317e59b2dd755f"
+      ],
+      "observation_refs": [
+        "b18d83354a48395120d60ce1fe18690c9caf9e42a565c72759f29e97baacd09b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "75",
+          "80",
+          "1",
+          "100",
+          "1",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c8510e78504a7fda9a8406530d82cad85c3ab59bfdc75bd78873602a90b1f2ef",
+      "source_jp": "スケアリーホワイト",
+      "source_sha256": "5f689f7b6832908f7ff9da16f678c34a12d2a2460e3e66414870efd77572650b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10041/level:1/ability_name",
+        "ability:10041/level:2/ability_name",
+        "ability:10041/level:3/ability_name",
+        "ability:10041/level:4/ability_name",
+        "ability:10041/level:5/ability_name",
+        "ability:10041/level:6/ability_name"
+      ],
+      "translation_ko": "스케어리 화이트",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "109c4902f9ff36ba44d5d767ee363cea8bee1c7e06638303d44b4cffb4e9fb8f",
+        "1afec828d3f8d61c7b26760c4897cba7da40a3e95b52561c5b807c9fc653f133",
+        "206294392d13b0c10388f1990fa53a5ff19b5aab1e46d95da3b34f30df2104c5",
+        "2209b1a599e139c57ab1d24fadc27273be155ac65e4a48919db32658d3047184",
+        "76c14ace8a4b90866a690517b369fdd005433f5696db4635026e914980d585b3",
+        "d6018f8068b93db167d142e51bf2e7c3845fb7435a29f6ac6ace11a226feda89",
+        "d80c9c501a4f651380c5ce8e5ead3075857f34792ec57c2df89874540e4195ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e57e2f3731cd4e25a664c2e5d6a2e5ef48122ee67a7ecbedac0d86c94324286d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵の防御-25％、敵の体力1.5％分の猛毒効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "37df7ab909bfb4ebbb3da0c429b421e890b4746a3b37eea63a5442d3b3ed5559",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10041/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 방어-25%, 적 체력 1.5% 맹독, 4턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3aeb5fea8f08e0a1ccd8cba61d48693a315db340216f65375d89eb305a50c06a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "1.5",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d40c0181f7c52a89d55edce30b0a82b272efb76658bc4fd509126324a0f1a317",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵の防御-25％、敵の体力2％分の猛毒効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "5729f76166d5d3351cbb3a51822c921e782ec0d1679f610545dfc0afb3c27e9d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10041/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 방어-25%, 적 체력 2% 맹독, 4턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7296f6c295d68639353cae945a3fb8f410ec0d52cadb46f1b02071528c64dd39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "25",
+          "2",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c91575d3c4fd2adb5b3f838f6fe7eb5a60a10314a277647fd2338d09693d160",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵の防御-25％、敵の体力3％分の猛毒効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "7ef1108f79de333c79493cf3f682304e5bfd22093cf96884c9004566f5406590",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10041/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 방어-25%, 적 체력 3% 맹독, 4턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0848e30b0721818550441a963f78f1055af6954b4e8dc2a86e64dceea9b45f3a",
+        "3827e306612c87f2278e627dfcdc19c177334e5da0dbf5f5b10e4123bea11ab7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "25",
+          "3",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c0aa5fad86eb10d7434e886ffd89a708757e8a6969ec86ee6a7d7fc609591927",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵の防御-25％、敵の体力2.5％分の猛毒効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "5c7f9e2f0919d8cd1894d43d251f6a73063ee91a86aa62aa287c81e14f20e0d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10041/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 방어-25%, 적 체력 2.5% 맹독, 4턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "46ab4c0c928cf870f11ceac73a2c54e43dc492df534235e10c1635a5623b16d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "25",
+          "2.5",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f8f13a5dee29322f415b6f89284a839902442d775589db3b8c010ef2c1fc45f1",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵の防御-25％、敵の体力2.75％分の猛毒効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "9155b6badf5ce696ced6d19f8125d4604931a38ddcfbcd17b1ffa5f0304f2cdf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10041/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 방어-25%, 적 체력 2.75% 맹독, 4턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b7fd3c08c8a648eb96305bef171ced7b25ea31dae4692c9d5e62d30134a28db2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "25",
+          "2.75",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a0aad53b9d191c760eb6dd62b52c9227405445a6077d4a71861c843f2b1e5d6a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵の防御-25％、敵の体力2.25％分の猛毒効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "b3cfc56fe5e18ee4cdb05ea2d846bb75544f47550673f2f2a26470a54db5665b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10041/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 방어-25%, 적 체력 2.25% 맹독, 4턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e7baa121b637da8f93e3a47b4ebff6336f70a2a1278a47c636e606667037b8b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "25",
+          "2.25",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8105ab343662760543ee48c722481008c97414a9df2c11e62b6e1110f82d7116",
+      "source_jp": "スケアリーホワイト",
+      "source_sha256": "5f689f7b6832908f7ff9da16f678c34a12d2a2460e3e66414870efd77572650b",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10041/level:1/ability_name",
+        "ability:10041/level:2/ability_name",
+        "ability:10041/level:3/ability_name",
+        "ability:10041/level:4/ability_name",
+        "ability:10041/level:5/ability_name",
+        "ability:10041/level:6/ability_name"
+      ],
+      "translation_ko": "스케어리 화이트",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "109c4902f9ff36ba44d5d767ee363cea8bee1c7e06638303d44b4cffb4e9fb8f",
+        "1afec828d3f8d61c7b26760c4897cba7da40a3e95b52561c5b807c9fc653f133",
+        "206294392d13b0c10388f1990fa53a5ff19b5aab1e46d95da3b34f30df2104c5",
+        "2209b1a599e139c57ab1d24fadc27273be155ac65e4a48919db32658d3047184",
+        "76c14ace8a4b90866a690517b369fdd005433f5696db4635026e914980d585b3",
+        "d6018f8068b93db167d142e51bf2e7c3845fb7435a29f6ac6ace11a226feda89",
+        "d80c9c501a4f651380c5ce8e5ead3075857f34792ec57c2df89874540e4195ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

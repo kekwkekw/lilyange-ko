@@ -1,0 +1,402 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "92f5a053d73dc83e13f208acec6b2ae2cc6417541f4393bb7035a23a794b3e62",
+      "source_jp": "高鳴る胸",
+      "source_sha256": "ed8cb3049758e5c90f3b636b7cd81a091a68c3fbaa127d96550527422a0e9811",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10102/level:1/ability_name",
+        "ability:10102/level:10/ability_name",
+        "ability:10102/level:2/ability_name",
+        "ability:10102/level:3/ability_name",
+        "ability:10102/level:4/ability_name",
+        "ability:10102/level:5/ability_name",
+        "ability:10102/level:6/ability_name",
+        "ability:10102/level:7/ability_name",
+        "ability:10102/level:8/ability_name",
+        "ability:10102/level:9/ability_name"
+      ],
+      "translation_ko": "두근대는 가슴",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "22712c5baafc5f4a932552a17d14918fea6dbe8f9c32daa89c6b0280e2b36406",
+        "297b9ccc5dfec0688dad4e5ecfd4172c87b114f660796183dd2b5e0a9f12e0ef",
+        "2f390a295520576bb478eb861aba23834a19b8c4ca8491eca5d5800597f407d1",
+        "2f4d1cc5df7e8bf6c024ea2e25ffb4134591716b7e498744fee89c47882f74a3",
+        "3701234fcfbac0326c9ba7acf4494eb3b1a7ab4111192694be2f1accb6d5d1af",
+        "70ec99f2d90050517b8f654c5031096c6a21572d16a625b75cd51c2279b5f1f7",
+        "79bbd0346966d4b3decef30f083f41be4aeca7f7dbc081e8c53d98540d9c089c",
+        "8ede097b6dc92730e8f37fb69b04e67aaaa1321ece14b42f2a941ad8ac284509",
+        "c75df6ad12ca8cf5874ee1a8301a2beebf3a19f02ce0a8633eff0f494fa6e558",
+        "c797826a88a14614d9607a905b67ae427bd34b207c2dfb395381c7d4fa534cdc",
+        "f306128d458cae51f9ab15dedc34715f814f22448e0c1aebbe8c8c0852c5fb70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "339f2f035dd3ad7a0f12629b5037db1f1878e61306aeef6472aa875e38b5314e",
+      "source_jp": "味方の攻撃+7％、6ターン継続。",
+      "source_sha256": "3ee1269355c80af4770528dfd1f0df2dbbf8572d7cb044b11edd2e2a4e30c4b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:2/effect_description"
+      ],
+      "translation_ko": "아군 공격+7%, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "23051f1fd12443cac227cfeacc9195345fac7314291cc56fef32b6c96fdddaff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3d9fa53ef78ed124cd6a486545105760a58f1154f683a09fe22725d40c17711e",
+      "source_jp": "味方に自身の攻撃40％分の回復。",
+      "source_sha256": "ba30ed6643ae331094f7dc4d641910b70dcafb7b0c0a702cf934ff760c1b1008",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:1/effect_description",
+        "ability:10102/level:2/effect_description",
+        "ability:10102/level:3/effect_description",
+        "ability:10102/level:4/effect_description",
+        "ability:10102/level:5/effect_description",
+        "ability:10102/level:6/effect_description"
+      ],
+      "translation_ko": "아군을 자신공격 40% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "39e58716f70596f07d4ddbccd249bfa7b712da4e4b56a77160e9beea6e65c704",
+        "60b5002c4b998bbe9d7799dcea7341d3aded9e44fdb0b8a7600582ec5082542b",
+        "85b65cb6fcefdfbb8fa50658db95245632ea6338c05d2c62de40c3d2a7036643",
+        "b16a30d017f8dee84a306abf7173ff27da5f8efc69992fa4e807372ae4d8ab05",
+        "ce823bd7d4e8e20ee52e22fbea677fe46aa4db24b647b829aabef9c578cb2d88",
+        "e23fb1eb88bf0457e1f3285b74a16803bade6f194b13e7f416a49f3e2a251f35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "74b48ed91fda0c2d2950c2011fd6e675be93faefe333119b5a893b8b243130ae",
+      "source_jp": "味方の攻撃+6％、6ターン継続。",
+      "source_sha256": "3d9f28bc300ba1fc1716958bdfde9e23b5978ccae2085320b82b8bfaae8f4a58",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:1/effect_description"
+      ],
+      "translation_ko": "아군 공격+6%, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7696b42540520c3335e19522e7b4f7a9398d0d7ccf4ee1a9fc58f052f40948e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1e2e5e56a3f2a5ab06a42af745ee8a104e7110ff0a6033d114a97849dc37e683",
+      "source_jp": "味方に自身の攻撃50％分の回復。",
+      "source_sha256": "0c0b026a49806d8df06ac4247b2d885c38f6bbe21c6e20fe8b04d8b5bac5d1c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:7/effect_description"
+      ],
+      "translation_ko": "아군을 자신공격 50% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "082443eee3de94576df25b112e4ac810a075748a58784034ba66f8e18176a69f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca0da39ecab0d7d2561d31ce49e12e18f0587bf53711ff5c376ff47c9b204208",
+      "source_jp": "味方の攻撃+13％、6ターン継続。",
+      "source_sha256": "6db547a1d2dfb01995f85a2a2d0f461352ca1e58f5c2ae7e42b8013a74bbadd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:6/effect_description",
+        "ability:10102/level:7/effect_description",
+        "ability:10102/level:8/effect_description",
+        "ability:10102/level:9/effect_description"
+      ],
+      "translation_ko": "아군 공격+13%, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1a3dec55968ac3845efa468a9bd5cbf96567741e804e3da11838ab816694ce10",
+        "b094f531a693b33d00be6362d3834cbc264218d5e995073191cc0bc6e6791bd4",
+        "b1cc8703971d2bd18ff497edcd49df6843f583773c6cee2ec47c22801c194957",
+        "f749992a5686aa2afd1a1f070f97251e83edb5a3d7d2abe42441256610886400"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c679c31368c723d1bcc25260bfa0e5f507f5be45fae1ef23148418aef1515c4c",
+      "source_jp": "味方の攻撃+8％、6ターン継続。",
+      "source_sha256": "25ad58cef1cf828c90f85b122153ce84c51f990ff2896ef1a6f16d09045a2d40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:3/effect_description"
+      ],
+      "translation_ko": "아군 공격+8%, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2ddb58bc1a34d3a18dda7beffb1f59c032f9b0b6861866c16a523946dcc8aaff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c7417b8af6efb9b83b81083cc37f23582ece9dfc7e653e2b3dc2e174b019b529",
+      "source_jp": "味方に自身の攻撃80％分の回復。",
+      "source_sha256": "4cdd9d5dcf7517a8cbb6c41716c3a4b4a1e8676698c8d17fb66c5229eba24d1d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:10/effect_description"
+      ],
+      "translation_ko": "아군을 자신공격 80% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "44787d92f02876a3ea5894fd4a242ae64006db472c3a3ddd7bc047b9d2c45d44",
+        "eac5f1b935fb3f3294228105b3c2bb75fd8d6147a971d84e067bdfa6262c049e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "52ca46f0daf6e1c3068973d38416f868057d8bd9cf41f5c329b41dce6de80022",
+      "source_jp": "味方の攻撃+9％、6ターン継続。",
+      "source_sha256": "60882e436e24a3e877cf3b1cec98a98fd1773cdda63ddc56b94bc4c9c98b7b7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:4/effect_description"
+      ],
+      "translation_ko": "아군 공격+9%, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "81b15ce5ba1b8748d4f52014f8c22f7e980c2aeb35f5eaf6ac863f8add9eab18"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1169c4468dc849067e34897debd14d4d2890896a6f295f296ce1f9f2e34662bc",
+      "source_jp": "味方に自身の攻撃70％分の回復。",
+      "source_sha256": "ed18fd1480c200dd53aadec5e50a6372e76aa0673cba7f66f8f7593c873f0b91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:9/effect_description"
+      ],
+      "translation_ko": "아군을 자신공격 70% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8ce92e9fd37801a9522246106ce59a19c6c9b4046d0a0f8610b8175989cf605f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c00b0aaa404f6e451320940613595f8c5a41bf0f216dfce7344c00691d6fd86d",
+      "source_jp": "味方に自身の攻撃60％分の回復。",
+      "source_sha256": "8bc243c6256543fec36885d1f74114256892e93892d50542bde602a350668b7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:8/effect_description"
+      ],
+      "translation_ko": "아군을 자신공격 60% 회복.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "97a81fb1d652e8fbc16da8ee0a33b38414c257edefc878a43b71829a370ddc66"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f6b9705023dd12e1e259bdbf0dd69045e95b8b1b7b2779eb2aedfab08633a9ec",
+      "source_jp": "味方の攻撃+11％、6ターン継続。",
+      "source_sha256": "9aa191172937e3728ab03915efcc54e2e62394efadb7b6e2a2d79b00175f701f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:5/effect_description"
+      ],
+      "translation_ko": "아군 공격+11%, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9da9d1d3bfe4b9c4ffe2d667d5c2304155b931e43329166e0fb315b060bf57d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "955a4898b7e33dac1650244c9643ac62d3aa3447dca5aa25661a8e151d5404d5",
+      "source_jp": "高鳴る胸",
+      "source_sha256": "ed8cb3049758e5c90f3b636b7cd81a091a68c3fbaa127d96550527422a0e9811",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10102/level:1/ability_name",
+        "ability:10102/level:10/ability_name",
+        "ability:10102/level:2/ability_name",
+        "ability:10102/level:3/ability_name",
+        "ability:10102/level:4/ability_name",
+        "ability:10102/level:5/ability_name",
+        "ability:10102/level:6/ability_name",
+        "ability:10102/level:7/ability_name",
+        "ability:10102/level:8/ability_name",
+        "ability:10102/level:9/ability_name"
+      ],
+      "translation_ko": "두근대는 가슴",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "22712c5baafc5f4a932552a17d14918fea6dbe8f9c32daa89c6b0280e2b36406",
+        "297b9ccc5dfec0688dad4e5ecfd4172c87b114f660796183dd2b5e0a9f12e0ef",
+        "2f390a295520576bb478eb861aba23834a19b8c4ca8491eca5d5800597f407d1",
+        "2f4d1cc5df7e8bf6c024ea2e25ffb4134591716b7e498744fee89c47882f74a3",
+        "3701234fcfbac0326c9ba7acf4494eb3b1a7ab4111192694be2f1accb6d5d1af",
+        "70ec99f2d90050517b8f654c5031096c6a21572d16a625b75cd51c2279b5f1f7",
+        "79bbd0346966d4b3decef30f083f41be4aeca7f7dbc081e8c53d98540d9c089c",
+        "8ede097b6dc92730e8f37fb69b04e67aaaa1321ece14b42f2a941ad8ac284509",
+        "c75df6ad12ca8cf5874ee1a8301a2beebf3a19f02ce0a8633eff0f494fa6e558",
+        "c797826a88a14614d9607a905b67ae427bd34b207c2dfb395381c7d4fa534cdc",
+        "f306128d458cae51f9ab15dedc34715f814f22448e0c1aebbe8c8c0852c5fb70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d5e50b76ef2bfa821a94a74d7aef2fff8bfaf62311f57c545d0b5c06b0bf5b32",
+      "source_jp": "味方の攻撃+15％、会心ダメージ+13％、6ターン継続。",
+      "source_sha256": "458b2f5d7fd2ba306f1e02aac898a6a9e33a05855b3c2d7e2c774c2905d1b7a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10102/level:10/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +15％, 치명타 피해 +13％, 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee8b83c8509f20f6aa8f49c9cd3b33cd8403cc0367ebb7ca5280107e8fbc5558"
+      ],
+      "observation_refs": [
+        "986db10b50e6dd9b65ff7db2c7b160ed501474ae6722958d02da779eff83d88f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "13",
+          "6"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

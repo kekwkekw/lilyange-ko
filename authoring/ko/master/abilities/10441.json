@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "83935aafb249fda0856cc5c2da5d8b636119542dd8a6b2614d8f7fc56022d4ac",
+      "source_jp": "宝を目指していざ発進",
+      "source_sha256": "7c4a1ae21d165f253fd91dc7bf20a74495faab12c50f60136727a8943bb0ca41",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10441/level:1/ability_name",
+        "ability:10441/level:2/ability_name",
+        "ability:10441/level:3/ability_name",
+        "ability:10441/level:4/ability_name",
+        "ability:10441/level:5/ability_name",
+        "ability:10441/level:6/ability_name"
+      ],
+      "translation_ko": "보물을 향해, 자 출발",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c4a1ae21d165f253fd91dc7bf20a74495faab12c50f60136727a8943bb0ca41"
+      ],
+      "observation_refs": [
+        "65d83471cd1b3466d77442018ea4e9065008dccd3cd368d3d5a76fd35ef02b2f",
+        "7278e9689e0ded0357690d07a629a0b1d24f2b172aa3f8ecb42b7579deed0e58",
+        "ac87e4b7b49cf64657e2ef27392bd1fb68c3d44f89e8f077b86d61a67da40d2d",
+        "b7b7b2df8d90c2552d6653ee4ad427590d8041ec92dab5b7dc29669c45c5f801",
+        "cc8c15071621dc259042d301e3e405c55e25bace9a728d17567c336194ee6b1e",
+        "d407aa7bfc6ad092fd6c92a6f507bdabea6b849ed64d7e11e13ebf22a81ef1ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8593ac9b856f9347e86fd252ab446609799aa747330a26acc263d035d70a4de7",
+      "source_jp": "敵の現在体力割合が50％以上の場合、自身の攻撃+90％、2ターン継続。敵に自身の攻撃190％分のダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "9b422fcc643e7b298584983b137fde09266eb7b1d18517d27f60a643f66a91c8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10441/level:5/effect_description"
+      ],
+      "translation_ko": "적의 현재 체력 비율이 50％ 이상인 경우, 자신의 공격력 +90％, 2턴 지속. 적에게 자신의 공격력 190％만큼 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af93993134aef57a33e5d2ba4cae122c5d2812a24133256e519e84245d830be9"
+      ],
+      "observation_refs": [
+        "211a5eb2809807946844a331687e9fa78ca644d2721b579b78e5876c3656c7b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "90",
+          "2",
+          "190",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "200051fdbaa54afc34f01ae3da4893a997f15d0f7b0be9b8dfe285341ea8dac3",
+      "source_jp": "敵の現在体力割合が50％以上の場合、自身の攻撃+70％、2ターン継続。敵に自身の攻撃170％分のダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "58dc8c6acdc426471f244268b4318e69f52fd0d56d8c4d6654fad135cc431c65",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10441/level:3/effect_description"
+      ],
+      "translation_ko": "적의 현재 체력 비율이 50％ 이상인 경우, 자신의 공격력 +70％, 2턴 지속. 적에게 자신의 공격력 170％만큼 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af93993134aef57a33e5d2ba4cae122c5d2812a24133256e519e84245d830be9"
+      ],
+      "observation_refs": [
+        "322de61602db098386856c28e539309ae8fdde9446126502754361f8a4fbeac0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "70",
+          "2",
+          "170",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de69a818f444aacca07b16304198170429a2dc3a63a96e86c734aeff440153fd",
+      "source_jp": "敵の現在体力割合が50％以上の場合、自身の攻撃+50％、2ターン継続。敵に自身の攻撃150％分のダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "070d87a8622e253a2959660ce98aa14184294266b692d88a05c93b6c98f1e2b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10441/level:1/effect_description"
+      ],
+      "translation_ko": "적의 현재 체력 비율이 50％ 이상인 경우, 자신의 공격력 +50％, 2턴 지속. 적에게 자신의 공격력 150％만큼 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af93993134aef57a33e5d2ba4cae122c5d2812a24133256e519e84245d830be9"
+      ],
+      "observation_refs": [
+        "35f2b7a80cc318ff5378c6afca10682e76f237806a7033ae06a50acf4cd0b5e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "50",
+          "2",
+          "150",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ce927c5071d8c2bb78a58936be758408688c28e80dfc33aab02f84709d80df2",
+      "source_jp": "敵の現在体力割合が50％以上の場合、自身の攻撃+80％、2ターン継続。敵に自身の攻撃180％分のダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "15fac8803f54a9784960f206960d7f52b0440847335a12f397b8ed8f2a2f70cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10441/level:4/effect_description"
+      ],
+      "translation_ko": "적의 현재 체력 비율이 50％ 이상인 경우, 자신의 공격력 +80％, 2턴 지속. 적에게 자신의 공격력 180％만큼 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af93993134aef57a33e5d2ba4cae122c5d2812a24133256e519e84245d830be9"
+      ],
+      "observation_refs": [
+        "84924f9fe3a2d5e718b8920c1a881cd2312e2588d9c711e49f5f0d8e95692d67"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "80",
+          "2",
+          "180",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1602127cca00ce912de7f12cf2079d78a86d9e1bfb49356eb64eb5c3f1679ba3",
+      "source_jp": "敵の現在体力割合が50％以上の場合、自身の攻撃+60％、2ターン継続。敵に自身の攻撃160％分のダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "70d6b890cf565247bfd65ba6ff32a9bafb0e0f731731c5ef63f0857aad174ef3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10441/level:2/effect_description"
+      ],
+      "translation_ko": "적의 현재 체력 비율이 50％ 이상인 경우, 자신의 공격력 +60％, 2턴 지속. 적에게 자신의 공격력 160％만큼 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af93993134aef57a33e5d2ba4cae122c5d2812a24133256e519e84245d830be9"
+      ],
+      "observation_refs": [
+        "a4a78b46023a2563f321cabd0232b4e6244d209694defd038bcf49984af046d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "60",
+          "2",
+          "160",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e02dfa3945c79461a29bbd01883094bfb67ab16cbf1923a352f93a1294b220c",
+      "source_jp": "敵の現在体力割合が50％以上の場合、自身の攻撃+100％、2ターン継続。敵に自身の攻撃200％分のダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "0befd1cbc9ceedabef5f8bb1a5d52aadc38ff5a38add8b9ec22d66c5073d580c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10441/level:6/effect_description"
+      ],
+      "translation_ko": "적의 현재 체력 비율이 50％ 이상인 경우, 자신의 공격력 +100％, 2턴 지속. 적에게 자신의 공격력 200％만큼 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af93993134aef57a33e5d2ba4cae122c5d2812a24133256e519e84245d830be9"
+      ],
+      "observation_refs": [
+        "ece641c77c8fcd946e6315da97ebe6228cf29cb34bbfc8e881fb1cf590650139"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100",
+          "2",
+          "200",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

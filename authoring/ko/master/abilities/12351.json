@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a7ef3576c9bc30e6d3081289a95cd4523be520274a971773f797846e33aaf050",
+      "source_jp": "デストロイ・フェイト",
+      "source_sha256": "4b1c0c17549e74b69a6b95f64be29717d5f20f2ad1a7aa813fa9063c47738f6e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12351/level:1/ability_name",
+        "ability:12351/level:2/ability_name",
+        "ability:12351/level:3/ability_name",
+        "ability:12351/level:4/ability_name",
+        "ability:12351/level:5/ability_name",
+        "ability:12351/level:6/ability_name"
+      ],
+      "translation_ko": "디스트로이 페이트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4b1c0c17549e74b69a6b95f64be29717d5f20f2ad1a7aa813fa9063c47738f6e"
+      ],
+      "observation_refs": [
+        "0e37310cede81e7e0948f016dc7eaddc67b3e2d80174f7e71044a2c171e87f2c",
+        "57d8bcc23e63eee284dc2125ece205379af4d46f90a2756c3fa929f7774dc2fb",
+        "90a70e005d04d143b9c739d4c02f7877aed55b6501d3bc55c3cf3fb007e79061",
+        "a2f9f448535ed5161bcfe2e909c855dd60757debdad33d591f11d330317bacc7",
+        "be77569f6904b10b4478ff6b73a21ea18321efdfcc531e1b1fe8be483432426c",
+        "dd0c2ae6fa428a3d460af70e73a25f24f1782df407b8ff7fb6b9180939c6207e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "51ca7ac83e43323e8e229b1956b8f5d11521930a89a3fe9cf9f3226e55a98043",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃100％分の通常追加ダメージ。自身の現在体力割合が1％以下の場合、追加ダメージの回数10倍。\n[クールタイム：30ターン]",
+      "source_sha256": "89aa84a32bb8bbbe6e60eae47a8ef89c96958c00047c37caf15299dca53bb7b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12351/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 또한 대상에게 자신의 공격 100％만큼의 일반 추가 피해. 자신의 현재 체력 비율이 1％ 이하일 경우, 추가 피해 횟수 10배.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad4d0fb1e465ac5b93a9521d3c1bc8445885a663bcb714481bc96edc65ce4ed5"
+      ],
+      "observation_refs": [
+        "250d0cd3c059ad916dc2570647f8461d62da001aa017bd30320087a00383699c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "1",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b34c5d8a142e7b3c5f7e41d7d43a01ac99973477964d910baab74906fd7d2bd5",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃70％分の通常追加ダメージ。自身の現在体力割合が1％以下の場合、追加ダメージの回数10倍。\n[クールタイム：30ターン]",
+      "source_sha256": "d544aacbb64aeb1cb716fb5cfe92835909912656035edcbc7f10d9471227508b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12351/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 또한 대상에게 자신의 공격 70％만큼의 일반 추가 피해. 자신의 현재 체력 비율이 1％ 이하일 경우, 추가 피해 횟수 10배.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad4d0fb1e465ac5b93a9521d3c1bc8445885a663bcb714481bc96edc65ce4ed5"
+      ],
+      "observation_refs": [
+        "31a7507430d46265585f418c923b0deee02d735250ae26b648d58b34684fd2be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "1",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a5039e32abc628fb09553170f918ac956ea039515111d93ac094301879c1a69f",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃60％分の通常追加ダメージ。自身の現在体力割合が1％以下の場合、追加ダメージの回数10倍。\n[クールタイム：30ターン]",
+      "source_sha256": "b632bef2d8e1c480ccee6d0b9b48e4f87983db4be6575e7244dac8125489906a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12351/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 또한 대상에게 자신의 공격 60％만큼의 일반 추가 피해. 자신의 현재 체력 비율이 1％ 이하일 경우, 추가 피해 횟수 10배.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad4d0fb1e465ac5b93a9521d3c1bc8445885a663bcb714481bc96edc65ce4ed5"
+      ],
+      "observation_refs": [
+        "78fb84712cf6a950e5768ea2d3e571d640c0670392bd6cc0cd42dc2dabb0606f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "1",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee0502bc30a66dda1266928c75156070723ec6dfda3dd03ae139b59b47e39bf9",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃90％分の通常追加ダメージ。自身の現在体力割合が1％以下の場合、追加ダメージの回数10倍。\n[クールタイム：30ターン]",
+      "source_sha256": "14bf37f8a3f1141a348b827cd8268a1e90076313f4770616ca1f6c7fcb77bbec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12351/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 또한 대상에게 자신의 공격 90％만큼의 일반 추가 피해. 자신의 현재 체력 비율이 1％ 이하일 경우, 추가 피해 횟수 10배.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad4d0fb1e465ac5b93a9521d3c1bc8445885a663bcb714481bc96edc65ce4ed5"
+      ],
+      "observation_refs": [
+        "8d7865f3a8ac51f111fce9a0e7770ffc5d312baca42d63b5ed274cef385c6064"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "1",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "69a011603ffe25bf5059ec7f1a478d88bc0eb6f7d793e51c8a823a7e4205f70b",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃50％分の通常追加ダメージ。自身の現在体力割合が1％以下の場合、追加ダメージの回数10倍。\n[クールタイム：30ターン]",
+      "source_sha256": "27536656422a975ce98212d20d29fa427b521ca73a4a5aa7401d33ba4014b7ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12351/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 또한 대상에게 자신의 공격 50％만큼의 일반 추가 피해. 자신의 현재 체력 비율이 1％ 이하일 경우, 추가 피해 횟수 10배.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad4d0fb1e465ac5b93a9521d3c1bc8445885a663bcb714481bc96edc65ce4ed5"
+      ],
+      "observation_refs": [
+        "b1c5f7c1250dd7cc5401f8aa1a96b0926254623986468e35f6a6d4edde124d5b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "1",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eb53df56ff5dcb78d0f1b9ce32bd17b752f1c339c58afc2d6bccfa1f847e5a81",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃80％分の通常追加ダメージ。自身の現在体力割合が1％以下の場合、追加ダメージの回数10倍。\n[クールタイム：30ターン]",
+      "source_sha256": "55c97d414451e5fd3d68aa395720cfc31aa533185d02f4d418c6c66115562517",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12351/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 또한 대상에게 자신의 공격 80％만큼의 일반 추가 피해. 자신의 현재 체력 비율이 1％ 이하일 경우, 추가 피해 횟수 10배.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad4d0fb1e465ac5b93a9521d3c1bc8445885a663bcb714481bc96edc65ce4ed5"
+      ],
+      "observation_refs": [
+        "cd3dd09cd16bf1d67bf3db0a40dcf4e138bb1e91c2f1f56d0e94775dab110b7b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "1",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

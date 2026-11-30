@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ed8c4e8b182491d3b33f9b1f742d28af0445da5a46b0e7d235c8c23899e88281",
+      "source_jp": "夏幻の弾丸",
+      "source_sha256": "71bb77c8f03c2e30980385414dfa8029ebec04b8543ef5510210260777c1cdba",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11171/level:1/ability_name",
+        "ability:11171/level:2/ability_name",
+        "ability:11171/level:3/ability_name",
+        "ability:11171/level:4/ability_name",
+        "ability:11171/level:5/ability_name",
+        "ability:11171/level:6/ability_name"
+      ],
+      "translation_ko": "여름 환상의 탄환",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "71bb77c8f03c2e30980385414dfa8029ebec04b8543ef5510210260777c1cdba"
+      ],
+      "observation_refs": [
+        "393b58e2076241e0beb7d973888568aa530051f74cc6669634352e04dd10e0a2",
+        "3e502abd9e103721a88e6e4b35fda4e5d48351c76886b45796db101d62828e00",
+        "97e09c3428f18535380228a4af537e03f821d62e6575817253988e8155ceb28e",
+        "a6a4a2401e35910ae1c8c4fb04aa47ce32aa1167ab3be46b9ea20d9b07a00463",
+        "ee6f07bb5fa675ce5366e5a54fd54b7167f3565c5e3f8e2c559a175730e5b0bf",
+        "fc84ad67f1a58600b07043cea7fd08860a1cd3b9ca52a21fb9a8c4feb9885493"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "90a17d50fadd459151d58794e22b4ee8789190fa07e66320867283b86c24833f",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の最大体力×戦闘不能になった敵の数×4.5％分の貫通追加ダメージ。対象に沈黙効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "52dfb499a63f66a0c699e6aeb0b7817eea1f71091036efa6b7e4777792c27cac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11171/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 추가로 대상에게 자신의 최대 체력×전투 불능이 된 적의 수×4.5％만큼 관통 추가 피해. 대상에게 침묵 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f48988b29c1ebcbe564cf22b3bd2b2e319f49dd6122af8767f3f368ad3d4d6b4"
+      ],
+      "observation_refs": [
+        "20d7bb54648f7713c4695bbc9669980bb304ea84529d594f59060ec749b9c2af"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "4.5",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b69bdda247617c040b4a402e55b6e615216af402d33ff4070a3978281ea3863f",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の最大体力×戦闘不能になった敵の数×5％分の貫通追加ダメージ。対象に沈黙効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "520f862cfae936afeeeef419b8f34b3a57e36da66f20acefd4102534cacb8b24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11171/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 추가로 대상에게 자신의 최대 체력×전투 불능이 된 적의 수×5％만큼 관통 추가 피해. 대상에게 침묵 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f48988b29c1ebcbe564cf22b3bd2b2e319f49dd6122af8767f3f368ad3d4d6b4"
+      ],
+      "observation_refs": [
+        "75573ef523dd64dddc24fbbe3a4607d2733ffc6cfa44d55f0148a719721423c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "5",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6fcdb024fb4eded835bacb8a074cb978f23e26bf45351081e16f811b4f6a496e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の最大体力×戦闘不能になった敵の数×8％分の貫通追加ダメージ。対象に沈黙効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "e605b546ac5b9f6df2d09c7301802b6006eaecf18c4b40e8b8c3b0c3f0bc386e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11171/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 추가로 대상에게 자신의 최대 체력×전투 불능이 된 적의 수×8％만큼 관통 추가 피해. 대상에게 침묵 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f48988b29c1ebcbe564cf22b3bd2b2e319f49dd6122af8767f3f368ad3d4d6b4"
+      ],
+      "observation_refs": [
+        "829fbfd85066b8f8e26bf3fdecd6cfd9a8c314e32bbc676dd166eb7462777ce3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "8",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8321d897e847d17ebc99f39f07b5d09263557853cbe434486610e154783a159",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の最大体力×戦闘不能になった敵の数×7％分の貫通追加ダメージ。対象に沈黙効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "03b81362bad3ea179e9b923cf70bd2b09877f63f70cad13f184b730b676b6a25",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11171/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 추가로 대상에게 자신의 최대 체력×전투 불능이 된 적의 수×7％만큼 관통 추가 피해. 대상에게 침묵 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f48988b29c1ebcbe564cf22b3bd2b2e319f49dd6122af8767f3f368ad3d4d6b4"
+      ],
+      "observation_refs": [
+        "83aa82eab4f7da2b03ee119e3286f4d471e1da2d64f178fda97d93aa03599563"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "7",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e0b2ad50e452ef6ace844578810f5530c257caa80361033a0809eaeb728bd90c",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の最大体力×戦闘不能になった敵の数×6％分の貫通追加ダメージ。対象に沈黙効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "1571c6cf4910eeacf8d43722d879dee655c46f4d6458e133f0be1e582b373bea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11171/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 추가로 대상에게 자신의 최대 체력×전투 불능이 된 적의 수×6％만큼 관통 추가 피해. 대상에게 침묵 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f48988b29c1ebcbe564cf22b3bd2b2e319f49dd6122af8767f3f368ad3d4d6b4"
+      ],
+      "observation_refs": [
+        "9144bafd240feb562b818f1fd0f2170b1bb9ae61515d8fd08f9cfe96ed1b1806"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "6",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23341a5fd86e208e19f433d719faf74f7bc05a0fe082969379ee3a90690522fb",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の最大体力×戦闘不能になった敵の数×4％分の貫通追加ダメージ。対象に沈黙効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "6b224213417bc9d09ce5103e7af154ef97d1da365674fa20598d3f2a5bdc36b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11171/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 추가로 대상에게 자신의 최대 체력×전투 불능이 된 적의 수×4％만큼 관통 추가 피해. 대상에게 침묵 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f48988b29c1ebcbe564cf22b3bd2b2e319f49dd6122af8767f3f368ad3d4d6b4"
+      ],
+      "observation_refs": [
+        "b1eac1d12c7723565594e31291adc080db9b7e36111552f1f963cf149fc23c3c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "4",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

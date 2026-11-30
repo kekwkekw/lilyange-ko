@@ -1,0 +1,717 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b9fa8314fcd3e7f5b2cef0d78a21ca76db0c4bfa218373c4d4866a16c1db4fea",
+      "source_jp": "長ノ血　礎ト為リテ",
+      "source_sha256": "a41df25ba776274c989e4bd439f7052a0a4937aac930c0353e028636cc6df9e3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10392/level:1/ability_name",
+        "ability:10392/level:10/ability_name",
+        "ability:10392/level:2/ability_name",
+        "ability:10392/level:3/ability_name",
+        "ability:10392/level:4/ability_name",
+        "ability:10392/level:5/ability_name",
+        "ability:10392/level:6/ability_name",
+        "ability:10392/level:7/ability_name",
+        "ability:10392/level:8/ability_name",
+        "ability:10392/level:9/ability_name"
+      ],
+      "translation_ko": "수장의 피, 초석이 되어",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "a41df25ba776274c989e4bd439f7052a0a4937aac930c0353e028636cc6df9e3"
+      ],
+      "observation_refs": [
+        "010a7c2d74f252036cf75b04a4c2681b0dcf70c50976c9409e2f6710a0ec079c",
+        "082b5e28c9c8b61f256ee3b6dc375b428ef91cc587a413abba1994038e470da5",
+        "254be791ae1f0be948ef770bfd29bd5bc7d05350a280ebeae5e1b95f482aec22",
+        "2c8a8193a42073718fd7189547d6b8373d586a7ab4b365bb56407979891a95e7",
+        "321f2b617ec08d738e401f9e2073c4fd09913fb57b318cc6d976df7dfdf3e350",
+        "6f6c1e7fcdd1c17021183ea3a8915926658689b5b337e8e1200789f5af47b576",
+        "bc609b180fbd554f787e7a23d974fa74a7d875c33b9a7f31ede9e4b015fc5ecc",
+        "d5d5408a7236fde11cca4e7dedeb55e872d8fcf37aa98052a1f6e8a87e927fec",
+        "e90eeb70fcc5b633f91290a42db5138f8b42febb11e6113f780b3b4a597ec42a",
+        "ff9f638d357493bcdfba6968fb1170a6d48c76172f821371b809e4883bd7e059"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4624c859dddca0504a63f5150f6914d598731890da6c8ead0e5046d094ced24a",
+      "source_jp": "戦闘開始前、自身に2連撃効果、戦闘不能になった敵の数×10％分攻撃アップ、永続。",
+      "source_sha256": "09dcba61d091492bbccf33c54c2ee1c19fdf19d16008faaa50f769e9a0bb61b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과 부여, 전투 불능이 된 적의 수×10%만큼 공격 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f663e02101ea363c9d96f61886f283b6f07e3af555c07a70b76000e8ff8d2d98"
+      ],
+      "observation_refs": [
+        "47d95c92700a61e6332e02922811702447f255cc9ede4d10775e16ebe9437d46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "18192e03ad12f4f8913057c962e89db27e219faa13f3b7635b7c0efa8d18722a",
+      "source_jp": "戦闘開始前、自身に2連撃効果、戦闘不能になった敵の数×3％分攻撃アップ、永続。",
+      "source_sha256": "42eac224f033945c142d2744387094d14c91023bacd46a4a287319a6c3bbafa4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:1/effect_description",
+        "ability:10392/level:2/effect_description",
+        "ability:10392/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과 부여, 전투 불능이 된 적의 수×3%만큼 공격 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f663e02101ea363c9d96f61886f283b6f07e3af555c07a70b76000e8ff8d2d98"
+      ],
+      "observation_refs": [
+        "26049a6e33e5a9b9e699d42080c0332fef086f1a2847248cfc1a10a0595319e0",
+        "b5411a5c096f228ef7f87e34daf84e522a20f88d392cb03aeffdcd8f7f3032c5",
+        "ebe08c202aeeeb9e72087732eaea6764f5771e37442f45102e25e51282360eb9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "de910b7812947b33aee42ace0098951705debb2bf1e785c2e3bd44204179b0b6",
+      "source_jp": "戦闘開始前、自身に2連撃効果、戦闘不能になった敵の数×5％分攻撃アップ、永続。",
+      "source_sha256": "e3377993f7e067dcd1b68d3e66ac927283e431e116e68256ada19c7b6fe8a2da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:4/effect_description",
+        "ability:10392/level:5/effect_description",
+        "ability:10392/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과 부여, 전투 불능이 된 적의 수×5%만큼 공격 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f663e02101ea363c9d96f61886f283b6f07e3af555c07a70b76000e8ff8d2d98"
+      ],
+      "observation_refs": [
+        "43d7c5201dabfb81ae3629159af527a1770f33d811211b87507c72d329d6997a",
+        "af35774d9c98afd7beac9a58f70da99090c423bf043a40fb4ffdc3da5f0b7949",
+        "d39d30ecb4dfd046ac022495ddfa0f09b5a19a0e5f802b9f0cea274f75931819"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "097b7d48feb24fa404f7895c6bbfdedd584d65b8b18fc722e1bd2fe113a8ff1e",
+      "source_jp": "戦闘開始前、自身に2連撃効果、戦闘不能になった敵の数×7％分攻撃アップ、永続。",
+      "source_sha256": "386dd1c9b7c9688184f90f3a843af941f3edf32842b14cec2d22ff4e4e44c8b1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:7/effect_description",
+        "ability:10392/level:8/effect_description",
+        "ability:10392/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과 부여, 전투 불능이 된 적의 수×7%만큼 공격 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f663e02101ea363c9d96f61886f283b6f07e3af555c07a70b76000e8ff8d2d98"
+      ],
+      "observation_refs": [
+        "caf83b7eabe8d38ccf9c1e5bf7bb53d67112f0b8e51f00f8ab292d1a0ea1a7cc",
+        "e9732bb780f833234c8f9ba802f1b6b31f1daa88d4e9f3a293d7a6cf3487ad2c",
+        "f3953fe8bb4d2d4be04752843e79d9e84c3ad9091c8a9380f6c8926fba7280c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "288cbc560bf364547f8aaec6263e609e8522c20fc134cb3bc383e11b9eeb05ab",
+      "source_jp": "通常行動後、敵に自身の最大体力6％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "3f838a81d5fa0b09d8ad34590ad63277571bafb44e24dbe030bc2ea2fc97f093",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 6%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "022fc3c64bab4098f450aadf6d671e7b8c117347fd46f008beb77661f6165db5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "92d650fb767e50b9224d93f5d8f87dc0758697a65466ba5c07a9f4d44372a318",
+      "source_jp": "通常行動後、敵に自身の最大体力12％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "f1070ab8f08467345d14ebf20b17c97127cdd7cfe384fcdd069f812879a7809f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 12%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "1766e0bd0fe892f6e9e1cd0c930262f67405184509fba8a18d78c2fac9ab95b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84cc1e565fe9776f7aaf6248378c5a56104868ed8e02063b90b375aa817a8beb",
+      "source_jp": "通常行動後、敵に自身の最大体力13％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "27404efee9173b78b4e70fa98418a640dbdee71af44a3cbcca33c0b55086b653",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 13%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "42c25b8c6abe6512b3ee7bc39635f204bd941ca28148d7ddbd94a14698a5b850"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b96ee12a59f33dc7702cddbaed32541d678f707f8c6fc68af76c1e0a6b4b406",
+      "source_jp": "通常行動後、敵に自身の最大体力8％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "c2f840f75e31874d627d0388b9e02aae0e3b632c0e5817f76abc0a265d8d939a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 8%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "4e35f4247c7ce90968858654d672989d44b6d07d75a3f27642ce7a7c3ddb1958"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ef6f9a8ae8211863a6beceb6ee8f5e1f25a07f5936b3bd18e784c5b41a32cc72",
+      "source_jp": "通常行動後、敵に自身の最大体力11％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "915a7df20efbdb64ce15c7cc3376235b167b90c146f08d1c21cbb7e0c03ab21b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 11%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "6bf3071a5ecf1c197d5fbb586c36db8a47f5503d151aa1b92383968f10f0c069"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3eb6beb8541d4d69a044965eeeddc7dde29f590e288d2346a6180ba0cbfc230",
+      "source_jp": "通常行動後、敵に自身の最大体力10％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "0af59e859e63e59c27350a77e54944a19a03a94cc33acd5dfd967f5552bf56c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 10%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "8c7d3627d2869394bd7f1056c95bf0b79a5210f40b98dc35b19bd034c441ebc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e64a2d6deb9763ae56e8a52000e61191a0d004f7d0d18495e0d940c48ab0ea9c",
+      "source_jp": "通常行動後、敵に自身の最大体力7.5％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "046bc7a349a7745994903f11b57a8e8a67d5c001d0bd545885680dc4cb94d8e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 7.5%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "cfb9b35fe613a494591a37f63d4e99631c1591124bad989feb17c8ade85da5d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65c02d0f1763b71d6c684d18ee75b0caaaaa72a23b172720a7c437a7c1e8d27f",
+      "source_jp": "通常行動後、敵に自身の最大体力9％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "aa2ae6f4dd67f8d6afbb272a2e81394a8ba43debabbc795148615a77a16b71be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 9%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "d9b20d98fa82af09a7ad937ed02e6ce98d0e259b8f46427c260a2174e2cd064b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f8d632cd1ff5747ed82bc0097363b40f7f86d3c2502142546c56e9f9fee7c05f",
+      "source_jp": "通常行動後、敵に自身の最大体力6.5％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "13214fabc5e4d39afb00a731ec91caad8eeb3e72eda8f14215aa556bb744a958",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 6.5%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "f414373595ba54740b8bd50a2c836f04afae20d1e10db3869c918105026949c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a37d5ee93f4b889c1bd0e0f3c9138c2736c20652c72713dbee7345dbde8cbd13",
+      "source_jp": "通常行動後、敵に自身の最大体力7％分の通常追加ダメージ。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "e15d52eb3d8d779efa66c984d33448b83f859583f4e3e0389efc0fe7de1e9ff3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 최대 체력 7%만큼 일반 추가 피해. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "325778725f50cda39c1cd2c32e474465e8fbb6f72e00889d88402b2992394aca"
+      ],
+      "observation_refs": [
+        "fe07b44357c0d3d7f826d40cf5c97a0d2b3bfe9055325e9f190c8ee335b9f260"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3bd9be72b1b218c827c2627e2e951a29fae3c752cd059b5ff6fc53f076612c39",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力2％分、防御を自身の体力0.7％分アップ、6ターン継続。",
+      "source_sha256": "4874c40783a238f7680711c5c44efb3d21bd05e826839ef1a6968bb59b0c2dcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 2%만큼, 방어를 자신의 체력 0.7%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "02c45fbe155ead9d88b07369b819472c82f7e33687cd59af784588de68346554"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "0.7",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e60a8fae7d6b7d1f8803ec8f5c16cb7b691234037ffd083d3bde6e451d6b3f9f",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力1.8％分、防御を自身の体力0.65％分アップ、6ターン継続。",
+      "source_sha256": "aed4e5e2392b5dfee0196f4bfb55d8fa4780050767ea142aea7c0f028ff69fde",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 1.8%만큼, 방어를 자신의 체력 0.65%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "431edc15ef0b35eeada09e1fb0929dbe8b1ca8747f472d2d59bf1f8c4cc94eef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.8",
+          "0.65",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2dad7bc4c4cb33dcbf2153274bc9175200f8e556e18149ad78e0cbe0840a00d8",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力1.7％分、防御を自身の体力0.6％分アップ、6ターン継続。",
+      "source_sha256": "1de7b971f1666dea4798d287951062381920f04b5386770dfab2777a51eee066",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 1.7%만큼, 방어를 자신의 체력 0.6%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "60e02b40aaccaceba75e1edb8042e42ce1d1c40ec4d3ab1d9da31984027b4567"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.7",
+          "0.6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2724f96eed0e5629e177bd65315d0836e52dd3cee2a33c1da2cce2634fc8ff16",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力2.4％分、防御を自身の体力0.8％分アップ、6ターン継続。",
+      "source_sha256": "e34691cb21c92c119f9d6e71b29a1a4ed629e59dc32b8a4645342b10f7763df9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 2.4%만큼, 방어를 자신의 체력 0.8%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "6b992402c726d4d0613663bfbb37c1fa50f26ea3879fdfec8ea85d57cebbf3c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "0.8",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "88b6324834a1c002746b9cc3ebaad38db154ae0cf744f73600ed1b30b0289b82",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力2.2％分、防御を自身の体力0.75％分アップ、6ターン継続。",
+      "source_sha256": "c1c0f55dff602679cc11be7acfefebdb3dfa9643a502f781e0a20b57157652d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 2.2%만큼, 방어를 자신의 체력 0.75%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "7349c26721ced1344c2778eb5f2814d4c8f1bfaaab87e29572f3a9ba7c4bee99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "0.75",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d17d48e85d236d5c34ced7fdaf3f8857499670179fd9d4ebd6ba1d0e187323d8",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力1.5％分、防御を自身の体力0.5％分アップ、6ターン継続。",
+      "source_sha256": "adef5b62f947ef61628326fcf01af8f24afabb3a6d2a29d0acc2646669e1d2ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 1.5%만큼, 방어를 자신의 체력 0.5%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "778d164ea327c3f2e74f93f98dab6799e61bce40ac7dea4145e8a4ba5e28be8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "0.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a41a8e1c6e83e4996017a1a72b3ed07486ff1b67590c9f6f06d4b5344c462416",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力1.6％分、防御を自身の体力0.55％分アップ、6ターン継続。",
+      "source_sha256": "4b130b64274c6c819dba44bbb16786d263022ef2462d5366ab32b855db6646e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 1.6%만큼, 방어를 자신의 체력 0.55%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "8e84a59f43982e4ec783c2024766f1b34ed831a7e714f526004c4d1971bc5c07"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.6",
+          "0.55",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21215760ab3c912d9644a1f27bcb06422d885547db27a070389154f8e05e76d5",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力2.6％分、防御を自身の体力0.85％分アップ、6ターン継続。",
+      "source_sha256": "faee2b04a68a0c991be707a2d9ad34ab9298a6464666316a33702fee72915cbb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 2.6%만큼, 방어를 자신의 체력 0.85%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "bddb8a3f0c6444817ae0e67ac0b32d8d69c112da5b64b4e5bfdb28015a8a3928"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.6",
+          "0.85",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c2329d5751149a68c92611a8652d5cbc99e2904c453eccb37e51d852020917d4",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力2.8％分、防御を自身の体力0.9％分アップ、6ターン継続。",
+      "source_sha256": "96b16c79ecd941d1b443e464528f96a1e66706345c94d109591ca5b525d67f97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 2.8%만큼, 방어를 자신의 체력 0.9%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "d87f9685a572f0cdc025228eaa2ccd81361daa750811df5f0b58870413e485c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.8",
+          "0.9",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "070e0eab804eea7765d7f5ed4a53738f431da4b42416c95acce76d9ca0131540",
+      "source_jp": "通常行動後、自身の後ろにいる味方の攻撃を自身の体力3％分、防御を自身の体力1％分アップ、6ターン継続。",
+      "source_sha256": "6934fca4d4f68834220e8703afdce411d3db11041c3f61fd41aeb6235c16731f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 뒤에 있는 아군의 공격을 자신의 체력 3%만큼, 방어를 자신의 체력 1%만큼 증가, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2f2c122c198602ab6fe2acdb873ff6f7d5b536c0d75beabeac7a865cc07cf0"
+      ],
+      "observation_refs": [
+        "f7be614562cca7abf9a7625d7db514bf64ac0f2e48e9f353f0b2b299a783956e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1",
+          "6"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

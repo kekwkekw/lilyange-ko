@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c2e78d58b18a90e48879f65babedd426ba975703aa2ff5acfaceb903bc683a84",
+      "source_jp": "フィーユスマッシュ",
+      "source_sha256": "a0a8dee4b815669af8352f6626e85c4f0ae2fbdf29bb0bb187b49c3e9063b1df",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11071/level:1/ability_name",
+        "ability:11071/level:2/ability_name",
+        "ability:11071/level:3/ability_name",
+        "ability:11071/level:4/ability_name",
+        "ability:11071/level:5/ability_name",
+        "ability:11071/level:6/ability_name"
+      ],
+      "translation_ko": "피유 스매시",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "01ae869da0967cc7f185e5eb1692e00206fc20a8191e090d9ab79f9f01b6fd36",
+        "32caaa54df2d25871c23c49a18169dec64123d72470e680de94a25c183a85760",
+        "44645779c5e733eccf231a712ff19ffc90719fc41a23405b9a1f1c2b9f03c260",
+        "8e1066ba977806b8a4080c4489037bba008fe70dd887e6bf6cbe19ddba486ec1",
+        "919ccca11f821fb8ebd243bacc56e59aa23eeb9b8032ddc07c3eb2a215723393",
+        "abb1f4d139e4fa7e0aaa8969fe7b6e37311814a10cccbf2b19defc7b5fff5a41",
+        "e9bd63713f99e43afef988aadbb07068feb4a089a74fad9888be5bce38c21c1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a2fcbf8cc0ee7a32897fd9641112d944d9e4735ceb4ae6182648f2afae230e56",
+      "source_jp": "自身の攻撃170％分のダメージ。\nルナストライク後、対象の現状体力12％分の追加ダメージ。\nさらに防御-32％。28ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "bf0ba3ede754d97b80d615c92f7ff6c6a31768a06b5af8af4b646e232f533c1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11071/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 공격 170% 피해.\n루나 스트라이크 후 대상 현재 체력의 12% 추가 피해.\n추가로 방어-32%, 28턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3cfa4831f01b7abb4a0e8ec52128e4b832ac77979d9af2b23040776b9dc7258d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "12",
+          "32",
+          "28",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e299b68b95431e48202dfe76ef39be31aae11555b900a85a1a06ce981e13d8a7",
+      "source_jp": "自身の攻撃200％分のダメージ。\nルナストライク後、対象の現状体力15％分の追加ダメージ。\nさらに防御-35％。28ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "9d050f470a498983df57e58dfab83e8346d369bc506aea8a0ca96a67eedc2f6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11071/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 공격 200% 피해.\n루나 스트라이크 후 대상 현재 체력의 15% 추가 피해.\n추가로 방어-35%, 28턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4dc701060ac4999abc550da1782f4bcd1b60cfacbbd6035ffba6e6f5ed2679f1",
+        "5b84673060859ca165267f63fc29c3ef847ce1f3353ce4d23a35edd4c3ce6606"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "15",
+          "35",
+          "28",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "648ed00548a0a24d1de4e9e3a95cea14d0cd6ae1cc04638d67c360141c2ccd9e",
+      "source_jp": "自身の攻撃180％分のダメージ。\nルナストライク後、対象の現状体力13％分の追加ダメージ。\nさらに防御-33％。28ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "412cadc50e5d82c3d3f6c38fe45da42f4f139570ecbb0ea24e611619d7282549",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11071/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 공격 180% 피해.\n루나 스트라이크 후 대상 현재 체력의 13% 추가 피해.\n추가로 방어-33%, 28턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9b382a6414d76c6d07935b5510b18021aff0d65ef29577fe81dcdabf7523b0b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "13",
+          "33",
+          "28",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "257536e208be5a29cb04375cf0511209a61c12e0a322ff420a5bb18c31a02158",
+      "source_jp": "自身の攻撃160％分のダメージ。\nルナストライク後、対象の現状体力11％分の追加ダメージ。\nさらに防御-31％。28ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "0c489426271f5e2ee4b84886da0733ebdde5c3007f8394034adf6f086095d284",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11071/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 공격 160% 피해.\n루나 스트라이크 후 대상 현재 체력의 11% 추가 피해.\n추가로 방어-31%, 28턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a932555df9cbb6cdf6b013cb5c82074a782ab8c8469d8bcb9d048cda01d79b0e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "11",
+          "31",
+          "28",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2c24f15ca9e5e7c2271f0c6b472cbe86d0e8b0323c4ca326b84c14194b9f291b",
+      "source_jp": "自身の攻撃190％分のダメージ。\nルナストライク後、対象の現状体力14％分の追加ダメージ。\nさらに防御-34％。28ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "ed799f1df3298e2e2e9dcdf823aa9e7e00224bd3cb7fc0f7f30254d76a74243e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11071/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 공격 190% 피해.\n루나 스트라이크 후 대상 현재 체력의 14% 추가 피해.\n추가로 방어-34%, 28턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "bc3e611a626b363a5ac5704a9990d77cd216d2fdda7a8b9abb6b961176324b95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "14",
+          "34",
+          "28",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3852053877039d37d162065857d9f0ff898f271ab169cfdc1846f1e99f0327d4",
+      "source_jp": "自身の攻撃150％分のダメージ。\nルナストライク後、対象の現状体力10％分の追加ダメージ。\nさらに防御-30％。28ターン継続。\n[クールタイム：28ターン]",
+      "source_sha256": "a1258570ea423f3433fee6dba09d28072dad3270845fd5d957ffd3d4668b269e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11071/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 공격 150% 피해.\n루나 스트라이크 후 대상 현재 체력의 10% 추가 피해.\n추가로 방어-30%, 28턴 지속.\n[재사용대기:28턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e8092ed0a1a64423acde4b1362640bf5694bd4417089b5e21c3aba26e795995e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "30",
+          "28",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1e67ce3f52fac2df5016035f82aac587956b25a74ed9d413a802465fd518fde9",
+      "source_jp": "フィーユスマッシュ",
+      "source_sha256": "a0a8dee4b815669af8352f6626e85c4f0ae2fbdf29bb0bb187b49c3e9063b1df",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11071/level:1/ability_name",
+        "ability:11071/level:2/ability_name",
+        "ability:11071/level:3/ability_name",
+        "ability:11071/level:4/ability_name",
+        "ability:11071/level:5/ability_name",
+        "ability:11071/level:6/ability_name"
+      ],
+      "translation_ko": "피유 스매시",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "01ae869da0967cc7f185e5eb1692e00206fc20a8191e090d9ab79f9f01b6fd36",
+        "32caaa54df2d25871c23c49a18169dec64123d72470e680de94a25c183a85760",
+        "44645779c5e733eccf231a712ff19ffc90719fc41a23405b9a1f1c2b9f03c260",
+        "8e1066ba977806b8a4080c4489037bba008fe70dd887e6bf6cbe19ddba486ec1",
+        "919ccca11f821fb8ebd243bacc56e59aa23eeb9b8032ddc07c3eb2a215723393",
+        "abb1f4d139e4fa7e0aaa8969fe7b6e37311814a10cccbf2b19defc7b5fff5a41",
+        "e9bd63713f99e43afef988aadbb07068feb4a089a74fad9888be5bce38c21c1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

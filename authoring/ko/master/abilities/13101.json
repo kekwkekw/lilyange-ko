@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8334d9f4f929ec843c7b6df8211bddb2f16208f8ab291baf0a85d5767999f821",
+      "source_jp": "クレイジー・プラグマ",
+      "source_sha256": "129c3d11350bb1a30392367b5e5ec9e81a40cbf2829a48bbda2094779673d98c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13101/level:1/ability_name",
+        "ability:13101/level:2/ability_name",
+        "ability:13101/level:3/ability_name",
+        "ability:13101/level:4/ability_name",
+        "ability:13101/level:5/ability_name",
+        "ability:13101/level:6/ability_name"
+      ],
+      "translation_ko": "크레이지 프라그마",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "17f490c73099769191750af8664d7cf8c10174128f9c16bdfdd7828b7afd1155",
+        "4e54c5fa0747820b7f618bffdf74a095f91179e99499ea0113623802f8e94d01",
+        "6cd1fd9e8c57e1c135da207a00e8b282852bed9e87bf9e1acfd3bec7141e7aa9",
+        "ab59732a0893fcac81c91ed7b0d4b9a91bf7ba0d720370444513e78cda5d4acf",
+        "caa5988e93f16688369c9cba80a12b9d0c2fb262ae8727677d83b43ab76a215d",
+        "de02b5456fe078b08435f16f229dd778e262bb44aa481005d57ac57b01efa2fe",
+        "e38410a52b320864d750f6938395644d3fe8a0f2f7929706e0ee32d26d6a21db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1dc00df7d4dcf3a993dce556ff0155f48da4c9bc78d07f1e5845b1e5bcdea12d",
+      "source_jp": "クレイジー・プラグマ",
+      "source_sha256": "129c3d11350bb1a30392367b5e5ec9e81a40cbf2829a48bbda2094779673d98c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13101/level:1/ability_name",
+        "ability:13101/level:2/ability_name",
+        "ability:13101/level:3/ability_name",
+        "ability:13101/level:4/ability_name",
+        "ability:13101/level:5/ability_name",
+        "ability:13101/level:6/ability_name"
+      ],
+      "translation_ko": "크레이지 프라그마",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "17f490c73099769191750af8664d7cf8c10174128f9c16bdfdd7828b7afd1155",
+        "4e54c5fa0747820b7f618bffdf74a095f91179e99499ea0113623802f8e94d01",
+        "6cd1fd9e8c57e1c135da207a00e8b282852bed9e87bf9e1acfd3bec7141e7aa9",
+        "ab59732a0893fcac81c91ed7b0d4b9a91bf7ba0d720370444513e78cda5d4acf",
+        "caa5988e93f16688369c9cba80a12b9d0c2fb262ae8727677d83b43ab76a215d",
+        "de02b5456fe078b08435f16f229dd778e262bb44aa481005d57ac57b01efa2fe",
+        "e38410a52b320864d750f6938395644d3fe8a0f2f7929706e0ee32d26d6a21db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bf5603f6f7dd6f5f68236d5c15b18b6d072d56e2cf21044c344e6a77d73bf369",
+      "source_jp": "自身の現在体力の99％を消費し、支援対象の体力を全回復、能力弱化をすべて解除。\n攻撃+60％、14ターン継続。ルナストライクのクールタイムを10ターン短縮。\n[クールタイム：50ターン]",
+      "source_sha256": "490b07ef6e31a0ba720d38097321f8dd2d03f12bcbc5bcf889cdc97cb3575654",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13101/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 현재 체력 중 99％를 소비하고, 지원 대상의 체력을 모두 회복하며 능력 약화를 전부 해제.\n공격+60％, 14턴 지속. 루나 스트라이크의 쿨타임을 10턴 단축.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c803702aa6ceb7078d96564c06ef0333db6a0b818fba8198475c66b17f029d79"
+      ],
+      "observation_refs": [
+        "289bbba1e3d1f897e00324382431c1a8e76935487fa177adfe2c124f671e1530"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99",
+          "60",
+          "14",
+          "10",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d5b6469f4733008b8208540a5a8ded90e2093cd22d812af0a4b487674a0a442",
+      "source_jp": "自身の現在体力の99％を消費し、支援対象の体力を全回復、能力弱化をすべて解除。\n攻撃+140％、22ターン継続。ルナストライクのクールタイムを22ターン短縮。\n[クールタイム：50ターン]",
+      "source_sha256": "301d7ee91bb68c2578144e395ad0e526a77217cb760867bb61ca206bc38d44c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13101/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 현재 체력 중 99％를 소비하고, 지원 대상의 체력을 모두 회복하며 능력 약화를 전부 해제.\n공격+140％, 22턴 지속. 루나 스트라이크의 쿨타임을 22턴 단축.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c803702aa6ceb7078d96564c06ef0333db6a0b818fba8198475c66b17f029d79"
+      ],
+      "observation_refs": [
+        "9e14ff745d7faaf7d9120de8917405911e1468d30a7b92f035e2e31e38010a38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99",
+          "140",
+          "22",
+          "22",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "79817b8cce9e0ddb60f9db38e2e51a7d20d740425bbe5d95cde38e1aca9c5e5c",
+      "source_jp": "自身の現在体力の99％を消費し、支援対象の体力を全回復、能力弱化をすべて解除。\n攻撃+80％、16ターン継続。ルナストライクのクールタイムを15ターン短縮。\n[クールタイム：50ターン]",
+      "source_sha256": "0b2eb6debf41a7144d6aeb6154436fe54d4a119185b7a4c54aac281ec843686a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13101/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 현재 체력 중 99％를 소비하고, 지원 대상의 체력을 모두 회복하며 능력 약화를 전부 해제.\n공격+80％, 16턴 지속. 루나 스트라이크의 쿨타임을 15턴 단축.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c803702aa6ceb7078d96564c06ef0333db6a0b818fba8198475c66b17f029d79"
+      ],
+      "observation_refs": [
+        "b29353e5ca187c2ae473b92f772cdf7ed5152bd93e3261dcb8d1e063c0c56b5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99",
+          "80",
+          "16",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "29ce148aac38ba425188e5664cc0771a8fddb4a3540c0eb818d48c501a8a05a1",
+      "source_jp": "自身の現在体力の99％を消費し、支援対象の体力を全回復、能力弱化をすべて解除。\n攻撃+160％、24ターン継続。ルナストライクのクールタイムを25ターン短縮。\n[クールタイム：50ターン]",
+      "source_sha256": "e45e7b26dfe2a91c08f6304fae3f5befbe1b044de0a67cc7c7501ada77c77aac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13101/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 현재 체력 중 99％를 소비하고, 지원 대상의 체력을 모두 회복하며 능력 약화를 전부 해제.\n공격+160％, 24턴 지속. 루나 스트라이크의 쿨타임을 25턴 단축.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c803702aa6ceb7078d96564c06ef0333db6a0b818fba8198475c66b17f029d79"
+      ],
+      "observation_refs": [
+        "c53c1a34f1f892b9e51c454e3ef88655203eebe59a299ab472ea3cd77b166126"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99",
+          "160",
+          "24",
+          "25",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4131ea54a5e91b494dab9473b4ac312e825259dd955084fb792d30e48a059867",
+      "source_jp": "自身の現在体力の99％を消費し、支援対象の体力を全回復、能力弱化をすべて解除。\n攻撃+120％、20ターン継続。ルナストライクのクールタイムを19ターン短縮。\n[クールタイム：50ターン]",
+      "source_sha256": "623a22f708865f1a679f7f7322dcc6d28305b4f7090ebcd0ab22db0e9fe7ad0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13101/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 현재 체력 중 99％를 소비하고, 지원 대상의 체력을 모두 회복하며 능력 약화를 전부 해제.\n공격+120％, 20턴 지속. 루나 스트라이크의 쿨타임을 19턴 단축.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c803702aa6ceb7078d96564c06ef0333db6a0b818fba8198475c66b17f029d79"
+      ],
+      "observation_refs": [
+        "d53976ed093b1d2784d6ff48e4d1acfcc089d289ba9322ccaab1f666714c8e46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99",
+          "120",
+          "20",
+          "19",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "22d031ca672d5df2ecc72201057ef08846852d8d316045ce119888f9e282f82f",
+      "source_jp": "自身の現在体力の99％を消費し、支援対象の体力を全回復、能力弱化をすべて解除。\n攻撃+100％、18ターン継続。ルナストライクのクールタイムを16ターン短縮。\n[クールタイム：50ターン]",
+      "source_sha256": "e6a7d7ac8b117f33144609380bfca038143921048881fed4f0a290932eafd174",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13101/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 현재 체력 중 99％를 소비하고, 지원 대상의 체력을 모두 회복하며 능력 약화를 전부 해제.\n공격+100％, 18턴 지속. 루나 스트라이크의 쿨타임을 16턴 단축.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c803702aa6ceb7078d96564c06ef0333db6a0b818fba8198475c66b17f029d79"
+      ],
+      "observation_refs": [
+        "d9184d0840992a15aff0389f692866ddb71b7dd7e70a916ed411c34c3d5242e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "99",
+          "100",
+          "18",
+          "16",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

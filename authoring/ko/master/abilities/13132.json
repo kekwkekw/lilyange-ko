@@ -1,0 +1,823 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "61e93749f6144baf1bd0990626efff5490aa7b36b3dafe0934dba28e2050bb2c",
+      "source_jp": "星の熱帯夜",
+      "source_sha256": "87669368502cabcb59938378053b00086841c046bd1b7bb0a246f32e0cf1f3e1",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13132/level:1/ability_name",
+        "ability:13132/level:10/ability_name",
+        "ability:13132/level:2/ability_name",
+        "ability:13132/level:3/ability_name",
+        "ability:13132/level:4/ability_name",
+        "ability:13132/level:5/ability_name",
+        "ability:13132/level:6/ability_name",
+        "ability:13132/level:7/ability_name",
+        "ability:13132/level:8/ability_name",
+        "ability:13132/level:9/ability_name"
+      ],
+      "translation_ko": "별의 열대야",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "87669368502cabcb59938378053b00086841c046bd1b7bb0a246f32e0cf1f3e1"
+      ],
+      "observation_refs": [
+        "00dcaa28a7f8b6df01a70b50b0795260b8cfbbcabad4081a9dfb88322c465083",
+        "072828cae5190e47782c12c45dafce59b4f499df3d84ee6d7e8f855f11f8d87b",
+        "0870cb788a807365b79d9035a1b5a6555343ae82e884bf023b1998efd1273859",
+        "2952199480e85955e35dae66adf87cf518c09f09a28919396df2e91553504be8",
+        "2a2223dd4d2cb642ba3b776d153775bbe1c5aeef007fc1ffeb1ee9294ddd0422",
+        "77d9821a11e28d65a9adea83273f9a2f3eefe23c790d2100d9d2c358782f9664",
+        "915b7497f84bbd84e88a91e37d5cf889b917406e4efff4c36e89eab4c27e49a0",
+        "a40f058b606a21998298d54230f3c05f05974c49f04a2d38045afb4fb549dc93",
+        "c36a59d826d8287580d742deb29e0dfbe66d78e93606a320b79e1a2cde7146b7",
+        "d286e3a9e23df5c453f2346e150a2bc555b2e278d2b6241797192ff23626d443"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9ab5adc7f57ca5ee6650e3a794a9c0b0d9c128c6d6b468778aa4c1b2d0bf2928",
+      "source_jp": "ラウンド開始前、自身の体力が75％以上の場合、味方全体に凍結、寒気の解除効果。",
+      "source_sha256": "5bc5c354507140435a0124a2964ff91eb70290de0de56af457e4a901ad8059b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:5/effect_description",
+        "ability:13132/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 75％ 이상인 경우 아군 전체의 동결 및 한기를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93392602af6ff7479e202a6d3ad6cd0d0465c701d3ad52f0b1a1a1c1104d61d6"
+      ],
+      "observation_refs": [
+        "0af84320a7d38ae47ecfebddc668fe634622cf675278582fe5ef8a48ce9946fc",
+        "814cd2aa32b2d44fac21e804ce64bc4a8d9d150d6738879638305ba92ad857a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39cce99c711415188aaccc6a6d96a49b335b71490ba50252c2c887e90799b038",
+      "source_jp": "ラウンド開始前、自身の体力が65％以上の場合、味方全体に凍結、寒気の解除効果。",
+      "source_sha256": "b87d28ea22ab283fb51bf8d7faf6474f05f628056a42c915af74a9bd4353e220",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 65％ 이상인 경우 아군 전체의 동결 및 한기를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93392602af6ff7479e202a6d3ad6cd0d0465c701d3ad52f0b1a1a1c1104d61d6"
+      ],
+      "observation_refs": [
+        "2f89e7edf0ec5ddb65ec76d4fa240b1e8e12a607bdb02279404a4c4a6faf3fd8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3dd5ee0a6bc73a1abc97f93fe031bed2e4f1e30d5b7c482827b56cab37d1874c",
+      "source_jp": "ラウンド開始前、自身の体力が85％以上の場合、味方全体に凍結、寒気の解除効果。",
+      "source_sha256": "827e08984a63d1007d87e49edb9788411b00344af1b02dcd7abc36b49807d10c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:2/effect_description",
+        "ability:13132/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 85％ 이상인 경우 아군 전체의 동결 및 한기를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93392602af6ff7479e202a6d3ad6cd0d0465c701d3ad52f0b1a1a1c1104d61d6"
+      ],
+      "observation_refs": [
+        "540cfa84785e66cf642febfb0d0c4c69c03a88442560def77ec35454048714d8",
+        "6edca80ebcad49b856a370f1110430b263c7c378eaf0b2821c767d6d30abdd08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "52ea8d2cd039a951d63229a888fb5fc920e52cd97f623328bb7fb2a51b12c5cf",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、味方全体に凍結、寒気の解除効果。",
+      "source_sha256": "ace6ddecb2cd6711df4a5ae89e29db028130531c278f4a9cefcc073a14886ef8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상인 경우 아군 전체의 동결 및 한기를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93392602af6ff7479e202a6d3ad6cd0d0465c701d3ad52f0b1a1a1c1104d61d6"
+      ],
+      "observation_refs": [
+        "8beb60bc5fda6d9b129ed2d51471846c457b49bb33d0de12ad3ee1cd6d0b5856"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2625919475792c858db7f6ee46c16ba0916455199a772304678941965db166fe",
+      "source_jp": "ラウンド開始前、自身の体力が70％以上の場合、味方全体に凍結、寒気の解除効果。",
+      "source_sha256": "4eb9956cf576b8c7d0e417dc83b5793edc6ee8d063cbebc13b2f3adb96763ed6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:7/effect_description",
+        "ability:13132/level:8/effect_description",
+        "ability:13132/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 70％ 이상인 경우 아군 전체의 동결 및 한기를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93392602af6ff7479e202a6d3ad6cd0d0465c701d3ad52f0b1a1a1c1104d61d6"
+      ],
+      "observation_refs": [
+        "8c2a2f93a7379ec8babf41d8468b351e76d9c2371b858cd6817d7d7a320addd2",
+        "b3bfa5a01f2f4ff93cf439c5bbc4e2fd6237d523688b9fbef47bf3c48868dfeb",
+        "c454e5ceceb4cce797372ad548fdd76b94551ac436970cbc1106335691507d46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "36942e29c9a5352aeb15b536bd15ca81a97216a52023a16fd0b9a50a1ebf7339",
+      "source_jp": "ラウンド開始前、自身の体力が90％以上の場合、味方全体に凍結、寒気の解除効果。",
+      "source_sha256": "a80aacb8267ca423887775e848be023de74fece81f0819d97f16c41443d02b3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 90％ 이상인 경우 아군 전체의 동결 및 한기를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "93392602af6ff7479e202a6d3ad6cd0d0465c701d3ad52f0b1a1a1c1104d61d6"
+      ],
+      "observation_refs": [
+        "e59f7d3fdd58bbf0b2630996d52ae98c5ad2c91dd0e02634948fd3994c9035fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b0e3148174c0bfa2abec4733b499a9d918b004b4cdaf95ae7fa0b4bc8ecffea1",
+      "source_jp": "凍結解除+",
+      "source_sha256": "0f7fbdfd013ad389bb6ff36e62fb24dc27ccd72725f19709d4da749235584f82",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13132/level:1/effect_name",
+        "ability:13132/level:10/effect_name",
+        "ability:13132/level:2/effect_name",
+        "ability:13132/level:3/effect_name",
+        "ability:13132/level:4/effect_name",
+        "ability:13132/level:5/effect_name",
+        "ability:13132/level:6/effect_name",
+        "ability:13132/level:7/effect_name",
+        "ability:13132/level:8/effect_name",
+        "ability:13132/level:9/effect_name"
+      ],
+      "translation_ko": "동결 해제+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0f7fbdfd013ad389bb6ff36e62fb24dc27ccd72725f19709d4da749235584f82"
+      ],
+      "observation_refs": [
+        "0a492447cfedff6db6fd83010723741b190a59bdf5564a7bf58cdbb2f46c1c6e",
+        "0c416c59fc366c72a0bba6b5064778d16c4a38d77b4af0c2b7115ae7081a7be3",
+        "31bbf2b812c1943d6340c249eb866b0c3633f177ee354b5e9ef57ee7a2eda396",
+        "3dd064cc2f3547c81140a6d8ae64c9814d4f684baf931dde6425eea7cb61bbd3",
+        "527750e8373adb005f907df4e24361b933747e50904fd00d802638469bbcba63",
+        "807ae5fca653a81db317385ad20701f3047af8a813c0b287050f68cfebc6025d",
+        "a3bedc327c8ee5e4395586753c612f3012e7938bb56aa21341b2588d130c0088",
+        "bdcc317978ec38d6e14f75fd011a4c1df9022436fb8e031246a361c35dfb54be",
+        "ddc29be335274a5c1e3541272e119177f4abe47b43f934b2ca133cfe058249f7",
+        "fa970b2b47f4ff3ba20d753bb0201b6d47388bf865ce88d294cd214dc70ea7b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e264788adc76b90aa5106770069ca5baf4a377c90bec3721ea0829f3227560a",
+      "source_jp": "支援対象の防御+40％、会心率+15％。\n対象がストライカーの場合は効果量が2倍。14ターン継続。",
+      "source_sha256": "8c250dd409a2141a6077e74f9adedf05442808824075caade9ac6a6e6ac5c8b1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+40％, 치명률+15％.\n대상이 스트라이커인 경우 효과량이 2배. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "5a516247e4ab7fa28c950b6dc12a7ec46db838aed159e611222692d8a6ac36a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "15",
+          "2",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "79b3f73741539ceddda22732779701bdadb0757a3f9125a9ed3ea25ec45a8ea4",
+      "source_jp": "支援対象の防御+34％、会心率+14.5％。\n対象がストライカーの場合は効果量が2倍。10ターン継続。",
+      "source_sha256": "d023f8b45f012ddb631cd5d87e8e397b04f8362abca1f6a665f999716208ba09",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+34％, 치명률+14.5％.\n대상이 스트라이커인 경우 효과량이 2배. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "6ef3af13d41c57a2882e6c569fcfc7e682644b0797a7204e24b9275d37f31092"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "14.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "512abd452c31afe1c5de0cf5999ea11d8a2d6127b4d4311155d0552ab910edf7",
+      "source_jp": "支援対象の防御+36％、会心率+14.5％。\n対象がストライカーの場合は効果量が2倍。10ターン継続。",
+      "source_sha256": "df9359689b18b9a57201a38b6c856def9e3d4e36a7a0ff12ea821b27a99ed194",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+36％, 치명률+14.5％.\n대상이 스트라이커인 경우 효과량이 2배. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "948c0a8a33f4ca3e0c42206c44ce2a155d2e2662f0243c96cf243807c05e1f01"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "36",
+          "14.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "450e10cdcef7d684e378fb400a96118d124b3e9d312e34375a56304fb50950b6",
+      "source_jp": "支援対象の防御+26％、会心率+10.5％。\n対象がストライカーの場合は効果量が2倍。10ターン継続。",
+      "source_sha256": "3b5556bf6323f8b5b4e0c038217bd1f7d849eb79589f099dd1c7c33f66b3bff9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+26％, 치명률+10.5％.\n대상이 스트라이커인 경우 효과량이 2배. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "9f2c0dba155107815d506c5784b3edadf5f83f9f970f33e83cf6b850aa30738d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "10.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6c1abc7228763039e7bb972d2fbaf6acb11dcae879318e8ccf0d6a01d7177518",
+      "source_jp": "支援対象の防御+30％、会心率+12.5％。\n対象がストライカーの場合は効果量が2倍。10ターン継続。",
+      "source_sha256": "bef645721153274bb234b95c6a9f45af2d75d67fe340ea481e6c6ef717cdb09a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+30％, 치명률+12.5％.\n대상이 스트라이커인 경우 효과량이 2배. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "b51c267798a4cc69cfcffd47efc2db1ebe609b71019415223101f31166bfd3b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "12.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fe64132a6d3aaeb184159abc196a7b4c5681868c198991f8a826aa359638d99d",
+      "source_jp": "支援対象の防御+38％、会心率+14.5％。\n対象がストライカーの場合は効果量が2倍。10ターン継続。",
+      "source_sha256": "ab9d7cab9c71997f4a83370d2ea4d360d3ab28f2f3a88bafdcabcac8a2925c7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+38％, 치명률+14.5％.\n대상이 스트라이커인 경우 효과량이 2배. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "ba13b35f2d7e8b84d6c5445ff62c85dbf9b1f8d633c046ac15a1a38e883e0400"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "14.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4a6ee0ee2f7eeb0965f33c7957adb82247109f4f6f5f9ecc84cbac7c8d49075b",
+      "source_jp": "支援対象の防御+20％、会心率+7.5％。\n対象がストライカーの場合は効果量が2倍。7ターン継続。",
+      "source_sha256": "c3d8a40ff9ac15a101a0a9a27e7cc2147327a7771c931887529c52ba4fbd26d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+20％, 치명률+7.5％.\n대상이 스트라이커인 경우 효과량이 2배. 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "bc687f947dca2eb3df5c48fe6b397e5295681f02221e8273701e468051711c94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "7.5",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0423552730d82b4ea0a742cf11012428115a8d7874684bdf8e2356cc13cffbee",
+      "source_jp": "支援対象の防御+32％、会心率+13.5％。\n対象がストライカーの場合は効果量が2倍。10ターン継続。",
+      "source_sha256": "a009835ae3e913801512001f287cdd3f8f3a2c912ea7fb7ebe341607bb806058",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+32％, 치명률+13.5％.\n대상이 스트라이커인 경우 효과량이 2배. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "c6656c82fee8faf9da71f2ff54866f373db3eac443051fb29b3b96504fca7ec4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "13.5",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "46198163e2b5b89981d472aa573ec7553ef6ffe79f43131946486f0941d4fa56",
+      "source_jp": "支援対象の防御+24％、会心率+9.5％。\n対象がストライカーの場合は効果量が2倍。7ターン継続。",
+      "source_sha256": "1de1ce56e2e53da0e571c6184e74a641ece0fb7c3f1c6afdcc3d08ff26320c86",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+24％, 치명률+9.5％.\n대상이 스트라이커인 경우 효과량이 2배. 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "cfc0ab8c3b03aa0116aa8b9e94f17e2ce755b0c75d52daff4bbffe81591fbb69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "9.5",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d99e6eefbe42ce74774d01c2431b6a71ff793722a65c5fcabdc510d4a95ed67e",
+      "source_jp": "支援対象の防御+22％、会心率+8.5％。\n対象がストライカーの場合は効果量が2倍。7ターン継続。",
+      "source_sha256": "d0a179758fb094b43f8b5816fe6a1a3b1b12e42525709f580797a7635bf47da5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 방어력+22％, 치명률+8.5％.\n대상이 스트라이커인 경우 효과량이 2배. 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "100cf226c518fa6aaddb7a8ce98f851a22af18ebdb641cab8bf0b5be312dc38e"
+      ],
+      "observation_refs": [
+        "ff9cf72798ed12b2b80e239a925a8f6c187f42e437d9b6fc7637d2ca1c0b1db7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "8.5",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d2ea5c125e23691fa2cf203afa8c152ee0afccef92aa9124cb5c3024e8cd494b",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+12.5％。永続。重複可。",
+      "source_sha256": "7ad5cbc0e5147140c105d4a81ad8381785d78c3eaabf3e5eb5725cc23ae75dfe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:3/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+12.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "029664732a3e478f10c33294394dd003e512f050dfed6140323941655bef0de6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "22b5cc0bea1dc037ec5f6b6da5d9d2da33fad14eb8e70cebe21b193c5e3f8e1c",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+11.5％。永続。重複可。",
+      "source_sha256": "3931be36f41c962295df4b37c9b23256d61d39ec56bf9db1784991ad64fe99e5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:2/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+11.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "0a69c348afd52065792debded18ec1cae1a84062a63cbc9ee19e579152a370f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "17b5982f9ab14a786c9e9e352d1e565e10f8dffd26e2d8500b2413b04e386a70",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+10％。永続。重複可。",
+      "source_sha256": "7c47d5ca809f4ff6f86af12b5b22b96b46165fe943114c458106ccd8489cf7fd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:1/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+10％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "103ef376750d2a4607e582ed67bcd791f876979d795bf3abc4fe288ace539e4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a39edca9a0dd79a76a1904bf678fe8897d4494e8a3908351b167f2c5462aac6",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+16.5％。永続。重複可。",
+      "source_sha256": "18ae59037931af0e949090038062aa8df7ab9ed8ae7c4fc90b5bf0b72687b65b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:6/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+16.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "25640dd6dde3cef94bbb7fe57528003a1f4c3d1915c5fbdc52b1c72e56f052ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5bb231c3df5882d89f0437ce87fae0dd37043eda9df9ebf21d87e0ed2582e6b9",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+15％。永続。重複可。",
+      "source_sha256": "278eb313c0963a1204bd5f0295701e97e4635b2c5bd3af8e65fc1713cc9236a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:5/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+15％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "2e0fee8881cda99d648ef46a422f4345049fc430339f30f490dec6ba02ad1a7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3a29e83f7a74d1424227a1190a40a84c3f7619197c761af89fd52d7e270ffd45",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+19.5％。永続。重複可。",
+      "source_sha256": "a6212349451fa388995fd640158c10c73ebcd1c2a10585b5482119f2805089c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:9/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+19.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "30750db9804a16130bec76f6b298d66aa54f277675cfafacdc48e9fb15b5f3b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "379065f4eb3a4fe7513e3d60361ebdba740915021a7f9d4bc6244ea920054b40",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+20％。永続。重複可。",
+      "source_sha256": "c7f2d4e201d25a24bfe71f86c723b00ce6ba963672ef780727be87691f0b6901",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:10/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+20％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "6aa0bd673721e305d57534d10d449c4a59a4d30c22dbfbfbf3aff7660a3a1c32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b566119a46d2ca9b8d4903afa9a6498d7f994e7c0551a67f2dac692f40315e27",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+13.5％。永続。重複可。",
+      "source_sha256": "8da3bc822adc34a3d078a234fc96d977fa97e983bc8a60e4f10280e1affac5e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:4/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+13.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "a8067339cff0a27f9dc2871b305e970b6f9735d922efb34a6439036177581931"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8e070e08d306640aec4c77e254f62b2c3c9d870af3c563b824b6173f8e5ed59d",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+18.5％。永続。重複可。",
+      "source_sha256": "09ddfd63881fb35cbfe6b512cc078e886db0d58cf9c5d44e39fe0f96ff384315",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:8/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+18.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "f9fa7f97ac8668bfed156c220a77fc32ab066a2174c50e9625edb3731c0cc5a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6beb328c9d8b20be2a8dd26434319245d92f74613fdd6bdc1e11d887901e38c3",
+      "source_jp": "敵が戦闘不能時、味方のディフェンダー、ストライカーの防御+17.5％。永続。重複可。",
+      "source_sha256": "c2083409f4f07a40a1e82398a66d2c29de4b7dd1de53379e1fea9d9e7a19556a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13132/level:7/effect_description"
+      ],
+      "translation_ko": "적이 전투 불능 상태가 되면 아군 디펜더와 스트라이커의 방어력+17.5％. 영구 지속. 중첩 가능.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4e76996d81db0cafe59308b1c81c5a5a4ff67b9f8eb422003223b486b473433"
+      ],
+      "observation_refs": [
+        "fd884be39fd0b2d9d50bdb248baa490d3b705089320238dd07813de480357bf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17.5"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

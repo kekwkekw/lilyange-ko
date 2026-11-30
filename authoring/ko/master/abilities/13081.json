@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9d7539aaf4c92a674edaccaec5e09829c1e08c220bcc20ec8517b9b1ea90771b",
+      "source_jp": "無常落葉舟",
+      "source_sha256": "47f6c8edfe19cc16e723f07afae3b20ac3be5f9fe4c3b5c990009811ebef6e36",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13081/level:1/ability_name",
+        "ability:13081/level:2/ability_name",
+        "ability:13081/level:3/ability_name",
+        "ability:13081/level:4/ability_name",
+        "ability:13081/level:5/ability_name",
+        "ability:13081/level:6/ability_name"
+      ],
+      "translation_ko": "무상의 낙엽배",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "47f6c8edfe19cc16e723f07afae3b20ac3be5f9fe4c3b5c990009811ebef6e36"
+      ],
+      "observation_refs": [
+        "03cd44f8f6cbbe7a886183dbc8f1bebe759de0f6d70e937cafdb51a484446c2b",
+        "75a4a512a69f57b4c6aed02454cb2436eacbd4fe942241d4b194e09813ccbe65",
+        "7fad30cf1ef522f730a05fbc26c05a655f2ed4d655bc59c21cf11fbaf4608613",
+        "d7cf410b5995ab346d3cf42f0f0730df5f7d86596f77ba68eb4b53cb1b1f067f",
+        "de0653d5ad34faf0e87bf1d11ceed26bf48f5ba0862a64c4d629683475315db3",
+        "fb51b4a425289c5a072bf44360f1cd12db0023e21a8b9cc198878664c0f045b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7534f13748a996effc0646b17518060178699121fdaa8f204c35157251047c16",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。ルナストライク後、対象が拘束の場合、\nまたは自身の回避が45％以上の場合、自身の攻撃×145％の追加ダメージ。\n※どちらの条件も満たしている場合、追加ダメージは2回発動する。\n[クールタイム：30ターン]",
+      "source_sha256": "b270692136ab62f48872b8bdc83cbacca8b975458353af076df2cea65969e404",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13081/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 루나 스트라이크 후, 대상이 구속 상태일 경우,\n또는 자신의 회피가 45％ 이상일 경우, 자신의 공격 ×145％의 추가 피해.\n※두 조건을 모두 충족한 경우, 추가 피해는 2회 발동한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ffa17282508e66b50f668f487b2505f115246de6185bd75d4e9d687e232e8348"
+      ],
+      "observation_refs": [
+        "2b9a5898c4090cb6f8358757e8bf84b41b74d2ef4a3be987c3c90df22776a3cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "45",
+          "145",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "832d5e0ff4a53b1678839bab3eed8950c55fd8de7ffe9a8ea837dfbf91b18f96",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。ルナストライク後、対象が拘束の場合、\nまたは自身の回避が45％以上の場合、自身の攻撃×115％の追加ダメージ。\n※どちらの条件も満たしている場合、追加ダメージは2回発動する。\n[クールタイム：30ターン]",
+      "source_sha256": "9fd3a3a17bbf1d2e1d6e2f56768d14b0b54c4bf720133a89feaa062c32633338",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13081/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 루나 스트라이크 후, 대상이 구속 상태일 경우,\n또는 자신의 회피가 45％ 이상일 경우, 자신의 공격 ×115％의 추가 피해.\n※두 조건을 모두 충족한 경우, 추가 피해는 2회 발동한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ffa17282508e66b50f668f487b2505f115246de6185bd75d4e9d687e232e8348"
+      ],
+      "observation_refs": [
+        "370d1ea6cee504196eb05859f6604555de8b258846a94dcbd29c4ad404c32fa7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "45",
+          "115",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "31f537b9f7bff3d7496eb9e7819e77af79eb04fed8b09e646e0a1f06e637c27e",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。ルナストライク後、対象が拘束の場合、\nまたは自身の回避が45％以上の場合、自身の攻撃×160％の追加ダメージ。\n※どちらの条件も満たしている場合、追加ダメージは2回発動する。\n[クールタイム：30ターン]",
+      "source_sha256": "7aac5ecb13c4096156c19450bdaf326f502bd5f5f5bdf05d10ba687341ae18b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13081/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 루나 스트라이크 후, 대상이 구속 상태일 경우,\n또는 자신의 회피가 45％ 이상일 경우, 자신의 공격 ×160％의 추가 피해.\n※두 조건을 모두 충족한 경우, 추가 피해는 2회 발동한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ffa17282508e66b50f668f487b2505f115246de6185bd75d4e9d687e232e8348"
+      ],
+      "observation_refs": [
+        "5d853493ae871975d2af04174dca2414d1c62aada58660a508655a2fbfb3f980"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "160",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4d98e72f98e5b685dfaaefc286a51424af43974e9566416ecbc4ce9dbf586aa1",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。ルナストライク後、対象が拘束の場合、\nまたは自身の回避が45％以上の場合、自身の攻撃×100％の追加ダメージ。\n※どちらの条件も満たしている場合、追加ダメージは2回発動する。\n[クールタイム：30ターン]",
+      "source_sha256": "966d8ec463a40c4c872aaf0b7436a2ce9038cb3352db6c9f60f03717d6b11147",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13081/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 루나 스트라이크 후, 대상이 구속 상태일 경우,\n또는 자신의 회피가 45％ 이상일 경우, 자신의 공격 ×100％의 추가 피해.\n※두 조건을 모두 충족한 경우, 추가 피해는 2회 발동한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ffa17282508e66b50f668f487b2505f115246de6185bd75d4e9d687e232e8348"
+      ],
+      "observation_refs": [
+        "a371522930287f3ad2d4788487e898f2923806cc6716ae028cb8affe89dd0c61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "45",
+          "100",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb115d3debe2472ffcf47f6ddf45cf534f10ebaca853e0baf9f0c2bbb8cbb875",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。ルナストライク後、対象が拘束の場合、\nまたは自身の回避が45％以上の場合、自身の攻撃×175％の追加ダメージ。\n※どちらの条件も満たしている場合、追加ダメージは2回発動する。\n[クールタイム：30ターン]",
+      "source_sha256": "a8e3da0c0d2137a10f2559b35e6d5afc34f38f5ab6fe41cda91dbc94e9d0012e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13081/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 루나 스트라이크 후, 대상이 구속 상태일 경우,\n또는 자신의 회피가 45％ 이상일 경우, 자신의 공격 ×175％의 추가 피해.\n※두 조건을 모두 충족한 경우, 추가 피해는 2회 발동한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ffa17282508e66b50f668f487b2505f115246de6185bd75d4e9d687e232e8348"
+      ],
+      "observation_refs": [
+        "c2153b2137ebd38a2e17f7f6d421660e9c465d8c46c2c2b2b5e166f639e6fb43"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "45",
+          "175",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9f5a5c098e4331dc616f97c760a3eb6bdcbfd73c711d1c047b95b2052257da5",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。ルナストライク後、対象が拘束の場合、\nまたは自身の回避が45％以上の場合、自身の攻撃×130％の追加ダメージ。\n※どちらの条件も満たしている場合、追加ダメージは2回発動する。\n[クールタイム：30ターン]",
+      "source_sha256": "2a37d8bd11893e3d952e75bc4b7399f7dd8e595aa3d2678ce1bbd8ed18086734",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13081/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 루나 스트라이크 후, 대상이 구속 상태일 경우,\n또는 자신의 회피가 45％ 이상일 경우, 자신의 공격 ×130％의 추가 피해.\n※두 조건을 모두 충족한 경우, 추가 피해는 2회 발동한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ffa17282508e66b50f668f487b2505f115246de6185bd75d4e9d687e232e8348"
+      ],
+      "observation_refs": [
+        "ed4d86196295bf61f96e2399bc2ab5cfa87c80fbb3235498f763afd87a1afc4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "45",
+          "130",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

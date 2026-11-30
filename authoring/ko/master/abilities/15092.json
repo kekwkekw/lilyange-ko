@@ -1,0 +1,775 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "13c6ed5a66374152376db4bcd5a1a4b2239e7d98a05908d4b98644e8c055c705",
+      "source_jp": "意地の張り合い",
+      "source_sha256": "595789c56f30a0df2c0bc919c5213e23468255c78f1536d6050d74b57ed2d5c7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15092/level:1/ability_name",
+        "ability:15092/level:10/ability_name",
+        "ability:15092/level:2/ability_name",
+        "ability:15092/level:3/ability_name",
+        "ability:15092/level:4/ability_name",
+        "ability:15092/level:5/ability_name",
+        "ability:15092/level:6/ability_name",
+        "ability:15092/level:7/ability_name",
+        "ability:15092/level:8/ability_name",
+        "ability:15092/level:9/ability_name"
+      ],
+      "translation_ko": "오기 대결",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "595789c56f30a0df2c0bc919c5213e23468255c78f1536d6050d74b57ed2d5c7"
+      ],
+      "observation_refs": [
+        "4bc9108ea5d91a40f960f680070ff919061c4e770112c2e2c468085139f7a78a",
+        "500f90afa2131a8f0ec43be98c38110314465d8b6beaaa9e738de1c9665d47ea",
+        "51188deb2b90590a2fa72004fe9506510df74fee55f41030839e9a34c7335bcc",
+        "662facfbe1596c96b132b10df5f37d26c50b51accaebf380220db92020209530",
+        "7adf678f78da58cdf0fa056fb24f79c99409792c48f3d8294c65ffbeb464efd5",
+        "98238ac3396642fae0effd191d6b2d7ed457683574f6b8849072c0e2e6069d94",
+        "9fbed33bb91922b08533c171669a9e028fba1f2689a0cb5c0a419ee2f4b49da7",
+        "b72edc65cddf1cd512ef436289a1f00f97feab0e9815c0c7fe118c81401f2fb7",
+        "c53a1de40049218c8948bc8fcd4010ba3ac0685b7a33cefae59f1f0eb9d475f7",
+        "fec394f94d14db9fa112b396b18a4d6c00b224cefa6498814b4398f835050f3f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c5787553e9d65a21d1c2d49343195068cb2add33e24158f374b07fdccec59af9",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+275％、会心ダメージ130％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-28％、会心率-26.5％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "40684ed529925073e749e8723b41d7271a31b2bd69a4209fdf35b49f35cad2a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +275％, 치명타 피해 130％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -28％, 치명률 -26.5％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "087b4d5899c2d6c8caf5575b53cb87c6b954c8fe340c4a820adfe2363da193c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "275",
+          "130",
+          "50",
+          "1",
+          "1",
+          "28",
+          "26.5",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "85b2ddb24738673d63b85aa1c1b29d8beb4e30f98dcb17cf411848a39557b75d",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+350％、会心ダメージ160％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-35％、会心率-28％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "efba04fdf4f1ce9efb01f7588862099d471863fd94ad41b65ce8b31282531e17",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +350％, 치명타 피해 160％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -35％, 치명률 -28％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "34a4f149c327fa7f02c57f59aa07feba457d0c292ef993ce604d8b746899509c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "350",
+          "160",
+          "50",
+          "1",
+          "1",
+          "35",
+          "28",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0313f6d259397660638034466aa54c2a4c7ffa3c447fb6fa96d2492653200d3",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+200％、会心ダメージ100％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-25％、会心率-25％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "f5b073c725b14bdbf08a11314a4a7501d1f72078d3824aab31bd99523dded014",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +200％, 치명타 피해 100％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -25％, 치명률 -25％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "3be158da76e5db261d4f328828e0b310fa29e2f468ab2874b518f577abcac0fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "50",
+          "1",
+          "1",
+          "25",
+          "25",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "da1719b1a237169953bf9b420a618c789aaeb772cd0153fa88e9a389c7bb2b5d",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+325％、会心ダメージ150％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-30％、会心率-27.5％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "49aa8164dd422e93181ea28f040af3573b3417cff9eddd0bea17e178f55242ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +325％, 치명타 피해 150％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -30％, 치명률 -27.5％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "405410486e8592a17b45b88ac5951c77d5f9b48122a197c4d7905a50abf9ffb4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "325",
+          "150",
+          "50",
+          "1",
+          "1",
+          "30",
+          "27.5",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd68de5728d9ba7a2da2e242adb75e73c5f5fd9b99822613c41743b8bfe2304c",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+250％、会心ダメージ120％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-27％、会心率-26％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "1a6bb2f6e4b1a07e99d074536cc3678e2a0eecb5b65cb9aa248256f7dd92a541",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +250％, 치명타 피해 120％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -27％, 치명률 -26％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "58ccfb7aaba66428500f53455108f81e5a35c2ba18e10664f26a4186cda1fc1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "250",
+          "120",
+          "50",
+          "1",
+          "1",
+          "27",
+          "26",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ea7608db9ac1cae40f58d96a9bb144e4baa7acb904d7eb5a301d64948fff3b0",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+400％、会心ダメージ180％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-45％、会心率-29％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "c1015ade1e239a82d5e49f766f33eaa305852e08b142a62c471d676c56b26dc6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +400％, 치명타 피해 180％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -45％, 치명률 -29％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "5e5f0969f0cd81e87680ceaf611b06abcf4fdbe66c3f9a449a3d07958703c91f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "180",
+          "50",
+          "1",
+          "1",
+          "45",
+          "29",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "935e24fb3da2978df2ce8fab7936322def47b9c2e896969fd8231dda6a1868f3",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+375％、会心ダメージ170％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-40％、会心率-28.5％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "4356dc810c29f59671c582d2f8d4f0ae83a4e5196772a80937e9f43c90f4ae4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +375％, 치명타 피해 170％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -40％, 치명률 -28.5％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "903513333a92e4f5cebe04b6061c1f6a2b3ab099f822ed0731254adddc04b45d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "375",
+          "170",
+          "50",
+          "1",
+          "1",
+          "40",
+          "28.5",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e50e00437d92276ba7c048f0903023cbe4343d88f4d2ee23868b5c3c68281371",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+450％、会心ダメージ200％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-50％、会心率-30％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "119ffece51a77451e1f950d3b6cee92ed635c07202db71772aba16f7e7eabfa4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +450％, 치명타 피해 200％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -50％, 치명률 -30％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "a8934840602e976bda6f399f8dda59f0817e90afcaf176f381d6bc9d2f00bb7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "450",
+          "200",
+          "50",
+          "1",
+          "1",
+          "50",
+          "30",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "46dfb5681e5b4336d2c3021f3aee0f54a76509df0d3c4003533d350955c56cd4",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+225％、会心ダメージ110％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-26％、会心率-25.5％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "29cea1f720639b4eefd736bf5743c668aad4c1092fcf2906059b8eb13044e7ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +225％, 치명타 피해 110％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -26％, 치명률 -25.5％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "b2f3ca19deb3840889876796d4927e2fe37592419e6ebe53e7ce103798b59f69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "225",
+          "110",
+          "50",
+          "1",
+          "1",
+          "26",
+          "25.5",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "08527d8bca8044e1248e0f2b0065ed8443b37805c7ff2d50ea0fcd31570812cd",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方が自身のみの場合、自身の攻撃+300％、会心ダメージ140％、\n　自身に50％のダメージカットを付与。永続。(1回のみ発動)\n・敵の数が1人の場合、敵の防御-29％、会心率-27％。\n　16ターン継続。(1回のみ発動)",
+      "source_sha256": "61ea00ba685010a2fe3648d20609b6dd04318a0eb70307c4ed521d25b1235283",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・아군이 자신뿐일 경우, 자신의 공격력 +300％, 치명타 피해 140％,\n　자신에게 50％의 피해 감소 효과 부여. 영구 지속. (1회만 발동)\n・적이 1명일 경우, 적의 방어력 -29％, 치명률 -27％.\n　16턴 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ce0c74d446ee850c389531c0d349ad7433a604b1025222e3af8d82d15671463"
+      ],
+      "observation_refs": [
+        "c5fb96d48f440ed8f9255f77f18b7b809ff3b1c618a0c96e8f31bf3044521e44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300",
+          "140",
+          "50",
+          "1",
+          "1",
+          "29",
+          "27",
+          "16",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14489f4100bc95d02d486d38878cab5623901e1982aa94ab4112d1ea7e05c63f",
+      "source_jp": "被ダメージ後、自身の体力が50％以下の場合、自身の会心率+100％。\n永続。(1回のみ発動)",
+      "source_sha256": "fc12c0c5859a6c48874e3a278498fe023bbd8d15004e59b61b97b351982f307b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:1/effect_description",
+        "ability:15092/level:10/effect_description",
+        "ability:15092/level:2/effect_description",
+        "ability:15092/level:3/effect_description",
+        "ability:15092/level:4/effect_description",
+        "ability:15092/level:5/effect_description",
+        "ability:15092/level:6/effect_description",
+        "ability:15092/level:7/effect_description",
+        "ability:15092/level:8/effect_description",
+        "ability:15092/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 체력이 50％ 이하일 경우, 자신의 치명률 +100％.\n영구 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "293e476290803a47e0754e63556ccc4de8b0ae7e82db892753ae3b6c0db3f229"
+      ],
+      "observation_refs": [
+        "00c472a9efd69900ee67ea34481f6f2daa6ecf078fed36558c99c9253a711eb2",
+        "496f503590aad7ab9e416d2e813159fb2761982e9af3e8b1e5e41659189a6ced",
+        "76e3de806eb91b96593091375f62a7a936f0198b476c4020621823bef40e4490",
+        "85768686a252acccc5c91ebd03183de6cef10357b274baa294f83a326e9f45f6",
+        "8ec389a96a54cfd3c867a44db425d74888496dd334863b00dc10a8f9a11d072b",
+        "c07537d7834740f9d1f57f7235cd8373c0b61e333693b479c8ceeac8346bee91",
+        "c3eed7e8f0b7de24e3cb59bc5c16dc375a9442a899f663603a77731b5b428b7d",
+        "d0f577d0e3aac50495f8798a05a9a7be2db94c713cccf216b502ce85c718d677",
+        "deafe2cd9b98eed8d4cbb85f2b2dfdd0adcaf4a57ac9300e9edc2743a42b3d59",
+        "f378a860db1577a326cb97d8b874f45d6be40d28bf67991a04c1cf923b5d0f01"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5683e969b91c7814e25584113629bd906a6e814e8bfb50501d51548601ebe05b",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+500％。\n2ターン継続。",
+      "source_sha256": "168df07aa3a883e948371d75a2e33b1991a25f2aaf06afdda889c6c5f443fc49",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +500％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "85a727e5b671e663e66fb532410d4ebd02311a1360a3fbf7bcd02281e0bcff57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "500",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c7f6c7c72d5eb633342238436bac9a3e93f64807ea1775e99e992a16b3df8dfc",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+350％。\n2ターン継続。",
+      "source_sha256": "5e3a75067ceb571da7f452aa3c1094ad1691176ca54de70d47b719c350d9a6f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +350％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "75bab4bfc99c416b563d112a3475b5b3d8c89c49c9a16eaafb381063bf4a78c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "350",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1c50ebb28bbb2ca5bc6487fe5ef9169fefcce2f6598a9963b90a9cf3a1fddf41",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+375％。\n2ターン継続。",
+      "source_sha256": "004f4179b0ae6196bbf7334862b6af2b12c194ea9eccbe25b37700f42cdb264c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +375％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "783413e464592ce81570d9bcfce38670406ebbc0864a9a2e0f29c4859fbac651"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "375",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80a90d0de31667d6ae3cab51862d0c973202b32067dbb90aba752899657f72b3",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+250％。\n2ターン継続。",
+      "source_sha256": "9287d3957d23e5f25833b798b574eff288023ce4cd4440bf72383c12fb091d6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +250％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "8a1d510510646962104193d49976d1a933a578bfa0f4189aa75f6f4fcc3253df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "250",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1f35fd24b55bdf45d66558b1123664182fe2a59373da329d4db062f764246793",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+275％。\n2ターン継続。",
+      "source_sha256": "c0acec1fdd468d2e4eb7a072a6ebb7cfed8f3dec324eb2bc81486fdfecc90d74",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +275％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "8ff03e717a1f888c9741f91221f1af5029552e62c267881ce777e6ab433d82c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "275",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a8a3a8c6c9ebd9c274a1f203a69c4f770acb4fc4660b7472604280938a300337",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+325％。\n2ターン継続。",
+      "source_sha256": "407e11dfd07d584f9434a4d7f9c955d1defe2a1eb8634437860c2ba443644ed2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +325％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "9d78640c51e3fb21ac687ff5dc6c606e2bed76de4bb6065f97013034fcab2c5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "325",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2d19babb1c46be737b43db146364bf4f68aad309500aa775abaac418a2262527",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+400％。\n2ターン継続。",
+      "source_sha256": "0630fd32cede44e7a9f56de9e62d6d348156c8eeac8413a93c47389d53125aca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +400％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "a06e5d1a46b19cd5fd38ae8b427cd2521d9b469fb491b7b867156a2d6d23b859"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "400",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f74a07c3fc1683185ccd8ce48ed69a84fd4640ac84ea03f0f6336e9196e5041",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+425％。\n2ターン継続。",
+      "source_sha256": "4eeb1cf0fc670f184e04ebffc4526c5d9186eb5b17ea0f546e16c80631f90f46",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +425％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "a4bf847255574a228a969ff15b47be60c9e13a9dedd8ffb6de280b736c5b7083"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "425",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1e808c3cfd2a0b78feb719686f26da9cc26287cef586d122006f31b1f772dd5e",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+300％。\n2ターン継続。",
+      "source_sha256": "2b676e5c9cb0fcbaecbcd1cc17d5cc1cddddf9e793b298b3d8eb9aa6d334d6e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +300％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "cef37fad6374e159a7a0cf8e664ec0d2dd77ed2158669c674e6316d46e8474b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "300",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39aa75b3d5d4a9d1f158e0432670daf3846cdbfac052c0f7e2d49f219eaf36d7",
+      "source_jp": "通常行動前、攻撃対象が挑発状態の場合、自身の攻撃+450％。\n2ターン継続。",
+      "source_sha256": "2da68c1a49aa170e3894745dfc4dfdc9359fe74a0a443dc1186345af85cf4d06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15092/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상이 도발 상태일 경우, 자신의 공격력 +450％.\n2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ee261fe6b6ed2a9a4f6c45755f23e3d3fa4a154181e86d908932c2753ede6381"
+      ],
+      "observation_refs": [
+        "fb6cc5b5b1bb20508d293ae3892df2b0479e6c2c714b123acf34053079ef55fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "450",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

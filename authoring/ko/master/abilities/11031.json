@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "038bb576a8798f1c1cb6676456c7efff225216d58a8b1755777d416a53894e72",
+      "source_jp": "メモリー・ブロッサム",
+      "source_sha256": "170af31e6a11432f4ee68c40c1e2a1ce01ae463715d22ac5dd1d93ced9086d56",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11031/level:1/ability_name",
+        "ability:11031/level:2/ability_name",
+        "ability:11031/level:3/ability_name",
+        "ability:11031/level:4/ability_name",
+        "ability:11031/level:5/ability_name",
+        "ability:11031/level:6/ability_name"
+      ],
+      "translation_ko": "메모리・블로섬",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "170af31e6a11432f4ee68c40c1e2a1ce01ae463715d22ac5dd1d93ced9086d56"
+      ],
+      "observation_refs": [
+        "3d30bfd10583e2b757ef68f270d9448560341f276fe8585e59d5ab41f325ba61",
+        "b0443514e38868c9ba82630633520588021f28c0c6a10fe64739bcdcf1516de5",
+        "c1eac8ee59360cb5deed25d8a1060dfbf8be89f4b0a0b36f233d47fd8a27abac",
+        "d1540fbe420397e0440c5a6c52e6909d0815d376a58a2b6da55814d1ebde8eb6",
+        "e464ded438e1b5785b8eef334c964cac5af0e8b80563df32a7561afd40ebc539",
+        "f98dabb58ffc4b6db3828043332f367d896f8c0a167f408118f556d08d32ae28"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d5afccc978cef766856b0197ec83571d42a7a4a9f80bb339fce2f35e046fdd8e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃35％分の貫通追加ダメージ×5回。対象がディフェンダーの場合、攻撃回数3倍。\n[クールタイム：25ターン]",
+      "source_sha256": "145f3bc741b947d2554f52f78282b1a7fb165ca317cca877610eefcf0d58a1c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11031/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해. 또한 해당 적에게 자신의 공격력 35％만큼 관통 추가 피해×5회. 대상이 디펜더일 경우 공격 횟수 3배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d88a261e1bb20c9e3e2e399b921ff39bf532deb1db6713b0d57cbc725a374f4"
+      ],
+      "observation_refs": [
+        "2437b411ba670325ce842c5f451eb64825cdced77475cd8e1dd77077dc3ed3e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "35",
+          "5",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c944a7e9b081407d9bf404c9413a6e7ab7ef2267e29bbc76ac4530b1bab34809",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃26％分の貫通追加ダメージ×5回。対象がディフェンダーの場合、攻撃回数3倍。\n[クールタイム：25ターン]",
+      "source_sha256": "a1cf83437a092fdbf41adfbb471c34c60c383e9d27276cdd63c8e7a06b653d74",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11031/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해. 또한 해당 적에게 자신의 공격력 26％만큼 관통 추가 피해×5회. 대상이 디펜더일 경우 공격 횟수 3배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d88a261e1bb20c9e3e2e399b921ff39bf532deb1db6713b0d57cbc725a374f4"
+      ],
+      "observation_refs": [
+        "9c9d714a4316afa998f731157ce8952df8229575394c9749e4b977075fdc417a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "26",
+          "5",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ec7cb62264a870cf260b7205b206aba4991e81d9380a25d9d8220af6e7999796",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃32％分の貫通追加ダメージ×5回。対象がディフェンダーの場合、攻撃回数3倍。\n[クールタイム：25ターン]",
+      "source_sha256": "12d46753c7d7c0385df1c2724651d166305e735376e8f1249cd1d6cae1d76317",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11031/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해. 또한 해당 적에게 자신의 공격력 32％만큼 관통 추가 피해×5회. 대상이 디펜더일 경우 공격 횟수 3배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d88a261e1bb20c9e3e2e399b921ff39bf532deb1db6713b0d57cbc725a374f4"
+      ],
+      "observation_refs": [
+        "bea13fdc7901b8a6f397f3aac312603984f58afb83cf7440b5b2d0a05e367b7d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "32",
+          "5",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "468cb7f68256389e62c90a8b2665bab3ba9040796e3db43b0b5891017f8cc822",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃23％分の貫通追加ダメージ×5回。対象がディフェンダーの場合、攻撃回数3倍。\n[クールタイム：25ターン]",
+      "source_sha256": "0f6ede8f2700697c01b7b16e6d1bc02060fdb8c669a51e71448850890a5e7df7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11031/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해. 또한 해당 적에게 자신의 공격력 23％만큼 관통 추가 피해×5회. 대상이 디펜더일 경우 공격 횟수 3배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d88a261e1bb20c9e3e2e399b921ff39bf532deb1db6713b0d57cbc725a374f4"
+      ],
+      "observation_refs": [
+        "c7fbf9fbe30a481af472cccdfd341958b73964e8b4f48883a76561e64c8844f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "23",
+          "5",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e0e7a4b1246d1cbee9cc67974d4fb7eaceb0538ea1ab42ed71161274c9cc16f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃29％分の貫通追加ダメージ×5回。対象がディフェンダーの場合、攻撃回数3倍。\n[クールタイム：25ターン]",
+      "source_sha256": "da53be8d6f6ce8fa6de09cc5b0af3fbb13ac6e79a9a37c412489c190752c895a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11031/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해. 또한 해당 적에게 자신의 공격력 29％만큼 관통 추가 피해×5회. 대상이 디펜더일 경우 공격 횟수 3배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d88a261e1bb20c9e3e2e399b921ff39bf532deb1db6713b0d57cbc725a374f4"
+      ],
+      "observation_refs": [
+        "e1934220d7bfcc68f953bb8fd7c1250395c9c621e18b8bc7634bb7b1642512c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "29",
+          "5",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5278a07f2e4b26ae27734109287ab1239961dce37ee2eba896e9620d08a67425",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃20％分の貫通追加ダメージ×5回。対象がディフェンダーの場合、攻撃回数3倍。\n[クールタイム：25ターン]",
+      "source_sha256": "601ea218f86851f9eefcc62a1330d6c18b04c1108fa5705b9cace51d1720bb25",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11031/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해. 또한 해당 적에게 자신의 공격력 20％만큼 관통 추가 피해×5회. 대상이 디펜더일 경우 공격 횟수 3배.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d88a261e1bb20c9e3e2e399b921ff39bf532deb1db6713b0d57cbc725a374f4"
+      ],
+      "observation_refs": [
+        "e45467b9b1d409d259deb2d694d71b006114b598c1d7dabbd0e3a5c5d8633bbf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "5",
+          "3",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

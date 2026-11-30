@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d1433206d318099982bc91efbe030910fc5ff97be40f23b76a0e7f602577659b",
+      "source_jp": "偉大なる盾は種族を護り",
+      "source_sha256": "ec61a5263e420c78ae01247f649e8137546569296c7c25af6bc6ab2d58a39813",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10021/level:1/ability_name",
+        "ability:10021/level:2/ability_name",
+        "ability:10021/level:3/ability_name",
+        "ability:10021/level:4/ability_name",
+        "ability:10021/level:5/ability_name",
+        "ability:10021/level:6/ability_name"
+      ],
+      "translation_ko": "위대한 방패는 종족을 지키고",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4a817bd31c455c7ef4fde8e04bf6ef918d1d3888b645b1dd9ddf55cf189f6031",
+        "61002e5ce2cd00e5834df872c3a5ac73054fc6cc95f01dbf15ca892f02414c10",
+        "75b89a1b20c3212cd34774ebec246565b1df6d815c82e909f3d5be53b2eac27e",
+        "88062954e70cd842d48d8e5a1c26c406f8533f1e7ff1ac2e53245a933fe762ab",
+        "9e31199211175be16092d6b0ffe737e1cbcd7582b062d9540f7860099e42f5a9",
+        "a6ad217a90ec0a2e6ea1d1084bbfc25ca80392b2272c4788f2b952a34fa819b0",
+        "fbbbfb36de48100c468fd6153cfcb6fe124f648bee07d44b5df4cac4a41dbaab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8b07a271af24c7f34fd598610b2ff907503bf79a82cf9c58228fefb06278b822",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の体力20％分の通常追加ダメージを与え、自身の攻撃11％分の感電効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "fd12b0b3eddc1c600f7298055f2ad361a48be21010bf8d87607ab2a479f8f160",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10021/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 이어 자신 체력 20% 일반추가피해, 자신 공격 11% 감전, 4턴 지속.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d14cf2095dff44e7a5518f88595dfaa1e14ace31df237aa972c4ea015f99e14c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "20",
+          "11",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "832ac3db2dc773eaaa77c0a83c8d90c1ba58ccbc7ff9aad181c1efaafb9fc651",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の体力20％分の通常追加ダメージを与え、自身の攻撃10％分の感電効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "8eacac2bd870a4ab446173ca390c5fd55a3b71cea044cbcdea44aa0330719535",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10021/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 이어 자신 체력 20% 일반추가피해, 자신 공격 10% 감전, 4턴 지속.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fedbe037f49367ad176e99f46c06023d1c206054d5d5201bdd5dc639c4fee380"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "10",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b65af448faaf5bb0484588efc254f62a7fd00a132f03e0831d793d1b2e73c78c",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の体力30％分の通常追加ダメージを与え、自身の攻撃15％分の感電効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "dafbe7569fc18aa5f39f34d61cec6d60d554a3aeeaf477d9df7e5f794e0c7f07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10021/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 이어 자신 체력 30% 일반추가피해, 자신 공격 15% 감전, 4턴 지속.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1db0e1fbc3361228b230ba59b48e1ae6bf06cf192bdd98859a5745fee15e308f",
+        "c2b9e6cb079950bf012a6a6540d116b2e96d2692da91d8460c0550b6133dd473"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "30",
+          "15",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "555200998b13d7b9a094d72bebdd829de781de8759bc59f786b361d493ea8896",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の体力25％分の通常追加ダメージを与え、自身の攻撃13％分の感電効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6bdf4cf1b2abda892bd5414a9ba254f6437b3dbb990f48ec69b51f3901164016",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10021/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 이어 자신 체력 25% 일반추가피해, 자신 공격 13% 감전, 4턴 지속.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7c2a83da3e04db3df125268a7c4aafcf9868973a127dc89db587f5b838d03a4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "25",
+          "13",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c591186befe63df069edf823fa37822d1b7f1ffed15e00e2c2d068778324980a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の体力25％分の通常追加ダメージを与え、自身の攻撃12％分の感電効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "b13789465491ad7467bbee4ad42c1def864508a5a50fbda33315f1c5a51bf398",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10021/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 이어 자신 체력 25% 일반추가피해, 자신 공격 12% 감전, 4턴 지속.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "89250d218dc4e9be72b1d26eebc5e4fc49e19731cc8c70cf7155ee4af1da67c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "25",
+          "12",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae07f952ab13c1757e2c976520dc6ece6f53c7169975e4d00f1d91247d7618c1",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の体力30％分の通常追加ダメージを与え、自身の攻撃14％分の感電効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "91275f4a64e2a3784129e8cb9e442edb0e5c2885f02a896e2ee20e900a79f601",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10021/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 이어 자신 체력 30% 일반추가피해, 자신 공격 14% 감전, 4턴 지속.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c50859ede813db19e81839ad56306c0c18afea9aac4a78602d2d01eaa54c9fb5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "30",
+          "14",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "67b950911dd3c81ef7b1db0d9a31294b5fed692f9798a9e2603e9df7eef32d4d",
+      "source_jp": "偉大なる盾は種族を護り",
+      "source_sha256": "ec61a5263e420c78ae01247f649e8137546569296c7c25af6bc6ab2d58a39813",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10021/level:1/ability_name",
+        "ability:10021/level:2/ability_name",
+        "ability:10021/level:3/ability_name",
+        "ability:10021/level:4/ability_name",
+        "ability:10021/level:5/ability_name",
+        "ability:10021/level:6/ability_name"
+      ],
+      "translation_ko": "위대한 방패는 종족을 지키고",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4a817bd31c455c7ef4fde8e04bf6ef918d1d3888b645b1dd9ddf55cf189f6031",
+        "61002e5ce2cd00e5834df872c3a5ac73054fc6cc95f01dbf15ca892f02414c10",
+        "75b89a1b20c3212cd34774ebec246565b1df6d815c82e909f3d5be53b2eac27e",
+        "88062954e70cd842d48d8e5a1c26c406f8533f1e7ff1ac2e53245a933fe762ab",
+        "9e31199211175be16092d6b0ffe737e1cbcd7582b062d9540f7860099e42f5a9",
+        "a6ad217a90ec0a2e6ea1d1084bbfc25ca80392b2272c4788f2b952a34fa819b0",
+        "fbbbfb36de48100c468fd6153cfcb6fe124f648bee07d44b5df4cac4a41dbaab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

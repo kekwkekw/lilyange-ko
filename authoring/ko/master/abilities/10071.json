@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "bd4cf1cfa092aa12ef9365efafaf67112660e8cbf24ead888fc6865ad51d8f59",
+      "source_jp": "フーアイスモーク",
+      "source_sha256": "fc9010b93401ae0e32c7eb3e3ba9c43c1daf26723a1ab47021a7dffaad70effd",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10071/level:1/ability_name",
+        "ability:10071/level:2/ability_name",
+        "ability:10071/level:3/ability_name",
+        "ability:10071/level:4/ability_name",
+        "ability:10071/level:5/ability_name",
+        "ability:10071/level:6/ability_name"
+      ],
+      "translation_ko": "후 아이 스모크",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "01c0ee79fc688de7de4f980dc5aef1872dd072630fc6272161fbd1a761bdb74a",
+        "34e41ff9d0026726eee756960238b5ab5655917c4c0218f96026b0b4454c73bc",
+        "3963ea272894af898ac3e60cdfb7e82444fcf6565fcd3772da9235e7cc4681fe",
+        "5f2d446206319f9706f42665fc0bcd0418354242bde937cef9e3cf7996f8056a",
+        "b86d3c1d04779f7a15f0029bd29b809d7575da96bd492e3a39b54cb584d882c7",
+        "ddb6723312a58a1f65a3651428b55cba0a2c964996e9acd05c56c366ad0b5e45",
+        "ee5544675f8f4a5381d08c9365a09beacfc071f0f4a7b2aecb0817536f98169c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1d7e75510520643aa5c595f8579215060be7be39e31f3ef796cd665326431ae3",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃60％分の通常追加ダメージ。この追加ダメージは対象が猛毒状態の場合、与えるダメージが2.5倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "9a63ffd3b0f358cd5fb921acfe81f6944e5d676a3027cc4ad0be2f3e10a3ba55",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10071/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 공격 60% 일반추가피해. 대상이 맹독이면 이 추가피해 2.5배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ba6225de51e4873988fa872e87f59c8c1916ba22e4b63d5915e1528d1424a6f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "2.5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e49662937a02d2ee9d785a1d92e2401d9207372ec4e8d077396b310e9c84f2c1",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃50％分の通常追加ダメージ。この追加ダメージは対象が猛毒状態の場合、与えるダメージが2.5倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "7969a20451520dd9418ab5bf942b36a5cf8a997009f15b2dff6b65b786d0a0c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10071/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 공격 50% 일반추가피해. 대상이 맹독이면 이 추가피해 2.5배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d24432ae92b02d3b5350acb5e64fc49f32edcdefa88452660de5abbc14f2f780"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "2.5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "354cbc51ad0af211f413856a98581118acb5bcf178a91c5b3e76b443397629a9",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃80％分の通常追加ダメージ。この追加ダメージは対象が猛毒状態の場合、与えるダメージが2.5倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "81bb89cec7905d6cbb4c2d4d1d3506dc4be760876f1c50ffde602d4aeeb4cc30",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10071/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 공격 80% 일반추가피해. 대상이 맹독이면 이 추가피해 2.5배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "10859c7178415ce2435739e87470be54a7fd3d6c53d99bf019e93244cba320f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "2.5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5fa3cf6938ebc822a02fbb7e188dd8c6d5f60c9c72b44001133b4e9723e8c3a4",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃100％分の通常追加ダメージ。この追加ダメージは対象が猛毒状態の場合、与えるダメージが2.5倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "29b69baeab36074b3b0dc3db63a6891987c6671015453f525159b38ee8bc2e81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10071/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 공격 100% 일반추가피해. 대상이 맹독이면 이 추가피해 2.5배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "88ff4ea8b1bc35b5bc96591e5d8ed662f3fbb59552ecd84dedc70cae690045e7",
+        "e601161131a1e0caf445c52e283b220f26c803215c5b925600a2016ca56276d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "2.5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ad3e867c2de2f229c4d8c0732987d1110a2888c15c15fa7de363835bfac0596c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃70％分の通常追加ダメージ。この追加ダメージは対象が猛毒状態の場合、与えるダメージが2.5倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "5b1e236434e31fc141b17cf6afa9c4449deaa34fe555f8ac4fd423e0c8ae7b02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10071/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 공격 70% 일반추가피해. 대상이 맹독이면 이 추가피해 2.5배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8c6ca1abf815d65644a7734c09e6931b694c495de48e4d25d44a173b8c4ecc94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "2.5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7db9e3189d0ca9416c5e5795655fe5b575499fc1a36912629db3cbce21e4a3d1",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃90％分の通常追加ダメージ。この追加ダメージは対象が猛毒状態の場合、与えるダメージが2.5倍になる。\n[クールタイム：30ターン]",
+      "source_sha256": "67a3c3c2cb2f2385c17a02e17a96ff5c0535fdf8d048819cb5b7470175e20f54",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10071/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 공격 90% 일반추가피해. 대상이 맹독이면 이 추가피해 2.5배.\n[재사용대기:30턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "935f74bbd20d4c99c261efb5a5b864048e79aa84f2a6ba3ffbd3be1b5b373d71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "2.5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d372efb39604ea0b5eee3b45268c8c7f524b2dd1df28418085c65abf790dd28f",
+      "source_jp": "フーアイスモーク",
+      "source_sha256": "fc9010b93401ae0e32c7eb3e3ba9c43c1daf26723a1ab47021a7dffaad70effd",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10071/level:1/ability_name",
+        "ability:10071/level:2/ability_name",
+        "ability:10071/level:3/ability_name",
+        "ability:10071/level:4/ability_name",
+        "ability:10071/level:5/ability_name",
+        "ability:10071/level:6/ability_name"
+      ],
+      "translation_ko": "후 아이 스모크",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "01c0ee79fc688de7de4f980dc5aef1872dd072630fc6272161fbd1a761bdb74a",
+        "34e41ff9d0026726eee756960238b5ab5655917c4c0218f96026b0b4454c73bc",
+        "3963ea272894af898ac3e60cdfb7e82444fcf6565fcd3772da9235e7cc4681fe",
+        "5f2d446206319f9706f42665fc0bcd0418354242bde937cef9e3cf7996f8056a",
+        "b86d3c1d04779f7a15f0029bd29b809d7575da96bd492e3a39b54cb584d882c7",
+        "ddb6723312a58a1f65a3651428b55cba0a2c964996e9acd05c56c366ad0b5e45",
+        "ee5544675f8f4a5381d08c9365a09beacfc071f0f4a7b2aecb0817536f98169c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,977 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "fbbe7dd96699f313bf0bb260480e62216e5b49868a1516b93ce556f394ef228e",
+      "source_jp": "星を渡る梓巫女",
+      "source_sha256": "239fb5af18143ea7113b3cda94b63db06d6f03bd99477b95bff25ee0b6c03d29",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14152/level:1/ability_name",
+        "ability:14152/level:10/ability_name",
+        "ability:14152/level:2/ability_name",
+        "ability:14152/level:3/ability_name",
+        "ability:14152/level:4/ability_name",
+        "ability:14152/level:5/ability_name",
+        "ability:14152/level:6/ability_name",
+        "ability:14152/level:7/ability_name",
+        "ability:14152/level:8/ability_name",
+        "ability:14152/level:9/ability_name"
+      ],
+      "translation_ko": "별을 건너는 아즈사 무녀",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "239fb5af18143ea7113b3cda94b63db06d6f03bd99477b95bff25ee0b6c03d29"
+      ],
+      "observation_refs": [
+        "15c3d209d991cccf021234a3fbbb15ca804b44a878809f3305297066574cbd61",
+        "24471f91f9125a5cd3dc4ecd51b9c432caf3314580f82094caf013c89186672f",
+        "32c3d5c50f90b116b1006c56e5c14156f1cefa0d10e33602a9ce1e664947c06e",
+        "977ef63fc0bdeb4ba33d5a5f03cc13ee2df32a278c22b4dd0e2e99469b928be6",
+        "9998ee8047d8fe2b13e68a0d517f5f91268aa1bc12898a8122b5cb984cfa100b",
+        "bcbd7bcb76628c678c20e9277ee25543e9b82fc23655dac1e271895243eea386",
+        "d38372656802ccd01faf0d6327507ec1d4392b0c5bbc4dad838fad12af38ad3c",
+        "d7e7734bb8ba8bf8da3a3265c8f608008494de0163cbaafa5b32fb2ec396b6bd",
+        "e1ddf2be6c2013774c89ad027c17348c4a5ab296c38cb7eb531734e6d9ac54c8",
+        "fd6011291a94a2338797a694fcd1ecac2e80e1539c547dd5f17c939a08f49203"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "518802709793d027f0674c1518a1bc4c74de2a2508d6685dcf57d2f5c23443cc",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n42ターン継続。(優先度+1)",
+      "source_sha256": "9f6e7bef8cceac4f440ffd8b4030bee55e0a684282b39a768467a909d25bb1de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n42턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "10458723065d975a7665fefce02cd93d303a19eb4cf70afa32e37f40294728d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "42",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "55b82bce7cf847b8d0afdcf4d492ee5560ec114c54a5c237e5f03c50a32e0eb7",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n20ターン継続。(優先度+1)",
+      "source_sha256": "1e5a7015e809e1d0b51c7daa665723eaeb0961d98e74f56f383ae2570fade6d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n20턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "37c1a68bc5445f7f5d6d2f029e25852becd5196cfe553bfa93677f02c21badaa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "20",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c291a587376e19c9fb218758e72e12a315dd046af169e9549b332c8f6b1e2ae8",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n30ターン継続。(優先度+1)",
+      "source_sha256": "b866c941f4570449917a89a31156df72d7eb30ab9f1c03794c5348ea078e0ebc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n30턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "3d35c85035fc329f5b02f7fd7fbc628e0fed65044e90303f6d294a620778a31d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "30",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "277e5b7e958b1a8b6ac5e464c476c63710b85942ec171773836913ea12834461",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n39ターン継続。(優先度+1)",
+      "source_sha256": "1800e727deb30349d21d07fff1a4071a4475553b954a529fcf5497203f13a935",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n39턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "800f2ff87d53dc74cb8ea9f6e114216e186d23a53d046dc4ad5e84a1806b411d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "39",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eff1648894976202d336f513198cf91d33f66e10fcc2fc8aabb201f5ee6651e8",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n23ターン継続。(優先度+1)",
+      "source_sha256": "116dc5de406ed1a734af7055d7e1774d0cc88955ee2f0346b0a5a5793d97ccff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n23턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "a4fbbd8622b55739c43d1b2e902765a98ce773d340b4eccd2870a1afcd883b0e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "23",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d6f90823f38dc5695ef0003633f9a383b03b7778f01ef5c29d70dd7641f106a",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n45ターン継続。(優先度+1)",
+      "source_sha256": "6eeb61b0eb83a8ff516b7aa17fcb46ee26724dc8898395b7be708cacf4d1841d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n45턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "b6ca11084228998bb4d0c879eb9d156172e37ca20241afb186f405aeefc91bca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "45",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "55580e11f6a9764426612da2a55ca36baf55e25eb6223fbee8880c3599aa904b",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n33ターン継続。(優先度+1)",
+      "source_sha256": "bfd9f669e1896f05eddab58359783255a86658e8f489cb35b199d1c0e2f16436",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n33턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "be2b3e1dd8a06ed59fe8200dc639a4bd4916b0c249ee9acb4bf2f739c9b2c9e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "33",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e53ac01125be86df2969887fbd609528477d5949ef7eb9052a0430e3b0603fd",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n49ターン継続。(優先度+1)",
+      "source_sha256": "e195e7f4bc97f10e46b2476d7c12cdcaf072098f88efb6e1a0ef2352ec48fc9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n49턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "c43846efb1f16a3a3cfe6df534a71254f3be0c846b683c695027b42a5820fcbc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "49",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "73e37c7586e7073d1605b21b7002efaa08ebad8ea9823db42839579a4f0b0e00",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n26ターン継続。(優先度+1)",
+      "source_sha256": "50b3824d5bc3f71db6616e8313d4b342afa920aff241ccca128ef56742e9ce7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n26턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "eee364c090053f9fb744f248aedbdcaa93ee0795d5fae4c21291faad139a2a52"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "26",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f1b53d96f94fb27062dd14e7fbc5d19f34194e67e2ae1e2a8bdbb2bd0ab840ef",
+      "source_jp": "戦闘開始前、自身のその周囲8マスの味方に寒気、沈黙、凍結耐性を付与。\n36ターン継続。(優先度+1)",
+      "source_sha256": "7104c1b1a9f14515bcee180c58a9ef59878c50c969889060aa2120cdaad72de9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 그 주변 8칸의 아군에게 한기, 침묵, 빙결 내성을 부여.\n36턴 지속. (우선도+1)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1c8b7a1863363f565379db7834d89890e9f5de159bd470c2fe576b4f9162e0f"
+      ],
+      "observation_refs": [
+        "f247acc474a4e448f545ada509000111af8e497eb8677e4b2da601663b439e51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "36",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c95abd44e7c6012ceb49856ec38553e08d4d27657271ed16a9f9d880d6ddb920",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+85％。\nどちらも8ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "43bf1cd34cdcee020c283ef22d74971caced86926d966905ef65c90b928903f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +85％.\n두 효과 모두 8턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "0d1eae79d76ac653c1dbe407467340a26265da85bdf7cf52cfeae35fbb54f4a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "85",
+          "8",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4dfd7753c8fa148372c3b4576a3df93528af0e93385212444402cda813e00138",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+110％。\nどちらも10ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "df376658a3669e593ddff1f25bad3619f5fdf76cf4565b6b5033f1920782aaa4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +110％.\n두 효과 모두 10턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "0eb2aaf1dbb3ddc533ad38d82adff9188a6b672998fb55117f3581e709d5aa8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "110",
+          "10",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a38d40876f5b9de37a7d05b3f1483e948de6947ff07d2f4539f1d4bb7ba70e1",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+150％。\nどちらも14ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "db48482db29187516181534a62d15d59a9adb9257879e28c62e8e40703083627",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +150％.\n두 효과 모두 14턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "902070f8542247d601b7bd6b8a6fef543caf0660b4ffeda09db19fd8a31d497e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "150",
+          "14",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "da68bfdf34d9b9be2ddc32c6827246b1def704a814a254ac3518012ce47124ff",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+80％。\nどちらも8ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "1d890e566298bd5c9b286317c821f191c9b0d6dd9ac87d5840729acee12abdda",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +80％.\n두 효과 모두 8턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "48e3ae829287a2283f1ab693608b5b6e09ca2978c6c2bbb4219809e72260e5c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "80",
+          "8",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fed61b25477c7eb3a38d46ecba4482d31d20e482be0f8e844bd4d68feaa8b910",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+100％。\nどちらも9ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "f059c5f864cda68d3803e275f45f5e15b5c3d7197d670c5e0f8e8f6815d74c55",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +100％.\n두 효과 모두 9턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "59dbc4ef7cb7bc224eb53b6b5aab365dd175f86b5b0b61b9ec40f8cf2657c1cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "9",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "decf04ea711c4233837412a54624e53390dc9f828089ad6e5543d186233ff8a1",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+90％。\nどちらも9ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "3622bd98b1e128d00ffa107e062e1368823794a1151de4b58c1d98f2ad3ae4ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +90％.\n두 효과 모두 9턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "6eb0262abdbb0d58e324eea53679ace969339df35e0222f8b44e33caa2a23132"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "90",
+          "9",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "26167befd3947e087e7dd7ff658c549cc6c803bf846279503fb1cb600e94c284",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+75％。\nどちらも7ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "0c2828cb07493f5a5593f94f4ddbcc0052b3d7307a482bf3fc4747645f386514",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +75％.\n두 효과 모두 7턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "7e1fa142cd997ee4eaef3f960855536cd3e5f6b4621172ee862ffd4eb53ca7e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "75",
+          "7",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c92ad7979ffc51b69670801de57f5a6b351da64db780a2212b2919dc970059b",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+140％。\nどちらも13ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "ce02d530f09e625086fa3f1bf2047cc77c6f41fc6d0420d4ed6dca9431d0bbd6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +140％.\n두 효과 모두 13턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "a7c21e375f7dac39b808eeec9b57f48e990ba2c61a202d79d5e1a222020a4c67"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "140",
+          "13",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "30ebfa6fcd9c99bc07ddb288b362105a723139538edc4ff275c7265dee27c60e",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+130％。\nどちらも12ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "5b94f67357bcdd5ea68d69238d1776176121949ed3c45f7066b7f8fa64d46459",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +130％.\n두 효과 모두 12턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "e7526c4a0d49bae6c54070cf6f8d259f5930ef4249da6e5052c8ca5dc089738b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "130",
+          "12",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "935080009d44118d08a7924b8527a709de36c1915d13dcfae53c2eb5c3a0ac25",
+      "source_jp": "ラウンド開始前、味方マジシャンが7人編成されている場合、\n味方マジシャン全体に挑発無視を付与、攻撃+120％。\nどちらも10ターン継続。\n自身に高速詠唱を付与。10ターン継続。(1回のみ発動)",
+      "source_sha256": "015ae2430315387ecdb470fb2ab9007109d3086e48bf341a02afeff03e2b0b3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션이 7명 편성되어 있을 경우,\n아군 매지션 전체에게 도발 무시를 부여하고, 공격력 +120％.\n두 효과 모두 10턴 동안 지속.\n자신에게 고속 영창을 부여. 10턴 동안 지속. (1회만 발동)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbb0b91902084270f54f0f38f8747147ef990dfc73f70d831399bb88ef266a7f"
+      ],
+      "observation_refs": [
+        "f954c29c4ee71cc1ce227dbbceb49f44ec40a74d5e4864eaab1150b7069e3d5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "120",
+          "10",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5c73d70c33aa94c19c8d567e082e42e313cd69ed29ce5405b348f909de5eff66",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃60％分の追加ダメージ、さらに沈黙を付与。4ターン継続。",
+      "source_sha256": "d8155a75725b2035c3bd11caaa9378a69771b0ff3281756fc24a4066b1598e50",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 60％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "1308ee2f0bef06cdfbdb468fe275ff0e3b7e5c5e72beecea4f4457a4c235fafe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "95efd255691264eb625cc9608f6ac95065d16fbbc099b6c0c3a73d45f754cb57",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃70％分の追加ダメージ、さらに沈黙を付与。5ターン継続。",
+      "source_sha256": "60c3a9ed89cb75126ddfb77cd1d8ca25034f9dd335dd8d6ebbea6d349d2b3b0e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 70％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 5턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "381116a18926ec95c4c979951a880e35421888bd78b8f80cc456b8edf8f483bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d6b19d622380e5f737f0be45e3e8469f24aa16ee348d8c84b3cb985b4a3e73ea",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃120％分の追加ダメージ、さらに沈黙を付与。10ターン継続。",
+      "source_sha256": "7acee20aeefffade5e01b97a9366a44184ed8acfae45201d2fadf761f1bb3081",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 120％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "fb753c9b08207363594a2cec103054b012a07350c39d07071d76e1103f63f6e3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f91ed7cdf3223b4fc936c5a09ca30abf9afb8ff2f3fb4d5e5b29e935210de060",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃100％分の追加ダメージ、さらに沈黙を付与。9ターン継続。",
+      "source_sha256": "fa62d4373705497466fca736e2431c0e5b5a46576a3eb35773d38b0d4574b7b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 100％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 9턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "4d4a3384a8b662ce04b0854db1c78aae8d5fa88bf450d7083f8cd625a8ef7b12"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "9"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9f159d7b6c17d3ea74fcf7381a58d27e87bca2644a80d17cecb6f3a6cf93f85",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃80％分の追加ダメージ、さらに沈黙を付与。6ターン継続。",
+      "source_sha256": "386eee4c041f010dc1d4c78d7570865885c2c87ca8cd3d605b0a5715a6f334e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 80％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "7bfd826c1b8812c8f0e26cc8793f052045cc446f94dc4c6c8550bafbbc581576"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e28ffefcc1bff4b1b2727b4b3d2c2e2069deae1e4347070a16ae36c34b638c09",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃90％分の追加ダメージ、さらに沈黙を付与。7ターン継続。",
+      "source_sha256": "712041383bc6f057444dadd4eedd6f08cbb85784e0021b9a7e867da797d1ac95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 90％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "84299998bf1a09b98ba2d1e09f64180db04fc7affe77a3aa1fc24ce4c954c158"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "714a9e5773c5c0a3dcffea233a26a3bf720d0b36ff215d3fdca3cc3a8b701778",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃95％分の追加ダメージ、さらに沈黙を付与。8ターン継続。",
+      "source_sha256": "da5cc609154b54475f77cc7cce373a16ef86ec5638f10240599a0d9b50ce16d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 95％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "88aa3d882f254be9d5bced10dfea989c409bc30b6ab836def13b3c79ca7f9377"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b31a6683538c1f2349fc6f561ba26242e3c3ef745a293050ea9fb19f85d85ffb",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃85％分の追加ダメージ、さらに沈黙を付与。6ターン継続。",
+      "source_sha256": "268b7ea574bcfd4faf9dc9f835847d4475acf8d7a128a9439a546f78ad7bafe6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 85％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "97c23f70ecf70ab797366405925bd0f8f2ed7c3d454d3bd71b62ae3f8e6e38f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e456ccd3672ddad4ba2f6c0ee21fb311c3d07a382d8d09968cd23dbc5efa2fa",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃75％分の追加ダメージ、さらに沈黙を付与。5ターン継続。",
+      "source_sha256": "f83d02d85931b108eafaecc61bdb7adb10a4ada0c73bd280c699841ac0a271d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 75％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 5턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "be3114f6cfc62edaab7481e580da1efe55560b1fff2ba943c264cf656b68f12c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10a4b7fb5e3c01a59293b4ec9ca206f29ae949afa6f3e51a91ab3d1de54ceea5",
+      "source_jp": "通常行動後、対象が継続被害を受けている場合、\n自身の攻撃65％分の追加ダメージ、さらに沈黙を付与。4ターン継続。",
+      "source_sha256": "b9c2e3de1e792d5a92ae01ce8677488585a9d51620d6c5d7b733cdb63042b418",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14152/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 지속 피해를 받고 있을 경우,\n자신의 공격력 65％만큼의 추가 피해를 주고, 추가로 침묵을 부여. 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc53ae2a800a1b00e452c283ecfd1d00163b854bdc68bf9eef5d6665c6c6092a"
+      ],
+      "observation_refs": [
+        "f8160431f1fbc8f5d2b87eebaf7278441e99ad70dc5cbfe8fa693be8d79dd26a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ac82dbcf5b0256c8d836bf0cdba3beaa147b92d66560ed3bf83e27bb1050057c",
+      "source_jp": "ペネトレイト・サイト",
+      "source_sha256": "16adb6cac399d971e0a435145993fa0e35521e5cebbbcd1d444850042925fbe2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11251/level:1/ability_name",
+        "ability:11251/level:2/ability_name",
+        "ability:11251/level:3/ability_name",
+        "ability:11251/level:4/ability_name",
+        "ability:11251/level:5/ability_name",
+        "ability:11251/level:6/ability_name"
+      ],
+      "translation_ko": "페네트레이트 사이트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "16adb6cac399d971e0a435145993fa0e35521e5cebbbcd1d444850042925fbe2"
+      ],
+      "observation_refs": [
+        "5f554e9fa903dabafefcfcc130736ac900d157a36e5587c76086bc17eb4b4749",
+        "800d3f7ed442472a85d92f5047abc880a8e4d47993ffb2df95f4ad907f439e82",
+        "b09337830bd626a160a302eb0ff827b52ac70a999bac3ccc671ccb89c46534ac",
+        "bae0164d9636043550ab12ac60d2a6b6d5e97ea8ebdae43b2a112c6616c3eba1",
+        "c085f3a29963bed82fa8ab888248a603b8e037f54007148cd0bd86a4bd05d4bb",
+        "ce1d084afbfafeb48f453bfb6651d6d65b7c1bbdd9a6e1b2913e159955663673"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "94b7dcbb7932135f3786ffa64a985a000d0dd90524e7491558f45de0643441db",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の防御200％分の通常追加ダメージ、麻痺効果、4ターン継続。与えたダメージの100％分、自身の体力回復。\n[クールタイム：24ターン]",
+      "source_sha256": "508da7fa12efe4cb7bc5e1037716a3aa96e4364e267d6fef7e621a7c05f84e05",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11251/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 자신의 방어 200％만큼의 일반 추가 피해, 마비 효과, 4턴 지속. 준 피해의 100％만큼 자신의 체력 회복.\n[쿨타임：24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c77c1813c249b4bab7ab8a4be519042dfc66a3633ef8db1e28efd1485abfd"
+      ],
+      "observation_refs": [
+        "7562500425a5b1335f7da147c02d088a569a7060b2d0718804c8154eeeec93c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "4",
+          "100",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "643a035c615e73ae9ac34de1032b210f6aaf516e0220589a490b35ca7654a009",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の防御100％分の通常追加ダメージ、麻痺効果、4ターン継続。与えたダメージの50％分、自身の体力回復。\n[クールタイム：24ターン]",
+      "source_sha256": "f6d9bdbd99fad4cb3d9cf1d78a4526ae42e5d52a706cee6c6c18c8846c0a61be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11251/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 자신의 방어 100％만큼의 일반 추가 피해, 마비 효과, 4턴 지속. 준 피해의 50％만큼 자신의 체력 회복.\n[쿨타임：24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c77c1813c249b4bab7ab8a4be519042dfc66a3633ef8db1e28efd1485abfd"
+      ],
+      "observation_refs": [
+        "1ea9391576d35db92b9a154aef9a29667ce6462a629ec37731eafb7290b66fdc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "4",
+          "50",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b929287e18072f7072a5fedd62490e33300899f83ef6ffca9e350e7abdaf8c35",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の防御180％分の通常追加ダメージ、麻痺効果、4ターン継続。与えたダメージの90％分、自身の体力回復。\n[クールタイム：24ターン]",
+      "source_sha256": "c94cffb6beb8ac8aac42522cb9aff5ed5718d6394eb425eba43a7f8b30d7195c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11251/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 자신의 방어 180％만큼의 일반 추가 피해, 마비 효과, 4턴 지속. 준 피해의 90％만큼 자신의 체력 회복.\n[쿨타임：24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c77c1813c249b4bab7ab8a4be519042dfc66a3633ef8db1e28efd1485abfd"
+      ],
+      "observation_refs": [
+        "38ed3256f3c6d0ecf451c6676b68c5bee3a0d948628a9daa08288e96188df862"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "180",
+          "4",
+          "90",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eb27ae68e38a69dd5ed91a57893492e2591abc376469ee556c16bbefefcae4fb",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の防御160％分の通常追加ダメージ、麻痺効果、4ターン継続。与えたダメージの80％分、自身の体力回復。\n[クールタイム：24ターン]",
+      "source_sha256": "ce1368ddf8ed1792ab8d5a13fb1e0d639850351efeb6e2c223ab11f8294903d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11251/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 자신의 방어 160％만큼의 일반 추가 피해, 마비 효과, 4턴 지속. 준 피해의 80％만큼 자신의 체력 회복.\n[쿨타임：24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c77c1813c249b4bab7ab8a4be519042dfc66a3633ef8db1e28efd1485abfd"
+      ],
+      "observation_refs": [
+        "69c26a30e4ec1f53be78187780caffe39daf0a5a3b44b2684fe0bf3b103db4b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "160",
+          "4",
+          "80",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "840e38276318c4e840adbc4803286e7c8259464cad9bb9d539c481891f0ac3a1",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の防御120％分の通常追加ダメージ、麻痺効果、4ターン継続。与えたダメージの60％分、自身の体力回復。\n[クールタイム：24ターン]",
+      "source_sha256": "fb7a2da65b3ea331963639278f6f5168ced1e1b1f05c561ad998c99f5a2d93ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11251/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 자신의 방어 120％만큼의 일반 추가 피해, 마비 효과, 4턴 지속. 준 피해의 60％만큼 자신의 체력 회복.\n[쿨타임：24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c77c1813c249b4bab7ab8a4be519042dfc66a3633ef8db1e28efd1485abfd"
+      ],
+      "observation_refs": [
+        "76d53fbb62af738826cb0b819a94a02b35a6e23aac2ec06ec6f3470d72206b72"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "120",
+          "4",
+          "60",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0e8badd8e4caf20852f6a0487ef05e5a9e4522f52a854dda382a02aaf9b4d9c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の防御140％分の通常追加ダメージ、麻痺効果、4ターン継続。与えたダメージの70％分、自身の体力回復。\n[クールタイム：24ターン]",
+      "source_sha256": "f59d5320c4d2de6d21fe570dce277b2d345b014cb7af3a07f3b8681bba50fbbe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11251/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 자신의 방어 140％만큼의 일반 추가 피해, 마비 효과, 4턴 지속. 준 피해의 70％만큼 자신의 체력 회복.\n[쿨타임：24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c77c1813c249b4bab7ab8a4be519042dfc66a3633ef8db1e28efd1485abfd"
+      ],
+      "observation_refs": [
+        "ec458aabe3ea84eec0201d0f88d67db47f10b912ade80938a4cdafa3567b86c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "140",
+          "4",
+          "70",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

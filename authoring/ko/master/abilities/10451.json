@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "bcc28604ff90e4be781fdba02b84dbaf4774186ee75e0327c62dbfb592d2a783",
+      "source_jp": "曼珠沙鎌",
+      "source_sha256": "d3401e9cb1ef4ac0a259a2034b3b4c41e50d068c39eb705475d0f96aaf7d3cc7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10451/level:1/ability_name",
+        "ability:10451/level:2/ability_name",
+        "ability:10451/level:3/ability_name",
+        "ability:10451/level:4/ability_name",
+        "ability:10451/level:5/ability_name",
+        "ability:10451/level:6/ability_name"
+      ],
+      "translation_ko": "만주사겸",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "d3401e9cb1ef4ac0a259a2034b3b4c41e50d068c39eb705475d0f96aaf7d3cc7"
+      ],
+      "observation_refs": [
+        "076e52b11266f38e7175c3458d944b1c4bcff486fafe67b40b85b229e5326b3f",
+        "1e60e15a8ff8b3a314558b3a018b4b40ed13ecf3a17b40ef8609500b44fad9ae",
+        "a21be28b8d4c0a4287036835398aea5285b259236c23b751cc324a11665edece",
+        "c69190b3814e51731e0c24754ee956acb0fad116325213167f4a755e15919142",
+        "e15ab700802a0423ab87a29e37791393f150e548035296a2a0f0cc20585dc878",
+        "ecb03e3b484ed0c8aa47875e3a8fb5ac7b099f2d61693ffc560a2dc0df46ead3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae1ba56e4b81981180fe57059db9134e8f1778ff8223af48a45748cc0a70f416",
+      "source_jp": "ルナストライク前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+180％、1ターン継続。敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃5％分の流血効果、永続、重複可。対象に自身の攻撃140％分の通常追加ダメージ。\n[クールタイム：15ターン]",
+      "source_sha256": "333ec439fe763c87ed6b77361035a8a09a8c8f8d4a8233625e50ee08f3b5fe0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10451/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +180％, 1턴 지속. 적에게 자신의 공격력 190％만큼 피해. 추가로 대상에게 자신의 공격력 5％만큼의 출혈 효과, 영구 지속, 중첩 가능. 대상에게 자신의 공격력 140％만큼 일반 추가 피해.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2267927410b4d03138e1caff699813a3d789a8889e0f590fff121dcb1d9a04e0"
+      ],
+      "observation_refs": [
+        "630d532e271ee340fd046eec4df3c1057cdf6c1f9502850741cae4e906a176b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "1",
+          "190",
+          "5",
+          "140",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a03a6718f44c84f4ce5722189fe57ecd431120b56a3d9dc21bd8c1bf88a293ed",
+      "source_jp": "ルナストライク前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+120％、1ターン継続。敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃3.5％分の流血効果、永続、重複可。対象に自身の攻撃110％分の通常追加ダメージ。\n[クールタイム：15ターン]",
+      "source_sha256": "6f4db17a7dc778825e44a533fd248ca11b15177bd351ab06033de7cb4b79083c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10451/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +120％, 1턴 지속. 적에게 자신의 공격력 160％만큼 피해. 추가로 대상에게 자신의 공격력 3.5％만큼의 출혈 효과, 영구 지속, 중첩 가능. 대상에게 자신의 공격력 110％만큼 일반 추가 피해.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2267927410b4d03138e1caff699813a3d789a8889e0f590fff121dcb1d9a04e0"
+      ],
+      "observation_refs": [
+        "666adb5bc9f3068c4189b4417b5be34f14ffa106b0420b158f9fd442aa3d01a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "1",
+          "160",
+          "3.5",
+          "110",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "692b1a29f5dac7b254b23641eecc8b66bf028ad92bace7e7517a5e56ad5aa42d",
+      "source_jp": "ルナストライク前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+100％、1ターン継続。敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃3％分の流血効果、永続、重複可。対象に自身の攻撃100％分の通常追加ダメージ。\n[クールタイム：15ターン]",
+      "source_sha256": "14ee79e7893c48f865ededa08560f79c3c161c9c834cb4aecd9f3d4b0456b204",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10451/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +100％, 1턴 지속. 적에게 자신의 공격력 150％만큼 피해. 추가로 대상에게 자신의 공격력 3％만큼의 출혈 효과, 영구 지속, 중첩 가능. 대상에게 자신의 공격력 100％만큼 일반 추가 피해.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2267927410b4d03138e1caff699813a3d789a8889e0f590fff121dcb1d9a04e0"
+      ],
+      "observation_refs": [
+        "927fc17c0c585a3530eaf315419ecfc042122898a019eab8499458b76ac5ed08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "1",
+          "150",
+          "3",
+          "100",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "636fe5bf2ba2170a4f2a2e0654680f87052bcb2fc11b2fa8b19c04578c37c65c",
+      "source_jp": "ルナストライク前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+200％、1ターン継続。敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃6％分の流血効果、永続、重複可。対象に自身の攻撃150％分の通常追加ダメージ。\n[クールタイム：15ターン]",
+      "source_sha256": "9326faa849074d086682bc141a046a1ffe313784cec2a98aecfe2dafecbdf977",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10451/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +200％, 1턴 지속. 적에게 자신의 공격력 200％만큼 피해. 추가로 대상에게 자신의 공격력 6％만큼의 출혈 효과, 영구 지속, 중첩 가능. 대상에게 자신의 공격력 150％만큼 일반 추가 피해.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2267927410b4d03138e1caff699813a3d789a8889e0f590fff121dcb1d9a04e0"
+      ],
+      "observation_refs": [
+        "abd04b563e7650245fe53ef893e8043043aec2a80b56d92f058e2007abb7eb98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "1",
+          "200",
+          "6",
+          "150",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "baeb0d3cad282f1ec60f6e6e0f61ae5d9f6e9b622015ba644d031a16fd902e72",
+      "source_jp": "ルナストライク前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+160％、1ターン継続。敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃4.5％分の流血効果、永続、重複可。対象に自身の攻撃130％分の通常追加ダメージ。\n[クールタイム：15ターン]",
+      "source_sha256": "fa09a009f39677291861804b11e73dc2589a2642a508bbe99ecd623583f167d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10451/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +160％, 1턴 지속. 적에게 자신의 공격력 180％만큼 피해. 추가로 대상에게 자신의 공격력 4.5％만큼의 출혈 효과, 영구 지속, 중첩 가능. 대상에게 자신의 공격력 130％만큼 일반 추가 피해.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2267927410b4d03138e1caff699813a3d789a8889e0f590fff121dcb1d9a04e0"
+      ],
+      "observation_refs": [
+        "d90cb1f99729f9faf37a0c7fa1b4f61515c8822da26632ede11da65077b19433"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "1",
+          "180",
+          "4.5",
+          "130",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf82158ec485ff3af9d7f2a0eab7072b1947964d1e0c1497d5eb578a6d6340b3",
+      "source_jp": "ルナストライク前、敵にバリアがある場合、敵のバリアを解除し、自身の攻撃+140％、1ターン継続。敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃4％分の流血効果、永続、重複可。対象に自身の攻撃120％分の通常追加ダメージ。\n[クールタイム：15ターン]",
+      "source_sha256": "186b57f2c600a9273885c26f9110e4dcd7847d1cf8db36a0b6718a0e3e292995",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10451/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 적에게 보호막이 있는 경우 적의 보호막을 해제하고 자신의 공격력 +140％, 1턴 지속. 적에게 자신의 공격력 170％만큼 피해. 추가로 대상에게 자신의 공격력 4％만큼의 출혈 효과, 영구 지속, 중첩 가능. 대상에게 자신의 공격력 120％만큼 일반 추가 피해.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2267927410b4d03138e1caff699813a3d789a8889e0f590fff121dcb1d9a04e0"
+      ],
+      "observation_refs": [
+        "fefd53026c8b2aed83f7cf3908429ced093eb73f38aa3bc649e6eb1d93aa88aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "1",
+          "170",
+          "4",
+          "120",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

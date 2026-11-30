@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ccb58743d3f0d5575b5886412fb7707ef210c6e7eb9e16b1cad6e30761cd868e",
+      "source_jp": "とりーと・ぱーてぃー",
+      "source_sha256": "8072fdc93526f59e55ecfd2bf56ee2235d60d4da6d42b2d09f6a7c354c140764",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11261/level:1/ability_name",
+        "ability:11261/level:2/ability_name",
+        "ability:11261/level:3/ability_name",
+        "ability:11261/level:4/ability_name",
+        "ability:11261/level:5/ability_name",
+        "ability:11261/level:6/ability_name"
+      ],
+      "translation_ko": "트리트 파티",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8072fdc93526f59e55ecfd2bf56ee2235d60d4da6d42b2d09f6a7c354c140764"
+      ],
+      "observation_refs": [
+        "00c033ddea800e4291081110538212887718b1810f789f04d7f6a44cfb372ccb",
+        "0736aa5ad2000d909465bc0794d62b755f9fafcaef010175c4a8dda01c7cdaf6",
+        "51995d8dc6800b86ab3783b97aa229c0241c806b5524d6d2b7c1e90c06fe2af6",
+        "9847b28031aedaadaefe7d47a4f4aa1547b0ac4079bdbfa7bf25984f21cffe14",
+        "ae7a248afe1165eeaa42bb201866529d9c8df2e4dc3fcec8da3f5a0a8e719fed",
+        "b4dd793eb7f1c9eba285e32a65e4a267885f29fbe44e4c91a8ea1eb30138f205"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "09e436126450e20aaaa2c264560bbc3fa0665419807a0ae0f180adb2862da2f6",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の最大体力40％分の通常追加ダメージ、味方ディフェンダーの数に応じて同ダメージ追加。自身と味方ディフェンダーの体力を対象の最大体力30％分回復。\n[クールタイム：30ターン]",
+      "source_sha256": "58dc0d24eb07fe1731106c1d99d2e47bcd4deed2edfca9c88b9fef97d66949ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11261/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 자신의 최대 체력 40％만큼의 일반 추가 피해, 아군 디펜더 수에 따라 동일 피해 추가. 자신과 아군 디펜더의 체력을 대상 최대 체력 30％만큼 회복.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0270ced46c532fe655cbef0d963112fd3ead4d611a93124599c7b029a8109985"
+      ],
+      "observation_refs": [
+        "f9ab043796d33780006b7fef83ccb4e9af924bdc2b735ba65b848e512fc153be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "40",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b885afec1a7e7b9cbb8038c45f91cd9ee958a9f79c3883902053f28fc12f13fb",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の最大体力32％分の通常追加ダメージ、味方ディフェンダーの数に応じて同ダメージ追加。自身と味方ディフェンダーの体力を対象の最大体力24％分回復。\n[クールタイム：30ターン]",
+      "source_sha256": "35b9423f840ca0e5adddaed2690ec6970b06ba06d797c8669164e9b2e9c2ebe6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11261/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 자신의 최대 체력 32％만큼의 일반 추가 피해, 아군 디펜더 수에 따라 동일 피해 추가. 자신과 아군 디펜더의 체력을 대상 최대 체력 24％만큼 회복.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0270ced46c532fe655cbef0d963112fd3ead4d611a93124599c7b029a8109985"
+      ],
+      "observation_refs": [
+        "2eeec0bc9c6e8394952b606331dcd30da276f6fda6e93e6956be74beb6c66c98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "32",
+          "24",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "419f4a063eb8c8029aaef46b32616672699d34c0841f5b21ad64fa6a5c9e451e",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の最大体力36％分の通常追加ダメージ、味方ディフェンダーの数に応じて同ダメージ追加。自身と味方ディフェンダーの体力を対象の最大体力27％分回復。\n[クールタイム：30ターン]",
+      "source_sha256": "a306390ad2c9f9c445bdae2473ad9066bd3449ff556543e3df853011fefa7514",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11261/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 자신의 최대 체력 36％만큼의 일반 추가 피해, 아군 디펜더 수에 따라 동일 피해 추가. 자신과 아군 디펜더의 체력을 대상 최대 체력 27％만큼 회복.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0270ced46c532fe655cbef0d963112fd3ead4d611a93124599c7b029a8109985"
+      ],
+      "observation_refs": [
+        "33c66d239c3f2c475df809912e42cf29beec4e0ed842da6e3a96de494ed7ffe1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "36",
+          "27",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ae292a28fc2dd80dc2cb21a3929dc60247a468ee23a39e07647a5e3381c622a5",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の最大体力24％分の通常追加ダメージ、味方ディフェンダーの数に応じて同ダメージ追加。自身と味方ディフェンダーの体力を対象の最大体力18％分回復。\n[クールタイム：30ターン]",
+      "source_sha256": "270d288c5befa0f1f210ced028ebc632eb7aa1777340e4c833bb09d1c79f8ace",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11261/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 자신의 최대 체력 24％만큼의 일반 추가 피해, 아군 디펜더 수에 따라 동일 피해 추가. 자신과 아군 디펜더의 체력을 대상 최대 체력 18％만큼 회복.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0270ced46c532fe655cbef0d963112fd3ead4d611a93124599c7b029a8109985"
+      ],
+      "observation_refs": [
+        "4f3ea2ebb1c1b24eede0a632e9d16c20b6dbafe07ff308012eb560874647ff18"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "24",
+          "18",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "af087b74f47d127dc16b7760079d4b49416ba4bc1169e502e63fb288ddc58add",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の最大体力20％分の通常追加ダメージ、味方ディフェンダーの数に応じて同ダメージ追加。自身と味方ディフェンダーの体力を対象の最大体力15％分回復。\n[クールタイム：30ターン]",
+      "source_sha256": "24ea0c4d5c4f715f2759bc81b4045982b9be338fdf1ebc9583927fd8943a355b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11261/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 자신의 최대 체력 20％만큼의 일반 추가 피해, 아군 디펜더 수에 따라 동일 피해 추가. 자신과 아군 디펜더의 체력을 대상 최대 체력 15％만큼 회복.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0270ced46c532fe655cbef0d963112fd3ead4d611a93124599c7b029a8109985"
+      ],
+      "observation_refs": [
+        "7d4542948066c9b310a54fd5c9d9957a883d8d4146eec4f56fe19f23714c0b5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "faeead19af1b561f27df4b62a0deb5ff50fcb0487a939fc6b9f28b2553e37f77",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の最大体力28％分の通常追加ダメージ、味方ディフェンダーの数に応じて同ダメージ追加。自身と味方ディフェンダーの体力を対象の最大体力21％分回復。\n[クールタイム：30ターン]",
+      "source_sha256": "d4e585387d1f9dafacd13eef11ed5be46c24b11ca85679275a312bd46b837ec7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11261/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 자신의 최대 체력 28％만큼의 일반 추가 피해, 아군 디펜더 수에 따라 동일 피해 추가. 자신과 아군 디펜더의 체력을 대상 최대 체력 21％만큼 회복.\n[쿨타임：30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0270ced46c532fe655cbef0d963112fd3ead4d611a93124599c7b029a8109985"
+      ],
+      "observation_refs": [
+        "e19a42ee9fb58364328f3400292d50b582982664a01cade7ec2d155e4a0f2bb8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "28",
+          "21",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

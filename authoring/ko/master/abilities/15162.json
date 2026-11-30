@@ -1,0 +1,977 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b5c757ded4bbbc5fc772e329ef3063fd8e6e635e5f988c9e306fc8dcc32c660c",
+      "source_jp": "フィフス・インタラクト",
+      "source_sha256": "7431b776d00354106dd09a8e933bb3668e9463e0ac587325249d45d24d173e8e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15162/level:1/ability_name",
+        "ability:15162/level:10/ability_name",
+        "ability:15162/level:2/ability_name",
+        "ability:15162/level:3/ability_name",
+        "ability:15162/level:4/ability_name",
+        "ability:15162/level:5/ability_name",
+        "ability:15162/level:6/ability_name",
+        "ability:15162/level:7/ability_name",
+        "ability:15162/level:8/ability_name",
+        "ability:15162/level:9/ability_name"
+      ],
+      "translation_ko": "피프스・인터랙트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7431b776d00354106dd09a8e933bb3668e9463e0ac587325249d45d24d173e8e"
+      ],
+      "observation_refs": [
+        "040765dc2cc163e4f9e876ada2ff0f348187bdb6a43b4fb526a38394da7f75ad",
+        "1150de37756ea5f212ebb85952603f37f445a92b7a539806831244b80393b521",
+        "164b1b6100d720e4ea330e9d6391b61231dbe5626a2dec31f406ff5b7b47db5d",
+        "294f7c215a2a559ddc50d5df7d872010342eb9cda3f07f0ac41710777f8c597c",
+        "403e4a593ae9aaaf24a8784dcea37e0790ec062d8aaa2b6a9e4905b7adc4d31a",
+        "5f49370a548a1777ac9f7241a8f2136521646c8937b33b395025188c4980dc37",
+        "9a39624ae9ac1a1adfb76b59ef2c1feb93a04fcd965cb969d33fd03557c8802e",
+        "d427aa9d721a5caf43e7fa8e4a52d085ada9592110df59c9894eac18ed886580",
+        "e50c011ea79fe735bd66265eb6b67d1faecb4a3b7af859940863a7967f7b09eb",
+        "f97ab7bc85d2ec9a6ec3e77174d830b607071e2688db8ada95eb781d8d25bb5b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f587dfb501aae0ca908aa55c003f4bd268fca3451403f62b36c0d79c0e50992d",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+20%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを18ターン短縮。",
+      "source_sha256": "237d18ebb67efe8271f28347a1781365ab25e87eb43a17609c2d1409db34ed20",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+20%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 18턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "2395a53ddc1e9912d9deba957dfbb768cc1607fb0faf9c45c17b8f8e2f320b99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "50",
+          "18"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a82e107c5eb56446664a7c1349d4e897c4820a33ba2a4f60cf9fcc0b5909d60",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+9%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを12ターン短縮。",
+      "source_sha256": "50b5da1941ac8ae5f5288596ae242ba0fbc0173d5501613d42bdba86f04ba69a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+9%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 12턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "15004f1c9a608e7d97a9b1a8db4ad5b325eff479eebdc3fcf21fda61d1527999"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "50",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4bd20db7fe05149867056d8dec8fb82d53c188f138538e7337a7a74e7dd59b5a",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+8%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを11ターン短縮。",
+      "source_sha256": "1758108d4812e61ca885eb6f8bf4ac5ddf60d8bf08948ee09ed1c50a431d699f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+8%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 11턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "152d0bcc1fd3c232a6d035d66c738033a5c307a89da5dedcffadc73c014f8fc8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "50",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1bc389da8bd2ab0d210bbfa9a5bedf55dcebddeb1fe92694f846ec402310146",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+14%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを15ターン短縮。",
+      "source_sha256": "d8810d469db1f75ae4e1ca658ecc277192804f21a7c567c4ad2a69e19a04ea2c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+14%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 15턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "5ce87a13e71a7e2c071107e1e725dab635a88e6e7c59e411628a44a74a90fd9f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "50",
+          "15"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6af70a67bd17b290f367c4cb9e407b998fa5541e43595756f35efab62ddee281",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+18%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを17ターン短縮。",
+      "source_sha256": "bf49fa4e43b0bf65b530148303b5a9e2b706b6e927fd0d1912b28f9d210114e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+18%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 17턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "66189d215bd751e0e881db572b020c2b2d6f0080e3eb944de42a9a1d77deac46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "50",
+          "17"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "579e06464250437f6d9b7d260e9e70a7c5aabfad8612dc238318ebb370cd259a",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+7%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを10ターン短縮。",
+      "source_sha256": "d441f69621583e77d447771b9650fbe49aef9131b2f8934adf4e5a715f533d9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+7%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 10턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "6c81d3aed51ccae04eb8c0f914faeaac9926d55f2dcbe4bb2384d59caf77eddc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "50",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b403bf33c86ad97ce29bea38f7f3ef7f4e473e2b152907bf835c94e5f3fa5502",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+5%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを9ターン短縮。",
+      "source_sha256": "3d9afab03d529cac882fd0ea9c60babf7bd5c2d75f2339a944f188b2a1ec4e4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+5%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 9턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "89cc63c1f49852a2273160294ba462a360062a197a72caf3d9933ad1249b1ddc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "50",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e23a08142e74d38dcb4d9b8257f72de529c9b2ba34771ade42762541fcdcb939",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+12%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを14ターン短縮。",
+      "source_sha256": "17c8738368860cfc5d87bee94be97756a3c359a8c40b82b8f38d36462eb56942",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+12%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 14턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "a1ede84eba865c3a292602952bef2255f781c8262d28e86fee9b829974d399b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4065f307f4faacebedd3c481b96dc613738eac3b8bd263e55799e2df1ae4143f",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+10%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを13ターン短縮。",
+      "source_sha256": "dd98f570371ff719086f1aaf31b35e868d5f0304ffbd60c40e4fcc94659f5d4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+10%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 13턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "c5f6c3915ec87ba8a0c80b54febc31c28d106668aaf51c0a78d323b100721c52"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "50",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28d95458649a22486c5eb49aa792f1f06f039b134d3dcdc53911c87825dc0421",
+      "source_jp": "戦闘開始前、下記の効果を発動。\n・味方の最大体力を+16%。50ターン継続。自身が戦闘不能になると消失。\n・味方全体のルナストライクのクールタイムを16ターン短縮。",
+      "source_sha256": "78d07a952af58e75dda65e16bb409231394863aa89032e32e02f3f83bf7751cb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아래 효과를 발동.\n・아군의 최대 체력+16%. 50턴 지속. 자신이 전투 불능이 되면 소멸.\n・아군 전체의 루나 스트라이크 쿨타임을 16턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "164f447eab030d06cc9b48525204da1c93937bc68c6d0bf486c6fe4ba613fe2a"
+      ],
+      "observation_refs": [
+        "ee8430f239fa1ca355c4c3b8c249f40a766f74bc3439d4f2c572ac2a0c284cc7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "50",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86b5e883f28965cb4e8d517233b9da6e0759c3374ed98c8e0071c8b47a494d03",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+30%。10ターン継続。\n・味方全体のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "8b479317709a3754a7c7e2b326c46da65ea432aef5946e967c485d1df78cc9d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:1/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+30%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "2c23370c72f43e43311d38e1d87500b9e13cf66b942add287a6e66ad9281e3b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "10",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d48cd1e47f8057001f23f5fe654d3bd5fa0bc88d0089a7c88fd67074d70dfda7",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+60%。10ターン継続。\n・味方全体のルナストライクのクールタイムを12ターン短縮。",
+      "source_sha256": "92e7ca0616e9182ef91321b899f30044b829b5305fffd5e809997020f283c942",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:6/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+60%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 12턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "2cc2e981f8545940483255816e20af781a24108620beb6cbb4f27204823ddf6c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "10",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "22973ce3414c7433e6cada69300efd06b0c1aabcf2df8f6af70d8be35484fb92",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+70%。10ターン継続。\n・味方全体のルナストライクのクールタイムを14ターン短縮。",
+      "source_sha256": "2ba2291509631b6ebf64e3fbef540575793c40e45768e7fecc3009db21330884",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:7/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+70%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 14턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "32cdf69ffb1294d687ef3c7281b3dffe206cb935a53720cc5a1d79ebd5d0904f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "10",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "88bb93470642d6908eb9ea9ba9e392cf45cb56480da25b26c5c459176d119115",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+80%。10ターン継続。\n・味方全体のルナストライクのクールタイムを16ターン短縮。",
+      "source_sha256": "99af1ac8a4d92db3a7da565e9d37c4aa4557b3fe2731f290300573e89b68f8a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:8/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+80%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 16턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "37985cd63bc596b553f985bf2c622e22edbc2b02b4321e65d91a1a51c1b63668"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "10",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9ff359eb5fc6f02e3a9537610fb087d78516364fd0d039d298b3a87ebfd022d1",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+100%。10ターン継続。\n・味方全体のルナストライクのクールタイムを20ターン短縮。",
+      "source_sha256": "11c8370dd856dbd868fec1fe2ef990473cfd37bfdf6376681ecf0785465b4442",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:10/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+100%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "6aa5c48295c78b91384bbc0166f328a8df198acf190b78a8e4bd5b40643e5e79"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb8e28c7bc8602d680a58280f5ab6ef479e144087e914c9e91f857b312af7893",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+45%。10ターン継続。\n・味方全体のルナストライクのクールタイムを8ターン短縮。",
+      "source_sha256": "f511611cc5a19f3a549e017f7fb538aace6d2fd4f5f64e14b3d1944e34005694",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:4/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+45%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 8턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "861afe8bf527f263ffcca8f82193e22ba4ff7c4fce88533304c4103a391f3d96"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "10",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c19ff7b30503d41919dcb6f636b78bf8bb314450ababdd17fcc80a63ce70c117",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+90%。10ターン継続。\n・味方全体のルナストライクのクールタイムを18ターン短縮。",
+      "source_sha256": "88fa1253f6b235da84e5e7308544a09a0dc3535f3890fa5f0d822f28381264ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:9/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+90%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 18턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "de69123ea59dfb9e2e5cfee5e6b17bb6234ec83e107bd7342146ff8bffb8b22b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "10",
+          "18"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9ac0028ffaea2e44f5da04371ee85872e9ebac51220c0c14497b37c7b038967d",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+35%。10ターン継続。\n・味方全体のルナストライクのクールタイムを4ターン短縮。",
+      "source_sha256": "74303538d961f5b481faa71451a125ea69ba22c2507741398efd762dbcd675b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:2/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+35%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 4턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "e115e4e973bdff2596c016ced7a661aa0c807b0bd08263fa6ad4e387fd0f774a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "10",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f6bcdf7906495663b925086c2e722e87eb7c62f7d2f3e9e9051eadd9d4e1cf2",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+50%。10ターン継続。\n・味方全体のルナストライクのクールタイムを10ターン短縮。",
+      "source_sha256": "bbda98d0e0f1de7545744c8f9e0357773fd492f7c74e59c70ae310d2136e286a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:5/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+50%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 10턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "e1bbfca9c2827bd3f114a89887dfcb801db12c7b60db23613f83969e0c824e74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "70304f9fd4673d3588e23e0c41cfbed82c038baa9774a722b99866a4c061113b",
+      "source_jp": "自身が戦闘不能時、下記の効果を発動。\n・味方全体の攻撃を+40%。10ターン継続。\n・味方全体のルナストライクのクールタイムを6ターン短縮。",
+      "source_sha256": "444851c8668e3bbd375cb40750fe2eb4525326775c214006b3c7d3d06dfc9fb8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:3/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능일 때, 아래 효과를 발동.\n・아군 전체의 공격+40%. 10턴 지속.\n・아군 전체의 루나 스트라이크 쿨타임을 6턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f7a03778ab70f89ce1f3f7ca852dcd481f3cd289331fdd76f8215b27dc1ddba9"
+      ],
+      "observation_refs": [
+        "e7d588b1de5ac56d5b894dd820ea9055fbf6b5174ed6db0c7d2e292b2421098e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "83d6e429a9be07fde16186d2fd2e10fd6aadff9e6dec1dad21ec877e629e88f9",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の22%分、対象の体力を回復。\n・支援対象の攻撃+60%。14ターン継続。",
+      "source_sha256": "dab0d7931453349ca78bc031826590cab553c22ed34df8ef59720e4a0e9c95a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 22%만큼 대상의 체력을 회복.\n・지원 대상의 공격+60%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "01622363a94c5e1407cede9fb87970168a3483d4b911fab82e547b8cae3a184f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "60",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3baf871e995f9a5e361cd5a500fc144722d9e4acf70d4dfa5ad6424c1c4f5f8c",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の30%分、対象の体力を回復。\n・支援対象の攻撃+70%。14ターン継続。",
+      "source_sha256": "1599452162821e5dd36afaf6ee71cea297aa615370795076b83deddaf422c293",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 30%만큼 대상의 체력을 회복.\n・지원 대상의 공격+70%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "9aa5ab454206edcf6d9edf95a2eab25bf03b421febef3011e54f861bbb9b2673"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "70",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "27513b9c0d43478c99feb1b7103d9e7765ab619c6433fa4b247262fb602d0ef0",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の9%分、対象の体力を回復。\n・支援対象の攻撃+40%。14ターン継続。",
+      "source_sha256": "24dab1d32b0a2aa2f28976de4443b7a6c417550c000065382c5baa4a5b3d05ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 9%만큼 대상의 체력을 회복.\n・지원 대상의 공격+40%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "1cdec72c7f40278e5d7b84e468765a30372d0a071cbd58271a67da2536202a8b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "40",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a13f85f71fde0d3121e87a1ce0012c081e7ddb792493278bea21afd1d78304c6",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の16%分、対象の体力を回復。\n・支援対象の攻撃+50%。14ターン継続。",
+      "source_sha256": "b21a4e2d04724f52bc462eae6bf8f1d4a0a8d919f9ac31bcf14738e96d3492e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 16%만큼 대상의 체력을 회복.\n・지원 대상의 공격+50%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "2bc4e87c1723936a36e7ff82bb0861d67117c151a7b3aac4cad172ae80dc5443"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e294d27d9edde3599bbcf46c7973f9bc93c66164dc889ce4bce5ebe3d636f594",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の13%分、対象の体力を回復。\n・支援対象の攻撃+45%。14ターン継続。",
+      "source_sha256": "64f0d011a82cdf18ef9cbd58371114de83bf92914d8d7f01c92bbe7185ec0c95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 13%만큼 대상의 체력을 회복.\n・지원 대상의 공격+45%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "523967f0ea8ff98c130cdb2072c9cbb9c4ae78416fc549df08d4c29f029937e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "45",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2706dea7e0b2d48fb9f9ebcba22586c43eae51373c052cb34b64b4e9ba2f967e",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の10%分、対象の体力を回復。\n・支援対象の攻撃+43%。14ターン継続。",
+      "source_sha256": "563f7f82c63320bf0af4426671a1e5b216ba5149f5c12cf64967269a2d2612c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 10%만큼 대상의 체력을 회복.\n・지원 대상의 공격+43%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "8c513477ab6029d6a33b38f4a86132106fdf8628c49e0008fb8ff6b0912a4ac1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "43",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a93d510d02a3946255fbca34d8560a4196c741a18e2be6b03ab78609b8ac52f",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の7%分、対象の体力を回復。\n・支援対象の攻撃+34%。14ターン継続。",
+      "source_sha256": "c157d5a17fb04994bef33e56f00129b0615a7d4b11c92c422fa049b0534914cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 7%만큼 대상의 체력을 회복.\n・지원 대상의 공격+34%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "96dc75bd0a8219cd76bf3b9ef1a597b47b2960de1f316235af4befe5c8e393c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "34",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ef21b612c47724e7cb16227d478d1aea86a5d4ce1aed4550b6e9d363b19aa2f",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の25%分、対象の体力を回復。\n・支援対象の攻撃+65%。14ターン継続。",
+      "source_sha256": "3ebbd28ee649d2db8a4f8d74085236ea59a8105b836cecb671f5b48436366285",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 25%만큼 대상의 체력을 회복.\n・지원 대상의 공격+65%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "9cadc0c9d5cca836e5b17bc8bf404d07d838f5c71a7375c8b0e44f73fe0ea291"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "65",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5af8cde436fa90448a7ca54b90d44fe5f73e2206f7e5cabb27ee06fea4eec877",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の19%分、対象の体力を回復。\n・支援対象の攻撃+55%。14ターン継続。",
+      "source_sha256": "c4a03704325e85ecadfc680f73ef370f588a15e0371887ef96fe2d589466c2ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 19%만큼 대상의 체력을 회복.\n・지원 대상의 공격+55%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "a33a70556ac597f0d969d81141d2f87e2ed7f606da29ca54f810adcaedfeaf21"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "55",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24eb4f377e746dd2bc6bfbe2418929930960996d0ba4dba756512c9cff236957",
+      "source_jp": "通常行動後、支援対象に下記の効果を発動。\n・対象の最大体力の8%分、対象の体力を回復。\n・支援対象の攻撃+37%。14ターン継続。",
+      "source_sha256": "70f1afc70393595bc9972d66f7c35b6a5dc6526ae6dd624d4aff403f129c1268",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15162/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상에게 아래 효과를 발동.\n・대상의 최대 체력의 8%만큼 대상의 체력을 회복.\n・지원 대상의 공격+37%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e22a181ab3b21aa70f364ad665d70e824e28313e783d8396c68045d7f4968cac"
+      ],
+      "observation_refs": [
+        "ba7b4fe7b00fa1c9a7a6d0ecde6f02b136c4a2c5ec0ed675091169ef0907db92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "37",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

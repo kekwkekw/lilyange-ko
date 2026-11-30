@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "149f75ea0190728c1d843fb233ae0f361606e6bba3f3452e9ae7b72fd7e83c6f",
+      "source_jp": "墜魔刃",
+      "source_sha256": "a958c855c3e59c996fd9929cdf6f85eb8c68535352a93ba2a36efc92df4eb2fa",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12021/level:1/ability_name",
+        "ability:12021/level:2/ability_name",
+        "ability:12021/level:3/ability_name",
+        "ability:12021/level:4/ability_name",
+        "ability:12021/level:5/ability_name",
+        "ability:12021/level:6/ability_name"
+      ],
+      "translation_ko": "추마인",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a958c855c3e59c996fd9929cdf6f85eb8c68535352a93ba2a36efc92df4eb2fa"
+      ],
+      "observation_refs": [
+        "213c741d9aa50767ded3b5b7af15138328980d7784a998ca008316ef9851ebe2",
+        "4e5c1add94009c1ccd8f31c23861751773fbd290b3b0efaff0b575922247c00a",
+        "7622a3e67031d46153e8dacbfdc3966428314341b27110d547deba4f4dec5933",
+        "aa2cc5498a05d49a6898289a8cdc55d9a2b8a48be401bc8c292ce584d8a0c9db",
+        "c8b8b4fe18a8a2fedef9392a8d4ad9af3271c9fb313162eed11f370b0cb75716",
+        "d24be93b0191e41188e874cb5615a861ed71bda90f286a1fdca90611082982ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "511244a99bab1461235cc6ccc6b9ecb8f6fcb9095261b7e6b9cdb46aea9a293c",
+      "source_jp": "敵のバリアを解除し、自身の攻撃200％分のダメージ。さらに対象にストライカーとシューターからの被ダメージ15％上昇効果、12ターン継続、自身の攻撃150％分の貫通追加ダメージ。対象がマジシャンかアシスターの場合、さらに同等の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "65da1b6e5b227d63a57cd9edaa352aa8a944ebe3f430399728f2cf4a61600495",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12021/level:6/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 해제하고, 자신의 공격력 200%만큼의 피해. 추가로 대상에게 스트라이커와 슈터에게 받는 피해 15% 증가 효과, 12턴 지속, 자신의 공격력 150%만큼의 관통 추가 피해. 대상이 매지션 또는 어시스터인 경우, 추가로 동일한 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1bf433150d11db35273644ece3fa6907ba3e92973991c2e343120e40e7905f2"
+      ],
+      "observation_refs": [
+        "135eba6fa9b4d2303af89119171414ef2b88ae07b18b59e60d18dd4a590f8026"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "15",
+          "12",
+          "150",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "26aa2b78d258651f5b589f23dc755277ad794410e96f2a31cd5ad937562d1945",
+      "source_jp": "敵のバリアを解除し、自身の攻撃180％分のダメージ。さらに対象にストライカーとシューターからの被ダメージ12％上昇効果、12ターン継続、自身の攻撃120％分の貫通追加ダメージ。対象がマジシャンかアシスターの場合、さらに同等の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "30b9d4ac7dc3da3d2a3c2adbb73d04cd29d769485fbf6340a0b31d52f232609e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12021/level:4/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 해제하고, 자신의 공격력 180%만큼의 피해. 추가로 대상에게 스트라이커와 슈터에게 받는 피해 12% 증가 효과, 12턴 지속, 자신의 공격력 120%만큼의 관통 추가 피해. 대상이 매지션 또는 어시스터인 경우, 추가로 동일한 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1bf433150d11db35273644ece3fa6907ba3e92973991c2e343120e40e7905f2"
+      ],
+      "observation_refs": [
+        "582e3155fc4ae9be89e92a5f5d6ac88ed3ae26e547d4a6d4cc3dd4ebfdc0e0f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "12",
+          "12",
+          "120",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c6822a67499f2f4c15f8596871bb6ee09fdd0504e02b34e526d97fedc6b4874e",
+      "source_jp": "敵のバリアを解除し、自身の攻撃160％分のダメージ。さらに対象にストライカーとシューターからの被ダメージ9％上昇効果、12ターン継続、自身の攻撃90％分の貫通追加ダメージ。対象がマジシャンかアシスターの場合、さらに同等の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "45dd98d74a448593d75a16ac67c56042f2cfad35a1734d674a8c21f7d2fd06a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12021/level:2/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 해제하고, 자신의 공격력 160%만큼의 피해. 추가로 대상에게 스트라이커와 슈터에게 받는 피해 9% 증가 효과, 12턴 지속, 자신의 공격력 90%만큼의 관통 추가 피해. 대상이 매지션 또는 어시스터인 경우, 추가로 동일한 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1bf433150d11db35273644ece3fa6907ba3e92973991c2e343120e40e7905f2"
+      ],
+      "observation_refs": [
+        "6c84336da793372ef44600bc51da5f3ea8600d7fd187e260911ec39e87ffd170"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "9",
+          "12",
+          "90",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "882bb726c09078fca8525c8abc55f7d515359106cf36aa3be1e96e95c4b56bdb",
+      "source_jp": "敵のバリアを解除し、自身の攻撃150％分のダメージ。さらに対象にストライカーとシューターからの被ダメージ7.5％上昇効果、12ターン継続、自身の攻撃75％分の貫通追加ダメージ。対象がマジシャンかアシスターの場合、さらに同等の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "c3fabb1a471b698ccbae192e13c48203dff313bf2b886a48716b2813e7d8bf95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12021/level:1/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 해제하고, 자신의 공격력 150%만큼의 피해. 추가로 대상에게 스트라이커와 슈터에게 받는 피해 7.5% 증가 효과, 12턴 지속, 자신의 공격력 75%만큼의 관통 추가 피해. 대상이 매지션 또는 어시스터인 경우, 추가로 동일한 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1bf433150d11db35273644ece3fa6907ba3e92973991c2e343120e40e7905f2"
+      ],
+      "observation_refs": [
+        "7163accae91bca6e8a3fa0a90c2f57dae869d2bbdd6d858240d6beae37ad6e19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "7.5",
+          "12",
+          "75",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "edbb9e30d36cf419b5d633abbe946655f9375ee75fdca88e64077796b98cff76",
+      "source_jp": "敵のバリアを解除し、自身の攻撃170％分のダメージ。さらに対象にストライカーとシューターからの被ダメージ10.5％上昇効果、12ターン継続、自身の攻撃105％分の貫通追加ダメージ。対象がマジシャンかアシスターの場合、さらに同等の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "11e5a4a2db77efd77158cfd707581b16820371bbdf635f41030f16e08e81d791",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12021/level:3/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 해제하고, 자신의 공격력 170%만큼의 피해. 추가로 대상에게 스트라이커와 슈터에게 받는 피해 10.5% 증가 효과, 12턴 지속, 자신의 공격력 105%만큼의 관통 추가 피해. 대상이 매지션 또는 어시스터인 경우, 추가로 동일한 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1bf433150d11db35273644ece3fa6907ba3e92973991c2e343120e40e7905f2"
+      ],
+      "observation_refs": [
+        "ba577172a83e072a083ae7973a1523ee1dd1e113dc5235a4230aeadd6ee3c3ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "10.5",
+          "12",
+          "105",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a450d63fbf89dda8038a19706714a38c28a9a6f303bac6e3fa8c3434a5ec9e0",
+      "source_jp": "敵のバリアを解除し、自身の攻撃190％分のダメージ。さらに対象にストライカーとシューターからの被ダメージ13.5％上昇効果、12ターン継続、自身の攻撃135％分の貫通追加ダメージ。対象がマジシャンかアシスターの場合、さらに同等の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "ffb07a1406bcf6e0978278c5549f6fa3cf475fd28561f0464c3d0e682e90798a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12021/level:5/effect_description"
+      ],
+      "translation_ko": "적의 보호막을 해제하고, 자신의 공격력 190%만큼의 피해. 추가로 대상에게 스트라이커와 슈터에게 받는 피해 13.5% 증가 효과, 12턴 지속, 자신의 공격력 135%만큼의 관통 추가 피해. 대상이 매지션 또는 어시스터인 경우, 추가로 동일한 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b1bf433150d11db35273644ece3fa6907ba3e92973991c2e343120e40e7905f2"
+      ],
+      "observation_refs": [
+        "be19e9c7867574c525a405db315f68b67d0d3c87ce1a87424ce4c0aa0338ce25"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "13.5",
+          "12",
+          "135",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

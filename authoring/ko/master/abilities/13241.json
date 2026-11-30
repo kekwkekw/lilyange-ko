@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9b290747848ce295b16ded5fa1550b5f7b503d5affd12f583ebe0e5d81bdc69e",
+      "source_jp": "わいるどだいぶ！",
+      "source_sha256": "68b51bef9787b520fc2d280246295e6c57cd414f6a31e825abe31afe7f7b1e42",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13241/level:1/ability_name",
+        "ability:13241/level:2/ability_name",
+        "ability:13241/level:3/ability_name",
+        "ability:13241/level:4/ability_name",
+        "ability:13241/level:5/ability_name",
+        "ability:13241/level:6/ability_name"
+      ],
+      "translation_ko": "와일드 다이브!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "68b51bef9787b520fc2d280246295e6c57cd414f6a31e825abe31afe7f7b1e42"
+      ],
+      "observation_refs": [
+        "11958930447e0dd488890f675cacb1a566906e9bb71a4728ef955263b068d68e",
+        "4f4a71f328d1bfb60d5068ff85297e72f6e9c51c640a9fa0d006ed16f1233cd0",
+        "6bc685e4631ad1587427388275bc78da575fd3aaea41e55d8b1086704c924207",
+        "8e2ac79fc0ba8171fa09078614c888f7a64595ddcbafbf5f8b5175175c0375d1",
+        "c3f316d614975ca57ea3369b162f81ffd8c8860a9a83cb3f7f6e9ca4f63e09ef",
+        "f80c26600e8dbcdf2b2edec6fb5dbfff51441d811a8bb45feefa76f3f58a784b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "10666da9a786e196b91611394d12ed61cb16ebbf46fca50e42ae43cf3794bf37",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n対象に防御上昇禁止効果を付与。対象がディフェンダーの場合、\n効果範囲が敵全体に拡張。7ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "4ad4acffb36022f6abbb9e080785224738a5b2369f390cb96e6f5c538ab05d98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13241/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n대상에게 방어력 상승 금지 효과를 부여. 대상이 디펜더일 경우,\n효과 범위가 적 전체로 확장. 7턴 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1208b74ed6568885919e5c76be79bd6ad1726a01dab5871c25f9c0557b2efde8"
+      ],
+      "observation_refs": [
+        "05b37f522dc4ec40dc6f25daa3111292f0617522c4e2b2d08f642037f19b466a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "7",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ec6fea715b11d122c8a86b768ad267bcf8b177f70454b2b845bf5092931204c7",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n対象に防御上昇禁止効果を付与。対象がディフェンダーの場合、\n効果範囲が敵全体に拡張。10ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "c7b38916775b4455a1e6022084c3ffebab4a60824bce0cdf2672d30d080c5ec2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13241/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n대상에게 방어력 상승 금지 효과를 부여. 대상이 디펜더일 경우,\n효과 범위가 적 전체로 확장. 10턴 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1208b74ed6568885919e5c76be79bd6ad1726a01dab5871c25f9c0557b2efde8"
+      ],
+      "observation_refs": [
+        "32c2b70b151d84ef47c861793dad353cc28a06a99938806d8cc5e05169d5099d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "10",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1ce8e381e2e16cff0cb4e2d6c64c252ee381e99d458146f4df71566598d4b4e6",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n対象に防御上昇禁止効果を付与。対象がディフェンダーの場合、\n効果範囲が敵全体に拡張。8ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "1ed838fb8a11bdaee0bee5673e8d52f5c1051daa93265ae383739d33ba4d8092",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13241/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n대상에게 방어력 상승 금지 효과를 부여. 대상이 디펜더일 경우,\n효과 범위가 적 전체로 확장. 8턴 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1208b74ed6568885919e5c76be79bd6ad1726a01dab5871c25f9c0557b2efde8"
+      ],
+      "observation_refs": [
+        "615a0b36527e9f2465f975c8b172666d6085c4249f673588989fe939c195f458"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "8",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "549aedafb8e674d6f1f175ed15f9e9aa1b59a7234a7898f14b19bc435e22aec3",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n対象に防御上昇禁止効果を付与。対象がディフェンダーの場合、\n効果範囲が敵全体に拡張。9ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "6302a4127dd09bde2a25b201be35cae96cec9ced37dd7f030fd10f95f2aa17d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13241/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n대상에게 방어력 상승 금지 효과를 부여. 대상이 디펜더일 경우,\n효과 범위가 적 전체로 확장. 9턴 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1208b74ed6568885919e5c76be79bd6ad1726a01dab5871c25f9c0557b2efde8"
+      ],
+      "observation_refs": [
+        "9f4d2afe91e67e733259b0507b566d7d91d06fd07549cdc0a666eee1e17c0fa0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "9",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "25fe6282a7845132fc1e0c837017a45bb2a091231f953741df4f1e0b6d14a77b",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n対象に防御上昇禁止効果を付与。対象がディフェンダーの場合、\n効果範囲が敵全体に拡張。5ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "932bb7a0c2d29f9b892edfa3b60a6cc6cf995504d371c5efd290dfa9b564c181",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13241/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n대상에게 방어력 상승 금지 효과를 부여. 대상이 디펜더일 경우,\n효과 범위가 적 전체로 확장. 5턴 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1208b74ed6568885919e5c76be79bd6ad1726a01dab5871c25f9c0557b2efde8"
+      ],
+      "observation_refs": [
+        "baca821c643651a1ef4d995184021f2d4997d0540739a10a70f4ddca0ffad0fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "5",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ebfbecd9fde40db039815853e728f30b13e5fba8f803c28a7ad1660a320cc167",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n対象に防御上昇禁止効果を付与。対象がディフェンダーの場合、\n効果範囲が敵全体に拡張。6ターン継続。\n[クールタイム：22ターン]",
+      "source_sha256": "7fd4b26e485e811da66cccc86e79718338a245ce8077de6060ee5f1d7743c5bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13241/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n대상에게 방어력 상승 금지 효과를 부여. 대상이 디펜더일 경우,\n효과 범위가 적 전체로 확장. 6턴 지속.\n[쿨타임: 22턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1208b74ed6568885919e5c76be79bd6ad1726a01dab5871c25f9c0557b2efde8"
+      ],
+      "observation_refs": [
+        "f9b0e86d4da9b6fa92db202102f47cada159f3f531c560533778ff92ab33de6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "6",
+          "22"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2aee22ce9f70479fe1a1a653f2318d079120a275caf068c449c8e8fefc77be42",
+      "source_jp": "おしおきよ！",
+      "source_sha256": "ec86487ef3d244b8e3129205ba246b167300b1c30c219299f3f900aed2218105",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10112/level:1/ability_name",
+        "ability:10112/level:10/ability_name",
+        "ability:10112/level:2/ability_name",
+        "ability:10112/level:3/ability_name",
+        "ability:10112/level:4/ability_name",
+        "ability:10112/level:5/ability_name",
+        "ability:10112/level:6/ability_name",
+        "ability:10112/level:7/ability_name",
+        "ability:10112/level:8/ability_name",
+        "ability:10112/level:9/ability_name"
+      ],
+      "translation_ko": "벌 받아!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "070931800074cffab633608dca88b84335effe5bd8bc2b104df4a6bc0e40a0d6",
+        "23e0602f95eccc5d5393a0045bfb639a79ccb6f477a547ee3356a69bac7b11bd",
+        "42c06db939edabce6e9d38a7cc546109e5d09637693fc26118a2109871335a6e",
+        "6fa05516ab86674b77782efbf7fef4b12623f21c3fcb91d2aa0aedc94d5e15ca",
+        "9f3b851b2b24e46d29bde57df17324837ba4a8ad733dbfc13494263cfbe54896",
+        "a4b3b681f87162974e874db19298a108306185dd254752f09ccdfed330702b2f",
+        "ad15e481dd8b5a947f0a7408f4ea70d77c7ae9972954b21d4f8429fc1fcbba34",
+        "b5fc527c9388ba9b80f0c1ba2c98491945b6393a3b1fdd2f3adaad292fe4450a",
+        "b9ba5e5e8ad1945b3970f68e7402b25350965a3c2835fc8f46fe4341769e74f4",
+        "ca7af930b0ec93f3dc4042395d670b98abeece4198d1bd4cb198598433bc034f",
+        "f75f615597e28c5d773056144ea57b5745f2e9367e655177833d33bcf616e2c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1fc990eb48b61dd7922a69e309bbb1581730a0c8a160b7da22144da0f0c3cd7f",
+      "source_jp": "通常行動後、敵の攻撃-8％、暗闇効果、5ターン継続。",
+      "source_sha256": "6210a9cb697f128a2f92e44f6f6097f7f21353f5a87b39700d70e5674207877c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-8%·암흑, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0ba28e84415675cbf7e48d30d3bced97e02b953039f0377d81bf009a3db8793a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "700fd5e6e4e001ad4d079045f835f8471b6ac2aecdd86f51cc490f2647045079",
+      "source_jp": "戦闘開始前、自身に攻撃60％分のバリア効果、25ターン継続。",
+      "source_sha256": "ea9587ff1293608db80dfa0ebc605290550b5cc8d560660c6a51bfe65c0526c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:2/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 60% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "681a9270d2cc857a37a877a7fbcd4dbb8949888aeb6afb7424104677b39d3959"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4cccb7548111662edc5013e06ecaecbe7a48dbed5ab36d4bfc4fbdb67505144",
+      "source_jp": "戦闘開始前、自身に攻撃50％分のバリア効果、25ターン継続。",
+      "source_sha256": "91c8097cf5f04636e0894a61c93e248f89f2104ed3131af2f7d2a32d9f5bce16",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:1/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 50% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "74a38863c2490508c82192b364ba945a1f4a040d64bb5d5fffa07dde1ddeccaa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12f90041433f8b109acc0e6f0147fbdf5d13f01c5e296e82f235a95e41afb19b",
+      "source_jp": "通常行動後、敵の攻撃-9％、暗闇効果、6ターン継続。",
+      "source_sha256": "d8e9cd6929a711689115776b6c8a9044dc10d8dac4ee9f6727bb470cc0a1d5b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-9%·암흑, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7e99a697229091799e8219e56d739bcf5e02d8a550cb2d9525b5d004ef6b1646"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "de40451022d54bb43791f24b346076f6b02921de713ea5c6c0b2dba8740af83e",
+      "source_jp": "通常行動後、敵に自身の攻撃8％分の通常追加ダメージ×5回。",
+      "source_sha256": "99117bb45c18c05d5dbdfcec528b3118d71dd2399a3c834118c6913c3a1ae416",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:1/effect_description",
+        "ability:10112/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 8% 일반추가피해×5회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "91da3dc6ac70d601f98f0a1f07f01d35b497349c6fbf33c6ded4972ac0484d97",
+        "94567b7131299c928e40e2745b05ed202217162a1eb1db5756a74581e6494580"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "90ed14e375735bc489e913658b6641f81431b5869a4637e76eca7e2723a20d85",
+      "source_jp": "戦闘開始前、自身に攻撃110％分のバリア効果、25ターン継続。",
+      "source_sha256": "1986819acbfd67a5c8bb47415087535c09ce3efa8917812139b0203f2e13de9b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:7/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 110% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "018bf5ea06c11e53b29c219e141eea98edce9e0c8eaba361c322a427fb26f93d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bc433c13456040e48781226c03a7b8a0b6b38252399cb5a399a6f92e136fa267",
+      "source_jp": "戦闘開始前、自身に攻撃70％分のバリア効果、25ターン継続。",
+      "source_sha256": "22715b76179dd80e2f73ec447472e2876d41b5d46b86aacc40687fdacbd70d42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:3/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 70% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "10f06c46fa6155d47fcb93c329d72904a08482634f6c22df5bb35b9e0f0b964e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "72176ec190410baa39d28f764d8e475c642821472bc9da984c4276273c103410",
+      "source_jp": "通常行動後、敵の攻撃-11％、暗闇効果、6ターン継続。",
+      "source_sha256": "95a60ccedc93993898230094278d56388a98f928e1e59888d28187b201d7c620",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-11%·암흑, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1ee741909bcc17841633f81b4142c34fbe35a934d6b9435d3406816c5481ca13"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7b37896291c16306608e5d40ab05794e6a9eb4a097079981e0bcbb7280fc2e0f",
+      "source_jp": "戦闘開始前、自身に攻撃130％分のバリア効果、25ターン継続。",
+      "source_sha256": "0d2c26449fc2090509fbeebf4c592a4c3fc93ca9a57af551b0ef4a8480889f80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:9/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 130% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2983df3aa53d5c895d2d778af9a86c0055ede6df35051b82dab49f20fbf5ffca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a447761387d286a4b0d839dc345583478f978399949a2f8635f8c13dcb4162b7",
+      "source_jp": "戦闘開始前、自身に攻撃130％分のバリア効果、30ターン継続。",
+      "source_sha256": "1ead117e6da0fc3b16fe662d6e6176fe1d928d3dafab77b6588d096b3a981c68",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:10/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 130% 보호막, 30턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "34782fdfe1c0e2c1ffd83b000537fbc19c39a55d368f8d659360dcd4fb4e4ed3",
+        "e33957b2382b93f09f3d73056eec3b6680a13d061e3e2e9fa711b6e06994634f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f954f591151e21f4abb49ae97b19a502e38076a31b6e5e6827b1c5ae274b41d3",
+      "source_jp": "戦闘開始前、自身に攻撃90％分のバリア効果、25ターン継続。",
+      "source_sha256": "7b193ee4ab11c3dacd258234554717ea4c00125112effdf9861c4d95ede80fb0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:5/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 90% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "37c7c52938d445380099ea50f95cb953de50e28c1d208b08d1ff01e8b5b94e0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "189ae288bfd033f6c00905882a519d7b1bda67c3a5860399ba8a67348d805864",
+      "source_jp": "通常行動後、敵の攻撃-15％、暗闇効果、7ターン継続。",
+      "source_sha256": "e63ccd7bb5a3236ef3e0c3a7d079ac75225c24c9f414f5d3dc517fa57f6a0413",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:6/effect_description",
+        "ability:10112/level:7/effect_description",
+        "ability:10112/level:8/effect_description",
+        "ability:10112/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-15%·암흑, 7턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5a0918a70e04560662565602f091c90dc329269187e93f07cd96d8a1e28eaaf9",
+        "606cd3d92b898a8cd95d797afd5651a9b09721ee663f02e8b6f41310eafc68b9",
+        "88f80f019d557149143be86be8db43302f7210af42ea05418fdf43ca81ce25ed",
+        "d1663ba48620cf041f1a1a1cbf419d82c4ea965d5edf979c87eb25332988014a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "98d71e1f464b17788937dab394d6c06a5bb14b384332673c2b242273e78eafa7",
+      "source_jp": "通常行動後、敵の攻撃-10％、暗闇効果、6ターン継続。",
+      "source_sha256": "709c018d9b0f1b3b0a0bc67da23c2a6d64f25217a95bc73576effba7ec1ec99c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-10%·암흑, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5d88f32814918075c44d9473db979b6fa57b1e741c59a239c87ede7b60e44760"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ad8f1e613e541b2fb846550b9b5d9086419d067f3e196394404940aa3069097b",
+      "source_jp": "通常行動後、敵の攻撃-13％、暗闇効果、7ターン継続。",
+      "source_sha256": "e1b82f3aafd3ff2e3827e2fe831c5fa7c62c3ffcb054f8582117ef34d267a9a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-13%·암흑, 7턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7ab039de9c8ebc5499d9b93f17a0602d9c2d769f501ca23b1df327cfe85633df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6d337153aa4fc0405ca36ebb8a255efc4abc50b2546a92838889e73445ba7306",
+      "source_jp": "通常行動後、敵に自身の攻撃11％分の通常追加ダメージ×5回。",
+      "source_sha256": "2d73cd80c12ef6546c02675145790611786ac5987250a80fdc29a401d010724f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:3/effect_description",
+        "ability:10112/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 11% 일반추가피해×5회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "86c5e5d608c689095f8fa8d56b7448ade73d88ed135f8f3a821b2680c85d552f",
+        "c9977aa37ff2ae6d9ed1fc86da5a06b6d0e7fd8e4add4f2ea0bb38cb514e2e5b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5edb5bc5c2d3dfd7f2f08826daa55aa482517bc0dd6729e3ad805e363600f7b3",
+      "source_jp": "通常行動後、敵の攻撃-18％、暗闇効果、8ターン継続。",
+      "source_sha256": "215d23a7bb4d42a3db6db3782293392f840751c759a0684583e639949123c308",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적 공격-18%·암흑, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8fd9aeb2531c19fc6e8b13cb00e82356b03e3fc3fa91d1b87eec576c875e9e55",
+        "942da35c644556944695e4e155e95a94ea6b828c90fef4e9f76b1a55c983564b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c5588f527156f0d0ab0e1f598718ec69fa04913b8b3727b549b44f8bffb1ec31",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の通常追加ダメージ×5回。",
+      "source_sha256": "5034752ec1b17a8287341d2f28c390775f3e7edd44ace290175466d8b93f9a0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:10/effect_description",
+        "ability:10112/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 20% 일반추가피해×5회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "91f458f282bf6670c93ac0d25ca9166db3d02a33d3b2d0387b451411af141e2f",
+        "a3d66ed2cc5b1abdb5b2b381473eb093c3a3b5a4aeede071e11098de8d97cdbd",
+        "d3c01b75b39d66c66252277afbc964f620a4c944b348b4c83978db1d215e9539"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "922118c32b93fc7e244024d090b634a1b082d9acf108167b3bb63b45925b9c95",
+      "source_jp": "戦闘開始前、自身に攻撃120％分のバリア効果、25ターン継続。",
+      "source_sha256": "faa5e5a7e727fb8e6b1e876e0814a134fc19e60bd6614c1dc4fcd92a2c6ad72d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:8/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 120% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "978c72dc2f86a55ab84c7e1e40655b9227468024abb8e19e8f8cda702f8551a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d94e0eab8c81e732930e42ce6d345010179876b2fec5fc7abfed28c11761560b",
+      "source_jp": "通常行動後、敵に自身の攻撃17％分の通常追加ダメージ×5回。",
+      "source_sha256": "127b10a5b12722212e0bdf38530a392dbcc21759e17e4248ea7547af9dae2c63",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:7/effect_description",
+        "ability:10112/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 17% 일반추가피해×5회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b001929b244c023f85521d02ea2baebc2e5bfbbc6a97e11ea74c5c81c819db2a",
+        "ef8cc7e29754816b75cfa4a7e8911aa52915d80bb40935dc2fb74db90640e4b3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8941f90fe2c276ffb2af0c9c6f3b83230553b17c2bef827a7aa5ec458509f1ec",
+      "source_jp": "戦闘開始前、自身に攻撃100％分のバリア効果、25ターン継続。",
+      "source_sha256": "e52aeccce21350b7191cd7a6240e811e50e4133fb727ff53cd6eeec8c28229ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:6/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 100% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b451041b675f375d4c1ad9c53f9b3d0eb41ddc8e8d7a2fb50d41ac0a6b82a020"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9aa8321e5c4e5e4d01fd56ed3047af73e598026596a39ad9c8e384de89b90614",
+      "source_jp": "戦闘開始前、自身に攻撃80％分のバリア効果、25ターン継続。",
+      "source_sha256": "9cdbe32eff0c979740ce22c464dd02673469c8f7038b2732bc795fa5c4366a53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:4/effect_description"
+      ],
+      "translation_ko": "전투 전 자신에게 공격 80% 보호막, 25턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "be01a18684ee39cd05ffc7a2028cd86f7f8c066d581e6fafdaf1807418b202e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a9aa7b85d5ca285be98c1e1b1282d5542373bbb4eef5ea4903cfea56a7642934",
+      "source_jp": "通常行動後、敵に自身の攻撃14％分の通常追加ダメージ×5回。",
+      "source_sha256": "fa930537e70f8e29b60e1347f925bda81ba5143ad65a81146e272cec576edcaa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10112/level:5/effect_description",
+        "ability:10112/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 적에게 공격 14% 일반추가피해×5회.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "be5b91b22f35a14acacf98b964bcec9e5dec2c3f0c8799f65d2b72bd0b6d41df",
+        "c6b84dfb4553289d60aa7a8b54800b5f37b450f69fd2a63b8c420a045943fcf3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5308fbb3434473497c783410536222ccbc8505e555b5d8deccac0a255b63a3d9",
+      "source_jp": "おしおきよ！",
+      "source_sha256": "ec86487ef3d244b8e3129205ba246b167300b1c30c219299f3f900aed2218105",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10112/level:1/ability_name",
+        "ability:10112/level:10/ability_name",
+        "ability:10112/level:2/ability_name",
+        "ability:10112/level:3/ability_name",
+        "ability:10112/level:4/ability_name",
+        "ability:10112/level:5/ability_name",
+        "ability:10112/level:6/ability_name",
+        "ability:10112/level:7/ability_name",
+        "ability:10112/level:8/ability_name",
+        "ability:10112/level:9/ability_name"
+      ],
+      "translation_ko": "벌 받아!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "070931800074cffab633608dca88b84335effe5bd8bc2b104df4a6bc0e40a0d6",
+        "23e0602f95eccc5d5393a0045bfb639a79ccb6f477a547ee3356a69bac7b11bd",
+        "42c06db939edabce6e9d38a7cc546109e5d09637693fc26118a2109871335a6e",
+        "6fa05516ab86674b77782efbf7fef4b12623f21c3fcb91d2aa0aedc94d5e15ca",
+        "9f3b851b2b24e46d29bde57df17324837ba4a8ad733dbfc13494263cfbe54896",
+        "a4b3b681f87162974e874db19298a108306185dd254752f09ccdfed330702b2f",
+        "ad15e481dd8b5a947f0a7408f4ea70d77c7ae9972954b21d4f8429fc1fcbba34",
+        "b5fc527c9388ba9b80f0c1ba2c98491945b6393a3b1fdd2f3adaad292fe4450a",
+        "b9ba5e5e8ad1945b3970f68e7402b25350965a3c2835fc8f46fe4341769e74f4",
+        "ca7af930b0ec93f3dc4042395d670b98abeece4198d1bd4cb198598433bc034f",
+        "f75f615597e28c5d773056144ea57b5745f2e9367e655177833d33bcf616e2c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

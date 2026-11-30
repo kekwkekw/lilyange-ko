@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e9dd9464993afe3784eec87c2bcea369dadec2a9069eb7f5cdededa679bc536d",
+      "source_jp": "アスピラケーション",
+      "source_sha256": "ace32d15843dc1ac4f1b0d88af20adee3f8a3986b7632ffd56e9e8e9b5ed4440",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13271/level:1/ability_name",
+        "ability:13271/level:2/ability_name",
+        "ability:13271/level:3/ability_name",
+        "ability:13271/level:4/ability_name",
+        "ability:13271/level:5/ability_name",
+        "ability:13271/level:6/ability_name"
+      ],
+      "translation_ko": "아스피라케이션",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ace32d15843dc1ac4f1b0d88af20adee3f8a3986b7632ffd56e9e8e9b5ed4440"
+      ],
+      "observation_refs": [
+        "0899a83e0963d0fd18dd1ef773e181c57fa3d551d53ae4a8f6ac1c25eaa39107",
+        "4784fe2eaabe0abe743944fcaf8871b01f0ebd047d1e33de5ff0e61cc6328abf",
+        "702c7b0d29b614ef6321d30b090d0d8794a55ba93856c084aa663382a292ff74",
+        "bd789f396f82bd7e298648636552570585f16bfc89fe6c851ed91c334cb2a87c",
+        "cdafab6ad4da31673a2ab15a550afb04951fd8e175e33183174ea7d5b869a124",
+        "cfbbe312ee7b39e9d3f9ec1e68603ed4817aebd81989276752dc4ea49325fc45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "06cfd6d0e482a669c6f5e8f91a374ba4a780a1599fd26ff74c0a6073e55f4edc",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n味方のディフェンダーの体力を自身の攻撃×25％分回復。\n対象が挑発状態の場合、自身の攻撃×50％分の追加ダメージ×7回。\n[クールタイム：50ターン]",
+      "source_sha256": "28485c37ea76d778727dca15a8ce1a4decb95f7bd59e9b672a31de5165d9e7cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13271/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n아군 디펜더의 체력을 자신의 공격력×25％만큼 회복.\n대상이 도발 상태인 경우, 자신의 공격력×50％만큼의 추가 피해를 7회 줌.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5512a8dfd13f02c00c1c46c234d700bbe6f56f231d516a5a8db5ba468e8d7dd7"
+      ],
+      "observation_refs": [
+        "0135851fb1cdb5d7c78506cbea1c64150de6571f52b34fd7927b969982b2ea16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "50",
+          "7",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "abc92746c5e77ba9cc2af2b9ac26e6686d2993a0703fbbcb05ae764a98208823",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n味方のディフェンダーの体力を自身の攻撃×55％分回復。\n対象が挑発状態の場合、自身の攻撃×100％分の追加ダメージ×7回。\n[クールタイム：50ターン]",
+      "source_sha256": "5b27513781d1c76a5e747a36f3162919f0a4694a93a0356ca7492159c1004c8d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13271/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n아군 디펜더의 체력을 자신의 공격력×55％만큼 회복.\n대상이 도발 상태인 경우, 자신의 공격력×100％만큼의 추가 피해를 7회 줌.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5512a8dfd13f02c00c1c46c234d700bbe6f56f231d516a5a8db5ba468e8d7dd7"
+      ],
+      "observation_refs": [
+        "5d34b96ecdce7ad167b9f63f5fb3501a52f5ff78a7f4e7b0268bb3342011510b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "55",
+          "100",
+          "7",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4cf7302c9a3d56e7e038354f428116b168281d891efcc60499c3aa1ddc238b8",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n味方のディフェンダーの体力を自身の攻撃×45％分回復。\n対象が挑発状態の場合、自身の攻撃×90％分の追加ダメージ×7回。\n[クールタイム：50ターン]",
+      "source_sha256": "3b18b9ddc689cbc02991baa6e4ec1c15d5d0984a306fc40526eb2c53d35c13b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13271/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n아군 디펜더의 체력을 자신의 공격력×45％만큼 회복.\n대상이 도발 상태인 경우, 자신의 공격력×90％만큼의 추가 피해를 7회 줌.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5512a8dfd13f02c00c1c46c234d700bbe6f56f231d516a5a8db5ba468e8d7dd7"
+      ],
+      "observation_refs": [
+        "6c140cb0f4e9d8b67e13d4589d6abefdc5e5d3c4365e992573ca56d154b3eea7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "90",
+          "7",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4cb7df983d43078f9579466676d54255851f0952fc390207467d0f6de7c5b3f",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n味方のディフェンダーの体力を自身の攻撃×30％分回復。\n対象が挑発状態の場合、自身の攻撃×60％分の追加ダメージ×7回。\n[クールタイム：50ターン]",
+      "source_sha256": "051a3c435b5cfaa91163c6d40cc1dedab74665a6a5e38d0accb87093bb780dbe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13271/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n아군 디펜더의 체력을 자신의 공격력×30％만큼 회복.\n대상이 도발 상태인 경우, 자신의 공격력×60％만큼의 추가 피해를 7회 줌.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5512a8dfd13f02c00c1c46c234d700bbe6f56f231d516a5a8db5ba468e8d7dd7"
+      ],
+      "observation_refs": [
+        "b61ed12b6c6d6c542f066b13eb53b36cabc0deb483418a65c77112fa23350c01"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "60",
+          "7",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "111c4f609104d39f19bbed6941c4a5234d63d3dd1ba48b1712cb88ff065955ab",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n味方のディフェンダーの体力を自身の攻撃×35％分回復。\n対象が挑発状態の場合、自身の攻撃×70％分の追加ダメージ×7回。\n[クールタイム：50ターン]",
+      "source_sha256": "f3ce661f2de5d369874e8bfb9f21da60507d094cb8ea3f51c261cf9da67a07c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13271/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n아군 디펜더의 체력을 자신의 공격력×35％만큼 회복.\n대상이 도발 상태인 경우, 자신의 공격력×70％만큼의 추가 피해를 7회 줌.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5512a8dfd13f02c00c1c46c234d700bbe6f56f231d516a5a8db5ba468e8d7dd7"
+      ],
+      "observation_refs": [
+        "b7a9711cc78d7cc4a0bab250b5387cb10a777a6813e59922f065f2c46279a0c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "70",
+          "7",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "60c0cbacb1e53328a11616c156e8d0fe8231e26b5f30eb73e1eee94b8bc9d03f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n味方のディフェンダーの体力を自身の攻撃×40％分回復。\n対象が挑発状態の場合、自身の攻撃×80％分の追加ダメージ×7回。\n[クールタイム：50ターン]",
+      "source_sha256": "8eeb4d38d130d0a970284915925e3d260da9b5a1ca19a214df756ef01ddcffb3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13271/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n아군 디펜더의 체력을 자신의 공격력×40％만큼 회복.\n대상이 도발 상태인 경우, 자신의 공격력×80％만큼의 추가 피해를 7회 줌.\n[쿨타임：50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5512a8dfd13f02c00c1c46c234d700bbe6f56f231d516a5a8db5ba468e8d7dd7"
+      ],
+      "observation_refs": [
+        "d871e6079e2919357c77804847b3f58006ea837e23f14f702948163e03c9ab18"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "80",
+          "7",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

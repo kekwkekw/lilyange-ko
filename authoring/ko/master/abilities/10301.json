@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "fcbc13e55612c0bab0bd3184378834ca6290d6b7b0c71513464b6e10692d4070",
+      "source_jp": "響き渡る音色にのせて",
+      "source_sha256": "52e0b9f6fd78ed1c86874c6339af5433734af16bb34796a18d100857e03d9637",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10301/level:1/ability_name",
+        "ability:10301/level:2/ability_name",
+        "ability:10301/level:3/ability_name",
+        "ability:10301/level:4/ability_name",
+        "ability:10301/level:5/ability_name",
+        "ability:10301/level:6/ability_name"
+      ],
+      "translation_ko": "울려 퍼지는 음색에 실어",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "23764ce24cff237fa52a3f22611556920c93038223f8257c661173408462f646",
+        "2663d07f14dc830a6732cbe803248e264e7de3015091d3d929a48e99bbc48396",
+        "3e2f44379561a2503a054a4474b53e3fce567e71b5a9b09d9a477ce1ce17c818",
+        "58efecd573db62eb488851f08c10d4c771e1ce112eeb5412f57547c85e556e9c",
+        "acc1d4761ba2d52a9a288f162174f164d1f6d3aaf4c7daad43dbf810a80ef080",
+        "c3a11988245a86bad93839626d60d834fe467fa33d8fac207071ec62c84bcddc",
+        "df3e164f1954eb568e4327e092850f3d96244845d8720267e6ee9feefec66a0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d8b8eaf943447b4d8f798f284271ba7c96f8765a413706da69c1767d6a007b30",
+      "source_jp": "響き渡る音色にのせて",
+      "source_sha256": "52e0b9f6fd78ed1c86874c6339af5433734af16bb34796a18d100857e03d9637",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10301/level:1/ability_name",
+        "ability:10301/level:2/ability_name",
+        "ability:10301/level:3/ability_name",
+        "ability:10301/level:4/ability_name",
+        "ability:10301/level:5/ability_name",
+        "ability:10301/level:6/ability_name"
+      ],
+      "translation_ko": "울려 퍼지는 음색에 실어",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "23764ce24cff237fa52a3f22611556920c93038223f8257c661173408462f646",
+        "2663d07f14dc830a6732cbe803248e264e7de3015091d3d929a48e99bbc48396",
+        "3e2f44379561a2503a054a4474b53e3fce567e71b5a9b09d9a477ce1ce17c818",
+        "58efecd573db62eb488851f08c10d4c771e1ce112eeb5412f57547c85e556e9c",
+        "acc1d4761ba2d52a9a288f162174f164d1f6d3aaf4c7daad43dbf810a80ef080",
+        "c3a11988245a86bad93839626d60d834fe467fa33d8fac207071ec62c84bcddc",
+        "df3e164f1954eb568e4327e092850f3d96244845d8720267e6ee9feefec66a0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a7a4e2b550b06e963aa3ac6aa403d5279c3323cf4be76e1fde328722b36dfb0c",
+      "source_jp": "味方の攻撃+50％、10ターン継続。さらにその味方に自身の攻撃200％分の回復。\n[クールタイム：25ターン]",
+      "source_sha256": "e2d04047871ef2cf5af589e79da49a22bc8b536c6e726b7c9d0fda5cea440bab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10301/level:6/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +50％, 10턴 지속. 추가로 해당 아군의 체력을 자신의 공격력 200％만큼 회복.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e40de9b3c2d74ec2d1fb8cc9a0be5bab3a978ae2c41500bba2697e06fcfcbb9"
+      ],
+      "observation_refs": [
+        "00f8ed8ebc46f1604c130f2c97c4294d59a4ec5e070bcc744d5de66f6f0e9d76"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "200",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fdac6c88f17dc0562112ec9188d057588ebc1173aeeb087cdd6046b7d16e2146",
+      "source_jp": "味方の攻撃+25％、10ターン継続。さらにその味方に自身の攻撃100％分の回復。\n[クールタイム：25ターン]",
+      "source_sha256": "c41e65038b9b632073ca06a607fe2d193f2d3194d831b0c29a6f6f483fa9183d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10301/level:1/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +25％, 10턴 지속. 추가로 해당 아군의 체력을 자신의 공격력 100％만큼 회복.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e40de9b3c2d74ec2d1fb8cc9a0be5bab3a978ae2c41500bba2697e06fcfcbb9"
+      ],
+      "observation_refs": [
+        "3da5ebef4ef1583d9f6c00f9ceaee9c47515d2c1a6bbab4a8c13e4658dd394ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "10",
+          "100",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5c98db6d6564b21d3a6087784a4896a32461f58998a95caf3a8ce9e4c67f3841",
+      "source_jp": "味方の攻撃+45％、10ターン継続。さらにその味方に自身の攻撃180％分の回復。\n[クールタイム：25ターン]",
+      "source_sha256": "9b90f415c51263dd4a9028929668f09173602e0f73686408ed918c765ae8a3b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10301/level:5/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +45％, 10턴 지속. 추가로 해당 아군의 체력을 자신의 공격력 180％만큼 회복.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e40de9b3c2d74ec2d1fb8cc9a0be5bab3a978ae2c41500bba2697e06fcfcbb9"
+      ],
+      "observation_refs": [
+        "474c8cc952bd55153f90259b8723aec62becaf94400453279cfaccf70f68dab4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "10",
+          "180",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f35a5b3bdb7dddd1c95f48cc16f759f923e488e4565c8416db7f6fc0719b3b12",
+      "source_jp": "味方の攻撃+35％、10ターン継続。さらにその味方に自身の攻撃140％分の回復。\n[クールタイム：25ターン]",
+      "source_sha256": "f38c1ce27bd65a67025b3d049221b9ee0966e3d9dbefeddc2c436cc47538f5f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10301/level:3/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +35％, 10턴 지속. 추가로 해당 아군의 체력을 자신의 공격력 140％만큼 회복.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e40de9b3c2d74ec2d1fb8cc9a0be5bab3a978ae2c41500bba2697e06fcfcbb9"
+      ],
+      "observation_refs": [
+        "6da4f9f283523bf7532f136b7881eff55dc92a64b67013eb81e48cb1518719f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "10",
+          "140",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f35628099e428e5e7e85f6dbed9d24198b4bb15a1a85a2fa7c9525796bfdf858",
+      "source_jp": "味方の攻撃+30％、10ターン継続。さらにその味方に自身の攻撃120％分の回復。\n[クールタイム：25ターン]",
+      "source_sha256": "3e6ceea01837e1febca036211d760c5ee1be47571f42a8132182948bb870445c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10301/level:2/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +30％, 10턴 지속. 추가로 해당 아군의 체력을 자신의 공격력 120％만큼 회복.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e40de9b3c2d74ec2d1fb8cc9a0be5bab3a978ae2c41500bba2697e06fcfcbb9"
+      ],
+      "observation_refs": [
+        "cc3d11c7e044965141a09c025fe909305f67fa3f49b6e48a8464d37be2bd9842"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "10",
+          "120",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aa9ab089711a93bee62b0ac6139ac197d55845827afdde83a7af94416d0af40c",
+      "source_jp": "味方の攻撃+40％、10ターン継続。さらにその味方に自身の攻撃160％分の回復。\n[クールタイム：25ターン]",
+      "source_sha256": "cfe0abf2d1963a96840e4255b9ed78e21bdb11a6e96f19a7ea43e39bc52ffabd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10301/level:4/effect_description"
+      ],
+      "translation_ko": "아군의 공격력 +40％, 10턴 지속. 추가로 해당 아군의 체력을 자신의 공격력 160％만큼 회복.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e40de9b3c2d74ec2d1fb8cc9a0be5bab3a978ae2c41500bba2697e06fcfcbb9"
+      ],
+      "observation_refs": [
+        "ede07e291e59bd19e0449b8cfae7432d567827e01b05ae4f0490fc9ff3ebf067"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "160",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

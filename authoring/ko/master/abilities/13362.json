@@ -1,0 +1,1049 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "918b361d02734cecf6ccf3498bb38fd483002577da4909c5b933851e7738bc0e",
+      "source_jp": "プライベートアイズ",
+      "source_sha256": "cd2804a7bb3f244c89c3711e6e3b03a8261bfa6f298574760aba4082a1a659bc",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13362/level:1/ability_name",
+        "ability:13362/level:10/ability_name",
+        "ability:13362/level:2/ability_name",
+        "ability:13362/level:3/ability_name",
+        "ability:13362/level:4/ability_name",
+        "ability:13362/level:5/ability_name",
+        "ability:13362/level:6/ability_name",
+        "ability:13362/level:7/ability_name",
+        "ability:13362/level:8/ability_name",
+        "ability:13362/level:9/ability_name"
+      ],
+      "translation_ko": "프라이빗 아이즈",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd2804a7bb3f244c89c3711e6e3b03a8261bfa6f298574760aba4082a1a659bc"
+      ],
+      "observation_refs": [
+        "060b11b4f6be1dd84c54e0fb342639c7d89b98a6d420f0ee5b4d549e99036f10",
+        "088dbd0344c54bfa36c6f6e7809f3012ec2cb4c1b2f22e539521beb4c9d7c5a0",
+        "0c6b3d431c128f8d1ddc067872807352b3cdcf882743f660f61a79e486ed25ba",
+        "1fbb1adee3bc07cbc18ef4a3b893c5153424d717040455a7091c6bcd31a7aab7",
+        "23ef5ffc57adcc9d35f243bb314d2335ddd47f6ea20e31c1b1028fa739c325b6",
+        "35804c2ced4be1f07255e244a7bf2b7ca77b2ccb9868c66afe4b4cc445dabd33",
+        "359c7f09ed268a8ddbe595b38e80133db475289ddb9122dd8cd02618d11e6ddc",
+        "38cecfed2bf73d6b697fb3383eb4d040f8b978294320a60b3ee1911241c7fb40",
+        "44fad617f06d01b54dff46e2183869a05734e7a403c5975c2531c3804f8962dc",
+        "7390bdc64ab458d5b3df8f016bbc6472d528d7b875f4cb1bc24c592146a4905f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e29533905f90850fe9f8fc25a434eaa5f45b7282a6903c0d1225339cafed62e3",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×24％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×30％味方ディフェンダーの防御がアップ。\n敵シューターの数×17％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "e2de33ee8d44871debf6612b86287e12a549168d21387684857a19a5647e1104",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×24％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×30％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×17％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "0559c5f4f8f2a962af7e6907c7407c02ea440c5017c23bbee56364cb190bfdce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "30",
+          "17",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "257ac89fc2b2aa8bf0ab3b07f80c155630ea40978b1dfb50040e19bab0862eef",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×40％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×50％味方ディフェンダーの防御がアップ。\n敵シューターの数×30％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "64bbe6366cb669b6e30c7dd1aeedc9620357effc876924d3314b9003f7ab2b4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×40％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×50％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×30％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "2431896eb269e4e8a834cb76c9ef9b653f864dfdc80014a8ef5d2798406b8b6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "50",
+          "30",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9c88301de45a8d48d3818630773bcc6c2faa014e41644797044cdc94f0512c29",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×35％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×42.5％味方ディフェンダーの防御がアップ。\n敵シューターの数×25％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "250cc957a69ae08777ef5bb3bac3ce795edd2bbfc8fc7732c65347a2fe003ac9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×35％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×42.5％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×25％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "56b92954d0b039e35c305af810cba240db5535e59bd9360dfc1f6a50df69b28d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "42.5",
+          "25",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "972c382f5a213db3e19c2fec14b5ba605e6b703b029f802cd3a9228bbb2768d6",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×30％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×37.5％味方ディフェンダーの防御がアップ。\n敵シューターの数×20％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "a6929dcf3ef938480db5e671d808e040f064f6e5a42373eba14f4e576ed4511d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×30％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×37.5％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×20％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "74961bf457d8ac08a39b39882afc55f518ba70e388d23648e753f044a95ca16e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "37.5",
+          "20",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e6cc564cf216530c83a08efa448cbc3da2165c8b9ce577b646489897b1d9761d",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×32.5％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×40％味方ディフェンダーの防御がアップ。\n敵シューターの数×22.5％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "4190005215f96f99caa9b35f59ee2f3ac2a458f08b3f07073e41f1a8ab4606d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×32.5％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×40％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×22.5％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "7586573a48cf719209bf1166c92fa12193a46bc98c00aadbf39311e0e978b9a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "40",
+          "22.5",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3de049138386b602b87835e28931d0d12b9e4beab3d8edfd33b49222a17f8ed1",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×22％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×27.5％味方ディフェンダーの防御がアップ。\n敵シューターの数×16％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "4e964522bfe211d56b0a478a809cedfa01c96ed24d976253918ea16a0f75767a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×22％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×27.5％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×16％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "83802d67980ff6f3161336ed10f13cb06060e1ed014373eee2bc8b29a3657a48"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "27.5",
+          "16",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "92025e597d6abe1af78e095eda3f4f8ec82dd33ac8440257d46c7989b0734ace",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×28％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×35％味方ディフェンダーの防御がアップ。\n敵シューターの数×19％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "1d8ef71c50404386f2cf3eac5276fa64067dc716124fc8f8d7447253b355adca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×28％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×35％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×19％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "a091db57b2667450e4356b3fac469496b01c549a2f790032ee7f8d2a7364f206"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "35",
+          "19",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de790783425f7695c596728f5c65ff60839c6a485e94b3f484fa627ae5c614e4",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×20％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×25％味方ディフェンダーの防御がアップ。\n敵シューターの数×15％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "2f941f3a28c1a3a05368f7e35326c06d68c0c54dac6e429754fde457081c24d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×20％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×25％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×15％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "a3db7bac1fe090f21071ea1fb770011a4e526c54ad9a7f6c94204742c8266a99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "25",
+          "15",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b04461c6b66678935d4c1de8707a965fed694a0929e01de4fadd4ba371e7ef83",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×37.5％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×45％味方ディフェンダーの防御がアップ。\n敵シューターの数×27.5％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "e4e76c7d40687cf0b4a1ca4b3634ae45490a053125291d3c6b3dd77889038a80",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×37.5％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×45％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×27.5％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "b3e1a9d9adab78777a84031c4848a8cc89803866b597a60f4d92b2131565440d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37.5",
+          "45",
+          "27.5",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d59bd8910060688e1c781e1878e6517d6f4428d6d4829e84b7c7bd10d0ebcb4",
+      "source_jp": "戦闘開始前、\n敵ストライカーの数×26％味方ストライカーの攻撃がアップ。\n敵ディフェンダーの数×32.5％味方ディフェンダーの防御がアップ。\n敵シューターの数×18％味方シューターの会心ダメージがアップ。\nさらに、自身とその周囲8マスに石化耐性を付与。\nすべて50ターン継続。",
+      "source_sha256": "87f4c3a62e94c6c5db445c2600db2d5907aaa3953660bac6ee4d9d18fdd112d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n적 스트라이커 수×26％만큼 아군 스트라이커의 공격 상승.\n적 디펜더 수×32.5％만큼 아군 디펜더의 방어 상승.\n적 슈터 수×18％만큼 아군 슈터의 치명타 피해 상승.\n또한 자신과 주위 8칸에 석화 내성을 부여.\n모두 50턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "598ecc3055d13766d70cef60a082812183f08896c7e9232136d6f7874556fab9"
+      ],
+      "observation_refs": [
+        "fa8ef3399b51ae51374fe32f9bedd602ccfd89f31a124fa5e63f2b5f28fde849"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "32.5",
+          "18",
+          "8",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9c4b7694aad310cf3fe6fa667d771a601fe03ac50f698e69a8c0721765e13588",
+      "source_jp": "石化耐性+",
+      "source_sha256": "eb76951a8915ba0491c51900fbb4e46c48a133d3fa931ef71482271657a5828c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13362/level:1/effect_name",
+        "ability:13362/level:10/effect_name",
+        "ability:13362/level:2/effect_name",
+        "ability:13362/level:3/effect_name",
+        "ability:13362/level:4/effect_name",
+        "ability:13362/level:5/effect_name",
+        "ability:13362/level:6/effect_name",
+        "ability:13362/level:7/effect_name",
+        "ability:13362/level:8/effect_name",
+        "ability:13362/level:9/effect_name"
+      ],
+      "translation_ko": "석화 내성+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb76951a8915ba0491c51900fbb4e46c48a133d3fa931ef71482271657a5828c"
+      ],
+      "observation_refs": [
+        "095b6a71deced86a7b5c969c2180d8269840ee4a64fa95d0f248547de03b8699",
+        "1d56edf3cffdd8bbd8bb5d69818ee5ef17d8cf49e7ccd5410ca95aced93e9a09",
+        "39760db9e36d8fac00064aa65aa67ff538765a59945131cf9d1e4a5f85e8322e",
+        "6d36e7912a10275db595d3476ecb4c7a53c8011faab0e9640d88b4ef15e1bf71",
+        "8dac1c782bf87bcd5c9367bf686291129fc493f1e5457aa0ac5e60dcf8b96175",
+        "8e4586fa80745f375273d89729f8c4248185083371c65cea4f39f8352a33a777",
+        "8f39c5456fec7f3537c195ded2cc1e55f6ad73a2fce7a7824ccfe2438f4095f8",
+        "a8034914e485af0aa44b201d74bf7d5d32af4ae8cfa52581e293299e4bd5316e",
+        "b95710af0d51de8e5cffebdcdc5815ea20710f4a2d7f78de2cca99ac2aa0262b",
+        "f2f7cc05fb5827545c65d48f9ae7e85de23e1406dbea627121c39a1f036cfe56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1ed9f332468b76127a9bb072b1b6a579de8e18fa9d077a6286d9c04f6b025a6",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×13％アップ。\n13ターン継続。(最大300％アップ)",
+      "source_sha256": "d5da4c2964f5f8dbc3451147add6e32900273e440a1c45b40688c52cb7ccca43",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×13％만큼 지원 대상의 공격 상승.\n13턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "3b9e67fe9bdbcfe50ad7004afbc0c89ed13d989d2268cde50e136c5f0d90ded6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "13",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8cbfca45390a1750d52151d02fc3a0df3bc0e3d292068c95ebbe76eb5608655",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×18％アップ。\n18ターン継続。(最大300％アップ)",
+      "source_sha256": "38698b04583455171639cfb47628c33d162ce06385d530fc1326ac01ea54a3f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×18％만큼 지원 대상의 공격 상승.\n18턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "45892b406563effbadd2c1ee1820d519435bc1d2a0eee910b37a8edb19270ec1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "18",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f432574a354077dbc7c2d8c93739c4dbe633a46e503f4ca2bfe1e9d950f77c32",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×17％アップ。\n17ターン継続。(最大300％アップ)",
+      "source_sha256": "e694a746ce005f4f327aa2f1da7886ef1ac5572eb82164f74dcffbb0e221bf03",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×17％만큼 지원 대상의 공격 상승.\n17턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "6847c4e865b093c7e15c4b3459c1b12386ccb9c01c28d88e48ec8152cfb3ae48"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "17",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aab200424a89e1cb9c60de2029ae2c0a1fc106358b07732db0692ad710a19524",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×16％アップ。\n16ターン継続。(最大300％アップ)",
+      "source_sha256": "827cd1280cabd545ec0b19ddaf6bc0bfb772225db5b9950896e63439cdef18bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×16％만큼 지원 대상의 공격 상승.\n16턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "6b4fffcfd52b66a23db2c6356e4756b628254afb7b33f83db3e9c6bb90dc83fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "16",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf4e19110f6d7dbedcce471aead26e71658139fa834608daf4e28ce4b069496e",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×11％アップ。\n11ターン継続。(最大300％アップ)",
+      "source_sha256": "9544ba841011b3b49a99952de9ac4507325d3c0be50b5bdc6dc925191512c5f8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×11％만큼 지원 대상의 공격 상승.\n11턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "815f55042a64296c41aee8a2ee25117a6c4981cd5a1f6e44e313f826288e0ee6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "11",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c33bc6a31276e7c163c3b47404125b3613b6de5384f982292226811650e4c80",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×14％アップ。\n14ターン継続。(最大300％アップ)",
+      "source_sha256": "c82571bd39629558df15e1213a26c3a60fdc39b08e1d4c650ea6df8b9ec75433",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×14％만큼 지원 대상의 공격 상승.\n14턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "8342c4102b6914b7639be6704b4fe182fc5aaa2fae9ff0f7a2264811b514166b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d055815b99ea6b70f1b01d11abc957382b49f160bb1865b5fb6f56bc27d6b01",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×12％アップ。\n12ターン継続。(最大300％アップ)",
+      "source_sha256": "18e1ee192bd749dc15d66d86c70bd41163bfedeeb770f449aae1aed99dc473da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×12％만큼 지원 대상의 공격 상승.\n12턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "94e2c6da9cf0f472b620011be300b4665e75310e2d3b2844a512b259b8d94442"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "12",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c0506d25ffa76b8d73e16be7c1915635dd34a6c80e314fe1209c96d8d529d833",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×20％アップ。\n20ターン継続。(最大300％アップ)",
+      "source_sha256": "8023be8f87f95129b4f7140ac0528c5ed4282c54398f529d1c057486cf9f8a64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×20％만큼 지원 대상의 공격 상승.\n20턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "b325d852213874c34dba6a98a166822f9586f2f099643fba9ec4f8dbdcb86770"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "20",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1495a32b592aebe56dd0b90538b4f8c55b47dd3836bb25702a41544c6d02fb90",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×15％アップ。\n15ターン継続。(最大300％アップ)",
+      "source_sha256": "4cb657f5ac6578029b1654529f6585853d46fb43474c83963d4ac4b418cb3f64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×15％만큼 지원 대상의 공격 상승.\n15턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "b5304dd7d885f47028177952cdfc911535bc91dc108007a1ea91238f78aa689f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "15",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "67425ac7d71ced20907d3ed4850e0fdaa926b218d9818b4d7bad4dd9232b5a22",
+      "source_jp": "通常行動後、支援対象の攻撃を支援対象のデバフの数×10％アップ。\n10ターン継続。(最大300％アップ)",
+      "source_sha256": "4affa6cc1d9343b518d4afec25013d57e6ff598fd591498b94c488a9699497f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 지원 대상의 디버프 수×10％만큼 지원 대상의 공격 상승.\n10턴 지속. (최대 300％ 상승)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bca2bfd7f571caec43232698dd4cd80e6568066c2852e9f8cb2dc74234c0c8ae"
+      ],
+      "observation_refs": [
+        "e726cf4b89f5814f4f56c1129584086272cfcb9c4bd44abde24620b06469626c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "33b3c558ce980b5718570dfa1c973f7941bd6e99a7e3a9eb7bc6865db8779dd9",
+      "source_jp": "敵のルナストライク前、味方全員の防御+90％、会心耐性+18％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "5795c8e08c90d70bb7d5da2d8459ca24309d8388f6697a8f78587a97be701f2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:9/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+90％, 치명 내성+18％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "1be3905a49766da69ab46d21fc78d163905473af2696c5fd0d90514708bdedb9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "18",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fa11ad9c021a6f39d5aa761385c2c407385bf2509f0c156480b58f40c0dfdde5",
+      "source_jp": "敵のルナストライク前、味方全員の防御+80％、会心耐性+16％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "acf16590c3d6d92950ccc0f62bbb84f166437dd4db0489a12b43aa9866d5fdac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:7/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+80％, 치명 내성+16％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "1dcb1bc642487f4fa0071020d21a04daa6a317fe19a9feb4f6f992a7b51bdfb3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "16",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8345887766819f314e567b1da8cf40c306cdbc21924f874e40e202c9a7b76f8a",
+      "source_jp": "敵のルナストライク前、味方全員の防御+75％、会心耐性+15％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "88102b82198de38932a52d77d26a8d7b1210ea4409847c515712505345691d5a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:6/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+75％, 치명 내성+15％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "22b6b75d6e99d6e727a8f6f2ae0653c02a4a74ae4ec2cccb927527c66b731271"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "15",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb4220b94d9edc6ca7467a07ff785c0582bea4c19d97f4e197d3ac4fdede1e87",
+      "source_jp": "敵のルナストライク前、味方全員の防御+60％、会心耐性+12％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "91cf0f930e93b3fde2a01a30f69eab6bb88a22c0ae21583f8b7f70d25519995b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:3/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+60％, 치명 내성+12％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "39349833405081188b47ecc75517c20ddf04e2b4fb7c76b1f7e096b50c1b216d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "12",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a978166fc60610c559a6014eb0a4b41e3dcbdafd7787b6e3523322f2536b0253",
+      "source_jp": "敵のルナストライク前、味方全員の防御+70％、会心耐性+14％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "a141c5a875042bb82bba5718dc9a3a6d7ec9bc492ff737b2da5cc3e134e45a4e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:5/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+70％, 치명 내성+14％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "8034e8e081c22d33c76931d9ee458325c416e7995f7b0d039c16d35268602442"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "14",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5e9d5642d34d258f407fa27e8fd5262a3e5eeea298423aff4f9b4d654dd102a2",
+      "source_jp": "敵のルナストライク前、味方全員の防御+55％、会心耐性+11％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "9a1cce6660513458d36ff43f98ef7b94db5280f7ee21fb47f9740f11d0aa73a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:2/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+55％, 치명 내성+11％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "9b6b6fee6bae3025608381969267479af51b6493acaca8d0f9a3adde876d5912"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "11",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1c03b12629a1c5cf7970edd965abe113e9797d44db4ca8f064a094d9c2ee52f5",
+      "source_jp": "敵のルナストライク前、味方全員の防御+50％、会心耐性+10％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "962c83cde5a848f0730da03bbd9fe9a5afca9d3078d6c175419d179f337a0241",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:1/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+50％, 치명 내성+10％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "a261e9e8f014d31a68c87394aa463469dda969802df8c4b75fe623f8f3961faa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c5fe72acd40fc4afdd91585e412140b3288af9d4e8b99a3530992ff6f61a279f",
+      "source_jp": "敵のルナストライク前、味方全員の防御+100％、会心耐性+20％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "a079029f3c2efdba304aeb29072556dbccca5816ccbc89b92617295f7c287cdb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:10/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+100％, 치명 내성+20％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "cb40bae794d4808217bb56aef6495fca4672060bf3a0c06c3a33b0483da54be4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "20",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5da7dd96a9d493e663044596b19e3e477d18cbcddabaa75f9cb9e01d6982cfad",
+      "source_jp": "敵のルナストライク前、味方全員の防御+65％、会心耐性+13％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "84a0cbe26977983809339399132804e324feeac9f69a2687130cb6ca942fba3d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:4/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+65％, 치명 내성+13％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "b0c0d09a397bc53e5d2780b543f089b2e98bc951b1b4ea9451f00a1c374a7f09"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "13",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e07bd63d8d15c89bff5ca26683666c90c0c37c72c45772379d32fa9fc765bd5",
+      "source_jp": "敵のルナストライク前、味方全員の防御+85％、会心耐性+17％。\n継続被害耐性を付与。すべて2ターン継続。",
+      "source_sha256": "45b4a1f8c8bb48361aaab9d5869a13b45c0da0a8315168f34f85a0594665f70b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13362/level:8/effect_description"
+      ],
+      "translation_ko": "적의 루나 스트라이크 전, 아군 전원의 방어+85％, 치명 내성+17％.\n지속 피해 내성을 부여. 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa7fef1dad1a64f86e35a62960c819038c3a4ffc47d39e776a65adf40d4d63e3"
+      ],
+      "observation_refs": [
+        "c4dc281dc9bb452d103ee5c5b3dced2ed3229422680e705c44f4fa87944c50df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "17",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "bf3dcddeeb481fb6224111235e2e58a3517c1bbe109c8d575a93299eeafc0e09",
+      "source_jp": "フリーズバレット",
+      "source_sha256": "2723c8d4c1f1b90693cfeaa4c5943ae91b4d430541da668f7cceb19a61c9e0a7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12441/level:1/ability_name",
+        "ability:12441/level:2/ability_name",
+        "ability:12441/level:3/ability_name",
+        "ability:12441/level:4/ability_name",
+        "ability:12441/level:5/ability_name",
+        "ability:12441/level:6/ability_name"
+      ],
+      "translation_ko": "프리즈 불릿",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2723c8d4c1f1b90693cfeaa4c5943ae91b4d430541da668f7cceb19a61c9e0a7"
+      ],
+      "observation_refs": [
+        "284439e0662b73d83f02557a3b8a17b86ce8d7fc201c652e137e7b8049a23560",
+        "5e4659169b59f96a2a7725339e4f472dd790f3856a2f86d814b56314755cb780",
+        "ac781aa4dee89e7588088d16e873bf841099e9cdd474a31706bb1f2c6895ceb1",
+        "dd023cf2e863ff3bfc51031b7d5ce8118e9edca2784265395c4791cd00c07100",
+        "dde662b207fe8298362d5608ad22c1c596027c295db4110e86bcb5d38670a1cb",
+        "e8b66518639aba53def4561f95e276169980d8434f927de4bac87808885dc5ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12b18359e67cad481ad68dc7105d31553e71d9326e9459f901872324afa840ea",
+      "source_jp": "敵に自身の攻撃150％のダメージ。\nさらに自身の攻撃×3000％の貫通ダメージ。\nルナストライク使用後、自身に封印効果、永続、解除不可。\n対象に拘束を付与。20ターン継続。\n※加速スキルでクールタイムを短縮することができない。\n[クールタイム：99ターン]",
+      "source_sha256": "74a9748bcb41f6b673ed7650d92728e2d27684e6e6668d083ebd6ade91e9ec64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12441/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％의 피해.\n추가로 자신의 공격력×3000％의 관통 피해.\n루나 스트라이크 사용 후, 자신에게 봉인 효과 부여, 영구 지속, 해제 불가.\n대상에게 속박 부여. 20턴 지속.\n※가속 스킬로 쿨타임을 단축할 수 없다.\n[쿨타임: 99턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "893400aefb800a41f7c4371c3d14867f33766c883975ecefa4363712f23cf95d"
+      ],
+      "observation_refs": [
+        "03f6886ff7ae92eaeaad1fb8585196d95f71a1902031ce37d06667314843ffa4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "3000",
+          "20",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e1841fdb5d97785a33134546e5d34979dcb25a095792427ed22533b810d17fc3",
+      "source_jp": "敵に自身の攻撃190％のダメージ。\nさらに自身の攻撃×4750％の貫通ダメージ。\nルナストライク使用後、自身に封印効果、永続、解除不可。\n対象に拘束を付与。20ターン継続。\n※加速スキルでクールタイムを短縮することができない。\n[クールタイム：99ターン]",
+      "source_sha256": "8ad6ef56159acf465bd6b3a71cd2a3896a1926a7abc97a166a66650d68275502",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12441/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％의 피해.\n추가로 자신의 공격력×4750％의 관통 피해.\n루나 스트라이크 사용 후, 자신에게 봉인 효과 부여, 영구 지속, 해제 불가.\n대상에게 속박 부여. 20턴 지속.\n※가속 스킬로 쿨타임을 단축할 수 없다.\n[쿨타임: 99턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "893400aefb800a41f7c4371c3d14867f33766c883975ecefa4363712f23cf95d"
+      ],
+      "observation_refs": [
+        "0f84f66e9230729cdcc47c000d6895569778d933a7e6c01e346284dc25558c71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "4750",
+          "20",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b3e56ac8835e6e0ac7d2edd15c9ba1887591ef1b429c30559d5d1c7ccab637e3",
+      "source_jp": "敵に自身の攻撃170％のダメージ。\nさらに自身の攻撃×4000％の貫通ダメージ。\nルナストライク使用後、自身に封印効果、永続、解除不可。\n対象に拘束を付与。20ターン継続。\n※加速スキルでクールタイムを短縮することができない。\n[クールタイム：99ターン]",
+      "source_sha256": "174c13b98284e8b63bf6560b774e4c18e0157d0bb127f16c02951479a03e8064",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12441/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％의 피해.\n추가로 자신의 공격력×4000％의 관통 피해.\n루나 스트라이크 사용 후, 자신에게 봉인 효과 부여, 영구 지속, 해제 불가.\n대상에게 속박 부여. 20턴 지속.\n※가속 스킬로 쿨타임을 단축할 수 없다.\n[쿨타임: 99턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "893400aefb800a41f7c4371c3d14867f33766c883975ecefa4363712f23cf95d"
+      ],
+      "observation_refs": [
+        "199acee6acc589ce2f26f7d98e974800554f9f3a4b2163d6ae734a0d8fd24fba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "4000",
+          "20",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "47318fc0d8ec2dd3f57e9456a5585fc70720363c5fdc02d4acad638bde305873",
+      "source_jp": "敵に自身の攻撃200％のダメージ。\nさらに自身の攻撃×5000％の貫通ダメージ。\nルナストライク使用後、自身に封印効果、永続、解除不可。\n対象に拘束を付与。20ターン継続。\n※加速スキルでクールタイムを短縮することができない。\n[クールタイム：99ターン]",
+      "source_sha256": "fadbe5ab3f8b39d7973340a0837ac3195f2f93bfbfd1cb85c4c1ce681a8ce732",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12441/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％의 피해.\n추가로 자신의 공격력×5000％의 관통 피해.\n루나 스트라이크 사용 후, 자신에게 봉인 효과 부여, 영구 지속, 해제 불가.\n대상에게 속박 부여. 20턴 지속.\n※가속 스킬로 쿨타임을 단축할 수 없다.\n[쿨타임: 99턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "893400aefb800a41f7c4371c3d14867f33766c883975ecefa4363712f23cf95d"
+      ],
+      "observation_refs": [
+        "74a47e714b9251fbe9b19aa0cd0c9b592817f4aa5572b918777cdedb49118049"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "5000",
+          "20",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ed558063769af0792a73f6f2c1c79ced4286a7eaa0e219336124e8cc6b97b1ae",
+      "source_jp": "敵に自身の攻撃160％のダメージ。\nさらに自身の攻撃×3500％の貫通ダメージ。\nルナストライク使用後、自身に封印効果、永続、解除不可。\n対象に拘束を付与。20ターン継続。\n※加速スキルでクールタイムを短縮することができない。\n[クールタイム：99ターン]",
+      "source_sha256": "4e0e03770a05709ee25de7c10b195f52fdc7d25cd4bd31a2a6e42b2a654fb57c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12441/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％의 피해.\n추가로 자신의 공격력×3500％의 관통 피해.\n루나 스트라이크 사용 후, 자신에게 봉인 효과 부여, 영구 지속, 해제 불가.\n대상에게 속박 부여. 20턴 지속.\n※가속 스킬로 쿨타임을 단축할 수 없다.\n[쿨타임: 99턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "893400aefb800a41f7c4371c3d14867f33766c883975ecefa4363712f23cf95d"
+      ],
+      "observation_refs": [
+        "a49540bc72c203cb81707c41d97f616f9520284c3f0092e62cad4f7eb1e74727"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "3500",
+          "20",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "195329d934bd978309fddde6ddb3a6f0439bd98091feee3263327341782fa37e",
+      "source_jp": "敵に自身の攻撃180％のダメージ。\nさらに自身の攻撃×4500％の貫通ダメージ。\nルナストライク使用後、自身に封印効果、永続、解除不可。\n対象に拘束を付与。20ターン継続。\n※加速スキルでクールタイムを短縮することができない。\n[クールタイム：99ターン]",
+      "source_sha256": "d34371d5ea94e2d8133adffa9b7a78392644a7d750ced8569c4aafad51748f0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12441/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％의 피해.\n추가로 자신의 공격력×4500％의 관통 피해.\n루나 스트라이크 사용 후, 자신에게 봉인 효과 부여, 영구 지속, 해제 불가.\n대상에게 속박 부여. 20턴 지속.\n※가속 스킬로 쿨타임을 단축할 수 없다.\n[쿨타임: 99턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "893400aefb800a41f7c4371c3d14867f33766c883975ecefa4363712f23cf95d"
+      ],
+      "observation_refs": [
+        "fc062bca0c689559f49d831d91d065b8aad207be5e10e0a70f36afb475753055"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "4500",
+          "20",
+          "99"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ff5d317cf9f6d71a30bc87ffb5f220b018b0fcc85ced94e064ecd6d7158009b",
+      "source_jp": "拘束付与+",
+      "source_sha256": "54296c244fee60c6ed4d907961e3205153084f105aa880cdb0b58a55ee6e626d",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12441/level:1/effect_name",
+        "ability:12441/level:2/effect_name",
+        "ability:12441/level:3/effect_name",
+        "ability:12441/level:4/effect_name",
+        "ability:12441/level:5/effect_name",
+        "ability:12441/level:6/effect_name"
+      ],
+      "translation_ko": "구속 부여+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "54296c244fee60c6ed4d907961e3205153084f105aa880cdb0b58a55ee6e626d"
+      ],
+      "observation_refs": [
+        "14e3d7355d29ef9485a9398cd2920e86076c4afc79815f823b9c8e82c6672f8e",
+        "828ac4e870fd8e91628ba5a2ca7154b6fa850c86c60ea8bd4553c8613d9ea37e",
+        "985110e590c49dd4c9f341ffc8a508cfe559eb92f9cf51c7c396ed178afaadd7",
+        "be2a6dbe2670e23ab1d6f65dec2acf2db00c6bd1df3c832797ccc079b2a8b977",
+        "c64b60b5f6799d13a0ed873193bcee3dccbafa6d98bfc3ae66f554e63563a9bb",
+        "d1c7f827bb94c6231981a072a093033916505558d6a66a8482f445b872071092"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

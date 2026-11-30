@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f91ff6bea622e5a7b9157797e8dccefe0eb4da61e884bc393d3128f327a62d1d",
+      "source_jp": "イービルカルディア",
+      "source_sha256": "9e5e13c793085607f55cc7c4c3820e0a5ae139d9c0770b113344ca69d008b331",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12331/level:1/ability_name",
+        "ability:12331/level:2/ability_name",
+        "ability:12331/level:3/ability_name",
+        "ability:12331/level:4/ability_name",
+        "ability:12331/level:5/ability_name",
+        "ability:12331/level:6/ability_name"
+      ],
+      "translation_ko": "이블 카르디아",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "08d626122f09c9cbc5393c0cf8e668b8b61031c97c0fa02d6c71c365a79c5631",
+        "8092b34e32b8781b17f9919e9a85ee46d045e0a6993e7c7226cb5520a13873e8",
+        "90a6e761bf3816f871888cfda8a8e0b9bdfd792919233d3b1d881feb9f930d75",
+        "90affa814a539ada4c2cc6f91137b15f7ce0f218cb461ab9a32788547fff220d",
+        "a7a9b6e6313d87b5d21b101361f7b92f7bc25d6426fc7021e9aac908af3e7034",
+        "d0c9a5d174e4a8a6a372510d7a4e48a51bb6b6587ec5a9b5e4e3816180fc5e8e",
+        "ea8635e3e687b1c2dff24d6533f38cc0920b2fa04766d159433c2c18ca27bdb1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "32acee3e89fd044f7b51babf1f0581de406270c77d5a07eaf0ba1af86a888a51",
+      "source_jp": "イービルカルディア",
+      "source_sha256": "9e5e13c793085607f55cc7c4c3820e0a5ae139d9c0770b113344ca69d008b331",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12331/level:1/ability_name",
+        "ability:12331/level:2/ability_name",
+        "ability:12331/level:3/ability_name",
+        "ability:12331/level:4/ability_name",
+        "ability:12331/level:5/ability_name",
+        "ability:12331/level:6/ability_name"
+      ],
+      "translation_ko": "이블 카르디아",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "08d626122f09c9cbc5393c0cf8e668b8b61031c97c0fa02d6c71c365a79c5631",
+        "8092b34e32b8781b17f9919e9a85ee46d045e0a6993e7c7226cb5520a13873e8",
+        "90a6e761bf3816f871888cfda8a8e0b9bdfd792919233d3b1d881feb9f930d75",
+        "90affa814a539ada4c2cc6f91137b15f7ce0f218cb461ab9a32788547fff220d",
+        "a7a9b6e6313d87b5d21b101361f7b92f7bc25d6426fc7021e9aac908af3e7034",
+        "d0c9a5d174e4a8a6a372510d7a4e48a51bb6b6587ec5a9b5e4e3816180fc5e8e",
+        "ea8635e3e687b1c2dff24d6533f38cc0920b2fa04766d159433c2c18ca27bdb1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f5bcd26083afb0b17685891ba80ad0a6be0d5ec0d31edca62e6fb07f1334155c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに自身に高速詠唱効果、永続。以降ラウンド開始前、戦闘不能になった味方の人数1人につき、自身の攻撃+35％。\n※戦闘開始から20ターンの間、自身に封印効果、解除不可。\n[クールタイム：20ターン]",
+      "source_sha256": "6a5ceb8ecd64e8714d1a3d845d59d9238858c8597c1f604a87d5ca6218c4bf66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12331/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 또한 자신에게 고속 영창 효과, 영구 지속. 이후 라운드 시작 전마다 전투 불능이 된 아군 1명당 자신의 공격 +35％.\n※전투 시작부터 20턴 동안 자신에게 봉인 효과, 해제 불가.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10d54bce117f339f4797937d9c8f4652e9d3397bfca740f60c708074bd663fb0"
+      ],
+      "observation_refs": [
+        "2349e110a93c58608a32dd05806fbc0afbb2d14827a6e7c6bbb0c2d5f95ff8f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "1",
+          "35",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fef72115452999164433cd00c3394b0a882b027adebcf5ed65900ab8a9a202b7",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに自身に高速詠唱効果、永続。以降ラウンド開始前、戦闘不能になった味方の人数1人につき、自身の攻撃+30％。\n※戦闘開始から20ターンの間、自身に封印効果、解除不可。\n[クールタイム：20ターン]",
+      "source_sha256": "2818ae14f160b9fc97463d1dc70b36bffe41890b95ca7444a48e52cace50a11b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12331/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 또한 자신에게 고속 영창 효과, 영구 지속. 이후 라운드 시작 전마다 전투 불능이 된 아군 1명당 자신의 공격 +30％.\n※전투 시작부터 20턴 동안 자신에게 봉인 효과, 해제 불가.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10d54bce117f339f4797937d9c8f4652e9d3397bfca740f60c708074bd663fb0"
+      ],
+      "observation_refs": [
+        "482ce0e0666aeaa54c46245c1475e4cb551442c2734113d58182200bd5fddfbd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "1",
+          "30",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5abba603e9c111edd73ca7946754169853f4cff9ba184b1da3ffadcbbb69cbab",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに自身に高速詠唱効果、永続。以降ラウンド開始前、戦闘不能になった味方の人数1人につき、自身の攻撃+50％。\n※戦闘開始から20ターンの間、自身に封印効果、解除不可。\n[クールタイム：20ターン]",
+      "source_sha256": "412c92273431a539350111b61119c5e4d2fd2ac847881914969c0b38776e3506",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12331/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 또한 자신에게 고속 영창 효과, 영구 지속. 이후 라운드 시작 전마다 전투 불능이 된 아군 1명당 자신의 공격 +50％.\n※전투 시작부터 20턴 동안 자신에게 봉인 효과, 해제 불가.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10d54bce117f339f4797937d9c8f4652e9d3397bfca740f60c708074bd663fb0"
+      ],
+      "observation_refs": [
+        "866bed3f9a80e68f01632fa355c0c915d6fdfcdf2b16243f8bc4778db081c404"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "1",
+          "50",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "563887a75f9ac3da9c204ad67e1e601a349a80d3a6bc68a82167a9afbbb50182",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに自身に高速詠唱効果、永続。以降ラウンド開始前、戦闘不能になった味方の人数1人につき、自身の攻撃+45％。\n※戦闘開始から20ターンの間、自身に封印効果、解除不可。\n[クールタイム：20ターン]",
+      "source_sha256": "e18d4c17494be3a83f056f25c495026dab236e08de608b986f0d4948bb6d8886",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12331/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 또한 자신에게 고속 영창 효과, 영구 지속. 이후 라운드 시작 전마다 전투 불능이 된 아군 1명당 자신의 공격 +45％.\n※전투 시작부터 20턴 동안 자신에게 봉인 효과, 해제 불가.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10d54bce117f339f4797937d9c8f4652e9d3397bfca740f60c708074bd663fb0"
+      ],
+      "observation_refs": [
+        "55d975da83998e8ddda160a0f77445e43ba2bd4dced88ffc706db367c4773e8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "1",
+          "45",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aad9c88f647fb21699fb91ded2889a80fd65360c8838bfd92d3c3ee88c2453b6",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに自身に高速詠唱効果、永続。以降ラウンド開始前、戦闘不能になった味方の人数1人につき、自身の攻撃+25％。\n※戦闘開始から20ターンの間、自身に封印効果、解除不可。\n[クールタイム：20ターン]",
+      "source_sha256": "fe9c26c330834e318619709155bae73b805f8a30d14fb574bd4621836b81a61c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12331/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 또한 자신에게 고속 영창 효과, 영구 지속. 이후 라운드 시작 전마다 전투 불능이 된 아군 1명당 자신의 공격 +25％.\n※전투 시작부터 20턴 동안 자신에게 봉인 효과, 해제 불가.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10d54bce117f339f4797937d9c8f4652e9d3397bfca740f60c708074bd663fb0"
+      ],
+      "observation_refs": [
+        "58c518d6ddb58730a4884016fb61caa88e3bfa13b07de9a4e1cd4c7eb2aa3e0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "1",
+          "25",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "180a261a216aac372861e5d4b97724a173ec1f6b080dd1df1dcdf76754cb9f1d",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに自身に高速詠唱効果、永続。以降ラウンド開始前、戦闘不能になった味方の人数1人につき、自身の攻撃+40％。\n※戦闘開始から20ターンの間、自身に封印効果、解除不可。\n[クールタイム：20ターン]",
+      "source_sha256": "23dc4cb3f50ac8f442e0d4276b7d5a8b20c9bf3d000a02652f9b486d047900af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12331/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 또한 자신에게 고속 영창 효과, 영구 지속. 이후 라운드 시작 전마다 전투 불능이 된 아군 1명당 자신의 공격 +40％.\n※전투 시작부터 20턴 동안 자신에게 봉인 효과, 해제 불가.\n[쿨타임：20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10d54bce117f339f4797937d9c8f4652e9d3397bfca740f60c708074bd663fb0"
+      ],
+      "observation_refs": [
+        "84387589c47fec720b2547e348202a2853ab8e64247a80bd79c233dfd8afc496"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "1",
+          "40",
+          "20",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

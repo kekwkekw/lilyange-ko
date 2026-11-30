@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "56c73e2b48cc699097bfdbf87eab3e3e106e6b703e655c3a740b761276fe5806",
+      "source_jp": "災禍調伏札",
+      "source_sha256": "757197849b5ae251196a3b5f5543079179d9a8c590f3f8af0fed3ae90871b78f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14151/level:1/ability_name",
+        "ability:14151/level:2/ability_name",
+        "ability:14151/level:3/ability_name",
+        "ability:14151/level:4/ability_name",
+        "ability:14151/level:5/ability_name",
+        "ability:14151/level:6/ability_name"
+      ],
+      "translation_ko": "재앙 조복 부적",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "757197849b5ae251196a3b5f5543079179d9a8c590f3f8af0fed3ae90871b78f"
+      ],
+      "observation_refs": [
+        "7d3dd3481be010be58a081416ab67dd990e514e293fd013f6d3bc46b88e99d5a",
+        "89dd53e32a78da5a748b3edc55202338c3df9fdebfbcd14572d58e63c2655106",
+        "8f09a67aa1c048759fae7f9e9c53aad031eacd54b934aa8b492ce2491351290c",
+        "a2de59947ffe8783fb1bd6ec1b41c0b3942dfa1c1da1eee7047506709902db33",
+        "c1c6e6c072a70f6ec52d34cae2348fd87a5a81ce40c16983fbd77f9d7fedf066",
+        "ffa72333710994cbd3024a4d65b18b5b8a484e5efdc4178bad76ce102d3ed91d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dd485d01be7731b19ec8af075d0abdce9c6c1b0e3ce2bc0b081348c1164e32bb",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n対象が継続被害を受けている場合、敵全体に自身の攻撃80％分の追加ダメージ×2。\nさらに沈黙を付与。9ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "07d2198a9ff446f7ad65d4d92915a15030d26158ac434e2650aa14d988e3d29f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14151/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n대상이 지속 피해를 받고 있는 경우, 적 전체에게 자신의 공격 80％만큼의 추가 피해×2.\n추가로 침묵을 부여. 9턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219608f591b5c7e145b5f20c359854a00160715a4e7aa7878b4ed487e243f244"
+      ],
+      "observation_refs": [
+        "1305317c4024825c6d4768c5e184a2ec62fe355089cb4b9532e48e13fc91f556"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "80",
+          "2",
+          "9",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4af526ebd2573b0d85da3adb86e6d3ac11bbf1b60883a14303c0ce72fae82c77",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n対象が継続被害を受けている場合、敵全体に自身の攻撃120％分の追加ダメージ×2。\nさらに沈黙を付与。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "5cba713877d3b863a6e0c7801af8369133a041566cf78f33d2b1f1e46f9b7d1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14151/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n대상이 지속 피해를 받고 있는 경우, 적 전체에게 자신의 공격 120％만큼의 추가 피해×2.\n추가로 침묵을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219608f591b5c7e145b5f20c359854a00160715a4e7aa7878b4ed487e243f244"
+      ],
+      "observation_refs": [
+        "2d9a37430455e73454715946eee8c17bcac6d7cbb0996c4815fade700e898de5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "120",
+          "2",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3217c921f0a760a63bde0ecdabf44319e0edbb5d4ed25f8ecbfa88e083aef32f",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n対象が継続被害を受けている場合、敵全体に自身の攻撃100％分の追加ダメージ×2。\nさらに沈黙を付与。12ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "462a0e430cdd06bc9aaa4a8ff2ebb68cf4334331fb3447234a210e469ad18425",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14151/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n대상이 지속 피해를 받고 있는 경우, 적 전체에게 자신의 공격 100％만큼의 추가 피해×2.\n추가로 침묵을 부여. 12턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219608f591b5c7e145b5f20c359854a00160715a4e7aa7878b4ed487e243f244"
+      ],
+      "observation_refs": [
+        "469c52d745944e94648e42b78acc79d44c193d18f9bbe389ba33c163f6bd83cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "100",
+          "2",
+          "12",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b16c589a3348bf2e534286ef0143f317784244e803021515f6cfb604f297b328",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n対象が継続被害を受けている場合、敵全体に自身の攻撃70％分の追加ダメージ×2。\nさらに沈黙を付与。8ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "556bf2364b293d364afa719b8d42b34407113f91a0ff409d05775da20ee40349",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14151/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n대상이 지속 피해를 받고 있는 경우, 적 전체에게 자신의 공격 70％만큼의 추가 피해×2.\n추가로 침묵을 부여. 8턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219608f591b5c7e145b5f20c359854a00160715a4e7aa7878b4ed487e243f244"
+      ],
+      "observation_refs": [
+        "7f4489085fc5a459134363e6d86fdcf53f0b06f9f561e09805334d38b2fa96bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "70",
+          "2",
+          "8",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3c97bc5056918c629c58175bdf75d1a3e30f0d6036c9196fc9acca3542e1712",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n対象が継続被害を受けている場合、敵全体に自身の攻撃60％分の追加ダメージ×2。\nさらに沈黙を付与。7ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "788a3bd52a186d19a0c69bbcc5b1c11a34e07dbd7139076f11d4a9b4f997dca2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14151/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n대상이 지속 피해를 받고 있는 경우, 적 전체에게 자신의 공격 60％만큼의 추가 피해×2.\n추가로 침묵을 부여. 7턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219608f591b5c7e145b5f20c359854a00160715a4e7aa7878b4ed487e243f244"
+      ],
+      "observation_refs": [
+        "be812e76ec3fd6a38000f30f6abc8a210bd8d2a642636793d3a9eb373f25a221"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "60",
+          "2",
+          "7",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28d76e9f5f00861402b65ecf8b9a3f5cfea9ff5df237d4b3adb58d4f372540e7",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n対象が継続被害を受けている場合、敵全体に自身の攻撃90％分の追加ダメージ×2。\nさらに沈黙を付与。10ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "6b33b7e30f3f98a53cfadb6566cee6c249158cbb2911a287a1dbf759318c9c97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14151/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n대상이 지속 피해를 받고 있는 경우, 적 전체에게 자신의 공격 90％만큼의 추가 피해×2.\n추가로 침묵을 부여. 10턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "219608f591b5c7e145b5f20c359854a00160715a4e7aa7878b4ed487e243f244"
+      ],
+      "observation_refs": [
+        "c633d4e87a503144fcd0bed0b30c344cba81b70a8b8537362c8e58d182bb529a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "90",
+          "2",
+          "10",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

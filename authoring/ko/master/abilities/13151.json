@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8de777754ff354a2549dc7a35d7ed6b1b9891e6875dfb3ee47bdf04cfa914bfb",
+      "source_jp": "囁きを刻む秒針",
+      "source_sha256": "5ae7bd47ba452fec8b6e8690eefed2de3dedbbbfaefde7d81663a44b06448432",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13151/level:1/ability_name",
+        "ability:13151/level:2/ability_name",
+        "ability:13151/level:3/ability_name",
+        "ability:13151/level:4/ability_name",
+        "ability:13151/level:5/ability_name",
+        "ability:13151/level:6/ability_name"
+      ],
+      "translation_ko": "속삭임을 새기는 초침",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5ae7bd47ba452fec8b6e8690eefed2de3dedbbbfaefde7d81663a44b06448432"
+      ],
+      "observation_refs": [
+        "38c3b39e2567745ff858a56a668bf90020de2d2cb8125d49a4ed93d7d43d9498",
+        "50eb973daf64ec7580f294efc1eb2049e9adefd2df4567c6ef598190e2ae6f18",
+        "54b48a74249503d2372f545f92db4150017e3c92009af2522bc6352ecbab1938",
+        "9cd6362501646d4c6e11fa098d6e2e64710e5351d0711097bb58df069835cb6c",
+        "bd64bc8e5834f9f218fcd58c32780bdc7112114df79d5f93f93b9e0acf78db86",
+        "fb36bcd275acf8168f25662bedf3ff11c24a5c547232eab488cf2e68afb3a184"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5926baba7492fade1b9eeead031b0a1e507de73c9455c391ed118152c5fc12d0",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、攻撃対象に沈黙を付与。9ターン継続。\n自身を含めて編成にマジシャンが2人以下の場合、自身の攻撃100％の追加ダメージ×6回。\n[クールタイム：35ターン]",
+      "source_sha256": "5e0068aa5fb64017a0c17acc226bc60e1b0b5e0b68acc913acf33ad0ca9996bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13151/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해.\n루나 스트라이크 후, 공격 대상에게 침묵을 부여. 9턴 동안 지속.\n자신을 포함해 편성된 매지션이 2명 이하인 경우, 자신의 공격력 100％만큼 추가 피해×6회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1b917ae0fe897d873e84427d3580d4f1be957a7340252c9daee28662c2d91a9"
+      ],
+      "observation_refs": [
+        "3478ddc41f8e28e2cc8c15f654dd0dbb384c678f0c3aae29df125a8855dc5a51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "9",
+          "2",
+          "100",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c3040bdf3ba879ada643c86678c16078a7135f22a51b26516142c707c06fe6a8",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、攻撃対象に沈黙を付与。8ターン継続。\n自身を含めて編成にマジシャンが2人以下の場合、自身の攻撃90％の追加ダメージ×6回。\n[クールタイム：35ターン]",
+      "source_sha256": "db8f9732686a8fb1cefbccb41f739912c3a59a5246e41acd08af450b519ff0df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13151/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해.\n루나 스트라이크 후, 공격 대상에게 침묵을 부여. 8턴 동안 지속.\n자신을 포함해 편성된 매지션이 2명 이하인 경우, 자신의 공격력 90％만큼 추가 피해×6회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1b917ae0fe897d873e84427d3580d4f1be957a7340252c9daee28662c2d91a9"
+      ],
+      "observation_refs": [
+        "472433251395c7940e64c5796a518a5b1d207e2abf3897a17611fbb7c6bacfd1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "8",
+          "2",
+          "90",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1ffb2c9daab35ebc086b3a0c0f4b4433a5d7f7d3a5cd874a488e566c29f64ce",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、攻撃対象に沈黙を付与。5ターン継続。\n自身を含めて編成にマジシャンが2人以下の場合、自身の攻撃60％の追加ダメージ×6回。\n[クールタイム：35ターン]",
+      "source_sha256": "55dcd38856dae4b8cfa95dde8c3da66e87499d19b8b1c8b90ec09e3b844cf51a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13151/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해.\n루나 스트라이크 후, 공격 대상에게 침묵을 부여. 5턴 동안 지속.\n자신을 포함해 편성된 매지션이 2명 이하인 경우, 자신의 공격력 60％만큼 추가 피해×6회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1b917ae0fe897d873e84427d3580d4f1be957a7340252c9daee28662c2d91a9"
+      ],
+      "observation_refs": [
+        "9ce02e4352a84b11e740e541463e7f376ebff17b0cc8098f70d8119268a458d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "5",
+          "2",
+          "60",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "db888565bc16ff60b79f990c2475035fc83c760e08168ce041fa523a3cf15d04",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、攻撃対象に沈黙を付与。10ターン継続。\n自身を含めて編成にマジシャンが2人以下の場合、自身の攻撃120％の追加ダメージ×6回。\n[クールタイム：35ターン]",
+      "source_sha256": "1b17bbe878549c17fdb7fbad13ceb29ab53f1805c28bf0ea01c39d2d3fc1de93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13151/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해.\n루나 스트라이크 후, 공격 대상에게 침묵을 부여. 10턴 동안 지속.\n자신을 포함해 편성된 매지션이 2명 이하인 경우, 자신의 공격력 120％만큼 추가 피해×6회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1b917ae0fe897d873e84427d3580d4f1be957a7340252c9daee28662c2d91a9"
+      ],
+      "observation_refs": [
+        "a02d2541080fc6d8e5459c96c6719142cf23c3cfeef59ac2a9a293714fd00978"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "10",
+          "2",
+          "120",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cdf191f757b58ab45b7d17b85fcc3a4d1e693385221cbcf4306e4ca16b07a00a",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、攻撃対象に沈黙を付与。6ターン継続。\n自身を含めて編成にマジシャンが2人以下の場合、自身の攻撃70％の追加ダメージ×6回。\n[クールタイム：35ターン]",
+      "source_sha256": "fe0b47d99f477e1509948ee84155aff95f8dd4924c3235dca15c0949926aa2ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13151/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해.\n루나 스트라이크 후, 공격 대상에게 침묵을 부여. 6턴 동안 지속.\n자신을 포함해 편성된 매지션이 2명 이하인 경우, 자신의 공격력 70％만큼 추가 피해×6회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1b917ae0fe897d873e84427d3580d4f1be957a7340252c9daee28662c2d91a9"
+      ],
+      "observation_refs": [
+        "c90025bef232d69d66ca3f588c1379da9561c6b61e3920935ccdc243fc22144c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "6",
+          "2",
+          "70",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10fe3aeed89b4403b5a77ecb6784064600d701498892ee785cfe96d30b4b00dc",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、攻撃対象に沈黙を付与。7ターン継続。\n自身を含めて編成にマジシャンが2人以下の場合、自身の攻撃80％の追加ダメージ×6回。\n[クールタイム：35ターン]",
+      "source_sha256": "e5fa6ca6c7a0fce1a16ca2007c78a248412a2c28f057c38e10abe8e089259d1b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13151/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해.\n루나 스트라이크 후, 공격 대상에게 침묵을 부여. 7턴 동안 지속.\n자신을 포함해 편성된 매지션이 2명 이하인 경우, 자신의 공격력 80％만큼 추가 피해×6회.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c1b917ae0fe897d873e84427d3580d4f1be957a7340252c9daee28662c2d91a9"
+      ],
+      "observation_refs": [
+        "cce718bdd3928e3982fcc2f2ee68419558bb2b07b3118be1f2a628f2a383465b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "7",
+          "2",
+          "80",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

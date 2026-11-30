@@ -1,0 +1,629 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "03474e75df079fd369d5cf8ef31c0b0fe784dda12539e06e8761e97c7c8b3887",
+      "source_jp": "傭兵の勘",
+      "source_sha256": "bd658f48d0318ae7da5c6620e74567ecba86d3b1a94289180a6fa782a353c048",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11062/level:1/ability_name",
+        "ability:11062/level:10/ability_name",
+        "ability:11062/level:2/ability_name",
+        "ability:11062/level:3/ability_name",
+        "ability:11062/level:4/ability_name",
+        "ability:11062/level:5/ability_name",
+        "ability:11062/level:6/ability_name",
+        "ability:11062/level:7/ability_name",
+        "ability:11062/level:8/ability_name",
+        "ability:11062/level:9/ability_name"
+      ],
+      "translation_ko": "용병의 감",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd658f48d0318ae7da5c6620e74567ecba86d3b1a94289180a6fa782a353c048"
+      ],
+      "observation_refs": [
+        "1ec3131288e0a51924dbca3de8fe1777939e816c41394b241293c325367a4b95",
+        "29d2ca523dfb19c9e02b29142b2f1f9984c35efadf6497037c5af1411f37c0dc",
+        "322404b5b41e474182f38926aae77a5135e9875f023532e3cd1118171862d265",
+        "83b137b3f5d7a9084dbabb01a4f729aca591a97f20a2c07fa6bd46ee13b1bd77",
+        "8f6f5d805e76697fdbbc9deb82223df208baada2601e1e2650e67787afdb7407",
+        "9435a4628ffc60f51d5ad50ea72bafb8e27a21bbd40a872a2d192b326b2f6133",
+        "9a7b6b0474817a8351a0504cd22e158d14c094eed889d11b4b51c4c8d57c3a5c",
+        "bf05f139403c56c8823cac1e6f83fbe876ef5d13da1f34ee3648e5374b7dda7b",
+        "c38ec3c001f15daa9183a686a511f257a96c4cfe92d4c40ceccfcdd0344323aa",
+        "f9eef978916c04161bd591409edd58b3c34e7c4d0c829a445e2da05e0af25488"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d0616012e8bb8b0ab2eba3d5727d3e77841bfcbe01d2076c40e67658748fc32a",
+      "source_jp": "通常行動前、敵のバリア全て解除。",
+      "source_sha256": "d9d098f9577adc78350b851887d73e9e3a132ec5951d0fa348d527cca615db7a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:1/effect_description",
+        "ability:11062/level:10/effect_description",
+        "ability:11062/level:2/effect_description",
+        "ability:11062/level:3/effect_description",
+        "ability:11062/level:4/effect_description",
+        "ability:11062/level:5/effect_description",
+        "ability:11062/level:6/effect_description",
+        "ability:11062/level:7/effect_description",
+        "ability:11062/level:8/effect_description",
+        "ability:11062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 적의 보호막을 모두 해제한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d9d098f9577adc78350b851887d73e9e3a132ec5951d0fa348d527cca615db7a"
+      ],
+      "observation_refs": [
+        "10de8f2a5f84b16905e8661c70fd77bc0d2524568cf6f2ec430db6425e5467eb",
+        "68888241455ffafa7872c7fcafba0f0fa240668aca1fedf1e396a26768075048",
+        "a569869882ffa36e92328134fad7ca5a17fecd1d22316af4a2c8ee5038c69d4a",
+        "b6d48a63858160638e4bd95182b03f9d7a9bcfb70c07aed2ba58db21b3198f41",
+        "b873e6a83a81b9b1e311ffc55f152a2dd17c936eae5b04c553a4b36652a61533",
+        "bb47848cdb378f93e969e1d86fec602db99b8dd6d7006648fc310d3ab1998eb4",
+        "df9fc0b8b9264872f3cf2bf484bd5c5eed8e9ca9403e97139dbfdbdd9fb66447",
+        "e2f81f891f7d17887732d1e077bf9ac6cf992266ccfc4ea1051464c396bb851b",
+        "f50c51fdd59587729510b5b4fcbd70b561e31b329d93091d96a8ad2a10770399",
+        "f516608294cd47b6df17aa8083f0e5b7096ded2937aec51646ed00b3b5fd439e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6b3d52eb78afa578532f33b66b4f411118e54e500b615351e859d131de7f9df3",
+      "source_jp": "通常行動後、敵に自身の攻撃65％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "2774cc58cd660af2526f84bf4f36858363d0d560ee558aaa9ae12c61eebb875a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 65%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "225804fcc29aad91480b3f310e6dcb7e8ba6b8f3b3872eda6d2ccb3bfd6e05b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e995f7c6bf3baa3316129969fbb0ea7d8942a8e81c49bd8b6d2620cab8cf3390",
+      "source_jp": "通常行動後、敵に自身の攻撃60％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "491df7e9291a8d5226a25c5b1d454b2b99ba3dcf3c034cd655fd4bbd15e44433",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 60%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "34d0f6ad47e2cdfc6740cef700b079dc45d475e4d97cbc83107022d5cd401d00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e00e473d43783b9bbfd5315d2db800ae5edbf02c8c3e90a8cad5978c62fda629",
+      "source_jp": "通常行動後、敵に自身の攻撃40％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "71c25076d93e3eb756ed48809133d8ec2034d6f5763d002053bbfd2326e6c051",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 40%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "4bd862ae33dcf5ae1b37d4d4cad12ff0376560f4d702e42c3045766dac691185"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7dcaf9dcd928147c9e6d7c8dc619a5bbf4184112211a26c249edffd8c2576891",
+      "source_jp": "通常行動後、敵に自身の攻撃52％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "48f78eae9449954847e6fada1434096a62ff6d91861faa55288c3bc535556ff5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 52%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "5a74ebc60d59109174b42086bee5a140de1dbc3779e829f91522a5858d5a3ca1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb449675d054b9b3d0a5c23903aea91fd1ef4a12ead2d746c189715e7824a7af",
+      "source_jp": "通常行動後、敵に自身の攻撃75％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "6054c0388a05ad1e94c6b603aa071cc5605e7f099198fca3f16d3850c6c13b40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 75%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "7787cfb0d2f55c1bd27c776dd347b5c45d207eb0e6974d9f9d7a1986f1fedcf5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76b0e62b49ae1e3e6e6aa604e4ab2aacddd7ec4c794b754b02fd229557a4a0cf",
+      "source_jp": "通常行動後、敵に自身の攻撃80％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "15281b3fa055c45207495562b1f5b0ef95b1dde23498af45816d6758e5a86845",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 80%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "d67f2348e4cdc8ffaa2197fc3de2f478fdf02cfaeb2756246a63019fd3a9667f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e466bed888395083d696afdeff4d3107e2c3a7298d3c13d5d4952b5d522c1e4f",
+      "source_jp": "通常行動後、敵に自身の攻撃48％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "f5a7ae62ccb4fdf2eb9543ad1a1efcc5e12f7b30de0b1a28a016a7c1b000ec06",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 48%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "aa34241d150fea221e76652c0dd43d89b22d2e9f9fe00073806586a7fda6d286"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c45d687930056601a17443182234dfaadf7128f40fd2d70ee4321f1d69b828ef",
+      "source_jp": "通常行動後、敵に自身の攻撃70％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "2bbe393eccb26858f90295466d084f2e49849efec3d43d714e23ec0d9fb74986",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 70%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "aec51fa58c904613cb8c88cdb5cc0b1cd88fcc25f0afb0dfe4a9d7fd1da3ac5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1602729b83e3968079fe3d00715aa78bf3e3a73fb3facf1653bf91b977672ed4",
+      "source_jp": "通常行動後、敵に自身の攻撃56％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "d9e9eec91519549f9119d7e5388de048ee6451f93f9008afab928380feefccd6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 56%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "babaf32093a06eaca9e6232e34ef2da7a550ceebd8f522e170846be28a8e93af"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "56",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "790a731f196d353faebd419cce8c7bd53c09c80871865fdc618f21bac8b76195",
+      "source_jp": "通常行動後、敵に自身の攻撃44％分の貫通追加ダメージ。対象がシューターの場合、効果量2倍。",
+      "source_sha256": "6fb4a2d8b0a43806424b6b64fdfc7d715c2ea1be20cd3913a61815d11ee60586",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 44%만큼 관통 추가 피해를 준다. 대상이 슈터인 경우 효과량이 2배가 된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8fb67d92d15c6348a2365942580e9eaa741bff1fccea2547df215837bc0965d"
+      ],
+      "observation_refs": [
+        "d1fbdb747334e70472136dfc3304cefefd1689423e0e3c50b63aa69cbe581e83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ac271492a1eb7e3817b374409d6e986b7da4c022e9d3561cca08b9afa650415",
+      "source_jp": "通常行動後、敵に自身の攻撃5.5％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "185cbd745686e7e24976910028c4cc884a183d8ce3306bae74b20d70bd21a4dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 5.5%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "105a443d52dbfd6fb4da08af03669b020e8ea40f4e4ed0bee6fc01108e6def24"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ded81676214112761912e0855caa607ba9901442d2b06fedbaebf78fd0707142",
+      "source_jp": "通常行動後、敵に自身の攻撃6％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "7fbf09d215a7493f7f1bf2f3dbab9ce921b2186d89820163babfb148e354ffba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 6%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "1e57e7f542022b82649b7d174cd56949998e17cd30ba21bd077c1b13962eeb56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4bfaa18c2ed9073adf415918fdb2a56c4da2e8c6942797e6cdae831d451b4abf",
+      "source_jp": "通常行動後、敵に自身の攻撃2％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "6f914557664c4cbbe490327ec1f754004b173c7c0d8e59022c2cf3d95bf4ed86",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "48cb18b3da0f483a70d613b01828f0b23028ed3ac7bae5b27d3d8b94e400151f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9db22e171f8747fa61ef031221637c03e7a6e2e9bc0f272313a48265444b0a09",
+      "source_jp": "通常行動後、敵に自身の攻撃5％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "9bc3b118763155879b987c73ddb09050e4d03378ac0b797319e5c2a6eb17f9c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 5%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "6ff2b24280b872c997fe48bb8de6083707f91a6cbc6a9931fbbf1553e6301dae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5adda38d9cdf04dccee3af4b0f1101ec995bfff818db3284e738f0e92ed570ec",
+      "source_jp": "通常行動後、敵に自身の攻撃3.2％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "9e2f34af0292c03b84becb4db71901992934985f10c2feefe39cf2b575162f13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 3.2%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "78099ff70314725cf532c4debc4a52e6f68c48d42c482eba934a8cbbb2c206b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.2",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7cf1fad893fef198e14337a453a4a9f9eadf381f06c9680c1899ff2f2243c7d1",
+      "source_jp": "通常行動後、敵に自身の攻撃4.5％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "11e3c19a8a725ad70f9a324e0efbc692c42c49fa68b4230ebf5548c5d2dd81f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 4.5%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "7d238ba876f07359e6eb06a0d13f51b83f40a2ef5ba25d2bd5ed308ca7052676"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "13f2bc38a1cab12a31a3efb1903e621cac9a579430806bf07590d2ee352a2759",
+      "source_jp": "通常行動後、敵に自身の攻撃4％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "d376660f602c9e6db97154443dc5382873ea256909f17b8b3497dfb6197b2b8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 4%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "83fccb42443b56d16b4292a69ae5648ea5eb8f3eb3aa297967e09e453096fd3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "55206b5d0a125a46b12f5d67879656f336b63d292bb0e4b7d26b3eccec92b604",
+      "source_jp": "通常行動後、敵に自身の攻撃2.4％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "3104dc8b5060ac04a3e3e0e04be359724824f73be2ed29252c1f1f930ff5074e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2.4%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "84d70a22a0ededcaaea05681ba17b968ce98caae1efe3f9e7e382414ebd2f494"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "81f4ccd6d576e8fc98b4ca6167ad375749139c8b49f6baed327964661aec907a",
+      "source_jp": "通常行動後、敵に自身の攻撃3.6％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "cba042348c6ed16ba4cc87955136a604972d7141ce463de896086432ff4d2382",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 3.6%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "bf167722917607ca9cc92079f9a01e03522201e29c01b3d2986a1bc493686673"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d38cca92cc4978dd465a07ba459dd0e9c335775e6fac3f0b0a27fa92e8f90f49",
+      "source_jp": "通常行動後、敵に自身の攻撃2.8％分の流血効果、火傷効果、6ターン継続。",
+      "source_sha256": "044d320bf3368ef8c876997bc6800f2e5f67340fc538d1a155af1a05601768b0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력 2.8%만큼의 출혈 효과와 화상 효과를 부여한다. 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a5f10b200c0de582b15865ec2d285a60116b790d9c36ce3c208f267c4ed44d9"
+      ],
+      "observation_refs": [
+        "ca2491330b8bba7ecc1df301032974ddb20d099de14cda44db7ff6d92fcf277a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.8",
+          "6"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

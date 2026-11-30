@@ -1,0 +1,957 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9529f69e879257a9191451f343b25ff6fa79e86f0ac5538776aa35e018da073f",
+      "source_jp": "契約が生んだ幻影",
+      "source_sha256": "6c737d8ef8c8df0420272191f1859e1319bd4d0bf9c9b3ae781a67bcc3295a13",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14222/level:1/ability_name",
+        "ability:14222/level:10/ability_name",
+        "ability:14222/level:2/ability_name",
+        "ability:14222/level:3/ability_name",
+        "ability:14222/level:4/ability_name",
+        "ability:14222/level:5/ability_name",
+        "ability:14222/level:6/ability_name",
+        "ability:14222/level:7/ability_name",
+        "ability:14222/level:8/ability_name",
+        "ability:14222/level:9/ability_name"
+      ],
+      "translation_ko": "계약이 낳은 환영",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6c737d8ef8c8df0420272191f1859e1319bd4d0bf9c9b3ae781a67bcc3295a13"
+      ],
+      "observation_refs": [
+        "0f53c2d751f2f1bebd9ab2e7daac9e91d3b26b9fdf757f40c1274ee504a16283",
+        "15f79ce36ddd45ca71d1257b86a68390011bc6a287123f4f5ecb8d3691008766",
+        "4d8f1eed1162f8173626161c52cc4e9db027d01e6fc57bd1cd075dcda858bd41",
+        "5e44f791a94f4fa0c7712e021b632500bf375613138966a92dec490a03b6bd49",
+        "5e4db3541c7c4c1b7071d378fa032ec0c7fa3866176f38fe4a6beca582cbfc67",
+        "5fbacc3c69bb3993772ffa92d783d6aaa507aa420ef144ea4fd017fb532fedb5",
+        "61c9ae9c24d078d43188368fe1367e54f397ed3abddaec1b16a19bae6018dcb5",
+        "a78412938c1519b61b4937fb1f6a58e8a4fd5f28c1341fc03a2e71a9fca819f6",
+        "deed60953d70a4f7f56461a5561f47cea286e172a08a2e881da7db332a2152f4",
+        "eacf7eaa1bd04c5eb013e636a132817d73e46d3c60da4228f30a8254deca8178"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "acc69d61c8bdf3705d95b5b2721237d2dd0e82370b5dcef4dd94a32a0fb1e4d8",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+95%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "6d84217c1b910377cb0b7c01fee768d484442180341f8c55fc4f0044070a6586",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +95%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "043e4bd3b0845f745f9080717b59b23f2ec4cfcd15d66cd2fd13f3e5e01ff14a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "556cb7191908344375737dc4910705575772e7290f37b5ae58af5b669550a1de",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+80%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "ba3502bb67d8b78465ffec251ee99c5e0db4f27d87c72e6c5a74bb7d26270c27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +80%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "3104fbe064f0d2aac44e58c6ab54114afb19ddfef12eef370d680a64868a6080"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ffc2964017a128d2762c221723f093ec2b93a6b883acd61b0bfb409f272122a",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+110%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "ceb036cb4786e64fecf19535a85ee0ce6b62cf1a6f33cd213615a24099e5948e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +110%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "5325428721d8878bfb361b901385e4dd372623593fbe6ea7f2f9cb991bf0b43b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "110"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b5ad8fdbaa140399e1db6447f9c766668c8388ccc65a42056104257ed9c7c473",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+90%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "6dcb9ce1f3759e7546d59cfe846b82103a80d68ecd084c98f354de2bde4b2669",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +90%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "5d6ab1dcaa302792e30970e648f2b2294380277e6d1f93e955ec271b520e8d25"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c8ef7557f72f6e7ff69fa6bdaa42cdf75fe1319fd3324a160c953ddca7346f5a",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+120%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "facf642dbf99c10fa11cc7777cae0dcb41e4d1b79255b69a83524a2c6f6e8f85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +120%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "6f05a81b4dd3f2f6f35212a2e3fb0038744b82f81633c911b0c7d540ee42108a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "120"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5e4cc181f0ce03694b6b85975721acb38a917671fef67aebf1374e0719cdee04",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+105%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "77b32f71df57b426fc4930f8cea432b1a8048d8bcee74232fb6f69ff3c95dedb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +105%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "99b79a5f62fe6ae91acc568a941ed01d9e8d59cdfa9dc06abf432d727dc8446d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "105"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "65c6ee48b38881fe57aff4525a760dcae4107c88aef201519bc038f4cc061679",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+100%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "54b99f7cc5bf0c161901d3c12bb519484db3a76b6716619497397bd2e6f06a36",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +100%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "afa1850b915d5c254428369b9f049b4018b5302bc66e74087fd663a5acfc32e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a0d24455f480193c9767053cbac404c662900d829f495b49ab447c6797f3834",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+85%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "f51d029766384601e4b8200aaa4413402ebdca3d15d411bd533771b9cfb0e853",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +85%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "afcc8840c1c8f5b6577f4d286cc3b5498b365d01dcf9d9fd1e3d2529c875155c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "85"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b03a16d767982f9f59bd0e4ed5159fab1f7384e1a304498b8465395dfb0dda0",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+115%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "e58901091659f799027191f35814c8b6f2a2ffb168b29a37adac21def4176b47",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +115%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "c8d39c54f467678256a8b0ef9f9f5387d27f5e8e7aadbb55e22473c8b44947e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "115"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "557cf3a0a233dceba453fd6a8f5bfef08c882ab8a306f8ab99d9839d260908c7",
+      "source_jp": "戦闘開始前、味方ディフェンダーが2人以上の場合、\n自身の防御+75%。永続。\n自身のクラスに加え、ディフェンダーとしても扱う。",
+      "source_sha256": "5024e4e67ea6705dfae2ef649a19a6e08fc9e6c49957c8080d01e3d0672a6264",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 2명 이상일 경우,\n자신의 방어력 +75%. 영구 지속.\n본래 클래스에 더해 디펜더로도 취급한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3c39e124e80bda0645c51eecf390dcc0bb194985cd7cd1dc0fb3cf812aaad74a"
+      ],
+      "observation_refs": [
+        "d6068515e50ac5229fd4bb515a0000e970e8aa96d84cb82883b05b2b5ce8b42b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "75"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7037460208fb3b08bc5030a43ba3c6af7eef3f8ce65f8a23aa600d17cb37f284",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを5ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n10ターン継続。",
+      "source_sha256": "804c4adb5b3822a6b085accc612248c620aeb423174e358a6651972ecf5f661a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 5턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "0c386a83a94c3fe62f4350c0119546765ae610ef9dc0a978a587049a2d776690"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97d0db02a5c01fef2cab97a78266e9edf8e9f003830c79e8ebf6cf9af46558ab",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを4ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n10ターン継続。",
+      "source_sha256": "51b38544ac3b29f088e037347e1fa803ad5f63548332da75f9759e01daebe33d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 4턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "1fedae2499880c4802fb22ee0c18224f008cb6f7ff733e9c241fe1291aad1971"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "3",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7b91028a8046fafbccd6d37ba7dbbeebb5d03e09741fb19ff1263ceb00fee7e6",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを5ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n11ターン継続。",
+      "source_sha256": "6f4f1c733ff0cf71667caf013de53be4c729b50f04b9d815fba552d5a59330f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 5턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "4f8308fedddf106d942617c719ae96854e37e3f7a1ce0795a68eb1788a411425"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b23b626d012dcf22784a9a30438292e905d5dd5fcedaa6c1b9f5b44376be309f",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを3ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n7ターン継続。",
+      "source_sha256": "ff39f4214952cb68acf92ecc4bd5fdda27d0ec4f41cc1874980c4ccfb45a0516",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 3턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "557483ef6f32619ed989075a483ef29ecd3db9747658a7b1e96439e8745fb997"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c691a4fdf2847299a2d5e793997a32801e1d71923386cd0f2467bc09df7170b2",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを3ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n8ターン継続。",
+      "source_sha256": "95846fd7beea7894bbf36f3a833cb968b330c97b886bb58dc26f1edd39c989ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:2/effect_description",
+        "ability:14222/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 3턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "6875ecb665f45d65058250b3be581a65c686f5514bf772e2d414b9f32925392a",
+        "f17bcb21078be4ef776a831110fdfbb07ed4dc4de2242c162471192c45f94f87"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7cbead89c1023d886fdb9055a9a82af8902da0683ecef2708007973a3050ee1e",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを6ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n14ターン継続。",
+      "source_sha256": "335aa8bf7802404483ca761a5a5d67137ecbacd5b555af50a541084a7b2cb952",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 6턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "ea1b2bfc84d3a1407e0c457c377776702281c167bb81072cfa13990b6a8b5fd9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "3",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e79541147d5b9152b4e15fd57d5594d2136847edd77e2984f3146a3ba6a13c64",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを5ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n12ターン継続。",
+      "source_sha256": "18cee33ae9b59e90f25498565d63249b80ceb73350eff9fbc4649acb83801c7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 5턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "ce6306d67f1176a8a9055030830c074b2039723a1baae476e7bc047531672578"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3cdc0261945c96659baff0bf6e7836bb3bb193f0999efbf0dcf920220f6abba6",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを4ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n8ターン継続。",
+      "source_sha256": "a0102d1b6c8137784a6b1a8bbcc50d28706971784e4ac251ee36e6224996a06e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 4턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "d79bce7c7dea832979575904fa8a549733eb431acc41ee465dd9f43bddc40108"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "3",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86674040b4e9c035bb96b88751747ac5c0823bc9a8eef1d25cc619fd93b388dc",
+      "source_jp": "ラウンド開始時、味方ストライカー&ディフェンダーの\nルナストライクのクールタイムを4ターン短縮。\n味方ストライカーが3人以上の場合、自身に能力弱化耐性を付与。\n9ターン継続。",
+      "source_sha256": "2abf0ae732fd58d0bdfbe95eb206762f360edeade6fdf7835931a9b09363d7e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아군 스트라이커&디펜더의\n루나 스트라이크 쿨타임을 4턴 단축.\n아군 스트라이커가 3명 이상일 경우, 자신에게 능력 약화 내성을 부여.\n9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9dad8327ca5ebb8818533631f7b64805a1009753e39a6dee5c88ee576f38d27"
+      ],
+      "observation_refs": [
+        "f45640f4cd6994ca29dc20c12eccb432db31a7254eedeb5e29d6517455e94250"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "3",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d66beebe780f08103f65c8f3fef03bd3c48285a75df419f197a6c5b22414bbb9",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×140％の直接追加ダメージ×2。\nさらに、自身の防御+65％。14ターン継続。",
+      "source_sha256": "78d1a77fa61f00a24c3a6dd01c45d1ecec993fc409c914a648b85f4ec7cf86f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×140％의 직접 추가 피해×2.\n추가로 자신의 방어력 +65％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "1c71d73079a95320d355ad204b1b79e311b90cbc199542b31b7a5a9fe54ec0db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "2",
+          "65",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e53352b8cc34da0394e95963cc547dddbacfd590bff5f2f63c60aacbe9b0b5d",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×130％の直接追加ダメージ×2。\nさらに、自身の防御+60％。14ターン継続。",
+      "source_sha256": "f8a092c001922631ceb314b65a2ff43f0b453dd789d81e48ae60d9af7b7b8a34",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×130％의 직접 추가 피해×2.\n추가로 자신의 방어력 +60％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "4390a00142a8cdacf959794f5a37f970747d4c778b526c8505e581a8cb267c69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "2",
+          "60",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9819b8e7ca8073d04c0cc4540a06465aa2170c2e7cc55d34811b9bd0241fe1b2",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×100％の直接追加ダメージ×2。\nさらに、自身の防御+45％。14ターン継続。",
+      "source_sha256": "db23c5ed3cf4b5053fb269ad21da3814f4de569f5409bec73296c55b66e19928",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×100％의 직접 추가 피해×2.\n추가로 자신의 방어력 +45％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "611b7fecf32efb628cd16942f189a65a464f008ed1a7a617d6e6ff2f193451c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "45",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c875a51844f319685c13d7f76ccca33945e5b62b96d78bc8f71d742b7f535e7e",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×160％の直接追加ダメージ×2。\nさらに、自身の防御+75％。14ターン継続。",
+      "source_sha256": "f82b882a61bfc60918ec430c40f0587fa589b270cc5422f04d46744fc57061bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×160％의 직접 추가 피해×2.\n추가로 자신의 방어력 +75％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "77acc7b01f9dead5a4b8284eb2f4235bc95a3e0f7103c535a49eb9985feccc9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "2",
+          "75",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "606694ce4e61545576f5b52c78fd91ca7ddeabdcddfddea71be7a78d2b6efdd2",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×120％の直接追加ダメージ×2。\nさらに、自身の防御+55％。14ターン継続。",
+      "source_sha256": "f70323b5de307ef1125ff5bda18a7c67e55d260e56c1243d7e05082f24a2bed1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×120％의 직접 추가 피해×2.\n추가로 자신의 방어력 +55％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "783d3c516371e6298ac1ad20454c2e69cbc489a792c0796c41371b5457e3dbda"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "2",
+          "55",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cbbabb16cd89e42678aaeaa5140e4a71f1d36241555b52bd035522140cdd43a3",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×180％の直接追加ダメージ×2。\nさらに、自身の防御+85％。14ターン継続。",
+      "source_sha256": "fd6a93c12157d548d71b60b8da83862b310bc9ce68b31808227438553bcef1fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×180％의 직접 추가 피해×2.\n추가로 자신의 방어력 +85％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "bc0b2062f887d81e40518b0453db64663dd2e33b503c9c05efd7208827448e20"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "2",
+          "85",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fd4be51c9f13c0b91ce91cbb982fd9020d1569b2ecc2db6d48dac0ea75b1a08c",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×200％の直接追加ダメージ×2。\nさらに、自身の防御+90％。14ターン継続。",
+      "source_sha256": "60fcbd8de58bfaf6f01c8826c15bdac6e38b430a7aa409261949f830a9c5b68c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×200％의 직접 추가 피해×2.\n추가로 자신의 방어력 +90％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "d446a05fda6b67ab7e1d03e179755f099a015df67c47419eb1c75bd2a84c6149"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "2",
+          "90",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c552046e218137f9ebee6666249dde57f733b5f034703b26a65fae58c9261f8c",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×150％の直接追加ダメージ×2。\nさらに、自身の防御+70％。14ターン継続。",
+      "source_sha256": "5a69b58db1a495b506e23f27679b126c248e28fd3f5e1919a1d084f8fcc08d92",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×150％의 직접 추가 피해×2.\n추가로 자신의 방어력 +70％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "d7ed1f69667cc716cc62543c78d64fe4f9268a88e19eef94a467631cef66cce3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "2",
+          "70",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e5cd6a2767bf246f50ca055b2cae89051a847a06671f767492b1e49388cfb092",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×110％の直接追加ダメージ×2。\nさらに、自身の防御+50％。14ターン継続。",
+      "source_sha256": "78786243916757c5a91a8d639450c3857c56ebf692b7c533abf3dbf99a9d142e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×110％의 직접 추가 피해×2.\n추가로 자신의 방어력 +50％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "ed74cd7fbd5807b0c687c0d09b0773b43ab6bc454d494b45db9c6eeab755ba2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "2",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "653cd8d3f39ccbc17c4b65b3c4aaaadb89e3930907b06f38ca43d35b1c6962da",
+      "source_jp": "通常行動後、自身にバリアが付与されている場合、\n自身の防御×170％の直接追加ダメージ×2。\nさらに、自身の防御+80％。14ターン継続。",
+      "source_sha256": "100cf363eee515fa235aedfc145879b7952fafee8e9c60f5bafbff4ee5440aba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14222/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있을 경우,\n자신의 방어력×170％의 직접 추가 피해×2.\n추가로 자신의 방어력 +80％. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "64acfa590ddc8a55d814d5d53373853710fdabfc0928b9b89072d3aa5c246d15"
+      ],
+      "observation_refs": [
+        "fbe6c1eff65da5f52953d9ac79944c1ba9bc52ab39c8b018cd54d912c10b1a69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "2",
+          "80",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

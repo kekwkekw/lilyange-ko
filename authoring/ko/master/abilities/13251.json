@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e0bf96d77df47c8946cdd67a17c53a8ffc40044d2163bd87c096573f3d0df96d",
+      "source_jp": "狐狸煙炎羅",
+      "source_sha256": "20d57ea095dd97e5f95d6ee146ea43547289a52f086fab177fca8fc116f6da2c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13251/level:1/ability_name",
+        "ability:13251/level:2/ability_name",
+        "ability:13251/level:3/ability_name",
+        "ability:13251/level:4/ability_name",
+        "ability:13251/level:5/ability_name",
+        "ability:13251/level:6/ability_name"
+      ],
+      "translation_ko": "호리연염라",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "20d57ea095dd97e5f95d6ee146ea43547289a52f086fab177fca8fc116f6da2c"
+      ],
+      "observation_refs": [
+        "2eaaa205434cc653dc5a9e4b83deaf31618c68508833bf618ba2891cb71d58dd",
+        "40df42b2dcace44737bd84e3d3bb91068832de526d9d3963adfb27179228be6b",
+        "8b40311a69328f8c56ec9a747dda971f104fd9441dea667a54257b7807396b47",
+        "db16a7532b355e90697499c8f0ffdc9ffe49c31a64f1cb9e82503fc2afe3c933",
+        "db737e1ca01c25fcacf29ebb30cee8f6ea635bec53e52cf6a89e703592148e90",
+        "f98bf956b1a3a85967dbb3df3dda09f7d95d7e637b6c5c0460e7decdd0de48ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "df0d0e4fee671540db56a0202f1a250146d3267141b585cf1ddf8f7aead14182",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n自身の体力が50%超の場合、自身の回避+100％。14ターン継続。\n自身の体力が50%以下の場合、自身の攻撃×100％の直接追加ダメージ×3回。\n※直接ダメージ：敵の攻撃耐性を無視してダメージを与える。\n[クールタイム：32ターン]",
+      "source_sha256": "fb6fcaf2a0d52c924fbbf9c469724326ac0ce63a5803bb89bb92c771451b8ef1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13251/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n자신의 체력이 50% 초과인 경우, 자신의 회피 +100％. 14턴 지속.\n자신의 체력이 50% 이하인 경우, 자신의 공격력×100％만큼의 직접 추가 피해를 3회 줌.\n※직접 피해: 적의 공격 내성을 무시하고 피해를 준다.\n[쿨타임：32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8e02e1b81ec17374f108f755efef0a891867f89dd4c02beb93934311f8dd8998"
+      ],
+      "observation_refs": [
+        "515424f5d414ff1482979d769f59f655693c074cc9a4f173afe63e9560f54152"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "100",
+          "14",
+          "50",
+          "100",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "59517adb1f9e29a3ac0fa02418ba4f449b7b23f355e13677efb320d6db8dbfa6",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n自身の体力が50%超の場合、自身の回避+100％。14ターン継続。\n自身の体力が50%以下の場合、自身の攻撃×80％の直接追加ダメージ×3回。\n※直接ダメージ：敵の攻撃耐性を無視してダメージを与える。\n[クールタイム：32ターン]",
+      "source_sha256": "4368172c94dcaecf23ca987234ddaeaa8d0d1abfb3fcb8e57a820ea2bb56ea1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13251/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n자신의 체력이 50% 초과인 경우, 자신의 회피 +100％. 14턴 지속.\n자신의 체력이 50% 이하인 경우, 자신의 공격력×80％만큼의 직접 추가 피해를 3회 줌.\n※직접 피해: 적의 공격 내성을 무시하고 피해를 준다.\n[쿨타임：32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8e02e1b81ec17374f108f755efef0a891867f89dd4c02beb93934311f8dd8998"
+      ],
+      "observation_refs": [
+        "568ad23e9151f96dc7eb2ff07083a295f8cc506fb7bc96472eda5c587a2a0428"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "100",
+          "14",
+          "50",
+          "80",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0096bc53c2a2abecd1bef05743c97fbe0a5e04d5c4476ff70bba831435ac9177",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n自身の体力が50%超の場合、自身の回避+100％。14ターン継続。\n自身の体力が50%以下の場合、自身の攻撃×60％の直接追加ダメージ×3回。\n※直接ダメージ：敵の攻撃耐性を無視してダメージを与える。\n[クールタイム：32ターン]",
+      "source_sha256": "31815d75e1d8a6857eec212601ec15aae163687818f8a12932276a1fd20b0162",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13251/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n자신의 체력이 50% 초과인 경우, 자신의 회피 +100％. 14턴 지속.\n자신의 체력이 50% 이하인 경우, 자신의 공격력×60％만큼의 직접 추가 피해를 3회 줌.\n※직접 피해: 적의 공격 내성을 무시하고 피해를 준다.\n[쿨타임：32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8e02e1b81ec17374f108f755efef0a891867f89dd4c02beb93934311f8dd8998"
+      ],
+      "observation_refs": [
+        "65e1a6ae922d8d0d4f0d66b7145735df20a988522e830e56ffb752d5ae6db5c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "50",
+          "100",
+          "14",
+          "50",
+          "60",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3aa2f2428a76f75adbfb3a955710789e29f716d37710d19cc2453efcd23c903",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n自身の体力が50%超の場合、自身の回避+100％。14ターン継続。\n自身の体力が50%以下の場合、自身の攻撃×90％の直接追加ダメージ×3回。\n※直接ダメージ：敵の攻撃耐性を無視してダメージを与える。\n[クールタイム：32ターン]",
+      "source_sha256": "4ccf360f7d0c33db933258d33854c0df44edb9b610816bf1febdd661c1ee56a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13251/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n자신의 체력이 50% 초과인 경우, 자신의 회피 +100％. 14턴 지속.\n자신의 체력이 50% 이하인 경우, 자신의 공격력×90％만큼의 직접 추가 피해를 3회 줌.\n※직접 피해: 적의 공격 내성을 무시하고 피해를 준다.\n[쿨타임：32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8e02e1b81ec17374f108f755efef0a891867f89dd4c02beb93934311f8dd8998"
+      ],
+      "observation_refs": [
+        "81f3190889e9af4d118560e6f140ecfd5b0a5da40a2313f342078876c82b4059"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "100",
+          "14",
+          "50",
+          "90",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9fc1b4028aa71b428c402a43c9f947dce3163d978516403b59c6d1c357fc4e9",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n自身の体力が50%超の場合、自身の回避+100％。14ターン継続。\n自身の体力が50%以下の場合、自身の攻撃×70％の直接追加ダメージ×3回。\n※直接ダメージ：敵の攻撃耐性を無視してダメージを与える。\n[クールタイム：32ターン]",
+      "source_sha256": "843dc7615791e98c1c45121cb675e28711f7c73d6ec867d852c217b4c79444a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13251/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n자신의 체력이 50% 초과인 경우, 자신의 회피 +100％. 14턴 지속.\n자신의 체력이 50% 이하인 경우, 자신의 공격력×70％만큼의 직접 추가 피해를 3회 줌.\n※직접 피해: 적의 공격 내성을 무시하고 피해를 준다.\n[쿨타임：32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8e02e1b81ec17374f108f755efef0a891867f89dd4c02beb93934311f8dd8998"
+      ],
+      "observation_refs": [
+        "a303274b3e8e0b3c2c7af4dc2be4bf96e2ad514501fa8629782df62ebbecd983"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "50",
+          "100",
+          "14",
+          "50",
+          "70",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "39d0893f152c95543a4fa1b4679928966f77d3b60346da0b1dbf1f17f095aa2e",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n自身の体力が50%超の場合、自身の回避+100％。14ターン継続。\n自身の体力が50%以下の場合、自身の攻撃×50％の直接追加ダメージ×3回。\n※直接ダメージ：敵の攻撃耐性を無視してダメージを与える。\n[クールタイム：32ターン]",
+      "source_sha256": "ae26c89b949ebb923cab22c426910442c3db9c2b56dbe58c84a5ceb08cbfa26c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13251/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n자신의 체력이 50% 초과인 경우, 자신의 회피 +100％. 14턴 지속.\n자신의 체력이 50% 이하인 경우, 자신의 공격력×50％만큼의 직접 추가 피해를 3회 줌.\n※직접 피해: 적의 공격 내성을 무시하고 피해를 준다.\n[쿨타임：32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8e02e1b81ec17374f108f755efef0a891867f89dd4c02beb93934311f8dd8998"
+      ],
+      "observation_refs": [
+        "ad336af86e12e7df9126e584ac51dd9ca3e429c954c7de45e5c642eba2cfce39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "100",
+          "14",
+          "50",
+          "50",
+          "3",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

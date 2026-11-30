@@ -1,0 +1,834 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f38ade3398f28fd166f9811d2d294d48211c1d8feda3d98cc0884cd1bb9b529e",
+      "source_jp": "プライベート・セーブ",
+      "source_sha256": "5fde69c2869a73810ee6256146c99069e5c5d96c8e85ad2c3d19a8c1751a5a0a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13022/level:1/ability_name",
+        "ability:13022/level:10/ability_name",
+        "ability:13022/level:2/ability_name",
+        "ability:13022/level:3/ability_name",
+        "ability:13022/level:4/ability_name",
+        "ability:13022/level:5/ability_name",
+        "ability:13022/level:6/ability_name",
+        "ability:13022/level:7/ability_name",
+        "ability:13022/level:8/ability_name",
+        "ability:13022/level:9/ability_name"
+      ],
+      "translation_ko": "프라이빗·세이브",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5fde69c2869a73810ee6256146c99069e5c5d96c8e85ad2c3d19a8c1751a5a0a"
+      ],
+      "observation_refs": [
+        "140efef72dcdd4d46908db7e099edd1c49f9eeeb261eb73426a1243bcc41f00a",
+        "169e10e85a4e704568835ea99b9f7ddfa1ce1d24c65cf44dc131fdb530bc198e",
+        "27d6817db3b7a197085a36bb58e563419dedd37d032f6a3a85753d8700561bd1",
+        "3f65f344705c7c143049679e8de2c0d7b2ef6afa948ec73060b59fd4d5a1aa78",
+        "4e3042a830e79b2d412b6fd4edd46dcf997002036b0f0f87616344271dad768e",
+        "55d440b54ebf089cb1b514f1407eb7544bc81a5bb265a463c8527673f258c7e5",
+        "92d203eb30d9745dfd5196211bbb19902c033265daaf3a9c777dc395144efae5",
+        "c33c78d807f69d167ed4e61314302193b3657081ef2078170b0702115a53ff20",
+        "d6db3ee9385d7c9481bde311e1bf1b765fa53f6405b5db8b0642b656bf2dbad1",
+        "e00850c972f62d680ed8e7a4356b74c25587ee033251df0df15d70c98db06527"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5406b7ae9f4238942a76a4e0258c7f147dd310b7edc04bf33cca02d065f2d2b6",
+      "source_jp": "戦闘開始前、自身に沈黙、封印効果、被ダメージ+20％、10ターン継続、解除不可。\n上記沈黙、封印効果終了後、自身の攻撃+40％、20ターン継続、解除不可。\n上記攻撃アップ効果終了後、自身の攻撃+80％、覚醒状態に移行、永続。",
+      "source_sha256": "0bfc07d92949630dfabba734a9f6dd82f4ffa43821dc45b56a286502aa5ac814",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:8/effect_description",
+        "ability:13022/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 침묵, 봉인 효과, 받는 피해 +20％, 10턴 지속, 해제 불가.\n위 침묵, 봉인 효과 종료 후, 자신의 공격력 +40％, 20턴 지속, 해제 불가.\n위 공격력 증가 효과 종료 후, 자신의 공격력 +80％, 각성 상태로 전환, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c0b9e7b80f3462fa9985ca6247ffea4ff932160c466ceaa1097cc97d07c9119a"
+      ],
+      "observation_refs": [
+        "0e81e57d51740bc8dbaf1ad359a0a9c42c8830f49a4ed49e4f3ae473b2db87e2",
+        "2aa936053f15fcdddb964a7e2594ed4f0d1f1991d4960c0ba9545f7c0902681e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "40",
+          "20",
+          "80"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9eb2f60d04a9f1477191adb31b4e5fd7d52720a877cd411809ee0791e045925f",
+      "source_jp": "戦闘開始前、自身に沈黙、封印効果、被ダメージ+20％、10ターン継続、解除不可。\n上記沈黙、封印効果終了後、自身の攻撃+50％、20ターン継続、解除不可。\n上記攻撃アップ効果終了後、自身の攻撃+100％、覚醒状態に移行、永続。",
+      "source_sha256": "70fa1a55882829ed1d47a16daa89a0cc2161d8d0b16a5ec7dc7134ba4d0410c9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 침묵, 봉인 효과, 받는 피해 +20％, 10턴 지속, 해제 불가.\n위 침묵, 봉인 효과 종료 후, 자신의 공격력 +50％, 20턴 지속, 해제 불가.\n위 공격력 증가 효과 종료 후, 자신의 공격력 +100％, 각성 상태로 전환, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c0b9e7b80f3462fa9985ca6247ffea4ff932160c466ceaa1097cc97d07c9119a"
+      ],
+      "observation_refs": [
+        "29e78c203c48f6d4f986bae8e3f05ea42514f16bf7aaac7488e573068d29f256"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "50",
+          "20",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "891a95f96debbd2ee87b32861cda7455f70687dc554cec23aa3d3d6117944410",
+      "source_jp": "戦闘開始前、自身に沈黙、封印効果、被ダメージ+20％、10ターン継続、解除不可。\n上記沈黙、封印効果終了後、自身の攻撃+25％、20ターン継続、解除不可。\n上記攻撃アップ効果終了後、自身の攻撃+50％、覚醒状態に移行、永続。",
+      "source_sha256": "559fa4d71cda6d22112d38f1fe3cf2b5701bd81160ea577ca5460282e92a27b0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:1/effect_description",
+        "ability:13022/level:2/effect_description",
+        "ability:13022/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 침묵, 봉인 효과, 받는 피해 +20％, 10턴 지속, 해제 불가.\n위 침묵, 봉인 효과 종료 후, 자신의 공격력 +25％, 20턴 지속, 해제 불가.\n위 공격력 증가 효과 종료 후, 자신의 공격력 +50％, 각성 상태로 전환, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c0b9e7b80f3462fa9985ca6247ffea4ff932160c466ceaa1097cc97d07c9119a"
+      ],
+      "observation_refs": [
+        "3f8f14446e0c284f0fabee92799253af0cfd0ad8d2c982e48558d9430254c011",
+        "4f4a8d4c4b60cd0791053915c90e5f4ef6be204106843473047b8f37f594d419",
+        "c42ba3c8809b8e2adf0212884ee163d2ff9a0a9133b201e467bfbb15399d68b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "25",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57e2e31153b2800e487d3b8f0bb0a5ef13fd223dcbf2d339ce8f52fd38559c78",
+      "source_jp": "戦闘開始前、自身に沈黙、封印効果、被ダメージ+20％、10ターン継続、解除不可。\n上記沈黙、封印効果終了後、自身の攻撃+30％、20ターン継続、解除不可。\n上記攻撃アップ効果終了後、自身の攻撃+60％、覚醒状態に移行、永続。",
+      "source_sha256": "8703676c295469f191cdf518e7f94077985acf33e0cbe41c200140cf340d7881",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:4/effect_description",
+        "ability:13022/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 침묵, 봉인 효과, 받는 피해 +20％, 10턴 지속, 해제 불가.\n위 침묵, 봉인 효과 종료 후, 자신의 공격력 +30％, 20턴 지속, 해제 불가.\n위 공격력 증가 효과 종료 후, 자신의 공격력 +60％, 각성 상태로 전환, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c0b9e7b80f3462fa9985ca6247ffea4ff932160c466ceaa1097cc97d07c9119a"
+      ],
+      "observation_refs": [
+        "487bee2609484684e6900190757a5b31d8105a2c538ebcb1b51aaa68e1e231f0",
+        "56fd07c39d9a0f463cda8110daf4bad1fdb9f15ce250de6952121c652e5251fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "30",
+          "20",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e01d488d49a292e6cb43436f4fa5a001bac7e77ea26a396a2822c91ea8b382b0",
+      "source_jp": "戦闘開始前、自身に沈黙、封印効果、被ダメージ+20％、10ターン継続、解除不可。\n上記沈黙、封印効果終了後、自身の攻撃+35％、20ターン継続、解除不可。\n上記攻撃アップ効果終了後、自身の攻撃+70％、覚醒状態に移行、永続。",
+      "source_sha256": "d0f2ae2664305702db1fd384b5952c1d8a77103b37ad5dd2c3161ff8d892fa7b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:6/effect_description",
+        "ability:13022/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 침묵, 봉인 효과, 받는 피해 +20％, 10턴 지속, 해제 불가.\n위 침묵, 봉인 효과 종료 후, 자신의 공격력 +35％, 20턴 지속, 해제 불가.\n위 공격력 증가 효과 종료 후, 자신의 공격력 +70％, 각성 상태로 전환, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c0b9e7b80f3462fa9985ca6247ffea4ff932160c466ceaa1097cc97d07c9119a"
+      ],
+      "observation_refs": [
+        "82fb73f77c961e3c0a87c1a6b18eac285a00b6217f738210225eb561d192956c",
+        "c2bf10d960302c493c70aa7eec4441798c55566aa2a14f94d9247f0c28b259a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "35",
+          "20",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10c910201fbd52cc56b72e8ea7d6d2f2f3aaf4a1bb50e1775e3493cc0390ac00",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+16％、14ターン継続、解除不可。",
+      "source_sha256": "df0e5a82e4a77804aa46aacf8e3307b91fb2338ab8b151dbdd72d40aa88092c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +16％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "13e185e6edc37837aa62011296ab13aa7ced60b1c7eb50f764a865d735484890"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "16",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "56eadf03fbbbc88ed6326ebc4f113275876bc6adf8a718c0daa7f200d0ad911c",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+13％、14ターン継続、解除不可。",
+      "source_sha256": "4d6e159ea60ee393238762975c875e7f9d8e06a5680d01b768baf59fa87f9032",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +13％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "39c2a0d287636cfbd9587ecdea2949f10d0c6a3721088febd1303753c6893cbd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "13",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "51a6fb5dcc82e3c095473779d3323ad87723b6c5d348c6f564b8551c915467ff",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+15％、14ターン継続、解除不可。",
+      "source_sha256": "c8acc55f8240152a1a9eedbb5dbcb535ea867fe472b3c62f7e49e5f471689d1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +15％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "44d1dbb9f9d593b3edb1267b399368f6ab802026829c2c96535992e8c0db1795"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "15",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f5dc0da461de44473c1a91f51773d78ba65f98c9188648205c163e544dca1594",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+17％、14ターン継続、解除不可。",
+      "source_sha256": "deef16cc5a824585b7cf5b2fb1307453ae1c253eba954c23a8372ec3999e8b07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +17％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "5a273730d9d104684bdced495cf8c20d36781f18fee92e9cfdaa22876d5386a8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "17",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "69c55b7ed1f5234c74c9d136d015a8f6d21fa4dc39c9ea9f641c33ad518891c0",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+10％、14ターン継続、解除不可。",
+      "source_sha256": "e2f566967fc985e5c452377d40b89f9f64b60a2e20779d5fac5400f3fb59a977",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +10％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "5fb3596306dae0a165953e041d9019cbd6e8e62c80aba1ff7e7c6572fdab3b4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "10",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "91a55f12b31144d610b9693dd212b02e504ea115ac9859deaf7a3565f1e9575d",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+12％、14ターン継続、解除不可。",
+      "source_sha256": "d668fcd5388f43f066e01eb290c38be507d9bb64db27537b0c0638dbc8e8f749",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +12％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "6099dd6824dbf22839d48dc82a6e909c3a22c86a1dd4443c41c30f0a6407bb0f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "12",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cafa09a360bafdeb805a99c1a23a6f4ba9a997b76e635101214a0e2a5088780a",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+18.5％、14ターン継続、解除不可。",
+      "source_sha256": "fbf18d7f9a4ffba31aea99ddc2ffdfc1486357c9724381e3562dc8188ffd1b87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +18.5％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "8ac9525eb8927b5c9bc0b674a9cefabb450d0a896f4226cd45e9832eb31cf023"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "18.5",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "54a0467f6b47c8fd22d64e182679fd4c4d96d5d6969eb76fe95176dccbbba960",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+14％、14ターン継続、解除不可。",
+      "source_sha256": "3759edc125d103aa9bb606eba01a6ac8709c4161ac89d4c57d8f8ad1dc66bafd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +14％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "8bc9b2fa502f9a557474225e154205abba08ce0750e27f58ba05dd3589523285"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "14",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "80fbfc1eaf942ed3b38010b9fe0dbe101f15785f4eea30e01b73ed823a72622d",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+11％、14ターン継続、解除不可。",
+      "source_sha256": "8c251dd34a5e1b123338ac08c661b584a1fcb70ea4eab88179157c08df07b616",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +11％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "9d2b77ed265a7a87d9c266bb20ce76bbd1d501c0415c0cd16c32d3a4cd3ddeca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "11",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b138612a8fe96fbd6aabaa88103e25fe6f6982af74e8099b8b56825285510c8f",
+      "source_jp": "ラウンド開始前、自身が覚醒状態ではない場合、自身の被ダメージ+20％、14ターン継続、解除不可。自身が覚醒状態の場合、自身の与ダメージ+20％、14ターン継続、解除不可。",
+      "source_sha256": "580179d6804934f27cec4c40b6ec3bff5dc442e3171ee4077977ab87e2aea16e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신이 각성 상태가 아닐 경우, 자신이 받는 피해 +20％, 14턴 지속, 해제 불가. 자신이 각성 상태일 경우, 자신이 주는 피해 +20％, 14턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b7b27b0ca1cede0bb6dc0dcaa60ab18ff3a9b2fdb78d91da41eb31319970ddbd"
+      ],
+      "observation_refs": [
+        "ed312c67a00acf9dedb9282409562df600a0d14d39f54b7cf9993e7df27491f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "20",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "420b1de16eb55f82a0eea7dffab5f7abd44a8c907cdbbddb442848a9b3ef5653",
+      "source_jp": "与ダメ上昇",
+      "source_sha256": "f0b47999a4618aec4af48c3e31b28c53ca190b1679066dc75b5c7ff3b77560c2",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13022/level:1/effect_name",
+        "ability:13022/level:10/effect_name",
+        "ability:13022/level:2/effect_name",
+        "ability:13022/level:3/effect_name",
+        "ability:13022/level:4/effect_name",
+        "ability:13022/level:5/effect_name",
+        "ability:13022/level:6/effect_name",
+        "ability:13022/level:7/effect_name",
+        "ability:13022/level:8/effect_name",
+        "ability:13022/level:9/effect_name"
+      ],
+      "translation_ko": "주는 피해 증가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f0b47999a4618aec4af48c3e31b28c53ca190b1679066dc75b5c7ff3b77560c2"
+      ],
+      "observation_refs": [
+        "0d31212d736cf44ea60117cec06da11075cbab3bb8fe1dbc29c782dfaf76c1b2",
+        "2c65515a7a8474cdc609ee81b592cd398ac4d0fdaf39366f63f882bfb119dd5f",
+        "48a6f19d36a3ed6bd8790df7a975aadb5b9212eb55ebf03e6f50b047bb34d957",
+        "53c0177ee676ce53df24fb5fa3706c9e6046094d8b709a162608ee8bdc906403",
+        "61bcff3e798f2f4a8ac9aa107cab64b59ab7f1be330604dadc70bc4f391dbefb",
+        "646aa3d2e6f6b5d4ceabf23615e5dec5260b17ac706e59b9c78bfd2d7aeb0569",
+        "98ae06b30d052d29f43c1c89ee1e5e11942caaf9e822b2034778887dd4aa15d7",
+        "d1724466e239d897794806b3f8caec18f6ad986b9a0e45c98b7b54767e46e3ef",
+        "d1db3019e494daede9b64ff43967fffe4e25fb6ff536029e85ed4105a19da90a",
+        "df0fac89626ef0b51795705b556aa26d17245a6a74b930a38fc291684f8689db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "47c753681f7d27a5b8a1e1548ec260c5fe881197afb777a5d2eb0ff57bb782c8",
+      "source_jp": "通常行動後、対象に自身の攻撃50％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "8c31ef46d148a898cd12337079d857f056564e7921fcb9d312a7fa4b6126a6b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 50％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "14f98ebc7ef4a6985174ea865413c6694e41ed9d838723c06d70548c5a2d702b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a8942c7c3546c257a6c48b441aaad84e23e4fad1bbe840ec3e1f618a518cbec",
+      "source_jp": "通常行動後、対象に自身の攻撃47％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "56fc62a06984366d5be70b7ab65f4acefe2b27b506accbe913ebd7d2a0a72e7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 47％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "2e2dcee456abefc8aa99c7015e929b59042c6fa06e441920c87cf7968effb8a0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bbb9ac2356ab118c7ccb262f903e5284a141a357454d8087f653c7b2ef45e828",
+      "source_jp": "通常行動後、対象に自身の攻撃25％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "631b08d1aaea0824731ff3fbed12dae54b367f346ca69a0b2f4dfeffc21e9cd3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 25％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "4315d7dba8fd71b76cccdeb73b2ec26bf017e13d20d0a5d8c4e16abecb92774d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "91a35a084d63a31fae2814e4b3fff1b1811a44503b49f95d39e266b7a5ccc969",
+      "source_jp": "通常行動後、対象に自身の攻撃32％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "596851122e6806abd8d698d9db5f903c5843b19359eaa0f03ac22dc65e2a117d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 32％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "4d63d9aa00bf539464d0a5d8d108e49a7a1f71a6dcfbac6a6e33de1b044d0d44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ea2b9a4d2a77410fb657de4ca10193ea289d9d65385c18646d75bf5c0dbf4870",
+      "source_jp": "通常行動後、対象に自身の攻撃41％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "3f819b381d4a072434ad695cc6c3e95ea1688da4700fbe76fbe86d766957a478",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 41％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "4fc0ce24c37bcebcc96d4c51f24e668ed09aa20a5fe5331575ad64982cf84666"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "41",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a1d532a8ed3909af281c3a9423a35c999041dead14deb71dd6c811bcbd0d55f",
+      "source_jp": "通常行動後、対象に自身の攻撃38％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "5a5e9c9fd03787a94db2e6b9a8681c19519fbfbe42666abe07aca4906650ca01",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 38％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "874c7d2375768e245265bc08dd680c465b45b61ecd56ee873fa77cc571c6e3e3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25c50ed5320d6424a96f5c46068e8de3d50e6cbb7b15f97082a1594e3c5da324",
+      "source_jp": "通常行動後、対象に自身の攻撃44％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "7c099faaf722fcca3a4af904851a9fb5d29cd953ef4590750e93803eef2188b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 44％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "8e31029b7d52193307d1f29ac94e11e3b16a8b9174d9abec7d6f29a41fe28905"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "66b2d6a582297eb98d6feb39ac86b012d7205be891ad67b10c6073aa54f4cffb",
+      "source_jp": "通常行動後、対象に自身の攻撃35％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "4a13041aafbd56b69d8f92f93f11d99efeaa896be253aea3df17507feb05767c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 35％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "9916a3e68842ea53f5c0e113a3f5ee8f2fa56bd802c7a0a5647ff6d01e0f49f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f7ebfa1407db94209cdfaa0f5e6d4575241b7cbcc3c07574411ac8654d23aaa",
+      "source_jp": "通常行動後、対象に自身の攻撃27％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "d2d04b421037e94c4d012f619b4319615565136f98d17f2c85dafd385fc2f8c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 27％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "9ad953a88ec4f4e71f3a75b2f53e5fb6a00600a408e62013a39b3441a06b460e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "064d3ec62c465feec2604c4bd332ae599a832f91367853dee4d2204d140d9898",
+      "source_jp": "通常行動後、対象に自身の攻撃29％分の通常追加ダメージ×2回。自身が覚醒状態の場合、追加ダメージの回数3倍。",
+      "source_sha256": "8a6a52d2651b85b4c7e583c6f6b9f0f175fe8ff93db1d58e8c7801c3106be442",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13022/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 29％의 일반 추가 피해×2회. 자신이 각성 상태일 경우, 추가 피해 횟수 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2549d2c45ac397e40426afe7c06b9e5fa1916a9670aced6d2a18c147e081dcf9"
+      ],
+      "observation_refs": [
+        "b2c246260e2f3de6d6083b473a596b9903b88c51d36b80057539bcc775b6772e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "29",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

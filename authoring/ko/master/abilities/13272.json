@@ -1,0 +1,928 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a37525ffc36eb5ec23d3eecd81a311736262a3820f2ff0b7bc0d9f44df84ff48",
+      "source_jp": "アライムサークル",
+      "source_sha256": "7cf667b3c786d0c7b64d11492af6dad4caee05bf5868f3e4b06eb01770019d4e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13272/level:1/ability_name",
+        "ability:13272/level:10/ability_name",
+        "ability:13272/level:2/ability_name",
+        "ability:13272/level:3/ability_name",
+        "ability:13272/level:4/ability_name",
+        "ability:13272/level:5/ability_name",
+        "ability:13272/level:6/ability_name",
+        "ability:13272/level:7/ability_name",
+        "ability:13272/level:8/ability_name",
+        "ability:13272/level:9/ability_name"
+      ],
+      "translation_ko": "아라임 서클",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7cf667b3c786d0c7b64d11492af6dad4caee05bf5868f3e4b06eb01770019d4e"
+      ],
+      "observation_refs": [
+        "066545b1c1e032338089aa67085cae57c2113fdee6f40d9312dc3882a9d97f94",
+        "1b640a2f3ecaaa2068fae3ae9cc5e65e66a6aa8532802f8216427894e6528b61",
+        "24441a67bf6e73cc1d14dc3a709b11ffe891c45213eb4d0b955712243489e46e",
+        "2b9af9a863f796e3746c416651ac46c5b92fc907816ae9803226de38ade70885",
+        "2d2899e4269ffcd4e2a865fd25884d9407ae109d28c871405b5eee1554f5e86e",
+        "2d2beb101ea29adddde50a7ecddb9b7564bf836513f507d6e1a75757a9773663",
+        "38d0ca9399b47b14e7ace83e0cfe95a17d28e6cb91d764676a382e784e5cb3e7",
+        "44c989f645f9a3f49b1bda275d9281a4270bae29eeaf5f42693992963345cdd9",
+        "7f8676583b8e5ce832bd646f4a550c593942e8b4f13843dd06ae74cf38a82910",
+        "e44e384a4f73833170429bdd53a230f4bd2ecc3f7ae8ab36654b572036c373cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "59dd75503a1030e5ef1aacb82c6cdcd0459871a8be53a85840a5f33c5b64b1d4",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+30%、会心耐性+10％、\n敵のディフェンダーの防御-17.5％。すべて25ターン継続。",
+      "source_sha256": "d9d024066e5c83026b26bd95ffb641560a0aeea5ef1d74f724bd2795c4b0558b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +30%, 치명 내성 +10％,\n적 디펜더의 방어 -17.5％. 모두 25턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "1868f5369a2b05b9e56e0bdedc4431a4b419c448a80d2dada9422ec241bb78af"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "10",
+          "17.5",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e18b3f0618d69b1d904b2ba0436fe45c32cf55de15a910b3078203fd7d0fa8da",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+50%、会心耐性+10％、\n敵のディフェンダーの防御-35％。すべて32ターン継続。",
+      "source_sha256": "b9a32c7bc15b38b623911fcc9dc242a7b93c7fc949e3f6872e8daaee91fdf45a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +50%, 치명 내성 +10％,\n적 디펜더의 방어 -35％. 모두 32턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "7e08b84d8e4dfc21094731e9e93531568b823adf33520311739676be7fb5b31b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "35",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4769829e5c96cdee2da0dad89d422a31e723ca45e2aa0654265882611c935c0",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+27.5%、会心耐性+10％、\n敵のディフェンダーの防御-15％。すべて24ターン継続。",
+      "source_sha256": "d959c6f22a341883aeffb4e77c7248458cabdfef4cb0a428ac263d7ef19094c9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +27.5%, 치명 내성 +10％,\n적 디펜더의 방어 -15％. 모두 24턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "6c1980907e30b0ff3d1777b2e8be3a15ab7b257160427a95b699e8634a0e27a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "10",
+          "15",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e00cdf52a3576be3c8f2bf676a67fb2d5382408c65e57ecc8e1b0f3b929f88db",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+45%、会心耐性+10％、\n敵のディフェンダーの防御-32.5％。すべて31ターン継続。",
+      "source_sha256": "e83dc807d6898dc15958d342973e10ba0df330ae213cf311de5edaea69d1c64c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +45%, 치명 내성 +10％,\n적 디펜더의 방어 -32.5％. 모두 31턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "6f7adfd0067c758c77d2229c847d284909001bb155b46d0ee779e15e2b25a798"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "10",
+          "32.5",
+          "31"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0036885e1f4bc06c1bf2a1d31011ed7f0ddf4bdf4927c11a9ec2ba3ebafb984d",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+35%、会心耐性+10％、\n敵のディフェンダーの防御-22.5％。すべて27ターン継続。",
+      "source_sha256": "815975e76680fee2a844ea1fb21b6952dc8fc528009044dabf7a0dc8dbd382dd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +35%, 치명 내성 +10％,\n적 디펜더의 방어 -22.5％. 모두 27턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "8e0d5c0803d7879a8608761d9f9c98b15d2c4761b4a06854f20901929c8dce60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "10",
+          "22.5",
+          "27"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06cae988ae92c2b909157c7b291fbad5741307d4b27d3732b6bfa42ac9943fa3",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+42.5%、会心耐性+10％、\n敵のディフェンダーの防御-30％。すべて30ターン継続。",
+      "source_sha256": "8c9dcf34229726c66173e707cb17afc686b4a75963c799043ae1f3431a6ecfe4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +42.5%, 치명 내성 +10％,\n적 디펜더의 방어 -30％. 모두 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "dcf49d72aeabccb9ff4d3e5843b7c2c96d7ad26a2869c2ac18a3363909dcbe52"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42.5",
+          "10",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6daaf7d7d4e9fbfce00cc75b51c51cf1f0aabfa8a76c8134b3d7e958fa45b422",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+32.5%、会心耐性+10％、\n敵のディフェンダーの防御-20％。すべて26ターン継続。",
+      "source_sha256": "17dac73c140e77d1142afcd042266f42689dfed569579a848e910b90e790466c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +32.5%, 치명 내성 +10％,\n적 디펜더의 방어 -20％. 모두 26턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "e40e633a531a4c59e518e012d8471c6b6fb88483c107a6711c342dc4470befee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "10",
+          "20",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "210c20e528d112d2e7980ad1d365910973fcf5dc1bf91694b09c25c96309d8e2",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+40%、会心耐性+10％、\n敵のディフェンダーの防御-27.5％。すべて29ターン継続。",
+      "source_sha256": "7258ef6617f860038472cc0635f4e71d5e00464ae50bccc36484535b22132e18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +40%, 치명 내성 +10％,\n적 디펜더의 방어 -27.5％. 모두 29턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "ece37a4daac24dfae4ccee80ad62d922726cbbd51f56889b114c6fe9063773f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "27.5",
+          "29"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8e4a3f271b0b788d0f29562a7dcbe4cea2cb77721df667cee273cf711cf66e19",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+25%、会心耐性+10％、\n敵のディフェンダーの防御-12.5％。すべて23ターン継続。",
+      "source_sha256": "d852c8bc31f0096bc72df82cdc1d4e2e8cc9f1af60e9ebede1d2e774e3e8e157",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +25%, 치명 내성 +10％,\n적 디펜더의 방어 -12.5％. 모두 23턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "f6684725bd7948709e641c78d7504ed05675b010d6c66e0dc14a1643194f12b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "10",
+          "12.5",
+          "23"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9bb7086597705857aa9db0fa6e4d5c165bf23ff64cc713bd589d723be14640bf",
+      "source_jp": "戦闘開始前、味方のディフェンダーの防御+37.5%、会心耐性+10％、\n敵のディフェンダーの防御-25％。すべて28ターン継続。",
+      "source_sha256": "478f16cf1c40c3d0eff6bd3054d1e24ec918461646f947693d39bdce11ebd622",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어 +37.5%, 치명 내성 +10％,\n적 디펜더의 방어 -25％. 모두 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a36dbfb1f46d10d258fd38925bf98aabd53b1724fd66b3649339eb990733157"
+      ],
+      "observation_refs": [
+        "fc8c31bf16448576093c354c4dd4e4e6a511a0790d9307ff8f3257de5eb5fadc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37.5",
+          "10",
+          "25",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aa5dd057dca1953ffd8d5a624d242c51a972bc1d88562bba6a3546fec578e23e",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを3ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを6ターン短縮。",
+      "source_sha256": "23ef08d10c93f54e79c2b4fdbb93fab73469fd8b28d88ca4c0f1cb6dfc6fe2ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:6/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 3턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 6턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "162ce2e7492716941405203836566141d440c34b5c9b15c5dc2e8fc43d9ed921"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f9bd3f20e9c60cf59fac84e0810d0020ef22326bdfe4c31033c55b0b0873b532",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを1ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "9fd3494a8e4d512b39f37a26747c71b154456d379b0a77c04a672f93ae951b02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:1/effect_description",
+        "ability:13272/level:2/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 1턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "22868ab8692eb822658f3c889448a67b2ffa49dc027ab38d34036eca79db17f6",
+        "be691a193d9049e3fad3df93a320c6d963ee1d99cb61424acddde053ce770606"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2b6c78a013582e06ad9fa6f21635787edfec759ffea3c5b6ee4c71744319446",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを2ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを3ターン短縮。",
+      "source_sha256": "e921754d37b64bb4e94e8a60878a985e75eb2d81fa5587a34498d5d713197df6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:3/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 2턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 3턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "337e718dfc0acbb92cf4d4c713ba41759ac8dfb47fc05ffd3f8274de4e681918"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f01f1a7955dd3776f7d4a5870c04cf0acfbb1109d8a9a8d5141439b0fc0da35f",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを5ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを10ターン短縮。",
+      "source_sha256": "7ec4ef522327603657ae3b9751c61a8831e448fb1aba61ce972da02c7152201c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:10/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 5턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 10턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "c68b08ed51a2aa6ed7d3eae3b58dd1e8b9d1899c1c0860b542689f0992c00488"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f63e9ccf77849a906d44d0c7f6dadec397d244c990ea8976e5d1e74714e8c393",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを3ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを7ターン短縮。",
+      "source_sha256": "1a87cfd5f76caca3c5c8f7fc182f513083fd202f8c30b70f178e819d37ed473f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:7/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 3턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 7턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "506aac0f25feaa7ff036a2cebfc8aba57200140482c9aa1806718307f7100619"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "68adf3f682aa32c1dbb0655f7cd0cf129623a8857bc0bba41210ca07124365f7",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを3ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを5ターン短縮。",
+      "source_sha256": "fa9d697c8f035703d850c330c6a000aa5bccdbc72bd6e5344c384db367f925bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:5/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 3턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 5턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "848a72ef0a1105a9e23233b4c74290929994a271c23c50dbba8666cc7f273d51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "11565481519c3f2d86f11d15b7a35ad6ec77bd529cc27d140b200bd2c03263ce",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを4ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを8ターン短縮。",
+      "source_sha256": "8deaf5da13ae170164775898a9accc983bd7bdaa26a6040dd73e861f4cf67fd7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:8/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 4턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 8턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "a9f3da8db03ac1d98d0fac8e244964521c2d04c3b8bcfed24ca5e272dfdd1493"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8b6b6bfaef4f8b5aba34f2a7c262d18777a7433521cd8e93bf64abd41068aa5d",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを2ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを4ターン短縮。",
+      "source_sha256": "007fffecdd5dfe94636b3dd40000e5d971dccd25409471fe24c9a16f03622dee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:4/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 2턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 4턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "cbf2ad794f148977795af1398bcf225e07ffd338c7b90e0f8e0807b407291ed8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fc48d398f14245b263ccb6eef39f9362423ffbbf00dfc3dc5a5c5af6c3198d27",
+      "source_jp": "味方のディフェンダーの通常行動後、\n自身のルナストライクのクールタイムを4ターン短縮。\n敵のディフェンダーが倒れた後、\n自身のルナストライクのクールタイムを9ターン短縮。",
+      "source_sha256": "32138663055dc23d94cd95e03677be24b996ec042659dc9e3c449b15241c2a84",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:9/effect_description"
+      ],
+      "translation_ko": "아군 디펜더의 일반 행동 후,\n자신의 루나 스트라이크 쿨타임을 4턴 단축.\n적 디펜더가 쓰러진 후,\n자신의 루나 스트라이크 쿨타임을 9턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c30687cb4f70c16743ff0dec89f87dbce5c3dd4b7db2e249f514523c51d5d9a"
+      ],
+      "observation_refs": [
+        "f01f7541c5ed3ca0cf56eb2d3297a7b6d053d6d8fbccdf11849678947fbe2ac0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "653c3b55ff27b96136bc2f9f63c883b96e0c3a9a2581840300e8ee9acb09dd6f",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×75％分の追加ダメージ×5回。",
+      "source_sha256": "5eee293e2b24fbfc9c8f69aa3d8ec630d71f93055a2f998fbae840b79451cfad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×75％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "1cfbd0591cbfcf8b4f8d79ca5c4200f0957c9e886eed6b877ccceaaed4784922"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "259296ee56d20f50aaaa2a8ed15705492b448180f01f1c2ee633b9bfef188e2f",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×100％分の追加ダメージ×5回。",
+      "source_sha256": "eaef95eff56641dd9205342abd32b6b228aa19f3eec30dfb974ee4d49b77c2a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×100％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "c1c2586fe6fdc5680d9f793da323bb3df04e75a436e534b48457dcf4d31684e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f181ae9f5f98294d21ee9cdaa199cfaa5d30e29706a7a497520655b7cf6a113a",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×80％分の追加ダメージ×5回。",
+      "source_sha256": "9fb0e2e4c374a39819266701316d983dd20ab3421297d9de766d2908cf81e797",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×80％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "5715e0354a06151ca0f2f1583f13e01dc6a1f801f99cc0eeb282fac94e3e4ee4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a2734f3f3528c8f4e102cb695153446a4d7b0a27575f5ee7722551bc28f34f73",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×85％分の追加ダメージ×5回。",
+      "source_sha256": "f952cc9230ca2081ef768d8c669acfd4d4bb72a0c9daa819223997003a900be6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×85％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "73b19512c5a65fb66e02230cc29996b29da49132a547ae7d4244c84b514b438f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "83df21c1237d41812707ae34b45359387e6d166021b1cde53a08bfe946617f31",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×50％分の追加ダメージ×5回。",
+      "source_sha256": "39b6777282c00c0439c693a5a5a8c6202c8e083d4d0b0011c08792c006a6e300",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×50％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "8732e69babeaee5893fec2f32febaff7e8c718919e22f110ea64c33b78dd625e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6894c61267f7a52b7138bcdbaf90455beb82dc736b035ce06f56c549c024804c",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×70％分の追加ダメージ×5回。",
+      "source_sha256": "e85c217aa9647dfba0385826c68095faf00b3cd4db675175613b53786ec9b0a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×70％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "9a4f5079abebf60c60ab97ac369300cbec3a705b206e4b692f0dd69ca3d054be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "064ee3b21fdab6a91325e42cc4c9b09fcd704d87556df7ad4bb44ea8eab9a9c0",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×55％分の追加ダメージ×5回。",
+      "source_sha256": "1177543ec68f7da93791251e33847bded2593370ba32301599a1a564fab4057d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×55％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "b17cb88ee321d2e2e8eecb66c5ea53092ea3b586a692abfc41cc93073c7e6df1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d6cb4396d5019d6174583e292bcd417fe3c7851fca74a3a4c3d5e19f20e9b9cb",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×65％分の追加ダメージ×5回。",
+      "source_sha256": "a5046ec65e8dfdc821f2d184e85396bbe7bff0ea1469fc857b494293c6a3e229",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×65％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "d349aa26ec5802d2136a8d18e6a5ee991142180ceea77adbd5b3994fe7461bdb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1734f9fc69ea7311ce41d5bd33d1f00a6d51493b8782e2198701b80348969405",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×90％分の追加ダメージ×5回。",
+      "source_sha256": "d04df5453bb2d847017fe9f9b1f501fe8dc963584aac4fa281cc86d18e6f8610",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×90％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "f15ffff31b41a63505fad0f05f432e2d6e05df98a28888688cbbd6108ea85e59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b6c76f33edd53030c85451baf96ce28ef7148d20cf07ddc352e99e4503e9bc2c",
+      "source_jp": "通常行動後、対象が挑発状態の場合、\n自身の攻撃×60％分の追加ダメージ×5回。",
+      "source_sha256": "51e523ff2cd5a7d2b6533c74a4c026da17bd875333cab9f2836fd9d6cce4026b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13272/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 도발 상태인 경우,\n자신의 공격력×60％만큼의 추가 피해를 5회 줌.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5407690cc060a1664869cfa7af2a2b32e21c9f1e8b208718c19006a4969cfba2"
+      ],
+      "observation_refs": [
+        "f37bc374ffc3f283365c919ebb69650a8910a49e491e749e4f94a5649d2cd4fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8abd8dff98ac378314eb0b71774bf76531a181c6790c46acfce04b704e5bb72d",
+      "source_jp": "メルチェリ・プンタス",
+      "source_sha256": "ae8a7900b16dc2d55a37c58b66237d01a8b51a73cc05e3e9d6c5b9986e8061a5",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13091/level:1/ability_name",
+        "ability:13091/level:2/ability_name",
+        "ability:13091/level:3/ability_name",
+        "ability:13091/level:4/ability_name",
+        "ability:13091/level:5/ability_name",
+        "ability:13091/level:6/ability_name"
+      ],
+      "translation_ko": "메루체리·푼타스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ae8a7900b16dc2d55a37c58b66237d01a8b51a73cc05e3e9d6c5b9986e8061a5"
+      ],
+      "observation_refs": [
+        "36a5f2f1b21f9ed6053f71185e9dd96c1b599602982f4945833490d15517c86d",
+        "4c4374230ddd1dcd995c38d6a77289de88fa0406e752b73d0a241c773c84ad16",
+        "6233e39dadac6963fdda9e7213a9ad175a3ad65edf06e142f89cdd4b15347593",
+        "cd6cc2d915241458ff0036c96ba4330fa0fbe183d1010a6918fb832c09494a99",
+        "d96edf9f87351117eec3485dbaf638055af286994cb9eacb43fa3e37400f080b",
+        "e258116978aa48bdd6a69e91eced0a955d7135539529f90120248e2f601f7035"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d765ff13106f0f2ebba912de5c569d03df9496869dc38f336e6a1a4b368faf73",
+      "source_jp": "ルナストライク前、対象がバリア状態の場合、バリア状態を解除。\nその後、敵に自身の攻撃150％分のダメージ。\n自身の攻撃力×20％の追加ダメージ×5回。魅了を付与。10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "d02fbd5b88ff96a3309f0bb7e36a321e52c5fcc4860e84205ab06bf25b314807",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13091/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 발동 전, 대상이 보호막 상태인 경우, 보호막 상태를 해제.\n그 후 적에게 자신의 공격 150％만큼의 피해.\n자신의 공격력×20％의 추가 피해×5회. 매료를 부여. 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af766f4d7414a734441e490db31c0a7155387657e2643e214fb3de5392504987"
+      ],
+      "observation_refs": [
+        "1bff6f655127bca13b7dc5f2d115ff6a3f21d9839e94f29cd5d8c375595f1a97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "5",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c821e50a6cb0cff3843080132f5c9e5193dc8afa5d6ce5633af2637e2a4f01ad",
+      "source_jp": "ルナストライク前、対象がバリア状態の場合、バリア状態を解除。\nその後、敵に自身の攻撃150％分のダメージ。\n自身の攻撃力×24％の追加ダメージ×5回。魅了を付与。12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "be83b2f0b9ea823f9d57c8ac482ebe9c3ab1faf85e25fe4f5dddfc38107951bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13091/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 발동 전, 대상이 보호막 상태인 경우, 보호막 상태를 해제.\n그 후 적에게 자신의 공격 150％만큼의 피해.\n자신의 공격력×24％의 추가 피해×5회. 매료를 부여. 12턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af766f4d7414a734441e490db31c0a7155387657e2643e214fb3de5392504987"
+      ],
+      "observation_refs": [
+        "52aeb9a3910918dc19abf472f1e91f12e223a9a556ca7f9b07c3476b3b674c7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "24",
+          "5",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "22403b07231fea48b5852c011c6c9afa6bc04e71ac741aff9910cbd6d667a6d8",
+      "source_jp": "ルナストライク前、対象がバリア状態の場合、バリア状態を解除。\nその後、敵に自身の攻撃150％分のダメージ。\n自身の攻撃力×26％の追加ダメージ×5回。魅了を付与。12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "2357ed6bf623ed98841ac4557eedc5b86b10a6584d67f5f048b834fedd1c8b0e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13091/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 발동 전, 대상이 보호막 상태인 경우, 보호막 상태를 해제.\n그 후 적에게 자신의 공격 150％만큼의 피해.\n자신의 공격력×26％의 추가 피해×5회. 매료를 부여. 12턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af766f4d7414a734441e490db31c0a7155387657e2643e214fb3de5392504987"
+      ],
+      "observation_refs": [
+        "729e6e1104008f938082819757573acc291115498507c553563d3daeea3522a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "26",
+          "5",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3e3cc29a982d2500424151b42a7b303bab595dd312cf38fea5ff1357b71f5f0e",
+      "source_jp": "ルナストライク前、対象がバリア状態の場合、バリア状態を解除。\nその後、敵に自身の攻撃150％分のダメージ。\n自身の攻撃力×30％の追加ダメージ×5回。魅了を付与。14ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "59234b42415d601e3e353ed8f8a0220e6a5b262d9f02c64cd74409161ae4257b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13091/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 발동 전, 대상이 보호막 상태인 경우, 보호막 상태를 해제.\n그 후 적에게 자신의 공격 150％만큼의 피해.\n자신의 공격력×30％의 추가 피해×5회. 매료를 부여. 14턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af766f4d7414a734441e490db31c0a7155387657e2643e214fb3de5392504987"
+      ],
+      "observation_refs": [
+        "81c399574111eb0b7f1453c8d0a787ce99cb60c1312171ce46bdf244b742f822"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "5",
+          "14",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "618ea47dac510f349519f3ee0b0792b1b136e79316816b6798e54103990b6c19",
+      "source_jp": "ルナストライク前、対象がバリア状態の場合、バリア状態を解除。\nその後、敵に自身の攻撃150％分のダメージ。\n自身の攻撃力×28％の追加ダメージ×5回。魅了を付与。13ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "c163e8f5f5fc487a95805573282cf0db5e93211edda73b5938161133dd257e8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13091/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 발동 전, 대상이 보호막 상태인 경우, 보호막 상태를 해제.\n그 후 적에게 자신의 공격 150％만큼의 피해.\n자신의 공격력×28％의 추가 피해×5회. 매료를 부여. 13턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af766f4d7414a734441e490db31c0a7155387657e2643e214fb3de5392504987"
+      ],
+      "observation_refs": [
+        "9bd51689f1256ef105c2fc9589cf6c62e419c1a814181df912d288f3fc148615"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "28",
+          "5",
+          "13",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bac34c792e5e2c3021086736a0d9c90dd871a64d5b7b255cbba4a0446b53455e",
+      "source_jp": "ルナストライク前、対象がバリア状態の場合、バリア状態を解除。\nその後、敵に自身の攻撃150％分のダメージ。\n自身の攻撃力×22％の追加ダメージ×5回。魅了を付与。11ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "10832e2acbfbcf9fdcfccf9bd14c8cd38502cdfbc1efb77545be77d6c958cf66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13091/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 발동 전, 대상이 보호막 상태인 경우, 보호막 상태를 해제.\n그 후 적에게 자신의 공격 150％만큼의 피해.\n자신의 공격력×22％의 추가 피해×5회. 매료를 부여. 11턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af766f4d7414a734441e490db31c0a7155387657e2643e214fb3de5392504987"
+      ],
+      "observation_refs": [
+        "b8d746d284e0b34e6c917dac39a4f7aa2912a42ade15c227e31bb1a516ca5127"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "22",
+          "5",
+          "11",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

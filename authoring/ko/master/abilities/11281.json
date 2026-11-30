@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a322e88e930f7088676f697c5196059345be764c6aeef36847b89c10437f1f2a",
+      "source_jp": "ルイン・キッス",
+      "source_sha256": "63cefb51860e28aebe08638a860971efba32ed8f15f5b75dbecddd7d5d2a256d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11281/level:1/ability_name",
+        "ability:11281/level:2/ability_name",
+        "ability:11281/level:3/ability_name",
+        "ability:11281/level:4/ability_name",
+        "ability:11281/level:5/ability_name",
+        "ability:11281/level:6/ability_name"
+      ],
+      "translation_ko": "루인 키스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "043fdd767fa758c97061c4af4c6b08acf45cc9cc738d1bf11c84bb83cf408dd7",
+        "4beb40d461a7691507735f9325d8abe6aa3189f6b4af19ae23323e408266e940",
+        "55face4cd65eda48ff27f60a2553fe9bb8838ecb516d31eaeb458818af911006",
+        "63c46dd30fb5afcebf755ec6ad40867f4d44314a51f89f6ee5e85f9d85ca5312",
+        "6850272fdfcc118380e8eccea7378185c75118a9a0a825a32d942b2973d544c0",
+        "a8e0104b35a5d898f96c70944e33d858fd58d71494c22b527e79d5c096279967",
+        "aa487b79090df410f59a02a60d9ea25fb8c642f7107256d6a905128ca5715e56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "34c278de8a87e5e6298fa884b1cf7a020eca68e5f4e793f6d95be602ce3ec346",
+      "source_jp": "ルイン・キッス",
+      "source_sha256": "63cefb51860e28aebe08638a860971efba32ed8f15f5b75dbecddd7d5d2a256d",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11281/level:1/ability_name",
+        "ability:11281/level:2/ability_name",
+        "ability:11281/level:3/ability_name",
+        "ability:11281/level:4/ability_name",
+        "ability:11281/level:5/ability_name",
+        "ability:11281/level:6/ability_name"
+      ],
+      "translation_ko": "루인 키스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "043fdd767fa758c97061c4af4c6b08acf45cc9cc738d1bf11c84bb83cf408dd7",
+        "4beb40d461a7691507735f9325d8abe6aa3189f6b4af19ae23323e408266e940",
+        "55face4cd65eda48ff27f60a2553fe9bb8838ecb516d31eaeb458818af911006",
+        "63c46dd30fb5afcebf755ec6ad40867f4d44314a51f89f6ee5e85f9d85ca5312",
+        "6850272fdfcc118380e8eccea7378185c75118a9a0a825a32d942b2973d544c0",
+        "a8e0104b35a5d898f96c70944e33d858fd58d71494c22b527e79d5c096279967",
+        "aa487b79090df410f59a02a60d9ea25fb8c642f7107256d6a905128ca5715e56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "63cbcc08c10f44a5357af456e6444ef4db20de50b3369b9a7cc031621bd9866a",
+      "source_jp": "支援対象の体力を現在体力の80％分消費、対象の攻撃+85％、会心ダメージ+90％、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "1259a8a56e631926d0182981cc401073529a0e2a6525077e6e652f4d122357ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11281/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 현재 체력의 80％만큼 소모하고, 대상의 공격력+85％, 치명타 피해+90％, 12턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed56fd452312597d3f7a252d325061d71210c595269a837f763acdb01b719d8c"
+      ],
+      "observation_refs": [
+        "00dd20243d264216aead1f692ae08c6cc16c06eb6b0c1cf47bfecbb90f60341c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "85",
+          "90",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b356e23830cb0df5bbf68b5eae74840c7d26447cd3274ead419925ed43f91f89",
+      "source_jp": "支援対象の体力を現在体力の80％分消費、対象の攻撃+125％、会心ダメージ+150％、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "380b3516b0b6367b4603ff7534a1f2a8123bc89ee57b2bf2812c58883635c3ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11281/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 현재 체력의 80％만큼 소모하고, 대상의 공격력+125％, 치명타 피해+150％, 12턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed56fd452312597d3f7a252d325061d71210c595269a837f763acdb01b719d8c"
+      ],
+      "observation_refs": [
+        "49a8003d39ee66d40fcd000a2d1e6fe92fbb30079030d9909d9a90733981c007"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "125",
+          "150",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f99d21744e1a1f4d85dcc88dbddb6c8aafadf930523c7ef94fb691ce282dbbb7",
+      "source_jp": "支援対象の体力を現在体力の80％分消費、対象の攻撃+75％、会心ダメージ+75％、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "299c78e92428057fb988fd6a737ba5d4b50328a403e46be7c1fa5696cb01f476",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11281/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 현재 체력의 80％만큼 소모하고, 대상의 공격력+75％, 치명타 피해+75％, 12턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed56fd452312597d3f7a252d325061d71210c595269a837f763acdb01b719d8c"
+      ],
+      "observation_refs": [
+        "59410ed8e748c349422b67d5e33720a6025dd997ae8fc4854a80d514f1715118"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "75",
+          "75",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f9e116f623c66323e2fb03162ee0e18d4dde5b95488e2f565d2410ddccf3e60",
+      "source_jp": "支援対象の体力を現在体力の80％分消費、対象の攻撃+115％、会心ダメージ+135％、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "e94e10275209ce75ad09d6a292ac8d63d050cab5fa21a34a17ff3154e7fe1aff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11281/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 현재 체력의 80％만큼 소모하고, 대상의 공격력+115％, 치명타 피해+135％, 12턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed56fd452312597d3f7a252d325061d71210c595269a837f763acdb01b719d8c"
+      ],
+      "observation_refs": [
+        "79aebe9a9c1e7687215fa9e91d4b7afbfd07108023ce888ab726512316cde73b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "115",
+          "135",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9927ef51ffc7cbd0124a425318f61ff14ebdcf987205d156434366f62494c52a",
+      "source_jp": "支援対象の体力を現在体力の80％分消費、対象の攻撃+105％、会心ダメージ+120％、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "744694d8717c0eed8f2862f6f0444e563ef08d9c98cba055058b93ab8ec66d40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11281/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 현재 체력의 80％만큼 소모하고, 대상의 공격력+105％, 치명타 피해+120％, 12턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed56fd452312597d3f7a252d325061d71210c595269a837f763acdb01b719d8c"
+      ],
+      "observation_refs": [
+        "ae9a6662d19e3e3b5419a6d572f49614119a7f3be8f4284e38d115b1e650a196"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "105",
+          "120",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7113e660f52a4c697f6ddc1fba3dd0c2eec8ab63bb60049860e6e7d1e9178169",
+      "source_jp": "支援対象の体力を現在体力の80％分消費、対象の攻撃+95％、会心ダメージ+105％、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "6e14b3ec19d32944321d593672a3f60d82610e029dc26b104c28b94b5cc39510",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11281/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 체력을 현재 체력의 80％만큼 소모하고, 대상의 공격력+95％, 치명타 피해+105％, 12턴 동안 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ed56fd452312597d3f7a252d325061d71210c595269a837f763acdb01b719d8c"
+      ],
+      "observation_refs": [
+        "c70d6f49dc5cbbda19d767aff7293f6ff86fb219c2a06e70f74016d1063d66f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "95",
+          "105",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

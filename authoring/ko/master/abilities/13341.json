@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c2c01f298f8ce91a7baf63f03348a4665b273c353dbd79168a2558d32661e06a",
+      "source_jp": "狼群牙鬨",
+      "source_sha256": "1a4737df2d1da3ff025a40c3096903dec283648a785fbf70720521df12f1593f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13341/level:1/ability_name",
+        "ability:13341/level:2/ability_name",
+        "ability:13341/level:3/ability_name",
+        "ability:13341/level:4/ability_name",
+        "ability:13341/level:5/ability_name",
+        "ability:13341/level:6/ability_name"
+      ],
+      "translation_ko": "낭군아홍",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a4737df2d1da3ff025a40c3096903dec283648a785fbf70720521df12f1593f"
+      ],
+      "observation_refs": [
+        "0fab5394d4ba559b84959c4291517ea64deaa2d9869fd316c2a50d7a3b6c3bf6",
+        "18d967a29681bb8207e085848a023bad3046bc30a282b547c3c82304131edb2d",
+        "3322c92a92074f979b2ac63f8be20a51a50c165a9818bc017cccf6f2ca6ac3b4",
+        "4ecbc061388c51cd6ef5a4416a64de69cd5505d8b7320141b9fa77f11ad7c576",
+        "be095485c45e18a994adfdd06e806e2f120af050e193667eb470bb8c35a1f876",
+        "db8e8267869eb6041aa534858656313ae471ba4e2931eaac9ece2d9eabbedd5c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9ab694e385902e3d84575f9cad15a1f1f7534b183c82d5c800b2c3a7c1581394",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n味方のストライカーの攻撃+20％。重複可。最大500％。50ターン継続。\nその後、自身の攻撃×20％×味方のストライカーの数の直接追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "d4656226e107f807920ffea7f83ae2b743b9108e2db5e836520ca8b4269071fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13341/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n아군 스트라이커의 공격력 +20%. 중첩 가능. 최대 500%. 50턴 지속.\n그 후, 자신의 공격력 × 20% × 아군 스트라이커 수만큼의 직접 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5879855dc412861c922ff036f9a323e8455ebeddaeed2dba2630f6c426e5ce7"
+      ],
+      "observation_refs": [
+        "168b56b16e26301bb12b341134866779bbf0539219aa9ab92134545ad1c7dbdf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "500",
+          "50",
+          "20",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e8c842f3776c8b29449ee69d49dc706c7dc9c85e26fb1a6347c8df61b0ebb912",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n味方のストライカーの攻撃+50％。重複可。最大500％。50ターン継続。\nその後、自身の攻撃×40％×味方のストライカーの数の直接追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "eb41fc6cfba2ce1c7783480c0a07dc9a22dd547507951925f1540a6fc582e5d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13341/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n아군 스트라이커의 공격력 +50%. 중첩 가능. 최대 500%. 50턴 지속.\n그 후, 자신의 공격력 × 40% × 아군 스트라이커 수만큼의 직접 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5879855dc412861c922ff036f9a323e8455ebeddaeed2dba2630f6c426e5ce7"
+      ],
+      "observation_refs": [
+        "746a9d32feb38b757a23e22feef9b423169f02d3ad83c4b722fe7595d6e0333a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "500",
+          "50",
+          "40",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1891525b71800852bd614c94a49e8664b9702691fe5b51cbd82819e07d2820ed",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n味方のストライカーの攻撃+40％。重複可。最大500％。50ターン継続。\nその後、自身の攻撃×30％×味方のストライカーの数の直接追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "530c752b3c754e51e9a9a2b4001d2c20b4c1339ca09f110e788b8d400c7acd28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13341/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해.\n아군 스트라이커의 공격력 +40%. 중첩 가능. 최대 500%. 50턴 지속.\n그 후, 자신의 공격력 × 30% × 아군 스트라이커 수만큼의 직접 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5879855dc412861c922ff036f9a323e8455ebeddaeed2dba2630f6c426e5ce7"
+      ],
+      "observation_refs": [
+        "32ed96543e5a852a749a97c39f8cff1d6c1cbb534d582d154d089b477700127e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "40",
+          "500",
+          "50",
+          "30",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1dba29ff11cde8933629db79a0be5899d0928ab170117ea14ceefe622705c162",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n味方のストライカーの攻撃+30％。重複可。最大500％。50ターン継続。\nその後、自身の攻撃×25％×味方のストライカーの数の直接追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "7af632c690e18e6343cfea6d05d1f44e321130408ec391d39ea46f929c1fad2f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13341/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해.\n아군 스트라이커의 공격력 +30%. 중첩 가능. 최대 500%. 50턴 지속.\n그 후, 자신의 공격력 × 25% × 아군 스트라이커 수만큼의 직접 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5879855dc412861c922ff036f9a323e8455ebeddaeed2dba2630f6c426e5ce7"
+      ],
+      "observation_refs": [
+        "6acb8d33aa22f8b4fb99ace13a7777bb0f0b721eedb31cf822c8b903b38c282b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "30",
+          "500",
+          "50",
+          "25",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "29a433662fb66bbf96c3a470cb3ae7ff7ecd88897655419fa3f069f4ce66bbb3",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n味方のストライカーの攻撃+35％。重複可。最大500％。50ターン継続。\nその後、自身の攻撃×27.5％×味方のストライカーの数の直接追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "b871eacdfd1c83f5a52dce257f14a76b1747db2b00a2a20123ff2d0c85476f12",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13341/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n아군 스트라이커의 공격력 +35%. 중첩 가능. 최대 500%. 50턴 지속.\n그 후, 자신의 공격력 × 27.5% × 아군 스트라이커 수만큼의 직접 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5879855dc412861c922ff036f9a323e8455ebeddaeed2dba2630f6c426e5ce7"
+      ],
+      "observation_refs": [
+        "9cb2dd74f1413f6521208aff796c62eb6b7865a3019b9a0e94f6a2cbfaa3e3b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "35",
+          "500",
+          "50",
+          "27.5",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8523abdf4af18e073cf5b3baea53669ec507ccc5219ef5509f4d9bb278a4a02f",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n味方のストライカーの攻撃+25％。重複可。最大500％。50ターン継続。\nその後、自身の攻撃×22.5％×味方のストライカーの数の直接追加ダメージ。\n[クールタイム：30ターン]",
+      "source_sha256": "2ff57b790c855c095139f8fc0d1642f4dbdb92892161f005dfb79765a44da34c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13341/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n아군 스트라이커의 공격력 +25%. 중첩 가능. 최대 500%. 50턴 지속.\n그 후, 자신의 공격력 × 22.5% × 아군 스트라이커 수만큼의 직접 추가 피해.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f5879855dc412861c922ff036f9a323e8455ebeddaeed2dba2630f6c426e5ce7"
+      ],
+      "observation_refs": [
+        "e6ff1e3553c6bfd49006830c3f6e8215c85aa4f8b42eba3f3f29a20365644a4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "25",
+          "500",
+          "50",
+          "22.5",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1079 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "870ed65a8507ac83b0e7f375ecc47670a241c646d8accb21abf516c4d5348aa6",
+      "source_jp": "プチデビル・キャプテン",
+      "source_sha256": "83c0e7925f17868c511b14ce1291f5bcc89839a0024aff3eada0f0a4cfcefa31",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15322/level:1/ability_name",
+        "ability:15322/level:10/ability_name",
+        "ability:15322/level:2/ability_name",
+        "ability:15322/level:3/ability_name",
+        "ability:15322/level:4/ability_name",
+        "ability:15322/level:5/ability_name",
+        "ability:15322/level:6/ability_name",
+        "ability:15322/level:7/ability_name",
+        "ability:15322/level:8/ability_name",
+        "ability:15322/level:9/ability_name"
+      ],
+      "translation_ko": "꼬마 악마 캡틴",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83c0e7925f17868c511b14ce1291f5bcc89839a0024aff3eada0f0a4cfcefa31"
+      ],
+      "observation_refs": [
+        "0b89d40d03817d20977257f19bd59ac860fb332fdd90d1ac6ea32295acf9b72b",
+        "37c3cbe81076f8abce63ae8cf0e3f2d2e7998bf38300142468d88beba5b45d4a",
+        "428109b67226a9e0e4741423f471357d947fe9b1c3410644e0a48045d28fd45c",
+        "61be599ec9d9cdcdf5b37e2fd17609f5a0d6425a7f330bce2be4856debedcf9c",
+        "79598924d68388e4ec3452a003a73253401855b12d556eea77f605dac91ad4b1",
+        "8b6fe2e6f77459fee0d5e730891ec2431ee36a2f81c2a8ea5616dbee718133e3",
+        "be05291ae113d4aca4ffe67613fd03d580ee87c01bae34e42c96a19095d7a13b",
+        "c25014510999620f7fedaa29e2822bebf802be9a04f308567992a0300a3d9653",
+        "c3893820652122004f9bd9cc6878ea962b30871d394c37be77786a79ef37c6d3",
+        "cbb87f56490729e718ae0ff1d1d58d1e48c671b7ce836363d484e69a2b5b2bfb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "98fef08362f6dd5e1c882057e49628d69723871ea776177e8bf24cdfdf570728",
+      "source_jp": "ラウンド開始前、自身に挑発を付与5ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+4%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の4%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。5ターン継続。",
+      "source_sha256": "bc760ec3281346d712ca2bfa48394a0f28c6dfdcf4fdc9c26836c675be322630",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 5턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +4%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 4%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "0e5c977073a2c15ef31146e16ec77987d338c860fb23350bee5353a9bc9746db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3500",
+          "4",
+          "14",
+          "4000",
+          "8",
+          "4",
+          "5000",
+          "25",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8ed81e59ac0698e9c4797d740e8735463bf664f6b08005a7e0b8c2fb467dbb2e",
+      "source_jp": "ラウンド開始前、自身に挑発を付与8ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+11%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の11%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。8ターン継続。",
+      "source_sha256": "658a8308a4675773cf7d6972fca78972faafcac3b29d6b1eb14c8c7124ea3835",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 8턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +11%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 11%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "36d81ff09a4aa12752e17f7ce01c882cf08328388800566a56fe2a186174b84e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "3500",
+          "11",
+          "14",
+          "4000",
+          "8",
+          "11",
+          "5000",
+          "25",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "be04db488b32bba9be71a56bf26531bada1512cd0bcefa64b97209cbf9d47067",
+      "source_jp": "ラウンド開始前、自身に挑発を付与7ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+10%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の10%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。7ターン継続。",
+      "source_sha256": "0719fef61e8ec8ffeefa4beff550a5a3322f838ab9f715ae9c6dde48e633354e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 7턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +10%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 10%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "38bfd11c29cc72d18a9db8a574b4147a51960706b0a2afa879e46367203508d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "3500",
+          "10",
+          "14",
+          "4000",
+          "8",
+          "10",
+          "5000",
+          "25",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c808b97cd6bf077b7a66e4dcd3137695d2f650883c7d79ac651c4061b1bbdef",
+      "source_jp": "ラウンド開始前、自身に挑発を付与6ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+5%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の5%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。6ターン継続。",
+      "source_sha256": "6873c8c8f48748ac93e6222fb702b554bfd5d1610af36789035f2224fc21dff7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 6턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +5%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 5%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "6114677dc51ec952497ec1881544f6f90991358fd05864a2db1905f794c1bcd9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "3500",
+          "5",
+          "14",
+          "4000",
+          "8",
+          "5",
+          "5000",
+          "25",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f48bab1823b0fcf6b845f4be63e6fd64e2cfd5146fcc99196b71a6871308341",
+      "source_jp": "ラウンド開始前、自身に挑発を付与9ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+14%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の14%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。9ターン継続。",
+      "source_sha256": "2a7226e36be9479f0e74fe2f1a55865ccbb68a59e3bf9b2ac6e460b9d16f6ae4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 9턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +14%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 14%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "8a521714758bbed15a7a742d96ca6b861d780cbbde8f150924b033004e590261"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "3500",
+          "14",
+          "14",
+          "4000",
+          "8",
+          "14",
+          "5000",
+          "25",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f8d1d44099e352ac386a11d58a104ce9a7aae943f8b8afb6e697bb97d6ca0cc0",
+      "source_jp": "ラウンド開始前、自身に挑発を付与8ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+12%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の12%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。8ターン継続。",
+      "source_sha256": "ad1dd91c2f543cb18a66ddde704428bc082f0dbb2c1565fb6bfbeb3fa23e77e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 8턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +12%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 12%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "8dc91920fe989cf79196dc96e1d03c1741e2031edcacc755668acd5a74e1f52c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "3500",
+          "12",
+          "14",
+          "4000",
+          "8",
+          "12",
+          "5000",
+          "25",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dba0cd7de30e6b81fe27c7de6db435cc08101dc15a8b1bf5d13d967a20cf2876",
+      "source_jp": "ラウンド開始前、自身に挑発を付与6ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+6%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の6%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。6ターン継続。",
+      "source_sha256": "94f9d7d065d79f1e4eee5fc7f219da8d1ee62cd5f3974c4105ce25298df42294",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 6턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +6%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 6%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "a99501b7da1b4075dc9782d3bdaf77a7737686f4969b6a5e3de61c989f394d67"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "3500",
+          "6",
+          "14",
+          "4000",
+          "8",
+          "6",
+          "5000",
+          "25",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "70bc2c792cdf6921dd18ba9555181a4dace5872f6f7e4ff61d6dbc73349dee16",
+      "source_jp": "ラウンド開始前、自身に挑発を付与7ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+8%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の8%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。7ターン継続。",
+      "source_sha256": "3f01b52e407b0121fa2c7becb94f0fb8b8883da0a9b9f9fb421c6e7bc21d6ab5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 7턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +8%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 8%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "b104200c0e2292faecff97fb506a3c4c465fc9a7ecac37a24abe78dac754b28c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "3500",
+          "8",
+          "14",
+          "4000",
+          "8",
+          "8",
+          "5000",
+          "25",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b4808ebe560f162d496bb8bba3434574ad47be780605358f1cdf65a06c6be2f0",
+      "source_jp": "ラウンド開始前、自身に挑発を付与10ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+15%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の15%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。10ターン継続。",
+      "source_sha256": "aa8a40adcdfbd90fd5be262864f3627349bb98a32e9d1412ee3ca62aad2df852",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 10턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +15%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 15%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "fbfcf4d778182d878d4ca4bab0cbec52942a63b644df0bab28b330429391ebc7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "3500",
+          "15",
+          "14",
+          "4000",
+          "8",
+          "15",
+          "5000",
+          "25",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a420fe72fafc3237bfd9eb8dacd6ad9bf89b9a95cd8a73e404773ec6fa82c912",
+      "source_jp": "ラウンド開始前、自身に挑発を付与9ターン継続。\nラウンド開始前、自身の防御に応じて下記効果を発動。\n・3500以上：自身の攻撃耐性+13%。14ターン継続。\n・4000以上：自身の周囲8マスの味方の体力を、自身の防御の13%分回復。\n・5000以上：自身に自身の最大体力の25%分のバリアを付与。9ターン継続。",
+      "source_sha256": "3cc19e72cc5e0b68b68120a248d51482ec886432ed226cf652b2df4fc22b241a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발을 부여. 9턴 지속.\n라운드 시작 전, 자신의 방어에 따라 다음 효과 발동.\n・3500 이상: 자신의 공격 내성 +13%. 14턴 지속.\n・4000 이상: 자신 주변 8칸 내 아군의 체력을 자신의 방어의 13%만큼 회복.\n・5000 이상: 자신에게 자신의 최대 체력의 25%만큼 보호막 부여. 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e7fb1ec036b3af40ec6cdb2d3be2b4e1538e4c9b1ca772fef0572e46fc9f7bf4"
+      ],
+      "observation_refs": [
+        "f67a9ee1b211e8d788a1d54b82a74c63428438209daaf5a1cbd87a398b70bd4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "3500",
+          "13",
+          "14",
+          "4000",
+          "8",
+          "13",
+          "5000",
+          "25",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5e2fedfb9395f47cf279a1b5111db1fa174b250f03de982df649d6574dba5698",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+6.5%。重複可。10ターン継続。",
+      "source_sha256": "25cc1a6f5f9429b075dc64875dcbd910564ca0510618b393f4bc2ce98ffbd801",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+6.5%. 중첩 가능. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "2679487cbc4839311fc8c5f5ca040681bf5a4ae74076449281c4b25f62269fba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6.5",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f3031e1b9da9a153f840af372f0847e2f61553b4b8f309251fb164b5b59d0269",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+4.1%。重複可。4ターン継続。",
+      "source_sha256": "ca44383e31f996bd377e59e7b28cef4f0012f6e1350dfd5447523b574645e283",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+4.1%. 중첩 가능. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "3165f6367ebad97e48e1869d9fc16f4e333b9f55973112efaa9f416660b3ded7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "4.1",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bd8f7e4ff864cc006a1b74e3495986cfe4d83a50641e23c6511b81ed3ef9e5b0",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+5.5%。重複可。8ターン継続。",
+      "source_sha256": "3e0909fa135a27f6eaa1bd1bb3d96372f8d1304d128d166518edf85e059faf8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+5.5%. 중첩 가능. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "3ff3919fd32487e8c9f4d03960e007af0b8cb54e01b1d1710f59186fbaf71b56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5.5",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52724e984cda2ec7c403e625e57222a2a31307d4abafb628183a3d283f9697eb",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+7%。重複可。11ターン継続。",
+      "source_sha256": "17aa7d4a6aa0dab29c41fadf3256bb6083c21f4255ae240e021d8aeaf723232b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+7%. 중첩 가능. 11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "4fed4f8dbea99cbbc88405e681e007fcda3ca323038a9586206d5c7a75634a3a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "7",
+          "11"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "846b3585857c11d3db4aec394c729e20775b9c0a050d7ab732b4488e08a0b716",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+5%。重複可。7ターン継続。",
+      "source_sha256": "f3046b427d17241100fb4c2db63fbdeca59f0516cd112c008a9c2e68f2be8c8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+5%. 중첩 가능. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "6969f429b2de064cc6e4447fe823f86703a8e1c5a42d709da425b2e7ce2f0dc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bc11c55d42044537f3cb4780f787cdcb36b2c34fb68404ddc1bd82e0c21dc43f",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+4.5%。重複可。6ターン継続。",
+      "source_sha256": "2f34e9976ed373162afcd163c4d6e0f57dbaf57d689b233ec028ad628f6a2b76",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+4.5%. 중첩 가능. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "7a40fb430b43b92de7ca5692f5cbe74a767b733e511378ece45877b9f26b2f7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "4.5",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1406b64e9dfce5b1417f2e164cec43b0c021be0643385f7831f888ebcb8a316f",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+8%。重複可。12ターン継続。",
+      "source_sha256": "4fbbd0a3608784eb05a7b72c7219d386ffdef9d437402d6119d0e4fff25694e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+8%. 중첩 가능. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "9aa5f9dc3b4101ed743d89c5d34636fb9cfc9d995d1ee290f89e63be8bff340f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d5c8d41b17e5a4500209f607540bc79c8a92c4aa1305daf5ffd12587fcf95a9",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+6%。重複可。9ターン継続。",
+      "source_sha256": "f8673e57521b54817d6db6caad0e2ac5c6cca15b0ea16cf9b8630bf46a695d78",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+6%. 중첩 가능. 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "9fadb92d66dad865de02c38e04509d7e9ff37af1aebafef4c93bf9f60980a236"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "6",
+          "9"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3a849433106b3110cf561946b65b879ac066b2c80f561d434911b8fa026cd893",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+3.5%。重複可。3ターン継続。",
+      "source_sha256": "bfc1f513b1084d5f43051702f8f7bff88bc4146911a9fa9813b9fd512fa1ea48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+3.5%. 중첩 가능. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "aa882c8741abb32fd34f3d181858cd35fd6354ac42c8048ff12111e98bf0bece"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3.5",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8f84d5d4585f31d2f1515b739716054100b00675d4cfcb3572c7f22966360c4f",
+      "source_jp": "被ダメージ前、自身にバリアが付与されている場合、\n自身の攻撃耐性+5%。自身の防御+4.3%。重複可。5ターン継続。",
+      "source_sha256": "eab6562d3e8f27bf283f755b297b6a5f0d62439d5a850d5704400460cce1a93b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신에게 보호막이 부여되어 있는 경우,\n자신의 공격 내성+5%. 자신의 방어+4.3%. 중첩 가능. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "103253c4ccaa6902f148a2c0e12bcfb08ddf21860141685996154c4a6427b363"
+      ],
+      "observation_refs": [
+        "f3573e4197230d638a9651f3ddfb1fb4e0317c809ecbaae7c1c4336e68b8de07"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "4.3",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b035b96a567c3864920115685ed5bdf10db3103a4ffb2f9260184469efc94bd5",
+      "source_jp": "攻撃耐性付与+",
+      "source_sha256": "92e3fef595fed2875eb4326ffa6885b9f00887ef03f7a1b3fba882f840948297",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15322/level:1/effect_name",
+        "ability:15322/level:10/effect_name",
+        "ability:15322/level:2/effect_name",
+        "ability:15322/level:3/effect_name",
+        "ability:15322/level:4/effect_name",
+        "ability:15322/level:5/effect_name",
+        "ability:15322/level:6/effect_name",
+        "ability:15322/level:7/effect_name",
+        "ability:15322/level:8/effect_name",
+        "ability:15322/level:9/effect_name"
+      ],
+      "translation_ko": "공격 내성 부여+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "92e3fef595fed2875eb4326ffa6885b9f00887ef03f7a1b3fba882f840948297"
+      ],
+      "observation_refs": [
+        "0a07106153e43c4b49d86c2b68139131b54432d0d9168ca0b2b27880c89c1dcc",
+        "0d202cffdaf0e1d2fffd45ba83ea59d5d844969e69e88da4706a4704fd1325fc",
+        "10af490c773e47893623f78bc865d94baf0c6b5c91de2691c264423f14d3a1f8",
+        "51472d0f2fce291bebaf26c53077b79cff24e79d91f1f3eb89080ffcd1755daa",
+        "5315e9e752b68a64d57d9df89746f3a1ae494ab68ac616a9d7b029ecb1812730",
+        "5c8b15f2397475de975d4a40695a9d14f678ee6b183aeaca6b9a8e8bba0227f2",
+        "720fcaf626aff0042801504e7a8728586eba3942ed0e0a915e1e46d949dcfa89",
+        "a03fd57026a3aa4b237f0196776365aa9bc39eb4e9128cee550bd622a4d6d5c7",
+        "bef83f8e796e7b039ca788a8918cd35d7d3504a869970644dbc86b4408235730",
+        "faf6902d8525596ccd24d42f4250c6a761c4f0be139186a89f73e90cf89ca7ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "550dafd469fd52f6d2a443674d11e8c177844f8be3300e023d437115df1a275d",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御75%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "0f1a2a396e8dd8037f7fb11f2a0396eaa756171bdca99e2ccba9c12c1851219a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 75%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "2e60957edb105c01e12d80955040bbe44ce03a80d5e1ec586f72730816de3e2d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "75"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d407efc6c2943b6768361fd8c8598b0bd1eb62b53dfc2290208f83112672242",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御55%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "dc8a02897ed0607779e4e8c1935b131fb0a52eadb3b8f4dc674fc3b360145a24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 55%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "2fa71bc0e4f72d6c80d1ca4ccb96c1bd546492cc7b004cf4ee2f33cdcb81a605"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "55"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7032146032625c0031352c9c2a8948484cdfe2b8cd3377fda37b2aade20fab0e",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御70%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "dc732ee2871b5923c756fddf43e3ed58f5afc1b67272099563b07bd84eccc353",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 70%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "3560c7b3a0d410e028ab9b8ff4923250bc876b2bdb900e328da4d823ac762e5c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "70"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ed145c54af9e80a9b10a77a18e5b5e093a3cefd4312b2923fa30a5e52d692239",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御80%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "a511cbd3b4e6feec1db5b3d14bda45c2d9d94d1b182a30cdcf0746a3537b3b0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 80%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "6fe274040be4256740f00f609ab85015676daa3992656559c298911963f99e3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c5bff311fe37589c2b8f93e6bebc89b20edeb6d41af98997b8d7a1177e4c36d",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御40%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "93fdbb58f5324aa12209b90349475dcf3edff856930bacc30b9c34e7de4e02d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 40%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "73aebe4f03d2f6c7bbf3896973f832d916fe01a54952e08ae71a207e286d75fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "527e1387bff353ae041b192825ee30464b11e601bd6f92d1cb0a1b1ebc1c2e93",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御65%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "5418ad6f3a535934b770ce536de93d3317b2840b17c4d45da3f615041ea57f7b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 65%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "80d7ed48054af343c512ea6e35b4d59300d556e0e1e82b2cfa3bb905af63a17c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "65"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ad8998b6ab6372681c2b6f410f8107f6a121c36a0bd14c8ad781186fc1bf123",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御60%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "84e205248d5c7e7b6bc73cb27ebc5b3e3ae1feb4172bb930b44afda2028caa97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 60%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "84529f3256aa276afb0f5f587c941d40a0bca59a9ba61a0827cc2488580a8c55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8dff8c30660bd226b9dfe83f7043008631b0cdf33be78b1dc3a718407f509e59",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御50%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "18c9bf080e38cb9281ef0f5b1be3423e41d1a6c760ad4acd5559202342fa904f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 50%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "af7f6bbba66d56f5afd96e839f36811a8dc9ade04bf28392c24a9125568bbb90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dbe2d34761054473d3088f663c55421a13515bd1a33754a2ac668065a866a927",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御47%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "06dcd51f24012ff4ac688b0706450c1babbe2c0a9e78fcf3358153cc7f674113",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 47%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "b1e91bf54dec194145ac7130e3f6133d164ff0730137c8c868328ad9893a0fc1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "47"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84664ad6a5e184e0a980941940010524ddf36e67035dbc194b5fc5315a36483f",
+      "source_jp": "被ダメージ後、自身の防御が7000以上の場合、\n自身の防御44%×自身の攻撃耐性分の反撃。",
+      "source_sha256": "d7261796008dcce529f36dc2b31a5b5e2fcd03149eba599706e10f1c31ed1950",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15322/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 방어가 7000 이상인 경우,\n자신의 방어 44%×자신의 공격 내성만큼 반격.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94bebfb0ce2fbd6e26ac50d6a0009eab4a2b4f9094aafff8fff644266c57dd6b"
+      ],
+      "observation_refs": [
+        "cdc4d77d1af8cb03ce87af56e1ab5f29f9d26db7ce8b13becb729b69ad3aedc9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7000",
+          "44"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

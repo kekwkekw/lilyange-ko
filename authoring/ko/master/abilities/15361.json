@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "45d93cb6ad666da765b0bf15c3d0e9f601a245aed41e0642df4c889a87ab89cf",
+      "source_jp": "ハウリングベール",
+      "source_sha256": "7e88e47907ca80168cf2ede44955cf9a2636f9ca317ee0d304fab1c57540f9c4",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15361/level:1/ability_name",
+        "ability:15361/level:2/ability_name",
+        "ability:15361/level:3/ability_name",
+        "ability:15361/level:4/ability_name",
+        "ability:15361/level:5/ability_name",
+        "ability:15361/level:6/ability_name"
+      ],
+      "translation_ko": "하울링 베일",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7e88e47907ca80168cf2ede44955cf9a2636f9ca317ee0d304fab1c57540f9c4"
+      ],
+      "observation_refs": [
+        "1a8bbd3d36556013a57c35384bcf51910b5399da72654e65d98ccecbc6ca91e4",
+        "21030575342ff8fda1fc7f788ea9de1f3fa7ab24766f6b776cb81b60c675d4bd",
+        "224aee63b4bbecf59a277820433dfb8e6d8837b0be3287f4d8a31cf4eff29e08",
+        "45a701673b4962e5a67e2e2762fd30ccad6a9f4c5332b4c51535ece65e3271bc",
+        "9e32240ffaf5892645f78532e3bc92ebf9dbed31fb6818df7ff0239ccc0040eb",
+        "d14c8e6da0ffeaa724950b68d6257bf82dc4f677608891a2867f677cdcec897d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8ec50030122f43193aadaa100dc0649850d968a0e546165741def8a5e756fe2f",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・自身の防御+100%。6ターン継続。\n・自身に50%のダメージカットを付与。6ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "c063f20f02a525f961227783167a3713747e39ccdf208ef372c096db177e021f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15361/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・자신의 방어 +100%. 6턴 지속.\n・자신에게 50%의 피해 감소 부여. 6턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13ef8820c7d90ebbafeb567c02c152be0c3e12eafc75d6e392ca901212d2b35a"
+      ],
+      "observation_refs": [
+        "42ef31907ebc8dd98116b80bc530ad985af0922926a70d0a89f218e3ca9bf396"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "6",
+          "50",
+          "6",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "880e9ecab35bee9091e97ab2551b4d38c0c6b7a17165b1b9b33f740c6b1c3499",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・自身の防御+90%。5ターン継続。\n・自身に50%のダメージカットを付与。5ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "b2d570740cbbdca0e158f443c9c16c0e023e17fceff74c19eb38161737807a31",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15361/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・자신의 방어 +90%. 5턴 지속.\n・자신에게 50%의 피해 감소 부여. 5턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13ef8820c7d90ebbafeb567c02c152be0c3e12eafc75d6e392ca901212d2b35a"
+      ],
+      "observation_refs": [
+        "6d0c4c4d9d25796c66eb4115ae659f0bc584188fc1ca3feff734dc053af1733b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "5",
+          "50",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "13991f77b2a26ad6026cf946d406620aca7a00b46393c4796aef8cb34761b2a9",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・自身の防御+70%。3ターン継続。\n・自身に50%のダメージカットを付与。3ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "cc12ef711235e4ffc756d3d5787c29b5abf7ca3805b695bbf3f5d30a4f5a9091",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15361/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・자신의 방어 +70%. 3턴 지속.\n・자신에게 50%의 피해 감소 부여. 3턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13ef8820c7d90ebbafeb567c02c152be0c3e12eafc75d6e392ca901212d2b35a"
+      ],
+      "observation_refs": [
+        "97881c3ed513a3130cb05a6c101a6c3a13055badbb3ac55e3e20380937b5716b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "3",
+          "50",
+          "3",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e6b2da70c293f6f0b6ac4286d8fe1d501e4e8b8844d2488ae23dc94e85fe3d7",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・自身の防御+50%。1ターン継続。\n・自身に50%のダメージカットを付与。1ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "96f472ae153566717c6c38bcdf222e29222566424e5e5c6fe973ffd5e0249295",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15361/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・자신의 방어 +50%. 1턴 지속.\n・자신에게 50%의 피해 감소 부여. 1턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13ef8820c7d90ebbafeb567c02c152be0c3e12eafc75d6e392ca901212d2b35a"
+      ],
+      "observation_refs": [
+        "a19f8f8cd86c4f4d31c98f0835c136ab12fe2750c1356311e5378629f51a7306"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "1",
+          "50",
+          "1",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "94f469103e907c354c412155ee46d2be4868ab9e2a172f77956de120e3bec26c",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・自身の防御+80%。4ターン継続。\n・自身に50%のダメージカットを付与。4ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "7489571cc36df75f7007d8b8a7166fd117a3f15eac6091bebec72857279b4ad1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15361/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・자신의 방어 +80%. 4턴 지속.\n・자신에게 50%의 피해 감소 부여. 4턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13ef8820c7d90ebbafeb567c02c152be0c3e12eafc75d6e392ca901212d2b35a"
+      ],
+      "observation_refs": [
+        "d54fe41ad52cb02d13c816e5e4918fa86b913db1e75c60aaa4dec6e545a8a88c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "4",
+          "50",
+          "4",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "349b107e230d53c8a8814fbc634a369b9547279f2f7064a6ab2654ce81ea2899",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、以下の効果を発動する。\n・自身の防御+60%。2ターン継続。\n・自身に50%のダメージカットを付与。2ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "3ad05f85e9b1d85bb5b04578d0106e9e2f9842708c7f1714b91a6c91bca0cdbb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15361/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해.\n루나 스트라이크 후, 다음 효과를 발동한다.\n・자신의 방어 +60%. 2턴 지속.\n・자신에게 50%의 피해 감소 부여. 2턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13ef8820c7d90ebbafeb567c02c152be0c3e12eafc75d6e392ca901212d2b35a"
+      ],
+      "observation_refs": [
+        "e0090fb60a646257a8684340dda22d8d6ab3d87650a9e85f86fc1b330100af12"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "2",
+          "50",
+          "2",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

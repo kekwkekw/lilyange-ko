@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "871598677bd8ed1a7ed7d311d9ce71376853c64ff76ed4f016cc5b3a5ceebb60",
+      "source_jp": "死孔虚貫",
+      "source_sha256": "0f5cad029aaf2c6a79f6c8d5520106c5e4aa2eaf732c7e96223f2a912510421b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16051/level:1/ability_name",
+        "ability:16051/level:2/ability_name",
+        "ability:16051/level:3/ability_name",
+        "ability:16051/level:4/ability_name",
+        "ability:16051/level:5/ability_name",
+        "ability:16051/level:6/ability_name"
+      ],
+      "translation_ko": "사공허관",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0f5cad029aaf2c6a79f6c8d5520106c5e4aa2eaf732c7e96223f2a912510421b"
+      ],
+      "observation_refs": [
+        "2d454280fc610a2215d12791edd2ec8700a81e5ad8ad7590d4944ec0b70db050",
+        "5d6d374534286ab7c3caae0d37390965a490b4b7a395ff50986d401a61afb3f9",
+        "7e85596e8c65df5e29c4022d8cc79d9d2fda5e9d887b723e5fea06136330b654",
+        "b5ac19c1111658bb852e79a7e58bcae62b520c7e1f9b556ecdf15b0480c7159f",
+        "c2ded3306a6f44b309282bc90f3b4f8106181b9ec8ddffee84e07601f66c24de",
+        "ff623da0cd7582fde20a8519d27227e7189c58b3fa322061c7f1d5eb84d4d8b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "be15e4a368e4ef0e5237e81fdcaf411880a292f5d8adf4ae60453da80c890d7e",
+      "source_jp": "ルナストライク前、以下の効果を発動する。\n・攻撃対象の防御-50%。1ターン継続\n・攻撃対象の攻撃耐性-50%。1ターン継続\n・攻撃対象の会心耐性-50%。1ターン継続\nその後、敵に自身の攻撃150％分のダメージ。\n[クールタイム：100ターン]",
+      "source_sha256": "783f35c9d08d7ff3981ae43835f755e4b43e8f65d7fb5b7e539b66a74d012f2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16051/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -50%. 1턴 동안 지속\n・공격 대상의 공격 내성 -50%. 1턴 동안 지속\n・공격 대상의 치명 내성 -50%. 1턴 동안 지속\n이후 적에게 자신의 공격 150％만큼의 피해.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1fd232b759028902791899f6fddcb02db59ecb45d515866657c11abe66e60c53"
+      ],
+      "observation_refs": [
+        "1085eeaaf438aafea8e36c502175d1c7685c7f913e030f97f7d1b2c7bf4b5ff3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1",
+          "50",
+          "1",
+          "50",
+          "1",
+          "150",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a70be035c927faeb067496c5e790c175a16b71d251594074e18d0e597a24035",
+      "source_jp": "ルナストライク前、以下の効果を発動する。\n・攻撃対象の防御-60%。1ターン継続\n・攻撃対象の攻撃耐性-60%。1ターン継続\n・攻撃対象の会心耐性-60%。1ターン継続\nその後、敵に自身の攻撃160％分のダメージ。\n[クールタイム：100ターン]",
+      "source_sha256": "ad08b0225c7810830e0161b55ad284d44a98a16bdcb51a48533fa4faf92931d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16051/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -60%. 1턴 동안 지속\n・공격 대상의 공격 내성 -60%. 1턴 동안 지속\n・공격 대상의 치명 내성 -60%. 1턴 동안 지속\n이후 적에게 자신의 공격 160％만큼의 피해.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1fd232b759028902791899f6fddcb02db59ecb45d515866657c11abe66e60c53"
+      ],
+      "observation_refs": [
+        "395cfb46637dddc88aacdf3c775924888f99fe0cefdf19d66422505c2f893456"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "1",
+          "60",
+          "1",
+          "60",
+          "1",
+          "160",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cba3f7666d602c3e2e55bcbb413093d6b0d4e262feb4401334f1c6fd485d3689",
+      "source_jp": "ルナストライク前、以下の効果を発動する。\n・攻撃対象の防御-90%。1ターン継続\n・攻撃対象の攻撃耐性-90%。1ターン継続\n・攻撃対象の会心耐性-90%。1ターン継続\nその後、敵に自身の攻撃190％分のダメージ。\n[クールタイム：100ターン]",
+      "source_sha256": "9b058ab9d9e2ce7bc7d8e4f3b263ee79c23fb30a20af3cd8320b180472f9d57f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16051/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -90%. 1턴 동안 지속\n・공격 대상의 공격 내성 -90%. 1턴 동안 지속\n・공격 대상의 치명 내성 -90%. 1턴 동안 지속\n이후 적에게 자신의 공격 190％만큼의 피해.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1fd232b759028902791899f6fddcb02db59ecb45d515866657c11abe66e60c53"
+      ],
+      "observation_refs": [
+        "3c116741f44047150f37cab4391a4b1178c999fad1c1df94306671ebb220f27e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "1",
+          "90",
+          "1",
+          "90",
+          "1",
+          "190",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6513d201205644d5331d9ad5306809e5d59aceef341da93029837ef6008559b5",
+      "source_jp": "ルナストライク前、以下の効果を発動する。\n・攻撃対象の防御-100%。1ターン継続\n・攻撃対象の攻撃耐性-100%。1ターン継続\n・攻撃対象の会心耐性-100%。1ターン継続\nその後、敵に自身の攻撃200％分のダメージ。\n[クールタイム：100ターン]",
+      "source_sha256": "4fe86f5d1affd11206863f37d59bc9c279d09e8e2c7f205cdcea31137543dca8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16051/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -100%. 1턴 동안 지속\n・공격 대상의 공격 내성 -100%. 1턴 동안 지속\n・공격 대상의 치명 내성 -100%. 1턴 동안 지속\n이후 적에게 자신의 공격 200％만큼의 피해.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1fd232b759028902791899f6fddcb02db59ecb45d515866657c11abe66e60c53"
+      ],
+      "observation_refs": [
+        "e8249b294d25fd6608d0877972f80b8a35f3905bb1058a35bf900e89f5df26d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "1",
+          "100",
+          "1",
+          "100",
+          "1",
+          "200",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a522427300e325560e713b6452bc78264f77d65381d63a6de23660d04552648a",
+      "source_jp": "ルナストライク前、以下の効果を発動する。\n・攻撃対象の防御-70%。1ターン継続\n・攻撃対象の攻撃耐性-70%。1ターン継続\n・攻撃対象の会心耐性-70%。1ターン継続\nその後、敵に自身の攻撃170％分のダメージ。\n[クールタイム：100ターン]",
+      "source_sha256": "7bea9a18308aaccd9d03884b73cd3241741c87bb1a407b92a2e217c91747f6fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16051/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -70%. 1턴 동안 지속\n・공격 대상의 공격 내성 -70%. 1턴 동안 지속\n・공격 대상의 치명 내성 -70%. 1턴 동안 지속\n이후 적에게 자신의 공격 170％만큼의 피해.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1fd232b759028902791899f6fddcb02db59ecb45d515866657c11abe66e60c53"
+      ],
+      "observation_refs": [
+        "87c626ff204a75b7953d5af59ce76443ba8f3cf5b99cec3a59f521fc39010d45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "1",
+          "70",
+          "1",
+          "70",
+          "1",
+          "170",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9f346657361b06fdbf98d9ab0e250be6021650b73f47b2e573698831da1b13c1",
+      "source_jp": "ルナストライク前、以下の効果を発動する。\n・攻撃対象の防御-80%。1ターン継続\n・攻撃対象の攻撃耐性-80%。1ターン継続\n・攻撃対象の会心耐性-80%。1ターン継続\nその後、敵に自身の攻撃180％分のダメージ。\n[クールタイム：100ターン]",
+      "source_sha256": "d36519b64d3502ca748ee30bd0850aa6deb7e271e00e27dbb3813fe6ad9f7e67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16051/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 다음 효과를 발동한다.\n・공격 대상의 방어 -80%. 1턴 동안 지속\n・공격 대상의 공격 내성 -80%. 1턴 동안 지속\n・공격 대상의 치명 내성 -80%. 1턴 동안 지속\n이후 적에게 자신의 공격 180％만큼의 피해.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1fd232b759028902791899f6fddcb02db59ecb45d515866657c11abe66e60c53"
+      ],
+      "observation_refs": [
+        "a42e4a1bc6eb24f64f598abb158c2f6a802e6685b1d035d6d72437451fcbcf35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "1",
+          "80",
+          "1",
+          "80",
+          "1",
+          "180",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

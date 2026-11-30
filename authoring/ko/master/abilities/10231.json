@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3d0535f05ff494c626f3eafc4039e5178e48bb0643be02b3cb220e1a252007cb",
+      "source_jp": "一打全倒",
+      "source_sha256": "de4841c599a84008a503028b5b9de64f039cd433b215b701dd2bf2fbce418f00",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10231/level:1/ability_name",
+        "ability:10231/level:2/ability_name",
+        "ability:10231/level:3/ability_name",
+        "ability:10231/level:4/ability_name",
+        "ability:10231/level:5/ability_name",
+        "ability:10231/level:6/ability_name"
+      ],
+      "translation_ko": "일타전도",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1fec50c7ae0b0cc8a04ccb9da8be26f3a3caa474a7a2ac24f9cb6f00a5a94eb4",
+        "815e2a4509d6744d528197d433eb5fe8041d600402afe2e5815883d9453cfae9",
+        "8c4dd815772a5e4edd15b80c894e3ac262a0a78bde5feff5fbd36306979e3038",
+        "ae962bc6d1bfa2c52f5fdc25f2a5f6ac8967060dcd76c03f301c06ab3ac53ff5",
+        "c5394003bd702759241208646f47e840f0a995b76bb4113790091fe97dfbe7da",
+        "d1489007345230035b81fdd48ad2a6914def348d1f76fe3e41ab15a5c40e1250",
+        "dd9f385494cd95b23e27901e667e74d83de8f61d0cb7aef7dd09ec2bfe1c8821"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19d4129067b9906a37be4a3a2ab2e230e9a8a187540eb8a5b16e5137c4cf1ed2",
+      "source_jp": "一打全倒",
+      "source_sha256": "de4841c599a84008a503028b5b9de64f039cd433b215b701dd2bf2fbce418f00",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10231/level:1/ability_name",
+        "ability:10231/level:2/ability_name",
+        "ability:10231/level:3/ability_name",
+        "ability:10231/level:4/ability_name",
+        "ability:10231/level:5/ability_name",
+        "ability:10231/level:6/ability_name"
+      ],
+      "translation_ko": "일타전도",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1fec50c7ae0b0cc8a04ccb9da8be26f3a3caa474a7a2ac24f9cb6f00a5a94eb4",
+        "815e2a4509d6744d528197d433eb5fe8041d600402afe2e5815883d9453cfae9",
+        "8c4dd815772a5e4edd15b80c894e3ac262a0a78bde5feff5fbd36306979e3038",
+        "ae962bc6d1bfa2c52f5fdc25f2a5f6ac8967060dcd76c03f301c06ab3ac53ff5",
+        "c5394003bd702759241208646f47e840f0a995b76bb4113790091fe97dfbe7da",
+        "d1489007345230035b81fdd48ad2a6914def348d1f76fe3e41ab15a5c40e1250",
+        "dd9f385494cd95b23e27901e667e74d83de8f61d0cb7aef7dd09ec2bfe1c8821"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c5c8460cb524a3cab5ee133feddd1ba898979aa6d4795f6466bd0bab4686547",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。その敵に自身の攻撃110％分の貫通追加ダメージ、味方にルミナがいる場合はさらに自身の攻撃110％分の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "a48d5840e415ec9cfe178c1200dc05d033a1fc46a1de5c89a661a4cb3baa0d1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10231/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 해당 적에게 자신의 공격 110％만큼의 관통 추가 피해를 입히며, 아군에 루미나가 있을 경우 추가로 자신의 공격 110％만큼의 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e9b703884b8c2ee4489acbcd21442ad7a5270583a186190bf272f31ff2368a5"
+      ],
+      "observation_refs": [
+        "03e8ea31ca6a51e8da31832d75d7455c05cf9ae631ee3dc8206d2849a325ecca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "110",
+          "110",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a8a33d3bb6d2f9ffb39a7894a64c72ec4639251bb1d00b98d05b0814525c27a0",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。その敵に自身の攻撃150％分の貫通追加ダメージ、味方にルミナがいる場合はさらに自身の攻撃150％分の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "9095702feed57877683411c4369c27117c59b1baadff0b844b3c341e3ded6cb4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10231/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 해당 적에게 자신의 공격 150％만큼의 관통 추가 피해를 입히며, 아군에 루미나가 있을 경우 추가로 자신의 공격 150％만큼의 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e9b703884b8c2ee4489acbcd21442ad7a5270583a186190bf272f31ff2368a5"
+      ],
+      "observation_refs": [
+        "dd046dcfa71340a625a999f42dd3e3cb6ce201447c776002d374946b97515785"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "150",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "47ca32f257455ae7970bf20dd41f01d6db73678c666223f83157fac1c46d98f1",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。その敵に自身の攻撃130％分の貫通追加ダメージ、味方にルミナがいる場合はさらに自身の攻撃130％分の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "e5695160939008ac8e839de20221665ac30586a6973c77c4ab12cdeefda0ebf0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10231/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 해당 적에게 자신의 공격 130％만큼의 관통 추가 피해를 입히며, 아군에 루미나가 있을 경우 추가로 자신의 공격 130％만큼의 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e9b703884b8c2ee4489acbcd21442ad7a5270583a186190bf272f31ff2368a5"
+      ],
+      "observation_refs": [
+        "6aac169c738b73a6991e0b2f6ad3ae7770276451f388652ff7d20ac7a7659d00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "130",
+          "130",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c4d451ccf557df8a919d9993eee3bb5e7c29976c2faa5faa42f07698ec3c54fb",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。その敵に自身の攻撃100％分の貫通追加ダメージ、味方にルミナがいる場合はさらに自身の攻撃100％分の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "af50e4e1fbe204a5934b6855ff39fa3f121b38c59c9981668e267d2990a475d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10231/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 해당 적에게 자신의 공격 100％만큼의 관통 추가 피해를 입히며, 아군에 루미나가 있을 경우 추가로 자신의 공격 100％만큼의 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e9b703884b8c2ee4489acbcd21442ad7a5270583a186190bf272f31ff2368a5"
+      ],
+      "observation_refs": [
+        "9118ef0dc2e15fddb411bb1bffab0f99ddaef5e35ab2ee20be63376cf93b17e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "100",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86ea5260b79156072037e8b0a5ecf9b142b83be5d0d057274c58509e0306a58b",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。その敵に自身の攻撃140％分の貫通追加ダメージ、味方にルミナがいる場合はさらに自身の攻撃140％分の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "429323656257fff4f7a43c51cab40be34c88fded7dc1521a62c880e894932206",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10231/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 해당 적에게 자신의 공격 140％만큼의 관통 추가 피해를 입히며, 아군에 루미나가 있을 경우 추가로 자신의 공격 140％만큼의 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e9b703884b8c2ee4489acbcd21442ad7a5270583a186190bf272f31ff2368a5"
+      ],
+      "observation_refs": [
+        "b3d192e12b1d81d381996f506db04bb7b8fbd01cf2c7db9b235b1cefe3cb4314"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "140",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "636268915be8e7184fc4fdb0d5d058da70bfa9dfb1d204a06d50c034c6391adb",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。その敵に自身の攻撃120％分の貫通追加ダメージ、味方にルミナがいる場合はさらに自身の攻撃120％分の貫通追加ダメージ。\n[クールタイム：25ターン]",
+      "source_sha256": "69b370a1c5e56977b7b988501bfa2b0622a13c28763fcec97fd6bf0ad3a4312d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10231/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 해당 적에게 자신의 공격 120％만큼의 관통 추가 피해를 입히며, 아군에 루미나가 있을 경우 추가로 자신의 공격 120％만큼의 관통 추가 피해.\n[쿨타임: 25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0e9b703884b8c2ee4489acbcd21442ad7a5270583a186190bf272f31ff2368a5"
+      ],
+      "observation_refs": [
+        "c72e037480f0fc75707789e55d855f9ec0bf274015b128a2f82dfaf89e70f953"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "120",
+          "120",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

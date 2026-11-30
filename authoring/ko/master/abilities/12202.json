@@ -1,0 +1,877 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ad94919352e5191c3d395fdb41fe271640ebffb3c33b3c5eb19fd8298d5e2ee6",
+      "source_jp": "ランス・コマンド",
+      "source_sha256": "9378723fec57597a8fb77db9b2e8edf2ba543b7669dddf1ceeae5fc11429c468",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12202/level:1/ability_name",
+        "ability:12202/level:10/ability_name",
+        "ability:12202/level:2/ability_name",
+        "ability:12202/level:3/ability_name",
+        "ability:12202/level:4/ability_name",
+        "ability:12202/level:5/ability_name",
+        "ability:12202/level:6/ability_name",
+        "ability:12202/level:7/ability_name",
+        "ability:12202/level:8/ability_name",
+        "ability:12202/level:9/ability_name"
+      ],
+      "translation_ko": "랜스 커맨드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9378723fec57597a8fb77db9b2e8edf2ba543b7669dddf1ceeae5fc11429c468"
+      ],
+      "observation_refs": [
+        "1b788a034c0aa7e4f44646f077a777468ce6fc96a8513812cfc19da8550e366e",
+        "3219b5e9506450d4523e6ceb349ec152364ace9f2e5e02c281ff6a45c07b17ea",
+        "3595280357b428d17afa3cb73ebc9d7aea1a790168bc787550f4fbca493acb38",
+        "4e3676773c0c3d5e27ae22eaf2e55d9643faa2738a24eea34d06e4396f7d452c",
+        "a1732e1a787bc16b70bc886df98881e5b7f04b70b29ef3e9034b84f0843007b2",
+        "aa2760fbfa0120434128706f150fe58909d245de6be6c38981a2035e004fc611",
+        "cd0bd7127a677087bcd70352d03078a4aa2799a6bfcf82dcb8e53ec4c1db6331",
+        "cf5060be8c010c6172e6fb46210e43b09b039089a199540041a4c90ab1093bca",
+        "de4b61cd3afe4751b903efb99f5d2fffd7b36936ee2275d3eeafcb54d32e8b3f",
+        "de7b9ba72b963e4e495fb1ebe625e3490b1885d46e999ca352073b159f3f6294"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "06ae8371376e0a8028ca5e3d9af38f9557bfc7626d2452e796f7c77e8865fc9e",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+8.5％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "4730949f65fcd744d64a7437c3c2c72923a55349ee8795a7587bd0789598b58a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+8.5％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "1ad469d4198c86b7d6fcc299006b6c1b7ca3db7a5bcfc952d1bf3997db2d0155"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d1ea4cfce55a1322f8e04abc07f698fb56ac58adebfd982102b8fc72908c3a6d",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+5.5％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "e395c891354e7a63674584bbe1e9b1fc30d4827bcacd7873fc84ebe9032416c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+5.5％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "2eb2bab21fe5f604703bd988eef6f02f46f1745c572182efa85e0bc1994b29df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0bb3874ad9ac47b849644e17fc8163c1e87abfe8e00cb8320e1527dba1949e90",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+5％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "aaa0f27c733f34f916aa39bb66e35d9427167fab6fc81618c242340d52a83fd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+5％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "554d8f169feddde982b8f875d85cec66da7acc5bd2eba458c0a0ec78c1905866"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "615bc54b6d2a3c3b991831219b16913621d9369ea315bfdc5699402888e8cf89",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+10％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "632272175bed36f80d250cc88eaf8458d35d434cddb34cfd674df532fa78df10",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+10％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "89523e27452c1f0901e6ae98fbb03b821ac7117be110e176630ac5ef3889ad0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f152397b63ae5d4a90f5b7bbec3d2c5da038780b3db262538321871a19b0fc09",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+6.5％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "c6c3be65251fe89355f3e900361d4897a9af5c291f9a3b60b45e60b66c28ec36",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+6.5％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "9a107101b57fc93797d4a3690da07a5c1a70111a1118fd115710dd2b0b3f0279"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3185f731a4af4789c6487d243b9242bc06f4a80214ce60b95a5a2f59f26d891c",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+8％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "ea3daa50977c8f698222af7c05348e9d881bb1d2f55201d783f15527ef467c5b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+8％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "b91c281c55832d9c12f08ba40612880c8e31af642cec916f503f70fbe2f84410"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c981a6567d97d585b6aa3981c16a634b7279d411426d93ffbdcca2cdce9850dc",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+7％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "d0999c2a150c8b738957bbdcdcf11cfa2a9e82068f4407b5140115c1dbf6109c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+7％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "c269aa3edb5fcc855e025452437f7cfc2bce422de9e667d99c1c80921d9c6535"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d1a4e5a33df9e9d32de7437fba81f1dcb3a8a8ec795f91ba7962e3657ba79e9b",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+9％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "55030cac3c6fc6567475cc4d8f514763629148969f95fe1472885199eb690cff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+9％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "cb7a55ab2293c2118b4625daf57ccb19b740d0755efdf92ffcbee661d7415d32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "79b5013d3b6c045346f39c30f48bef6bbad5603f05e0b8447f0edf5997d67710",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+6％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "393a4ad01921f71dfe558ae6e6f7a56378ed0ef67da505b12162becf6c4e1b22",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+6％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "d7a6cfbf1e6ce0ac7df46578321a641c8de41f278892f3fe65745e16a1dd7bce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "83155acb5d4c22129328d754c3974b22b81860a5dec68021fd568c178a867839",
+      "source_jp": "ラウンド開始前、味方のディフェンダーとストライカーの防御+7.5％、麻痺耐性を付与、8ターン継続。",
+      "source_sha256": "681b8ebc181f3b2f0ebcc2938e45e66c08b2e9c85971d971c4d96b1ee76f859a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 디펜더와 스트라이커의 방어력+7.5％, 마비 내성을 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbc94a7fabe2722fee19e9bab7cc18e653e31bb5051b55bd4010c3f3dd31a876"
+      ],
+      "observation_refs": [
+        "f672ab4f855dd7e891190637b7093a0e656d1a51ee44dd5a3ce8924ad80fd0af"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "95c3520314d35fbda336b2eecabef23af112dd61eb9934a20c8c0217768023ad",
+      "source_jp": "通常行動後、対象に自身の攻撃20％分の貫通追加ダメージ、自身の攻撃80％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-10％、8ターン継続。",
+      "source_sha256": "5d95cb3fc4ed8b8d2d0322e0a7f5e30d7cdc8e044acfdaf222a499143f5ab01d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 20％만큼의 관통 추가 피해와 자신의 공격력 80％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-10％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "23b75be0915e1122bcf287824c0bded86e58ce55ae535909e05eb643936550f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "80",
+          "3",
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aeaf12cecdff79a6745ef8d61a373b90304311e1a6468e93f052e30dd4b18d6c",
+      "source_jp": "通常行動後、対象に自身の攻撃17％分の貫通追加ダメージ、自身の攻撃68％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-8.5％、8ターン継続。",
+      "source_sha256": "d7e01ab0fd7718fc31e1035bdad402ecc2f97af828891757dd251e1bdf95b647",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 17％만큼의 관통 추가 피해와 자신의 공격력 68％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-8.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "2e2430343f67fd98a0b600add09861726b761172f8ea2f0bbac304daf44e727f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "68",
+          "3",
+          "8.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e35f21ad8a0de99792a1b8cb9ec3b71c1e1b05784dce1898bb314f59f970e65f",
+      "source_jp": "通常行動後、対象に自身の攻撃18.5％分の貫通追加ダメージ、自身の攻撃74％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-9％、8ターン継続。",
+      "source_sha256": "803f8c8c914bd9c3282388d28add5096010224cc918199a52c7ff9e604ef7492",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 18.5％만큼의 관통 추가 피해와 자신의 공격력 74％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-9％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "4087529c5ca458a8bafdbe2fbe6203dff714e9ebc5f6756ed0e1ed38d6a66db8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "74",
+          "3",
+          "9",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dfa2e1f8777e15be767b1544f8283055bc8fef2526a2034c9dd68d25d1849624",
+      "source_jp": "通常行動後、対象に自身の攻撃16％分の貫通追加ダメージ、自身の攻撃64％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-8％、8ターン継続。",
+      "source_sha256": "cb5d9dfb7f8eee8f47d0ff3ca386009d81a673c3aeb1746272d6d5418dffd19d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 16％만큼의 관통 추가 피해와 자신의 공격력 64％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-8％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "66ad19dff68e19f17527d2537883db39fd51c68dfdafd113048bd53a6b20762f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "64",
+          "3",
+          "8",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41e9e1ee23c15120ee66a93a44522d6a171c35049dd8172edc53c106133fd723",
+      "source_jp": "通常行動後、対象に自身の攻撃11％分の貫通追加ダメージ、自身の攻撃44％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-5.5％、8ターン継続。",
+      "source_sha256": "6640212afce0447086aae17b49cda581829a5fe7f6521943682b861022cc311b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 11％만큼의 관통 추가 피해와 자신의 공격력 44％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-5.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "6cba82aea260c1cd5d1af37cbb69d10a5e0319cfdc222756e4b34471d2d43fd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "44",
+          "3",
+          "5.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8d54ad5fcd2e9b6dcd7254104fd38fd600bf0f05adacb8cfc86272d1ff1ee16",
+      "source_jp": "通常行動後、対象に自身の攻撃13％分の貫通追加ダメージ、自身の攻撃52％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-6.5％、8ターン継続。",
+      "source_sha256": "3a2e97a5c5589b1e579ee25aabeb963b98badc4cb142238310e5bf65eda41810",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 13％만큼의 관통 추가 피해와 자신의 공격력 52％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-6.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "934f0594d5a3fde3398edf66b8d3c865610fa1c13d3b78f02594c17c7ee62c3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "52",
+          "3",
+          "6.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b0d575fa42bae0ad3c4f0fb71750f8528a221e7bae2d0f781f65db316a7c457",
+      "source_jp": "通常行動後、対象に自身の攻撃12％分の貫通追加ダメージ、自身の攻撃48％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-6％、8ターン継続。",
+      "source_sha256": "32d50bf48b2105e13043033baeef0d292bbde8ba0aa71bd03a93e0a0012a3353",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 12％만큼의 관통 추가 피해와 자신의 공격력 48％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-6％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "b9c63412394db7f50d364addd0d6d13f86deebc01fc0fee4e353c45752faaa4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "48",
+          "3",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "87503f39a8d3b504ed862ea14e00095d18afd074ef42f296cd96012e39b3da3f",
+      "source_jp": "通常行動後、対象に自身の攻撃15％分の貫通追加ダメージ、自身の攻撃60％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-7.5％、8ターン継続。",
+      "source_sha256": "94c93eba3f646015134e118cc84921ff46d93d72728b4b0061b0fe3693c3d2df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 15％만큼의 관통 추가 피해와 자신의 공격력 60％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-7.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "bdb1c07fbd5ad066f0e5db5361951341e62efa7c59b13fda24f87386c903cd75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "60",
+          "3",
+          "7.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e3645a18d8dbb6962db8b6c763bdb3a6c7f0cca2ea9140de2a64959172a16bc1",
+      "source_jp": "通常行動後、対象に自身の攻撃10％分の貫通追加ダメージ、自身の攻撃40％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-5％、8ターン継続。",
+      "source_sha256": "791a294ff233571a0b9e9fe394492df1651cd695e90d7481c4128a8b4321ac8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 10％만큼의 관통 추가 피해와 자신의 공격력 40％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "e0b51b4e8f4838b9b8d6bb361d68f55165f7276720f54b61ed70725c2c090538"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "40",
+          "3",
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f0596dd09b5b32632bfa88fa6ae77de9734dc560bc44c90b1a2024ec39ef73e2",
+      "source_jp": "通常行動後、対象に自身の攻撃14％分の貫通追加ダメージ、自身の攻撃56％分の通常追加ダメージ、対象がディフェンダーの場合、効果量3倍。対象の防御-7％、8ターン継続。",
+      "source_sha256": "ef8c5ddb5ea286acf16af6e431711f09a9eeb65b7b52c212938421aff1a2b3b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 자신의 공격력 14％만큼의 관통 추가 피해와 자신의 공격력 56％만큼의 일반 추가 피해, 대상이 디펜더인 경우 효과량 3배. 대상의 방어력-7％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5a69a1cb596f5695bd4a62f89c363291788214b7b102b15a7dca6533c7bdd32"
+      ],
+      "observation_refs": [
+        "f54da8579d678110a949f3f47ff84a66dbffaa5fcfd252ab71e432593a662b29"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "56",
+          "3",
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "113feb984319951761e2369868e2dd223e5fd2d69670b42afd51563981173dd2",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力13.4％回復。",
+      "source_sha256": "4b14c7ed1aeeaf65d67390c1a836503cfafcc9a8c51da4c8bf32ac524a302727",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 13.4％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "0f89c5ade80602cfbe759b70cdf8a71a12aab538f69af3f65fe8bcd06e12dad9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13.4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b83010abc58289c34435d60b04d863aff92d57446439c80ef8199cddfc455846",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力10.2％回復。",
+      "source_sha256": "24ef4c5f4efe3918516f35888aa4cdc41bd5535b0cb4659ff36e1e3748e3d355",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 10.2％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "2b99d8c0e9f336da39d2c894650fa6d1453d8465b383a15464efc3758d9419c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10.2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39a0f6676d128887cce4dc15d3eab831ec9e157b6ab9ca5f0b3280c3fac361f2",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力8.6％回復。",
+      "source_sha256": "cb701644925768125e286f8d9f1b0e8fc9c36207c9344c058e2960574c36767f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 8.6％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "33ba97deaaf3a5a338da8ba7022d4aeb3d206aaf452db77c02ca92747cc652d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8bfd473f79bbe75745b389fc74e2fd9d7d3d4da8e87fa551cc332d1ff6a14a05",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力7.8％回復。",
+      "source_sha256": "e330ea3d4e804ef6154af28925ff4effec98e535cc8655f239f9c7234e387bb9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 7.8％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "694e284431ae6d5b41ba7a5708c1ac383228718e117411b2a0c7c6f857c2d3a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a2b0db91dbc7c24310f66843fccfa4c14eb9a03ab5f3d1f783b8d0abcf2cb9f2",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力14.2％回復。",
+      "source_sha256": "1ec1cc5eb2dde180743eab86c6e6c00798412bdefa393407f54608669ab5163b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 14.2％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "6fc7690ab642df8910f80c92c02a7496778de3e8a680358ac32d7212e7e64090"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14.2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b43f634fc031bfc0977e2272e9466b00e07b5fd2f7cb8fbd1e0675a959250fd3",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力12.6％回復。",
+      "source_sha256": "e1e4962dc49bbf759ca59a70ee0af1c315c1e67f83667e0c029720955cf08b18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 12.6％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "733178f78580aa7e8f0962cc58933ff730be6c12246408d4f393b2a02bc3f536"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12.6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3daceac33468233c52c8b1e823d45332495220a85ff659641f3e4ac78eaa02c",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力9.4％回復。",
+      "source_sha256": "b183095f9e2e4a555f67174da8ba946249b1574b5a14d979915e1a6fc1c46f01",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 9.4％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "7980f4c154b44e4360db22f4e8f6f63facd6ce593515a6a8ca4fe952b12659a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9.4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "33b83a40c27726b95aae6c716db45c9ed6a039e6932ce691b9d2cf80f51bdde5",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力11.8％回復。",
+      "source_sha256": "dc1d226fc11aeda51e676fffad0874b17fd069f8fc5b451b78ec1221f8869a27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 11.8％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "aa7a93a7f6d0346e8c791cf5716349634ebb3bad26f9be32c28f95e835794897"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11.8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "24bf56c2d62cb24ad76bce8bfaeaea3a82f3f91b8ef4a24c306daab0b291538c",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力11％回復。",
+      "source_sha256": "4311f62dcec80cd69e914b7a273c1aeba9392d856b235c1673e6f73c6ce215c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 11％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "ba5fd651cf34f24653ce93492b64605df04c9fa3ce72699a5303d3be1ee0e235"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "57b319df3b1531eca04857651c605e4feed3557f0abd9c8e8d1b06fe37a26064",
+      "source_jp": "通常行動後、味方のディフェンダーとストライカーの体力15％回復。",
+      "source_sha256": "9d84f59240be93b91119b2e6daee03b98319300f1d367f2bb1924bfbaa97ca35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12202/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 디펜더와 스트라이커의 체력을 15％ 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8abf9020dfa9f79fba15022f035244f0c3c843e96d82d1b8b5b3165cc1a34add"
+      ],
+      "observation_refs": [
+        "f611a7fcb0695156c08541d5809810ccc9da11c35036fa21a78a4e8ff9601ebf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

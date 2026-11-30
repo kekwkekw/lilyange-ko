@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ca29f514c6b7a4e11d55d875422af91c4f346417f9a3b8eb190434e010e13ebf",
+      "source_jp": "ちあ・あくたー！",
+      "source_sha256": "710a7625d5aacbeee2d3e21a3fdee7097c4c65ea038810bd71db97b893ca5c16",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13051/level:1/ability_name",
+        "ability:13051/level:2/ability_name",
+        "ability:13051/level:3/ability_name",
+        "ability:13051/level:4/ability_name",
+        "ability:13051/level:5/ability_name",
+        "ability:13051/level:6/ability_name"
+      ],
+      "translation_ko": "치어 액터!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "710a7625d5aacbeee2d3e21a3fdee7097c4c65ea038810bd71db97b893ca5c16"
+      ],
+      "observation_refs": [
+        "4e54a6a1a883446e35c5d849734e5e68211321b9015722a201949e94f06ef429",
+        "5047df8468b2f2ab7d8d7e5ac199fa2dec251d9d431732fb935cbe12244c9e7e",
+        "781fe103e291b5a08c8eff3d6714215a8b6a3c67c7870002ce57a7cf6d600b25",
+        "a62fd76177c5aacc76abcedc31a1be1dad06c9eb6c9b83e4774d4ef6a5fde8f7",
+        "cd91d15dfc090a459d09af5bb40ff22061a43a0da6414ebe2754bed04eb9a411",
+        "fd957530fac6419b3cb0a98cd330a8227b5e63f5247e151b03f190234f235182"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e6af9763f6304182d3110fa15a170e906c380f222016c09c2279b428187841e7",
+      "source_jp": "支援対象に攻撃+80％、会心率+25％、自身の体力の80％分を回復。\n味方のアシスターが3人以上生存している場合、同効果をもう一度発揮。7ターン継続。\n[クールタイム：34ターン]",
+      "source_sha256": "af6db1ac9d56c7ad6fea2ead24568d24bbb1d3a0400826ef4cb291e7a9a8de94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13051/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +80％, 치명률 +25％, 지원 대상의 체력을 자신의 체력의 80％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 같은 효과를 한 번 더 발휘한다. 7턴 동안 지속.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e0e78a7c26268d7fd519f151131f060b1f4a58a8dfe43b5759678467492485"
+      ],
+      "observation_refs": [
+        "276676741d17e48bfc0611571e980dce6751f241fdfa66085d50a78206266d84"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "25",
+          "80",
+          "3",
+          "7",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0eb179b58e71b95809e6af2bf81410c27b2506f76461689fe2645df890914c53",
+      "source_jp": "支援対象に攻撃+60％、会心率+20％、自身の体力の70％分を回復。\n味方のアシスターが3人以上生存している場合、同効果をもう一度発揮。7ターン継続。\n[クールタイム：34ターン]",
+      "source_sha256": "2532e9c1d747de5beea51118cabb803128b6e874ae426c45e6f0e550f0470755",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13051/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +60％, 치명률 +20％, 지원 대상의 체력을 자신의 체력의 70％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 같은 효과를 한 번 더 발휘한다. 7턴 동안 지속.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e0e78a7c26268d7fd519f151131f060b1f4a58a8dfe43b5759678467492485"
+      ],
+      "observation_refs": [
+        "578ad2d208026bc027ab5f9c7db9d0a09584762cfa1a4708be0c7812e184c3a0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "20",
+          "70",
+          "3",
+          "7",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "239e2495d919ea8d6ed7158cdbbc0cde8d6b9bd8c938b6f018008e04cb47b913",
+      "source_jp": "支援対象に攻撃+70％、会心率+20％、自身の体力の70％分を回復。\n味方のアシスターが3人以上生存している場合、同効果をもう一度発揮。7ターン継続。\n[クールタイム：34ターン]",
+      "source_sha256": "0a0f6541f8ff316f006f5e740b5aee55a7c6b30387f624bc7129e2e3cb7af593",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13051/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +70％, 치명률 +20％, 지원 대상의 체력을 자신의 체력의 70％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 같은 효과를 한 번 더 발휘한다. 7턴 동안 지속.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e0e78a7c26268d7fd519f151131f060b1f4a58a8dfe43b5759678467492485"
+      ],
+      "observation_refs": [
+        "61ca767dc447e393f4db18597cbab459d7b955b3e7555467a4c0006eeb83b52d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "20",
+          "70",
+          "3",
+          "7",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3f0a88abfea7cd25487a0bfcce0920e3f180661c727bbf2ddd1d74cad31e88a",
+      "source_jp": "支援対象に攻撃+50％、会心率+10％、自身の体力の50％分を回復。\n味方のアシスターが3人以上生存している場合、同効果をもう一度発揮。7ターン継続。\n[クールタイム：34ターン]",
+      "source_sha256": "c17ae8ed624232100aadbf886f5b6c5cf67f960b00cdb716d8ccf3843f32fe8b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13051/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +50％, 치명률 +10％, 지원 대상의 체력을 자신의 체력의 50％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 같은 효과를 한 번 더 발휘한다. 7턴 동안 지속.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e0e78a7c26268d7fd519f151131f060b1f4a58a8dfe43b5759678467492485"
+      ],
+      "observation_refs": [
+        "7ba2775e09ef7a3a4e0bef4a732f09b94053f1fe8758ee89a0b5ae060a47ce35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "50",
+          "3",
+          "7",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e000f092e9593fc0c312f3b6eafa29d0e2ef2b1067bd543c04c6918872c78e6a",
+      "source_jp": "支援対象に攻撃+40％、会心率+10％、自身の体力の40％分を回復。\n味方のアシスターが3人以上生存している場合、同効果をもう一度発揮。7ターン継続。\n[クールタイム：34ターン]",
+      "source_sha256": "27020256727f6cdc6afe23f9a3be9a489011728d42c3d4b1d534fea427c5ac29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13051/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +40％, 치명률 +10％, 지원 대상의 체력을 자신의 체력의 40％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 같은 효과를 한 번 더 발휘한다. 7턴 동안 지속.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e0e78a7c26268d7fd519f151131f060b1f4a58a8dfe43b5759678467492485"
+      ],
+      "observation_refs": [
+        "dd5c2d3ce38428bc175b2f940ad5c66901c849f65be9897a0b414adc75bb82f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "40",
+          "3",
+          "7",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "64c383340a84020f2a4b9a9f082c7b4e63d4530451e6def674b2b0afe523a89d",
+      "source_jp": "支援対象に攻撃+60％、会心率+15％、自身の体力の60％分を回復。\n味方のアシスターが3人以上生存している場合、同効果をもう一度発揮。7ターン継続。\n[クールタイム：34ターン]",
+      "source_sha256": "0b3714a199b8ab43289b62d10365526f25dcd775d412103874130174fdbc4e34",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13051/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격 +60％, 치명률 +15％, 지원 대상의 체력을 자신의 체력의 60％만큼 회복.\n아군 어시스터가 3명 이상 생존해 있을 경우, 같은 효과를 한 번 더 발휘한다. 7턴 동안 지속.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "15e0e78a7c26268d7fd519f151131f060b1f4a58a8dfe43b5759678467492485"
+      ],
+      "observation_refs": [
+        "eaf4c0abdc108daf81877fe30f68df2b6cafd744b14aa45e42e710dbf167d3f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "15",
+          "60",
+          "3",
+          "7",
+          "34"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

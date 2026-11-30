@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a0ae1be3a34c354e23615627d1d3724a58f1b81bce96b8a76f53d6ada996b407",
+      "source_jp": "クラウザフィーデム",
+      "source_sha256": "5d97c41ab3664293b6120d335d90117f220da23adc10110b052468a7aefee7b2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10061/level:1/ability_name",
+        "ability:10061/level:2/ability_name",
+        "ability:10061/level:3/ability_name",
+        "ability:10061/level:4/ability_name",
+        "ability:10061/level:5/ability_name",
+        "ability:10061/level:6/ability_name"
+      ],
+      "translation_ko": "클라우자 피데움",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "40bc2762fa9e5c5f9aaa16884a69690f758aaae65f3e5927b709ac0f6c118a12",
+        "55f168d35d8699dc327400cfd4b90e0f598ef1a897e12248bd616d5d962670c9",
+        "73d89e91dd586f80a9820663d9adb4749f542acb941b31f5960b13fcd689e9e9",
+        "9a63e0197b61426f52d56200310132c3dba88bcf0652cbc85a0ca9e6b29e3e10",
+        "b17596624971c3d86eb7ba277644d3aa753347c310e3f52556b9b72cf3a469fe",
+        "b81778177294e2bd3d58147992e0bf625b298be9dd6d491f7a4aa98556695756",
+        "c4a9eabcab141dac5372a92bb33e02d8a45a480fbc94da923a2df33553ee18fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a925996a8cd0b7c9e56a66516df926bc3ba865549d6951680700215443396eb",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃5％分の流血効果、8ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "36606d6152ac5737311fabeab34b3b44c13ec515d788be167924f73884db9ebd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10061/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 공격 5% 출혈, 8턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5c6feeecf3eb1a04d91eabd241b3bd61795df66e8637f122f6f55c29e9cb66bb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "5",
+          "8",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2762b0a0038d5060c2ae0856f83b87bb1b83274449c9c21ecf4e2c30796532d",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃6％分の流血効果、8ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "9aeab8a1eda5fa112d0bafb013db78583a0af598e4f61a19b00c5b46e22fe702",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10061/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 공격 6% 출혈, 8턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "84c7ee9f27b264917848e4c70a252b46ad2faa0a911e7ae11ac645bd82758d91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "6",
+          "8",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4966e34aa491f8c75e5e975b39c33795b878c08553141bf85c50ebf98dc29a3f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃8％分の流血効果、8ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "3a17515208f4c7a1a6affc5cabeb206bd8f6551416a9e15090df57c194648c94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10061/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 공격 8% 출혈, 8턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2b24c10a85bbbef340d1d3957e24113eccb106016c43acf1f6a09e4c2d4b0f72"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "8",
+          "8",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4775fa14c03fc49e3ec8e2f4dacec4596d619cf9a984f1bf24487fd48dba09ef",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃9％分の流血効果、8ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "fe11421bd2ba0cd1981d4bd289f95f8d21c4ee0cdabb92c703c813092ec6b793",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10061/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 공격 9% 출혈, 8턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "459d2c363e6917d0f62f8ae9531842ad4151c7d623e66b05e7e0b99405191982"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "9",
+          "8",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81daf914db6ae6d688fa4a9a38d14e9bf8557b60f08342212d118935e6ce8b57",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃10％分の流血効果、8ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "a912db793359d2033063d0851dbd15d2a2169530b680ca1ca504561848dee037",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10061/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 공격 10% 출혈, 8턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "72ff9c5e3eb8d71a1166387a0afb2d982a85332ddf1802bdfa41e680f974a968",
+        "c061d1bdc7ed978e5f405f1b56fbec96da1c4094bc7b7ac932809932ebfdda2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "10",
+          "8",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86cebb01afb183a14b92d81ee5e1c49be1578400438a13b84adb12536f52cbba",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃7％分の流血効果、8ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "b2e29faf7a23062dc936bdec585120ff724f67000e1cefa5bf8328d195255bd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10061/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 공격 7% 출혈, 8턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d82ffe169dd5ae5e66d282d11d85d027453aa8584629d1f370c0f3e9013705cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "7",
+          "8",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de804124c893d8edcdb64dd047a4deb3d77ff9bc2b5006a4d4f2c86b7bce8be1",
+      "source_jp": "クラウザフィーデム",
+      "source_sha256": "5d97c41ab3664293b6120d335d90117f220da23adc10110b052468a7aefee7b2",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10061/level:1/ability_name",
+        "ability:10061/level:2/ability_name",
+        "ability:10061/level:3/ability_name",
+        "ability:10061/level:4/ability_name",
+        "ability:10061/level:5/ability_name",
+        "ability:10061/level:6/ability_name"
+      ],
+      "translation_ko": "클라우자 피데움",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "40bc2762fa9e5c5f9aaa16884a69690f758aaae65f3e5927b709ac0f6c118a12",
+        "55f168d35d8699dc327400cfd4b90e0f598ef1a897e12248bd616d5d962670c9",
+        "73d89e91dd586f80a9820663d9adb4749f542acb941b31f5960b13fcd689e9e9",
+        "9a63e0197b61426f52d56200310132c3dba88bcf0652cbc85a0ca9e6b29e3e10",
+        "b17596624971c3d86eb7ba277644d3aa753347c310e3f52556b9b72cf3a469fe",
+        "b81778177294e2bd3d58147992e0bf625b298be9dd6d491f7a4aa98556695756",
+        "c4a9eabcab141dac5372a92bb33e02d8a45a480fbc94da923a2df33553ee18fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5c8534b8dc9f57c1990af87de0d367dd11bdacf1ab8fa654c5928169530f9d68",
+      "source_jp": "虚数爆縮",
+      "source_sha256": "a47f8376ae651ebb59259d0b6fc50073c6c4e63012c17ad8e3f85d1be7a36706",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13191/level:1/ability_name",
+        "ability:13191/level:2/ability_name",
+        "ability:13191/level:3/ability_name",
+        "ability:13191/level:4/ability_name",
+        "ability:13191/level:5/ability_name",
+        "ability:13191/level:6/ability_name"
+      ],
+      "translation_ko": "허수 폭축",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a47f8376ae651ebb59259d0b6fc50073c6c4e63012c17ad8e3f85d1be7a36706"
+      ],
+      "observation_refs": [
+        "44c092153ca5e93e0ce8c478627da5ed68563edd7fb6dd75439771ecd2228b9d",
+        "44f95c642641f1f795d2199306dc32d7ba482cb394201e3522249e7f4e6bbed2",
+        "a09ac6208ece63b226cc903687ecf6f9f7d2f4f49420f3771143c89c263dd9d3",
+        "b10fc8bfdca4bab976cf66d5f1f22d267e7008bfb482e15817ffcfd8f5269026",
+        "d85a160fb30fc1f5a246486f29e8f3ca6d25d33da05feb14ff3e5cbd48a1bde4",
+        "e7a5c8cdaa07589db119aa4439728fd0eca34c7be3f86ca2286a3c5e2baf5ffb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9331c1037354797cd1f8cf2d3424a46af16513166e031a2ec635857dbddc8535",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n自身に固定値750のバリアを付与&自身の最大体力7％分の継続回復効果。\nどちらも13ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "bdc9fcc625eb18d50112a4df21603eb178e666ed8d02c2637bb7bf9530e928d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13191/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해.\n자신에게 고정 수치 750의 보호막을 부여하고 자신의 최대 체력 7％만큼 지속 회복 효과.\n두 효과 모두 13턴 동안 지속.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f0496d3484e8dc3c7bd556118da510b915c05858fe0c05b71a8a57c6798b8c6"
+      ],
+      "observation_refs": [
+        "33001043032dcea0d344792bb08a725fbda5cf4797357dd25c0ab2ddac3a0f09"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "750",
+          "7",
+          "13",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "15be6fba008074e2e2d82328d76e02f62fa8114a315997e8818e93b8ed645535",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n自身に固定値750のバリアを付与&自身の最大体力6％分の継続回復効果。\nどちらも12ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "6be0b15cac806abd1e6d2637df683e4fdbe62af1aeeeca08a205da908097511c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13191/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해.\n자신에게 고정 수치 750의 보호막을 부여하고 자신의 최대 체력 6％만큼 지속 회복 효과.\n두 효과 모두 12턴 동안 지속.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f0496d3484e8dc3c7bd556118da510b915c05858fe0c05b71a8a57c6798b8c6"
+      ],
+      "observation_refs": [
+        "35b8355711fadd2c0ab15b06bfc73239f207e754ab63f2b667a81225abe494e3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "750",
+          "6",
+          "12",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "105bfce75bebedbd54007c9f174bc9375d346c91d7206107faadac6d10bcd2b6",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n自身に固定値750のバリアを付与&自身の最大体力5％分の継続回復効果。\nどちらも10ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "3f0a8fd932795088530654d842170b11a0c2767aaa96c5ce7c07dc900b0a3743",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13191/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해.\n자신에게 고정 수치 750의 보호막을 부여하고 자신의 최대 체력 5％만큼 지속 회복 효과.\n두 효과 모두 10턴 동안 지속.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f0496d3484e8dc3c7bd556118da510b915c05858fe0c05b71a8a57c6798b8c6"
+      ],
+      "observation_refs": [
+        "3dd9572266ee359d75be7dcb231f39cf22ce1bcaeed480a5870458bc7ac75435"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "750",
+          "5",
+          "10",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fa9b3abaa1a0f3c6dab0c680fe86626fb13e7082feb63ababba1d4153fcabdfc",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n自身に固定値750のバリアを付与&自身の最大体力9％分の継続回復効果。\nどちらも15ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "90d5bc973f7a80e0ba04d8ed7db67eac8d898490745d05e414fccda6aa1edd8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13191/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해.\n자신에게 고정 수치 750의 보호막을 부여하고 자신의 최대 체력 9％만큼 지속 회복 효과.\n두 효과 모두 15턴 동안 지속.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f0496d3484e8dc3c7bd556118da510b915c05858fe0c05b71a8a57c6798b8c6"
+      ],
+      "observation_refs": [
+        "4a8227ceeb7a3fa9bf25530543930f8e0499c07037943dbc7c87ea977d95125a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "750",
+          "9",
+          "15",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a6fd8f364580d66b4ee35526ad763d913fcba0c4cac990281cfa19df7a048ad",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n自身に固定値750のバリアを付与&自身の最大体力10％分の継続回復効果。\nどちらも16ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "8a8bc96ff1988cc3891a681b4ce9f0649e863ebadf98f109eaf9c9f0afae7faf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13191/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해.\n자신에게 고정 수치 750의 보호막을 부여하고 자신의 최대 체력 10％만큼 지속 회복 효과.\n두 효과 모두 16턴 동안 지속.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f0496d3484e8dc3c7bd556118da510b915c05858fe0c05b71a8a57c6798b8c6"
+      ],
+      "observation_refs": [
+        "8c34653925645ea43faeeb3767da62083473b757b35fec0c319bb12c454f0549"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "750",
+          "10",
+          "16",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3d4d77734aa224abc508d1c40a63fda5ea07fa2017412da5841e909f646ee182",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n自身に固定値750のバリアを付与&自身の最大体力8％分の継続回復効果。\nどちらも14ターン継続。\n[クールタイム：16ターン]",
+      "source_sha256": "a929cfe3e3bc847de9d18bd87b2c0c822e7aec00b717f4682a6fedc93e8ca686",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13191/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해.\n자신에게 고정 수치 750의 보호막을 부여하고 자신의 최대 체력 8％만큼 지속 회복 효과.\n두 효과 모두 14턴 동안 지속.\n[쿨타임: 16턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f0496d3484e8dc3c7bd556118da510b915c05858fe0c05b71a8a57c6798b8c6"
+      ],
+      "observation_refs": [
+        "a92b768fdd6e35373cda88a173236480695fcfc6014cd1148a58cd1d7fc5531f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "750",
+          "8",
+          "14",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

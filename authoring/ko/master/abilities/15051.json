@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6465a31e96b8236c85af5a75064f12ad3db32692f0ba0982bc1512661d6324ad",
+      "source_jp": "メロディ・アダプティ",
+      "source_sha256": "c335f93d4d2c9ea98acf43eedb1674d2443abe896a63116f0c50d7796fcc4aa0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15051/level:1/ability_name",
+        "ability:15051/level:2/ability_name",
+        "ability:15051/level:3/ability_name",
+        "ability:15051/level:4/ability_name",
+        "ability:15051/level:5/ability_name",
+        "ability:15051/level:6/ability_name"
+      ],
+      "translation_ko": "멜로디・어댑티",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c335f93d4d2c9ea98acf43eedb1674d2443abe896a63116f0c50d7796fcc4aa0"
+      ],
+      "observation_refs": [
+        "42ea2ac8485d58ebf5cd97d07a16aac09c8494bf31bb34897cc7c880a45b58d2",
+        "6d1e9649d52acb8edf878e5e8e09d31404b54acb5bb853d3baac894863eebd70",
+        "7802a993607c6c9269f7d689d45ac327b6d359eb6110d3ace03e03b56c87a3e8",
+        "812496ea29e8508ab27d288addea7e971466141158d78c8028b6ebb2f224eaaf",
+        "f9df435e839319fcff6eff9c1cca85ac78aa96ec3c755bca9444a39c7976f833",
+        "fea544d55a97b98fef40179a3c470806cc0137928fd8ac0808cc727ae196e5ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e1ec88ce781916e6b963a45c7a4b84f39add1fbafa181184ec97c8f25edf6980",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・対象に最大体力8％分の火傷、感電を付与。どちらも8ターン継続。\n・自身の最大体力+10％。永続。(1回のみ発動)\n[クールタイム：36ターン]",
+      "source_sha256": "d46b6f18443d3a974628ff4765962820f7d39c4ac709cfa2485bc0d906800bbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15051/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・대상에게 최대 체력 8%만큼의 화상과 감전 부여. 둘 다 8턴 지속.\n・자신의 최대 체력+10%. 영구 지속. (1회만 발동)\n[쿨타임: 36턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff70501382e13412df98208ea98cf6ad300e3f6d7380841c27fb5ff0644cefb"
+      ],
+      "observation_refs": [
+        "165f0e17074ac334bf34914c83e2042a41d21ab5a6d06f589d143517496b3021"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "8",
+          "8",
+          "10",
+          "1",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "21399717d6e216b9c3092f9ffe2cc8aed0085b55000e37276899717ca83e8bf7",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・対象に最大体力6％分の火傷、感電を付与。どちらも6ターン継続。\n・自身の最大体力+10％。永続。(1回のみ発動)\n[クールタイム：36ターン]",
+      "source_sha256": "1c07663e040f514ce135a41ec121c0a32e1a7fed32c24d840a1cdea7940d260a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15051/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・대상에게 최대 체력 6%만큼의 화상과 감전 부여. 둘 다 6턴 지속.\n・자신의 최대 체력+10%. 영구 지속. (1회만 발동)\n[쿨타임: 36턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff70501382e13412df98208ea98cf6ad300e3f6d7380841c27fb5ff0644cefb"
+      ],
+      "observation_refs": [
+        "4aa4ebc79e635f83388fe1cff5809558d9944dfd55e60c3b45e0089c30cab948"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "6",
+          "6",
+          "10",
+          "1",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb4af3f011fbefa0c409ea13fb819fda034d2ca9731f7dee764b45271b518a37",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・対象に最大体力4.5％分の火傷、感電を付与。どちらも5ターン継続。\n・自身の最大体力+10％。永続。(1回のみ発動)\n[クールタイム：36ターン]",
+      "source_sha256": "fdcfb9f07dcd17d387da374ed5787d75b5cc858c105b26ded940b8d772ece36c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15051/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・대상에게 최대 체력 4.5%만큼의 화상과 감전 부여. 둘 다 5턴 지속.\n・자신의 최대 체력+10%. 영구 지속. (1회만 발동)\n[쿨타임: 36턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff70501382e13412df98208ea98cf6ad300e3f6d7380841c27fb5ff0644cefb"
+      ],
+      "observation_refs": [
+        "5228570936734ee8462b88b2a33bba8abb0246052c7e1b74359123a93d07544a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "4.5",
+          "5",
+          "10",
+          "1",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c477f21e39e9f4959a6fe0d7ba6a6a038367ccf4cb5c02f528f2db472a7830a3",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・対象に最大体力7％分の火傷、感電を付与。どちらも7ターン継続。\n・自身の最大体力+10％。永続。(1回のみ発動)\n[クールタイム：36ターン]",
+      "source_sha256": "d1aafce6b0f763b6593093784bd71affd399879ea7e39e8fe7badebf471986b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15051/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・대상에게 최대 체력 7%만큼의 화상과 감전 부여. 둘 다 7턴 지속.\n・자신의 최대 체력+10%. 영구 지속. (1회만 발동)\n[쿨타임: 36턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff70501382e13412df98208ea98cf6ad300e3f6d7380841c27fb5ff0644cefb"
+      ],
+      "observation_refs": [
+        "53d186ce836e520a962afda5ef0d1995c1cec3271bf11f0f1db77a5d26a87df6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "7",
+          "7",
+          "10",
+          "1",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0da0bd48a34d80433ba103d7a2e3a767320567213f6ec7651b6b82e6c74c72c5",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・対象に最大体力5％分の火傷、感電を付与。どちらも6ターン継続。\n・自身の最大体力+10％。永続。(1回のみ発動)\n[クールタイム：36ターン]",
+      "source_sha256": "6cf6b633633eb732d99e7dfebab15a3cecbd9ba5dd4727a73ed3ba3c6c61f13a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15051/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・대상에게 최대 체력 5%만큼의 화상과 감전 부여. 둘 다 6턴 지속.\n・자신의 최대 체력+10%. 영구 지속. (1회만 발동)\n[쿨타임: 36턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff70501382e13412df98208ea98cf6ad300e3f6d7380841c27fb5ff0644cefb"
+      ],
+      "observation_refs": [
+        "5a54bf109b638377fb8501b8f66bae222dc22229fff653ad84f13880b5b39b4e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "5",
+          "6",
+          "10",
+          "1",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b36b7fe0a4a3b0c3ad151c89836783f1ac54de29324bafec420cf7a920e14d56",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・対象に最大体力4％分の火傷、感電を付与。どちらも4ターン継続。\n・自身の最大体力+10％。永続。(1回のみ発動)\n[クールタイム：36ターン]",
+      "source_sha256": "5435255fe4eeca73f98ad6b5de0789794dff4b6a737a2f27f5b6cb2b9081f074",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15051/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해.\n루나 스트라이크 후, 다음 효과 발동.\n・대상에게 최대 체력 4%만큼의 화상과 감전 부여. 둘 다 4턴 지속.\n・자신의 최대 체력+10%. 영구 지속. (1회만 발동)\n[쿨타임: 36턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff70501382e13412df98208ea98cf6ad300e3f6d7380841c27fb5ff0644cefb"
+      ],
+      "observation_refs": [
+        "b10602e30c24bb2834e23a00b6db919967944eed06bbcb23565f00623a655090"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "4",
+          "4",
+          "10",
+          "1",
+          "36"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

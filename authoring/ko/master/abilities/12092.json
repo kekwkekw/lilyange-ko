@@ -1,0 +1,805 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a7e94a6acf7d1c577cb65a48b6588b3678e025a03ac1fbeef1c83f96714ba564",
+      "source_jp": "サンタの使命",
+      "source_sha256": "a90ee4ededdb7e284b90426a286f151092e6e10976fe9d1697b9c32d2e7f2e8b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12092/level:1/ability_name",
+        "ability:12092/level:10/ability_name",
+        "ability:12092/level:2/ability_name",
+        "ability:12092/level:3/ability_name",
+        "ability:12092/level:4/ability_name",
+        "ability:12092/level:5/ability_name",
+        "ability:12092/level:6/ability_name",
+        "ability:12092/level:7/ability_name",
+        "ability:12092/level:8/ability_name",
+        "ability:12092/level:9/ability_name"
+      ],
+      "translation_ko": "산타의 사명",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a90ee4ededdb7e284b90426a286f151092e6e10976fe9d1697b9c32d2e7f2e8b"
+      ],
+      "observation_refs": [
+        "16cc7f498226061a7f8918a5e251d0cef2e9f22a5cce5acda769a765f864a9ef",
+        "1b5eb150f4a319c153c265aa1177f14bc83e007c39b2306d814314fefbb46c27",
+        "1ebe4df70227b99cb28949f92b5f5f72d100e21081f93c669ea765e0b0377cc2",
+        "6cced632eff3cc041a50c4d048f4d8c99f4c12e01189729a430bf8b7f6c9fe99",
+        "9d97239756ad09e9c729cd19717027625c2f3f6e319ca0250ee27ac3df141d64",
+        "a518ee7192903730bc13984852b11b7e5d8b52467a2994b2fbf6a4bfd4598a29",
+        "bdf9de4100742df5d37eb672f791926fe7e4a57fc2bf455d3d9d6bd66c84143d",
+        "c5af7b9dd136f819f7943ddae470b224f698db3667a29cd4e4185b703372f44d",
+        "d2492eb2ca3df993d0c5155ef93eecf518e0d907f16726f2eb90dd9dde68a271",
+        "e74628a71c289d41ea81ff2df5d807863a8a9be8029004336cb3220cc54c8882"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "af4b8213c7b608cabdacee771af03c1fd9fd08c0563566a5fb25533870575360",
+      "source_jp": "戦闘開始前、敵全体の会心率-7.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "1c1d5c5210734474eb116dfe582f321fc577eb7350ce3dba0fdc5e4a6aa6203d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -7.5％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "1561409f1cfb8838724506e9f955c409f650473c72ba5d2132c6cb3b2250a19e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aec0dd55b6290979567c35975a5d4bfa998d4443b053cbda92e2fdd023c3f422",
+      "source_jp": "戦闘開始前、敵全体の会心率-5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "fdcfeac0c54e93ccf91b9a08ff643a309233e0896f1a9ace3b0ad7757aa8faf6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -5％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "1c2b86c8ca848f8f0ccb9dd623615e2afd2e0cdcf519bde760e9c0f8a0396ad6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b8f087f7d23f2c1a5c04ba4fa097b22b3cf0db0cd008ac8c8c1b4c120e3970c8",
+      "source_jp": "戦闘開始前、敵全体の会心率-5.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "7ab419c8e9632da4fd445948a3159afc993e6a5d97c21255dddb20b2fad05987",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -5.5％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "56eecb8249586c480d04d531d3484f4c475755516096608b69d3b672052e496a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "771400b2ea29098c14b64cfda8cfecd329abb19b305db77d9f5ea5c4da2974b4",
+      "source_jp": "戦闘開始前、敵全体の会心率-8.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "13c22760cad6fb63b634eaf2fad2051d273fc3a6ad2981e6117e065afe8b6423",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -8.5％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "599a9c3dc849e2ec4b41e7f71f60f1966241727651e07eeec9d4c1569f05bd91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "499ee9efb77229e5101ded04297c50f65d0ea15997246fbd72b3ebbaf17460b0",
+      "source_jp": "戦闘開始前、敵全体の会心率-6.5％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "6074babd9c1432cc591827793cd454377369fbd3ea6065dae698ba1ef8593157",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -6.5％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "629df0548e80e10c3c2885e3c705e3bff65b110fd50eec0f99bebe2713d76baa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aea0a49da07c4161b0197dbd575444f966c5c1fb66cb17df266eb1af8fb24d30",
+      "source_jp": "戦闘開始前、敵全体の会心率-7％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "396afb170fb790accfc6b9e57550f5c656a5d44b3c0bdaa46c6b0a7256ee7d0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -7％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "8e76d9c7c93d864f02e988934eff73dc4ca4cbc6e8a2f0749bd4828ce24d9cb6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7272d00d03f4b2c1c77419ea51bb5e58d5e991c775444a2ea9ad976f3d961932",
+      "source_jp": "戦闘開始前、敵全体の会心率-6％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "4e9c38ef3ec0f8a848874bc1667337f819ed7b239afe3618fe88f1457053e032",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -6％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "ddd5589d2ada1f5784c45904b6f8411a1543cb0a4bf727ce78c2e1b95100e915"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "60bbdf40b8c0783dfd15243e0e83136080df7e81f2aa8a667c662af18a5fcc33",
+      "source_jp": "戦闘開始前、敵全体の会心率-9％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "4e16a19a1e136dfa2a382d156280f94719be740bfd34a64c7a2faef672279efd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -9％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "e1622c8295131a424814a5d00ec1dda32727b2477462cfb140fcb6e40d3bdd59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "64be9f4b763b2cf447c2cbaef1f8e1aa6bad56a8fd22e1c6e15205f3201cdfce",
+      "source_jp": "戦闘開始前、敵全体の会心率-8％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "517460157a08430a554d196850295a97bb234c7ca5a0686a2436c384486ac102",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -8％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "ed30d32eca8c4bc73a400399cbd759b87785ce52ca637e97b5fc20dffc1601c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6a0e8bbcd9aa4ce1e61ecf20fd1f32434415644fa63c4a329a7ac250ade9af09",
+      "source_jp": "戦闘開始前、敵全体の会心率-10％、100ターン継続、自身が戦闘不能になると消失。",
+      "source_sha256": "1122afefa61f71873ef80b76e1490705d49c27f769e088b2d18b1780e555da23",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적 전체의 치명률 -10％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a75664e439a3e78b0ca39911f30cb3d0e525b68569e09c55dfe7fe183fab5637"
+      ],
+      "observation_refs": [
+        "fde9ac21f3cefb9caa7cd6e5a222a9348cc559f213d1176f8910600844bd2427"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1899babb2bbe1847525709224bdf1484b377e65f33e1a1dd92e2f13687c1c007",
+      "source_jp": "戦闘開始前、\n味方のマジシャンが3人以上の場合、\n味方マジシャンに対象の最大体力1.5％分の継続回復、攻撃+10％、100ターン継続、自身が戦闘不能になると消失。\n味方のマジシャンが5人以上の場合、\n味方マジシャンの会心率+20％、攻撃をさらに+10％、100ターン継続、自身が戦闘不能になると消失。\nまた、自身のターン終了時、周囲に自身の最大体力15％分のバリア、12ターン継続。",
+      "source_sha256": "dac87a39f14ff11f5feacf2ef5eb4d289488389f8d62b6aa0cfeaf9e5c5032ad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:4/effect_description",
+        "ability:12092/level:5/effect_description",
+        "ability:12092/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n아군 매지션이 3명 이상인 경우,\n아군 매지션에게 대상의 최대 체력 1.5％만큼의 지속 회복, 공격 +10％를 부여한다. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n아군 매지션이 5명 이상인 경우,\n아군 매지션의 치명률 +20％, 공격을 추가로 +10％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n또한 자신의 턴 종료 시, 주변에 자신의 최대 체력 15％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5bc87c8b3e40579e95869d7ddebd7fd1ee68625c3353c749aaf6d678f117f93f"
+      ],
+      "observation_refs": [
+        "17830eff143b4e7e08f948d6719279584227423af56de63db72990878c3d3a42",
+        "2789d6f815ac22019824ffae431b49bae37380526b6ff898f58ead68fe59ae6e",
+        "982d006af9bb019c7281e713932f0a1da8800962500b577472069ba758b5768b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1.5",
+          "10",
+          "100",
+          "5",
+          "20",
+          "10",
+          "100",
+          "15",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4cdf53b17f654fc48d231e612117693a9e1162106e3673c580d280000f50e257",
+      "source_jp": "戦闘開始前、\n味方のマジシャンが3人以上の場合、\n味方マジシャンに対象の最大体力2％分の継続回復、攻撃+15％、100ターン継続、自身が戦闘不能になると消失。\n味方のマジシャンが5人以上の場合、\n味方マジシャンの会心率+25％、攻撃をさらに+15％、100ターン継続、自身が戦闘不能になると消失。\nまた、自身のターン終了時、周囲に自身の最大体力20％分のバリア、12ターン継続。",
+      "source_sha256": "0d5fa85caa5b1f22cbe3e57e2c30a678c4a3bc2505b8a11f54b7963ab0cb107a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:7/effect_description",
+        "ability:12092/level:8/effect_description",
+        "ability:12092/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n아군 매지션이 3명 이상인 경우,\n아군 매지션에게 대상의 최대 체력 2％만큼의 지속 회복, 공격 +15％를 부여한다. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n아군 매지션이 5명 이상인 경우,\n아군 매지션의 치명률 +25％, 공격을 추가로 +15％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n또한 자신의 턴 종료 시, 주변에 자신의 최대 체력 20％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5bc87c8b3e40579e95869d7ddebd7fd1ee68625c3353c749aaf6d678f117f93f"
+      ],
+      "observation_refs": [
+        "2006022d1f3e08e18916b46ce12aa299c36b7906296bae062ff5bfd62911519d",
+        "2e239486fef95b96891b9e9d29f0d6f86611698f2380322f5b6bf9c1ffc319a0",
+        "80dd32e860f96268309da779bcc8cae887bc12c6031bd1b45ecdbf36b1d3069b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "2",
+          "15",
+          "100",
+          "5",
+          "25",
+          "15",
+          "100",
+          "20",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d539c40923fdb4f9f38e95d7bfacef2c604887c6a1cb43d94dbce5960f7ff83f",
+      "source_jp": "戦闘開始前、\n味方のマジシャンが3人以上の場合、\n味方マジシャンに対象の最大体力1％分の継続回復、攻撃+5％、100ターン継続、自身が戦闘不能になると消失。\n味方のマジシャンが5人以上の場合、\n味方マジシャンの会心率+15％、攻撃をさらに+5％、100ターン継続、自身が戦闘不能になると消失。\nまた、自身のターン終了時、周囲に自身の最大体力10％分のバリア、12ターン継続。",
+      "source_sha256": "54f08821a8be5378cb39d6b58d609b4b01401336bcb14c94f1403a6a19c6f4e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:1/effect_description",
+        "ability:12092/level:2/effect_description",
+        "ability:12092/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n아군 매지션이 3명 이상인 경우,\n아군 매지션에게 대상의 최대 체력 1％만큼의 지속 회복, 공격 +5％를 부여한다. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n아군 매지션이 5명 이상인 경우,\n아군 매지션의 치명률 +15％, 공격을 추가로 +5％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n또한 자신의 턴 종료 시, 주변에 자신의 최대 체력 10％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5bc87c8b3e40579e95869d7ddebd7fd1ee68625c3353c749aaf6d678f117f93f"
+      ],
+      "observation_refs": [
+        "2e90fa8c9ee8540124dc466346a9472c1344a9bb763ed468fa21656fca8e4d8a",
+        "9de19992685e2baef3d5828baa6c1daf182ce5797927324dfa09760cb7dc76a0",
+        "d07a7c74829300a225d016c5179d4d8ebf6714ba04614829625b7aeb44bcad48"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "1",
+          "5",
+          "100",
+          "5",
+          "15",
+          "5",
+          "100",
+          "10",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2d5dbbf9e335b58a15d2aac198d596ffe6bd0125ee22228d56be7736e56803fa",
+      "source_jp": "戦闘開始前、\n味方のマジシャンが3人以上の場合、\n味方マジシャンに対象の最大体力3％分の継続回復、攻撃+20％、100ターン継続、自身が戦闘不能になると消失。\n味方のマジシャンが5人以上の場合、\n味方マジシャンの会心率+35％、攻撃をさらに+20％、100ターン継続、自身が戦闘不能になると消失。\nまた、自身のターン終了時、周囲に自身の最大体力30％分のバリア、12ターン継続。",
+      "source_sha256": "e9eeaf541b58fcab45dc1b4efc989a76dde8903ee51c76f2f293911a61da21c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전,\n아군 매지션이 3명 이상인 경우,\n아군 매지션에게 대상의 최대 체력 3％만큼의 지속 회복, 공격 +20％를 부여한다. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n아군 매지션이 5명 이상인 경우,\n아군 매지션의 치명률 +35％, 공격을 추가로 +20％. 100턴 동안 지속되며, 자신이 전투 불능이 되면 사라진다.\n또한 자신의 턴 종료 시, 주변에 자신의 최대 체력 30％만큼의 보호막을 부여하며, 12턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5bc87c8b3e40579e95869d7ddebd7fd1ee68625c3353c749aaf6d678f117f93f"
+      ],
+      "observation_refs": [
+        "74561bb8310f9dfdbb91e525775517b89ff1924b7789115542183b3777040bfe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "3",
+          "20",
+          "100",
+          "5",
+          "35",
+          "20",
+          "100",
+          "30",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7244aa758b25f9306ddd20cc7cdf9280dae12355c79261de315475b8fce2bd3b",
+      "source_jp": "支援対象の与ダメージ+11％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "a7939d29dddddb1faa67831fb2b74496fc8213a13b680a5f58204a28864bae53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +11％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "0f0837d8f9700d4a232529beb4f6d12031b12c7a53baf163dfc447599c8ff5d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "685f1782f3b83fd1dc2519fcf10def42a16c2ec3075f45eede7a6edc35931554",
+      "source_jp": "支援対象の与ダメージ+8％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "8a3f5cff7e70cecbb7a755fc397c46857ef17f17e595ce8c6e6006e7c1fd8fae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +8％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "1a350306ade38c0f28d11c8c27027c60511134790313299f4d6d223731f11be3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9de68fec00059883189bbaf3effc31f0c66a8031075b9a4b6bb3bcc5110e38a4",
+      "source_jp": "支援対象の与ダメージ+14％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "295654ae71e0f50aa89d9b56e5eb6eb4ca6b6c328651ee1888b8ccaecddf499e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +14％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "2af397f0fc0579430ad2b0927554b59aaaaed0c3a7e6bc1a565f7f020ac0d0f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84a9b939c5058355e5038d405763aed69b48e8eeb8d6cca2ecd2b295f50a9eb0",
+      "source_jp": "支援対象の与ダメージ+15％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "0398520de53ed7d001e3fe2f3443bcbf42e70b34b9ed22f46afd64e35cc58a22",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +15％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "dab104b29d4df2c9c1229d39366be5fd7346468c05ce47fcd3c7e13890026dae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ee115d52713e6cacfa06d11fc26a9f92885f3a245eceb3ab37e7c7fe17a74ba0",
+      "source_jp": "支援対象の与ダメージ+10％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "1859c6555f4a9ac056116791bcee48048b0d8577039d20eac3fa234ea49454e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +10％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "6eda222a5e1ea13aa1661d83f3a97bf01329138deedbf12b02f8f1d235eb33b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0c058ada9ba4f73519231480983c30041e645f8da2b5ff12bcb0eb4a15d673b8",
+      "source_jp": "支援対象の与ダメージ+6％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "d10ace0e635ad82a653a088365c58bab918f93c1032bc48b5a44c40c473f559b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +6％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "88f583600bcfeac412a8ac551291645ac08a4ae5e5bdcac48689fcc2eb61ea59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c2d02899b3ae65fc028b43f3fe83255282f60f7b7d98150fbc875811e4b7fb2d",
+      "source_jp": "支援対象の与ダメージ+7％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "491a46f699f182783521fbf3ec676d5a2c05499f78147349d8cb6c85b7131299",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +7％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "abb133e182b22d9242512e5c0bb6ac25c8a745522807eae526d6530ce0a626f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f1b77a1c402106814e7fd9e08c54c0c1a749a83f0e4993ab17cfe04fd2a586a",
+      "source_jp": "支援対象の与ダメージ+13％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "c3fd3f0d22f0582708b1ec78b8e3363960ac6de57251784dba397bb3c34f3128",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +13％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "d9f77e1cf419db5a76701873fa1d1a43bf33f3bdcdd1ab19bf98c8e260e6d003"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b9de341581644ae1a9d27f9b785c6407fbb755c66ff6d29f63e729f537aa087",
+      "source_jp": "支援対象の与ダメージ+12％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "bc777178cdcb47edd3e526ccfb53fd7f8fefa5104d0a052573461309704bd79f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +12％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "e02da939728b87fc05ebb516edce6a97ab7852318e2fce4ad056130b9818d2cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "08026db98b9e128d185de416bf8d423c768b79c9a8ee5f3fc3f9e05b885dc3b5",
+      "source_jp": "支援対象の与ダメージ+9％、行動妨害耐性、6ターン継続。",
+      "source_sha256": "4ce333aa702f225d10e72f0cedc8f762db7127f86ced89bab6265dba5384a7e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12092/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상이 주는 피해 +9％, 행동 방해 내성을 얻으며, 6턴 동안 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4c8aea128f295d108b39ffcd46527ae50398b28831d110c3b3b91c3e27348ee1"
+      ],
+      "observation_refs": [
+        "edd58560f5150550ab05d5951b39e8850b8123dd1af564155fbaa9ac719c6cc7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f0edc9a35df41af52f092f46d741b78a170d3979059c47f4a612202821c3efa0",
+      "source_jp": "与ダメ―ジ上昇",
+      "source_sha256": "4d6e52994c04c661b34585fd1a9dcdb189e5408caf1eceefa9900a5e4f143284",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12092/level:1/effect_name",
+        "ability:12092/level:10/effect_name",
+        "ability:12092/level:2/effect_name",
+        "ability:12092/level:3/effect_name",
+        "ability:12092/level:4/effect_name",
+        "ability:12092/level:5/effect_name",
+        "ability:12092/level:6/effect_name",
+        "ability:12092/level:7/effect_name",
+        "ability:12092/level:8/effect_name",
+        "ability:12092/level:9/effect_name"
+      ],
+      "translation_ko": "주는 피해 증가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d6e52994c04c661b34585fd1a9dcdb189e5408caf1eceefa9900a5e4f143284"
+      ],
+      "observation_refs": [
+        "191fc9ea2a229ed07092041ccd1bb13d6c3883c67bd2ee2d32a8ddb1b5ca9bb4",
+        "253f287999ab128b18e25694f85061adc5e918fd0c7e7f013f3ee35b4e40383b",
+        "a22e51310e0f3dbb7a727d37c04e0ea6a305fb075a59e8c89729c8ac621e1987",
+        "a27bb775eebaa3b7972614636fdc16772781ef9384909b6ce7d2472b492dffb2",
+        "a55fa87af4fbb19f416a719fedeb3a87ada852e90b9798a3e1396705f33b8655",
+        "b0baf07e54901faab6030caa099d404255ca39f47a5570b5fc438888500ab535",
+        "e276eb58de258844ca45a303c1ce910da6f435d0993815dc8f9e5ce6ca59fc08",
+        "ed66751e882934667b1b22c63ca49db62966cd737cffe58cc31a4d29c551c7ac",
+        "fa506dc9762a3c46fed2b66044b2c7551653b9df0f0152a7a5c36d4dd83f0d1f",
+        "fba9fb8f8e937e66e0d630decc15105e5923ad25329727df0b97ffa2b549c52f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

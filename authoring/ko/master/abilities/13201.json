@@ -1,0 +1,295 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d4e9d499596163ce20fad8f3417954661dcb0fad9dd4bd9e0f91cff8ae704eef",
+      "source_jp": "アンコール・フィーバー",
+      "source_sha256": "d31b72114d2aa104c366ac659ea552747c14289076100dd23c4eebd7ad057886",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13201/level:1/ability_name",
+        "ability:13201/level:2/ability_name",
+        "ability:13201/level:3/ability_name",
+        "ability:13201/level:4/ability_name",
+        "ability:13201/level:5/ability_name",
+        "ability:13201/level:6/ability_name"
+      ],
+      "translation_ko": "앙코르 피버",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d31b72114d2aa104c366ac659ea552747c14289076100dd23c4eebd7ad057886"
+      ],
+      "observation_refs": [
+        "023345c7ed68f82f41de9c9a4c0ba48b817689025d9b19ac94a04e8bba3fc4d7",
+        "2db3f61ec3e12817ec0bccba29a9f444f5771f8c5eaba431bb896d181aef96f9",
+        "81e52656969c4ba589fa5c837c55392e10f64ed06e07de10feca4b0ffdcae7ec",
+        "99970a52ed2e64bbb8dd50bdadea99ffbb8985b50b61afb102e2d05741c26233",
+        "ce6f060ad45d04c1b0ca60cdb7b2f5cf2ccc10624fda9c69bf51cfedc630db56",
+        "d57dab6b5576aac0a9666180dabe5229108e5639d2df883037e5f81ff3fcbaa6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "23f895a8c2246b504adbd41a4086bd14793e08389e2f23bf0a122aca655606bf",
+      "source_jp": "支援対象に2連撃効果を付与。15ターン継続。\n自身のバフの数×7.5％会心ダメージをアップ。(最大250％アップ)\n会心率+45％。対象がストライカーの場合、効果量2倍。すべて12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "ea6e2c3749ee3405b82ebd5476b516739d5e7910ffba81d0e9aceb56ef37ec18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13201/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 2연격 효과를 부여. 15턴 동안 지속.\n자신의 버프 수×7.5％만큼 치명타 피해 증가. (최대 250％ 증가)\n치명률 +45％. 대상이 스트라이커인 경우, 효과량 2배. 모두 12턴 동안 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d5725b5f7044f5b65344b709f32c81004aca29866ca20f000a5f888719201b5"
+      ],
+      "observation_refs": [
+        "ceb0b3d726877b60598ebc91927973be37f932d8ea759d5061bb52bfa95ca8ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "7.5",
+          "250",
+          "45",
+          "2",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a1f290c80df29eae65cf98360f38d82e666f803edd627ce208d02763856475c",
+      "source_jp": "支援対象に2連撃効果を付与。15ターン継続。\n自身のバフの数×6.5％会心ダメージをアップ。(最大250％アップ)\n会心率+35％。対象がストライカーの場合、効果量2倍。すべて10ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "5809a5bfed100bbb0366718fe05154110f6aa6fb5835a6414d992f865de6d75f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13201/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 2연격 효과를 부여. 15턴 동안 지속.\n자신의 버프 수×6.5％만큼 치명타 피해 증가. (최대 250％ 증가)\n치명률 +35％. 대상이 스트라이커인 경우, 효과량 2배. 모두 10턴 동안 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d5725b5f7044f5b65344b709f32c81004aca29866ca20f000a5f888719201b5"
+      ],
+      "observation_refs": [
+        "5c097f4dcb220dd533a09123e40cbe1ae08325544bd912e7697c42a8cd6fc7d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "6.5",
+          "250",
+          "35",
+          "2",
+          "10",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "89c473fac6daa616a918930367e2a4456fb1ccae54bed5ccbd2f2532cc609821",
+      "source_jp": "支援対象に2連撃効果を付与。15ターン継続。\n自身のバフの数×5％会心ダメージをアップ。(最大250％アップ)\n会心率+20％。対象がストライカーの場合、効果量2倍。すべて7ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "57b3913b3630fcb29bc3a0be8ccd9cc7c338d6d84dc7e932f812f2a3275fbe9a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13201/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 2연격 효과를 부여. 15턴 동안 지속.\n자신의 버프 수×5％만큼 치명타 피해 증가. (최대 250％ 증가)\n치명률 +20％. 대상이 스트라이커인 경우, 효과량 2배. 모두 7턴 동안 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d5725b5f7044f5b65344b709f32c81004aca29866ca20f000a5f888719201b5"
+      ],
+      "observation_refs": [
+        "7c357f49053589040dff6c482c1cb13bbe4ec8a315f0a61f9aa2f724c80f1f4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "5",
+          "250",
+          "20",
+          "2",
+          "7",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a837f28ca6db7d1d4e34fde129e40e92647aa4a7202127713498e6dc5372b69e",
+      "source_jp": "支援対象に2連撃効果を付与。15ターン継続。\n自身のバフの数×5.5％会心ダメージをアップ。(最大250％アップ)\n会心率+25％。対象がストライカーの場合、効果量2倍。すべて8ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "1ddbbb3fbe51341c9ef9cc73ad930055bb7d71786315b72000ab38ae4b751f69",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13201/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 2연격 효과를 부여. 15턴 동안 지속.\n자신의 버프 수×5.5％만큼 치명타 피해 증가. (최대 250％ 증가)\n치명률 +25％. 대상이 스트라이커인 경우, 효과량 2배. 모두 8턴 동안 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d5725b5f7044f5b65344b709f32c81004aca29866ca20f000a5f888719201b5"
+      ],
+      "observation_refs": [
+        "8ec6f8466592ec8e0399e11aa1b8ea6a104f7bb01f14fe8001b9ece8893aa242"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "5.5",
+          "250",
+          "25",
+          "2",
+          "8",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3030786947a596fe04a04ea3486203c7a95f3dd1b1c6e0409c323f58b3263cc6",
+      "source_jp": "支援対象に2連撃効果を付与。15ターン継続。\n自身のバフの数×6％会心ダメージをアップ。(最大250％アップ)\n会心率+30％。対象がストライカーの場合、効果量2倍。すべて9ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "6a1578d4c5d2fafd6a9335b0ad5a13229e8acd10db9ebc678f87a64e2a571660",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13201/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 2연격 효과를 부여. 15턴 동안 지속.\n자신의 버프 수×6％만큼 치명타 피해 증가. (최대 250％ 증가)\n치명률 +30％. 대상이 스트라이커인 경우, 효과량 2배. 모두 9턴 동안 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d5725b5f7044f5b65344b709f32c81004aca29866ca20f000a5f888719201b5"
+      ],
+      "observation_refs": [
+        "9847b0932d5bd0355cca20cdb32be9a0a7d87521d8a1f4624c31f890d7e00cc6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "6",
+          "250",
+          "30",
+          "2",
+          "9",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "669d61147e9a15ba7a5ab7db817903b409c7e663a37e3aac7127bcce79747224",
+      "source_jp": "支援対象に2連撃効果を付与。15ターン継続。\n自身のバフの数×7％会心ダメージをアップ。(最大250％アップ)\n会心率+40％。対象がストライカーの場合、効果量2倍。すべて11ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "75d11f3ede397a32587e4d00ef1ad414a5b2d18da4f6079baec9e404551599f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13201/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 2연격 효과를 부여. 15턴 동안 지속.\n자신의 버프 수×7％만큼 치명타 피해 증가. (최대 250％ 증가)\n치명률 +40％. 대상이 스트라이커인 경우, 효과량 2배. 모두 11턴 동안 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4d5725b5f7044f5b65344b709f32c81004aca29866ca20f000a5f888719201b5"
+      ],
+      "observation_refs": [
+        "f7ea24d9e33c98cf37efff171d97e3600e0c63caaf44d79dbf1f07e831f4ccef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "15",
+          "7",
+          "250",
+          "40",
+          "2",
+          "11",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "89ae633390e3d555ccb329af31cfa1e8696091b947581aae53baeee4a758c09d",
+      "source_jp": "連撃付与+",
+      "source_sha256": "429217bbdb6db5f01c396f131d6e52afe0dbdd67b5c59d31153de24551989c1f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13201/level:1/effect_name",
+        "ability:13201/level:2/effect_name",
+        "ability:13201/level:3/effect_name",
+        "ability:13201/level:4/effect_name",
+        "ability:13201/level:5/effect_name",
+        "ability:13201/level:6/effect_name"
+      ],
+      "translation_ko": "연격 부여+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "429217bbdb6db5f01c396f131d6e52afe0dbdd67b5c59d31153de24551989c1f"
+      ],
+      "observation_refs": [
+        "7a222e10922e1d90e6f32e8c4f66b9df4fb8df404b12ecbfa0de308dc24988b5",
+        "863797aa067570a8d8b277c2752f3ef65d25f38353e9bdaf9e72bf6696cb0430",
+        "8bb9f84a8e587d2b016b72782639d8a966c80ced9a97bb9447184c3fa500a827",
+        "acf2ea3c6ba31d13758771a1e8bb265601f1001dbded6c943fe5dae78ddc97d6",
+        "b7d4f0a3801da30faae2c50e22e8dd7eecd1040b901738d76ed6d93d478dcf48",
+        "de0b6e873e5032285f4414969c5d30e947afe6437e1a1320ee9e2207a0974863"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

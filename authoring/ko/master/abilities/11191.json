@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "692af56029ef039863751e18f20c254aa384621872813acd0eceb229d0f550c6",
+      "source_jp": "リミットカスタム",
+      "source_sha256": "05a85a749fb960dfcce7cd5bb391348e37f14bff7ec888213df0ae2e2c40a036",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11191/level:1/ability_name",
+        "ability:11191/level:2/ability_name",
+        "ability:11191/level:3/ability_name",
+        "ability:11191/level:4/ability_name",
+        "ability:11191/level:5/ability_name",
+        "ability:11191/level:6/ability_name"
+      ],
+      "translation_ko": "리미트 커스텀",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4cb5e85f431181384556e4fddf724f1c18f83a33c90de4a70f4a4d9ebadb69cd",
+        "54e0a0ff3bdbb869fcf45699e728a8963b0bac0291bc927dee2372c325cab3c9",
+        "8905a3cbc2bdac00c6cfd9d8c58f45a45b1b551132a1308ee4ef0fb3d777dc9f",
+        "a130563bb8a50a7476370f83933a619e268f63b481d940dcbfc93c5eebfc6634",
+        "c2e64ec9e5152381310a51a67d35f8fe0f8875cdcadd375ce42ef92bb5b97c9e",
+        "cc791df00ac76b9e35157cd36a1a613df3b3f4be8ce43bd8fdf96e4b404b6e56",
+        "dcd9e8964f0df636d648b8483d67bd69631b6d80fa1b654ed27cf2bb1ce60e05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e723509205404e84681d784cb7998be9572b48786f01837d17cd0fe05b31875",
+      "source_jp": "リミットカスタム",
+      "source_sha256": "05a85a749fb960dfcce7cd5bb391348e37f14bff7ec888213df0ae2e2c40a036",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11191/level:1/ability_name",
+        "ability:11191/level:2/ability_name",
+        "ability:11191/level:3/ability_name",
+        "ability:11191/level:4/ability_name",
+        "ability:11191/level:5/ability_name",
+        "ability:11191/level:6/ability_name"
+      ],
+      "translation_ko": "리미트 커스텀",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4cb5e85f431181384556e4fddf724f1c18f83a33c90de4a70f4a4d9ebadb69cd",
+        "54e0a0ff3bdbb869fcf45699e728a8963b0bac0291bc927dee2372c325cab3c9",
+        "8905a3cbc2bdac00c6cfd9d8c58f45a45b1b551132a1308ee4ef0fb3d777dc9f",
+        "a130563bb8a50a7476370f83933a619e268f63b481d940dcbfc93c5eebfc6634",
+        "c2e64ec9e5152381310a51a67d35f8fe0f8875cdcadd375ce42ef92bb5b97c9e",
+        "cc791df00ac76b9e35157cd36a1a613df3b3f4be8ce43bd8fdf96e4b404b6e56",
+        "dcd9e8964f0df636d648b8483d67bd69631b6d80fa1b654ed27cf2bb1ce60e05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3c4f4140d1cc8d4ea25f787fd90b26c06914ee6dacd687dcf17e1f8990f00c0",
+      "source_jp": "支援対象の味方の会心ダメージ+30％、攻撃+24％、行動妨害耐性効果。戦闘不能になった相手の数1体につき会心ダメージをさらに+6％、攻撃をさらに+3％。全て効果が10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "ed5e4c6334c26d6bc4ac5e31ea4385484d6210487675bcf35250d77fa07c5cc9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11191/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상인 아군의 치명타 피해+30％, 공격+24％, 행동 방해 내성 효과. 전투 불능이 된 상대 1명당 치명타 피해가 추가로+6％, 공격이 추가로+3％. 모든 효과가 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67c5b0cdccf71efc1b10f187d4ca3255a75aa5da76314e011f23c5f95688224f"
+      ],
+      "observation_refs": [
+        "0443d41a56d29e735e28699c5352bb4c32fd9881ac70bc7f2e5eb8120af6538d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "24",
+          "1",
+          "6",
+          "3",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd2f23028f6a6f112b7deb942640a6605d736ef3f5a3309baded50e0ac7e021e",
+      "source_jp": "支援対象の味方の会心ダメージ+45％、攻撃+36％、行動妨害耐性効果。戦闘不能になった相手の数1体につき会心ダメージをさらに+9％、攻撃をさらに+4.5％。全て効果が10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "2a3d582789bd1417b32b6c26ec2660b8fac1bdadb76b90be84f4b24572b2848b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11191/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상인 아군의 치명타 피해+45％, 공격+36％, 행동 방해 내성 효과. 전투 불능이 된 상대 1명당 치명타 피해가 추가로+9％, 공격이 추가로+4.5％. 모든 효과가 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67c5b0cdccf71efc1b10f187d4ca3255a75aa5da76314e011f23c5f95688224f"
+      ],
+      "observation_refs": [
+        "1c98205a5693e7d5c81c56d0d93b5e0fa47bbbb9063a286ef6234924d9d4b5aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "36",
+          "1",
+          "9",
+          "4.5",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9337608043260d81ad90a0d7151021fbe3092dfbb77e09e142b68cde08ede0ac",
+      "source_jp": "支援対象の味方の会心ダメージ+50％、攻撃+40％、行動妨害耐性効果。戦闘不能になった相手の数1体につき会心ダメージをさらに+10％、攻撃をさらに+5％。全て効果が10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "e7433e1835e9598575d1749e1990edd852c3d665287a8eb5819091ba4cdc2974",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11191/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상인 아군의 치명타 피해+50％, 공격+40％, 행동 방해 내성 효과. 전투 불능이 된 상대 1명당 치명타 피해가 추가로+10％, 공격이 추가로+5％. 모든 효과가 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67c5b0cdccf71efc1b10f187d4ca3255a75aa5da76314e011f23c5f95688224f"
+      ],
+      "observation_refs": [
+        "b11cb1907f9b42ad0e12bb50c53ba1bb2a233f151b99852b652eb2a1e05bf639"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "40",
+          "1",
+          "10",
+          "5",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28c56a035e9e43eda5b848fbc3fd73d14f80b4b8c063967da55638fad84c053b",
+      "source_jp": "支援対象の味方の会心ダメージ+35％、攻撃+28％、行動妨害耐性効果。戦闘不能になった相手の数1体につき会心ダメージをさらに+7％、攻撃をさらに+3.5％。全て効果が10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "2e9df53727100423c1053c48343f304672533f8d555b4a94ca41aa35f9cc6409",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11191/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상인 아군의 치명타 피해+35％, 공격+28％, 행동 방해 내성 효과. 전투 불능이 된 상대 1명당 치명타 피해가 추가로+7％, 공격이 추가로+3.5％. 모든 효과가 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67c5b0cdccf71efc1b10f187d4ca3255a75aa5da76314e011f23c5f95688224f"
+      ],
+      "observation_refs": [
+        "8d95d6e33565f795e3a159f2bd0c4dc3b2ad097900dc8cfbd855822030b995a3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "28",
+          "1",
+          "7",
+          "3.5",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2be45b6029f159ff2ed65f1ecd6cf9c4c1a99581a749585ec2a3ceee6c768d5e",
+      "source_jp": "支援対象の味方の会心ダメージ+40％、攻撃+32％、行動妨害耐性効果。戦闘不能になった相手の数1体につき会心ダメージをさらに+8％、攻撃をさらに+4％。全て効果が10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "9f6ad86eae77776c02539782f243882eda6e48f9f2f22a361c3fc6accca4e8c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11191/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상인 아군의 치명타 피해+40％, 공격+32％, 행동 방해 내성 효과. 전투 불능이 된 상대 1명당 치명타 피해가 추가로+8％, 공격이 추가로+4％. 모든 효과가 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67c5b0cdccf71efc1b10f187d4ca3255a75aa5da76314e011f23c5f95688224f"
+      ],
+      "observation_refs": [
+        "f42f5ec83bb738d1982251dd6b63823323d61da6a674bcbf2694ee059c8bbead"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "32",
+          "1",
+          "8",
+          "4",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dce0e0bdd6788a29f1b7138a9ef410ac67a1b0d161fbbde08fc6b30df2c7b5f6",
+      "source_jp": "支援対象の味方の会心ダメージ+25％、攻撃+20％、行動妨害耐性効果。戦闘不能になった相手の数1体につき会心ダメージをさらに+5％、攻撃をさらに+2.5％。全て効果が10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "4eb821cd63e6b06e5ebbaa72eda1cc37b5da8136cd0302f19881549b65e1689e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11191/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상인 아군의 치명타 피해+25％, 공격+20％, 행동 방해 내성 효과. 전투 불능이 된 상대 1명당 치명타 피해가 추가로+5％, 공격이 추가로+2.5％. 모든 효과가 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67c5b0cdccf71efc1b10f187d4ca3255a75aa5da76314e011f23c5f95688224f"
+      ],
+      "observation_refs": [
+        "f81510ec47fd2fab1b152960fba6cea28db3f571c7f22095b86798266a2c49e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "20",
+          "1",
+          "5",
+          "2.5",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

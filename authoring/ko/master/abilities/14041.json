@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "73fb3129154155c00e773f3a2a8271cc3d0dc867f05daefbd2a22dbbd252f2fd",
+      "source_jp": "リゾルブ・ステージ",
+      "source_sha256": "658d8dcb72cc7dfeb139ff824fc33e93ff7bc2a514a535077730d8fa6a1928dc",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14041/level:1/ability_name",
+        "ability:14041/level:2/ability_name",
+        "ability:14041/level:3/ability_name",
+        "ability:14041/level:4/ability_name",
+        "ability:14041/level:5/ability_name",
+        "ability:14041/level:6/ability_name"
+      ],
+      "translation_ko": "리졸브 스테이지",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "658d8dcb72cc7dfeb139ff824fc33e93ff7bc2a514a535077730d8fa6a1928dc"
+      ],
+      "observation_refs": [
+        "512cdea62009ad8f1f14dc4f02730e30074417389bd9178fd49ae9984d466260",
+        "73845e2c64f6de0eb10fdddc9ac5749f7e1cc20cc7be25f9cef036ac2cc20295",
+        "99e71a79c7f6352c361b5542f5cde4618b6f46de7284a0556afe22abb74f10bd",
+        "aa87ed3839234f2d397bcf3b9ca0b85b2ae5378fb5446ff2fa05cefe6c378be0",
+        "c4ee7c957ef12f256d8e7f4b2b427c5a067882ca983e89182ea49eac6ccd8ca5",
+        "cbf2672b1a1b1fbfc30bf1c5ada328e949a54924df3baf8c00fc67560b2d9622"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25d14ae4b1f6e9a95749122ef6471c46096a7df7da063bcfd7bf3d152c8d23ca",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の攻撃力×50％分の追加ダメージ×3回。\n自身に封印を付与。5ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "ede5c895ab9b9c5cc1f850f52293e4a886d7a62e79cd6e31e5b44a8cbb5a1e26",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14041/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 ×50％만큼의 추가 피해 ×3회.\n자신에게 봉인 부여. 5턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fcd9b63ba83968b608a359063cbfb995449528210780dc701330d33cf9668da"
+      ],
+      "observation_refs": [
+        "668b08b17c758aaa2dc44b952ce807a9132b9c4d4455a499e1098428c0187bbf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "3",
+          "5",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cc3ebfb2d4d86f26a180071165260a008b9ff76bc0ca2be70343496e7683d13",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の攻撃力×100％分の追加ダメージ×3回。\n自身に封印を付与。10ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "824d8f712f8afc114c22d0d9f59894a185244391e585cffc88d7975817c2c453",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14041/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 ×100％만큼의 추가 피해 ×3회.\n자신에게 봉인 부여. 10턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fcd9b63ba83968b608a359063cbfb995449528210780dc701330d33cf9668da"
+      ],
+      "observation_refs": [
+        "870ee55bb8d190a9efbe9a3c34ffb3dd8e55880db7ea89e1b76d59bda93b51bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "3",
+          "10",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "528ddc2cf80975fb637b6c2d2a39af52a1db1756cf94a79fcda2fb965faf727c",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の攻撃力×70％分の追加ダメージ×3回。\n自身に封印を付与。7ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "33517f41dd66dd43577d705e34d42733400512836120a0bae61bf68e859f1952",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14041/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 ×70％만큼의 추가 피해 ×3회.\n자신에게 봉인 부여. 7턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fcd9b63ba83968b608a359063cbfb995449528210780dc701330d33cf9668da"
+      ],
+      "observation_refs": [
+        "a3f2287085951da896eb28bb31ffd37752dd38b33152f43eb1c0aff7c06f10c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "3",
+          "7",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5b99156329278004e374f1153aadd9345c57d4d8a0e456ec8cea14614bf39b99",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の攻撃力×60％分の追加ダメージ×3回。\n自身に封印を付与。6ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "0f7aa5a9436b85f9bb508b48dcef3ddff560c22dbf50ca539e14fa8d105d1104",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14041/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 ×60％만큼의 추가 피해 ×3회.\n자신에게 봉인 부여. 6턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fcd9b63ba83968b608a359063cbfb995449528210780dc701330d33cf9668da"
+      ],
+      "observation_refs": [
+        "ea7054762603376e2437a9e1beaf89a784591bcd82db6d0ed2ecc6d6b7162217"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "3",
+          "6",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7dd1232c3e65544edbbc64f3e01111e9c1f0d3c14631aa3c100580f86e18124b",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の攻撃力×80％分の追加ダメージ×3回。\n自身に封印を付与。8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "fe63524569296fd2894c6c69c16e732555df043a1e6088c4ee65cf79274a7b61",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14041/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 ×80％만큼의 추가 피해 ×3회.\n자신에게 봉인 부여. 8턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fcd9b63ba83968b608a359063cbfb995449528210780dc701330d33cf9668da"
+      ],
+      "observation_refs": [
+        "f3d3251c3a4212698158375e68536e5e219ef980235ed816b0022aee00b1fec5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "3",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c47da0ecd1925d01c79d788707d75f745ed6326d689425f4b1543bddcc54d6a",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の攻撃力×90％分の追加ダメージ×3回。\n自身に封印を付与。9ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "1d7aa662398de0bb1b7d0fa88e22814462d219a49d8743ded028b3fa43695cce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14041/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 ×90％만큼의 추가 피해 ×3회.\n자신에게 봉인 부여. 9턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fcd9b63ba83968b608a359063cbfb995449528210780dc701330d33cf9668da"
+      ],
+      "observation_refs": [
+        "f3d56dac25388ac0652e7ff0824cdf480149acea1065e166de583e2da2d48512"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "3",
+          "9",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

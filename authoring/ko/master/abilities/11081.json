@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0038d0cd11316039c075ef899f60b4d3aaaa5f66b5b8efa2380bcc12e4ae99f0",
+      "source_jp": "閃転光",
+      "source_sha256": "39f66f9d249c142e41343755ef647baec8c27accbd085dbf5aa4402dbce34627",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11081/level:1/ability_name",
+        "ability:11081/level:2/ability_name",
+        "ability:11081/level:3/ability_name",
+        "ability:11081/level:4/ability_name",
+        "ability:11081/level:5/ability_name",
+        "ability:11081/level:6/ability_name"
+      ],
+      "translation_ko": "섬전광",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "39f66f9d249c142e41343755ef647baec8c27accbd085dbf5aa4402dbce34627"
+      ],
+      "observation_refs": [
+        "368596a6197179f3878853dc9f8d311092814450bfc9441a379db3f775316ef9",
+        "6592b25b344340f374c2f442a9d99ff9371aadc807d03bff118e2e4af9c2f7a5",
+        "999be3f85494238106e68e061a3b80a9c0c1077af24c0fbfa41f6813907c999c",
+        "a715edb78a94e6d5feddbfaa05c05479707968f51b400dc5fd6fde5b93835c07",
+        "aced6ecab0ae3929989f79641be2edef84ebd244024b8bad8c184eda4b381326",
+        "e613dc91cc31170271d14e73279f3cda435031b7c35be5b50d484dc128c7d74f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f7a4fc238d1fa52b3a79fdd041bf5102531e70a6117d14977ec03e0c910b7840",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に対象の攻撃140％分の通常追加ダメージ、対象の能力強化効果2個解除。\n[クールタイム：20ターン]",
+      "source_sha256": "66d43a4c81653620336225303da5551f6f103c8b4a51d3e13bd690ad24cafedf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11081/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해를 준다. 또한 그 적에게 대상의 공격력 140%만큼 일반 추가 피해를 주고, 대상의 능력 강화 효과를 2개 해제한다.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "26d5794ff50a257a2d1b246d1304024d01d52d9c9dd3da1610dc5413810a06c2"
+      ],
+      "observation_refs": [
+        "2eb9746c243985f2c0dddbf58511ddf6ebde14c4c6b139631a309a8fcdb97b75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "140",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ac7125d5f8ded04b001002a5792e615ff13e53ab2a5b017a86f6bfe6cbac5954",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に対象の攻撃180％分の通常追加ダメージ、対象の能力強化効果3個解除。\n[クールタイム：20ターン]",
+      "source_sha256": "96afed01ecc41aefda2041a9498c4617c96f7dcb17f64fb6030c1190901e8e1d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11081/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해를 준다. 또한 그 적에게 대상의 공격력 180%만큼 일반 추가 피해를 주고, 대상의 능력 강화 효과를 3개 해제한다.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "26d5794ff50a257a2d1b246d1304024d01d52d9c9dd3da1610dc5413810a06c2"
+      ],
+      "observation_refs": [
+        "856c87d8e16fd13c785dd6f62f870ee559c1d01ec436c778b7b73c0e255181f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "180",
+          "3",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a78652ab7fbd6479ac81a306da1af0c49e5266c535fdfca904c5f96067d4e4a6",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に対象の攻撃100％分の通常追加ダメージ、対象の能力強化効果1個解除。\n[クールタイム：20ターン]",
+      "source_sha256": "0f010e0c8977f81929a9327d8c54d1bed8bb74efb182f3eb3b5f74ac49d86367",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11081/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해를 준다. 또한 그 적에게 대상의 공격력 100%만큼 일반 추가 피해를 주고, 대상의 능력 강화 효과를 1개 해제한다.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "26d5794ff50a257a2d1b246d1304024d01d52d9c9dd3da1610dc5413810a06c2"
+      ],
+      "observation_refs": [
+        "9a819f04ddb850ead9bed655feda79929d232d94d55824a960998bd929eef4d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "1",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "04da97fe5b8b8fcab03cb8fadde1195aa4c2e1f8988b468bddb04fc8f6bf7e05",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に対象の攻撃120％分の通常追加ダメージ、対象の能力強化効果1個解除。\n[クールタイム：20ターン]",
+      "source_sha256": "23591a4d5a6fe36349c954e96f1fbce001b343e417893bbd70fbe60ecf5b28fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11081/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해를 준다. 또한 그 적에게 대상의 공격력 120%만큼 일반 추가 피해를 주고, 대상의 능력 강화 효과를 1개 해제한다.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "26d5794ff50a257a2d1b246d1304024d01d52d9c9dd3da1610dc5413810a06c2"
+      ],
+      "observation_refs": [
+        "ab7561a8897cbb1bd8d0c1551a601fb51750f7fec8ef9a98e4dea4eb0d8359f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "120",
+          "1",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "12785d3ee08b520afa52c29cfc006160ab7d01de610b5ba8fad3ea59bf73ba79",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に対象の攻撃200％分の通常追加ダメージ、対象の能力強化効果4個解除。\n[クールタイム：20ターン]",
+      "source_sha256": "2227cbec1ce42fc1c57320d152b6d0ed70dbdd5d9f92227bc4e08bcd246eb9b7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11081/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해를 준다. 또한 그 적에게 대상의 공격력 200%만큼 일반 추가 피해를 주고, 대상의 능력 강화 효과를 4개 해제한다.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "26d5794ff50a257a2d1b246d1304024d01d52d9c9dd3da1610dc5413810a06c2"
+      ],
+      "observation_refs": [
+        "dbe771b2fe79163ce95df704d6ff0ac57e4b2307eb1c1e10ce7afb1218e8442c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "4",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ec568e24084f15bd9e949ead6f88fb4f31371c4166228e35ae387037b4132c59",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に対象の攻撃160％分の通常追加ダメージ、対象の能力強化効果2個解除。\n[クールタイム：20ターン]",
+      "source_sha256": "0fe8b0d5230c9aadafa6511b42d9c46cea546ac257f58f9e699f3866dbf60c13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11081/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해를 준다. 또한 그 적에게 대상의 공격력 160%만큼 일반 추가 피해를 주고, 대상의 능력 강화 효과를 2개 해제한다.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "26d5794ff50a257a2d1b246d1304024d01d52d9c9dd3da1610dc5413810a06c2"
+      ],
+      "observation_refs": [
+        "d3c6825fcddbccd1f65ff2cec4b99ed40dd49fc28c1bdc4e9e7f3417c367bdfa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "160",
+          "2",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "bec7f5eb225ac298d0fbb597e1c9bf3b416742f0fd184c7434c7795f20061c1b",
+      "source_jp": "あたちを働かせるなっ！",
+      "source_sha256": "d93f8cadf5127cc0f0b8deb1d113b583d8041bf9f94c6f283d091197be728ab3",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14072/level:1/ability_name",
+        "ability:14072/level:10/ability_name",
+        "ability:14072/level:2/ability_name",
+        "ability:14072/level:3/ability_name",
+        "ability:14072/level:4/ability_name",
+        "ability:14072/level:5/ability_name",
+        "ability:14072/level:6/ability_name",
+        "ability:14072/level:7/ability_name",
+        "ability:14072/level:8/ability_name",
+        "ability:14072/level:9/ability_name"
+      ],
+      "translation_ko": "나 일 시키지 마앗!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d93f8cadf5127cc0f0b8deb1d113b583d8041bf9f94c6f283d091197be728ab3"
+      ],
+      "observation_refs": [
+        "1d4bfb64dc0ed7eec1651242a7e961169e6aaf79a4837af751002749c53bd483",
+        "2e4b2e988a4b83623e0b5a26248794b1526644a78ec57ec9324e9aedd6d1a493",
+        "4d928fe878ba8b5b64c9ea23a9f75e517fdf4a951bcf685426237e092fcc41a9",
+        "58521cd16a73cf38a8339131349852382a8390a4af1031025255a803970d751f",
+        "64ffb76e86ec474d55844c7f68b912cfe2f882e5bd73f84b4537523c3dc6e374",
+        "a43387fdc9aeef89129359bbea7202558e130ca1f0232a5b2e886599ff51fa87",
+        "a82e205a9df36f7528a0f4853ea3ce561c5962223f97aa323c204a88db36c6d8",
+        "a9c776427f3b8d3686bf8e26e73f17e0f165618c8447c7b79928e21f8e583d43",
+        "b2f1071f2b695b6de59d48a63966999ec7daa6d6d2b465c8b2f32690b3f97a2d",
+        "f0c54b3ebb193abfa768a2a2400887e9cd9c98e37a8ca31dd8de30d87bbf7cd8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bee1d03db1d0ffc58259e5fcc529b40b68d909b67c44ceea85b48a7e42bf6071",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃20%の感電を付与。10ターン継続。",
+      "source_sha256": "b4945a60633a02c2df3342bd660fd9e3c3cac31d7763d4e232771ef7847980ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 20%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "2fb8d03e6f2f1838abe0765f7e2a50693b2d87f367c240ab000b90f01d7ad4ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "867da46d127ff7c21bebc358046a9133366a8279af4278e5df6a3712041d3acb",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃18%の感電を付与。10ターン継続。",
+      "source_sha256": "7e8c442eeaf13401f70ecfeea2d5647b3881d6287e05938d4eba8ffeea1cf340",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 18%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "34581e20414607e1835786eab323659780785d16922f2893253024354f4e56d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e2428f4cc53305005339750fd38ac81383d36921e9ffe9205c04898f2656fd28",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃11%の感電を付与。10ターン継続。",
+      "source_sha256": "816ca16f9d566c1d51969e665c819169c8cf461b2d8c0054a2d4bc2f6124127b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 11%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "873ee055ab3177778d13fd84a1e826bb24f4317f44a586f54915028231377932"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7bb68c2e5097c88fcd0c2440e7d24e3a4e5d8801616cb0a4e96c4aba249b077e",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃15%の感電を付与。10ターン継続。",
+      "source_sha256": "836e49bd104ccb10f42c0607c57188993e157a83c8193fcb8f270afbec83f934",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 15%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "8f73645c498ed59fba4d8240ed26279038a0be36b954e8395103665c72deebda"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a23a30367a7e663b2afd4a1b3bff0c1b20cc3d124ea0fec6cc2e7996d9875960",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃16%の感電を付与。10ターン継続。",
+      "source_sha256": "5f994e0ec79d9c78bd71cc155284514d92b348e5056870b1e559588f0105d1e0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 16%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "92d645499cb2115631b8685859296f9a597942e3524b3f042f40597f7d666d26"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ad9a9ac4f2b42d35e25026deb09bcfa92bd874a22532094f3e31f7773efe7144",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃10%の感電を付与。10ターン継続。",
+      "source_sha256": "81d2fca5a272b918d0a22aef7e30e8e52c775a8b926bad3671b38e2d3451123a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 10%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "97e7458e2e044de1b0d673d715ce18b5d5fd23e20f37a8a4c16fb891914743be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9bfb7511bba37225e88522c19d57036b8908b0fc28c4d3d17bb9a2187d40bf80",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃17%の感電を付与。10ターン継続。",
+      "source_sha256": "a30026ca2074dd2fc03063f1a790f56bef28ed3b54fa6a9ffba476ed15c411af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 17%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "9a1de0fa8cc86e267f84c858c7de7b9b2063d3322952644d4f52e314a685de63"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a45cffa78aab697062982c3a2838a110e32adb9230d4d540674549ef521f335d",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃12%の感電を付与。10ターン継続。",
+      "source_sha256": "2ac0b1a349b9c89a5bc97e909f4145769554f0eb895b9c68ea25b136bf6b01c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 12%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "b0db91649313cc7cd9ae499f9132a3d994e9fc03e16c2fe7e90b5c572ad1ae12"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e5ee98b09358b1cd87189be900b3653201dba72159cfec1852e3517d7f2a0088",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃14%の感電を付与。10ターン継続。",
+      "source_sha256": "2ae1217c1244d8b6ce9123a43b5db03990968ea1f0b5ceb42b10ba6a8d4a3cc4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 14%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "eccd4940c708018a8322edf9b4518e799c97d5f0119de9b6099e17f96bb5279d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3ae07d1aa522587a2e8ca1f44a7f31e03fcdf671650b6b255632621a9e8b5cc9",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃13%の感電を付与。10ターン継続。",
+      "source_sha256": "a7249605e57911a7e05973bca9a7adc44fe1b236af54192db4e9ea64bb0cfe3a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 공격 대상에게 자신의 공격력 13%만큼의 감전을 부여. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbdb30c7b8bd3d2094deadd5e5ecf068a3845c133c6df6a1c8cbd4e659e74648"
+      ],
+      "observation_refs": [
+        "f8c335a27747eee4163f4b35e2ba5a0b5db33287de5d667f7bd0a7b77d1b2c1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba30e4915e5ff8575f2bddb6bb9fccf394bd15b75205cb2f4a0198535b48e1f5",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃15%の感電を付与。5ターン継続。",
+      "source_sha256": "1280e47b11e4084d602af3c3449d487c393264137f0f3cc2ff1b111988171227",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 15%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "037215e225e070148d4820603bd306869b2342cc4d7f20fc1ba61d1f1cc66984"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "15",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2b4aacb8ef0c748f74c22c29ecbabcc400ffb49edb1b0e613e1e8de0a094f25f",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃12%の感電を付与。5ターン継続。",
+      "source_sha256": "ef728c1968a6f41d2d0f8a22c045921bfed456abc831670a87dde0bd43cc26eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 12%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "45a450d92abb7e19f737c878a3bc7cd11123a5ab5a91f9d2e6753c5a7b8059d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "12",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5ac2242f9fb6be3acbd02b460e998de79dadc736fe36ba2126b2ea9b55e84e57",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃20%の感電を付与。5ターン継続。",
+      "source_sha256": "a6baa52fa42c1a6b544ee732304a4033a6887feba365770a37f83763aa3b5c28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 20%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "be8f0a4baffc7c3691aa89d785ee5c46d5c1838f06cc9835339f3230c41a834c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "20",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6bc8b00f821c2b396bc9bead581f3ebd4983bf910a85c0d28a737cfb72ae6888",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃11%の感電を付与。5ターン継続。",
+      "source_sha256": "97217e05d8e59270bccefef51f21dad58fb62c5065c9399292caeef9ee91f8e5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 11%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "51015091fe7debf881e127fd2eab306c5318b44f8df317b093230f5c62862fae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "11",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "af841851bf446f1c0eee28b28ed2041f377f847b729b01a76704c0e78a2865ca",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃17%の感電を付与。5ターン継続。",
+      "source_sha256": "54f2b683326f3e3dc7102c855ffedb7632e6f92a7ae675c91c167cf8b4540f57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 17%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "5d73ab5c8ad98b13b371bab15a77fc25786ef3b8333b54b0082dc71feb48bba5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "17",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "734f8604921eb7af384fc3325b2f3a739c0f6cf0c311d91938609478dadec590",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃16%の感電を付与。5ターン継続。",
+      "source_sha256": "8fac72abf63a341a45706a4fc2db2e962e6594e1a3d4e8fbe48dd0f3153b6520",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 16%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "99fc5308f763c8abd46e775fe97a496a7a81872ff7e4dd8eb6413c5de956d80a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "16",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e60f19aa2f500fbe4fde063fc664bc98dc4a52093725ca2f1be8403be704c7df",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃13%の感電を付与。5ターン継続。",
+      "source_sha256": "952c64b3f0498c89bb01fdf4eae80032bd1436399d1edd13661d37dbe235af4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 13%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "a3d789beb663b3c0b26cb4edc5898cf3962d3e0c5f9bd111351eb1bd2252081b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "13",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "919e015f843ed7a0b2e89a291727f1f9f4aa28fa84264da36bd7775110443d53",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃14%の感電を付与。5ターン継続。",
+      "source_sha256": "ca362ea6044199aaa03ba5f36603f06f489d9edd41a791cf9218717d77997369",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 14%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "b6848f6d93bc3d467420aeed01f43fd8ce806f3dd784faac82abfb3499942533"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "14",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cec3cf18760899922401c6204629f8c69fb4e9e44a19cb3586e5ed03c77ce712",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃10%の感電を付与。5ターン継続。",
+      "source_sha256": "4a4abfd52de7bb6fbe1786458d2b8bd6d15796277b8addc81ae116e4c6bd741b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 10%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "d8ca5b96050feb602abcb9fa0f294605d1e10222521b12cd3dcd5d5411df6da8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "10",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a89661c794b7ad345fb9b3aa0de46920c7dca210c839395de92fe8b64e13148",
+      "source_jp": "通常行動前、メイン攻撃対象が感電状態の場合、攻撃対象に麻痺効果。3ターン継続。\nさらに、敵全体に追加で自身の攻撃18%の感電を付与。5ターン継続。",
+      "source_sha256": "b72f6ff6ded6b87431449bc837cba1fc8b9d4d7ee15c46f2fe5c63f4c78bbfdf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 메인 공격 대상이 감전 상태인 경우 공격 대상에게 마비 효과 부여. 3턴 지속.\n추가로 적 전체에게 자신의 공격력 18%만큼의 감전 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f83f5bcf25d2658f6b203f6c7c859b56216c753011883dc6f44b39663346f20"
+      ],
+      "observation_refs": [
+        "ecc866d4c92375e88a422b16f7a71a9010883f1ae85d7eed128260342595ee36"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "18",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9e3a0fa6d0329ce2b37ef9b91a769c56ea54f206806b50a81eebc6a0d6be22d5",
+      "source_jp": "麻痺付与",
+      "source_sha256": "7bcafdb7572d6151008853d0ae9959824f46540e385cb8b3a66c6f05e1c743e3",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14072/level:1/effect_name",
+        "ability:14072/level:10/effect_name",
+        "ability:14072/level:2/effect_name",
+        "ability:14072/level:3/effect_name",
+        "ability:14072/level:4/effect_name",
+        "ability:14072/level:5/effect_name",
+        "ability:14072/level:6/effect_name",
+        "ability:14072/level:7/effect_name",
+        "ability:14072/level:8/effect_name",
+        "ability:14072/level:9/effect_name"
+      ],
+      "translation_ko": "마비 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bcafdb7572d6151008853d0ae9959824f46540e385cb8b3a66c6f05e1c743e3"
+      ],
+      "observation_refs": [
+        "12e28337dd031444d7f31a0ec66fe410a1706b8d21fff2c1633d5c7087e63741",
+        "1e3e30d49806677e36d4c2d3e36d01d48b7142b73881c67bb1b1471f81a3380f",
+        "2190395440daca08c1d5ece3d1658c89f5ddce2ea9174784db35d134e321cad0",
+        "275f593dc48885eb49ea60e6ca10197307def216f56f4b60efa927e93b076573",
+        "2f80e36d45118d172afb53b55a2a06cddee3c780b2abf0174bb0f66acd9a1ea1",
+        "6bd58ae5407e4489a307de1243e1a3980d283e0c050362666116c1c84f12c3bd",
+        "75c532ef4cd8a7585a6dd24a14de6a616c3d9b8681b5347e87ddca71e10153e4",
+        "9502149f57732fff6370eb6ae9cbdaf59e0adff845879fa820be1559cb5e2e34",
+        "ada17819dc94315fc09f08c79a3670651356e82a3b9bb92f5817dcb6309b6159",
+        "f8b3076249ae6e02df31583fbee067c1213af13556eb2c86498ab46c722f88db"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "02a890414ffefa7fc42e38422c9f1aa6ebfede9ec6e1f185cead1f721a458753",
+      "source_jp": "戦闘開始前、自身と上下2マスに麻痺耐性を付与。30ターン継続。",
+      "source_sha256": "7b026e20bba2f54be027acca508df2e9499c1f1a89eb92d730a6e8e6a38cbaab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14072/level:1/effect_description",
+        "ability:14072/level:10/effect_description",
+        "ability:14072/level:2/effect_description",
+        "ability:14072/level:3/effect_description",
+        "ability:14072/level:4/effect_description",
+        "ability:14072/level:5/effect_description",
+        "ability:14072/level:6/effect_description",
+        "ability:14072/level:7/effect_description",
+        "ability:14072/level:8/effect_description",
+        "ability:14072/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신과 상하 2칸에 마비 내성을 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bbe3f2c0ef96b1ddb9a93afc91f75bc9c779846fc8180c4cfc3b344724030457"
+      ],
+      "observation_refs": [
+        "080c3b3608a3d9d6aab733d50f9f2c719a65604b1204a52d0b097f337d20c421",
+        "0b514bea91928393eb37692a2f9e84c73477c9bbab0f41f31f6e3da8715c8d16",
+        "1b0bc64bda45752b424378565fdbfb4af4c55bfe15dd541e73b23ffc0718c003",
+        "48c327cb4e1be704efff2c20d1100296101b8a1dcb7ea2296718cc91ce118505",
+        "5e86d903191360b904c9c498c1af7ea3acab6f5e3244c18b7aee9cd40e23cfa1",
+        "6ee416f9965d7cd3fc7c1e3bbdfaec48f21ac1fb96a35898d44f14ef123a5ba2",
+        "74adb9a6a36e052779930fa5e9826721de722b293f4d0b70a86f332dfc4480ee",
+        "7fff24ed63787398e4db7bfc1d8189a83f0cb86d8d5f77b70e28b7b3834fe009",
+        "8effb49bcfd05514e095cee1a78ef4b4d32b1f9f5644b3e6d64796f524f248e7",
+        "b0dcd178ecb77f99042929600f4615627c7ca9b99908b76a7f658c3b28968e60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "41f5e7523fb36742bfb219373a58dac4ea455d14b14cfd83f4e66c0cceaafd65",
+      "source_jp": "麻痺耐性",
+      "source_sha256": "2f3d2943dfc6691826ff991fd47c4570f0e468aacca5cbb2eec6830ed84d1ac8",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14072/level:1/effect_name",
+        "ability:14072/level:10/effect_name",
+        "ability:14072/level:2/effect_name",
+        "ability:14072/level:3/effect_name",
+        "ability:14072/level:4/effect_name",
+        "ability:14072/level:5/effect_name",
+        "ability:14072/level:6/effect_name",
+        "ability:14072/level:7/effect_name",
+        "ability:14072/level:8/effect_name",
+        "ability:14072/level:9/effect_name"
+      ],
+      "translation_ko": "마비 내성",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2f3d2943dfc6691826ff991fd47c4570f0e468aacca5cbb2eec6830ed84d1ac8"
+      ],
+      "observation_refs": [
+        "0c96a59ea5b83e481b300e71bbf635ea31f4c9d57708e71dc613d04fcfb72256",
+        "1e0897efeb32837b578a4aad0ba8c9467b8a5e62c8a6430fec9116e0ba85241c",
+        "2f4d1630861c8ab9c181435b1c81640f66918ecc8c9b2a6bee58cff870e0c17d",
+        "6445078cfd0ca55a032cd86bdb6d24239fdccde19f28c05c4e897062511451f9",
+        "72c9b44df83a6fceee0333b778e4104e9d8d229b0deb375ed09e0cab1f7a4a01",
+        "753f6d4dffb9fe0928c205b62a45a7b5c4f704454dded57d65a1a18b2f360eb9",
+        "8180eae477220b8fc2319d6647233ca32edd3730503c8dbb3cf827a8f74de2a8",
+        "accda958c347be50a1754c3088716f1874da83efe3cd7e61e50f5e4a070b77c3",
+        "cebf8ed45ca9c5dcd237c2d5b12098f40f6ecea046add21f198bb742557f4749",
+        "ef01e053b29a3f1b00f230905489585e9caf4c7767bcbb06c4f09dbeaed4f270"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

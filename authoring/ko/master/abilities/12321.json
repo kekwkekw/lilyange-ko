@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "60f1936c32dbaef11c48bd3c5ac9d806fd6604906c5a1abbfba82b14db058665",
+      "source_jp": "ラディカル☆メタモル",
+      "source_sha256": "0821a5123f6dd92079f8dba83c6f3c8e052122046e6bca2e13ca8ea0460100f6",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12321/level:1/ability_name",
+        "ability:12321/level:2/ability_name",
+        "ability:12321/level:3/ability_name",
+        "ability:12321/level:4/ability_name",
+        "ability:12321/level:5/ability_name",
+        "ability:12321/level:6/ability_name"
+      ],
+      "translation_ko": "래디컬☆메타모르",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1df914a372d19e8e28156fee8e94046deaaef44d731c009020b83a85515af018",
+        "516537e4bf84c21325aaebc657d0f759f6396761889a076afe962f98494c44d6",
+        "9a01722efe786a52d628fc53a40b13404a699da8d29e8ed9b2e6fe81368ab6b5",
+        "bd05bef1a5baecf88ea08d3353ecd70b7846a636338f8723ffb6769ac284e792",
+        "cf05a6518236db07a5a3c85142d0f8d71341427a58263d7eb37668a08aa6ac05",
+        "dede3f68c7e571cc121038d08f2d8c97c1118abaaf80f96b6335aba420d7089e",
+        "f7d1bbb34c52ffcf41f9a4e7110d9b4b827d3432fb6dac66c18ed2d1a8ecdb5a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "286440150795963c4cecd824d8f4d72b213fd1c1fb070940098be5593d410e05",
+      "source_jp": "ラディカル☆メタモル",
+      "source_sha256": "0821a5123f6dd92079f8dba83c6f3c8e052122046e6bca2e13ca8ea0460100f6",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12321/level:1/ability_name",
+        "ability:12321/level:2/ability_name",
+        "ability:12321/level:3/ability_name",
+        "ability:12321/level:4/ability_name",
+        "ability:12321/level:5/ability_name",
+        "ability:12321/level:6/ability_name"
+      ],
+      "translation_ko": "래디컬☆메타모르",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1df914a372d19e8e28156fee8e94046deaaef44d731c009020b83a85515af018",
+        "516537e4bf84c21325aaebc657d0f759f6396761889a076afe962f98494c44d6",
+        "9a01722efe786a52d628fc53a40b13404a699da8d29e8ed9b2e6fe81368ab6b5",
+        "bd05bef1a5baecf88ea08d3353ecd70b7846a636338f8723ffb6769ac284e792",
+        "cf05a6518236db07a5a3c85142d0f8d71341427a58263d7eb37668a08aa6ac05",
+        "dede3f68c7e571cc121038d08f2d8c97c1118abaaf80f96b6335aba420d7089e",
+        "f7d1bbb34c52ffcf41f9a4e7110d9b4b827d3432fb6dac66c18ed2d1a8ecdb5a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ef30ce0424a98a75d80c3a9c5a667a4fb5458ad3c5dbff9813f6dca2d795d30",
+      "source_jp": "支援対象がマジシャンの場合、支援対象の攻撃+70％、会心率+28％、会心ダメージ+56％、15ターン継続。さらに相手全体がマジシャンから受けるダメージ+14％、15ターン継続。\n[クールタイム：60ターン]",
+      "source_sha256": "cdfe2482c672228baf56ff1c5343bf60a0086fb2b2a42ce865131e9d22e5e11f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12321/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상이 매지션일 경우, 지원 대상의 공격 +70％, 치명률 +28％, 치명타 피해 +56％, 15턴 지속. 또한 상대 전체가 매지션에게 받는 피해 +14％, 15턴 지속.\n[쿨타임：60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80de805b7223328aa742f2a308698183ac2bf99bfedf5fcc5e5ecbbbea0db975"
+      ],
+      "observation_refs": [
+        "000bc14627a9f8c101ee41362c72fe0bfced51ffbc5c55f737b212f2840e44b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "28",
+          "56",
+          "15",
+          "14",
+          "15",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4fd4e55d941c3384158943ba6fb220fbf13a8497dfe1db92acf9850920b1a129",
+      "source_jp": "支援対象がマジシャンの場合、支援対象の攻撃+50％、会心率+20％、会心ダメージ+40％、15ターン継続。さらに相手全体がマジシャンから受けるダメージ+10％、15ターン継続。\n[クールタイム：60ターン]",
+      "source_sha256": "7841e75ce24e3bcdc4be2993956617d2bf3547aab43479740b6c2c801e0cd740",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12321/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상이 매지션일 경우, 지원 대상의 공격 +50％, 치명률 +20％, 치명타 피해 +40％, 15턴 지속. 또한 상대 전체가 매지션에게 받는 피해 +10％, 15턴 지속.\n[쿨타임：60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80de805b7223328aa742f2a308698183ac2bf99bfedf5fcc5e5ecbbbea0db975"
+      ],
+      "observation_refs": [
+        "18291ae99934c2566f49e58c15ca04aa800da4db37081cb7e1385855b3240ddb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20",
+          "40",
+          "15",
+          "10",
+          "15",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c57d6a5ce65db190e794c1f83f9b99a17939ad38dd1d3c596947a252e360cc60",
+      "source_jp": "支援対象がマジシャンの場合、支援対象の攻撃+80％、会心率+32％、会心ダメージ+64％、15ターン継続。さらに相手全体がマジシャンから受けるダメージ+16％、15ターン継続。\n[クールタイム：60ターン]",
+      "source_sha256": "e79d2c7b82fab89c45dda554b27cb8d816ffa7fab093ac94d2f0c2e55abc862d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12321/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상이 매지션일 경우, 지원 대상의 공격 +80％, 치명률 +32％, 치명타 피해 +64％, 15턴 지속. 또한 상대 전체가 매지션에게 받는 피해 +16％, 15턴 지속.\n[쿨타임：60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80de805b7223328aa742f2a308698183ac2bf99bfedf5fcc5e5ecbbbea0db975"
+      ],
+      "observation_refs": [
+        "64d1a780cae8ffca10cdf9254a469850c4ee359cb283e9717b4e40cb69d4e224"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "32",
+          "64",
+          "15",
+          "16",
+          "15",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cff8eb855d9a62d2ba045b4c8c3528a4c65aa40e9e458228f7eb24370dc125f1",
+      "source_jp": "支援対象がマジシャンの場合、支援対象の攻撃+100％、会心率+40％、会心ダメージ+80％、15ターン継続。さらに相手全体がマジシャンから受けるダメージ+20％、15ターン継続。\n[クールタイム：60ターン]",
+      "source_sha256": "b4f3771621c8177d538a44c9a654f01a97d2584ad2cfe87b87cf4d8a73f82e6c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12321/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상이 매지션일 경우, 지원 대상의 공격 +100％, 치명률 +40％, 치명타 피해 +80％, 15턴 지속. 또한 상대 전체가 매지션에게 받는 피해 +20％, 15턴 지속.\n[쿨타임：60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80de805b7223328aa742f2a308698183ac2bf99bfedf5fcc5e5ecbbbea0db975"
+      ],
+      "observation_refs": [
+        "6ec093ca82d704bd3dd3869893e4661451e7ebd367833fa5bf8f1482e0e46b41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "40",
+          "80",
+          "15",
+          "20",
+          "15",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4db8d643a9763f86118f46dd390ef8d5ab94e8603c15cf62f06f6c0fc95c9f73",
+      "source_jp": "支援対象がマジシャンの場合、支援対象の攻撃+90％、会心率+36％、会心ダメージ+72％、15ターン継続。さらに相手全体がマジシャンから受けるダメージ+18％、15ターン継続。\n[クールタイム：60ターン]",
+      "source_sha256": "b3f3a9d73b56bb24628666ef54bbf9c9cf8aefe2dc236f21e2b93857066bf0b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12321/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상이 매지션일 경우, 지원 대상의 공격 +90％, 치명률 +36％, 치명타 피해 +72％, 15턴 지속. 또한 상대 전체가 매지션에게 받는 피해 +18％, 15턴 지속.\n[쿨타임：60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80de805b7223328aa742f2a308698183ac2bf99bfedf5fcc5e5ecbbbea0db975"
+      ],
+      "observation_refs": [
+        "7cc2dc74c1dd28415fe3ecebf1295507618165270146516a17ada68f32eebe8f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "36",
+          "72",
+          "15",
+          "18",
+          "15",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a987c4560e8dfc8c92f1c47c489b39aae596f0588a8df39f737fd5f6ab8840fd",
+      "source_jp": "支援対象がマジシャンの場合、支援対象の攻撃+60％、会心率+24％、会心ダメージ+48％、15ターン継続。さらに相手全体がマジシャンから受けるダメージ+12％、15ターン継続。\n[クールタイム：60ターン]",
+      "source_sha256": "5a5a6683115f2079f5595621bb168ad56f9cd3724abe0fa903875547de325ce3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12321/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상이 매지션일 경우, 지원 대상의 공격 +60％, 치명률 +24％, 치명타 피해 +48％, 15턴 지속. 또한 상대 전체가 매지션에게 받는 피해 +12％, 15턴 지속.\n[쿨타임：60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80de805b7223328aa742f2a308698183ac2bf99bfedf5fcc5e5ecbbbea0db975"
+      ],
+      "observation_refs": [
+        "a28c76e0b5112ecc2ee58104ead49a4d0bdb954daf24b4a528e333e7286c7179"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "24",
+          "48",
+          "15",
+          "12",
+          "15",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

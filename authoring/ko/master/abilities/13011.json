@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "0db9200adabef30f9d7f6e76a0cc748769ff92620ae54c4d898397791bd68c12",
+      "source_jp": "フォビドゥンカレス",
+      "source_sha256": "e57cddd2a62fb650d7fe580ce6ff49f507999a1b35f12ad9103b30023b76cb74",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13011/level:1/ability_name",
+        "ability:13011/level:2/ability_name",
+        "ability:13011/level:3/ability_name",
+        "ability:13011/level:4/ability_name",
+        "ability:13011/level:5/ability_name",
+        "ability:13011/level:6/ability_name"
+      ],
+      "translation_ko": "포비든 커레스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "065c438bacb84ce0a93feb6364127a2d1de4f8a928d0ea301cf2cb969c03c0d6",
+        "41b49bd81cbc0f7f179541c6ddca4e9d78f5307c18f9a9af612009b91f0bd37b",
+        "54c63e75deaac8fa4464e73cd20e7e9472824f921a021592e3c7894d202cd9f5",
+        "7ea07b0090e1d6aee2ad74830636a61d4ee452a86e0b8256a489d6dedd6c9d98",
+        "816bba22533feb35cf4362e71c27c282118c9276d91c6a15d4d7c8fac7481028",
+        "81a5b89b2286fc6e65d434f52e4f1f964e2410a189290550f29f67003623912a",
+        "eeb508706ea7e5731c00cdc901203a1b1e65a6b3128a2e7a8f88092c994dbd10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0e093e5ed255ea835ff0893aff237d9eb3e91972d58976f8437ef7a75bcc5e8b",
+      "source_jp": "フォビドゥンカレス",
+      "source_sha256": "e57cddd2a62fb650d7fe580ce6ff49f507999a1b35f12ad9103b30023b76cb74",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13011/level:1/ability_name",
+        "ability:13011/level:2/ability_name",
+        "ability:13011/level:3/ability_name",
+        "ability:13011/level:4/ability_name",
+        "ability:13011/level:5/ability_name",
+        "ability:13011/level:6/ability_name"
+      ],
+      "translation_ko": "포비든 커레스",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "065c438bacb84ce0a93feb6364127a2d1de4f8a928d0ea301cf2cb969c03c0d6",
+        "41b49bd81cbc0f7f179541c6ddca4e9d78f5307c18f9a9af612009b91f0bd37b",
+        "54c63e75deaac8fa4464e73cd20e7e9472824f921a021592e3c7894d202cd9f5",
+        "7ea07b0090e1d6aee2ad74830636a61d4ee452a86e0b8256a489d6dedd6c9d98",
+        "816bba22533feb35cf4362e71c27c282118c9276d91c6a15d4d7c8fac7481028",
+        "81a5b89b2286fc6e65d434f52e4f1f964e2410a189290550f29f67003623912a",
+        "eeb508706ea7e5731c00cdc901203a1b1e65a6b3128a2e7a8f88092c994dbd10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84e87332ea4e0ae1e306f7baddae5a15ff4fbd729653ba9c25e5ec5344ee01b0",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象の攻撃-40％、15ターン継続。対象の攻撃が500以下の場合、対象に自身の攻撃80％分の通常追加ダメージ×5回。\n[クールタイム：50ターン]",
+      "source_sha256": "c9097ed83bd2c92aee400e5e16a06f06de4fe4a0567e53274f6e85383ad32dfd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13011/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％의 피해. 추가로 대상의 공격력 -40％, 15턴 지속. 대상의 공격력이 500 이하일 경우, 대상에게 자신의 공격력 80％의 일반 추가 피해×5회.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3a768127824c28c36ea078ec55757666f17dbbc74250399da0f53778cd66c664"
+      ],
+      "observation_refs": [
+        "0fd1e02fce03c3883a0748b150ba87fb2565450623d197e5cd2bf687c6f71afd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "15",
+          "500",
+          "80",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "531b5b254e036deba8b48cd955e6f2f317bc950e89d0537c4c07aad230b05e8f",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象の攻撃-25％、15ターン継続。対象の攻撃が500以下の場合、対象に自身の攻撃50％分の通常追加ダメージ×5回。\n[クールタイム：50ターン]",
+      "source_sha256": "34529e8859aa91ada244c95c446862e2729dfb0429071198b9dd33d1402a35f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13011/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％의 피해. 추가로 대상의 공격력 -25％, 15턴 지속. 대상의 공격력이 500 이하일 경우, 대상에게 자신의 공격력 50％의 일반 추가 피해×5회.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3a768127824c28c36ea078ec55757666f17dbbc74250399da0f53778cd66c664"
+      ],
+      "observation_refs": [
+        "1fed898914df36440ee58e1e58b09c4b56710a21630b132494b98ecd70c931ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "15",
+          "500",
+          "50",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0dabf24161500efb4bfcd1650c5e45a2e2d30c635af7cd6ae72e6c2ad7a6bd58",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象の攻撃-30％、15ターン継続。対象の攻撃が500以下の場合、対象に自身の攻撃60％分の通常追加ダメージ×5回。\n[クールタイム：50ターン]",
+      "source_sha256": "0c8148b71af291b0e728613eb49aad6576ea7c184efb0a2f1978051b58584ef8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13011/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％의 피해. 추가로 대상의 공격력 -30％, 15턴 지속. 대상의 공격력이 500 이하일 경우, 대상에게 자신의 공격력 60％의 일반 추가 피해×5회.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3a768127824c28c36ea078ec55757666f17dbbc74250399da0f53778cd66c664"
+      ],
+      "observation_refs": [
+        "61e98e52ee7e1100b7cd84225b2e52886832c52b63a3f81c2f1254cb926763cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "15",
+          "500",
+          "60",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5da856b6de5c3b98284a829203b739341df8067547a211394c694649a05bdad8",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象の攻撃-35％、15ターン継続。対象の攻撃が500以下の場合、対象に自身の攻撃70％分の通常追加ダメージ×5回。\n[クールタイム：50ターン]",
+      "source_sha256": "fabe2b0249c77b31721840e76c7b86d24c93edc6840844f3ba0abd713116e95e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13011/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％의 피해. 추가로 대상의 공격력 -35％, 15턴 지속. 대상의 공격력이 500 이하일 경우, 대상에게 자신의 공격력 70％의 일반 추가 피해×5회.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3a768127824c28c36ea078ec55757666f17dbbc74250399da0f53778cd66c664"
+      ],
+      "observation_refs": [
+        "959344a4463c57ac0be9ff93e2bc2bab75f7d9ba136e826386c58ce7e1dadb29"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "15",
+          "500",
+          "70",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "71220c1f60f577230a694a6a48aff69b763d2213d90f4502ab9aa0908e10da9d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象の攻撃-45％、15ターン継続。対象の攻撃が500以下の場合、対象に自身の攻撃90％分の通常追加ダメージ×5回。\n[クールタイム：50ターン]",
+      "source_sha256": "33feee30ff8c8ec42856d20430a6135590e98d44826582afc80c7016f4c4e77a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13011/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％의 피해. 추가로 대상의 공격력 -45％, 15턴 지속. 대상의 공격력이 500 이하일 경우, 대상에게 자신의 공격력 90％의 일반 추가 피해×5회.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3a768127824c28c36ea078ec55757666f17dbbc74250399da0f53778cd66c664"
+      ],
+      "observation_refs": [
+        "c75210b2623f17297ff813c3409f81425967722571a1b929b5632bdbdbf83122"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "15",
+          "500",
+          "90",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f755aba8ae92b58a3226ab1536dc11f880c4037908559e6945786e2919a5d4f",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象の攻撃-50％、15ターン継続。対象の攻撃が500以下の場合、対象に自身の攻撃100％分の通常追加ダメージ×5回。\n[クールタイム：50ターン]",
+      "source_sha256": "765272a53ac1bcdad60d5c19d0285bb0c220cebfffb0222fe5247caaa801a5a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13011/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％의 피해. 추가로 대상의 공격력 -50％, 15턴 지속. 대상의 공격력이 500 이하일 경우, 대상에게 자신의 공격력 100％의 일반 추가 피해×5회.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3a768127824c28c36ea078ec55757666f17dbbc74250399da0f53778cd66c664"
+      ],
+      "observation_refs": [
+        "df59b17ea9bdbf3e29d4cfd43adbe1605c8c41494273c43ace40442f210fb049"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "15",
+          "500",
+          "100",
+          "5",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

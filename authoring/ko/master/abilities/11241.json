@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "44132c14454823e6fa6930924388d5323c185cc8ef2bc4ad7f7cacb49be17e35",
+      "source_jp": "ツイン・ハントレス",
+      "source_sha256": "80257ab95a02341959acb269987d5b39f28c3b5e092252abe428ce641694d10e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11241/level:1/ability_name",
+        "ability:11241/level:2/ability_name",
+        "ability:11241/level:3/ability_name",
+        "ability:11241/level:4/ability_name",
+        "ability:11241/level:5/ability_name",
+        "ability:11241/level:6/ability_name"
+      ],
+      "translation_ko": "트윈 헌트리스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80257ab95a02341959acb269987d5b39f28c3b5e092252abe428ce641694d10e"
+      ],
+      "observation_refs": [
+        "3a37c0dfb58bb631a5b717f874da3f37db56cb044fa35789039925612661f4c7",
+        "7f51c6afb3ed87ebaf63cd6d897967edfab56098c08eeeffe4cfc9bed93336d6",
+        "98ff48876d0bf3e6339e9d02bcd3483fb11b3f598f2889fd19df938e0124d2ab",
+        "9e9d4ff92d27fd437321d40071ca2d7b5994ddba4a3f1ff36ad5633848a2c784",
+        "b011539e08c457911336869389987139bf0d8e819354f099b16ad9ac4306b0de",
+        "d78e88fddb708c97a09a6e7a4666f63be217a59b7474a49afc1881de22540b4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "901bc865b1f951d76c2aa587271b9714f76d21154f4c4c0f9c2e223f17a6f5ab",
+      "source_jp": "支援対象の攻撃+50％、会心率+35％、2連撃効果付与、15ターン継続。\n※既に連撃が付与されている味方に連撃付与は効果がありません。\n[クールタイム：40ターン]",
+      "source_sha256": "85908a638c95d88378dd2004ce14fdf62cd1a62086789bb1e1f48b2b0bd11a67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11241/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격+50％, 치명률+35％, 2연격 효과 부여, 15턴 지속.\n※이미 연격이 부여된 아군에게는 연격을 부여해도 효과가 없습니다.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2105dbe2a81b5ce99bf2774dc1498dd78cc8117b08a1b6d7afa6d5f452118cd"
+      ],
+      "observation_refs": [
+        "0e1feac7e5605c7201a215447e39cb4410c8997bbaaf1f79fd8a5a40f26d56bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "35",
+          "2",
+          "15",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a36b660a7f69aca5985dcd48c3c328595bc8815e96784128bd9e92704775d94",
+      "source_jp": "支援対象の攻撃+80％、会心率+56％、2連撃効果付与、15ターン継続。\n※既に連撃が付与されている味方に連撃付与は効果がありません。\n[クールタイム：40ターン]",
+      "source_sha256": "b7da9213aedd771f626bb1f19cb1c3d6fd16128c5ef43eba0b5d1624a18ad601",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11241/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격+80％, 치명률+56％, 2연격 효과 부여, 15턴 지속.\n※이미 연격이 부여된 아군에게는 연격을 부여해도 효과가 없습니다.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2105dbe2a81b5ce99bf2774dc1498dd78cc8117b08a1b6d7afa6d5f452118cd"
+      ],
+      "observation_refs": [
+        "2501b890504aae5acfc1fcab660d3046a743d00b355be8d4adcb468e642138ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "56",
+          "2",
+          "15",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "27f6f08beac5741750c83512a62428beca8a9cd47c5819549322b2bbdefd6423",
+      "source_jp": "支援対象の攻撃+60％、会心率+42％、2連撃効果付与、15ターン継続。\n※既に連撃が付与されている味方に連撃付与は効果がありません。\n[クールタイム：40ターン]",
+      "source_sha256": "12adfa7db0066b76135b21515cadb5993d572fb78e834a5594d34469d07ec965",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11241/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격+60％, 치명률+42％, 2연격 효과 부여, 15턴 지속.\n※이미 연격이 부여된 아군에게는 연격을 부여해도 효과가 없습니다.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2105dbe2a81b5ce99bf2774dc1498dd78cc8117b08a1b6d7afa6d5f452118cd"
+      ],
+      "observation_refs": [
+        "533bd64fe49991eebf5146363b0e4b343e8d8307725d7cbeca2b4e58bdca287c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "42",
+          "2",
+          "15",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1517df82b6fd10a0fdca3ac0b1c0e493671817d2df93e012dc3ce930d134f2f0",
+      "source_jp": "支援対象の攻撃+70％、会心率+49％、2連撃効果付与、15ターン継続。\n※既に連撃が付与されている味方に連撃付与は効果がありません。\n[クールタイム：40ターン]",
+      "source_sha256": "07ca1ac48700056e9b1df906a49ed8b38e20fabe5e49776f0da7f66469523b8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11241/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격+70％, 치명률+49％, 2연격 효과 부여, 15턴 지속.\n※이미 연격이 부여된 아군에게는 연격을 부여해도 효과가 없습니다.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2105dbe2a81b5ce99bf2774dc1498dd78cc8117b08a1b6d7afa6d5f452118cd"
+      ],
+      "observation_refs": [
+        "89546c99b32848871f9781ae7b19ed78d1828fc146eae1c23a2533afc7a579c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "49",
+          "2",
+          "15",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "59e43ea4ca6326293f59177239941b7c9244aeaab39abff0fb6f8709c18c4fad",
+      "source_jp": "支援対象の攻撃+100％、会心率+70％、2連撃効果付与、15ターン継続。\n※既に連撃が付与されている味方に連撃付与は効果がありません。\n[クールタイム：40ターン]",
+      "source_sha256": "1bb1a1e796d5c7ebd665e7386e30e01fcee0f700c2762622df81a690f7b79909",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11241/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격+100％, 치명률+70％, 2연격 효과 부여, 15턴 지속.\n※이미 연격이 부여된 아군에게는 연격을 부여해도 효과가 없습니다.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2105dbe2a81b5ce99bf2774dc1498dd78cc8117b08a1b6d7afa6d5f452118cd"
+      ],
+      "observation_refs": [
+        "a1d38be4a2dad267601cf3d39db4f63039d6f4c4ae1de33ae9ca2fdcdca30ccc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "70",
+          "2",
+          "15",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "931b90d609fd61682fd1b995d0c866744ec320779fece2a2ec93c54a4e16d10e",
+      "source_jp": "支援対象の攻撃+90％、会心率+63％、2連撃効果付与、15ターン継続。\n※既に連撃が付与されている味方に連撃付与は効果がありません。\n[クールタイム：40ターン]",
+      "source_sha256": "b21a16bc5208c0fab7421bb06885d59534d427866de2e1fa2fd6342b8c597bd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11241/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 공격+90％, 치명률+63％, 2연격 효과 부여, 15턴 지속.\n※이미 연격이 부여된 아군에게는 연격을 부여해도 효과가 없습니다.\n[쿨타임：40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2105dbe2a81b5ce99bf2774dc1498dd78cc8117b08a1b6d7afa6d5f452118cd"
+      ],
+      "observation_refs": [
+        "b65702fc701eb6f901ab17120e3cd04b7597ad368e48928a38890579f2fca699"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "63",
+          "2",
+          "15",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

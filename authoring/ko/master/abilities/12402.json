@@ -1,0 +1,628 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "98b7afc4e0b8a5d8cf24db84ec75cc13ecf7903e9e14f86c1a263203373401c5",
+      "source_jp": "潜入捜査はお手の物",
+      "source_sha256": "4b896548467bcaa260eb0dfff5ea11af339c28defc58900d0e12a999f32c57e4",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12402/level:1/ability_name",
+        "ability:12402/level:10/ability_name",
+        "ability:12402/level:2/ability_name",
+        "ability:12402/level:3/ability_name",
+        "ability:12402/level:4/ability_name",
+        "ability:12402/level:5/ability_name",
+        "ability:12402/level:6/ability_name",
+        "ability:12402/level:7/ability_name",
+        "ability:12402/level:8/ability_name",
+        "ability:12402/level:9/ability_name"
+      ],
+      "translation_ko": "잠입 수사는 식은 죽 먹기",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4b896548467bcaa260eb0dfff5ea11af339c28defc58900d0e12a999f32c57e4"
+      ],
+      "observation_refs": [
+        "40c3c1021c97f4e82d598c4504b50275fba2aa3864a72403a86f8e2c974e5d8a",
+        "473f69c560de83800417dd40abc934273993146e6e8a92cb3ae96ca434174856",
+        "5da771343780fc015c33c7c5cfd828323141f3bb0751602b07dbff3b7a80637c",
+        "6a3fe15a1ea3e52ada167b774c05d990f35ae95f0f4213d27a0d62c2a94fd960",
+        "6db7f7c8a7094de09b8acbb0829d2d78c6ce6bc7fdada8f74b206edc7e605bbe",
+        "70b85b1e69df21ba1f0060890029e41969cf4e27bcc38f46f58118fc716eafb3",
+        "80f5a2e50acad1543ef42a25747824bdbd40a1f061e13d13469559b34d33419a",
+        "a0698b9c56f7f0ea7a6360c1334c6a1b045eff167aaf1559c9714cf1f149ce7f",
+        "c359e101de8f1dc9466d87c1dae1a811fa11501302b35850552816b3e76219d1",
+        "f8a2d7e215d618c0fa4fae4d1f3485c3302679e57bee7b18c9cc44687ce8fe5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3e5f1b99768be3a5925fdb5f4f35d6b449a7f4fb110470531a144e01212b6e9",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×1.69％分ダウン、6ターン継続。",
+      "source_sha256": "9aef40a069e5bc21df4ca501119090700e9258772a66f3e2fa0bf5f57a0e8eb5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:4/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×1.69％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "002414bb8527a89b2ba7ec0e274db7d12427cecf672a80508c50734f5ba0d661"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.69",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4453112f649bdf5d20cfddcebb07496b455ac786e1fb0ac186f4cbf160eb06e2",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×2.36％分ダウン、6ターン継続。",
+      "source_sha256": "ee62ad9af8bf9ca51cdeb297b567ba6b4f9a106c5a58e22c9b43a1803bc6edd0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:9/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×2.36％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "12ba109d470fcd055f2dea28ceb8283c3490f61828f0e4eb9ef2b19803abcf5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.36",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b910b835c8e15c38a372980235df516c19860240686d884c161b725ed5e0decc",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×1.43％分ダウン、6ターン継続。",
+      "source_sha256": "00e7986587387355390adb93a15cb3b8694b21cba80105188a08c4a7422231d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:2/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×1.43％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "18b724dc455e60be2f0fcf1e53d4e080098b63fe640216149a53cdc5052f121b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.43",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7499f2d16df70baf20ff6068494fdf0285f1bfcd04fc0b873c2ffe27f9040a5a",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×1.95％分ダウン、6ターン継続。",
+      "source_sha256": "990f006c232e296cc654cdc5359f4358bc04f91bc8474327ae526b96f3c2dd9b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:6/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×1.95％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "251810f2935459231a7fcf1823c73e9c5e1f71c74fb76bfd84792c805d01e3df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.95",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "84210fbd47fb748204014025695c061a5be71ac23e87307d2b0c82f3213cab27",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×2.5％分ダウン、6ターン継続。",
+      "source_sha256": "ef2a371838aab05213eff760eeddbe5435486bbd372d228ece0d9feaf6894e9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:10/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×2.5％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "827f8a0570e363a621b8fd4bfc7a7bd46a0ee288491bf1003a49373189ee18df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b3de65753d7bde51fcb24fb0bd9ef977c089055921b918c5dfb33cf93a574c92",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×1.3％分ダウン、6ターン継続。",
+      "source_sha256": "093e2f038fdefc088213925de69fb1aef3f73ec8d6b3b3cb790f5048363ed704",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:1/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×1.3％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "64cf87bf09e85c45e850fc0c9057a3399cade77ed9b9a73ac658835caa13df50"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.3",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5e37d78552b5f9ec28103aee99194f3f89078f691678701ac876a8674a1d3b71",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×2.22％分ダウン、6ターン継続。",
+      "source_sha256": "0e10c464548bf30dd73b823fa40c01d3e4791e97fcd808ff438bee4e8cfe6e51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:8/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×2.22％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "b19d436eec3487963172319c4507671b22655907c7eeccbddae30879be6587df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.22",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0222b0e7455c66f989c81dddb9f0b6636f65ccf715e167df7a2e56347c792000",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×1.56％分ダウン、6ターン継続。",
+      "source_sha256": "fa506e607485e57704a67484e051c35ff36df4e783fea28e5dbb62d6802c4d67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:3/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×1.56％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "e01d374aae8c82c98ab14d5f5106eebe59d27f036efe5cab8d16b5452ae8b1d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.56",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4dcbaa97a60c1a4ce28dca256922f918f5529eaf10ec7c479e60a130bb5a5e0d",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×1.82％分ダウン、6ターン継続。",
+      "source_sha256": "b4df3f17b6832e6acf5fd15c29c5629d10a33e5e37a0515c2dc6632ca90d511f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:5/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×1.82％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "e3e3dcfaf980a00bf568d76effdeb203317bb9bbfda562e27240260877389c4c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.82",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0820157219b57132aa83090dc83435ac551a4eb0ce44815ce91d2a127a601e2d",
+      "source_jp": "相手が戦闘不能時、相手全体の攻撃と防御を相手の戦闘不能になった人数×2.08％分ダウン、6ターン継続。",
+      "source_sha256": "5f280c3cd0895dae09cd83e5191d10620adf55ed839315c944ab76a524279325",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:7/effect_description"
+      ],
+      "translation_ko": "상대가 전투 불능이 되었을 때, 상대 전체의 공격력과 방어력을 상대의 전투 불능 인원수×2.08％만큼 감소, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2ae56fbfff0c1e6d586cd9429a17ae5040787e7766a4c18e04c46b2496250c69"
+      ],
+      "observation_refs": [
+        "e5f71d52bec0b0aa6c1a826fabf2d13eed05fcd19c68c16c0978ff410462f4b9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.08",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b09799720c13d74633ef52c3d683cce95df3d7fdfb90e1f20e6316c401896080",
+      "source_jp": "被ダメージ後、攻撃してきた相手に対象の最大体力1％分の猛毒効果、拘束効果、10ターン継続。",
+      "source_sha256": "ccfcbb18de7ec752ac16808472d5c6e719a738f24062bb25bcdeb77fe22f4815",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:5/effect_description",
+        "ability:12402/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대에게 대상의 최대 체력 1%만큼의 맹독 효과와 구속 효과 부여, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8647c9355168c04e4846fd0764ae98d51bdeae237b1c2b0a26fa46b30f59061c"
+      ],
+      "observation_refs": [
+        "5526ffcd8af76f2f1f7d1f57a277d57e446e1b86d421a1b0de502b016527b2b8",
+        "a9a6341798b2e654618376c7b7dbaaad50c8d806c97c2cb661799914cb3807c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "08867e9e81c955dd22e9bf8f4eaed8b512f4fbbbd59e05c66ded1eb1c0f8b3f7",
+      "source_jp": "被ダメージ後、攻撃してきた相手に対象の最大体力1％分の猛毒効果、拘束効果、12ターン継続。",
+      "source_sha256": "7edc320bc57669c23d7d67e5034e7cf266fa290ba583a8392df36dedf61c4085",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:7/effect_description",
+        "ability:12402/level:8/effect_description",
+        "ability:12402/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대에게 대상의 최대 체력 1%만큼의 맹독 효과와 구속 효과 부여, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8647c9355168c04e4846fd0764ae98d51bdeae237b1c2b0a26fa46b30f59061c"
+      ],
+      "observation_refs": [
+        "61a12f7036d76c46d834cb8ff45596b018d147f47510550fbf9fd68dc6cec657",
+        "a55d15acb67a9a948bb69e3ad56a30b907e663ab6983fb6871d65915f04d909a",
+        "abf24e97650023b6964fab7675fc238dc4f3ac734cd30d58de855d619a450896"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e654887a97089b0aac4f6b3115752aa2bdc46376bd58ce958f473b37ec3d5881",
+      "source_jp": "被ダメージ後、攻撃してきた相手に対象の最大体力1％分の猛毒効果、拘束効果、8ターン継続。",
+      "source_sha256": "2707d708535ba7ef8d515628617a7a77416df4ebea73227dad2fbff5820fc5cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:3/effect_description",
+        "ability:12402/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대에게 대상의 최대 체력 1%만큼의 맹독 효과와 구속 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8647c9355168c04e4846fd0764ae98d51bdeae237b1c2b0a26fa46b30f59061c"
+      ],
+      "observation_refs": [
+        "706364a6ec1225745ed362c4435c61a3089b1fc2c0dfe1fb26cadf172fb86e18",
+        "cfaf7ae301153cea69da3e86e58b74402b9e695983e6c0ea6758551be04be9fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "28abeedcfe22e7d0a3c28ad2f811cb223614cbb87701a0c3b7564a35563ba6e0",
+      "source_jp": "被ダメージ後、攻撃してきた相手に対象の最大体力1％分の猛毒効果、拘束効果、6ターン継続。",
+      "source_sha256": "f58a2d0f83260059fab2605cbe263625c78343cb2ab230d5af3de8ed990ef5be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:1/effect_description",
+        "ability:12402/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대에게 대상의 최대 체력 1%만큼의 맹독 효과와 구속 효과 부여, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8647c9355168c04e4846fd0764ae98d51bdeae237b1c2b0a26fa46b30f59061c"
+      ],
+      "observation_refs": [
+        "90eac91635b972b7b8444b3558f3ce1c4480108db26de6f641e56f57cd3ccae7",
+        "d0ed7f10363c22ed31617b8c246167f4b7dc89d5fbf41b40ddf52fc800ca94f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d273dd32dfc9686457d4214ec6e67eb1772c5868c01ee68b24b9119f5257827f",
+      "source_jp": "被ダメージ後、攻撃してきた相手に対象の最大体力1％分の猛毒効果、拘束効果、16ターン継続。",
+      "source_sha256": "18960291fd9e97c6f4ec0646349ebde22bc80f7379a418305dc2a8159bc2deec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대에게 대상의 최대 체력 1%만큼의 맹독 효과와 구속 효과 부여, 16턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8647c9355168c04e4846fd0764ae98d51bdeae237b1c2b0a26fa46b30f59061c"
+      ],
+      "observation_refs": [
+        "d42d838719068f3fe9e51f21ff02f6b16d2f9dc95ec325bd7798e406c8de256c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "16"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "04900faec86a08fc8885f7ca1bf5a31df8da7ea5cdf4f0fc0cd3d6a56b8f8eb3",
+      "source_jp": "猛毒＋",
+      "source_sha256": "1670b626c515e1a5ee114c6d2303bdef441c5a09e8742dbacb5b2333ea0d61bc",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12402/level:1/effect_name",
+        "ability:12402/level:10/effect_name",
+        "ability:12402/level:2/effect_name",
+        "ability:12402/level:3/effect_name",
+        "ability:12402/level:4/effect_name",
+        "ability:12402/level:5/effect_name",
+        "ability:12402/level:6/effect_name",
+        "ability:12402/level:7/effect_name",
+        "ability:12402/level:8/effect_name",
+        "ability:12402/level:9/effect_name"
+      ],
+      "translation_ko": "맹독＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1670b626c515e1a5ee114c6d2303bdef441c5a09e8742dbacb5b2333ea0d61bc"
+      ],
+      "observation_refs": [
+        "4afa11f7cf974b4014ef7279873961b246656227db3ec9b40ddcdc9a092293c9",
+        "7ec7c209746d6224aada4f0934947828f631324d96ad06d1f1b0132c44f4265a",
+        "825cd4838d6ba3921f442666f0a829b90ac0c71c1606f51e8f84324dbf11ddd7",
+        "91713ac6330cc5f5ba03dac49357003187d662cae858a171e69ae57918c4a3b9",
+        "9566843e4f19db05bd94b2cec2f70a902bdff890736e85f844b091a96b5015a2",
+        "ac64ac5a89bc6065b40a6694501b0141884fbb71dc4d330aaa0af5cc2f4f4bf2",
+        "b671402df89f8c624abbfb772b8e16f46bd120c1f6f2e7ba3be467071e560d37",
+        "dad08f174fde23d3a7b56db730ec8b25e47b2e58b7c5bd8d71e5a5c32bf9e934",
+        "e5b5b85bfd052812415c7fcc1bfd3a5a8c451ecaf08b7e3e18b4cfc86532f0d6",
+        "ef81a53c7827bb362276cf416b1db3c240f79c5ae7623561718635cbee338995"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "33ba904a5c8820220462bf0d32901911b80add0d96b18a60b24562027eed6274",
+      "source_jp": "通常行動後、対象の攻撃耐性-2％、対象がディフェンダーから受けるダメージ+7％、8ターン継続。",
+      "source_sha256": "ceed7858d3980a11e6a7c6fcd60bb1d89ddc89400041273cc39cdcfe787d066e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:4/effect_description",
+        "ability:12402/level:5/effect_description",
+        "ability:12402/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격 내성 -2％, 대상이 디펜더에게 받는 피해 +7％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d04163928fc48ab2ab7746529fb1a37df377fea0e84fb8e3284ccd109726d9e"
+      ],
+      "observation_refs": [
+        "081e29b6b854f824096c17bacd9ecdd47d787f02d0486519d226918673ecdbbc",
+        "786392b17df50604cd792058ef5805d79d1568acb514fa07d01ea3b77835824b",
+        "c9376035dc38094942233111e42408625ca731becbfdb090b131f171f4c08ea7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "7",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19d5d59ce2da397a10892cd039a34098eacdcff0d71e55d37065e8210c381aa9",
+      "source_jp": "通常行動後、対象の攻撃耐性-1％、対象がディフェンダーから受けるダメージ+5％、8ターン継続。",
+      "source_sha256": "d07ad657360b759c515312771c1082009a8a21879fca6d09e5124adbb9c2800e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:1/effect_description",
+        "ability:12402/level:2/effect_description",
+        "ability:12402/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격 내성 -1％, 대상이 디펜더에게 받는 피해 +5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d04163928fc48ab2ab7746529fb1a37df377fea0e84fb8e3284ccd109726d9e"
+      ],
+      "observation_refs": [
+        "4288e370887ee1a91e95fa72f67f6ec3e2c8d350fea24397fc4dc05e8075beb6",
+        "6630d21a406dc95b3001491c6d1df5914f699f085f9d3c2118b3407599c157d5",
+        "ea5d297d469c2a415a1ceb196e03da8505cfc6d106ffbb4ddea026d15b0994ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f35cd96b653ff91175dc1bcd53bd78dc3c655b9af5d7ddb0463644af9a08f108",
+      "source_jp": "通常行動後、対象の攻撃耐性-5％、対象がディフェンダーから受けるダメージ+15％、8ターン継続。",
+      "source_sha256": "208d588b4dc3b8df9ea667ae31887f50d9b7627128e480cdd52daa4aa4dcebb8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격 내성 -5％, 대상이 디펜더에게 받는 피해 +15％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d04163928fc48ab2ab7746529fb1a37df377fea0e84fb8e3284ccd109726d9e"
+      ],
+      "observation_refs": [
+        "58c8dc68ea7757ffe12b8c62e522f60d30e26ccf906fc17865909898427016d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "15",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12c3fcc59399b560de59fd7412328eedf37205c635b7644f350cef0445baca25",
+      "source_jp": "通常行動後、対象の攻撃耐性-3％、対象がディフェンダーから受けるダメージ+10％、8ターン継続。",
+      "source_sha256": "67525a47bab466b413478ae4f5ac6d97fdf68d6c09eddba9b3441b05c5fb7d3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12402/level:7/effect_description",
+        "ability:12402/level:8/effect_description",
+        "ability:12402/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상의 공격 내성 -3％, 대상이 디펜더에게 받는 피해 +10％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7d04163928fc48ab2ab7746529fb1a37df377fea0e84fb8e3284ccd109726d9e"
+      ],
+      "observation_refs": [
+        "7b1a9dcc178177397941aa0b3e3aaa09f58db242208493e993ad2dd5b60c7486",
+        "87260913145221ce81416ac2cafc0b730d8586e9b100861b186552d6feff179f",
+        "b6953a8c8cf64c784048aeb47085d112458e8ef573ade05b5ab8ded52eb6e8b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

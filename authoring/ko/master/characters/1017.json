@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "895ea596ffecad3b2f2c10b764628500f62a1efa87675e5a68ef9c886152c6b5",
+      "source_jp": "リズ",
+      "source_sha256": "25afc54060aedb3ecb6ba940492d1e204504ec312ba2d75a5131d160fd37cbe6",
+      "field_role": "chara_name",
+      "entity_refs": [
+        "character:1017/$.characters_book[*].chara_name"
+      ],
+      "translation_ko": "리즈",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "09fa95684f9a5b9785a5c0eeadc8c7ba65d54f0c0da583d65e44f6d7437326a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b9b8724816fe0fadedccdb20debcf98af76d65b52f7186e5736eedccc828a9b8",
+      "source_jp": "リズ(6章H)",
+      "source_sha256": "311323692d24a018db95e5c736a51014540db0582e9b9dc213cfc88793137fe3",
+      "field_role": "display_text",
+      "entity_refs": [
+        "character:1017/name_candidate"
+      ],
+      "translation_ko": "리즈(6장 H)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "311323692d24a018db95e5c736a51014540db0582e9b9dc213cfc88793137fe3"
+      ],
+      "observation_refs": [
+        "09108bb474abd4518e088903398715eb89dad490a37a2dc264f3d1cfb784d104"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

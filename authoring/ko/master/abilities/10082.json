@@ -1,0 +1,459 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "bb94216551ff8371dc238a0dad5714a9c5f74c40cbdafb05fc9e29f641f153a7",
+      "source_jp": "ペンに想いをのせて",
+      "source_sha256": "cea2c1ad92619cc1f0bfca0b8843dac997c1faa765acd2741d361a424cc7535d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10082/level:1/ability_name",
+        "ability:10082/level:10/ability_name",
+        "ability:10082/level:2/ability_name",
+        "ability:10082/level:3/ability_name",
+        "ability:10082/level:4/ability_name",
+        "ability:10082/level:5/ability_name",
+        "ability:10082/level:6/ability_name",
+        "ability:10082/level:7/ability_name",
+        "ability:10082/level:8/ability_name",
+        "ability:10082/level:9/ability_name"
+      ],
+      "translation_ko": "펜에 마음을 실어",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "40d753c497525f0ca05248aeb4b5fa981fbdb27212e1d6f6c787b5d2ffdd8045",
+        "456872dccdcc8d074818cf6e952cebf7568893c1c032a06b52427cf76dabd560",
+        "578cd3a5906c5e15152f3558227fbf351acbd77a8ecd516d765b9ef7ea31706c",
+        "8220b37fa4617ee0012c9345e7e6b9908b9a70269278a04bcbc4b9b53ab7a5c2",
+        "8d389c833469d69424e453fb4cdaf09ccf9ea31c3bab7465a436f0dc56d93519",
+        "a20f70139512c8afd9aee51fd4d39051e830673431401cd1df7fa9ee5dcf96fc",
+        "b73523898a7cd14bd029d8bb3c3fbcb4ed9138760d984ce0853917ef4e08d95e",
+        "e5ff77dc8538ca7bdedfa8fe84e78c37f54a55ec41fec176615f14f9166ab09a",
+        "ef9e269d6e8c940d77943d570cdbde9a88150bebe6818622d509c9881257d5ab",
+        "f01a7bb7baef84f464815076216f30035a9cf78208b4f8dce7285fa4b52de86b",
+        "f88498b8905bc4255065c24166d2972057b0e283d6647d89b96d8366b3fcccaf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "67efeb7a601dd63f2cdeaf19815c08fcef2d1c25e59f147f7f26676f2c8fe6d8",
+      "source_jp": "味方に自身の攻撃15％分のバリア効果、8ターン継続。対象がストライカーの場合、効果量30％にアップ。",
+      "source_sha256": "246fb0d6d07744c80b653b50b71cc7ac262e26cf6d18e930302b54f5b5925371",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:1/effect_description",
+        "ability:10082/level:2/effect_description",
+        "ability:10082/level:3/effect_description"
+      ],
+      "translation_ko": "아군에게 자신 공격 15% 보호막, 8턴 지속. 대상이 스트라이커면 효과량 30%로 증가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7308067d3dedf0ad5bec0f3c8a13e48fe6ec783f22192a7cb178333d7942f071",
+        "ab09db696519edeb066a7a135b2d4f7c878f6f379f5e58074876aab075c0401e",
+        "cd03e260af978392d4f60ed8defc4f37c75119ad4aea4a5f50acae724a20c077"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "8",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9ead981eb95cedcfd85ef0608a804fb3a4cb51c3bd2e1d8acfa179f19c30fc50",
+      "source_jp": "味方に対象の最大体力0.9％分の継続回復効果、5ターン継続。",
+      "source_sha256": "32a658c210789ac5f648f1fc7310552a29423cb80966127a2c19c9b94a00bf08",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:2/effect_description"
+      ],
+      "translation_ko": "아군에게 최대 체력 0.9% 지속회복, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8c52b73696ae35608f43d5e90fc6119b74de2b849cf7cf4a0f588bcecb40d382"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.9",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b068eec04d7641c212b4f782b7e8969085343193d245268e1539f8d2eb433613",
+      "source_jp": "味方に対象の最大体力0.8％分の継続回復効果、5ターン継続。",
+      "source_sha256": "9fc432cd943d6c32f18afdbaece0dc9c7e7511db043c30327ef06212e9fdb0e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:1/effect_description"
+      ],
+      "translation_ko": "아군에게 최대 체력 0.8% 지속회복, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ae79f054dc086346e6e122e44cfbbf39f09e83881b18cad0b094f4d815b1b28e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.8",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9ea1bbd281a4bf446c95c1fef84872643115d22f4d812dcd7a924c9ae623cc99",
+      "source_jp": "味方に自身の攻撃20％分のバリア効果、8ターン継続。対象がストライカーの場合、効果量42％にアップ。",
+      "source_sha256": "608df285f1828d805103334e908b7aeab0da661a7e4ad7c60cdede8915e32723",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:4/effect_description",
+        "ability:10082/level:5/effect_description",
+        "ability:10082/level:6/effect_description",
+        "ability:10082/level:7/effect_description",
+        "ability:10082/level:8/effect_description"
+      ],
+      "translation_ko": "아군에게 자신 공격 20% 보호막, 8턴 지속. 대상이 스트라이커면 효과량 42%로 증가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "244742b1bda00a680e787ce480c40fcace05b61bff37a6568e6adbaa007dfa15",
+        "4d1c2ce6b03b40ff3b8fa50ba8816d9f1a0dfd4c3eada40e6ba218df449741b6",
+        "5a758ee97e768af960e2ac5401c50242c8f5c3f57ffc61e36e79c4ece441624c",
+        "5ab543140dff4b3571f571cb783a7c4dce0b0fe4478dd3f4f2999e7ea0417a16",
+        "65b467d1754d1d15df17460504e8757a750f0b477c70f4d3afc69d820d751987"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "8",
+          "42"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b065e7e9bdf7f4d766c1a1e2eaad8981acdce1b7d61c525ecaa147563cccd2e1",
+      "source_jp": "味方に自身の攻撃25％分のバリア効果、8ターン継続。対象がストライカーの場合、効果量56％にアップ。",
+      "source_sha256": "464b290afd4ddc88cbe255696c31f85be966781310663cbf40c308fe2af482a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:9/effect_description"
+      ],
+      "translation_ko": "아군에게 자신 공격 25% 보호막, 8턴 지속. 대상이 스트라이커면 효과량 56%로 증가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3361e89d6dedf31e94f7b5275822bd10f8f3147b52343ff4455b997ec278450e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "8",
+          "56"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ec90293d652a8610d5159c42e532f434342cc887d4a230879b9062a83d772556",
+      "source_jp": "味方に自身の攻撃30％分のバリア効果、10ターン継続。対象がストライカーの場合、効果量68％にアップ。",
+      "source_sha256": "c14a1c5d8671e66b25823a4d607af6e2685bb9fd7b762a2215c34dace32b5d87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:10/effect_description"
+      ],
+      "translation_ko": "아군에게 자신 공격 30% 보호막, 10턴 지속. 대상이 스트라이커면 효과량 68%로 증가.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "725119eba32905467622588f7cb121c14cce380a0c1b4f7ec1f2348218ac598b",
+        "fe00b84b6c476ebe06999bfb2f0d10d9aab8c276c1e0839f7961f7f415ff07a0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "10",
+          "68"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65ac43c6c1c8f85aad6637108e4702d8f83d8213b74e143e7267d5294a90bf7b",
+      "source_jp": "味方に対象の最大体力1％分の継続回復効果、5ターン継続。",
+      "source_sha256": "562bf00a431c090ee7162138d29fa23f49c64866dcfd5f230d96191e7d51a3af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:3/effect_description"
+      ],
+      "translation_ko": "아군에게 최대 체력 1% 지속회복, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "765be9cd2b11cff5cfc383e2f832d6bcec5848067466706355948d3136736102"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b671db7347547eb7c2f31e090977cfacb3b621b699f9c588946b2d1d5101e551",
+      "source_jp": "ペンに想いをのせて",
+      "source_sha256": "cea2c1ad92619cc1f0bfca0b8843dac997c1faa765acd2741d361a424cc7535d",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10082/level:1/ability_name",
+        "ability:10082/level:10/ability_name",
+        "ability:10082/level:2/ability_name",
+        "ability:10082/level:3/ability_name",
+        "ability:10082/level:4/ability_name",
+        "ability:10082/level:5/ability_name",
+        "ability:10082/level:6/ability_name",
+        "ability:10082/level:7/ability_name",
+        "ability:10082/level:8/ability_name",
+        "ability:10082/level:9/ability_name"
+      ],
+      "translation_ko": "펜에 마음을 실어",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "40d753c497525f0ca05248aeb4b5fa981fbdb27212e1d6f6c787b5d2ffdd8045",
+        "456872dccdcc8d074818cf6e952cebf7568893c1c032a06b52427cf76dabd560",
+        "578cd3a5906c5e15152f3558227fbf351acbd77a8ecd516d765b9ef7ea31706c",
+        "8220b37fa4617ee0012c9345e7e6b9908b9a70269278a04bcbc4b9b53ab7a5c2",
+        "8d389c833469d69424e453fb4cdaf09ccf9ea31c3bab7465a436f0dc56d93519",
+        "a20f70139512c8afd9aee51fd4d39051e830673431401cd1df7fa9ee5dcf96fc",
+        "b73523898a7cd14bd029d8bb3c3fbcb4ed9138760d984ce0853917ef4e08d95e",
+        "e5ff77dc8538ca7bdedfa8fe84e78c37f54a55ec41fec176615f14f9166ab09a",
+        "ef9e269d6e8c940d77943d570cdbde9a88150bebe6818622d509c9881257d5ab",
+        "f01a7bb7baef84f464815076216f30035a9cf78208b4f8dce7285fa4b52de86b",
+        "f88498b8905bc4255065c24166d2972057b0e283d6647d89b96d8366b3fcccaf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2223276531a6bd33f3140d6af1731872819cee435d9dfe87dccede7c0977e7a4",
+      "source_jp": "味方に味方の最大体力1.2％分の継続回復効果、5ターン継続。さらにその味方に対象の最大体力8％分の回復。",
+      "source_sha256": "3e00876a9d5b836b5fc5cf4ea4362851c8f7d274b5f3f7a8fb3143b511cc7f4e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:5/effect_description"
+      ],
+      "translation_ko": "아군에게 해당 아군의 최대 체력 1.2％만큼의 지속 회복 효과, 5턴 동안 지속. 추가로 해당 아군의 체력을 대상의 최대 체력 8％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23247c506189781318a4fc39b8583b635522b58f0a76ff1027fd4cec836f79f3"
+      ],
+      "observation_refs": [
+        "30e7ec990f9855937089515c19e176786b1e834a9b5e1b4b4017b468cc057811"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.2",
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "90d4840b19b278effdd3052e260f1f7251ae67a4e512d5bf583fa64661ccb584",
+      "source_jp": "味方に味方の最大体力1.5％分の継続回復効果、5ターン継続。さらにその味方に対象の最大体力12％分の回復。",
+      "source_sha256": "0ca9bea52c7fc6f4ffc3902878572138094dbf435592b312ce371709483043d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:10/effect_description",
+        "ability:10082/level:8/effect_description",
+        "ability:10082/level:9/effect_description"
+      ],
+      "translation_ko": "아군에게 해당 아군의 최대 체력 1.5％만큼의 지속 회복 효과, 5턴 동안 지속. 추가로 해당 아군의 체력을 대상의 최대 체력 12％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23247c506189781318a4fc39b8583b635522b58f0a76ff1027fd4cec836f79f3"
+      ],
+      "observation_refs": [
+        "4898617876407f3142fb313bc2e11c69119b43363b05f3bb79aafc4804ff74ed",
+        "6bfbf7d21c2cea73530dd8eb71c1d964ffedf9f9b671291630f2bc8f03d42782",
+        "d07515361fcf6f60d46b417ec963e36e18e24fe4936218b3bf6dd304594e9911"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "5",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e25fec77263676578fcb52535c12acdf58f33c5d01162d616e538c06bb2158ef",
+      "source_jp": "味方に味方の最大体力1.4％分の継続回復効果、5ターン継続。さらにその味方に対象の最大体力10.5％分の回復。",
+      "source_sha256": "f0b26a8f8cac4b20624ce55a43f8b53b22625b4c6cba441defbf220cbebc4e7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:7/effect_description"
+      ],
+      "translation_ko": "아군에게 해당 아군의 최대 체력 1.4％만큼의 지속 회복 효과, 5턴 동안 지속. 추가로 해당 아군의 체력을 대상의 최대 체력 10.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23247c506189781318a4fc39b8583b635522b58f0a76ff1027fd4cec836f79f3"
+      ],
+      "observation_refs": [
+        "550d7e57e1f1a4aa34db6573fb3ed5d4d156a703cd0e1847984507e539f326fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.4",
+          "5",
+          "10.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ea4e480d489b2958c296335d682c1fd898f344ce504df74f89c02d33efd20ee",
+      "source_jp": "味方に味方の最大体力1.3％分の継続回復効果、5ターン継続。さらにその味方に対象の最大体力9％分の回復。",
+      "source_sha256": "28ba0f5cd0e40292b14d11d32323f71ca2f3ad7c40273473f8e4f7d0c387dea4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:6/effect_description"
+      ],
+      "translation_ko": "아군에게 해당 아군의 최대 체력 1.3％만큼의 지속 회복 효과, 5턴 동안 지속. 추가로 해당 아군의 체력을 대상의 최대 체력 9％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23247c506189781318a4fc39b8583b635522b58f0a76ff1027fd4cec836f79f3"
+      ],
+      "observation_refs": [
+        "8d5fb2abb130176c682de6390d67fe26c74eb12fa31dd7c7e3e73e1061feb32d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.3",
+          "5",
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "872a6abd9e2ea5672a66735097588e4d1e190080659a0c7ea2b7cebcf4bc27cf",
+      "source_jp": "味方に味方の最大体力1.1％分の継続回復効果、5ターン継続。さらにその味方に対象の最大体力7％分の回復。",
+      "source_sha256": "747e78a1bae9b58a035f3bb0eb8b5dbd16052df4e8d28a40025af37afce706f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10082/level:4/effect_description"
+      ],
+      "translation_ko": "아군에게 해당 아군의 최대 체력 1.1％만큼의 지속 회복 효과, 5턴 동안 지속. 추가로 해당 아군의 체력을 대상의 최대 체력 7％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "23247c506189781318a4fc39b8583b635522b58f0a76ff1027fd4cec836f79f3"
+      ],
+      "observation_refs": [
+        "99f5e46e83073f41dead5dfa750d5e4c215e2e04c5937bd1a151560fbd9ba210"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.1",
+          "5",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "00d07837625890ab3ce521e456e01e4b3abe7118978afc53179b35910b741a13",
+      "source_jp": "継続回復＋",
+      "source_sha256": "1214ebd8ea9ad49453c6733926b2acbe32f3beaa25ba568504566040132b7638",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10082/level:10/effect_name",
+        "ability:10082/level:4/effect_name",
+        "ability:10082/level:5/effect_name",
+        "ability:10082/level:6/effect_name",
+        "ability:10082/level:7/effect_name",
+        "ability:10082/level:8/effect_name",
+        "ability:10082/level:9/effect_name"
+      ],
+      "translation_ko": "지속 회복＋",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1214ebd8ea9ad49453c6733926b2acbe32f3beaa25ba568504566040132b7638"
+      ],
+      "observation_refs": [
+        "36ee16478964055e7c8190e496c711db8920863c167f5478bc859a135ec33bae",
+        "b1b27000a8ed7424a20d1bb5d4767d4309da3714a0aa7f533e5bd730334b394b",
+        "d909865f95586d94026df7e37c6a971f93eb6105db48390a0db90bb0fa82e4cd",
+        "e14c18d1cd44db23d46ba47d0dfdeb98b698797e43b4ef9de2449a9052cf3677",
+        "e5bf3a5c9cf3abf11db7db940c2a2e0f56545be824bbd26e4ecf3f2751e90f58",
+        "e9c72ecb49ac4f1ccdd7eb80d89d4b9a016b377636275633011d02b40b90b146",
+        "f77c562e858c30c54e153ef5dd064cf07390d1d1923946171760b3288a12152b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "645ef723cd3c53574ca6ad1bbc8cc547bd06f058cbf3fc7c73560b424fba129c",
+      "source_jp": "ホーリーメイカー",
+      "source_sha256": "e28f8b596999838ba2ee9e0198f1f397521d25e86de0ee312088d565990da67b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12381/level:1/ability_name",
+        "ability:12381/level:2/ability_name",
+        "ability:12381/level:3/ability_name",
+        "ability:12381/level:4/ability_name",
+        "ability:12381/level:5/ability_name",
+        "ability:12381/level:6/ability_name"
+      ],
+      "translation_ko": "홀리 메이커",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e28f8b596999838ba2ee9e0198f1f397521d25e86de0ee312088d565990da67b"
+      ],
+      "observation_refs": [
+        "1069f6509a72c1bafb874b37c139dcff2ad98ca0eec221718982283eab24891e",
+        "69cbfe3765a9e2ad43c5b8a51a21ce9e3a9e795535a130d69ef4f8193e6b171e",
+        "7aaffb3ea7a378ff3b9422951ad617c6f41ed6fdfc35fcbb3a36ce933e3bef3c",
+        "deae3b91bc2b99a1f2253b25e0bd8e203d930d3433635988f5adcf1de060ba67",
+        "f0893e6a4c18b04e6e91c097b2a0a11940a0f4d83824de2bcd9291ece3b8b860",
+        "f1af4f575cbdb322e7ba02f7aaa9c293dc3d30387330a353ede34dbddde76942"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "53f674dc2bcc4192c679bf9f563d65f3dbd4869169b21260f643eb43f044dacd",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに自身の後方4マス以内の味方に自身の最大体力4％分の継続回復、自身の最大体力8％分の攻撃アップ、与ダメージ+8％、全て12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "40ff9446d60819ff8d3541060a777e5c5d1c0b6f3902d1677c93a568ddae4a38",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12381/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 자신의 후방 4칸 이내에 있는 아군에게 자신의 최대 체력 4％만큼의 지속 회복, 자신의 최대 체력 8％만큼의 공격력 증가, 가하는 피해 +8％, 모두 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14b7d29b336b2c29fc8d492e20ab46939cda4ee2b5630b1261cadc2f3c31917"
+      ],
+      "observation_refs": [
+        "2a4ead4040e2929178e67438062e448db64c8fa72dc0a4307bbdb7a2980d5878"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "4",
+          "4",
+          "8",
+          "8",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e5f9104b0a77b68ff2b9eaf37c500e7d44d509d2c058eb4d2a21c5991baaaba1",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに自身の後方4マス以内の味方に自身の最大体力2.5％分の継続回復、自身の最大体力5％分の攻撃アップ、与ダメージ+5％、全て12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "4b8401ec82d150ab726154027f97fc7ed86ec1a144d1c28ba26e2956ef5f1c2a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12381/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 자신의 후방 4칸 이내에 있는 아군에게 자신의 최대 체력 2.5％만큼의 지속 회복, 자신의 최대 체력 5％만큼의 공격력 증가, 가하는 피해 +5％, 모두 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14b7d29b336b2c29fc8d492e20ab46939cda4ee2b5630b1261cadc2f3c31917"
+      ],
+      "observation_refs": [
+        "717fbde0cad57b1d86da011089a7cd2901c92c1a781317462162ca9f0d9f35ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "4",
+          "2.5",
+          "5",
+          "5",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e32155c036917f717fd4c533225815b174a427cf8d96d7d30e08eb6e7acc3699",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに自身の後方4マス以内の味方に自身の最大体力3.5％分の継続回復、自身の最大体力7％分の攻撃アップ、与ダメージ+7％、全て12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "5f16ee33291471a5683efa68fb24a6eb85169349d13479f68dc274c71f260bea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12381/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 자신의 후방 4칸 이내에 있는 아군에게 자신의 최대 체력 3.5％만큼의 지속 회복, 자신의 최대 체력 7％만큼의 공격력 증가, 가하는 피해 +7％, 모두 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14b7d29b336b2c29fc8d492e20ab46939cda4ee2b5630b1261cadc2f3c31917"
+      ],
+      "observation_refs": [
+        "8fd46606df6019dfd58efe4d6fbbfbeb27e44eca44875a6f541729c457d86719"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "4",
+          "3.5",
+          "7",
+          "7",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e03c2c8c2bd56d33a06cb9dec64072da2e0250b666904e4546774a8935e38ca",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに自身の後方4マス以内の味方に自身の最大体力5％分の継続回復、自身の最大体力10％分の攻撃アップ、与ダメージ+10％、全て12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "e8a04820411e0097ca14efa3a8600f3a529d893247d710f5e37f3e1006227a29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12381/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 자신의 후방 4칸 이내에 있는 아군에게 자신의 최대 체력 5％만큼의 지속 회복, 자신의 최대 체력 10％만큼의 공격력 증가, 가하는 피해 +10％, 모두 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14b7d29b336b2c29fc8d492e20ab46939cda4ee2b5630b1261cadc2f3c31917"
+      ],
+      "observation_refs": [
+        "c28060354c62915c4c851c625833d06810c6cda07e01bd7b2b7603d6b03478ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "4",
+          "5",
+          "10",
+          "10",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8caa20aed318cc3cd271859997f9ae6686ea74d0ea0026831b48aec3b8501bdd",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに自身の後方4マス以内の味方に自身の最大体力4.5％分の継続回復、自身の最大体力9％分の攻撃アップ、与ダメージ+9％、全て12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "92f23a01088bb50e48e4ee1f8827080f6e09a4e6d9ad60c4d4fba0a1220161bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12381/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 자신의 후방 4칸 이내에 있는 아군에게 자신의 최대 체력 4.5％만큼의 지속 회복, 자신의 최대 체력 9％만큼의 공격력 증가, 가하는 피해 +9％, 모두 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14b7d29b336b2c29fc8d492e20ab46939cda4ee2b5630b1261cadc2f3c31917"
+      ],
+      "observation_refs": [
+        "c3971b12d33d2301126eff45684a8a01cc1e50157474eb777811d3b7cee95046"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "4",
+          "4.5",
+          "9",
+          "9",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e5433ff2fdb688feae6b76c5ac2f561a8f7e653262b96e3499551aad85fd8766",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに自身の後方4マス以内の味方に自身の最大体力3％分の継続回復、自身の最大体力6％分の攻撃アップ、与ダメージ+6％、全て12ターン継続。\n[クールタイム：40ターン]",
+      "source_sha256": "1574507ad71deca3ecf971af03f25f01542ac2b7dbeff5f9dc85fde068e3c68f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12381/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 자신의 후방 4칸 이내에 있는 아군에게 자신의 최대 체력 3％만큼의 지속 회복, 자신의 최대 체력 6％만큼의 공격력 증가, 가하는 피해 +6％, 모두 12턴 지속.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a14b7d29b336b2c29fc8d492e20ab46939cda4ee2b5630b1261cadc2f3c31917"
+      ],
+      "observation_refs": [
+        "dd4d73fa6bdeda126b915f2bae017221463283664f7985c8e801e6a6a7d373da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "4",
+          "3",
+          "6",
+          "6",
+          "12",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

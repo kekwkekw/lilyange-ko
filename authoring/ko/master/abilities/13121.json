@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a147de8eb1849f468667f1f8e70466138f88851b0599774e53acb683c7056a45",
+      "source_jp": "リフレクトシャッター",
+      "source_sha256": "e9efc6c66eddb0aefbff3b136c5ef26478a62692fc0f9d90d211a74843d06190",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13121/level:1/ability_name",
+        "ability:13121/level:2/ability_name",
+        "ability:13121/level:3/ability_name",
+        "ability:13121/level:4/ability_name",
+        "ability:13121/level:5/ability_name",
+        "ability:13121/level:6/ability_name"
+      ],
+      "translation_ko": "리플렉트 셔터",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9efc6c66eddb0aefbff3b136c5ef26478a62692fc0f9d90d211a74843d06190"
+      ],
+      "observation_refs": [
+        "00ca8f1b36b2bf17ee8d6f51e8d7de7aaf44537e8dd0c9bc8e4be0891be9d0e5",
+        "1831c94caf6288406daf8a57899585053b15c43737c3e864b7bbe18334033598",
+        "74ca5a66aedb7e23e931d1f8bc5e38036f33472d961f439ad75578faa8938d8f",
+        "8947ef4307231c2ce563acd0f1beb74e67798992912235a59a9872d5487a42ab",
+        "95edf3461937e6592f8b0f71155d635fd9b209960a64cffb617471faa4f6d06d",
+        "fa38248a33632feb34d3065281bc47b6926c4ae41defc409e785020289ae7439"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c8b591ceddddf25f2fa1103295de6705be7a59c1c1306933724c929785f32ac9",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n敵の生存数×50％の追加ダメージ。\nさらに対象に石化を付与。9ターン継続。\n[クールタイム：32ターン]",
+      "source_sha256": "58dee86ddafefb4494a57ca5d021335657ff5e1a267d49a6e55fec2cd265c8f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13121/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n적 생존자 수×50％의 추가 피해.\n추가로 대상에게 석화를 부여. 9턴 지속.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a08e212955abcdd9b5f713c49c8ab119ac6884c041d428d6e694c6cd4b649da"
+      ],
+      "observation_refs": [
+        "048fa4dc9ca2c5677775ff8298db1e7059eb62ab966bca87710d036ae973906b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "9",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "484293439d61bf9a75669fe2536f9857cd6b1c5573a19029337fc2eec2fd5b37",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n敵の生存数×35％の追加ダメージ。\nさらに対象に石化を付与。6ターン継続。\n[クールタイム：32ターン]",
+      "source_sha256": "c1c0494ff59b2ec2f26890706e296c7ebc6ceee6015d9583b821962d998b14e7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13121/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n적 생존자 수×35％의 추가 피해.\n추가로 대상에게 석화를 부여. 6턴 지속.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a08e212955abcdd9b5f713c49c8ab119ac6884c041d428d6e694c6cd4b649da"
+      ],
+      "observation_refs": [
+        "18b3fe0b2712dfaf5ef33c5dfc91695bf0c2a0bf144c7382708c45357b7d29f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "35",
+          "6",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81413c3051d7d5903bdf496848b0c3d66184ee14abacd1cda7e5bdc900d88ff0",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n敵の生存数×45％の追加ダメージ。\nさらに対象に石化を付与。8ターン継続。\n[クールタイム：32ターン]",
+      "source_sha256": "817b79c4e63f8a53c67e93de2e473a6d432829c177466b57a1a5030f0e387df6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13121/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n적 생존자 수×45％의 추가 피해.\n추가로 대상에게 석화를 부여. 8턴 지속.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a08e212955abcdd9b5f713c49c8ab119ac6884c041d428d6e694c6cd4b649da"
+      ],
+      "observation_refs": [
+        "55106b856dbb7936d06f6a8ee833b9e163459880bdb02a46b48979557c152717"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "45",
+          "8",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a5a2c26876426d5338f44758f7bec059951282575d462d855fdcb36f9290bd1",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n敵の生存数×60％の追加ダメージ。\nさらに対象に石化を付与。10ターン継続。\n[クールタイム：32ターン]",
+      "source_sha256": "3a2be9c9cabaf722b51ab1ffbb5c225fa091b77f2c1f1652413857d9aa8fb8fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13121/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n적 생존자 수×60％의 추가 피해.\n추가로 대상에게 석화를 부여. 10턴 지속.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a08e212955abcdd9b5f713c49c8ab119ac6884c041d428d6e694c6cd4b649da"
+      ],
+      "observation_refs": [
+        "58ec5d14721c850b552687c7e6938472c1e7a7bf7b1c5ffa31fc8c16241920c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "60",
+          "10",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3b5d7de955f04a5909598614eb2902d3d0ce41cdc936f70a84092ec6299eda47",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n敵の生存数×40％の追加ダメージ。\nさらに対象に石化を付与。7ターン継続。\n[クールタイム：32ターン]",
+      "source_sha256": "03c74b2ae04754cd6f09fe3fc0372d2c7804560232654e3eeba72f42d53d6eb5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13121/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n적 생존자 수×40％의 추가 피해.\n추가로 대상에게 석화를 부여. 7턴 지속.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a08e212955abcdd9b5f713c49c8ab119ac6884c041d428d6e694c6cd4b649da"
+      ],
+      "observation_refs": [
+        "a5f9937b29083c4db942f77b1b8b6317ff8d08c2eaa1e8200666e638fe0d2f78"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "40",
+          "7",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba8d8a1ccaef547153160ac540b4eb76ec2dc436566cd470c366c061130be39d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n敵の生存数×30％の追加ダメージ。\nさらに対象に石化を付与。5ターン継続。\n[クールタイム：32ターン]",
+      "source_sha256": "5d6ec9f6d864c73fae717e57ba1811ebfa33ac253546c38048465c01106f8d8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13121/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n적 생존자 수×30％의 추가 피해.\n추가로 대상에게 석화를 부여. 5턴 지속.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5a08e212955abcdd9b5f713c49c8ab119ac6884c041d428d6e694c6cd4b649da"
+      ],
+      "observation_refs": [
+        "e4ceeb40839aafdb9b5a94a09b4bfe50cf97e2e838e9ed5095150a4006bc32c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "5",
+          "32"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

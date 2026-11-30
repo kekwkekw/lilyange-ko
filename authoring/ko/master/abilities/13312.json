@@ -1,0 +1,1071 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "cda968c5e25590a64b133bdb397603f9a418727bc6e7a39f4bc13663f21826e5",
+      "source_jp": "トリックオアリブート",
+      "source_sha256": "dfd5a1518ac6a5fb7e5a64bc06b5b5e74a4f72455126a4e202d8b2862697c73b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13312/level:1/ability_name",
+        "ability:13312/level:10/ability_name",
+        "ability:13312/level:2/ability_name",
+        "ability:13312/level:3/ability_name",
+        "ability:13312/level:4/ability_name",
+        "ability:13312/level:5/ability_name",
+        "ability:13312/level:6/ability_name",
+        "ability:13312/level:7/ability_name",
+        "ability:13312/level:8/ability_name",
+        "ability:13312/level:9/ability_name"
+      ],
+      "translation_ko": "트릭 오어 리부트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfd5a1518ac6a5fb7e5a64bc06b5b5e74a4f72455126a4e202d8b2862697c73b"
+      ],
+      "observation_refs": [
+        "1e67468b1e82248075e7688719224e9f5c6bccd4d12413bab4e44bf6a436532a",
+        "387737d6e89ed975dae99c5ec8aa2cb055b511be11a0734cb3161a7ccdb8120f",
+        "958a7f47edec53938890aa448e6a4f3772857d8db2a2a895824e20f21eb038ca",
+        "b8c93f9e2a53c8e1d1a4b1992cf2575763057e76685c2caeef7ced06fdddf061",
+        "bf8b690d6c6f7eb04dc0de23ad1c96b95269fb1d591b468ed6ddd63b853693b6",
+        "dda605a5aa5ccf4bae616b8d8007e137ff35812f2a3c1bc492dd0860eb2da52b",
+        "e87732059973c339a03f4985f4a29de35e841cf1c34cc4beefee1a3b6d7809cc",
+        "f01d5592019422753eeed7a7b1d4a204a10ce993f873debe5a13eb8aa4fd50ac",
+        "f033cc0b8522e14c3eedf29c8a9af3d4ccb693434f42c1039a99d52b967840cb",
+        "f0685095fe51998131bee9b5f6eac422b7c76cca55b0b81aba2703b61d7898be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4a08a5fced7b45ca6d5f8cb2c7aea76bf10a084533b2a18a839556e1e4444bf8",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+40％、\n会心ダメージ+50％、さらに挑発無視、能力弱化耐性を付与。\nすべて14ターン継続。",
+      "source_sha256": "7de8f25dff802f61b747745056719ed8da9a6f641de4289fb4b7548f9831d009",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+40％,\n치명타 피해+50％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "e5870976cb815a708307fa671609f67c5b6145087790105e23e1055ed2fb25ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "40",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b2c590bd852f0bba57d7db10032381e13b63c3717ef91db20e36f9a9040c020",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+17.5％、\n会心ダメージ+25％、さらに挑発無視、能力弱化耐性を付与。\nすべて7ターン継続。",
+      "source_sha256": "f868f36ced3b299441e94b6004bba991630b54f62dc17c83e9d3c825422be7ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+17.5％,\n치명타 피해+25％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "1dd0e245db999635a1031285cc3769b64b88ff9b59b7450033d466904f38cda7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "17.5",
+          "25",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a63b8f1967dd76fcc70244ca97e0f80b460cdac02981b9f7b0d28dec7db5fa8a",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+22.5％、\n会心ダメージ+30％、さらに挑発無視、能力弱化耐性を付与。\nすべて9ターン継続。",
+      "source_sha256": "291bcfdc518b6ab7bce1b8e3dea18c3125ad271265f3535023af280f95d1f8fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+22.5％,\n치명타 피해+30％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "3ed79dcffecc483d36ebaafbef59ae96b011dc10f4cd10108356bf472ab0f727"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "22.5",
+          "30",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "52b4ac22858e7ae8f8821a7f53781e69313abef42ebdf739800df1bfdf1b1112",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+30％、\n会心ダメージ+37.5％、さらに挑発無視、能力弱化耐性を付与。\nすべて11ターン継続。",
+      "source_sha256": "3defaef1e054c541560187110a4e2c0bdf8743b60ca496cbf1db171838dd36e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+30％,\n치명타 피해+37.5％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "728c35e97b3ea50704f4fc7767920df8cda304edb04999d14358cc00d1957197"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "30",
+          "37.5",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c4ae3f1b1b4962fbaaee2949a5857829f4466e772f5170c02ba640e73aea23c",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+32.5％、\n会心ダメージ+40％、さらに挑発無視、能力弱化耐性を付与。\nすべて12ターン継続。",
+      "source_sha256": "2a8ab7fe6afcda2c70a5af16b1b2fe2fce35a883eb98de2e5a06d9dd5935b1fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+32.5％,\n치명타 피해+40％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "78615362e3fedbdded3978041558589fa66c1191cff0879e9c3de7299ffea5f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "32.5",
+          "40",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "14ab82f6be475d45ba376d4d9f00bd9d523ea328ebf308c0aca9cf776d7bf030",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+37.5％、\n会心ダメージ+45％、さらに挑発無視、能力弱化耐性を付与。\nすべて13ターン継続。",
+      "source_sha256": "8854f48e443953b320e192c62acb701cc33f6148ed70465193fae25a546b67d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+37.5％,\n치명타 피해+45％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 13턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "8983e2b4b6e4191176d371d073520aa1cbceb2daac672211a3452d0531284064"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "37.5",
+          "45",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ca30f5668f49c6ee3e4ac0026a8265a6a1086e026cbfa7d335ac6de59034b5d5",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+20％、\n会心ダメージ+27.5％、さらに挑発無視、能力弱化耐性を付与。\nすべて8ターン継続。",
+      "source_sha256": "fd26e907029500ff2484e3ba95e79949f733fe4123a7e7294cc70d3a6c595666",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+20％,\n치명타 피해+27.5％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "9dc744117934d4a8aaa74de1b35b645ae1ec651576641bb97327c51ad874d87c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "20",
+          "27.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a3b7d331d584158a2899dd237169dcc9261030561bd631c5c11e9cab3f07f75",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+35％、\n会心ダメージ+40％、さらに挑発無視、能力弱化耐性を付与。\nすべて12ターン継続。",
+      "source_sha256": "1623ed722d624b447a749154edcd8992eb4050e9e586b5365eb3c8bbd55f32b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+35％,\n치명타 피해+40％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "b541ef2007f948312731a39cf342c4bf1bde4c8982294ec9ff619a6cd975c2ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "35",
+          "40",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8939fdc81319ff082ba05387dfe3be4940998067be6de8fa50349864f9e86285",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+25％、\n会心ダメージ+32.5％、さらに挑発無視、能力弱化耐性を付与。\nすべて9ターン継続。",
+      "source_sha256": "7826ec282178dc9cde2311b95b9232cb86f26cec14bc4654cc9f217cb4773d07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+25％,\n치명타 피해+32.5％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "dbef1185a50557db74ddbf0d0ccfb31d96403e42039913fcc38c3b407d78cd2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "25",
+          "32.5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6d770c014e1b446910d8ea5d96a75048f8ca8d9523b2341c5812bee47e071612",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、自身の会心率+27.5％、\n会心ダメージ+35％、さらに挑発無視、能力弱化耐性を付与。\nすべて10ターン継続。",
+      "source_sha256": "7fd8725f0529ef19983cb0884847ee196ace3b1476dd65c8cd886f11955a1109",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상일 경우, 자신의 치명률+27.5％,\n치명타 피해+35％, 추가로 도발 무시와 능력 약화 내성을 부여.\n모두 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3cff0e14ef7e21b9eea3b233df55dd7093c3574cc94d8090e9fdc814b04f67cb"
+      ],
+      "observation_refs": [
+        "faecaa067f32edd466972432b08785b5750646f0506f5d566e7b50376c16622d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "27.5",
+          "35",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c695b0d297b107d72825bc520ecdfdede9dbabf2320d1ea99694bb763724cd79",
+      "source_jp": "会心率強化+",
+      "source_sha256": "da2d7f0bfb449cb4093dd87d9ce1e104e88fb2d4df466a7449a0dec9c9bc4d3c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13312/level:1/effect_name",
+        "ability:13312/level:10/effect_name",
+        "ability:13312/level:2/effect_name",
+        "ability:13312/level:3/effect_name",
+        "ability:13312/level:4/effect_name",
+        "ability:13312/level:5/effect_name",
+        "ability:13312/level:6/effect_name",
+        "ability:13312/level:7/effect_name",
+        "ability:13312/level:8/effect_name",
+        "ability:13312/level:9/effect_name"
+      ],
+      "translation_ko": "치명률 강화+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "da2d7f0bfb449cb4093dd87d9ce1e104e88fb2d4df466a7449a0dec9c9bc4d3c"
+      ],
+      "observation_refs": [
+        "1ab1b9e4cb281f9c428d1c1b50c264f00a391c7a4e97d014b8a810138f28d046",
+        "33d8867b66675f15936a6429d4ba41cc0e6515899db53255cd5e2edda7307e09",
+        "477ad94ad125dad9cbd2c6aff83cb1920b0c4817932089bd276804ee91e33361",
+        "58fee8216da14028c68f4135d748514cce23f4d9e35959ca99a463ef0eef283f",
+        "5af262eff94771af9a82b68e072144a96c1a9fe7d045c0c47a2a1c41fec94b7c",
+        "5b9ec88366f197f08428286e38a2ce36b1fa61e6034331000f18976d15797fb9",
+        "8219204efe1d21c7db9477f3c414b5c905b905895d67b0517ffef78ce9f9a6f3",
+        "944481f61e22833af46bb5d72825fd3b34febc7ccd1adbf91e169ab0e55a1986",
+        "a5d26693d9640026234a5a88911df51ae418ed6d884d92d814a4a55bb9034525",
+        "e5810bc81070b9c2f6e07bb3f98218562362ba60136e12b00beb1ec3f8f4949c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8b3e4b6fbf0d304c47370e5fcd4e20638ce356f458773446a2e32545f04f62b0",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃41％分の貫通追加ダメージ×2。\nさらに、自身に最大体力6％分の継続回復。\n14ターン継続。",
+      "source_sha256": "dd7fe55181ed63b806b2a5a5156a34416c52a31f6aa9969e8b86111c406807f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 41％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 6％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "0ceefb46c6391ae34963f0f0ae4f98fcfae847f7d2daf6a999f77ca85a55ebe7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "41",
+          "2",
+          "6",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b185a81a0d96ded07b0f124680fdc58ff115d648610385d9a3c479e3eb88b0ec",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃50％分の貫通追加ダメージ×2。\nさらに、自身に最大体力7％分の継続回復。\n14ターン継続。",
+      "source_sha256": "f7a2ac05a3a2e790fce95f4ed9ad63c3b98aec6e02c6223c4fd845308922b406",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 50％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 7％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "1c48bff3043bba8f0c56da66803c976eb147464daa5372102786d6505298b5f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "7",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "883928eb44d62ce61c58831c559a82bd29d38bb079f993b2fda668d322ef589d",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃35％分の貫通追加ダメージ×2。\nさらに、自身に最大体力5％分の継続回復。\n14ターン継続。",
+      "source_sha256": "b9d1a38af6a9252a90de2f45667552dfaff5361e06ba48fb730623d038a47387",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 35％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 5％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "604a8e47356049a9487a7f0dbcd9edc0603956f5a9e8ff9ca48f594001dd7d5a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "2",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74170793c40e7e5f9ccf4b232fb6610fa146dbac858c1369103da094c8014881",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃27％分の貫通追加ダメージ×2。\nさらに、自身に最大体力4％分の継続回復。\n14ターン継続。",
+      "source_sha256": "62df028244781c649d2351cbf75dff82237f1e16d8e306ae61cd0347abcec1e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 27％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 4％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "74e9d0650e5f427fa4a081951a4ec037d8a87b584d2a8fb7636525821deec27e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "2",
+          "4",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a42b082cb1536846b9116954efb44592665f0ca0af5dbeb7dfc5d63aed0a803",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃29％分の貫通追加ダメージ×2。\nさらに、自身に最大体力4％分の継続回復。\n14ターン継続。",
+      "source_sha256": "9997fa20284e60800ace7007499924f947ba4475302584bd4db2e7c431ad6eac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 29％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 4％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "78d8a2939ca7ac8467e21a06f869cf3d70c5fc2bb7811ba0cdec0eda66aa27a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "29",
+          "2",
+          "4",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a3fbf0b9f0d642790703dd004509af6d691ba41a67359d33ceaa78f95ea3c38",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃32％分の貫通追加ダメージ×2。\nさらに、自身に最大体力5％分の継続回復。\n14ターン継続。",
+      "source_sha256": "dc730e7e371360d73c184e25ffdea149dd61ec889372e4cef4a15f1969001d92",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 32％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 5％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "7f7c4adc19160ca8054350e4da1cadb859f95288c078df33d2b5534b7b554f62"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "2",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0cbb7067dbdb879479bc2442174465bcfcd7053c3ad59015975ee737ac6ffb77",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃44％分の貫通追加ダメージ×2。\nさらに、自身に最大体力6％分の継続回復。\n14ターン継続。",
+      "source_sha256": "6beccfa942a1935fe1e8f0bfc20c41c75e38b7fc4980908e257354a08e600489",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 44％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 6％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "820586add1eaba50510455705dbe7f4e5641956f2c71d159ad64b5b8b602b2ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "2",
+          "6",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d935d6116c7d8ae3c22cbfb19c908cc5134e14552a8c839dffa32e8fbd6f9774",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃38％分の貫通追加ダメージ×2。\nさらに、自身に最大体力5％分の継続回復。\n14ターン継続。",
+      "source_sha256": "c9e83c40943702f1d368769306e786c7eaf08561de1f0a0f4462cdb24b7a83bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 38％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 5％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "ab4f1660b630bb962b29e13efacd5fe09f674024ecf09751305408853c11754e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "2",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02f48317cd10873cbc24f35ec02e5d9983e31a4befa778a4bb8d203227beda46",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃47％分の貫通追加ダメージ×2。\nさらに、自身に最大体力6％分の継続回復。\n14ターン継続。",
+      "source_sha256": "1aa0ad355f230e7be63f40962541e56208da5f5d7bbea3b672e09f241854e9a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 47％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 6％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "abb7255ee5159c951e73c516dfc37f80ce52a514548e3b958a3513e2b79171f3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "2",
+          "6",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a3985358a81c58b50faddce09cb2a61ea73e900c7ffff2c717013bbb2914153a",
+      "source_jp": "通常行動後、敵がいたずらの標的にある場合、敵全体に\n自身の攻撃25％分の貫通追加ダメージ×2。\nさらに、自身に最大体力4％分の継続回復。\n14ターン継続。",
+      "source_sha256": "634d80316d21af8c346b0acd4d780b94a11a0f14b4b35dae9f2a3a6e06f0cc63",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게\n자신의 공격력 25％만큼의 관통 추가 피해×2.\n또한 자신에게 최대 체력 4％만큼의 지속 회복을 부여.\n14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a95bd1ee23f06e6cbdbb19db43c284978658ac9a721cd97ea6e39e4dac091a1d"
+      ],
+      "observation_refs": [
+        "caebf96a499d0212358451cf574cd00ee65d529d73c86806724df3bd07bb17c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "2",
+          "4",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e62ee730eb06857dcac0fbb6675013d61d46917839b04168c3360d0ea3e6e2ae",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃55％分の貫通追加ダメージ。",
+      "source_sha256": "2bb8749e8beb6927bffff7c45e806e6263a57ca3ddbc64e2294deca0b47eef24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 55％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "0e5e49d182147e8a1c9326796a3db9ba2b6dd2ae0d3ad324f5608af0ce7afb7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "55"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "278b1e16345ef49b48cc5c4d02574c88fc00da3751b93044d8d0b287fb75c308",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃85％分の貫通追加ダメージ。",
+      "source_sha256": "5a023f62d5da445eb43a71e0ad33ee2459bca55192bf06c34314a3ab3a0540d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 85％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "0f3eca846433783d69b3b2664278147b29372b664c3ce9db05958a1e3ce756ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "85"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9e18cc3e4bf86fc80e0473586119c22b777a2375d181ca23f7791233060e8156",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃70％分の貫通追加ダメージ。",
+      "source_sha256": "7b1a0874868306eb4c2ced37870005757678a2ed8ec28d77622ef6ddc2e37c0e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 70％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "3bfcff3f8c88d7dccc0411a698928051d4fc0671ca220db572d4eb54e6e1e1d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "70"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1c6604046e5dd0666ebefec6968ee76a070c8a5fce28d51b8dc4b2cde9d06286",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃50％分の貫通追加ダメージ。",
+      "source_sha256": "a8ce57d07e5211b9115447b4a37edcb88bacddf37e939e5e0a4976cf577d73d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 50％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "3f1ce6ed96dbe387933b27845cb592f4bb0f022f0fe535fe523f5a13a02bc5d0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f660dbff9335c8aa72b61d113bc3aa652e6b8df04649a3c8ff98ccc990beb56",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃90％分の貫通追加ダメージ。",
+      "source_sha256": "6bd7be7bca17b1eb901ab9ab32df60aeda32bf7800f9cc421ee5ac6c063608e5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 90％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "a27f980f0ef24f021ffee00c0b69e70ac6730a8b1e29a67fb6d6cb6aee22ff16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "90"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e0036123ecea12f6a096742731eb2e22ef78e16e2b9b2a6c608e2a2b445e3095",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃60％分の貫通追加ダメージ。",
+      "source_sha256": "dfba9bc47ab43ceb8df1cdd8d64b45a976c3f38d377563b4e1b0c24e9f20b0f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 60％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "bdf5f69c66e6798f1589f8946911f42cdb4ac72fe0eacfdcb070b18f0580eb1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1235a1274b3cb6e06a2beec4b6ba3e06e4a993eb1cee3f8aac867f003366ce14",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃100％分の貫通追加ダメージ。",
+      "source_sha256": "3b46402ceb11253f0f9953103acb3d719b52432bc28d641edb60f759238f8a1b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 100％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "e3c7b420fca9e01999ca88b5cf9a7c109935b2f91bfdad5e533039a349f64e3c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "54cb7e2505772a81d21721c23ae2dbd5b73baa6846c22120854e0f793f1c5d45",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃65％分の貫通追加ダメージ。",
+      "source_sha256": "93046b75309ca4086e7db6dabbfd054b219c2b71fcce32f48edfa49853b8e47d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 65％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "ccf61b98ee8904760e47d94f01fc3c82c108774585c9d2ce446df23c81e7ecc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "65"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dbfcb774463d716cebf0e9d850b2e0104ed505cd2835692546be33a8d9e97022",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃80％分の貫通追加ダメージ。",
+      "source_sha256": "a308034cb2d4c190e79a4e8c16eac82a6ed64e0c36832cc3a47b61d557dfe973",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 80％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "e9b031aa48c24ae4ce8bf74258705ed4b4f55b1639db2e5d697a0c9ebcc0c4bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "99a29a8dd4518322a861f9ff696cbddbf7600b67bdb141bf80046c928c5fa318",
+      "source_jp": "通常行動後、対象をいたずらの標的に置く。\n自身の体力が80％以上の場合、自身の攻撃75％分の貫通追加ダメージ。",
+      "source_sha256": "6a342b0e3533d727fca5625c650361c760af146bf645e25098a07e2ed4d6a3d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13312/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상을 장난의 표적으로 지정.\n자신의 체력이 80％ 이상일 경우, 자신의 공격력 75％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5e96baf6d45d2deed71af30d78abc1a87633623b185fa77de64fd46fdf4267ec"
+      ],
+      "observation_refs": [
+        "f3b2c3aa2e2a2243324681c82eb89e56778b4db6fec03cd9acca9384eb371ae9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "75"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "19209cbd23e429e12e13f31d04f15c7c1e38b89741af2f6ef8384ffb853c1bd2",
+      "source_jp": "いたずらの標的",
+      "source_sha256": "af2cb551c5d51a6a5d9c7b7d8e8d2be485bae15d3b6a77e656938801ec270da5",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13312/level:1/effect_name",
+        "ability:13312/level:10/effect_name",
+        "ability:13312/level:2/effect_name",
+        "ability:13312/level:3/effect_name",
+        "ability:13312/level:4/effect_name",
+        "ability:13312/level:5/effect_name",
+        "ability:13312/level:6/effect_name",
+        "ability:13312/level:7/effect_name",
+        "ability:13312/level:8/effect_name",
+        "ability:13312/level:9/effect_name"
+      ],
+      "translation_ko": "장난의 표적",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "af2cb551c5d51a6a5d9c7b7d8e8d2be485bae15d3b6a77e656938801ec270da5"
+      ],
+      "observation_refs": [
+        "08296dc7f4d71820d1fd10e837dc1761a4c012a77b33040cfc760f9db76da4c5",
+        "0e19ba4d6511dcfc73feabe4c0c023c05d825404c167b2272c7e464f75a2fc2f",
+        "30e0f6f5001dee104e2c39b2ba510a43b9a4b4726861853b7ac78187427aaf09",
+        "3a0d1484bab3bc0ee66aae7f2bc3e8ce552c8b248c7988f9db00cba4f77ab1c6",
+        "637a44cd9cd073f80c0a14ebb55abc99062c809de76abccac5ecf46107ca8fdb",
+        "910c879fbc53fac93ccdb032cd18fa1142828b3cd66affe2f00109e30b2b2889",
+        "958ae43831139fa3e34c9d111392d8e0143a0de04869e191ddbb472ee94f8c58",
+        "b9961a27b8980931ee93de873f130658a615e3569a72f13324c637496ebddff7",
+        "d597f7ba2b7a4e0d1711b39b3299bc119a2ee8cafc3aabf3310f1708a49affaf",
+        "dd3e756834f1de6f808cfc9a8ef66e5aff67d47a900a1bef8ca99982535e9d51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

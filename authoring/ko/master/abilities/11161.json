@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "93e8bbd1014dc7daf5c493d0dd6ff478549039bf0a24d625ad8fac32db33557a",
+      "source_jp": "サマードリーム・アンカー",
+      "source_sha256": "79b0a6863e67db138065f8bcccb0b20457b18f252fe51976fa123f4c5b3b5b9d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11161/level:1/ability_name",
+        "ability:11161/level:2/ability_name",
+        "ability:11161/level:3/ability_name",
+        "ability:11161/level:4/ability_name",
+        "ability:11161/level:5/ability_name",
+        "ability:11161/level:6/ability_name"
+      ],
+      "translation_ko": "서머 드림·앵커",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "79b0a6863e67db138065f8bcccb0b20457b18f252fe51976fa123f4c5b3b5b9d"
+      ],
+      "observation_refs": [
+        "239f3ed457ccfcc1513db687289a6617cd46deb2430529415698c194507baabc",
+        "2900376edad366d5aa990f19b8869721915b34978af365fd08d8f242e9370d45",
+        "364a04ec613d850199269ea099afcffe7380abca714502b1dec9ff8ceab7f7e8",
+        "864ba6622b6cc66567c1af1ba3aa9f79869589140067bd76b26ff500ddd4ecb5",
+        "c83df6d8e997b1fa1eaec2fd69d32e90298d2fdc7d1f41d0c7fa855391dfc183",
+        "fa1e6c571d6b3652b82856a462a5b71a4103c38d73a77311599905b9b2c4d218"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25ef7a3d3ed38fa264193bf86c0618ad5fb5194fb22f7357e49bbb28cfbeec60",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃100％分の貫通追加ダメージ。対象に気絶効果、3ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "c6e16399f45d8f22871b1e89b69559e62e2559af757ada2dc880b34024c4533e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11161/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 추가로 대상에게 자신의 공격 100％만큼 관통 추가 피해. 대상에게 기절 효과, 3턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d0c5e06a01533b5ac11f69e61513338291b3dd28d862226857d3ba894eeecef"
+      ],
+      "observation_refs": [
+        "1f049bbacc0696fcf070a415ecbeddcb4a2eeb15a6bfae28f27e48aeb89550fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3b2093a7c7ac73cd5eb2ab3e96babd3f8f8a4715585be879a6c55f5f11b3c9fa",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃200％分の貫通追加ダメージ。対象に気絶効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "3e52ea830e657e375cded20916d531afe962ede41933d44285d87aab34e93026",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11161/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 추가로 대상에게 자신의 공격 200％만큼 관통 추가 피해. 대상에게 기절 효과, 8턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d0c5e06a01533b5ac11f69e61513338291b3dd28d862226857d3ba894eeecef"
+      ],
+      "observation_refs": [
+        "ea5c739e08a7ca61f00bb6b2616f37db972ac3cb8a1b704ba511f524589f1f77"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d8f7cd519625e4c9700df10bcf3e384c4b5a562cbe3fe9a6c8dc98c5d6ef230a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃140％分の貫通追加ダメージ。対象に気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "f6852d9fd3335a2a5b89b982f3adbff8c0df3195de218e2a51d15c02a23f6822",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11161/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 추가로 대상에게 자신의 공격 140％만큼 관통 추가 피해. 대상에게 기절 효과, 5턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d0c5e06a01533b5ac11f69e61513338291b3dd28d862226857d3ba894eeecef"
+      ],
+      "observation_refs": [
+        "5ade94c7aa68a8f61ecb1ef3a2ff0d6fdb6a05835cb06e79597279f344c3c72d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "140",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "173aa3c7e4b815b8532406ee9e3c28e102dbbe863b7d9383532faad3f1039ad8",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃160％分の貫通追加ダメージ。対象に気絶効果、6ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "a1d861920b24a1a0ca0220f870a387ef7bf842376b16903e657913c21084ce65",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11161/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 추가로 대상에게 자신의 공격 160％만큼 관통 추가 피해. 대상에게 기절 효과, 6턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d0c5e06a01533b5ac11f69e61513338291b3dd28d862226857d3ba894eeecef"
+      ],
+      "observation_refs": [
+        "63f7c7ed29d97f104fbee1530373a8dd21527e71eac57b6a7efdb06e944bf20b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "160",
+          "6",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "20b69dfc59dd1af580df0f77144c5afec26b6d8aadf40f6f58ff492aa8c687b8",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃180％分の貫通追加ダメージ。対象に気絶効果、7ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "4d93a79b363a55ad2d613394a528c4c1d4913a929ddd770c19ebbd657b493308",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11161/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 추가로 대상에게 자신의 공격 180％만큼 관통 추가 피해. 대상에게 기절 효과, 7턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d0c5e06a01533b5ac11f69e61513338291b3dd28d862226857d3ba894eeecef"
+      ],
+      "observation_refs": [
+        "a15492f8cf7a7a18623bc94becaa7cb05920889b24483823456d3d477bab8bfc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "180",
+          "7",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "168e38d506ddde581a0efeaf056b1f7fe69ac05dc33871e16100ad1a287d1e2b",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃120％分の貫通追加ダメージ。対象に気絶効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "0c1d006f9314e8d55c638f41816d2dbb51d7bdf40e6fc8799616b4a0b35960e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11161/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 추가로 대상에게 자신의 공격 120％만큼 관통 추가 피해. 대상에게 기절 효과, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1d0c5e06a01533b5ac11f69e61513338291b3dd28d862226857d3ba894eeecef"
+      ],
+      "observation_refs": [
+        "b2c1dd61cf373ef921213ec6e5b757b889b304b2bdd14e380639b8a8b8e04a22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "120",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

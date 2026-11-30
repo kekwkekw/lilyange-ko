@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c6274d447dc5e9938855902426e46e777e21a840b4b59afcd845a69f7e8544e9",
+      "source_jp": "タングルラッピング",
+      "source_sha256": "702c8a5520b88a30007a416dd356caa37fb4d23ed96f24cad1c97277d54a0053",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14211/level:1/ability_name",
+        "ability:14211/level:2/ability_name",
+        "ability:14211/level:3/ability_name",
+        "ability:14211/level:4/ability_name",
+        "ability:14211/level:5/ability_name",
+        "ability:14211/level:6/ability_name"
+      ],
+      "translation_ko": "탱글 래핑",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "702c8a5520b88a30007a416dd356caa37fb4d23ed96f24cad1c97277d54a0053"
+      ],
+      "observation_refs": [
+        "41dde152434b228490c3f45993ef4f250ff1bb8cc34c95eae6b01e2a206b58c4",
+        "604d21e17bd63b369f789580c987488b0d97f5c1d41700a4f714a9ffcbd71945",
+        "a6d84aa3134c49f747128ea2253506fbed662381c966a8da8fa79c72f8d01c86",
+        "b1efad2cd8dd145d43b74a84ed58c6cea4105028543d233b4513349e5d48ef73",
+        "c56b1aa779e14b2d7a33dc9aede9193700fc1dfae1968e3ec6c34b961352041c",
+        "dd34997139f08b46284e149fe845fcc899de339863ab339ff486dbe33e7f240b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7d4362705440181b1ed4ed1950510e394b3db0db09d9a9127506cc71992baced",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の攻撃35％×味方ストライカーの数の\n追加ダメージ。\nルナストライク後、自身の攻撃45％×味方ディフェンダーの\n数の追加ダメージ。\n※対象クラスを編成していない場合、追加ダメージは発生しない。\n[クールタイム：51ターン]",
+      "source_sha256": "9d12c2fc577c5165d3865039257e5cb134597f3c304b787127cc178140c1dd19",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14211/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 35％×아군 스트라이커 수만큼의\n추가 피해.\n루나 스트라이크 후, 자신의 공격력 45％×아군 디펜더\n수만큼의 추가 피해.\n※대상 클래스를 편성하지 않은 경우, 추가 피해가 발생하지 않는다.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3ab31f6a12fc6f48da6cf2860ee289b750f3ab930766bb0377cdc4e520a46e33"
+      ],
+      "observation_refs": [
+        "0a0143e2106780d1d848c98c822ba1b4ecea1b55b688449412bf08999728b4b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "35",
+          "45",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "276fc0059a9d2216102b7096a1d3cac2bcf95758736e18569af5f324ba9fc768",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の攻撃30％×味方ストライカーの数の\n追加ダメージ。\nルナストライク後、自身の攻撃40％×味方ディフェンダーの数の\n追加ダメージ。\n※対象クラスを編成していない場合、追加ダメージは発生しない。\n[クールタイム：51ターン]",
+      "source_sha256": "f27197185c4d0f4d0d9ad1d4a532a4974c9595c281301d3be6d74055a7d30477",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14211/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 30％×아군 스트라이커 수만큼의\n추가 피해.\n루나 스트라이크 후, 자신의 공격력 40％×아군 디펜더 수만큼의\n추가 피해.\n※대상 클래스를 편성하지 않은 경우, 추가 피해가 발생하지 않는다.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c7025ee41bf1fe93822513e4206ec7319d1a2178243ec3c3d26b4405bf047c6"
+      ],
+      "observation_refs": [
+        "2ca701bf5b64c58fb0d8b1baadae78def47a13064ed273a7f7fe97796ebcb70d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "30",
+          "40",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "76a110ec43db0c38ab22e6bdad52358af4bde50108dabbaeac28205aa424ee5a",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の攻撃40％×味方ストライカーの数の\n追加ダメージ。\nルナストライク後、自身の攻撃50％×味方ディフェンダーの\n数の追加ダメージ。\n※対象クラスを編成していない場合、追加ダメージは発生しない。\n[クールタイム：51ターン]",
+      "source_sha256": "64fa0aaeb056822eb8ea2b726463423a8e22fd9be7719d4962ccd2b62c1cf201",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14211/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 40％×아군 스트라이커 수만큼의\n추가 피해.\n루나 스트라이크 후, 자신의 공격력 50％×아군 디펜더\n수만큼의 추가 피해.\n※대상 클래스를 편성하지 않은 경우, 추가 피해가 발생하지 않는다.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3ab31f6a12fc6f48da6cf2860ee289b750f3ab930766bb0377cdc4e520a46e33"
+      ],
+      "observation_refs": [
+        "6c34e6d99bf00af647f8b333629885ea480e6f9635eef1a57bb223a3615a81fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "40",
+          "50",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "38b21a2f73af9725c1c41d30116eeebf253ac14f94758290961b7f9e44d6b645",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の攻撃25％×味方ストライカーの数の\n追加ダメージ。\nルナストライク後、自身の攻撃35％×味方ディフェンダーの数の\n追加ダメージ。\n※対象クラスを編成していない場合、追加ダメージは発生しない。\n[クールタイム：51ターン]",
+      "source_sha256": "73091e63a21eb0ac40b228a583616ab335c448383313a80101b35bcd6662a135",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14211/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 25％×아군 스트라이커 수만큼의\n추가 피해.\n루나 스트라이크 후, 자신의 공격력 35％×아군 디펜더 수만큼의\n추가 피해.\n※대상 클래스를 편성하지 않은 경우, 추가 피해가 발생하지 않는다.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c7025ee41bf1fe93822513e4206ec7319d1a2178243ec3c3d26b4405bf047c6"
+      ],
+      "observation_refs": [
+        "9ea6c57820cbaff79c713c8180141c675830fef8f113b6512f837c609e9bcd15"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "25",
+          "35",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ac5f969fbbadff5d113a5ba34ef15c1a3db135e802956b88dfa17a16559c8412",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の攻撃20％×味方ストライカーの数の\n追加ダメージ。\n自身の攻撃30％×味方ディフェンダーの数の追加ダメージ。\n※対象クラスを編成していない場合、追加ダメージは発生しない。\n[クールタイム：51ターン]",
+      "source_sha256": "10210273564172b4143720375ea3b34a34e6a43c95babe3eb6b3197010147cfb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14211/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 20％×아군 스트라이커 수만큼의\n추가 피해.\n자신의 공격력 30％×아군 디펜더 수만큼의 추가 피해.\n※대상 클래스를 편성하지 않은 경우, 추가 피해가 발생하지 않는다.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "be8bb6b4deedeef9994e6dd899ea0321c21f0be5474a83d42af70ed47a4f25bb"
+      ],
+      "observation_refs": [
+        "b8bf0d332a5193b5fd6169a588a3d622f10b91044330cc9cc2c140f5713effaa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "20",
+          "30",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "573773925ae1ad0a0b21c9d8b8ae1b8929e320af9826d470c2aa4d06df34eebb",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の攻撃22.5％×味方ストライカーの数の\n追加ダメージ。\nルナストライク後、自身の攻撃32.5％×味方ディフェンダーの数の\n追加ダメージ。\n※対象クラスを編成していない場合、追加ダメージは発生しない。\n[クールタイム：51ターン]",
+      "source_sha256": "d562412cdc0519049d2cca1bdd60410ecafaf9e3da9fc2b2e01203107987ec6f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14211/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 자신의 공격력 22.5％×아군 스트라이커 수만큼의\n추가 피해.\n루나 스트라이크 후, 자신의 공격력 32.5％×아군 디펜더 수만큼의\n추가 피해.\n※대상 클래스를 편성하지 않은 경우, 추가 피해가 발생하지 않는다.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7c7025ee41bf1fe93822513e4206ec7319d1a2178243ec3c3d26b4405bf047c6"
+      ],
+      "observation_refs": [
+        "ca0131475006d5171436a43d1799676926700b47d1829eb6d2ed9da039d9a4ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "22.5",
+          "32.5",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "72333523f384bd6d85932fd2e595bc57509c157256b9db4b4cd83f88d1f577e3",
+      "source_jp": "魍魎参り",
+      "source_sha256": "5815f98ca698b29f67133b068d39b14fdf784ac76cd1f90d31a9a7110165b33b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16021/level:1/ability_name",
+        "ability:16021/level:2/ability_name",
+        "ability:16021/level:3/ability_name",
+        "ability:16021/level:4/ability_name",
+        "ability:16021/level:5/ability_name",
+        "ability:16021/level:6/ability_name"
+      ],
+      "translation_ko": "망량 참배",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5815f98ca698b29f67133b068d39b14fdf784ac76cd1f90d31a9a7110165b33b"
+      ],
+      "observation_refs": [
+        "4b1757d4284ea745510c0846d1b8fb92099ea84298d86536a300d17882039796",
+        "7cb0b825c2d9a293cea93f37a199c58007606c0e2a41b83278c0cfbe3ae9fd34",
+        "8ad044125fe42e3de42e1cfe797401a5732326e3040a1c6e2a5debbe5e179fc9",
+        "d36a6050fc8b146f733f0f5bee4b5b54f4cc89f77b3abe00d193d89c4ff53d1a",
+        "e4b137cdbac3ddc5570f4a34ec0618f0aef9947f28b3cc842e022e31fd23c73d",
+        "eb1477b80e9c09a7eb441f129bcfe8259aa4103ba7a5f2aa3c8b444bffb78dc2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a2e25e37cc031d2574e2f75989df3f9e67501d85d4ef36bf281bbc87254a5e88",
+      "source_jp": "ルナストライク前、自身の攻撃+16%。対象の会心耐性-14%\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の攻撃×会心率×110%の貫通追加ダメージ×3回。\n\n[クールタイム：45ターン]",
+      "source_sha256": "d055a9e1bf696c73b121cd9118d51ea40f84fca2814c4de7fbc0bc42186aecac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16021/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력 +16%. 대상의 치명 내성 -14%\n적에게 자신의 공격력 160%만큼의 피해.\n루나 스트라이크 후, 자신의 공격력×치명률×110%의 관통 추가 피해×3회.\n\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d6e74ab477816b6d18fa1671b5673f31af5ae48d96de6ab77de83d34e523880"
+      ],
+      "observation_refs": [
+        "2cd52f6d06bb8cdc531344636b528bc1dc60785130b079b3051b275de6a6fd02"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "14",
+          "160",
+          "110",
+          "3",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a9c5a1f6ff45ea06cb47f51ece0f617439559f050c76c55fc457bcbd2e5bc357",
+      "source_jp": "ルナストライク前、自身の攻撃+30%。対象の会心耐性-22%\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の攻撃×会心率×150%の貫通追加ダメージ×3回。\n\n[クールタイム：45ターン]",
+      "source_sha256": "8d874e3cc1cd89f6643b5b6f77594410724164c20595ab840417893948909437",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16021/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력 +30%. 대상의 치명 내성 -22%\n적에게 자신의 공격력 200%만큼의 피해.\n루나 스트라이크 후, 자신의 공격력×치명률×150%의 관통 추가 피해×3회.\n\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d6e74ab477816b6d18fa1671b5673f31af5ae48d96de6ab77de83d34e523880"
+      ],
+      "observation_refs": [
+        "961cb84004a5fcf8f0c30a1e2e10bf35f8a651b25d7401ac8de145247fa6413b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "22",
+          "200",
+          "150",
+          "3",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e80f350638ab3f2be65e7cd7580ec603eb2dd5bf5375a37ebdd306b80a078f0",
+      "source_jp": "ルナストライク前、自身の攻撃+20%。対象の会心耐性-18%\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の攻撃×会心率×130%の貫通追加ダメージ×3回。\n\n[クールタイム：45ターン]",
+      "source_sha256": "280ca76c36c86a932c327744e9b849dab40bea01df38e8a5ff5a2b11d41b375d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16021/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력 +20%. 대상의 치명 내성 -18%\n적에게 자신의 공격력 180%만큼의 피해.\n루나 스트라이크 후, 자신의 공격력×치명률×130%의 관통 추가 피해×3회.\n\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d6e74ab477816b6d18fa1671b5673f31af5ae48d96de6ab77de83d34e523880"
+      ],
+      "observation_refs": [
+        "98e3a8131e0dea0996af74ddf3b07c380920153872945bc8197f1f2317caefca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "18",
+          "180",
+          "130",
+          "3",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "11f65e2917028ea5c295e09bfaf8fdf9214d3f6519635a5a89f1ab03645cf8f9",
+      "source_jp": "ルナストライク前、自身の攻撃+25%。対象の会心耐性-20%\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の攻撃×会心率×140%の貫通追加ダメージ×3回。\n\n[クールタイム：45ターン]",
+      "source_sha256": "aebba46d0a6c5e8d6f58fe32fc16f270137d6b795a2c777f316cbb771c5f95a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16021/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력 +25%. 대상의 치명 내성 -20%\n적에게 자신의 공격력 190%만큼의 피해.\n루나 스트라이크 후, 자신의 공격력×치명률×140%의 관통 추가 피해×3회.\n\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d6e74ab477816b6d18fa1671b5673f31af5ae48d96de6ab77de83d34e523880"
+      ],
+      "observation_refs": [
+        "a17142754c3f68f036d92bced5fd8b7b3a8d1f45f029a1ba0a6a9ab53793f4ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "20",
+          "190",
+          "140",
+          "3",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f1336068248b57c0bf5e54dac5479db1a7c6e6b7187d93a19f446e6a698dce69",
+      "source_jp": "ルナストライク前、自身の攻撃+18%。対象の会心耐性-16%\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の攻撃×会心率×120%の貫通追加ダメージ×3回。\n\n[クールタイム：45ターン]",
+      "source_sha256": "4d0ef65fa0885783947468df3856e734391b6b51489203fddf272f9eb3e1c570",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16021/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력 +18%. 대상의 치명 내성 -16%\n적에게 자신의 공격력 170%만큼의 피해.\n루나 스트라이크 후, 자신의 공격력×치명률×120%의 관통 추가 피해×3회.\n\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d6e74ab477816b6d18fa1671b5673f31af5ae48d96de6ab77de83d34e523880"
+      ],
+      "observation_refs": [
+        "d8de6f9ee0bcea91b0d767757ff2c8807c5b350e3999aef37e42cb0f07dcebf1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "16",
+          "170",
+          "120",
+          "3",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab9aa522dcb4d1b4c5debfa75317a207dc0d6b84422fffc608602697cd21a29d",
+      "source_jp": "ルナストライク前、自身の攻撃+14%。対象の会心耐性-12%\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の攻撃×会心率×100%の貫通追加ダメージ×3回。\n\n[クールタイム：45ターン]",
+      "source_sha256": "0d3b54c898c93ba06d57ef87de9df52cb5b41e084b427b37e01534239938ea75",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16021/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격력 +14%. 대상의 치명 내성 -12%\n적에게 자신의 공격력 150%만큼의 피해.\n루나 스트라이크 후, 자신의 공격력×치명률×100%의 관통 추가 피해×3회.\n\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5d6e74ab477816b6d18fa1671b5673f31af5ae48d96de6ab77de83d34e523880"
+      ],
+      "observation_refs": [
+        "eec91dbb74d0c323ea9f279c151af3aa94a70c7c76ac3557d8435d0a6a8641fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "12",
+          "150",
+          "100",
+          "3",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

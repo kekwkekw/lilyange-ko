@@ -1,0 +1,1031 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "56e8403f091317f97323237f8b8363f1890511e89cde053a34c3687d75db8d74",
+      "source_jp": "競い高め合う獣人たち",
+      "source_sha256": "362fd01ebd57919ece5d33102f0e5c2a626997431d059028c7ae3694f5b4c66c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15392/level:1/ability_name",
+        "ability:15392/level:10/ability_name",
+        "ability:15392/level:2/ability_name",
+        "ability:15392/level:3/ability_name",
+        "ability:15392/level:4/ability_name",
+        "ability:15392/level:5/ability_name",
+        "ability:15392/level:6/ability_name",
+        "ability:15392/level:7/ability_name",
+        "ability:15392/level:8/ability_name",
+        "ability:15392/level:9/ability_name"
+      ],
+      "translation_ko": "경쟁하며 함께 성장하는 수인들",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "362fd01ebd57919ece5d33102f0e5c2a626997431d059028c7ae3694f5b4c66c"
+      ],
+      "observation_refs": [
+        "1a36ee3cfa90c224b036b7c08cb76ecd79f236424280cdd006e8fdd5e586e441",
+        "1bf42516ff0ad77660eb30f216a3c5046a433873a68e34ce860a7578a4970f55",
+        "227c5fc7feeb8d2f112113c34681873ec5754e93423e388fa9678aabe28da021",
+        "32019eae0d975b3bdce312cf40061addde470c3e26614d2be5790093e558ab9d",
+        "577242336b473a2c7ed735f76365378120ae85e89ad20b298eb2dc8213259b26",
+        "7658b53815e8409399f76b3879ccdcc049304453b87d76053db9969b4d4182a1",
+        "7c9cab252bdefca9c5a978dfe733f6266421e3e12ad4a504edf58999c1545d9f",
+        "cf9f4f36b60f0c3bf57527cbd1b56b07565bcdae2c56506bd54200c57dd8963d",
+        "d518ef2b32927271e5f6abfe90e70d44a9f2f628808598c74f76ff30046314c5",
+        "f95a16e3c65947a15f0ebdaae8a7986f9de7f6515c7f9eb5b7ae8029ecb4f35c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f8d720a37dbfb82855adccc5e3b4a3f266bde3596dd917f804efb49bbe2fac01",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。15ターン継続。",
+      "source_sha256": "b9cd56a5b2fa27cda76ed7f3fc1d0df18ff5f95a2864a01432ba93b662f31923",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "032a3081f3092258c7d2d92020a5bf43354b08bebc6c12dfdc5c9ea8e6276a91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7744ea55647a963922a5dafa817a4af150974917256880e8b886ee6ca4f85249",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。28ターン継続。",
+      "source_sha256": "f7efd6a20a6e66e08323278039f2910dc3983b92f8741ba820ad61ae040f6b1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 28턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "5464bd84050e11ac9548cc5a1e891098132a353d1db81f179708ce01a1d9ab54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "28"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2104b29ec65444e29dccf20e45a9c5fe544911389ab4dc1499770314c13ee1d",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。16ターン継続。",
+      "source_sha256": "c0e5ca8dcee6e0d75819f7814299b41b656a8fc3e2c560efd61e44d8428428d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 16턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "4e4992419b420d49c06255db66a51437cd4e886581ac284fd7522439ee76446b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "16"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3db164b567443a36a218c8ba149762fdc55674edce00d11e640b3f0cc11412c",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。26ターン継続。",
+      "source_sha256": "3d7b9acfaa464fa7a5e83b21c35bfa450c38d3476b28abfda650223b85ebb97a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 26턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "abdc00a82915f0f04d4f5ad1252d95da5a556d78caa7029468d99f02874dc392"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0e25b24b1c2b59925534decc623772c37204adb107d8e145c507dc760339a7a1",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。22ターン継続。",
+      "source_sha256": "bbaaa2004a86d7f492cdbb66a4f90a092fbcc9231d709590a119cd2db40e1854",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 22턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "b27a48bbf8827aa471b8149c72125b251da4b3a18a4ef764089f63861072597d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "22"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d4002c3d0e1f5352c51b6738f10d42f1ebce91eb10f3ce4dd5c55dc2e5a8c4b3",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。24ターン継続。",
+      "source_sha256": "3ddfad71cc8ee9388f31cc4cfb50928b43049beeb5cdce8d8adfee373ca81294",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 24턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "b6797083870b748f1fd9f931523d04b5272d9909126765b3812a2088f4afffcb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7925833c27b512b4703dfc737a273029a24b450dd022e17ff517297b2173160f",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。17ターン継続。",
+      "source_sha256": "b7f7988c2aefcc71b1e6ad6cbfabc515efcf8c1b93847a11da2288c4ea3de2bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 17턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "c986ce02667ae5e6d2f3910358f0d41533cce037f3eb51c692f9d707ea46ae88"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "17"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b0403f93f93179e3138375af81f512c46780835b8955fe7a54b2d5e9676a908f",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。18ターン継続。",
+      "source_sha256": "22e840ff8be3871117b074d3c13e8c1b9d92625b808eeaeb78ba30cd99618a0f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 18턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "ed705f976aac6cb6ec75d922da08a6b6a1be3157cda8784a9376146960cb1950"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bdea7c15a5e1a8157d7775ad493a02b262c0f156dbac93dc049fee38cf9c14db",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。14ターン継続。",
+      "source_sha256": "a8f41e40b3b00a744a8a8a9708e502cd2bee20d4f350a36a8bcfb580e90a62e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "f4f383e306b5c944a98954f307759e783466f4a7d8ac79beb0c2965633c4f3b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f7f66407e3024f61087f116cba3e63f58c7c56e1e4d2025bd226ac8a80e08a8e",
+      "source_jp": "戦闘開始前、味方ストライカーが5人以上編成されている場合、\n敵全体に暗闇を付与。20ターン継続。",
+      "source_sha256": "02a66d3f2d93d38a3f2075d0c4844f43cae7242c064aad94c55f71e35524e1de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 스트라이커가 5명 이상 편성되어 있는 경우,\n적 전체에게 암흑을 부여. 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "98dbe770a4dd6da1d4e8789407ab6190b6d8fd558dae4eaa8c31e70f54985ef9"
+      ],
+      "observation_refs": [
+        "faab11ac68fa8cc3a11ca031ed32bb39b1072c7db8531d021f41c381bbf86aa5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "715d5f6f17af3361ed85ac5b2c4d20c74bf33fca186c9b0805bd7d8b44f487af",
+      "source_jp": "暗闇付与",
+      "source_sha256": "eccf417482aa9126b6da0cbcfe26265d46a3988bcc24cb408f68ddbc9a1145ab",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15392/level:1/effect_name",
+        "ability:15392/level:10/effect_name",
+        "ability:15392/level:2/effect_name",
+        "ability:15392/level:3/effect_name",
+        "ability:15392/level:4/effect_name",
+        "ability:15392/level:5/effect_name",
+        "ability:15392/level:6/effect_name",
+        "ability:15392/level:7/effect_name",
+        "ability:15392/level:8/effect_name",
+        "ability:15392/level:9/effect_name"
+      ],
+      "translation_ko": "암흑 부여",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eccf417482aa9126b6da0cbcfe26265d46a3988bcc24cb408f68ddbc9a1145ab"
+      ],
+      "observation_refs": [
+        "0aebc88e23858f8e7beebe9e72727cff54e5d46d5dfb2bd0705f9ca631d12490",
+        "1345a050c87b00e3d3f6bf8b0ae1f67c0699f3621f51e5c421b808a8ac7c5fb9",
+        "219530fd5665052e2213e4d276d4042761106f2d9bda583cb1788b04acb3143a",
+        "5bfa30659466817ad5529c6641804ac66402bd07c404835c2b4726021e6a5790",
+        "633a1e337d299225895297eb868daba3ead7b5429743a098ecc33abcad740790",
+        "a20f7dfbe3fc23991cf2812130330663e22163401719a36fed2c0df01684208a",
+        "d4f4bbcf043f694c5d5d105d0973a0dcbce80d593f8d9f27c3d5c25f42963049",
+        "f568afa181416057df7b58bb6aff0add465c92ddd388ff691cf0f08482a9183e",
+        "f6f79f6cafd87dd3c4ef18cbb1c223a89742e0570d68cd75d488e56fc7d2fe20",
+        "ffaa49c5b9857723fd4e520ee5e077f3401a6e3f3e1ffd60f23b53a3cd9c486d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "678f6a03689e6d2dbc938342d86fb64ed71cef8bda6dcc3e0a65bd11436827b8",
+      "source_jp": "通常行動前、味方アシスターが1人以下の場合、\n味方ストライカーの会心率+7％、攻撃+15%。10ターン継続。",
+      "source_sha256": "2f69bab11c5b50f48f94e306851db308d992f2f40ba27256a8f482e73542cbe3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 1명 이하인 경우,\n아군 스트라이커의 치명률+7％, 공격력+15%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "006b35597d52e2c3d67437432d723bb13f7c7f797596b05f66807a3664ab5884"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "7",
+          "15",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f3cb89defd00e2e06af9f8c80b9e9009d0c2ccf3ac1a8b45ea7a0a78f92f9178",
+      "source_jp": "通常行動前、味方アシスターが3人以下の場合、\n味方ストライカーの会心率+14％、攻撃+30%。10ターン継続。",
+      "source_sha256": "17ae4245503ae649ec6dfcde8c95bad447fadf0513628bf7965bd622acbe86dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 3명 이하인 경우,\n아군 스트라이커의 치명률+14％, 공격력+30%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "310dfbe4b0210d76f813a887c616175694c1b320160ddcd25b36303f11b065dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "14",
+          "30",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3fa256f30945d9b0317fd3696eac7ac166193446e9c2353253f8979d930cd455",
+      "source_jp": "通常行動前、味方アシスターが2人以下の場合、\n味方ストライカーの会心率+13％、攻撃+28%。10ターン継続。",
+      "source_sha256": "bde6cc9bc581f6b013ccfea876cd48fe67ad67e070250fc0b4894d2fdd538f71",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 2명 이하인 경우,\n아군 스트라이커의 치명률+13％, 공격력+28%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "1255e5dad57ba6e9ee1a44d2b367574018fc0090e9010fab2f5900a8ea11861e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "13",
+          "28",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "700db09de69ee8290764eb62b65b990f3c42641a5202778539dce385cd9bcd81",
+      "source_jp": "通常行動前、味方アシスターが1人以下の場合、\n味方ストライカーの会心率+8％、攻撃+17%。10ターン継続。",
+      "source_sha256": "979fb02b7060954612df1658984436a3fa1dba3eb6b663a2d95344ee2c426b81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 1명 이하인 경우,\n아군 스트라이커의 치명률+8％, 공격력+17%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "43823e1f442629c3b1eceb9f2f29395adf836116ea9914ac271740b7abd5e347"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "8",
+          "17",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a09340815535f0c736ee36efc2903a5c981f2f3bf2529cfdebd854cdbad6ef90",
+      "source_jp": "通常行動前、味方アシスターが1人以下の場合、\n味方ストライカーの会心率+8.5％、攻撃+18%。10ターン継続。",
+      "source_sha256": "12ca977c2574cb9a00f07ef6118598b2cf78bbe6516d60817f6e8a6c25a22af1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 1명 이하인 경우,\n아군 스트라이커의 치명률+8.5％, 공격력+18%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "5e9703e480ec1d11164800b87f3b720df6b393a2fc748bc8bcc5bffb68236aea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "8.5",
+          "18",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0caf207608c22c3083ea736e9136823b51fe2455d66551a2ab136d04f68d6aa",
+      "source_jp": "通常行動前、味方アシスターが2人以下の場合、\n味方ストライカーの会心率+10％、攻撃+22%。10ターン継続。",
+      "source_sha256": "566fcfec8e57d8d03686e2e73f0140745dc522b6c622caf23f964bc67d08070a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 2명 이하인 경우,\n아군 스트라이커의 치명률+10％, 공격력+22%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "a480df3c2177a8f343e484c7613867057e83557e67536a9a495042b7f3e453c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "10",
+          "22",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dd9148c7994335ae5d6d2e81699635837af069933cfd4bfebf4326ed8a81c797",
+      "source_jp": "通常行動前、味方アシスターが2人以下の場合、\n味方ストライカーの会心率+9.5％、攻撃+20%。10ターン継続。",
+      "source_sha256": "fdcbfe1aeecd291e1f4557121ae4b4c71cfabfc4d21c4af4844f63d839cd4283",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 2명 이하인 경우,\n아군 스트라이커의 치명률+9.5％, 공격력+20%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "ae6d770db6197e7908bf3ec2314878c5ec36b74c672348921f319b7d88b485ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "9.5",
+          "20",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5e4da2003e24fafe654a35acb35d90a357061596f27ac0842f9eec7a444f620e",
+      "source_jp": "通常行動前、味方アシスターが2人以下の場合、\n味方ストライカーの会心率+11％、攻撃+24%。10ターン継続。",
+      "source_sha256": "b2ec9982b957289a3d0d459304d6082f74db2615ab6a278544526f724faf9c24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 2명 이하인 경우,\n아군 스트라이커의 치명률+11％, 공격력+24%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "bbb69f09f6cfcd873a2072c599d58d81e6625c8b3e37e08dada37fa881b80491"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "11",
+          "24",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "308bfb24a92ce2307cc0740b5816654626d0864a851a4a8effd69a1084476ef9",
+      "source_jp": "通常行動前、味方アシスターが2人以下の場合、\n味方ストライカーの会心率+12％、攻撃+26%。10ターン継続。",
+      "source_sha256": "6f14df20c74e80eb0664f3002c5a641c22f855027d726bfee1d2dfff0de4241f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 2명 이하인 경우,\n아군 스트라이커의 치명률+12％, 공격력+26%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "e9243cfe058259cb80ee5dc6c86dce03c829580dfb5fe1e37b4c40d1de692ef9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "12",
+          "26",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10121691624a8e30e694201ffa131293f230504b42c99fc7ff1bdd3ddf63916e",
+      "source_jp": "通常行動前、味方アシスターが1人以下の場合、\n味方ストライカーの会心率+9％、攻撃+19%。10ターン継続。",
+      "source_sha256": "a98e37e18f935467e7846fe3a42c2ca73bcbc3abfb1193a1ea3f7ee5255deb27",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아군 어시스터가 1명 이하인 경우,\n아군 스트라이커의 치명률+9％, 공격력+19%. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd0146e6a92f7451fa65aa011e6abe36131c9591638550063add06eb4b04c85c"
+      ],
+      "observation_refs": [
+        "ff19e27e888b94f4d34497da41617f6d77716ad4c02a719f88e1053b83a42e64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "9",
+          "19",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "284086bb569d8d2b7a9e58d7c885d290b141cbef89ca02f7dc518f30496a5137",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×40%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "c2f480f3691177285ef1b8fe3bc9a272d0b01bbe66bd1df5a9bc5ec8027a6f3e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×40%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "004d874575c7c33e91ea620cfc03952a898efb3db9a4d7d3df7c70d65d11f384"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74fb3503856f6fe2101ea89a4ea7a839aa64fb17931e36f34673a8d74835738f",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×55%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "13d8a358858b28658164afec715eb30ff325941491d99e5727e8644e52af0fe2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×55%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "2d53eed58ebc26444d65842fd088dbd8aa7dd90e3b61808df7f4322beaeaf017"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5b0d0f36a0a1d3aa5cb972e5477e32d14c6aaa894136c842fb27e3fb9fe2b0bd",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×70%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "48555b5bff81a6c5d92138ed5b63c16406b6fdd8cfc858a8d414b862609f8a99",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×70%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "7188bfbfa275e47cf788eea243b4036ef70369ac78a7d1acc059b9faa78e2e2f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d99c73da29b57c707dc7f06d9adebc94e97d3a1ddf72a5ed34d9556076de393e",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×48%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "0aea94df45faa0edcc8f37f0c2803a2e60efdfebc575d7c46f5ba15df815b9ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×48%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "94d1a5c01b36ecffa4a6d6e7fe7e9fa8980871b5106061976bbb0550ab5cfbcc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "686b6e152e1f6e7fd4f4634a5ea3a5542f2df92f269458375d05a29c9efe1212",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×46%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "e4a206efb7f004a4ba64d7ff373b8e6db8207eae14ca5777b20b2e346eca13b9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×46%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "a1d260769421df0df284464a358ba21b7a34a66d6b9503cd452d683f850402d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9e13105e442875ef58f2fb454c21d8bddd0a0971efe8b8aa4655af58cfefb11a",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×50%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "437819d2d6c7c4e0451495a6cd75235d9f5e6d26ffa989b65b7cc1d54c31a417",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×50%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "b777ceed969ab981ff565ac345491aa890a42c756ba2fbc8bd9222af93d5a7d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "91fef18572032915b2fce6d83eec2624c5aefdf4c7568fccf409740db5bc7252",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×44%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "11d701e35cbbb3b20f99a9d9e8eaf925b2427ddb2893a77b6b535b5dc45f8a76",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×44%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "d4139650077942777157a725e4af23f13bbea579f63c33572da81f5fdb34dbd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bc68679227f1cf83c0f54c6a14ea1637ee7ab1614897f738c6435117b6a095ff",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×45%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "efb13fee4a61e6737237e914d111f832d673145b7377620cdd2e441dbf84d396",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×45%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "e06e4997ddf4fb90e6d3be61329933c08dd8168e7c16054d1ef1d849fd4e4267"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf6e189040fd2c8aea93e1dcb07f3f75e5638ceeb68770d539a816b5a9301c1f",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×60%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "bf90cb42fb809cec689958577a6de73abb16044268d940b3a59cbb2af36de523",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×60%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "ef473d67b05288f7b1de1f24dc5c1a4069feb62eb5d83090c937df3d55bb98d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9ab37743ee373f59f790cc588c244fdbd0e76a4d4253d636fde873f7478206a4",
+      "source_jp": "通常行動後、攻撃対象に自身の攻撃×65%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+2回。",
+      "source_sha256": "3dee7971be261a4eaade7a03f993048fc4d17e13963467fbf131ceaee5664346",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15392/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 공격 대상에게 자신의 공격력×65%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+2회.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6590cd0bd17bf8ddea71a5ee3ab24523f5ef019f990ccc12b5cd3f049651832a"
+      ],
+      "observation_refs": [
+        "fc596e225beb7ae2909adbf1ae952c44a527c60ee898fe46fe84a76e157cdb22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ad3c51e5e403a32abd036c2eb07d4a877ca9c9272e667b17bd128460aeb49e97",
+      "source_jp": "追加ダメージ",
+      "source_sha256": "74bc490cc0c99d773d22387bcd0eaaa13f4acf2f57b474edd7395ecf3b7cca24",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15392/level:1/effect_name",
+        "ability:15392/level:10/effect_name",
+        "ability:15392/level:2/effect_name",
+        "ability:15392/level:3/effect_name",
+        "ability:15392/level:4/effect_name",
+        "ability:15392/level:5/effect_name",
+        "ability:15392/level:6/effect_name",
+        "ability:15392/level:7/effect_name",
+        "ability:15392/level:8/effect_name",
+        "ability:15392/level:9/effect_name"
+      ],
+      "translation_ko": "추가 피해",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "74bc490cc0c99d773d22387bcd0eaaa13f4acf2f57b474edd7395ecf3b7cca24"
+      ],
+      "observation_refs": [
+        "09f3a3c4998c7d0a07f1990f357c3d79390bea602df934d16d53b07cfc500344",
+        "0c057d72d6416f83efdfb254ca397f4885bee8ff86c0699f8aff63fc97e4541d",
+        "12a29b96443520fe1a09c88fc0c0c12eb5cd0673bc868d8d0c019b894ffa06f5",
+        "2c0a0991f61160dcc829c88f499530fd3c786d7f702b19ed478bd6bdd3db77c9",
+        "448d72e458aede3170aec17f7672973502255f8dff71442919860f300596fd4d",
+        "5d0320dc989b5ccfda41e21fd648454b2562e286530c45b39b42321a5bf9fc44",
+        "9a3ba0f11ebdeac75c62abfbc8cd4962983e491b0659b2d5a8012433bde84baa",
+        "c2143df1ddf05debb7b1c7cdbdbd4502c8b92b9cee8cb8cb7dc85875ee8a5cc5",
+        "cd1b1d908df213a6188dd2ed1b788457bfa47beb5122b89dfa72095132cfd633",
+        "dfb67774e5474927dc5b98927aba8035e726bf051e5fc22b838c1010a4c9d399"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

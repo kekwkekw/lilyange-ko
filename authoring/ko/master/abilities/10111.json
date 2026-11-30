@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c8c40e506adb74a3313f6a3e5569c1987c8d7dfd1b0dd937534deed3a69c784f",
+      "source_jp": "あたしに任せなさーい♪",
+      "source_sha256": "f0c00e6add166529f7c3f7a9c31b4482517e63f09900167ff061af7f2f9399a6",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10111/level:1/ability_name",
+        "ability:10111/level:2/ability_name",
+        "ability:10111/level:3/ability_name",
+        "ability:10111/level:4/ability_name",
+        "ability:10111/level:5/ability_name",
+        "ability:10111/level:6/ability_name"
+      ],
+      "translation_ko": "나한테 맡겨♪",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0222e3d91ac0f9ce938d41bf50755b7ea07865bd5e0f79237de693eba8d64f0a",
+        "21ee618b0a7ea128d19c101eb90d599edf27d412795ec6c7a8186804e2e90768",
+        "2dfabe840e347a3f5125e449ba397502044086c12ca3705a50edb3c9cc45b12b",
+        "61a74952d87bd661dae888903476bb52c7226fddb4949478ded98fd9e39b2606",
+        "8edb141406f4c7efe4eea3399df87011c4983a15b2c58d90432ea298268166da",
+        "a48815c9ec26d71aa2c1b1d9a339f9088aecc94ff8d1cf63a71ca1c5b61b987c",
+        "e78fc9395b2a6d1d037eedafa80c3ea1097a7ebe186c07046e4784253d6ee875"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5734bb62d1e96e25ab24adb2b8f240a3cb931d876e31dcb61bb4b0f8969ed336",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃18％分の通常追加ダメージ×5回、気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "77f15d7bb857509344e9e48da0436bacfb6a282d7bc6b32e9a669a021a51ff18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10111/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 공격 18% 일반추가피해×5회와 기절, 5턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2be970e6bf768407b28a9e32302df5200dbf2e7084f06638a0dcd81ec851e43d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "18",
+          "5",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f430cb01da08146490e62689b12f8f778593a1edf7ff5baecac2eccd1e87968d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃15％分の通常追加ダメージ×5回、気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "1db67cf50e8f5e8f8b0cce56eb3a120786b4dc7698bb156c060e89656b062206",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10111/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 공격 15% 일반추가피해×5회와 기절, 5턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b04d4708e272a14db7ea3905139ef4c64701cd1855379f23e73c1c24260970d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "15",
+          "5",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "db2ed8b52768f3373ea98aaaa2fd0d5ca30b9e312c0c2838eb4c2bea62e4fcf5",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃24％分の通常追加ダメージ×5回、気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "e9215ace6d3366110a482b41fc8c3847c4c9726b901475dfce3ff64d5e5f7c1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10111/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 공격 24% 일반추가피해×5회와 기절, 5턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8e457160ffbc5dcc4d172a30f6b3ab174cb542a2c0999dcd6ecce08ff6fd0fcc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "24",
+          "5",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6dabb8d3fb65dbb6a11c3fb47b4cb210b0c70befa9812031df978cc8169a551b",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃21％分の通常追加ダメージ×5回、気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "56fb75f0585d286e81f1dbda40e7d1a05ede3b3b520aad211bf0cc26c45be92d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10111/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 공격 21% 일반추가피해×5회와 기절, 5턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "986cc829070e1adc3fa82980c558930cd8fc2a729dc8bfc70c80ca055ee03911"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "21",
+          "5",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f1e1a834367e618e9594c6115a666667e16f8eb02c40e68f483d288ba194953f",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃27％分の通常追加ダメージ×5回、気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "b0dbed0072da48931c951b7b9688ede14f70c094d42e848225b91ae3483a6a79",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10111/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 공격 27% 일반추가피해×5회와 기절, 5턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9b48a2bc3d62df9443b4984ca1c98127ebbb310cf2a3a51d4b432da2c3826e22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "27",
+          "5",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "05382c391a84778889ba46fc589d1dcaa2ad524836c5900a5176873cb5cf5972",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃30％分の通常追加ダメージ×5回、気絶効果、5ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "95712af9fdac9bf5472b1bcee92bbb1e59a57afb403112aeb8cefbeb8c2cfdfe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10111/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 공격 30% 일반추가피해×5회와 기절, 5턴 지속.\n[재사용대기:35턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a7672302454b0b5f6bd574f65636a884249e1f272ec5e20fbff35f2f4ed71c3f",
+        "bb481807378b542fb1d1297868c74b0f10c1e2943d691378c9381088f37a26a5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "30",
+          "5",
+          "5",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d6c1261c5ce2e77ff22a80a8806c715d870550249e0b22a82d99559ecb3359c2",
+      "source_jp": "あたしに任せなさーい♪",
+      "source_sha256": "f0c00e6add166529f7c3f7a9c31b4482517e63f09900167ff061af7f2f9399a6",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10111/level:1/ability_name",
+        "ability:10111/level:2/ability_name",
+        "ability:10111/level:3/ability_name",
+        "ability:10111/level:4/ability_name",
+        "ability:10111/level:5/ability_name",
+        "ability:10111/level:6/ability_name"
+      ],
+      "translation_ko": "나한테 맡겨♪",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0222e3d91ac0f9ce938d41bf50755b7ea07865bd5e0f79237de693eba8d64f0a",
+        "21ee618b0a7ea128d19c101eb90d599edf27d412795ec6c7a8186804e2e90768",
+        "2dfabe840e347a3f5125e449ba397502044086c12ca3705a50edb3c9cc45b12b",
+        "61a74952d87bd661dae888903476bb52c7226fddb4949478ded98fd9e39b2606",
+        "8edb141406f4c7efe4eea3399df87011c4983a15b2c58d90432ea298268166da",
+        "a48815c9ec26d71aa2c1b1d9a339f9088aecc94ff8d1cf63a71ca1c5b61b987c",
+        "e78fc9395b2a6d1d037eedafa80c3ea1097a7ebe186c07046e4784253d6ee875"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a2477398339359eaa9e791607e50dc71e09ab12ba329522e59e5558c413f40b3",
+      "source_jp": "スイープ・レインフォース",
+      "source_sha256": "ebfc6e40b5b77e4608b81955678d01aa3392587adf376a5cf5fba7c9d6203ecb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15211/level:1/ability_name",
+        "ability:15211/level:2/ability_name",
+        "ability:15211/level:3/ability_name",
+        "ability:15211/level:4/ability_name",
+        "ability:15211/level:5/ability_name",
+        "ability:15211/level:6/ability_name"
+      ],
+      "translation_ko": "스위프 리인포스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ebfc6e40b5b77e4608b81955678d01aa3392587adf376a5cf5fba7c9d6203ecb"
+      ],
+      "observation_refs": [
+        "61125fb095f2df6242355297e8d98b5e66df311c58a4897a8b939c1c291ebd82",
+        "76fcc2113dbdf627b331510a02d2a017f87488d9e5846df389efcd3946042696",
+        "7736bdcaa829718056ce5b7ead80a052365b853dfee3f9bd1e1e101409276945",
+        "ba3775688dab2407f6ef512b8b208eb34fcbaefde0e1cefb7d746b5449440031",
+        "c5dbc309503e504b03e46a46c503b470415e223f53d38ddbfd3f3412587fbb7a",
+        "f11fe5fba94f77c710b95ceb359efcb1eb6a5ead50ed5676959c2786e6543bdd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "92c8988d21213128ca0bb45e6e175cd4d4dd7a3779382c9aada9b7e54e4806c5",
+      "source_jp": "ルナストライク後、支援対象に下記の効果を発動。\n・攻撃を自身の最大体力×10%アップ。\n・自身の攻撃×1%の継続回復を付与。\n・自身の防御×10%のバリアを付与。\n全て7ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "4ee9b8ed98973cc5e19abc31beaac6694425660f0092ae33161ab2643f4272a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15211/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에게 아래 효과를 발동.\n・공격력을 자신의 최대 체력×10%만큼 증가.\n・자신의 공격력×1%의 지속 회복을 부여.\n・자신의 방어력×10%의 보호막을 부여.\n모두 7턴 지속.\n[쿨타임：25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e61fdfdf71994a8045578eb7036c1d254bba3b571fb0c2207809d3eb658480d4"
+      ],
+      "observation_refs": [
+        "01ddc2e50861a9fb4bb675acd7dfc02bc3d6fd779f7ce60c829ec434e591fe64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1",
+          "10",
+          "7",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ef4bd8d6dec5909b0fd8bf006b94a11ba5f62698ced8e7ff0fff1f31091dca6",
+      "source_jp": "ルナストライク後、支援対象に下記の効果を発動。\n・攻撃を自身の最大体力×20%アップ。\n・自身の攻撃×6%の継続回復を付与。\n・自身の防御×60%のバリアを付与。\n全て7ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "8c33ba63910848304140d043bdd2ecf23871e5128c72bab55339055a04e29c58",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15211/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에게 아래 효과를 발동.\n・공격력을 자신의 최대 체력×20%만큼 증가.\n・자신의 공격력×6%의 지속 회복을 부여.\n・자신의 방어력×60%의 보호막을 부여.\n모두 7턴 지속.\n[쿨타임：25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e61fdfdf71994a8045578eb7036c1d254bba3b571fb0c2207809d3eb658480d4"
+      ],
+      "observation_refs": [
+        "77342c531b969e4e0cd2027a80840fdbf05d9b99fd811ea20933e021e8763a28"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "6",
+          "60",
+          "7",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee09696042eb2152ecfc2064a5d4d8f46decaa4499b3e86e8f7e2b32903e7e58",
+      "source_jp": "ルナストライク後、支援対象に下記の効果を発動。\n・攻撃を自身の最大体力×16%アップ。\n・自身の攻撃×4%の継続回復を付与。\n・自身の防御×40%のバリアを付与。\n全て7ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "96eff731e6a910cc1d36226139f188142344724367c03a025ff8f7c11aea88fd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15211/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에게 아래 효과를 발동.\n・공격력을 자신의 최대 체력×16%만큼 증가.\n・자신의 공격력×4%의 지속 회복을 부여.\n・자신의 방어력×40%의 보호막을 부여.\n모두 7턴 지속.\n[쿨타임：25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e61fdfdf71994a8045578eb7036c1d254bba3b571fb0c2207809d3eb658480d4"
+      ],
+      "observation_refs": [
+        "a5bd9c6c5f89e3cdde8da5e4c69c576202f94c4b54fcd59a0a77834719a335b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "4",
+          "40",
+          "7",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c8de0252bf5a20d830a71629c138778e1b361699112e0eaee9b63e5cde5b9c49",
+      "source_jp": "ルナストライク後、支援対象に下記の効果を発動。\n・攻撃を自身の最大体力×18%アップ。\n・自身の攻撃×5%の継続回復を付与。\n・自身の防御×50%のバリアを付与。\n全て7ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "a3dbba38ae902c6a9c06f87a129c348dc93c8994ff4ee82697a3cddd6410f7ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15211/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에게 아래 효과를 발동.\n・공격력을 자신의 최대 체력×18%만큼 증가.\n・자신의 공격력×5%의 지속 회복을 부여.\n・자신의 방어력×50%의 보호막을 부여.\n모두 7턴 지속.\n[쿨타임：25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e61fdfdf71994a8045578eb7036c1d254bba3b571fb0c2207809d3eb658480d4"
+      ],
+      "observation_refs": [
+        "ae158332739576fae3be58e80276c1e45e2f7d1ef512e04cd5be0ee0d55248ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "5",
+          "50",
+          "7",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "32e54470c0520929b69af271137315e32f7e38964b66671fef98cdec28ef7f4f",
+      "source_jp": "ルナストライク後、支援対象に下記の効果を発動。\n・攻撃を自身の最大体力×12%アップ。\n・自身の攻撃×2%の継続回復を付与。\n・自身の防御×20%のバリアを付与。\n全て7ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "0dff700bf80c76230ce6a6406c8eb641b606cd385f2ab90306da08f555012ebf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15211/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에게 아래 효과를 발동.\n・공격력을 자신의 최대 체력×12%만큼 증가.\n・자신의 공격력×2%의 지속 회복을 부여.\n・자신의 방어력×20%의 보호막을 부여.\n모두 7턴 지속.\n[쿨타임：25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e61fdfdf71994a8045578eb7036c1d254bba3b571fb0c2207809d3eb658480d4"
+      ],
+      "observation_refs": [
+        "ba9e6ac1f88068fbd3a8f5f66a785d1981eed5f117858b028bb9ccc54effd265"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "2",
+          "20",
+          "7",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "462ee8ae94126c263d18bc7e13cea69491c5ba353440698d4f3b66de43accdb9",
+      "source_jp": "ルナストライク後、支援対象に下記の効果を発動。\n・攻撃を自身の最大体力×14%アップ。\n・自身の攻撃×3%の継続回復を付与。\n・自身の防御×30%のバリアを付与。\n全て7ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "4b65647958b84d23803dd5040e5875722c7262888a32aebcc5738f1fc25d658f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15211/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 지원 대상에게 아래 효과를 발동.\n・공격력을 자신의 최대 체력×14%만큼 증가.\n・자신의 공격력×3%의 지속 회복을 부여.\n・자신의 방어력×30%의 보호막을 부여.\n모두 7턴 지속.\n[쿨타임：25턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e61fdfdf71994a8045578eb7036c1d254bba3b571fb0c2207809d3eb658480d4"
+      ],
+      "observation_refs": [
+        "c69d74e28bdb8dad61fd0d8dd93dea147e8f5d994ee82c6530b18db176a2eefc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "3",
+          "30",
+          "7",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

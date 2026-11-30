@@ -1,0 +1,967 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6c973a7caed6bb9d57aa05b9805207f781423246fdb6c6e476dca2d739fc3a22",
+      "source_jp": "レイトナイト・パーティー",
+      "source_sha256": "5abcff9b1ea15f54313072454c0033d3a13a2740df26c05883b589631ff7bdfb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15242/level:1/ability_name",
+        "ability:15242/level:10/ability_name",
+        "ability:15242/level:2/ability_name",
+        "ability:15242/level:3/ability_name",
+        "ability:15242/level:4/ability_name",
+        "ability:15242/level:5/ability_name",
+        "ability:15242/level:6/ability_name",
+        "ability:15242/level:7/ability_name",
+        "ability:15242/level:8/ability_name",
+        "ability:15242/level:9/ability_name"
+      ],
+      "translation_ko": "레이트 나이트 파티",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5abcff9b1ea15f54313072454c0033d3a13a2740df26c05883b589631ff7bdfb"
+      ],
+      "observation_refs": [
+        "277c003350e851f489bbbf7f85060454d96718635560b32aab5b3014a9abcf7a",
+        "3a75ac5e26423627d933fa378190447fb11a4e400fd3bbe2eaed68109e6a79a6",
+        "3f963a424aca6f2d95136a1ef132799f633ce0e80b446a3f96235156160d57b7",
+        "51f12213f8acd4d76c7ec61b27789ab34d816c076d0830d06e8bde59f7b35c0a",
+        "555e75e6cc86c2358b8262cb7e4539e1b40c9dab14cc97ba90dde12be177d02a",
+        "645aa99f971776221960a79ef14e85fbbab94cf673dd870c362b9d4680147dc1",
+        "66d376398131d3446360a8a956738d4e52f1a752dd9393a01694d43084211c3f",
+        "7249507a53d42660ede0382801391723f7888d9e4670da56678e32cd95e6940f",
+        "891e561d2607fb7d952b71cd29e47054dd26c6b475848870b4a0488e53ad8f9f",
+        "f57b5a481977950f53d8c8204c2d2235c9c7ec716deef3d06d49171c1b5d6815"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "723a2fd2e0c347cb87cd1777815283e2d53fc7012c0681ddbbce7cac3747ac66",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+50%。永続。",
+      "source_sha256": "074a2370b8c15a92d2d5afc4fe941617094a3f826b131760a3a12a0c9a5db04d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+50%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "05f2e83690174d9c07c4d5a36dbe1d88ea46ce84fb69d40ee0bc9080df1f3dfe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b622df60a15dac92582a89a5005a447724595fd4a536def9e54d649cefe9b2ef",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+55%。永続。",
+      "source_sha256": "9f90f8f9f09625285e7f4ec500144a679867e146377383ff7b4c0fbd002a4660",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+55%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "4204284e3b37d85885fc8eed2e985066e9e01a2cde6262497156c52b16259834"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "55"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "db7d2114a88424efd4d03af33032453c9bd10b3f99256211e2d970d67f1359ba",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+45%。永続。",
+      "source_sha256": "50a75d5420c9893cc8d78747e45bbecccf8b714c2b9fd63242f58f5a96bc0982",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+45%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "4708a56d658e9a3bb6fba988f4b639dfba7face544e8f8a29fa2659f0eee26ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "45"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b656624d3c0bda6a0846d62bf1a764995c9c046a2abd4c77f1a222eb4b4ae411",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+80%。永続。",
+      "source_sha256": "a76f7a2c4fe30f310c67b01455b7bc229d53d081445064870f2a8f446524a5a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+80%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "5226f65f78a5d113707c7a5e69b957671b766b33f0ee564dc3b8cc52914d7ee3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "80"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f2c54125bae03d050140d5936b5057e9db7648dbabab011940552dd5c2fb0b83",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+90%。永続。",
+      "source_sha256": "9e7271ec87488d6a76b7e0be02df369cd593dc5de7b241da920d2e83d9911542",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+90%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "6cc803d72a535e0254df9bfec7d4de1aecfd674f7b73ba63579b66e0ac95e544"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "90"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d9175591905d4f18a003a639f8a59a251ce5cbad2de412230b5fd8702a433b24",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+110%。永続。",
+      "source_sha256": "fac5bd90ae9876007e5c92796637f3da44d9553de76eae107bca870d7ba76f85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+110%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "9ae73cde4517ae8d728b5ca2d1bde3a63fb26da79c060b7826965db63f6ab6ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "110"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb42b81c15cd0d6b7c68d41ff44201aff38d2a2222c8332b40b7e0a877e1976d",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+100%。永続。",
+      "source_sha256": "5c1675ec9101015f5c5b13ce93332a6e2275b86a35e551be70ff61efd4b1f641",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+100%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "ad4fe71af8a32b5b862c13e0595ef0e3f2f11f6b561c57c556595b9cb39ccedb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2a399692f7b8ba97dce6af11de00299a4f5e854ea56590c7b198e71c7dd065a",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+60%。永続。",
+      "source_sha256": "1481bbd6d59ecb5dd7867457e9960a609ffbc5832446f5a5ea80256b3d674e54",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+60%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "c2e146bd1bdc31f99042d1ec26d8be0f6cc153710a409859140bb182f5331f8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "60"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e151a7aaab1817084a696097e4bbb134d6687f8076780e99a769a0874df23c1",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+40%。永続。",
+      "source_sha256": "8c85f430ece4b143d6e3e058acb24400de4d7e1fd4303ffab8e6cca6aed36d82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+40%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "d2b7957c94a922a25f53f3b561874a472d6b4ac4440332b626f035ebf4524df2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0ff2f7f0eba01e1a1250cce7de1045c7504d33e7f444a6e996c60d942d9afa5e",
+      "source_jp": "戦闘開始前、味方にディフェンダーが1人以下の場合、\n自身の防御+70%。永続。",
+      "source_sha256": "757e9f73302b93e921601d4591debbee9cc29b1058315579646d425934cf6e85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더가 1명 이하일 경우,\n자신의 방어력+70%. 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "689576727d10bb8f2a2ba5b6b88cd37e2d40cc559c9af10b790ca71411ffe69e"
+      ],
+      "observation_refs": [
+        "e4140e164db5613e1f63b58007a877ed5de684abf66a3db1d130c5f9c40a1cdf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "70"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5e4f630dbf7de77016e05e185a04a38a555cb5cd6a9d134940690b1738b0b7aa",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク7ターン短縮。\n・自身に能力弱化耐性を付与14ターン継続。\n・自身の防御+85％。14ターン継続。",
+      "source_sha256": "e4b3048050957298a52ba985680d1be99e73a848efce76e20f0867a88f2a629a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 7턴 단축.\n・자신에게 능력 약화 내성을 부여. 14턴 동안 지속.\n・자신의 방어력+85%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "99a05fe7f8182800fdb346bb17e8731b0ac60f54dd736f74b2a0b9fafd004838"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "7",
+          "14",
+          "85",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "627b93f4496bb980ebc1dc9f32e8c672f55fb510f5ccd0d0bbf4c21d56912705",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク4ターン短縮。\n・自身に能力弱化耐性を付与9ターン継続。\n・自身の防御+35％。14ターン継続。",
+      "source_sha256": "d8681d3ccf1a4b0ddfcdd61cfb4ced481b5ad9d5199837c168189ded9cdd2f13",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 4턴 단축.\n・자신에게 능력 약화 내성을 부여. 9턴 동안 지속.\n・자신의 방어력+35%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "0f858dfcdcae47e5c18caf6eb5f3f7625674cb4b38067fdfad1484eac3eabf05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "4",
+          "9",
+          "35",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8603aa16ec8bfa664c9b018f3ea160449536f79ad20c9bd1177c2da0d3a9dcc0",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク5ターン短縮。\n・自身に能力弱化耐性を付与12ターン継続。\n・自身の防御+65％。14ターン継続。",
+      "source_sha256": "0a39958ce6d700d356d64aaff2bc7af1f560593c425b3e2707a4a721e5019d87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 5턴 단축.\n・자신에게 능력 약화 내성을 부여. 12턴 동안 지속.\n・자신의 방어력+65%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "364315c2d6c988c57cab1062cfc1e5ce304bb59ce98d39745a4ae154fc977693"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "12",
+          "65",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "32c78cfd86d371ca4ebe072430762bef0606e1046c07f841fdfc2f74fd1ea6d2",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク3ターン短縮。\n・自身に能力弱化耐性を付与7ターン継続。\n・自身の防御+25％。14ターン継続。",
+      "source_sha256": "0a1c56333fd635ef0fe69cd75baa0f543effed0b18de3725424eceac02aeef9a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 3턴 단축.\n・자신에게 능력 약화 내성을 부여. 7턴 동안 지속.\n・자신의 방어력+25%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "54a64e422232258d0f8a807afa7e2cd035c821b89afa287b1a7f9c263740b0fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3",
+          "7",
+          "25",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e59261753f84348127ec8bf96184e45d24c32a274faa99ac148c946fa8f368ca",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク4ターン短縮。\n・自身に能力弱化耐性を付与10ターン継続。\n・自身の防御+45％。14ターン継続。",
+      "source_sha256": "10ccc652a679923be885321816eefb7d670e97604c20d5088fc51e23f29610c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 4턴 단축.\n・자신에게 능력 약화 내성을 부여. 10턴 동안 지속.\n・자신의 방어력+45%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "65a0c676e0a4640549a48a2ecdaea83098fa9011b505ee756a5ee3bb827529b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "4",
+          "10",
+          "45",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8f0a17624db2b0aa5f113a7d0092b47ea22754ac8c3694f0650bcdd8422e86e4",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク5ターン短縮。\n・自身に能力弱化耐性を付与13ターン継続。\n・自身の防御+75％。14ターン継続。",
+      "source_sha256": "c9388cf931ee3824fab0d123b8e924377bdf1d23b23af89e9fac7af09d4df1fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 5턴 단축.\n・자신에게 능력 약화 내성을 부여. 13턴 동안 지속.\n・자신의 방어력+75%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "9cd4567faa943b342cc52b7e86e0b8523768012ed39f88a5ff96123a41bcf8fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "13",
+          "75",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "832209c7c83c02426b7087a076494913bb45ee04a6af5da6f92cebadfef1c32a",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク2ターン短縮。\n・自身に能力弱化耐性を付与6ターン継続。\n・自身の防御+20％。14ターン継続。",
+      "source_sha256": "7db621e77084435fb058f52c4bc118205334e0ae3539854143a09c27d2b64f56",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 2턴 단축.\n・자신에게 능력 약화 내성을 부여. 6턴 동안 지속.\n・자신의 방어력+20%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "aa9ba97684fa030e195659f355dc2a8287c474efcfe1339c0723e7ff319dfe16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "2",
+          "6",
+          "20",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dba93a983f8e6e5cf38ca88943ad4aa161c8e182f0257d5aab7dc002b377cd69",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク3ターン短縮。\n・自身に能力弱化耐性を付与8ターン継続。\n・自身の防御+30％。14ターン継続。",
+      "source_sha256": "09d79c542a75eb9f23d0e41b854666047d82519fb695c97f31daab05bd44604e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 3턴 단축.\n・자신에게 능력 약화 내성을 부여. 8턴 동안 지속.\n・자신의 방어력+30%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "bec4c5e8b9020ea8dc6e63e5d3dc9c87f3b3727d14427033ec2f56d94aab0762"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3",
+          "8",
+          "30",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2b5b2dc2b9eabe99ff0765829ec007bffc0d2520e0ceb2dffea4cb6677deac8",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク2ターン短縮。\n・自身に能力弱化耐性を付与5ターン継続。\n・自身の防御+15％。14ターン継続。",
+      "source_sha256": "a07ac78c6b0bd7e8fe96662e60665e57c9ba1c8de6b0dfdf1b4f147179eb9f9b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 2턴 단축.\n・자신에게 능력 약화 내성을 부여. 5턴 동안 지속.\n・자신의 방어력+15%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "e63a6cecab8a7c667255372b35aa20b07c9e6cdf0402c75b4dbf7a7a05879f5e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "2",
+          "5",
+          "15",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f4a9598fabfcd4849f06af3c6f1f66c739a11680c876f1119b8023ddd522d5c",
+      "source_jp": "ラウンド開始前、味方のシューターが5人以上の場合、下記を発動。\n・味方シューターのルナストライク5ターン短縮。\n・自身に能力弱化耐性を付与11ターン継続。\n・自身の防御+55％。14ターン継続。",
+      "source_sha256": "2111984d1b2f4f2be3321e7479d448b9b5a274fdfd1be071322ccb2868990a3d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 슈터가 5명 이상일 경우 아래 효과를 발동.\n・아군 슈터의 루나 스트라이크를 5턴 단축.\n・자신에게 능력 약화 내성을 부여. 11턴 동안 지속.\n・자신의 방어력+55%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fe4c22a98248a3d5a4c6583968f86118d9f12a21ab5cc140859eb80502daf591"
+      ],
+      "observation_refs": [
+        "eded6ebfcfe380005be16668c106fcbbee351a61844eeaabc913f721ca1a10e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "11",
+          "55",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "983ed30f5a502e156ffceb273cb3b0e34a7af871d0f6f8d5aa90b4fcbd4c334c",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×140%の追加ダメージ×4。",
+      "source_sha256": "ccab16f10692f40e467ea4affbd3797b94be2322a73f043b660bd4297f15e411",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×140%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "14c2cc81b6731bccda87a5b4f24c67445bb70d4f061adbe9178c85d561727a2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a87d4a9ab99205317798a8117b59a3fed4e2eed2694cf219c0872116d79bece9",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×130%の追加ダメージ×4。",
+      "source_sha256": "112a6c93ab74b6b67e40de0df319514db7f0ebddeb4cc8e3fbd577926cb185ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×130%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "1734337697f7b026d742a9889a5751dfc82718a0c0f1be5e63f191541894e45d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "11d7b7997f3ce1af9824d186cf80752b3e1cd9b7a1a17a511dabf90283303c35",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×95%の追加ダメージ×4。",
+      "source_sha256": "1662f788b3ab8d5bd71fff2c81a0fcfc8a00b7800ae9a3bc73bc0ecc4edcbdab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×95%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "1a4b1432391eed68e06b20b88f7b6593cf5907ef5b5566cce1447c507ecac9dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "04430f6c628fa9affe3cc7d807583f805e43c457ddb9f768229635aaac048136",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×90%の追加ダメージ×4。",
+      "source_sha256": "d56ef62168fe02abc7f99cdec840d8ca3daa4d842a3b76359730ce5cc95e0c2d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×90%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "2e231f639f815da88971b76d023a2565c733ffe5d990a2b6ec28579bbc69325e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "44027080ee1c0636d80f2058deee9a77831f4cd21a02ec92049bf57f3f1a9521",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×120%の追加ダメージ×4。",
+      "source_sha256": "94a304c58481993f1670d65573a8f13cfe4c8a7f011c09e3a5bb7f73dac5f0ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×120%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "4eae7d408193f830187195884b07e5e26974c8a0a7bc2dcba2719292a85494c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24eacea3f87011240d3ab69c407796b8526d5d18db44fdc869e8a1fa8ef38483",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×80%の追加ダメージ×4。",
+      "source_sha256": "3b967b92c957f2bf7abe0eeb21a09b08f4036f027d321656f6d9fc4c590ac124",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×80%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "69066980211990c0a76cc981aa3baa98affa4b819ebf9564d1c5dd8d6d93c209"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "253f45f3a2695f5b35e970c1f54ab0a9db05dcde3241fbcb8bf9256c13f2378d",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×85%の追加ダメージ×4。",
+      "source_sha256": "b3b185f3749a57c9ec92a91bd8039d9f17e2a2bc2da13fd57522b0b399140d93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×85%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "b20b76c4ab78d996200b86d2990e1f562c459e580dec3ea25825eeaa23da1578"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb0a44cb102c017e558cd8ab610cb085e266fde4de718226f7e58ddb92bacb11",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×110%の追加ダメージ×4。",
+      "source_sha256": "c360b3b476171f6f344b5cf31620b7f4b915cf26443b947c95e1d937ec236835",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×110%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "b7c77939cd7e34a0e6b8db94fec68169a158098c19a734e3fb0c473e8c3c9fd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "53bb461f0bf7afe32324dabb71c9ad12463227b8462e3191b89629ce8a14a609",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×70%の追加ダメージ×4。",
+      "source_sha256": "7d33ce01b95fbeb7f00262132c2503a6c37aefeea493f441c1edda0d9ee501ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×70%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "d412a9dcf8efc3c107b7a8d949ef2d03f68b9cb5595acca8a4afa644fddabb9a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2da428643e99c50afe722975534dee7db5a3764405c66700191817ac63207971",
+      "source_jp": "通常行動後、自身が防御強化状態の場合、\n攻撃対象に、自身の防御×100%の追加ダメージ×4。",
+      "source_sha256": "56602117be680a18b3f6dc64c0236b6af801df7066f9d7b3d0b006dc5e32a6bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15242/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신이 방어 강화 상태일 경우,\n공격 대상에게 자신의 방어력×100%만큼 추가 피해×4.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81e15d27955c11632c1dd93d65fc58ebe7ce9a9733d8511fb7bd0472ad91dbbc"
+      ],
+      "observation_refs": [
+        "e23758329393fa32436ff32b877e6ace017bf146ef809563f2a07745e63c6d38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

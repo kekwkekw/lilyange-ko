@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8fa96d5711751e938e2f65bc847b4cdda9cefe303eb0d2437d454087c1c8579b",
+      "source_jp": "消えない光",
+      "source_sha256": "d89c41de0445d8ce80750e7cd5d9140c46ff1930cc00f42ca13dfa2bbee2ce64",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14022/level:1/ability_name",
+        "ability:14022/level:10/ability_name",
+        "ability:14022/level:2/ability_name",
+        "ability:14022/level:3/ability_name",
+        "ability:14022/level:4/ability_name",
+        "ability:14022/level:5/ability_name",
+        "ability:14022/level:6/ability_name",
+        "ability:14022/level:7/ability_name",
+        "ability:14022/level:8/ability_name",
+        "ability:14022/level:9/ability_name"
+      ],
+      "translation_ko": "꺼지지 않는 빛",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0a2b5bc20c33746ad806d23247f8c7872cba18756555808d7e3b54ddbc27143d",
+        "2f15fd36360ca971f6ab89709a58e3f6969369f8e6ddf8f8ab17b863f9d5c03b",
+        "38da1096a4a43bfd6c46c500684ddac3e391ed71630a534508267004409de9a8",
+        "39eb0c17667cc01f42bc43dc00893c6d299b7f8fea32672adc35186d1ceca482",
+        "45d3bb5c48afd929f4f4036df43d922c0606df85c53919d8724308c368fda553",
+        "64414dd93f33fc6a64071e6083daa773e5f4f5c0f086bff2e52a883e0245926e",
+        "a8c0ded884311ba71b35c54dd2595126a336777d6ccb9b1a1ab1292221780dde",
+        "d306980cc83ba4709ed7361b74f7d808aab232c19a454a8a1713cdcc9e18ebab",
+        "df0c16cf2d8a07bf96c111d787a28530b444f496d2b3babfb86d2f8b4c3afdb8",
+        "e1f4171ec3141dd44f9eeb4ddcd927fb61331b2520dfda2413aa5f2414c53e83",
+        "fea9dc815471438f13819aa40fc8248652976b24f3c0c47edabdd9f8cebbfe4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b6c4c4353d4231fd322e0b860a59566f138f9d55fba39b8fdc83f10b1026c42c",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×200％の直接追加ダメージ×2回。\n自身の攻撃×会心率×200％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "66f7c3adb648938dbebc64d45a830db13206570fa202a1f5ce1099ed741fff73",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×200% 직접추가피해×2회.\n자신 공격×치명률×200% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0c02d4020f347db75799752902bddcaa6802a006f347b99b32441e2c536674eb",
+        "5135eeac1aad57a1c5733ae7c1c99239b6f57216904d662db48fdb33299426f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "2",
+          "200",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "085647af47fc89b465f225a6aee4fe3d926ed7f77f963f3c697a92dc58574fcd",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+10％、会心率+7.5％。重複可。永続。共に最大50％。",
+      "source_sha256": "e48477aedc2d10ab59715a3d3456f85c28a689a049c2aaf16224a64c7a8b2f94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+10%·치명률+7.5%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4a4035930d7946f16c0ad247e9f228f783b71ab917cb15d558834c27590ef779",
+        "e8813b5227af6f992374acddd3764517e3a84e1ca529bb2e57ca862baf268ea0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10",
+          "7.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "36631d2a47dc525965163d8aa5425fdaf9b8ea2f24bf983475ba956bd27f7313",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+50％、\n対象の防御-30％。どちらも2ターン継続。",
+      "source_sha256": "8658fab9a9096160312f07e0ca4b26b8f71b606b5d31cdb51d26a32d333a29f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+50%, 대상 방어-30%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9313594417d05b819b377a6bf1fd518490518d44762018c7688833ca888ca858",
+        "bfc351ade49d73a515de1e1d48ea4da40f1d997d2b6106f8aa13f1afd55de260"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "50",
+          "30",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6fc5e257a71292942e33143553764e572af2ab9b00af73588648beeaaca71f05",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+7％、会心率+5％。重複可。永続。共に最大50％。",
+      "source_sha256": "12b2a81834e89607c1cce6906da138cdcee50a33d478b3ccac76d916f9a0b2e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+7%·치명률+5%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "04d13f0977854aaa79c6b6bb0577a4ffa36a362091ef84a6ecbb2321008c3830"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "7",
+          "5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d2f113ca49e94eeacd4c9135eb31080337a14c57770bdc9bbad1a06937e8e312",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+7％、会心率+4％。重複可。永続。共に最大50％。",
+      "source_sha256": "ebcb2e0051167a947062b2687952881e8283b5836c9ec04363fdaf7b8fea9c05",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+7%·치명률+4%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0d4df1ab35595918dab788dabec60eb952093809378b67c1f90ac17c620690d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "7",
+          "4",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7bc1b258a80f6260ef25bdab24a4eb401437b96f9f9f1c794690879586efbf0c",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+6％、会心率+3.5％。重複可。永続。共に最大50％。",
+      "source_sha256": "2a81a2ddb8d732003f87172c263cc856eb002e341f1970b52e114d6c934e26aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+6%·치명률+3.5%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2762d6248714ae9fd19a90a0e97e6b3a494977adc05fef8f7b01bef13b0d8965"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "6",
+          "3.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3adfed9c21ff5e76dcd08691a5b2c0a5d5cbe9565c195a034b049add7191f2f0",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×130％の直接追加ダメージ×2回。\n自身の攻撃×会心率×130％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "810f90d237f05fe86ed1ac3e1880280a040818280e76de86e161d84b02be897d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×130% 직접추가피해×2회.\n자신 공격×치명률×130% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "395d6068abf79a450ef77ab90fede88abceeaa56dc3fd646a0ec377abf90de7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "2",
+          "130",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e2bd88ce0cb6213602ff971952f183fa1f32123b96c21278b7fd6b45eb66b878",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+30％、\n対象の防御-17％。どちらも2ターン継続。",
+      "source_sha256": "04f269ca079af520e1c0ecf0d8cb961e1e36c0e11e9a8be6703e1c323fd1ce67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+30%, 대상 방어-17%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "426f0b7f644b7c5e7fc3f95c829c521c9206387a9efcd63ee6e4e4da4a463899"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "30",
+          "17",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39ca1a568476ef762d015528262c961ed78f2d4945ecd08e56da068dc3f7ad02",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+27.5％、\n対象の防御-16％。どちらも2ターン継続。",
+      "source_sha256": "571c55169ccbafb7de94ab3bd1ab0dd45f7f85303dd90f64b47d541d9e8e380f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+27.5%, 대상 방어-16%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4eb5a2a99242b651c52c835cd426e5867db817961d073e6db7026ec5701e560c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "27.5",
+          "16",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "06ad70e5e4ae7b9973e8b58dce83bdeaf20243806f900d0381fff0704d9cd59e",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+5％、会心率+3％。重複可。永続。共に最大50％。",
+      "source_sha256": "9481f8d7ba3d1e543cf81f2ad2eb48b5da326c9122fbfdc809063e75086fa1ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+5%·치명률+3%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "528df1dbe90c5c2b5a2b1767315b00591036f4acee734f59e82ef926ceb793fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "5",
+          "3",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c5748722869eeb731eafec0ad8ce0121d9b4b140159ca537feb099510353a860",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×180％の直接追加ダメージ×2回。\n自身の攻撃×会心率×180％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "10c641854120053879d147f0624afa2b89033d7bbc92178fd1e14b166abd4fdc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×180% 직접추가피해×2회.\n자신 공격×치명률×180% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "615acbbab9cfd16e10f8bdf4a9c15691b2c84d1f8a5e1fd0c81e9abef793d3f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "2",
+          "180",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "78d38ea95915ec16b093fc12aa795c72b461e099f659fde38b48a6186829cfd3",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+32.5％、\n対象の防御-18％。どちらも2ターン継続。",
+      "source_sha256": "427d7f4aef51f10e32005c7b7e6246200eea201c7c28e81ab8f7249e1a440371",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+32.5%, 대상 방어-18%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6e5eb281ad33e61e924c874c398a47b6d3a9368185b5e6ffe8f7bac86a2a33ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "32.5",
+          "18",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d05862192ff7f6ff6789128108cf675e16c3e019e4208b1dbb2d4b8742a6338c",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+8％、会心率+6％。重複可。永続。共に最大50％。",
+      "source_sha256": "e014e2f1f2b16e7d509ca14dc1a57a20855e84384c2fa22b3b1d863f901fc231",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+8%·치명률+6%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7007e80a5bc875d1a24cb595666ef080b4e3283e296910b75af485ee7399e39a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8",
+          "6",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "56b93c88219937b7c8ea7bb67dc7fb87a5cde11a5757529b00ecfef80db9574a",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+8％、会心率+5％。重複可。永続。共に最大50％。",
+      "source_sha256": "6a8b8d2eaa7444eb0de312196a1eaf5592c9bc58d78991a303df069e1d6f0ee1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+8%·치명률+5%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9596f5dd9dfb297297f5bb8276c2353150969449e68a2c770e66637f08c5f326"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8",
+          "5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "837dc8b10a3fa83dd6b2ee22bb742cea6f1cfc37b58b3438817e6430bd4520c8",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×100％の直接追加ダメージ×2回。\n自身の攻撃×会心率×100％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "707338f5df88f2b1ac7d4fcab3fd4595bcc3bf19744bd7e85db9c2fdd6dd650b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×100% 직접추가피해×2회.\n자신 공격×치명률×100% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9c2742bfdf27f6316efaeb79ac8cc884d293e7674e14e97761bf79d933fe577c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "100",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d984387e4b4530f10fe2d250f2e618543b8acd62993806640ea73492e51da44e",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+40％、\n対象の防御-22.5％。どちらも2ターン継続。",
+      "source_sha256": "a2f69ef0eb41705df844c3fd6d4c1b0c79b4a3d28a573ed82c057f436ca91edc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+40%, 대상 방어-22.5%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a46107f01143ca296972c4992b0b30c40f453bb3e557bdf9a9b74b2f5e1f240f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "40",
+          "22.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "20c4b64786e184ac9957c4ff2a6b7603c0aace21c73d8094e3945966ecb1ccb9",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×150％の直接追加ダメージ×2回。\n自身の攻撃×会心率×150％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "3181b5a5ddac445ed40f233e22c5794f04367c9a672cb2c7170ef507d8abdf2d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×150% 직접추가피해×2회.\n자신 공격×치명률×150% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ba756312e0393a921a306a7faeae2154e40f592740e97ba00e223abeec4c51df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "2",
+          "150",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "af93bb7f938246a896a37a901b9b43a55a2152c5205264f729fe0df6a38e65e3",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+37.5％、\n対象の防御-20％。どちらも2ターン継続。",
+      "source_sha256": "c5766f8dce95f34f7a05aa6bc045b84e01e980f1318a8ab8eff5c399720f48f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+37.5%, 대상 방어-20%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c767ad636598a912a773aeabf086ac0a1db8da43db20fc01212927d88289cf4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "37.5",
+          "20",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7c3a0abbb5907991e0e3ff79985fd48332eaf11523cf075ab455bb4189d1e5ba",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+25％、\n対象の防御-15％。どちらも2ターン継続。",
+      "source_sha256": "0e0c177a8a2898b637ce75de16e15e442e305a1c8581b908b85065aa8e0d8a0e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+25%, 대상 방어-15%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "cb4fc88489f66db11951ff80d4d029e29f8a0dc656686ac2add8f02c2b4fb34e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "25",
+          "15",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a08b423b8d88d6ea66fa2883885962401edae749a6a4851e488723d0e318b90b",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+5％、会心率+3.5％。重複可。永続。共に最大50％。",
+      "source_sha256": "7da09149f10d8832a135a604511f6c98502de4695cb13a1a26a4df2414a3cc1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+5%·치명률+3.5%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "cc4d3c84a09610538c0518a665e123935593bb2991c2660efe6c28c6a5164c59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "5",
+          "3.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f06cb4bc8646a01b0b39513bb3f5eda5926d1f13abd08089a8964d4a2ac1c873",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+9％、会心率+6％。重複可。永続。共に最大50％。",
+      "source_sha256": "ae991ecc2753a0d96073ce0cb9a31d77cc0fba31b4e81be7244a6fcfc75d9ede",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+9%·치명률+6%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d564e58e7cd762ad2b8153fa4c1382658163abad15771271c55bd401394af27a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "9",
+          "6",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5663e3793b15128bc9417c87c58b853b7534514aa20fbca5b8bb06065304b3ec",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×120％の直接追加ダメージ×2回。\n自身の攻撃×会心率×120％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "b9119628ac0ff540d9bb405661d3bafad0ecf2f8d56a15db3c7db5a76bedfd88",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×120% 직접추가피해×2회.\n자신 공격×치명률×120% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e006243e51b6cc9a9fa77694cc2c1dd069a554bfb94ef0f167ab23ba9b9841c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "2",
+          "120",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "34e7323834ecff8cccc33270e80ca4961c352885d3c1c8bc2963c86a025f6b6f",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×160％の直接追加ダメージ×2回。\n自身の攻撃×会心率×160％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "3719cdcbd6830b45628cc811c6e162a2ac40dfaf56300c30f8b67d4045a7e718",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×160% 직접추가피해×2회.\n자신 공격×치명률×160% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e0452529264859aabc4d8c7c27a1d544d2a3aa7f308fe134ec148f00fb4c0249"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "2",
+          "160",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e752e62670c94ab48b5300b7e77eac64e36becbd8c228d181a9f452f940c6e9d",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×170％の直接追加ダメージ×2回。\n自身の攻撃×会心率×170％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "2ad6e42e95caa14b8d1fdd8d4162e6ff5a163b43e1c9058c4766627b690e1ae6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×170% 직접추가피해×2회.\n자신 공격×치명률×170% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e13015e2a8ad42059459d50f07bf020ace8440b7bde77b110cbb04a4e2a9cfea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "2",
+          "170",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "be7ea99134132e30a0846313315804c966ea200560c32584ce3732ee82b5b3d2",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×140％の直接追加ダメージ×2回。\n自身の攻撃×会心率×140％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "8f4040d1003d896ee4aa744d139487141931df24c3e7797336cb910ada9dbc00",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×140% 직접추가피해×2회.\n자신 공격×치명률×140% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e4492c742652e3e4f682200907512dca1f96458cbf5c2ae8eb91a9698fac5f72"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "2",
+          "140",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98af1bb283610ccf04af0c321ade2a3c5dab4fedd3615c487a254f88c07959b7",
+      "source_jp": "通常行動後、会心発生時、\n自身の攻撃×攻撃耐性×110％の直接追加ダメージ×2回。\n自身の攻撃×会心率×110％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。",
+      "source_sha256": "8f509cf33685f38fd93300a0d2de286cee6e99c89a0122682ee8fb5904ea5798",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 치명 발생 시,\n자신 공격×공격내성×110% 직접추가피해×2회.\n자신 공격×치명률×110% 직접추가피해×2회.\n※직접피해:대상 공격내성을 무시하고 공격.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e7d919e63445415cfaaa6abdb05f21896ba8e6179633a6100708b447164c07f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "2",
+          "110",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1ee658bfb09b5ee05302be76075b260108c007a9268b40133894f710916460e",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+45％、\n対象の防御-27.5％。どちらも2ターン継続。",
+      "source_sha256": "e7ca5b58feef7f946b2fb84981fdd51f4223e61f6987581f5a6d30a9a20a0877",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+45%, 대상 방어-27.5%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "eb46c46131c53b5cac368c22dae3f3f73ef789d62bc90630f2c40bb8e78a498b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "45",
+          "27.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a21d4fc9d315146e58359666db6d5cce6ce85b1f22642ee40f87dd366b707e5e",
+      "source_jp": "ラウンド開始前、自身に挑発無視を付与。14ターン継続。\n自身の攻撃耐性+6％、会心率+4％。重複可。永続。共に最大50％。",
+      "source_sha256": "a9439ef29eae393359429ececcbe4f0899fc97703ac5b31f962bf418edff6a07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신에게 도발무시, 14턴 지속. 공격내성+6%·치명률+4%, 영구·중첩 가능, 각각 최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "f9929dadfff56d087781d52fa46061cd3d8c9e068c7741e105bd9df6f1577083"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "6",
+          "4",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21a3e2b6203f38c458468acfd5989be3faea44f29ce495f193e56ef8ceb5472d",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+42.5％、\n対象の防御-25％。どちらも2ターン継続。",
+      "source_sha256": "1a0d6ea6db167d28b4522e831919f7139d21ded6945fa429abad1ca459781c96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+42.5%, 대상 방어-25%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fe305b7b678615c2379d0cebd4d2f8e1916ffb62faff99892894064546c083be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "42.5",
+          "25",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d5ec0f00e047c36b32425917fb9c3d4df12f84616e0702a182adfd570ece51fc",
+      "source_jp": "通常行動前、自身の体力が80％以上の場合、自身の攻撃+35％、\n対象の防御-19％。どちらも2ターン継続。",
+      "source_sha256": "b1b3482137589628652762d18f8e49d3cdb991bfd2d1d84870f72f2b1d9eb633",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14022/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전 체력 80% 이상이면 자신 공격+35%, 대상 방어-19%, 모두 2턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fe54062691ef5c3b3b91d25c57cde999e5aadd9bd06dc76c321841f4f2eeeecb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "35",
+          "19",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1709ebe3de9fb970a7f0e27339c2dc553eec21265af1726babaa595b80dc6d08",
+      "source_jp": "消えない光",
+      "source_sha256": "d89c41de0445d8ce80750e7cd5d9140c46ff1930cc00f42ca13dfa2bbee2ce64",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14022/level:1/ability_name",
+        "ability:14022/level:10/ability_name",
+        "ability:14022/level:2/ability_name",
+        "ability:14022/level:3/ability_name",
+        "ability:14022/level:4/ability_name",
+        "ability:14022/level:5/ability_name",
+        "ability:14022/level:6/ability_name",
+        "ability:14022/level:7/ability_name",
+        "ability:14022/level:8/ability_name",
+        "ability:14022/level:9/ability_name"
+      ],
+      "translation_ko": "꺼지지 않는 빛",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0a2b5bc20c33746ad806d23247f8c7872cba18756555808d7e3b54ddbc27143d",
+        "2f15fd36360ca971f6ab89709a58e3f6969369f8e6ddf8f8ab17b863f9d5c03b",
+        "38da1096a4a43bfd6c46c500684ddac3e391ed71630a534508267004409de9a8",
+        "39eb0c17667cc01f42bc43dc00893c6d299b7f8fea32672adc35186d1ceca482",
+        "45d3bb5c48afd929f4f4036df43d922c0606df85c53919d8724308c368fda553",
+        "64414dd93f33fc6a64071e6083daa773e5f4f5c0f086bff2e52a883e0245926e",
+        "a8c0ded884311ba71b35c54dd2595126a336777d6ccb9b1a1ab1292221780dde",
+        "d306980cc83ba4709ed7361b74f7d808aab232c19a454a8a1713cdcc9e18ebab",
+        "df0c16cf2d8a07bf96c111d787a28530b444f496d2b3babfb86d2f8b4c3afdb8",
+        "e1f4171ec3141dd44f9eeb4ddcd927fb61331b2520dfda2413aa5f2414c53e83",
+        "fea9dc815471438f13819aa40fc8248652976b24f3c0c47edabdd9f8cebbfe4d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

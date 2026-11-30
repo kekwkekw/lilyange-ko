@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e804779ed763f512df5332aaee3fb1e945c80c0a2e48997c3d6d1b249118532c",
+      "source_jp": "スイートスウィープ",
+      "source_sha256": "a9bd8d0e3cfb994aa500fcfa377d80c64b096257156ad39e1162dddb19c4a4c8",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14221/level:1/ability_name",
+        "ability:14221/level:2/ability_name",
+        "ability:14221/level:3/ability_name",
+        "ability:14221/level:4/ability_name",
+        "ability:14221/level:5/ability_name",
+        "ability:14221/level:6/ability_name"
+      ],
+      "translation_ko": "스위트 스위프",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9bd8d0e3cfb994aa500fcfa377d80c64b096257156ad39e1162dddb19c4a4c8"
+      ],
+      "observation_refs": [
+        "6af56c306a6016ac8a5a888d6e8a7dd3bb34545268e7a172fde1d6871e15f4c7",
+        "7318ad090e877303b45129cc1448590eb5998779df3f91b96be6d6f63614650d",
+        "75e9d994f7b4f672758970556cb2bc10e42dbf2e62a9767c1a23e3a5afb09459",
+        "98a2da99489b4da7f726db2eb236f9ac60a774b0fed017d0570cac549daa5d75",
+        "b3db0d92084a2fd6795947550f9da263afdec6e4ae7e5101753ce7beeb862b10",
+        "cbb1900e72ba414292cddf66b0073e0a2c235b95b4f5635decd7e6f97cc08083"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "45ce9f35d651c9e39c3a5e449ec98364618e40aeaaa9607be40055186129b309",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n自身の防御×200％の直接追加ダメージ×3。\nさらに、自身の防御+90％。14ターン継続。\n[クールタイム：51ターン]",
+      "source_sha256": "d07ddc25b7b51aa1d011109a65951f11d299409b3a11ef4ff3bf51fbd31e6ab5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14221/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n자신의 방어력×200％의 직접 추가 피해×3.\n추가로 자신의 방어력 +90％. 14턴 지속.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0181011e82eedc66951b75020525f897e08764fde7194f6dc29ee1b93c56624b"
+      ],
+      "observation_refs": [
+        "711df5cd4ae69151c7940b54b522a4e01d24bb8d9e66e32495c58186cd3038c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "3",
+          "90",
+          "14",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8f41d8aec639d0e8ea8a402327f779601deb0cb290e86cda85331343f2f9e151",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n自身の防御×180％の直接追加ダメージ×3。\nさらに、自身の防御+70％。14ターン継続。\n[クールタイム：51ターン]",
+      "source_sha256": "8eb9b6fecd18a26379e7d7bf28d00666f1629bc7a64640beb4a0b9eed19c4ff0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14221/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n자신의 방어력×180％의 직접 추가 피해×3.\n추가로 자신의 방어력 +70％. 14턴 지속.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0181011e82eedc66951b75020525f897e08764fde7194f6dc29ee1b93c56624b"
+      ],
+      "observation_refs": [
+        "0f5ecba2837b7c947447f3b3c906d0d67ba9c2dc4c0dabada1107fa14cb2cb7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "180",
+          "3",
+          "70",
+          "14",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ff73c6fef899b3c3655ce572096fd5079fb6fcae40ad12f4e19e54d7be9d939",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n自身の防御×150％の直接追加ダメージ×3。\nさらに、自身の防御+45％。14ターン継続。\n[クールタイム：51ターン]",
+      "source_sha256": "0161a9d15341206ffa2464179d51d5dd1a8a6cf1c5d5d2f2fb3e6521c6957365",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14221/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n자신의 방어력×150％의 직접 추가 피해×3.\n추가로 자신의 방어력 +45％. 14턴 지속.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0181011e82eedc66951b75020525f897e08764fde7194f6dc29ee1b93c56624b"
+      ],
+      "observation_refs": [
+        "4f425b18b0f332e378c27e7d7f0bb862f255b852a9f48778e432e67c94d4d73c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "150",
+          "3",
+          "45",
+          "14",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cccb30361de72c34056e26c952fba50a1d9fc70c6e670702e2069fd2ddbd8ccb",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n自身の防御×160％の直接追加ダメージ×3。\nさらに、自身の防御+50％。14ターン継続。\n[クールタイム：51ターン]",
+      "source_sha256": "de9a01b9a83013d10c4510df5bfc564dd1ff1756f18d7e5e6878a49de67fe0f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14221/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n자신의 방어력×160％의 직접 추가 피해×3.\n추가로 자신의 방어력 +50％. 14턴 지속.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0181011e82eedc66951b75020525f897e08764fde7194f6dc29ee1b93c56624b"
+      ],
+      "observation_refs": [
+        "6b17f5bd10c93c0e2ac308c91b18f5b5c505515075c0152b12c41c59006835c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "160",
+          "3",
+          "50",
+          "14",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81d251a9ab89b7fb4c0a7a1b570dcf02cd55809f0e83067266ce89c2283a0af9",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n自身の防御×170％の直接追加ダメージ×3。\nさらに、自身の防御+60％。14ターン継続。\n[クールタイム：51ターン]",
+      "source_sha256": "19c630ffebaedfe28c7e89f48e2b196a77f6785d8acc49842156a259adc3dd35",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14221/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n자신의 방어력×170％의 직접 추가 피해×3.\n추가로 자신의 방어력 +60％. 14턴 지속.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0181011e82eedc66951b75020525f897e08764fde7194f6dc29ee1b93c56624b"
+      ],
+      "observation_refs": [
+        "9c3e1ba9ae6ecba7141f7b419c2c4ff81e2b637a99cea08d75cbe3633751fc86"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "170",
+          "3",
+          "60",
+          "14",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4526ed611b92a42b2691fc0c83dbc8f1f99992fe688c253898cfc642c6e02ee1",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n自身の防御×190％の直接追加ダメージ×3。\nさらに、自身の防御+80％。14ターン継続。\n[クールタイム：51ターン]",
+      "source_sha256": "86877348a00381a878416c8734b4dadff14312d894553e60a552f080eda191a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14221/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n자신의 방어력×190％의 직접 추가 피해×3.\n추가로 자신의 방어력 +80％. 14턴 지속.\n[쿨타임: 51턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0181011e82eedc66951b75020525f897e08764fde7194f6dc29ee1b93c56624b"
+      ],
+      "observation_refs": [
+        "ab9420e4b84285d496be56da6fe5cc68946f2a76a93efe2033335c7e1951758f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "190",
+          "3",
+          "80",
+          "14",
+          "51"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

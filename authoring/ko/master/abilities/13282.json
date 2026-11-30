@@ -1,0 +1,764 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2e3bcb7fdb97d02f79b7b921a4d9d8f1c54d50ee092ba12c4204a604bf7ab041",
+      "source_jp": "命躯室",
+      "source_sha256": "125f4bf27424b7cf2b6ec067f29e4f1750bbe58f8565b6dd8bc6abd7f1655e3e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13282/level:1/ability_name",
+        "ability:13282/level:10/ability_name",
+        "ability:13282/level:2/ability_name",
+        "ability:13282/level:3/ability_name",
+        "ability:13282/level:4/ability_name",
+        "ability:13282/level:5/ability_name",
+        "ability:13282/level:6/ability_name",
+        "ability:13282/level:7/ability_name",
+        "ability:13282/level:8/ability_name",
+        "ability:13282/level:9/ability_name"
+      ],
+      "translation_ko": "명구실",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "125f4bf27424b7cf2b6ec067f29e4f1750bbe58f8565b6dd8bc6abd7f1655e3e"
+      ],
+      "observation_refs": [
+        "1161c05fb91805c4a4d61c7a1b0ab49a1ab544fc2b44ed8e12d1a931e10f5fa6",
+        "14815ebd42d316cded50bac269cd6e0f689e2cf2e8e44c90c4a0601fcc373eb5",
+        "4dc8e60727b55268974b9c80e9db635d8381d7f31026d198886ef8636f85760f",
+        "576c9bbf6c084745cfa6c3f5342da2ee6e982cbc2031f4d9fec45904081edf27",
+        "5f8285887277ecf18407a75637d5235dad07d685d3fddbeb3fa85cfe4d3d6c22",
+        "7826d786ef6abbd5eb0bb8f7f7ec36e22d0d8ef40b2ce5fd351778fe7a6f3cc5",
+        "87791ec54ecd7f20ada8c72b172d2eb414cf182c769607ef82135b8837be6e2b",
+        "8df92105f07dc1ab69e865b560c704e51fd3d51124e6001a12c7a4fee533150d",
+        "dee8ee5a5ee6fe6beab496a1e422d0a8b45b43235474c871ae2fb05a59c25042",
+        "f8881d952d08a47fea5eefb4d7c31cbdb8c7bb03a52c69b4efc158140986374f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a1dac5d01cdd73b9c0e2bd81da89b084600820db3340cb49fad6123e6263381",
+      "source_jp": "ターン終了後、自身のバフが9個以上ある場合、\n自身のルナストライクのクールタイムを1ターン短縮。",
+      "source_sha256": "acf752415d9c3a09b69e83885794cd71a52218314caa1b1bf1a804b04a15dbd5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:1/effect_description",
+        "ability:13282/level:10/effect_description",
+        "ability:13282/level:2/effect_description",
+        "ability:13282/level:3/effect_description",
+        "ability:13282/level:4/effect_description",
+        "ability:13282/level:5/effect_description",
+        "ability:13282/level:6/effect_description",
+        "ability:13282/level:7/effect_description",
+        "ability:13282/level:8/effect_description",
+        "ability:13282/level:9/effect_description"
+      ],
+      "translation_ko": "턴 종료 후, 자신의 버프가 9개 이상일 경우,\n자신의 루나 스트라이크 쿨타임을 1턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd841da2562ff7682170100f69643c831eb848f418d0d0d6b26879ca04850c54"
+      ],
+      "observation_refs": [
+        "083332c38f529bff322b42d959eebceee94cf088338d88bb1c8e34b45a74cf33",
+        "122cc9e5aff895007b593a328a17039cbbacc5206c799036bf1f8aa2b0c4d257",
+        "4c8f60f68118be9a96b497d9270a9cc7c1fc4c11065d293636ebeb2b0d21b94d",
+        "8ee14f7311d05a53e095025c1bbf138838a871b91a24e45615dd94b98c6a0e46",
+        "a2bffde1fdc4a8bae18823e37118f00f6255728910f291ec52454894abb4cfa0",
+        "bc5bce9f185dc8d49afddd5fc72e4af1a0b8404815eda9711c73b48664064f56",
+        "d46955baad96ac59a4338777dd72cd91e1b95ac422c92d304e6f3930d097c521",
+        "e7bf488d1aedd92faa51fb4c51ac861b5cba0618d6e98384b5252df46f414046",
+        "f52b857edc916c615d09ce1f33440e33f23063862ddd5e701cd05e1e0fa05998",
+        "fa7015cd9468b93e40b6fc321da3b375fffa160968c2beccf2548a3127a99eea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "039bffbe1871ce4e9df36ee52836499fe59cbabb15086e2add533b9a6cb5734c",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.35％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "e2fa57f6c6731e98e0cedde13b8f088d8854c42479840bbad4783e7f9d8db6c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.35％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "0f4a2cdb4f7b4674d2987a7f579e0ced6b5993dd0269d61713502bc2f4981534"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.35",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a2f4771cedfe525202124590590cd4ad7e1ccba06af31d1d83b67c14f61a572",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.4％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "1b251c8e504d55668dbe0c7fec39a63ee8d8fce413fe231e527ddb7aeca3d52b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.4％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "57968b758da8fb70db65eb032ba1ad110712902794e80d53d525c6fca9523df8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.4",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4f7a38be9259d791232c06be929cb55d64fae9e273cb749d10e76867ed928b60",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.3％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "cd65309e52086339ea02692c4edcf8fea0355a3949a615523ed999031be294a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.3％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "7388863d5d69e5145bd97741b34daffbd9b0fa1d016b293eb056a91a3e7ab641"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.3",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "317878b9ebb9f6b7529087dae4f25a1df778fdd293e1d9af9c1e2bc7a3fe28f7",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.45％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "d1e4a0f85c3414a5e8147e1b982ac45f3fba882229e19054763b672e0cf8d8ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.45％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "8dc242ee4d1cfac3b6df51a638f3ad3da4c93f51b50c55f91f206b152892a014"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.45",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "11e6a2ce98fc379dbb9d89b0e35c9cf9f32ec7aa87fb1f9121a2961d3b1d0f66",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.425％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "b3db069c1cc6416e4b02e55be7ee4a83e1fbe01f0dd94e06bb5fde99683200ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.425％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "a64c9b27a16120b535006fe9cae149a2a212aa1c400b05fe718001f5c99bf521"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.425",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b9b4afb49cb41ff20d206bc863a31d38f210a0e7a0a3a7d3051a7f0c42173da",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.5％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "b5ad6acc48c351e34aa3d14aa20a1ce82db9e24449e602697481caac480b77d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.5％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "ba890b5fa2b8a1a02c2bff4399f53906f7cf9594a9c91553b41214c317d4a658"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.5",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "812206b9472e185e3cbcd58ec35c2061eaa7ac94e1642cb808703b68cf6bf9c2",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.25％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "832e449a630520bca1019b3e096b3c464963171f4a2809dc13bec7a98dfbb41b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.25％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "c2518eba93bbc85c0bf2c0b30f34c1c2337e1fcb4067c5eda7613eec744c7c6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.25",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3b711b2308793a4b52702eda7a8a493f52e7d0c6872d41b7842bbfe58cd9422",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.375％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "3df93c54bcff3b04a4c37a0fa987f9d3cc9a78b9506f4e6cd4c1df8b92244e6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.375％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "c4fc50f08b49691a61fe6858073c57b08c88a83b32e91a12dea75fba25993430"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.375",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c4804c24887f3cdf6056867a31576bd3b8df4b18e5d2acbe3031179e92a18fa1",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.275％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "df593e0f75fe3a954f73ce52387c04042d5704f521ae8069e58ccca80bec2904",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.275％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "dc8dca28a6f847313c6f7013bc47ff7b15061e587fbd1a8d79ce031df16633e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.275",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5299df2fa7f11e943f96435d1baf518c760e47be7a62b9d8b6d3ef726ba30e4a",
+      "source_jp": "ラウンド開始前、自身の会心率×自身のバフの数×0.325％分\n自身の会心率が上昇。(最大75％上昇)\n自身のデバフが7個以上の場合、自身の攻撃-50％。すべて14ターン継続。",
+      "source_sha256": "3ca31d996e4301ef07669c582061e286011134169dc9338c6b697695d6407a38",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 치명률×자신의 버프 수×0.325％만큼\n자신의 치명률이 상승.（최대 75％ 상승）\n자신의 디버프가 7개 이상일 경우, 자신의 공격력-50％. 모두 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb2a9e6401e091673c405826fd464c1ece42c1bc0c214935d0dfcb2bdc5096f7"
+      ],
+      "observation_refs": [
+        "f2264530f0dffa3888e6d0036169193d930abb445dc6cf0deff567b82d524141"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.325",
+          "75",
+          "7",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f86d570cd655176ac48cf39b913b6177e6d4dc8ce7ea4e326077b0ac5f6bac96",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×75％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "740d898257d7219fbe12b98ec1c105138c5b9a297d8343a43ab1892f4aac13bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×75％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "44d87c4da189d3bbbf81a1604b59cde1a252b9e5df21f5ae0873b6fc66d68ea8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "75",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "40f45158fe74a994d87b8f2e235ad0c49941a06641acc133fb9766ccf4f2aaf0",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×100％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "ca7b791328a34a2d2a73ca2328c3edd8cb881524b567d784989dfe23a51cc4b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×100％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "b727d8b35893fd4f7777eac557b01887a493eebf4612dffdae8858eef6a7bca5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "100",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e60b2072d1861dc33132c1a34bf46bd85acac6916fc97d1e78bd1c0f6a75dcec",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×80％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "9f7d4b182b69329bc9bf23adcfd6e486703ac37cc8c8f27cc9d9bd0ab877a7ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×80％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "781a3523990ac36704dfc008c54b727d588924002dd1363921f23b99f2fa6770"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "80",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d24c6b07bb803eb20b73466d88196d814925545808730c830270092be9cfd63",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×50％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "4b0741ebf945f0881db5133a6631f799d7e91b6f7024f3b8e513be3133c6480c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×50％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "7a3aae626a4e1f29462ebfd08ce2f5780fee1225ff485d813af85570adee1b0c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "50",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "294290aba58a4da14581386998d919d1a3d18436c14597ef53b09539682e453f",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×55％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "095c0ac2e95e683c1db1b24e6fd71d678bff875a236171a32c2f4a2282599a20",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×55％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "951813e030ef669d6903c62f3957146b9452fbf2b7dc0a21057c38b276aa3c64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "55",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4a004ef5d43afb4f6b80e91fe74aa3c0e1b5e710e8f1323008e80c67784830d4",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×85％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "fa9b437e1a7388a719b408a575f86f21e78a0f3dd8a5f7b006828cb9eeccb6be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×85％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "a9d2adf9efd274811b138fd03cdb0e7b88e1123ce88be36a63e2ab3e8bdcb4be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "85",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a1bdeb81fa59b7a3ed8c33fbf010d424f894c456518c4c72efcd51f89abd9fed",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×70％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "0d3eac7df1f6a6cb457a7579798f8d910035c841921cc9a95f0a8b83e4b487cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×70％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "b0ceb071ed04d7ddec7aff150d0c7e0f74079fc95916037506cf3613e2b0cc03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "70",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ac607ddc2813bea4f16a60f03efe868dcd88676aebdf0ce963092c02b4e0e690",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×90％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "11dc981d0239f2e72a9713af9e6853a8f6b9a269264f73bc05eb39bf1562ffd6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×90％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "b2cac7922be1258b227491167fae164ef559916e794b60c26870d314414d78ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "90",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e6a7c22b4ca13b34ac95ee08986712fb3a6d569e9dff4af23c48600c0ff2931b",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×65％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "e8945493ed07337560e8026e2b838fa835a12c9585d34d04c9747d03d9666e07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×65％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "dc238d28d2412153a63a9aeef2022af4c36ac898f8a3f62bf8ed1eb0f72b68e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "65",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8dfcad5809788a5ae055958e53fa3ad36e466e2da31732e0b65fb3b26b323cd5",
+      "source_jp": "通常行動後、自身のバフが2個以上の場合、敵に自身の攻撃×60％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。",
+      "source_sha256": "45564f368b0f54b8a8497703e83ca77e0f4615a2be40d9b478813af347ab88f8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13282/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 버프가 2개 이상일 경우, 적에게 자신의 공격력×60％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4b34a748fca4fe7b221c3d0ce093508fc6134a4aa6d57d1cdc5745152e5ac6b"
+      ],
+      "observation_refs": [
+        "e9909c38c3284a711b7095200d5456c18504144b091f1f181d30a93ac4349091"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "60",
+          "2",
+          "2",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

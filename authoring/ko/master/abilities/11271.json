@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "66cb98cf4e63f1071f0b73af785d792de8764b65c9b99e79b4d7d19d53b6a09f",
+      "source_jp": "全部ブチ壊すぞ！",
+      "source_sha256": "c7e12b38a7ee1f848de047db0b3cb3afa2909d2338c1abe3771bd68b2c67410c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11271/level:1/ability_name",
+        "ability:11271/level:2/ability_name",
+        "ability:11271/level:3/ability_name",
+        "ability:11271/level:4/ability_name",
+        "ability:11271/level:5/ability_name",
+        "ability:11271/level:6/ability_name"
+      ],
+      "translation_ko": "전부 박살 내 주마!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6443f80ac3ed1a7e177135661e0af71fe7049f64375ec92724b511ab88651817",
+        "6ee1165065a4963254e69515ae34650284f1fa1455e22d4de8f642032d841755",
+        "a134379448c6613cd500e0fd19521af2947520fbb225b3d38cb300996868ccf1",
+        "b74346f219790b67d48e0cd2e34cb1691cf128dd158ef9c7d88316f518ae8af7",
+        "beb42b5131f50f13d3e415af5853e9a21d65d812c946b7d0af141a9ba9aa701d",
+        "c263a6df9f623ba2512de3fb6a9db26cb86491a2e6a99062973383e10a1de39e",
+        "ee94951ce89c6cb17ab05b47b5df8cc3246093c2f93addb79f3ddd002189cfca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5c0aad21a53f8a9b2f7f0a72edd05f97fe7d11f5354a858d45b385c84feef28e",
+      "source_jp": "全部ブチ壊すぞ！",
+      "source_sha256": "c7e12b38a7ee1f848de047db0b3cb3afa2909d2338c1abe3771bd68b2c67410c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11271/level:1/ability_name",
+        "ability:11271/level:2/ability_name",
+        "ability:11271/level:3/ability_name",
+        "ability:11271/level:4/ability_name",
+        "ability:11271/level:5/ability_name",
+        "ability:11271/level:6/ability_name"
+      ],
+      "translation_ko": "전부 박살 내 주마!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6443f80ac3ed1a7e177135661e0af71fe7049f64375ec92724b511ab88651817",
+        "6ee1165065a4963254e69515ae34650284f1fa1455e22d4de8f642032d841755",
+        "a134379448c6613cd500e0fd19521af2947520fbb225b3d38cb300996868ccf1",
+        "b74346f219790b67d48e0cd2e34cb1691cf128dd158ef9c7d88316f518ae8af7",
+        "beb42b5131f50f13d3e415af5853e9a21d65d812c946b7d0af141a9ba9aa701d",
+        "c263a6df9f623ba2512de3fb6a9db26cb86491a2e6a99062973383e10a1de39e",
+        "ee94951ce89c6cb17ab05b47b5df8cc3246093c2f93addb79f3ddd002189cfca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "29acd4c8ac5e539c3ff15c7b8bd9089fcc367e68aef147d3121255d6ab8bce70",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃270％分の通常追加ダメージ、自身の攻撃7.2％分の火傷効果、10ターン継続。攻撃後、自身の体力を最大体力の50％分消費、自身の攻撃-500％、自身に気絶効果、10ターン継続。\n[クールタイム：10ターン]",
+      "source_sha256": "a0dab2d279b687b3dbffd5a1e1846dd3db17c0a40ae49990f43d78ae88c42761",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11271/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 자신의 공격 270％만큼의 일반 추가 피해, 자신의 공격 7.2％만큼의 화상 효과, 10턴 지속. 공격 후, 자신의 체력을 최대 체력의 50％만큼 소모, 자신의 공격-500％, 자신에게 기절 효과, 10턴 지속.\n[쿨타임：10턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1501131b9d8858f4d9d319cd3998583c58b56d24c7845188cb97773f7b1d9e69"
+      ],
+      "observation_refs": [
+        "5f7c4fbcc415f097a62b5ac1e8b37db69f4bb1362b8cc904f0af114eff5c9063"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "270",
+          "7.2",
+          "10",
+          "50",
+          "500",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0f5a6c095bf37185772d5b3caac5778f6fa3a1558eea6b06db61336a7b6885ca",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃150％分の通常追加ダメージ、自身の攻撃4％分の火傷効果、10ターン継続。攻撃後、自身の体力を最大体力の50％分消費、自身の攻撃-500％、自身に気絶効果、10ターン継続。\n[クールタイム：10ターン]",
+      "source_sha256": "993e6ab4691565d844a023b14589450a489690db4f96e59f12cc76212918d450",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11271/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 자신의 공격 150％만큼의 일반 추가 피해, 자신의 공격 4％만큼의 화상 효과, 10턴 지속. 공격 후, 자신의 체력을 최대 체력의 50％만큼 소모, 자신의 공격-500％, 자신에게 기절 효과, 10턴 지속.\n[쿨타임：10턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1501131b9d8858f4d9d319cd3998583c58b56d24c7845188cb97773f7b1d9e69"
+      ],
+      "observation_refs": [
+        "8014a46ce82d3482aaf964313134c530f6c860f587c296108b5a0755d536e39c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "150",
+          "4",
+          "10",
+          "50",
+          "500",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "93f043fe075e1be35be218cde257087f21745b95d5b96bfacf5f7b4db9f427b8",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃300％分の通常追加ダメージ、自身の攻撃8％分の火傷効果、10ターン継続。攻撃後、自身の体力を最大体力の50％分消費、自身の攻撃-500％、自身に気絶効果、10ターン継続。\n[クールタイム：10ターン]",
+      "source_sha256": "df0d7f63585971ea9d636327e8ec42f5d497c6a90130500873781e71436f109d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11271/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 자신의 공격 300％만큼의 일반 추가 피해, 자신의 공격 8％만큼의 화상 효과, 10턴 지속. 공격 후, 자신의 체력을 최대 체력의 50％만큼 소모, 자신의 공격-500％, 자신에게 기절 효과, 10턴 지속.\n[쿨타임：10턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1501131b9d8858f4d9d319cd3998583c58b56d24c7845188cb97773f7b1d9e69"
+      ],
+      "observation_refs": [
+        "87ca82dc2cd3e3e9d9b1f89d739ba491d0e9d3f85cbd08ea823712b65320f714"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "300",
+          "8",
+          "10",
+          "50",
+          "500",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1c8a6b82fa67e7d8273b036cbb7986d481a1fe3a262fcfc0d5f5f0f705401fee",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃180％分の通常追加ダメージ、自身の攻撃4.8％分の火傷効果、10ターン継続。攻撃後、自身の体力を最大体力の50％分消費、自身の攻撃-500％、自身に気絶効果、10ターン継続。\n[クールタイム：10ターン]",
+      "source_sha256": "ab12b1eb2c306a1ff6c1292d8e06f6b6d50b1e51d312a2b128d3d6a2627f3e81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11271/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 자신의 공격 180％만큼의 일반 추가 피해, 자신의 공격 4.8％만큼의 화상 효과, 10턴 지속. 공격 후, 자신의 체력을 최대 체력의 50％만큼 소모, 자신의 공격-500％, 자신에게 기절 효과, 10턴 지속.\n[쿨타임：10턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1501131b9d8858f4d9d319cd3998583c58b56d24c7845188cb97773f7b1d9e69"
+      ],
+      "observation_refs": [
+        "8c6a96fdb3360a52ef4e681d73e32f09c65debb77a52f13d12324f76bdb0c72b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "180",
+          "4.8",
+          "10",
+          "50",
+          "500",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b4e1ba6f8eaeca56e60584064e075f24559d2ce66a74f9aa09573d533eda273",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃240％分の通常追加ダメージ、自身の攻撃6.4％分の火傷効果、10ターン継続。攻撃後、自身の体力を最大体力の50％分消費、自身の攻撃-500％、自身に気絶効果、10ターン継続。\n[クールタイム：10ターン]",
+      "source_sha256": "7bb7cd3adc0b124e894a3010ac91a8926a5111b88f4e80b00ae57b0910e52df9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11271/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 자신의 공격 240％만큼의 일반 추가 피해, 자신의 공격 6.4％만큼의 화상 효과, 10턴 지속. 공격 후, 자신의 체력을 최대 체력의 50％만큼 소모, 자신의 공격-500％, 자신에게 기절 효과, 10턴 지속.\n[쿨타임：10턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1501131b9d8858f4d9d319cd3998583c58b56d24c7845188cb97773f7b1d9e69"
+      ],
+      "observation_refs": [
+        "b0c56a757449406c26239c8ff006469acdd5f7d81aa603fa9d1bb5db00a9d087"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "240",
+          "6.4",
+          "10",
+          "50",
+          "500",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fa35e7451952db147609666bd9cc2addb6963e2edc560e4fa8153864c4617156",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃210％分の通常追加ダメージ、自身の攻撃5.6％分の火傷効果、10ターン継続。攻撃後、自身の体力を最大体力の50％分消費、自身の攻撃-500％、自身に気絶効果、10ターン継続。\n[クールタイム：10ターン]",
+      "source_sha256": "d70e1d79b71ae1277443061a447a4e20e99962b94c401b37f3bcd3eba3adecfd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11271/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 자신의 공격 210％만큼의 일반 추가 피해, 자신의 공격 5.6％만큼의 화상 효과, 10턴 지속. 공격 후, 자신의 체력을 최대 체력의 50％만큼 소모, 자신의 공격-500％, 자신에게 기절 효과, 10턴 지속.\n[쿨타임：10턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1501131b9d8858f4d9d319cd3998583c58b56d24c7845188cb97773f7b1d9e69"
+      ],
+      "observation_refs": [
+        "f40cf9df0ee1719d56be48b345dfa8c426c33f070181737a5b7f961e080d9bd0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "210",
+          "5.6",
+          "10",
+          "50",
+          "500",
+          "10",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

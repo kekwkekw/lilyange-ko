@@ -1,0 +1,345 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "4893e2dbe10d07ce06669afb6f15473e7f36ca7e0f4e5229864532858a0cccc8",
+      "source_jp": "パーセリジョン",
+      "source_sha256": "75418c5d82dda55089e1d23caf577da428c213edb4344ac4321784fb92d21971",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14011/level:1/ability_name",
+        "ability:14011/level:2/ability_name",
+        "ability:14011/level:3/ability_name",
+        "ability:14011/level:4/ability_name",
+        "ability:14011/level:5/ability_name",
+        "ability:14011/level:6/ability_name"
+      ],
+      "translation_ko": "파세리전",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75418c5d82dda55089e1d23caf577da428c213edb4344ac4321784fb92d21971"
+      ],
+      "observation_refs": [
+        "1c4ee97ae8a53332e15ed8d5826d4431f220251bee0a7db754ed04f86200a2d9",
+        "3415fa46bb4dc7be1a941ff9e7748c32c9283d9906677a7c1486ec2068dfe04f",
+        "8934dc1790d6f324bd410a1341ab880f8754a94bedeef1ff2bfe228751cbac36",
+        "c3d0b0b62313ede4aa06ea66d87d667358683b7246edd1616800093e87ed09dc",
+        "e3375be9918eecca090cb413d42e2df767d1b8ec76c30d91801f1bfab1e9e430",
+        "e91ebdd5c3f0f4740a5980131b29538fe7ade71a47c4ae8c3508e4d75d2d52d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e095297d8fc3b6b41c5d55dfe728e59d878ff742678c32cc6bbfffa407e5bc13",
+      "source_jp": "ルナストライク前、対象の攻撃耐性-6％。2ターン継続。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の攻撃×60％の貫通追加ダメージ。\n追撃の回数は攻撃対象のデバフの数に応じて増加。\n1～2個：2回\n3～4個：4回\n5～9個：6回\n10個以上：10回\n※貫通ダメージ：対象の防御を無視して攻撃する。\n[クールタイム：60ターン]",
+      "source_sha256": "c2413a882a88a813c6b62f61ad7825ada930d9e0821d2168379e97ec99738fe9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14011/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 대상의 공격 내성-6％. 2턴 지속.\n적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 자신의 공격×60％만큼의 관통 추가 피해.\n추격 횟수는 공격 대상의 디버프 수에 따라 증가.\n1～2개: 2회\n3～4개: 4회\n5～9개: 6회\n10개 이상: 10회\n※관통 피해: 대상의 방어를 무시하고 공격한다.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bdf024bb979c9f4febe55a7d8b03c5a76e9df274732aa923df08bdc72aeb5bb"
+      ],
+      "observation_refs": [
+        "0b9cb7e86a94e3db5ccc7e9d5c3291404fc7b0f36cc807cad46f9ad33dd56de0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "2",
+          "160",
+          "60",
+          "1",
+          "2",
+          "2",
+          "3",
+          "4",
+          "4",
+          "5",
+          "9",
+          "6",
+          "10",
+          "10",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4e18a31fb2ea680ed6f8af21395df129e610ac00d2ade835ec9c35e600e8b43",
+      "source_jp": "ルナストライク前、対象の攻撃耐性-10％。2ターン継続。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の攻撃×100％の貫通追加ダメージ。\n追撃の回数は攻撃対象のデバフの数に応じて増加。\n1～2個：2回\n3～4個：4回\n5～9個：6回\n10個以上：10回\n※貫通ダメージ：対象の防御を無視して攻撃する。\n[クールタイム：60ターン]",
+      "source_sha256": "2e7b8613192c4b711e4770a933653754128c10b539184a53e24b811f56c3ac40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14011/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 대상의 공격 내성-10％. 2턴 지속.\n적에게 자신의 공격 200％만큼의 피해.\n루나 스트라이크 후, 자신의 공격×100％만큼의 관통 추가 피해.\n추격 횟수는 공격 대상의 디버프 수에 따라 증가.\n1～2개: 2회\n3～4개: 4회\n5～9개: 6회\n10개 이상: 10회\n※관통 피해: 대상의 방어를 무시하고 공격한다.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bdf024bb979c9f4febe55a7d8b03c5a76e9df274732aa923df08bdc72aeb5bb"
+      ],
+      "observation_refs": [
+        "73fe470337afb2e6320e2f7e2d013be30a8dc4de82b0ccdf8f239cf315460695"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "2",
+          "200",
+          "100",
+          "1",
+          "2",
+          "2",
+          "3",
+          "4",
+          "4",
+          "5",
+          "9",
+          "6",
+          "10",
+          "10",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "71fdaf3ab803fd22702ddbbb9bdaa60ef156a3c9aa034084d7c5896e0a552e76",
+      "source_jp": "ルナストライク前、対象の攻撃耐性-5％。2ターン継続。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の攻撃×50％の貫通追加ダメージ。\n追撃の回数は攻撃対象のデバフの数に応じて増加。\n1～2個：2回\n3～4個：4回\n5～9個：6回\n10個以上：10回\n※貫通ダメージ：対象の防御を無視して攻撃する。\n[クールタイム：60ターン]",
+      "source_sha256": "cc392c0a14f74e3d21ea36a5af591f5286ac7e506c7b6d49fa2aab0c19af54b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14011/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 대상의 공격 내성-5％. 2턴 지속.\n적에게 자신의 공격 150％만큼의 피해.\n루나 스트라이크 후, 자신의 공격×50％만큼의 관통 추가 피해.\n추격 횟수는 공격 대상의 디버프 수에 따라 증가.\n1～2개: 2회\n3～4개: 4회\n5～9개: 6회\n10개 이상: 10회\n※관통 피해: 대상의 방어를 무시하고 공격한다.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bdf024bb979c9f4febe55a7d8b03c5a76e9df274732aa923df08bdc72aeb5bb"
+      ],
+      "observation_refs": [
+        "5398516f9b8b03de2f9fec9a5dc1ea0c2c60eefbbdbe88ca6b12eff5de981484"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "2",
+          "150",
+          "50",
+          "1",
+          "2",
+          "2",
+          "3",
+          "4",
+          "4",
+          "5",
+          "9",
+          "6",
+          "10",
+          "10",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d354d3491cff23bd67b1c5c9ba7c9cc57849a511ea3bfdfaca22e5140072670",
+      "source_jp": "ルナストライク前、対象の攻撃耐性-8％。2ターン継続。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の攻撃×80％の貫通追加ダメージ。\n追撃の回数は攻撃対象のデバフの数に応じて増加。\n1～2個：2回\n3～4個：4回\n5～9個：6回\n10個以上：10回\n※貫通ダメージ：対象の防御を無視して攻撃する。\n[クールタイム：60ターン]",
+      "source_sha256": "ca94645c9e56f1d65550666c984a79be517327745920d0a844202eefa14f2760",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14011/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 대상의 공격 내성-8％. 2턴 지속.\n적에게 자신의 공격 180％만큼의 피해.\n루나 스트라이크 후, 자신의 공격×80％만큼의 관통 추가 피해.\n추격 횟수는 공격 대상의 디버프 수에 따라 증가.\n1～2개: 2회\n3～4개: 4회\n5～9개: 6회\n10개 이상: 10회\n※관통 피해: 대상의 방어를 무시하고 공격한다.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bdf024bb979c9f4febe55a7d8b03c5a76e9df274732aa923df08bdc72aeb5bb"
+      ],
+      "observation_refs": [
+        "b3627a739039d0a8bd9e47e3d042acaeb8fdc783c87218cbb70db4bacda921f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "2",
+          "180",
+          "80",
+          "1",
+          "2",
+          "2",
+          "3",
+          "4",
+          "4",
+          "5",
+          "9",
+          "6",
+          "10",
+          "10",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "46dfe2149f7c3d55a2e70b9fcb3d11c5d016d4bd167f6780c289da6272640343",
+      "source_jp": "ルナストライク前、対象の攻撃耐性-9％。2ターン継続。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の攻撃×90％の貫通追加ダメージ。\n追撃の回数は攻撃対象のデバフの数に応じて増加。\n1～2個：2回\n3～4個：4回\n5～9個：6回\n10個以上：10回\n※貫通ダメージ：対象の防御を無視して攻撃する。\n[クールタイム：60ターン]",
+      "source_sha256": "00caa5b620f15e829b63e6bfc2b4e78178b697ec8096d7c11f1989f4ae77493f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14011/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 대상의 공격 내성-9％. 2턴 지속.\n적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 자신의 공격×90％만큼의 관통 추가 피해.\n추격 횟수는 공격 대상의 디버프 수에 따라 증가.\n1～2개: 2회\n3～4개: 4회\n5～9개: 6회\n10개 이상: 10회\n※관통 피해: 대상의 방어를 무시하고 공격한다.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bdf024bb979c9f4febe55a7d8b03c5a76e9df274732aa923df08bdc72aeb5bb"
+      ],
+      "observation_refs": [
+        "c7047c9b3eb63030b1814700def081103a6e7dc2e528a2ada7e5b5939dbed494"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "2",
+          "190",
+          "90",
+          "1",
+          "2",
+          "2",
+          "3",
+          "4",
+          "4",
+          "5",
+          "9",
+          "6",
+          "10",
+          "10",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3ebd5527bb48f86e723f45dfaf6c227c95e6c9b8f47b15c04c80394bb56741d5",
+      "source_jp": "ルナストライク前、対象の攻撃耐性-7％。2ターン継続。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の攻撃×70％の貫通追加ダメージ。\n追撃の回数は攻撃対象のデバフの数に応じて増加。\n1～2個：2回\n3～4個：4回\n5～9個：6回\n10個以上：10回\n※貫通ダメージ：対象の防御を無視して攻撃する。\n[クールタイム：60ターン]",
+      "source_sha256": "9c5793ceadf181ec8132ef34ce5f252819520d18d7c95cd9e4a2074d7ca9dff4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14011/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 대상의 공격 내성-7％. 2턴 지속.\n적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 자신의 공격×70％만큼의 관통 추가 피해.\n추격 횟수는 공격 대상의 디버프 수에 따라 증가.\n1～2개: 2회\n3～4개: 4회\n5～9개: 6회\n10개 이상: 10회\n※관통 피해: 대상의 방어를 무시하고 공격한다.\n[쿨타임: 60턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7bdf024bb979c9f4febe55a7d8b03c5a76e9df274732aa923df08bdc72aeb5bb"
+      ],
+      "observation_refs": [
+        "da31678a29bdbb9a7b8b6fcd078bd0255693e82abe0f6fc4cb4d4d5cbd4df31e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "2",
+          "170",
+          "70",
+          "1",
+          "2",
+          "2",
+          "3",
+          "4",
+          "4",
+          "5",
+          "9",
+          "6",
+          "10",
+          "10",
+          "60"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

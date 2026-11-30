@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1bf4b9a0a8c930dd55f15529834e6e6dbd4ebe3e58045246fa71d7e39e8f0a29",
+      "source_jp": "ティンクルスピリット",
+      "source_sha256": "71170f11eb10bfec61d442da353e1ddbaa177e0dcc7e3f8cb8eb0fed8111995b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12311/level:1/ability_name",
+        "ability:12311/level:2/ability_name",
+        "ability:12311/level:3/ability_name",
+        "ability:12311/level:4/ability_name",
+        "ability:12311/level:5/ability_name",
+        "ability:12311/level:6/ability_name"
+      ],
+      "translation_ko": "트윙클 스피릿",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "71170f11eb10bfec61d442da353e1ddbaa177e0dcc7e3f8cb8eb0fed8111995b"
+      ],
+      "observation_refs": [
+        "1a4b85a5be98661098ed29f87144305ce1ecff121ae107253247ef5cd3710af9",
+        "3b132464b6f8090f37f6f732401ea0c500d3940b41b3e475658816c98b9f7692",
+        "3b1770ec7c66ece5e7a6475ac3e40f799148cfe5c4ae5aa5830bb153ee7bd7e1",
+        "73096e726789d1377797db7e8df3b2b2a7d98d535d025cabd78fd2eac818ca5c",
+        "baaf921de39db9d6682e4a5bac0fea6428ac9dd2af4a343ec865fe3ae0d3f32d",
+        "f4e7565fdcb7fbb8aaf3fa99790298abe58c8b8b39dd7325de3d462d9a03d007"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8423c1a4f6eaa3c076285943721a476d23d7e8f4770ea7eda889c5e5662d0e23",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃45％分の通常追加ダメージ、自身の回避に応じて追加ダメージの回数が下記のように増加。対象に気絶効果、5ターン継続。\n回避20％以上：追加ダメージの回数+1回\n回避40％以上：追加ダメージの回数さらに+1回\n回避60％以上：追加ダメージの回数さらに+2回\n回避80％以上：追加ダメージの回数さらに+2回\n回避100％以上：追加ダメージの回数さらに+4回\n[クールタイム：100ターン]",
+      "source_sha256": "7778d85c0a0cd627b3117a234e401bf4cee84330c96bbae41eb5dd17dabe03be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12311/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 또한 대상에게 자신의 공격 45％만큼의 일반 추가 피해를 주며, 자신의 회피에 따라 추가 피해 횟수가 아래와 같이 증가. 대상에게 기절 효과, 5턴 지속.\n회피 20％ 이상：추가 피해 횟수 +1회\n회피 40％ 이상：추가 피해 횟수 추가로 +1회\n회피 60％ 이상：추가 피해 횟수 추가로 +2회\n회피 80％ 이상：추가 피해 횟수 추가로 +2회\n회피 100％ 이상：추가 피해 횟수 추가로 +4회\n[쿨타임：100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b661b12daaa040d356bdb52c75fcfdd5e5653e950e443bcf19e4306188b07589"
+      ],
+      "observation_refs": [
+        "01726e21faff7f2259147cef8ee3f78ce6a53784c38a50cfbcf7f5f2906ab45e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "5",
+          "20",
+          "1",
+          "40",
+          "1",
+          "60",
+          "2",
+          "80",
+          "2",
+          "100",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e90235d7c9311d2da8714d90167a61bfbc774d1156059dfe2f5235392272fc99",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃40％分の通常追加ダメージ、自身の回避に応じて追加ダメージの回数が下記のように増加。対象に気絶効果、5ターン継続。\n回避20％以上：追加ダメージの回数+1回\n回避40％以上：追加ダメージの回数さらに+1回\n回避60％以上：追加ダメージの回数さらに+2回\n回避80％以上：追加ダメージの回数さらに+2回\n回避100％以上：追加ダメージの回数さらに+4回\n[クールタイム：100ターン]",
+      "source_sha256": "c282940758ae2deb5a00fae1794fc6e6f6fafce1008353c84bd92902bc1f5c3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12311/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 또한 대상에게 자신의 공격 40％만큼의 일반 추가 피해를 주며, 자신의 회피에 따라 추가 피해 횟수가 아래와 같이 증가. 대상에게 기절 효과, 5턴 지속.\n회피 20％ 이상：추가 피해 횟수 +1회\n회피 40％ 이상：추가 피해 횟수 추가로 +1회\n회피 60％ 이상：추가 피해 횟수 추가로 +2회\n회피 80％ 이상：추가 피해 횟수 추가로 +2회\n회피 100％ 이상：추가 피해 횟수 추가로 +4회\n[쿨타임：100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b661b12daaa040d356bdb52c75fcfdd5e5653e950e443bcf19e4306188b07589"
+      ],
+      "observation_refs": [
+        "32bc745dc99ad98c95ba8d392bb3a99dabebbc23588263920caa77e41aedc5d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "5",
+          "20",
+          "1",
+          "40",
+          "1",
+          "60",
+          "2",
+          "80",
+          "2",
+          "100",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9a530074d91db5de9082b105a82412348166e7fa1143493f2bb428ab974d1a4",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃50％分の通常追加ダメージ、自身の回避に応じて追加ダメージの回数が下記のように増加。対象に気絶効果、6ターン継続。\n回避20％以上：追加ダメージの回数+1回\n回避40％以上：追加ダメージの回数さらに+1回\n回避60％以上：追加ダメージの回数さらに+2回\n回避80％以上：追加ダメージの回数さらに+2回\n回避100％以上：追加ダメージの回数さらに+4回\n[クールタイム：100ターン]",
+      "source_sha256": "2c6f916878cd135b8f2136dd54693752d33c86e19e610c259b665aeca25584ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12311/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 또한 대상에게 자신의 공격 50％만큼의 일반 추가 피해를 주며, 자신의 회피에 따라 추가 피해 횟수가 아래와 같이 증가. 대상에게 기절 효과, 6턴 지속.\n회피 20％ 이상：추가 피해 횟수 +1회\n회피 40％ 이상：추가 피해 횟수 추가로 +1회\n회피 60％ 이상：추가 피해 횟수 추가로 +2회\n회피 80％ 이상：추가 피해 횟수 추가로 +2회\n회피 100％ 이상：추가 피해 횟수 추가로 +4회\n[쿨타임：100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b661b12daaa040d356bdb52c75fcfdd5e5653e950e443bcf19e4306188b07589"
+      ],
+      "observation_refs": [
+        "f3591d4f581c490bcf1867d91f2bfabe2aadb25e6544a7e72f5d714c866d9341"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "6",
+          "20",
+          "1",
+          "40",
+          "1",
+          "60",
+          "2",
+          "80",
+          "2",
+          "100",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d684224fdbadaa1a1332b91186c67a75639c86ff913d376de27a285aff445956",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃25％分の通常追加ダメージ、自身の回避に応じて追加ダメージの回数が下記のように増加。対象に気絶効果、3ターン継続。\n回避20％以上：追加ダメージの回数+1回\n回避40％以上：追加ダメージの回数さらに+1回\n回避60％以上：追加ダメージの回数さらに+2回\n回避80％以上：追加ダメージの回数さらに+2回\n回避100％以上：追加ダメージの回数さらに+4回\n[クールタイム：100ターン]",
+      "source_sha256": "70dd6f90fa8b542e854c20534855b18ff562c2fae39dcf238491f207c4f9f646",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12311/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 또한 대상에게 자신의 공격 25％만큼의 일반 추가 피해를 주며, 자신의 회피에 따라 추가 피해 횟수가 아래와 같이 증가. 대상에게 기절 효과, 3턴 지속.\n회피 20％ 이상：추가 피해 횟수 +1회\n회피 40％ 이상：추가 피해 횟수 추가로 +1회\n회피 60％ 이상：추가 피해 횟수 추가로 +2회\n회피 80％ 이상：추가 피해 횟수 추가로 +2회\n회피 100％ 이상：추가 피해 횟수 추가로 +4회\n[쿨타임：100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b661b12daaa040d356bdb52c75fcfdd5e5653e950e443bcf19e4306188b07589"
+      ],
+      "observation_refs": [
+        "72241011f866c3f77be423c0dd4208decb1f5ce4693d06ca7d4856fc0355f1b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "3",
+          "20",
+          "1",
+          "40",
+          "1",
+          "60",
+          "2",
+          "80",
+          "2",
+          "100",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "88f8a9abacafa9e494bd2ee5de46eb45e2a8af92812a7b7abe276a535823d64d",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃35％分の通常追加ダメージ、自身の回避に応じて追加ダメージの回数が下記のように増加。対象に気絶効果、4ターン継続。\n回避20％以上：追加ダメージの回数+1回\n回避40％以上：追加ダメージの回数さらに+1回\n回避60％以上：追加ダメージの回数さらに+2回\n回避80％以上：追加ダメージの回数さらに+2回\n回避100％以上：追加ダメージの回数さらに+4回\n[クールタイム：100ターン]",
+      "source_sha256": "550a63d8a9d63deccfb897cb3972c88e775b04acf8408481e366a8e4b184ba40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12311/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 또한 대상에게 자신의 공격 35％만큼의 일반 추가 피해를 주며, 자신의 회피에 따라 추가 피해 횟수가 아래와 같이 증가. 대상에게 기절 효과, 4턴 지속.\n회피 20％ 이상：추가 피해 횟수 +1회\n회피 40％ 이상：추가 피해 횟수 추가로 +1회\n회피 60％ 이상：추가 피해 횟수 추가로 +2회\n회피 80％ 이상：추가 피해 횟수 추가로 +2회\n회피 100％ 이상：추가 피해 횟수 추가로 +4회\n[쿨타임：100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b661b12daaa040d356bdb52c75fcfdd5e5653e950e443bcf19e4306188b07589"
+      ],
+      "observation_refs": [
+        "d3d14bbe165fb7061ae3bcf1692b84b8cf2a09acb5ef1bfef30763a13744ee41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "4",
+          "20",
+          "1",
+          "40",
+          "1",
+          "60",
+          "2",
+          "80",
+          "2",
+          "100",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80218082a97a61f7ef6abba89c36e7379745b1b2423a430bb0ae4d59c28b647a",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃30％分の通常追加ダメージ、自身の回避に応じて追加ダメージの回数が下記のように増加。対象に気絶効果、4ターン継続。\n回避20％以上：追加ダメージの回数+1回\n回避40％以上：追加ダメージの回数さらに+1回\n回避60％以上：追加ダメージの回数さらに+2回\n回避80％以上：追加ダメージの回数さらに+2回\n回避100％以上：追加ダメージの回数さらに+4回\n[クールタイム：100ターン]",
+      "source_sha256": "d018b8f701ad46a2078e0d691c489cb297cd8a1cc89d531fc478b8f1f46c6b04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12311/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 또한 대상에게 자신의 공격 30％만큼의 일반 추가 피해를 주며, 자신의 회피에 따라 추가 피해 횟수가 아래와 같이 증가. 대상에게 기절 효과, 4턴 지속.\n회피 20％ 이상：추가 피해 횟수 +1회\n회피 40％ 이상：추가 피해 횟수 추가로 +1회\n회피 60％ 이상：추가 피해 횟수 추가로 +2회\n회피 80％ 이상：추가 피해 횟수 추가로 +2회\n회피 100％ 이상：추가 피해 횟수 추가로 +4회\n[쿨타임：100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b661b12daaa040d356bdb52c75fcfdd5e5653e950e443bcf19e4306188b07589"
+      ],
+      "observation_refs": [
+        "f3bfe855210f8e3194100a5e6aa0b88181994e5338e6af47af5f7185b7eae006"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "4",
+          "20",
+          "1",
+          "40",
+          "1",
+          "60",
+          "2",
+          "80",
+          "2",
+          "100",
+          "4",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

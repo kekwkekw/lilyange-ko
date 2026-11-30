@@ -1,0 +1,797 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1298f343b0959fe85b1cfddfabe64321dbf7874efd786d083b46dfb8753b8981",
+      "source_jp": "クロスファイア",
+      "source_sha256": "e4769fd9b33145c8f02ef291e920cdc477352a742e22f3b30f29f8adb1629fe2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14102/level:1/ability_name",
+        "ability:14102/level:10/ability_name",
+        "ability:14102/level:2/ability_name",
+        "ability:14102/level:3/ability_name",
+        "ability:14102/level:4/ability_name",
+        "ability:14102/level:5/ability_name",
+        "ability:14102/level:6/ability_name",
+        "ability:14102/level:7/ability_name",
+        "ability:14102/level:8/ability_name",
+        "ability:14102/level:9/ability_name"
+      ],
+      "translation_ko": "크로스파이어",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e4769fd9b33145c8f02ef291e920cdc477352a742e22f3b30f29f8adb1629fe2"
+      ],
+      "observation_refs": [
+        "1ba5511c6f533ecd7a3cfd8e5a49c1422cee8b4b23709c3ed67bfdd069076df1",
+        "1cd3b509b02b8a64fbea251d7036f9079a76e781e98a838f16e5512156443cb9",
+        "1f472847904b06c1521b7678497fa2f13050eeda99726d490152f1523baf1403",
+        "25e93c2dda84a8053fcb61cc9f2b04a445e6868f1ffb464731ec4378354717ae",
+        "4c9455cebc58c45fec33e5c67a984b0176c2acc440990b43f47b25def3c799c4",
+        "5e16df23030f2f366956fcf03d9f1de592f79efe76d18941e23d659879351ecb",
+        "7f6d892015af7edeaaa67bbb4c6ac35a3d8740e80deea35fa49ff91fbe92bb36",
+        "851a42b460e389d2038d273dfa28913bd222546b84a102ca2bf16f3d8d8e74ff",
+        "f1830fa6a38e6c5a23f3addbcf7ed5a3a05b8559b2bfee2ca6cf5b7a76abd1b3",
+        "f962aa0ffa708278769cf46809ffce23f30c84e6333e5b7a4d0b63473271dd2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6248f645551fb8f655780297e30d79b57ffdb35ab94ba8f19f2b5d769031df53",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×10%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×3%ダウン。3ターン継続。",
+      "source_sha256": "1c9278f3fbe71c8c8d9473d92a96eb6c5419c5a50d5d9ea1667771800e6a1749",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×10%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×3%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "2567783687bc05866d94bf91c725eb72e8eca8946600cc3089b52d0aaff79fe4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "5",
+          "3",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6939e62471bab2ccbe13d7093cce255d0dae3c755bff75b5a7f91961d9d3e2e7",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×1%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×1%ダウン。3ターン継続。",
+      "source_sha256": "337337bb17a1ffff905301b3ca3f0ce53cc21017c4ce7c6b4ae55e9b234dd8d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×1%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×1%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "356947083063aafd364f53cfb4b0f973b10294df754fb92ab999e169516fb65d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "1",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff4223d26b500bdd5fdbb064637caa1ac4aded083126d4de187a7b3e1e493011",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×7%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×2%ダウン。3ターン継続。",
+      "source_sha256": "b003aa97968b614958f99b01c8b675a63153b5275078fd2b00ebb0eb8c19ee94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×7%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×2%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "458fe7c803e61872197890bd528f08c26779fefc5072341fbe7a387bf086d079"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "5",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ce2cba87c2351e0fb439ec8368f04f60c7f87bc16a84d2dfac7fc43309502422",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×5%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×2%ダウン。3ターン継続。",
+      "source_sha256": "f5f593d39188e4b1880a29073b7223e86984141cfc0ebb74b7c2d29c2a1fa83b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×5%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×2%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "4ec9be363d221e5f19ccf69b24036589613eece625707e970a3933770aad5db6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b7b0ea316fc399eaeca04e21a216ba931720d220ce8ad8434c88bf1fea7a2b0c",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×6%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×2%ダウン。3ターン継続。",
+      "source_sha256": "ba77c3836721110102397aeeba083009cf552a8380acd19f3712bc92750624ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×6%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×2%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "51f926453a79f74e6b6303e86a5f0df422adf3370fe4c13ec00ecaacb64d9c01"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "5",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d20383c97e3955185d739f5fd72ab9061c8dbbdee708f773599cb70a9e1afa2",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×3%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×1%ダウン。3ターン継続。",
+      "source_sha256": "59b17c53fabecac874a9e5c1892888d22fe702a3ad4c8948465f1da6349b30b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×3%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×1%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "59dc9573b10fabfd7dd421aa9d6f911e73c34daad0e3d63c1173ca0a6a676afe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "5",
+          "1",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77450fd2a391144dcbe6ad519fdc85f463db0b27d31ee3db0bcf8317ee1a384b",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×4%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×1%ダウン。3ターン継続。",
+      "source_sha256": "74a3514bbf8b175a9ac58c41590bae1a5ae1a27b76705b159735bd1c0522edc1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×4%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×1%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "7acbf2eafdb14a6600a29228fbe9bc7a0c29023e68df9eafcdfecc444a39eed4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "5",
+          "1",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "73a78d22d7024ff6c7e516964ae772fafca63cadacf628e77e9d4df9023c7212",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×2%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×1%ダウン。3ターン継続。",
+      "source_sha256": "4efbcf834e416ebd56015ef86bce3dd25f69dd00fbd0258fadeb76c37941fc61",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×2%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×1%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "9d8fae0bee176f8b6c3b17a6ea3d09fd968ac7621d34ec5ecc85dab59de75f6b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5",
+          "1",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8648da25386dd4592b58504a8ade0055d55d030db934ee014b309d3e7db01836",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×9%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×2%ダウン。3ターン継続。",
+      "source_sha256": "f316726b65a733a2b2e7ee04d0fa585eae68fa10239fab7e4906199f9855ce22",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×9%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×2%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "e7cbd697a924cb8dcbe421fcc6aabe837cde7651696ee8f6d82e2e89716786b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "5",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd2dd5c9ec409a122b4ba633d7b26083768cf3c726e9602c3b820a4ae42f3703",
+      "source_jp": "通常行動とルナストライク前、自身の攻撃を味方のシューターの数×8%アップ。5ターン継続。\nさらに攻撃対象の攻撃耐性を味方のシューターの数×2%ダウン。3ターン継続。",
+      "source_sha256": "9ad1ea3b7fe8fcb43b39752da13e5bc2ada5b190bd9f6712b354a5b60a3a55fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 자신의 공격력을 아군 슈터 수×8%만큼 상승. 5턴 지속.\n추가로 공격 대상의 공격 내성을 아군 슈터 수×2%만큼 감소. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf5aec7c188e638fa7c66f7a4e98d2308b6fc56892ac859c6472d3c422ca12e6"
+      ],
+      "observation_refs": [
+        "f7c52de892f6956646a3a521ec62140c29ec0da493b6e9b77d4335412de8d2e5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "5",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "34905bc5076e657d028ed94b12092b448e12941d909269f7f9e2efab8848b84c",
+      "source_jp": "敵が倒れた時、自身と味方シューターのルナストライクのクールタイムを5ターン短縮。",
+      "source_sha256": "021c6ae03624fee6badcf5fcb66abd40b94627729ffcb04966758ca56ce524b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:10/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 자신과 아군 슈터의 루나 스트라이크 쿨타임을 5턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca3ed5bc1345bc9bb0678e2c0d9b1a02e5771dca22a0b4a49337c5dd9cf6899e"
+      ],
+      "observation_refs": [
+        "2564fdfbd89cd41b9cf737565ef145478395baa800f601e7f8d2810e3da34dfe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46b8b1df5848abaa0b36c74f0dcb721e7e2e090555f82a909e7d0c605a68dd9e",
+      "source_jp": "敵が倒れた時、自身と味方シューターのルナストライクのクールタイムを4ターン短縮。",
+      "source_sha256": "413af5b4a5d1511073e3705bb47a5a15ba9cadb227af14316488e6939deb14de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:8/effect_description",
+        "ability:14102/level:9/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 자신과 아군 슈터의 루나 스트라이크 쿨타임을 4턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca3ed5bc1345bc9bb0678e2c0d9b1a02e5771dca22a0b4a49337c5dd9cf6899e"
+      ],
+      "observation_refs": [
+        "6f102d2608b1a00d7ee785b401d25e6e02bf47edd3f682e9931a2a1b9a60d100",
+        "8f437b6a381d5d0ab1d64915792c8a7b22caa1b3259d975b862167f38a98b40d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "734cb00cf6bd453c797135f37d06c8d35165a06fe553687b5907faa931305c64",
+      "source_jp": "敵が倒れた時、自身と味方シューターのルナストライクのクールタイムを1ターン短縮。",
+      "source_sha256": "075394e3198c01b898ca79dfc48f5e8c1fec17b787c4ee77b8235b0e76901017",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:1/effect_description",
+        "ability:14102/level:2/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 자신과 아군 슈터의 루나 스트라이크 쿨타임을 1턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca3ed5bc1345bc9bb0678e2c0d9b1a02e5771dca22a0b4a49337c5dd9cf6899e"
+      ],
+      "observation_refs": [
+        "8143d01580d83e7566b1c6154d0a7f71171a473761af5330270e71b48a3457dd",
+        "8730934190db51169b437b61f25ad3bf9e5366e5cd7370d8a71ae2c0dcfe8e6b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c47e9702e7e38806fd0130d1a80f5115413bc48a918b3a08a7418b9e96c42d81",
+      "source_jp": "敵が倒れた時、自身と味方シューターのルナストライクのクールタイムを3ターン短縮。",
+      "source_sha256": "55fca1396749a6f1bf149836137def1de353b275b23468089c9a62a69f74a8ed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:5/effect_description",
+        "ability:14102/level:6/effect_description",
+        "ability:14102/level:7/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 자신과 아군 슈터의 루나 스트라이크 쿨타임을 3턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca3ed5bc1345bc9bb0678e2c0d9b1a02e5771dca22a0b4a49337c5dd9cf6899e"
+      ],
+      "observation_refs": [
+        "883a0f3677ebbe34c015ea31e5a556fbcad01d06065f736b0c3b0814294be10a",
+        "ade7b56989cc0c2c8c470e983d6db820afdd80ea76b1e89468e792437f5eae6a",
+        "aed0e6798564f2512203b70c4e33a946d4295cb6fe578128f8a3899de6b4d1fa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3e6a1af8a49ef87b0465a6a107968e55f9bd0264225c608d9adbae4418a71df",
+      "source_jp": "敵が倒れた時、自身と味方シューターのルナストライクのクールタイムを2ターン短縮。",
+      "source_sha256": "3487cf9d2d0c30b8b647f336661c2cee739ab58c42eb04539d0f5273ea9ce831",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:3/effect_description",
+        "ability:14102/level:4/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 자신과 아군 슈터의 루나 스트라이크 쿨타임을 2턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ca3ed5bc1345bc9bb0678e2c0d9b1a02e5771dca22a0b4a49337c5dd9cf6899e"
+      ],
+      "observation_refs": [
+        "a2bdaf27f0c565c45fbd9f049ae3af28ddfafb3441b22ff133eeabfd4cd03df5",
+        "eeaafdff90e98523e27308357326dc16e8136d5d6b1734f2107b080e993e26b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a9f268168fdd62d4d3ce2fdaca4a5673f64167e3b1cac8a35bc1d836c45144e9",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃30%分アップ。4ターン継続。",
+      "source_sha256": "bc6cca684772efb1b49ad56926e987af29689a18a6c76da7a1b5a9a6e9b80810",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:10/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 30%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "1d775bd780a0052357ee66a633bcb49e24977838e0459e2917a9d7cd4fd25de6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "30",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e26b0a67ba3b5b1df09a71c56bb9c85b026badf1e3d02a7b364cd0c48080831",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃26%分アップ。4ターン継続。",
+      "source_sha256": "34e65ccfbc73b0c2a749bbde4d268fb2e05a370c70ed945cddd014e4f017a2f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:9/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 26%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "47d5b8b40c2572b0586af3451e77b7ca7842ed8cd9b41e33ecfffb85200e02f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "26",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9568a516c9511574e082353fcc0061199f85dc0a74bb0e0d184a3bcb65988313",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃16%分アップ。4ターン継続。",
+      "source_sha256": "18b76088c74d1b05f9bce33a983a30f65a92c5a0fc027618329505e0809dfcf2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 16%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "5de0d34d0b9e595ab277963f101135c07523728dcba1988388cb0a662b3714bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "16",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c0d3f45e11af249cc220108a0d37a33d03882ad832ac9926bca55d3092933d9a",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃20%分アップ。4ターン継続。",
+      "source_sha256": "c24f01ab382890c18c9db73eb27e4ba46ff6fcab1f40d47bbb355ac6c9c2a265",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 20%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "6beccf3fe22edd50f8e6ee7f446ba947aa69407d9c77335ad7916048f6077c76"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "20",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7f0e2576e47af1dd867903f4fe0a700b31df15ba7019f285e761c59193fda177",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃22%分アップ。4ターン継続。",
+      "source_sha256": "3273cd6a12b39e96905b4c4fa6a7a87ee9270acbbd5978938c4e0850d20d1b54",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:7/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 22%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "77707e708ad1fd6be002f54d7c7c8e999fba3d1b2636c5149b30ff520ffc308d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "22",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "872e0e56da6ca6ded2e18b8e3bab861116cd3f72acfefbe2c91fe3b68766da7b",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃14%分アップ。4ターン継続。",
+      "source_sha256": "da1a8716a54a3817cfc9b66def43ec0a06514debba2d3c0ff3fa10c398ae7e19",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 14%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "9c5882bf984c2c148c84a06a9785624c1d06905cf720974ec5b2057ed01da0e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "14",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "773e55ba6e10261f23a39f65d0babaa2147c53362f382e4795281fda3923a8b9",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃18%分アップ。4ターン継続。",
+      "source_sha256": "9c7dd99870dc94c836db45f5b1b0306461ea253643a853645639a2e1af7c282a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 18%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "b4799fcead4d1b8b5af6f91f6eecc1557072681ea3926b7e47331478bdbd42e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "18",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77fdb304fb5502a3de39c173d265f6dcb9e6e06a3b0cfaf88adecd9088ad0f40",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃12%分アップ。4ターン継続。",
+      "source_sha256": "16584bca6ac69288a2e7e28d6cb37f97af91ad10d18748939c92ddbacffd7124",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 12%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "c062e919368aa8d66ac56b0b73cb29967fc33e74ce2fd38f5b38152ae05e0505"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "12",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a0cb2c406f45d6e3c33e4c293d3a72427eaa6ddcfa41367a5d59b25f2fd4b78",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃10%分アップ。4ターン継続。",
+      "source_sha256": "11e86c3cf847c53e46e6f515b393b7795bfc780a3cf907c3263be3c1ad487f9e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 10%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "e8b960c07d18f3d99d325cbf94ed30f9dbdef4ce63867c5030e65a69319c5fdd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b0ca2e92faccce3297f4ea1accaf5d52645074e9866f2d7c8223edb882b28b8e",
+      "source_jp": "ルナストライク後、自身に高速詠唱を付与。10ターン継続。\nさらに味方シューターの攻撃力を自身の攻撃24%分アップ。4ターン継続。",
+      "source_sha256": "09dd54ed3b08e27b146b0dadc18eb9e92cdd347bba5ebc7728986b7b0ddd70b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14102/level:8/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 후, 자신에게 고속 영창을 부여. 10턴 지속.\n추가로 아군 슈터의 공격력을 자신의 공격력 24%만큼 상승. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02ec4db44988ad2cae408f105cf6d7e2bf25ba6c3174f07ec04061ada8306cc8"
+      ],
+      "observation_refs": [
+        "f26814430b44de9a3c968d6bc5de5e7f07a7d983297b3e031dae87ee5b531ba5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "24",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

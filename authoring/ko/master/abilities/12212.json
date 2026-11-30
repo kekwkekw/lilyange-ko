@@ -1,0 +1,887 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6b7bc3e88a1bfb552bc3622a8a98cfc064998627c1bf9d9aae052dd6cb158f20",
+      "source_jp": "コールドミスト",
+      "source_sha256": "fa9dcee9487b0b9fa00b072d8a627ab9b226efdf2b60f174312ff34161897852",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12212/level:1/ability_name",
+        "ability:12212/level:10/ability_name",
+        "ability:12212/level:2/ability_name",
+        "ability:12212/level:3/ability_name",
+        "ability:12212/level:4/ability_name",
+        "ability:12212/level:5/ability_name",
+        "ability:12212/level:6/ability_name",
+        "ability:12212/level:7/ability_name",
+        "ability:12212/level:8/ability_name",
+        "ability:12212/level:9/ability_name"
+      ],
+      "translation_ko": "콜드 미스트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fa9dcee9487b0b9fa00b072d8a627ab9b226efdf2b60f174312ff34161897852"
+      ],
+      "observation_refs": [
+        "016ce1d48e4bfc078dd00bb1ef160a1eeedad2d3dcaa229ef3a48ebdf723bbfd",
+        "32b5bdda93ca84f36dad5a9410b3ca48ec71d4b3e01f4aa5b612326de2b4d91f",
+        "4b827fe8cbdc10770056ac8396f34f1c10421993eb2721d2d55a5191ba214177",
+        "57f48ab88eb8d08c1d1853c7d21987be68d80edca8355f651b049adad60c56ba",
+        "5d518928038f899e0c8af530e592bd443b384370e45a7b1c919ff56ecc38a94b",
+        "99ad0b01cf7cc2ee1bb9f6f8b7d7790caa9f8a8da1f5a5255d30d8339a0f1dfc",
+        "cb880ac9285f65c1bd55936067033bbbae92fb878922d4e75f04fe8a81bca6a2",
+        "d6fb5972f44548396d281d998c6cbf02d6c86cafcefe8bd5e4975203371caa98",
+        "e813c7f1bff7a7046faf27b0e6ad718de35c5e821674971ce641b89e772ba2aa",
+        "fb6461253b3ec8bd10d82b64e82ff856f27204c4c6a5a32932055ff622c98764"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ffdf5a299bfbad413014f18a8fe879d798e490f02a376496d648ca84f213d63a",
+      "source_jp": "ラウンド開始前、自身に最大体力1.95％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "d9fb141e1438bdf62ef92eb65714223731b577402807f6230455ff951ca63142",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 1.95％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "49c3ee870d0681e2bedcfebc1a0069ee66abc3292aef50bb3e8129eefeec26bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.95",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e3fd29d742d6075be452c31acef64bc135a7ca215423cf14c0c6015a227cf952",
+      "source_jp": "ラウンド開始前、自身に最大体力2.8％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "5acc37abae64f9a6210b6ac6ec47bdd71dc88c3e3eba1d03742ad69c923d3c45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 2.8％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "4cbd5e77ce84a23b9d940210352da7ba482b27a3ca668cbf176554cc32a4593a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.8",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a59d5804ddae4417f3ba37d0f3832263b1136a7de091c4b121913698ff251e13",
+      "source_jp": "ラウンド開始前、自身に最大体力2.25％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "ada142c941701e07fd2d2c87c51f432cb9ffc5054a3a42ea800b256f3873ac0d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 2.25％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "5f9025647b28f3ab81178836fb7241a2f4d1529db5d176458628235146e47519"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.25",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "024e00f4ac569f8a72db7ba9d76390283e04da5d9ea6e56920cf20c37e6ecaed",
+      "source_jp": "ラウンド開始前、自身に最大体力1.8％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "6a0c55a0f262440b54de7dbec919fad6d8de0f17ee9008f6358b160feeab2e87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 1.8％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "649da4d9dfaf439c66b66c9131b1ef05a020b3b0664b5a4e3af71b2f4fa9df76"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.8",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "197fdb9209378974895fb1db2ce6581ce0ce551dcf322192eddcbfed4b189bbb",
+      "source_jp": "ラウンド開始前、自身に最大体力3％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "30023e756006a81aec3bc73751b9f5c9dd7930948467e12d1b81e4159c522772",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 3％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "67d09854fb5dbee80fcb133eb6a12b1f7a5990c7f4fe4540f9423bef7b6256c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c6359738a170c6030b6614f02e452d92eb67974ab1990386e95b9c237b8062bb",
+      "source_jp": "ラウンド開始前、自身に最大体力2.6％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "ca7a30f9526af8d66fc5219982ea38215c12cd2d099f16481488e613c93d003a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 2.6％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "6aac7ea768fc65fcd31133793c00071d913e12c5d516bc0b9b3a0f55ead1e3a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.6",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "211c6c97f5c3c14653326dd4174ddc4295074a0b743bbfc7b6d1d36b9fed5fc7",
+      "source_jp": "ラウンド開始前、自身に最大体力2.1％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "ced2794d2a28998597d868947b84237aaf2e5be39b9f6965464872799bfe767c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 2.1％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "737ffcc5734d4fc76d52e8e4778f36aed44dd67de8599b7d201f27687472dc7c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.1",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8f1bf1411250e86c28a4a173f82a4338f7792ec5f623157fb4e5fb8b925160d4",
+      "source_jp": "ラウンド開始前、自身に最大体力1.5％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "549ff2238ece3b4c3b7998d1b33859b6ac96937ed9cedbe35fe8965858cea2f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 1.5％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "983a0d45860709e1503041d0a12c2835a207ef266942c061e0ab769eeaed1829"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21148ce78473e8fa9792066306496d7f232b1ede9bd4f05f42c1a6ed52c63b43",
+      "source_jp": "ラウンド開始前、自身に最大体力1.65％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "22ffbc9bb174fcf45c89125c14938f076430d5d4a9c98cdf4c90902b59ae7d04",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 1.65％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "a526ddbbd083832a8ffe08a93be5fbb994f847f663e27d306941ecba744f7ef6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.65",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d0c5bbef3c4d449b418c6689fce8019c34f7b0209b32eead5f73ba20fd655711",
+      "source_jp": "ラウンド開始前、自身に最大体力2.4％分の継続回復、8ターン継続、味方にストライカーが2体いる場合、効果量3倍。",
+      "source_sha256": "6517aa0db3b05dcb32ef5e0398a2c31c59a3109dbb8e70eaf402636c736be215",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 최대 체력 2.4％만큼의 지속 회복 부여, 8턴 지속, 아군 중 스트라이커가 2명인 경우 효과량 3배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "37f103674e207142a3c1638e565babf18565dee2527cf0ea2ff783ed48a254a2"
+      ],
+      "observation_refs": [
+        "c4f4d9a9ca239ca5bd50daebfe87aea26262201acbc27086528e02d5b4dc999b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e6670ab0619b1015b66b191b054b9f8b64bfd52258eb943ce7b3ec12fa39687c",
+      "source_jp": "通常行動後、自身に挑発効果、防御+13％、8ターン継続。",
+      "source_sha256": "d5759aa198b12a0e455af2cdb614a9e1d17ffb13264c24086b5e6aad09866421",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+13％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "3af05d115ae0e3e510713cf36de1d7045743fdfbea990714db8c1bbf781cc9eb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3cfd268d048a31d5782208cf5bb2b49d3226bdd8b4dfc733298a98d90abb4b52",
+      "source_jp": "通常行動後、自身に挑発効果、防御+20％、8ターン継続。",
+      "source_sha256": "a6790b965f8441d1ced1d1792809530167549e22dcca5721b319e7eacc54abc3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+20％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "d7dca9f1bacaa91abc976e4fcc6d672659241720e9787b1c945b6dd57138b428"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b46563faebb4053d08a0f07e0ab2c9fa5b44051e55f88da2e60dbc006e9e237b",
+      "source_jp": "通常行動後、自身に挑発効果、防御+10％、8ターン継続。",
+      "source_sha256": "605b5f38da4a8d94d68a32315e21495dc1b68ddc2c836c3e0863de43c8a1777b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+10％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "51043d765f36b176f8dd8e703958c107c79f219cf1e35f3972d74ec3634405f1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ae17444f74e94000f4a6b959733f3a1ec5250ae73987aca3953aa13ef1f9c971",
+      "source_jp": "通常行動後、自身に挑発効果、防御+16％、8ターン継続。",
+      "source_sha256": "1fa2a5eaaa50bf391b2da45b64dcf811705e6f64e7e6c8bc6820110ae34c137b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+16％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "5178bfc1db372b502e2073e882e613f703d2a366c202c59dab9b143d93704770"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5d7d6fd3f50c615c007f20dbb889a597273bef93be6b7263e6620888e3ef5c8d",
+      "source_jp": "通常行動後、自身に挑発効果、防御+17％、8ターン継続。",
+      "source_sha256": "42c56b6aa4065ab60400125597238aa838e6d0e605e8b4233f9a061df5ba1cbd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+17％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "5244cf957f1a291b5038a137679de56624ec4a7ca3ba57ca8d71c281f57be9b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4417397f69a6d91a280583bc23fe7d61341f3bc8891d1e6bc17b540e9fd9eb91",
+      "source_jp": "通常行動後、自身に挑発効果、防御+14％、8ターン継続。",
+      "source_sha256": "ae558daefc8c4e592430c2c574ae5f92b4be0de7b976aee0e914dd8443a9620d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+14％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "5a075a282fceecc42ec5f5d55df4cfea956aa1cdfbf6529eaa8c7f535065ca74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5abd7a37f967a1e32aab86f4fa33c6598ad45d233496cdfa36edb326185ba2b8",
+      "source_jp": "通常行動後、自身に挑発効果、防御+11％、8ターン継続。",
+      "source_sha256": "84035aecc4333d003f23cde91854c9035855c1ca0009423b072f3c45e6742e21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+11％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "6db310dac15b46789572dde50a6b1effe4dfb618a97c8346d632af4c50f833d8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3185c9eedd419e2b4f50edeac5fee83b9e699ba58bd60691e08f1dab29ae79a5",
+      "source_jp": "通常行動後、自身に挑発効果、防御+18.5％、8ターン継続。",
+      "source_sha256": "de96c5f2003bf391b1e04368356321353c681fd34018f926bb966b99240de353",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+18.5％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "999582893f889c0dff1b6ccfec55f7813048b4c24615875a48544fde8361db61"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "148309f5c7c097cfb2dde769055b1ae9f3af1ba8961edecfa29c1fd5609ba903",
+      "source_jp": "通常行動後、自身に挑発効果、防御+12％、8ターン継続。",
+      "source_sha256": "98e8808a6279c60e2b817a58c738c7da215ca79ba25483483d2823f251101295",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+12％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "a0fee5cd4f9ac836156a6f6cdda54cb831cda66b44d62fa5777c3e44d9c4de00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6da7941aabfb600ef24b8c8d49473fb5b85a254f8e079f5bea39278fb27a1b52",
+      "source_jp": "通常行動後、自身に挑発効果、防御+15％、8ターン継続。",
+      "source_sha256": "705dfa346d8a2eb7288c6b206ce448213011dc234aeac1e1516793cf97fb31ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 방어력+15％ 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb1480a60bc6a691d8c03f90863a6b505f8c4a6e8c7d22c915bca6fdbb3e2485"
+      ],
+      "observation_refs": [
+        "ecdd75805c84337c3dcc3ff011650681cb9d69b9e2e53e94db2d7a81149cfac2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6f766cbb0152ef27d4478db1f231000c0169e822d6650857ef5723307fefb213",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御35％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "539ce56731b261be2600360fdea175472b18149f2fa6b177d0b57d421ae37ead",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 35％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "089d26fc8b983a2663b360bb8f25a5d5bfbe1b2747a8aedd22ffd4ea077eda0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ede40db0756f255c208637fe9da9780bb15056f45485fcc783340f3dcd5294e7",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御50％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "48c51b0f35b66b82e1b503665a2c795b45e2142f70461061c48aa8e690e63e49",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 50％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "ccb749de71de69fd7fe8ce3bd5559a2d9d96b80d1ab27325fc5922717ab9d10d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "734f3df6ca9781c168779acea7a301fc386a1ce7dcfc1c5e88acb115fadeedf8",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御47％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "f83fbf250249270b3724893349a9eaef60fa86eeb7ff202de4305ae6f7b421f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 47％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "4d93dc48cc77944b0772b3a4e5799f090d88e8bc2bfddbc02b3b70d1bb3bdf4b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44362d2c8050fde38c7c3bd3d686beba2bd8a785f92cc5c42120c23c9de3a650",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御27.5％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "7604016348e5b3de19c77d3d584287226eff81c51e939d6db8cedc4714543d94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 27.5％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "68880b7e3c21dd3c9da259c64d65aec8b1b143c286ae99873351abecb497321b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e62bade9eab23da3a739f123050a08a8bcc1c0847ed0ba36c7e36ada0626f7e",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御32.5％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "657cf673a724ff96a5ce4564dfb6936bed553887634fd881194d31aae591c668",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 32.5％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "97874b83b815090b3fdfb3c6bbb19f9b2c59b7da5c2364ba1898b71485b9a640"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e231be2da9c611f098a6b15f46fe0021128b9816b550fc291373339e3454a3ad",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御41％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "c70c7165fb1f6971aeeb80e6accf27fbfa29bd22e1e11f15dd08169c330da94c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 41％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "9e1db542a2524c5fde539519741399cb3ce5838c61af3662a55743e826b30c2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "41",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c08b7ea0f71db1ad5cc45e43c5e49afd3c75470f293bfa49d9b3d6774983cb5f",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御30％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "049dad0e64d4f2dc74c660d2851a5073289a179f72ff4b8cd77be3029d0403f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 30％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "ad63e9161c7a29b2c933027e6dd8da47565036b4a2f241cc7f2043f29ba24765"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "71b3e963faf8e60ab2497c45376d2776359ac9397e7c6a4e960306a28a2ad5f2",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御25％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "ab74a74560001e3d0d53c42801d0a51692444b665fe419408886cb5deef99639",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 25％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "bb73c9feba886cd38a1ce24d4c950f0470140e446dcf408bd3cc2f0dd69a5f6c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bce212ed972f70228d442e51db2ad957bd865ecda01193856dc68909808bbb0e",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御38％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "41c72e3bb7260e9792581a39adcd2e3c6950af84b7e4e1623ec5d571220e005b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 38％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "f58ddb311243054ff4c181faa62b658c2e29b7d4a9de7d0daafb6f2f737811ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5dc11eda8b32a35df544982b55a3af7ab8ca20fc186a575c0baae72683043258",
+      "source_jp": "通常行動後、被ダメージ時に自身の防御44％分の通常追加ダメージと6ターンの沈黙効果を与える反撃をする効果を付与、8ターン継続。",
+      "source_sha256": "2e02b0cae0a020454f4a0331f22fd7ec84fe5075bbc04b08791fba46591efa34",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12212/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 피해를 받을 때 자신의 방어력 44％만큼의 일반 추가 피해와 6턴의 침묵 효과를 주는 반격 효과를 자신에게 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f2de19b9f0a6e6d40c4d463b5bd888cbb2e17e8eeca12a0e1e27dab7f5036061"
+      ],
+      "observation_refs": [
+        "f8658662405188abb90a09bcea8e03e9dd62317e4439686a9e75ba70d8a2ccd4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "6",
+          "8"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

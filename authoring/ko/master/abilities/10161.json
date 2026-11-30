@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "406e42e251fc398f8a720ab95b31706d48d80504424d9f69ab77e922cd241295",
+      "source_jp": "オートマチックシークレット",
+      "source_sha256": "475136d935f8c33c8a12748c7968466884e3eb4252fba0c278f4882357cacdac",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10161/level:1/ability_name",
+        "ability:10161/level:2/ability_name",
+        "ability:10161/level:3/ability_name",
+        "ability:10161/level:4/ability_name",
+        "ability:10161/level:5/ability_name",
+        "ability:10161/level:6/ability_name"
+      ],
+      "translation_ko": "오토매틱 시크릿",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0acb2a895aefdd807f6e9284a0173f85dbd18e810ca22c1435ccc5ffb501b6f6",
+        "3039659fdc80d62fe19b569ffa83e1f1a587c33d0440325a5694c82b7dbf32e2",
+        "3077be9af57dcf71ae80946967dce13d3379017c64eb6a53b7dcd9c794b43c5d",
+        "9a0bcf7927a80b8978d2609b34e3f8a814966e524539dd212c33d423a36779ce",
+        "bc0497549bb74a9f4247e3829607b8e56a7e83df26409d5e419d670c3a2ca7e4",
+        "e719c14511fcf2bc8c12a5b78d8ac6e63e01beaa8118a1cef2d0137e269e693b",
+        "ee88a4f004371308b3f2d1306274c9b58210b217d5381601c77162f7ba5a3f26"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba52e5b54dbe4e213ef92d9519b14eeaf08c4504713d7a841af37467cc8b0d63",
+      "source_jp": "オートマチックシークレット",
+      "source_sha256": "475136d935f8c33c8a12748c7968466884e3eb4252fba0c278f4882357cacdac",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10161/level:1/ability_name",
+        "ability:10161/level:2/ability_name",
+        "ability:10161/level:3/ability_name",
+        "ability:10161/level:4/ability_name",
+        "ability:10161/level:5/ability_name",
+        "ability:10161/level:6/ability_name"
+      ],
+      "translation_ko": "오토매틱 시크릿",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0acb2a895aefdd807f6e9284a0173f85dbd18e810ca22c1435ccc5ffb501b6f6",
+        "3039659fdc80d62fe19b569ffa83e1f1a587c33d0440325a5694c82b7dbf32e2",
+        "3077be9af57dcf71ae80946967dce13d3379017c64eb6a53b7dcd9c794b43c5d",
+        "9a0bcf7927a80b8978d2609b34e3f8a814966e524539dd212c33d423a36779ce",
+        "bc0497549bb74a9f4247e3829607b8e56a7e83df26409d5e419d670c3a2ca7e4",
+        "e719c14511fcf2bc8c12a5b78d8ac6e63e01beaa8118a1cef2d0137e269e693b",
+        "ee88a4f004371308b3f2d1306274c9b58210b217d5381601c77162f7ba5a3f26"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ac004b69ef03e1e49b53d201e0ea879623b9942432bc6a1d9a803d91b88f1181",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃120％分の通常追加ダメージ、防御-20％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "04c6a5c7a62ea982ac9ad06a872e2ad1362addb0cc03bb8e5d17a4622cec928b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10161/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 그 적에게 자신의 공격력 120%만큼의 일반 추가 피해, 방어 -20%, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c62f7bcde7e295a153bfe2f8149ca34754ef6d0d2b95776bed19be0756b03ead"
+      ],
+      "observation_refs": [
+        "09dfe58ca47f6353519e47eff12ffa67e74fe85bc8ce05b8732148a32d8d060d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "120",
+          "20",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "55c122d88ef2c2da2cb3b45d9d7d0d2daccb68eb12177a7a6119fe666f1f204d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃140％分の通常追加ダメージ、防御-20％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "2f35b98c5882059d222834bffe5086be0caf7c30a657a0281e04b947c0b34f86",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10161/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 그 적에게 자신의 공격력 140%만큼의 일반 추가 피해, 방어 -20%, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c62f7bcde7e295a153bfe2f8149ca34754ef6d0d2b95776bed19be0756b03ead"
+      ],
+      "observation_refs": [
+        "2470202161c17007472e10a992c59128614b991b4a21986b667bdc42a93f203f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "140",
+          "20",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8552befa92e4cad48414f9fafcd1f62c4da26a20a393ff71564eab33c1cbcf64",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃150％分の通常追加ダメージ、防御-20％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "e76a9ee872a1599d9f89c9356457dff6731ca989bb9e04bbd9ef6d46cdc675d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10161/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 그 적에게 자신의 공격력 150%만큼의 일반 추가 피해, 방어 -20%, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c62f7bcde7e295a153bfe2f8149ca34754ef6d0d2b95776bed19be0756b03ead"
+      ],
+      "observation_refs": [
+        "e4d0a54dcd8b683e059a87f6d774a07ad78cfba95422dc1f64ff8977bb3290ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "20",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cc6388b578d7b0fcb1736b760946fa2d47f65940339b3b1d8c7382e846861f86",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃130％分の通常追加ダメージ、防御-20％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "9c75fc92768d269344b64cb29a600b848e7119d02347706f1996435959156842",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10161/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 그 적에게 자신의 공격력 130%만큼의 일반 추가 피해, 방어 -20%, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c62f7bcde7e295a153bfe2f8149ca34754ef6d0d2b95776bed19be0756b03ead"
+      ],
+      "observation_refs": [
+        "c34b96722619f1fef4fd5809e20e3213b21dd1eaddfaefddd2d3b0580186b678"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "130",
+          "20",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "31ae25b4ca816828b5954aa21b52750567a60bd3269ec7ecd3ba1204669a74b3",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃125％分の通常追加ダメージ、防御-20％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "d00e659edddb1369a1046cdefc7f8c40497d35a0e32addabcc8eb4f3dbef2658",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10161/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 그 적에게 자신의 공격력 125%만큼의 일반 추가 피해, 방어 -20%, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c62f7bcde7e295a153bfe2f8149ca34754ef6d0d2b95776bed19be0756b03ead"
+      ],
+      "observation_refs": [
+        "d5db6962f7a067e13a8a17d58cc76d59d861d54e8f4cbc77d3de0544ea42cb3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "125",
+          "20",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fc23ec140bde055d9439d8d609f61d4ef09ad1a111886454bcd5ebaaa87748f2",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃135％分の通常追加ダメージ、防御-20％、8ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "3e18c52635b0dd32ca117633ceed96bc36e08482878f55c5d2017fd153bb33a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10161/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 그 적에게 자신의 공격력 135%만큼의 일반 추가 피해, 방어 -20%, 8턴 동안 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c62f7bcde7e295a153bfe2f8149ca34754ef6d0d2b95776bed19be0756b03ead"
+      ],
+      "observation_refs": [
+        "f95554b8f1fb0125cd3fada813657e065fee11513c51250906cbf3f02b2c695a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "135",
+          "20",
+          "8",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

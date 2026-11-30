@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ca2cfc60c63b6b9e5e1d570b14b98f149a2957677409c6f2e04fa57c0feaa046",
+      "source_jp": "青の女王",
+      "source_sha256": "78cbee610abe8e6999b15b3d4633564a9b3c6f681fc3657284e845f4d7419a86",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12061/level:1/ability_name",
+        "ability:12061/level:2/ability_name",
+        "ability:12061/level:3/ability_name",
+        "ability:12061/level:4/ability_name",
+        "ability:12061/level:5/ability_name",
+        "ability:12061/level:6/ability_name"
+      ],
+      "translation_ko": "푸른 여왕",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "78cbee610abe8e6999b15b3d4633564a9b3c6f681fc3657284e845f4d7419a86"
+      ],
+      "observation_refs": [
+        "1f501fec1cfddc58f7ea196d3058d5abfea25699702c15d97318d16086691113",
+        "39692814b0e17f1cd900b360e4bd7f67774dd05f9a989c7c46f647a2dff1edbd",
+        "69de1dc48fe69a19971a8ec1762ea332c58a9d6e32da1513af93c23ff412d2bd",
+        "e8933f027fa4726d8205f3d226cf1b61209ec82c3076b88533507504afe827f7",
+        "ead93a448907f0400e134aed975292f77ae31af3c0ce4cf8ae43b6a998d8f680",
+        "f15583a9f541df86fe19a8f5a0ec2de3acb36166df8d691ad37b7619728eb225"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "07ec1f1bc09baa697859ab8aa39be5ab92a43da9f09158d720b852b3d99d426a",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃×自身のバフ数×36％分の通常追加ダメージ。対象に凍結、4ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "5e5ab97152a114deb6f597c1c2620239eec1a4a02f850f20027988fe7dc508a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12061/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 대상에게 자신의 공격력×자신의 버프 수×36%만큼의 일반 추가 피해. 대상에게 동결, 4턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "43df73e036149aae93c2ab3cfcb0cea26514ec3426dbbd90591c2fd1e4c258e3"
+      ],
+      "observation_refs": [
+        "0852957439993de8e0e13a5079745e250e4c5a9e6624437c818c56a36f03a7f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "36",
+          "4",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a8c3f7b66c82a99c8f6824363c81f4d6e137bcc3d7cca6f872776a6a1000874",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃×自身のバフ数×60％分の通常追加ダメージ。対象に凍結、4ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "11e03c64da63fe1b1640f86f99cb12604fbe88654bf75ba3182620e00f64480f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12061/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 대상에게 자신의 공격력×자신의 버프 수×60%만큼의 일반 추가 피해. 대상에게 동결, 4턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "43df73e036149aae93c2ab3cfcb0cea26514ec3426dbbd90591c2fd1e4c258e3"
+      ],
+      "observation_refs": [
+        "0c978fce36dd8c4a26672ea4b0a7f0808df318b1d98903abe93c69dd2a8827dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "60",
+          "4",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b8fe4644b977ba15c15082ab8719afcd4f63de45772ae2dad80746a00c7f5029",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃×自身のバフ数×30％分の通常追加ダメージ。対象に凍結、4ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "d1cbc7f877a3afe89b0764f41ced14aa51e0d6abd0190ab73478c02da906536e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12061/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 대상에게 자신의 공격력×자신의 버프 수×30%만큼의 일반 추가 피해. 대상에게 동결, 4턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "43df73e036149aae93c2ab3cfcb0cea26514ec3426dbbd90591c2fd1e4c258e3"
+      ],
+      "observation_refs": [
+        "6592a0227b53999776dcb216a3809ae81edc16b5ddaada04e25887e3584a01ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "4",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fdfb34c1f2d03a861d26948cb6f1e3065d70d0e882ca493c759b745eed0bd6bb",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃×自身のバフ数×42％分の通常追加ダメージ。対象に凍結、4ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "c113066e5db6e37d464de1ad79b999e99cdfda3ae2ef11cacd42ad64a0ebcd81",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12061/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 대상에게 자신의 공격력×자신의 버프 수×42%만큼의 일반 추가 피해. 대상에게 동결, 4턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "43df73e036149aae93c2ab3cfcb0cea26514ec3426dbbd90591c2fd1e4c258e3"
+      ],
+      "observation_refs": [
+        "69408ae971067bc49d11e2fe7582c2c9407dc97a1c1c9647103c93174f927a07"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "42",
+          "4",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de18a352759b83f9258acda8e523e96e034c2731581342a662313d42ba5409ae",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃×自身のバフ数×54％分の通常追加ダメージ。対象に凍結、4ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "5c6723654689b9477dfb687afa930e243ad234b73ce5e413e531add20705acee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12061/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 대상에게 자신의 공격력×자신의 버프 수×54%만큼의 일반 추가 피해. 대상에게 동결, 4턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "43df73e036149aae93c2ab3cfcb0cea26514ec3426dbbd90591c2fd1e4c258e3"
+      ],
+      "observation_refs": [
+        "80bfcdcc312f9c69da63eaf67839390bcf8ba6d61bf5557e3274cda37e899ff7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "54",
+          "4",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1fd94846cfaaae1b7cd19d089eaf59d8e9388fb45cc40f6a3846427b0b7df5d0",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃×自身のバフ数×48％分の通常追加ダメージ。対象に凍結、4ターン継続。\n[クールタイム：15ターン]",
+      "source_sha256": "e8e813e92591594dd1c77effca16bceddc63d32e71cb9b125a6428a08e9d10d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12061/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 대상에게 자신의 공격력×자신의 버프 수×48%만큼의 일반 추가 피해. 대상에게 동결, 4턴 지속.\n[쿨타임: 15턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "43df73e036149aae93c2ab3cfcb0cea26514ec3426dbbd90591c2fd1e4c258e3"
+      ],
+      "observation_refs": [
+        "a596dc1bd28e8b194188ff3fdf775640baa290afbcd4af819efbe87096a75c3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "48",
+          "4",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

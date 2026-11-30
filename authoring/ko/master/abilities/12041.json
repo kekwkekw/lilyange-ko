@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "146b3dc1e6d78c200a385a3ffe40e325121f700a1beef184c5690032987160c4",
+      "source_jp": "疵環術",
+      "source_sha256": "eb2c56f7417ee1fcfc72ae9606bebfae1be5ccac65dc83b0aef6acfe119723e9",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12041/level:1/ability_name",
+        "ability:12041/level:2/ability_name",
+        "ability:12041/level:3/ability_name",
+        "ability:12041/level:4/ability_name",
+        "ability:12041/level:5/ability_name",
+        "ability:12041/level:6/ability_name"
+      ],
+      "translation_ko": "자환술",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eb2c56f7417ee1fcfc72ae9606bebfae1be5ccac65dc83b0aef6acfe119723e9"
+      ],
+      "observation_refs": [
+        "210b44e4335025baee4e1a965cec2c7677d198010c2fcfbdfa8db1c24f0f0126",
+        "3a34b9c562fa6bc24393f3798c1321e25c195043f654cae51411b73df19b7147",
+        "4195ea54ebc699e90c8f9aec786e9ffd5d9a6bcddb3367624fa3a776f829752f",
+        "a571d711224b4278edde7241c34ca04786f2973e3f21ec17cdeb01a374bbc6b5",
+        "db124187015053def47880625c154115d809606966d385b46bd377946c571497",
+        "e46877a26055e1bc2cdac491b8539aa9e89f8ff392c8524fe5852b1234abc623"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d97a7dbfd59f6e33d7276fe9fd15e40f52a8bf3285a3b8e8f3a1e8df3fae7ede",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の最大体力50％分の通常追加ダメージ、対象と上下左右の敵に自身の最大体力20％分の通常追加ダメージ。対象と上下左右の敵に封印効果、15ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "54be8d7cfd6b024b6eb479fb3ee775bd205eec040e1b0af4ad7de03f79cba9de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12041/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 대상에게 자신의 최대 체력 50%만큼의 일반 추가 피해, 대상과 상하좌우의 적에게 자신의 최대 체력 20%만큼의 일반 추가 피해. 대상과 상하좌우의 적에게 봉인 효과, 15턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d046dc86fb02ba47007875300df7011b0441e100aeff2da291a5575fd7025f6d"
+      ],
+      "observation_refs": [
+        "358ae79aeef9cc36bde975baa8c2524658fabe5419af80c81df98d696fe77e0c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "20",
+          "15",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de1a74d00de0cecc729ac9efc0dbcb441aa51d9568abc9c2198bee4d07863c15",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の最大体力40％分の通常追加ダメージ、対象と上下左右の敵に自身の最大体力16％分の通常追加ダメージ。対象と上下左右の敵に封印効果、13ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "e0b262498b8436331620a5612949a73abf3fb1e44039cab3cc5ed72479c2ab18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12041/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 대상에게 자신의 최대 체력 40%만큼의 일반 추가 피해, 대상과 상하좌우의 적에게 자신의 최대 체력 16%만큼의 일반 추가 피해. 대상과 상하좌우의 적에게 봉인 효과, 13턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d046dc86fb02ba47007875300df7011b0441e100aeff2da291a5575fd7025f6d"
+      ],
+      "observation_refs": [
+        "29b368cdd39a7048a5b296c7f82659934bbcea0a74b21318b84fc4b90dc89d9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "16",
+          "13",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "639f85a1f7f3cb4f3ddcea75c9a25ed8135b57e1be65025ba7706e587248bc55",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の最大体力25％分の通常追加ダメージ、対象と上下左右の敵に自身の最大体力10％分の通常追加ダメージ。対象と上下左右の敵に封印効果、10ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "99d69d501863d1f9e17504609e0269adc357c9143c89dc82a2aea2779eedd4e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12041/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 대상에게 자신의 최대 체력 25%만큼의 일반 추가 피해, 대상과 상하좌우의 적에게 자신의 최대 체력 10%만큼의 일반 추가 피해. 대상과 상하좌우의 적에게 봉인 효과, 10턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d046dc86fb02ba47007875300df7011b0441e100aeff2da291a5575fd7025f6d"
+      ],
+      "observation_refs": [
+        "2a565bf5857004f2e085f8b060033bde081c8263ecf4ccbbd6859cbaf9ba5f3a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "10",
+          "10",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c19c8f8f86fdcb3b6d6750af6b1713af933d7631294aa07ac35e472b9bd96772",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の最大体力35％分の通常追加ダメージ、対象と上下左右の敵に自身の最大体力14％分の通常追加ダメージ。対象と上下左右の敵に封印効果、12ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "891bb0a45c21fde33c6bb5eba6a47a17cd79fddab120dd2c87b4a03dca56ca52",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12041/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 대상에게 자신의 최대 체력 35%만큼의 일반 추가 피해, 대상과 상하좌우의 적에게 자신의 최대 체력 14%만큼의 일반 추가 피해. 대상과 상하좌우의 적에게 봉인 효과, 12턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d046dc86fb02ba47007875300df7011b0441e100aeff2da291a5575fd7025f6d"
+      ],
+      "observation_refs": [
+        "7c61f37eac19f8d8945523d55e3b02a062eb7adace020fdee6b4b4f62d8d5dce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "14",
+          "12",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "122b7a5a6d11f433fd0e8239fa1a614a42564fcb54744472c8800452c8a57e4c",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の最大体力45％分の通常追加ダメージ、対象と上下左右の敵に自身の最大体力18％分の通常追加ダメージ。対象と上下左右の敵に封印効果、14ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "a8d7510aee00892e89a4695ff5f73494b3fcc72b7073838616547d9ace7d0bb6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12041/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 대상에게 자신의 최대 체력 45%만큼의 일반 추가 피해, 대상과 상하좌우의 적에게 자신의 최대 체력 18%만큼의 일반 추가 피해. 대상과 상하좌우의 적에게 봉인 효과, 14턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d046dc86fb02ba47007875300df7011b0441e100aeff2da291a5575fd7025f6d"
+      ],
+      "observation_refs": [
+        "aed6a3164046b8703978f97f004e2195c84eb38c5ab937929f629c85a7fcd32f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "18",
+          "14",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b9dac83a30064170a139e7cf4d5309772df9f2e407c47db5624ebb8453ffd55",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の最大体力30％分の通常追加ダメージ、対象と上下左右の敵に自身の最大体力12％分の通常追加ダメージ。対象と上下左右の敵に封印効果、11ターン継続。\n[クールタイム：20ターン]",
+      "source_sha256": "1e512c0bd1a882475ef1eb39e579096b4bc35e9244cac554657f52f8219a0252",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12041/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 대상에게 자신의 최대 체력 30%만큼의 일반 추가 피해, 대상과 상하좌우의 적에게 자신의 최대 체력 12%만큼의 일반 추가 피해. 대상과 상하좌우의 적에게 봉인 효과, 11턴 지속.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d046dc86fb02ba47007875300df7011b0441e100aeff2da291a5575fd7025f6d"
+      ],
+      "observation_refs": [
+        "b30689cbece94403d5e60a7278090dae77938053963d2b576b21b4a4e1b23eee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "12",
+          "11",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28eae040dacb48c38e4e36732ff49a43a76a720fe6aac139082d4b7255278af1",
+      "source_jp": "封印",
+      "source_sha256": "8dce51857e2dc21ecf80ef98388092f0470326c4b0728a919e168af74dda7610",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12041/level:1/effect_name",
+        "ability:12041/level:2/effect_name",
+        "ability:12041/level:3/effect_name",
+        "ability:12041/level:4/effect_name",
+        "ability:12041/level:5/effect_name",
+        "ability:12041/level:6/effect_name"
+      ],
+      "translation_ko": "봉인",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8dce51857e2dc21ecf80ef98388092f0470326c4b0728a919e168af74dda7610"
+      ],
+      "observation_refs": [
+        "46a171fbc9e9cd9819cd8c18bdecc0d86ff3901892d30c0728a823b82375d0cb",
+        "741e65b2dc6af65732aa67a6011ffec2789efa3d986a9424c89136561e0684f3",
+        "762e81b0741ed2d49ecf601db0f7bc451805ddf6319188667582e421eedf64f2",
+        "adea02409f5c3f3225392ee1362eadee0d88092e52bc5d7dd0320e699d3410a2",
+        "e35db6011adcac7db3521c501e72b99fee8cbf5595393d7160e94f7f6333ce45",
+        "f0700f3cec82304b5303a5231b881b7b0c4871168ec0de5784ba1afc60eeeb1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

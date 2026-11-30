@@ -1,0 +1,931 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ac43d893243bb08e0e1e7d67930aa0b203db1f22c999b3fd7187dfaf2ee131a0",
+      "source_jp": "セブンスライン",
+      "source_sha256": "9c235cb93f8b2c2bae367065660ac77b9b701778071c46d10911db7b5b940adb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12062/level:1/ability_name",
+        "ability:12062/level:10/ability_name",
+        "ability:12062/level:2/ability_name",
+        "ability:12062/level:3/ability_name",
+        "ability:12062/level:4/ability_name",
+        "ability:12062/level:5/ability_name",
+        "ability:12062/level:6/ability_name",
+        "ability:12062/level:7/ability_name",
+        "ability:12062/level:8/ability_name",
+        "ability:12062/level:9/ability_name"
+      ],
+      "translation_ko": "세븐스 라인",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9c235cb93f8b2c2bae367065660ac77b9b701778071c46d10911db7b5b940adb"
+      ],
+      "observation_refs": [
+        "1dded907a28ca479dd9faaeca823b7474a7f6a872a39c99d07c6077eb12b32ed",
+        "3ffadecf0e13502569c71c5dba20bb4647fe3ba64a941df67f58f070bdeeb40e",
+        "59459fd288d36357f2fd65144a117d3a1e341e6342e6760444a844258e20a4f3",
+        "88e66ddd18be34dacf880b14fff26dd2ae72405e24d50abc518d5d810da1561b",
+        "91f37a5807372416f9728085c65820c132f9f322e668af8b79bfd8b75e8a109f",
+        "c7354434f5b2f9d3ad8a8829d0309c31bcc115ccce7a52017b5709b0b5b735f3",
+        "d4a8a2503b53bffe3fdf96a9abdec48ef5088576b84fae68a4e95ee95f19be33",
+        "e7b7f9dcb6d895f893731a39b7c23fbf4ca82d5200384ac3efed573b6f0978ba",
+        "f71971417045fc86cb0edcffb405e0bf8b6f98ca09dd5e68bb4e00df36ee6d71",
+        "fdae95ed447c828b2d3f41f457686ab3ab112316a6b712efea2bc42ad30ca3ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2691ee71b34698be127bd6a75de0a3996b400c2fa02a6e00ea3c47fa542c90d5",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+20％、全て永続。",
+      "source_sha256": "d1383690518e9cf6a6fee9fdc1c5b4c015d3ee81923d0e559fa81fcf418bf32c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +20％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "01042d4009f1b1ca498ce687d42b6c83a7c53f92d094a27aa29fd01783324ab3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b7e1f56b82c43723f3c8e18c3a30c53c4e447ac0ef3e43cb1b85cde8eaec7c51",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+11％、全て永続。",
+      "source_sha256": "e1d75cfe5329be4b71b7b220ec9a0660b6d6e5d52997ae4001064f9b6cd2ff68",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +11％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "12c065d193606802e2bec87b0c6ee7df7b1887c43cbf1acd13acc4598a4991b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "649ca4aa24c7835a3d62b605d9005a60fc38d24e56192751c9b5142f386c39ad",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+17％、全て永続。",
+      "source_sha256": "80bfb3cadaf8fc3cd8ca875af09c78ec9339b51a759ae8a380d61112501f227f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +17％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "20fb85634af3396c2320512ccd422f04f168bf773b7f7ac97e7cdd7c7654f4c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "17"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "603bc60ca230a2951f8ae7c72287a398a7ee1181b8616aff4bb3a5c8168e1944",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+15％、全て永続。",
+      "source_sha256": "f349c808a6b61950803a7428552aed7fccb0fff3dec11c3f78f7d6d7dc990b05",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +15％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "3e531b574cf77c9b617d468223c51debbff37a34c319d258911e345ea751e9f0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3c7f8ce6ac5468de31b20a809e71664ddbdf1f0c82223140d42523fbdd3433e8",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+18.5％、全て永続。",
+      "source_sha256": "7e11ee99dfb314b38d1009efeefc1bc3b5b7a4f4b2554e525cd0d474dd0d62dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +18.5％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "4697e6b8359ba1874e89707aeee09a7738aea1d17fee001935e1ff877427234b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "18.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8ddddbbd92b52be9fde3e2fcf3e341ccb020271ff60f1c461772fa79700a88c9",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+10％、全て永続。",
+      "source_sha256": "b7e4741e9681cc891cfbc39ccdd278e9c76e761ad61b04f08ad027792bb9be29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +10％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "6cebf2b45aabcff10b101a96491e825961729a356cd96aa56c13c19764f5d04e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9c94fa97c48274efe3261d41cb5fe8bde512e1a100bac18c591d753ab81df8a8",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+14％、全て永続。",
+      "source_sha256": "d72fd88a5061db9610261b9e4e3d0ebec839dfe653c0337f5d6cd708bbacb812",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +14％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "72eb92d20f62655261668806e7a932616a58f4701a0a81357e49a235e2a68119"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19cbefdb347e337bcb19518aa90915ef953533349dfc16e3ce7c35d68a966a77",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+13％、全て永続。",
+      "source_sha256": "3551a876b17ec5f2ee62dc41825657073862a2bf4f4d97265a3a0f2ec6b1b8f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +13％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "99b532b6e23466ea94232003172ef5c6966707a73289a55dc991deab9093eb00"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "13"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d249ffadb44addef526ad051cda51814f8f8958908e2fc1b08a8f401c026d8f8",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+16％、全て永続。",
+      "source_sha256": "3a1a26deb80c133c1b310e617a4865339597e55c4c204e6244ccbcb5ce2aa438",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +16％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "c9687430024de2a102d9e3262da31292638d66526b030dd72c04fd0811d9c553"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "16"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e4041f7f7f5857dff0adb329581b89845770fb87f191aa11d388d9b85b884be8",
+      "source_jp": "戦闘開始前、自身に3連撃、自身の攻撃-40％、自身の会心率+12％、全て永続。",
+      "source_sha256": "3ef6ae1e57751ed601802d1b232c7d04abbcab00ba9b3f836f93308f92e623b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 3연격, 자신의 공격 -40％, 자신의 치명률 +12％를 부여한다. 모든 효과는 영구 지속된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ccd7dfbfdd69600132197d161d91b6ea44ffea985cb470d1269b23064bc6067b"
+      ],
+      "observation_refs": [
+        "ce72cbaaf4760dc8c5052528c2ddfe31900f100f1ecef038ee518bc62dba17b3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "40",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a7a6866011aaf079ce8890f4f9c8e77ba67b703c076b48401ce712384226b57",
+      "source_jp": "3連撃＋",
+      "source_sha256": "13d1a5ba3611476ef475032dfafb0dd0bae03239c22d77e973958aefc62dd4b1",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12062/level:1/effect_name",
+        "ability:12062/level:10/effect_name",
+        "ability:12062/level:2/effect_name",
+        "ability:12062/level:3/effect_name",
+        "ability:12062/level:4/effect_name",
+        "ability:12062/level:5/effect_name",
+        "ability:12062/level:6/effect_name",
+        "ability:12062/level:7/effect_name",
+        "ability:12062/level:8/effect_name",
+        "ability:12062/level:9/effect_name"
+      ],
+      "translation_ko": "3연격+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13d1a5ba3611476ef475032dfafb0dd0bae03239c22d77e973958aefc62dd4b1"
+      ],
+      "observation_refs": [
+        "0034257ccc1a57ef318b8703e614898efcb308cd82e217bb3a248474aa60dfe6",
+        "1e691b0e88f7898ba6d674a27e53e90f7c608fe793ed5087b1656327736ba097",
+        "24136578d3d5c9300f73df3a53b2bbeec97b2fb3d74adbda693f0a7ecd6c3671",
+        "4446d3182cb2ae490324c9f95547f202bc8f3eaa574898c47b653b44724e6cbf",
+        "6601c2f88a0495ee9a7050a1687aaca25a7e2627c221392b5e0e4beb21e5fa25",
+        "6fb1769e772099311826381d625a11513f83fc8d266fcea2246f70bd0adac3b5",
+        "7be45965ddfa6841ef3da0b1df55b20d51d65eae423f365f9db742a00c39c8c0",
+        "816fe8eedee23c37c25af6ba550d1d12d3c918517db056ea9cf2a9774e2fa035",
+        "b8b2b12aa03a0550e75e522c32b0f5b16eb1acaae07b3a94e8c918e4f3d42cc0",
+        "dadf41782b6bd7485f561f6eb38fd8f78e894ffab23216f701bae6d6733056d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f2d47a6a004c4730293b04264948d7d4043afee5d8c5d6e37dbb84341688296d",
+      "source_jp": "通常行動後、敵に自身の攻撃13％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "0bcc70e9538f1038432a6c597fcf93a44d385e23c8df49384899d650e5216bc7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 13％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "4a22d5de97a4a90b0d28fc5517031c516eae9ee5999aae9b5b0cbf1f04ffde9b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aa48d40620b81bf71b3f7cb577a1315617601c34f23aa520a0a5f39bf2f10dcc",
+      "source_jp": "通常行動後、敵に自身の攻撃12％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "fc8bbfb75a5905b58725ed8f867c4a1621ba38d32e608e010f2a053d9b6b059a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 12％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "4d67ead3a64cd7a66074fe853e85f610775873520e3ee777c7692e8b97c071bd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e9ef958f7185f7b257f861133af352d8e074f105512ee4c0b4cebdeaa1347bbb",
+      "source_jp": "通常行動後、敵に自身の攻撃15％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "a06970f30c9b07344febba2047fdeb300d3d8231bca8d32451674b3856f30fae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 15％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "542e329921b6eeaee04433baeeffb9709a5a7917b6bf602752403289e246730d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2cb2b52415bcc00430bb9fa8df23c88f8c3fae57ab98537c6dd717b499f90dc3",
+      "source_jp": "通常行動後、敵に自身の攻撃14％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "19fce02e6a0ae2e156b08e39d03870de5c4718e80a14c75502c75746f15e0955",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 14％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "78e61caf2b613eabeb6c2a2c7b4b8669d622c63f49a827796ee8192824b0596a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bc459647b0d47d87471f3e7f32de8b6ad55844731cf0582f8e0271889a097d28",
+      "source_jp": "通常行動後、敵に自身の攻撃11％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "87727cfc2411a29fc010eedec03236d306305af886130d4ed18d4b01817ee848",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 11％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "9bceae91c58c3e641dda8a01b060086a2b0ffef8bc28d1910feb1c82824df53f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "370145267a58028f6dc1bafcc50d3b818bf6f82b692e5c3a4e97ff5838e9d32f",
+      "source_jp": "通常行動後、敵に自身の攻撃20％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "3f118872c880b30200876e5060ae861f9baa986f4544a1d97dcac79991545999",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 20％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "d17cd1db34cd987af23a03c2d87fcc17d9d3f5a5740837d4059f133c39a01a2f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "202a6d811f4445f271d487842f8e0cbce8527be1b061eef9b6ac467edd720de7",
+      "source_jp": "通常行動後、敵に自身の攻撃16％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "2f0c4561dcc8d0311840ced43dd8877c6884ff5e23d4dcb2660634faa81b8fd9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 16％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "d84f0f2c78caea81230ff1c154b374fac57a35027b33dea6efcfea074c629dc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a63f0274486b19a0a36b91e89310bcd4e6678af54f98b83dffde25ea0b0d52e6",
+      "source_jp": "通常行動後、敵に自身の攻撃10％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "c52479a7cd013aa2f441bb647b0d66bbdc21f622624998f642110c9993f16cf8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 10％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "de36289794e7b5deb39a61f7a409749c176d671226e9911bb6644558f77c4789"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "03db4f6007e098115471341c3e55e96e3c5d130cbcd5c687529283bcf66ca3b0",
+      "source_jp": "通常行動後、敵に自身の攻撃17％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "edc2f88849760d42f3824c081794157bfe5c399718236cce6d479f558744ce2f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 17％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "ece8589b581508d661386b0f71b31718d8b3da9b772cf02c0b9890de7ba84f7a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "acd87fe11acdb544f8c3885b1bb106114113d3384526bdd1f3abe378816c4129",
+      "source_jp": "通常行動後、敵に自身の攻撃18.5％分の寒気効果、10ターン継続。自身のバフが7個以上ある場合、効果が敵全体になる。",
+      "source_sha256": "30f5ae5f219088eb7fc53978998217486eb543c083080287b898e27164291443",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 18.5％만큼의 한기 효과를 부여하며, 10턴 동안 지속된다. 자신의 버프가 7개 이상인 경우, 효과 대상이 적 전체로 변경된다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8ed734d9acc95198dbf62f4a82d4e95449c22d95d9b643e529286ee609afe11e"
+      ],
+      "observation_refs": [
+        "f53247ca7c6df34da2d9ac7e5793da617b5b7afb93e6e79a3e13124e75141263"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18.5",
+          "10",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9abbfe5556c8e26013046fb0c2fa8d7b85468b710f93d147aeb788fee5bbbc22",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×40％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "9b8229e80ef889dfed70934a7011628e685b309e664bbc80bb96de0d196d87d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×40%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "0b399c681cd7ee617f4645a47cb197ee813025ae820dc6477f65ac9c55c4b37d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d18fb98d54f16466b30f8a549ef3204a256c4844a1e7dc762e40a51e8cdb3b3a",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×26％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "f2fa732f55a573cd460d68209f97613c91d9a4502a4d41c8d22987eaeac2b141",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×26%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "5383920a6a6b64ce4ab7c060a26e6429fb350441e8e070f00d11a9a38fe1396f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b0fbda17800964435cc5fa9c13040f726571eb2bf5a1376e49379830bfd731b5",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×20％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "e66ebb1ace11b1a36ed662ced8c1f53dc0c15375c5048e3942259cfd0e1cd03e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×20%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "8f9e5271f91edeefca7f02a394d6220fbcfe38a2ca82fd94fdef2f61f5991a0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7e031501793bd7fde5634863f6236a8a94154d41a6ad0d1236a0f71f47eb8463",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×34％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "12721f4e2d8f351d84efe579d01c8b9a2a0ab6721b3d400bfd24d134b44a5af3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×34%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "9559f0347eb539ad4f17ed16abdac9634d198314659d73b393ce85f0c63b0e64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cda67c6eecb5e4c4ce6a920a2fd96b0e7d5fa195ae8dac4dd04daf18832ceff4",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×32％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "19a088be3185b7c2b138c042675d56acda1212b1167b7bde7105620a11d94db1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×32%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "9ca8d3bde858d956baf4d7512ec122cfea53e0821cb34522bd199438ab2c58e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3e603bf4da80380799051b7cbaecead40c50142aa55024bce3f2e32131f06008",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×30％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "1a9c1479e36f6caff36848ba1a26912441a98a2683cc7b5949ab2dc8f059aa4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×30%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "9f39d700fabfe2558c70906ede5c24cd7f49db17eedec2023103cc7f144de056"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "05441820db0f017eedfdb79c7224cc69ff673900a2cb499272a2f39f8a517985",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×37％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "60180cf69a8a216a4d4ce497c2af47142415b08a3651253ef18826fe25bf7e8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×37%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "a978e24abbad3f73d9b05227bffa3d3bf2152b92af52c496e38474355a20d709"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9edac4ce5b51411da4d31df446adc6f79d746df94b3362b2e28566b50e54b490",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×22％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "28ea735b02b7442f36fcfb50735731fea9f662c055b247c19b63c1d73c6b1882",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×22%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "b09bc96ae6a33f077621f5ef1fd268f8cbde31237d00613c85dfe5ae51496a97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0a41be2a0c3fe19e2ee2cf4bdc15294623227109ba642ead9539a6ad55ae275e",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×28％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "10bb2c9638a632c4542148fb929e3f1f744ea79d293b6026df813f431f5c40fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×28%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "d24096779df4a6d590f204ebd784418eb076ae1f2201ec6928e52a7da16d514f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "132e5741f07359f3e63b5da52da202c3abf2cd288ebd837c873b3d40a71bcb2f",
+      "source_jp": "通常行動後、敵に自身の攻撃×自身のバフ数×24％分の通常追加ダメージ。自身のバフが7個以上ある場合、対象とその周囲にさらに同等の通常追加ダメージと凍結、4ターン継続。",
+      "source_sha256": "3fb029a9ac0fe6e572f183d8966ab43a9a5772498beb774bc35c455c6fe3bb6e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격력×자신의 버프 수×24%만큼의 일반 추가 피해. 자신의 버프가 7개 이상인 경우, 대상과 그 주변에 추가로 동일한 일반 추가 피해와 동결, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "309a5c1bad9dab338e65194aa52f1a6a611e9b0e29c754fce36276a81dad983a"
+      ],
+      "observation_refs": [
+        "f173a5fd6d50f4da3abb0dbc357bd9fe5502ed1a5f915e1e48b8db4fe761e749"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "7",
+          "4"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

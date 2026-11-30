@@ -1,0 +1,867 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8c620bbd236af1d52b5651505a283837089293b25f570b0939d0612a118d5d3c",
+      "source_jp": "マギ・ファランクス",
+      "source_sha256": "59bf866ad41abc7805eb69649febb6cabaf55fbbb94e2fee731f3a0e44cd69fc",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11232/level:1/ability_name",
+        "ability:11232/level:10/ability_name",
+        "ability:11232/level:2/ability_name",
+        "ability:11232/level:3/ability_name",
+        "ability:11232/level:4/ability_name",
+        "ability:11232/level:5/ability_name",
+        "ability:11232/level:6/ability_name",
+        "ability:11232/level:7/ability_name",
+        "ability:11232/level:8/ability_name",
+        "ability:11232/level:9/ability_name"
+      ],
+      "translation_ko": "마기 팔랑크스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "59bf866ad41abc7805eb69649febb6cabaf55fbbb94e2fee731f3a0e44cd69fc"
+      ],
+      "observation_refs": [
+        "01513fd74b7037feb967bb6baa46c587a72d78863389609f2865b65a56cb6956",
+        "1f84285c0130b3219e8fe99c799858f7fd6017a1113dce5fb34f6e02b0304981",
+        "4f68748e2cbe2cfa567b4a71ea64f411abe7b83bb5e5cccd51fe9bad7bdad851",
+        "889199da3e0f2e3b7dd3842d13d0b7134dd16343a4268f52eeea1250ab3cbe3c",
+        "9fc66bde4b1138bb33bc57b1d59c35c4295c868ac7c9cceca5d5e80d1ff3cfee",
+        "b8c353aa818ca89d65071f02cbd1ed980ad827c353058805c5a0b64e8c5d9e05",
+        "d303d7536ac270dabf7a0018116e78b6ea46bc3b541113ea576283e006e8cd06",
+        "d89dbc7453fa236fab5df8df2ebb7c1825f2fda78763beefd7f44c129927accc",
+        "e71799d724ea05a60ccaba2ca81062622b8bc7c835bddd32f3f4ffe89efd0881",
+        "fbede3950fc20a6e910894c3b367bd355dc15bb1c901afce163cb59d8ade5677"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0fd093404d7db6841c09049657c03bae59045942c472a11f50e1db709a5c80ca",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力24％分のバリア効果、12ターン継続。",
+      "source_sha256": "c62f46b3054f8a7c4a6046eda35aad15ec0780408aae2e3e8847491cb0ff5ea0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 24％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "222eca878a5bf30abc8991a090ac257109490a57c9e5499a57474e52fb3033e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "24",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2f072a0e0dc11127ed5fe0ef09a1653a1bc309d97971c615acff6615fa013544",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力19.5％分のバリア効果、12ターン継続。",
+      "source_sha256": "8064af6cf3a9c43c9c1795573da65ad3044b641922777ff655902866859a51c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 19.5％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "2648fbd4664f2286fb9e53165404bf91687b147ab7370cf24177521c74563d08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.5",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12c7ba75072748e081c0094361db3205871823323369470487b43efc77d8d275",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力15％分のバリア効果、12ターン継続。",
+      "source_sha256": "9141cb24b8547cea9d232b25e1571aa66d3e427951cfbb8233d58da856973887",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 15％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "26e9bcdc399f83191f57359c5d7b276e12f24905699e389cbc5efd39cdca5978"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "293eca6f308dcfdd97a0dd9e71b8b518c57d31c30236854c5a476aa3c049a4f5",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力18％分のバリア効果、12ターン継続。",
+      "source_sha256": "1b20288cc6b970ad160e886e1298912a7863de726656082b86230801a0c8f29d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 18％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "4d61d8baeb0c6da2155c962bf352e7bcd25106cb8c5ee21a1aff3f6e1ae528f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d7a1a2006af6102ad207a961bd96e81c4732df6d4d530a07ecbab991d16ec50c",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力26％分のバリア効果、12ターン継続。",
+      "source_sha256": "795c06e5d5b8418274721a37e9bd3e109ed04e42f060948d748aa5177d2d45a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 26％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "6cd967de0bb11ed8a572a97d1bc3e242da4fd6f177c28e56acd4f4bc88bae8fb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eca8cbb12ced27df47c67baf5c3266fa9d6c7404d1ef87b782710b0bd194f9b4",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力30％分のバリア効果、12ターン継続。",
+      "source_sha256": "6ebd408cf08bb5500c5bcbc2417cd942dd5086def56e59eefac4816b76c80d92",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 30％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "c30063b5e81292af2e37941e6563a16dc9ea8dc79c901c76711395e5d765ab4b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "93e52108400a3639cf66cde33420f620a2eeaaef084e5fd41b95a49d92ca6e1f",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力16.5％分のバリア効果、12ターン継続。",
+      "source_sha256": "5dd1b5ead1358c00c7dbf340e3bf1c41bb4b7c4a633e8c686ffaedf41542cc88",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 16.5％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "ac735f81e86234de7a57d3035b46d7f4065c8887a59410bb3402ddb4495bd078"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.5",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a29af65ce8591d188246800fc8973af1e0483534e74924e8049399418ccd714e",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力22.5％分のバリア効果、12ターン継続。",
+      "source_sha256": "783a9338a37eb114870d09edef730408e24533d7018f0922f4707aa16c418b42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 22.5％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "b7e7dc2b443332938f9ce8d1633912b994bb9c48ef3663f8d3094872b45d9a38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22.5",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cc77be3c6ac0423a9f61c21e89e96066ed65fe23d10bb6e1956a4232898d2d29",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力28％分のバリア効果、12ターン継続。",
+      "source_sha256": "b3e19f69c2e86cbaad2a094da23b6959d8194e12f899d231419da550e5ad1dc3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 28％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "caabc8798de9362eeb8646e80d728b159c30625dc94e5c0af68c0dd2c6f198e8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "34d82e40c91b563a7c8379d4fe3a3367454679d74cb3a5c815b52ea1b27f665c",
+      "source_jp": "ラウンド開始前、味方のマジシャンに自身の最大体力21％分のバリア効果、12ターン継続。",
+      "source_sha256": "25f4ea5d20b038ba5668287953c09617e6111928c81b20ce34133423cb33fc96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아군 매지션에게 자신의 최대 체력 21％만큼의 보호막 효과, 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7129b1364e537c65c542545aaf22870cb985ce558cdfd0a50470b72f2a2bc1c2"
+      ],
+      "observation_refs": [
+        "e8ef15d9635498f27ace15ce3914b7246fd8dd5320dc61e463e2551d8c6a7d11"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "21",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2f4cc780f57b9688a165adac7014b12a90d11585f30af1915cb37e8109c6b5a4",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+25％、8ターン継続。",
+      "source_sha256": "0ff649502714b56b8260a19bbe9a2207989bcd8b3a2c1533d3ef6e0ed19ae3e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+25％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "0d6c1ae3b7684dbf72a8cd78f393dbd820b87c8e1e3cb7e1e2c6af7c41d71fc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fe829a5bed1cf9bf0fed9e2c09386c39a0526326c06429727b0358934335da6e",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+20.5％、8ターン継続。",
+      "source_sha256": "821a396e3ec22e40d3af8579524c480e6953672bb439976513e5b89d611b5653",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+20.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "14c815bb7eb9d99db151947b03e695a2469e0eda60e5262bcae8ed19bcdaf84a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0c71bc2175584027bdd817faf65bbc556b859809f99869045dcda21f17361c16",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+14.5％、8ターン継続。",
+      "source_sha256": "16b9c026fcddfb6c65a99297f49811e5ef221a859bbb36c47d1d9f6e8164db62",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+14.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "197a521682f43a34d19d7eab7c95393f83d9f9220c9c0c8aba6cf8066e8756e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4c84632ffb0e6b8a107476d72ba16964812482acd9101851e0998d4b2085c5fe",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+19％、8ターン継続。",
+      "source_sha256": "3c875c7827d577e2c8b38e92d4bea8bcece301148de575dcfb484d7af2a3978d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+19％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "24b422176cbcd2dbf6520fb7adb78d117bb8f56843782d36a2850bd59d7230f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7a981676719f0f88c7898f6fb55641bcc7f23ec2d5f513d23f1ac3601ca758c4",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+13％、8ターン継続。",
+      "source_sha256": "85f12b7455098d36b554e4e020e777e7be878d398c47dcc83dde896f1757b310",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+13％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "2de55e00fb1b458bc644a0c695a894a5a50bcc106ef6fd05c9641747857d9e9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "86ca7ed3512e2c9432888fa443cf60ca664f9a7ed28da7b84ba103c225f56c8a",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+11.5％、8ターン継続。",
+      "source_sha256": "ec7a65b3087bc1518c4bac2d51c11fa36cf82fa7313aaa54369b2aff2d8e900e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+11.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "2e1a76a3982087eb0ed8f636ebc3184c81e38f0e5ce3b854477a0f8964d70724"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cadab64578eed67d0acb46057430e66e82ab7eb56b5babb120a10de41a81de87",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+22％、8ターン継続。",
+      "source_sha256": "bc589cee4b66eebf2db7041d106b80dce9b291b30b0a24d5a366123b9af1923c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+22％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "463b61cae7d0dad4db01f1fad4fa6990fabb35a1b7aa1c81e948879cf27d0a1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9dfcddc2857adac89d9c930f949f88bbb5ea5683004700c54f280a888896899b",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+16％、8ターン継続。",
+      "source_sha256": "c1330dd113e6d96326ff126cde97ee3b11336c5d0bd9609db53f413b4180f6ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+16％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "48b5a222138e93bdf2fa5c30dad376ea8d5498479d24377a26c631f6aaaaa682"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "44cdd015360e81a9eae0fe9938e6e07f00552a55096be4e7fbcaea6d4748d34d",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+17.5％、8ターン継続。",
+      "source_sha256": "af5ddcdba54a6f85654b23b33e9e3468559f2e2e9fea11bdcb7d8f22035ad8ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+17.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "c4c32ba0a4d2c4c995081af6e33b130067a18c751d2cccbb9d44f1df8828d018"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "53c3f3169c1fd861c2006753e53350b0b4d0afb77cf13ed8050d17aa8d951b38",
+      "source_jp": "通常行動後、味方のマジシャンの攻撃+23.5％、8ターン継続。",
+      "source_sha256": "a5ec2ce825e2b5bc57a033696a7fd37e67438ba5691c5138cbd61766e349a202",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 매지션의 공격+23.5％, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "de727891bdcc35192ffaf580eb603fc44f31a85f9c210ed56661207bea2eb886"
+      ],
+      "observation_refs": [
+        "da5ba96f6c2b6840e092b6d7ac83c155c523674471e8372f311d8d5306b884bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "23.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "03e46f4b92829f8f44cf228ce4810c6ba90e8fac83107a3f3685e5ace1609c00",
+      "source_jp": "通常行動後、敵に対象の最大体力0.6％分の猛毒効果、攻撃-11.8％、20ターン継続。",
+      "source_sha256": "b39ee1fd001a45ecbfaa815e36a6b5b7f54a371e8034112b5e48ba92cae27af5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.6％만큼의 맹독 효과, 공격-11.8％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "09cf9cffaf937e726f93c755de8c3686548c4098c20dadd4c3fa1a2c46b32c11"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.6",
+          "11.8",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4a95688df9c8194470e282646497714413b3482710407d098849e0c013978fe4",
+      "source_jp": "通常行動後、敵に対象の最大体力0.35％分の猛毒効果、攻撃-8.6％、20ターン継続。",
+      "source_sha256": "4f39bdb5eb3525fe0416a74c94f8083a133fc3e10376cd330611ac8b43cbc23e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.35％만큼의 맹독 효과, 공격-8.6％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "14b50da4abd0da1474ec99b410cd8af6d8a4298aec8fbe5a9c31cc4e0169da22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.35",
+          "8.6",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "67db708a2480de597b3ed65579974ba147e11f6251d66cf58029910f4a5733ee",
+      "source_jp": "通常行動後、敵に対象の最大体力1％分の猛毒効果、攻撃-15％、20ターン継続。",
+      "source_sha256": "f4436aed04c6954564755301daf39624d7c888d0a87573813bb040c4267f7b51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 1％만큼의 맹독 효과, 공격-15％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "3ef33e0fda4742aebe4fc2af74a65f3fcf975541805ead750e2e519579c53184"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "15",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "907e89d60fd3164ba5fc6d935568641f07f0f60b84e8b28ccc5b23fbed343e9b",
+      "source_jp": "通常行動後、敵に対象の最大体力0.8％分の猛毒効果、攻撃-13.4％、20ターン継続。",
+      "source_sha256": "cf8a4837d2bf6e72f23765033717936762322b56c0f8a368b4376c9988003c90",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.8％만큼의 맹독 효과, 공격-13.4％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "56e30d49a38585a23510ab1b4d9339049af38e0a92ea73487495a11515693e39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.8",
+          "13.4",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "63fcbddc28fe8cfe05a939746b190b64c7ea01acf5a5d32d8b42f0f488353b86",
+      "source_jp": "通常行動後、敵に対象の最大体力0.4％分の猛毒効果、攻撃-9.4％、20ターン継続。",
+      "source_sha256": "bc8e141b81149ecf7c9fe078d0931c502ede03068747d8b6b0dd5ecb36157a67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.4％만큼의 맹독 효과, 공격-9.4％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "625a5db5e394a90d739eed232377d6e50edc2e64c1462586bc1de38fd947552d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.4",
+          "9.4",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8d0f6780e7b5ab8e3880c685df21b9a9848137b6328c0b61a3089d3ff2420174",
+      "source_jp": "通常行動後、敵に対象の最大体力0.45％分の猛毒効果、攻撃-10.2％、20ターン継続。",
+      "source_sha256": "633774d44bb948a54aed114a3ea23b14c3b33f5a6e195cf1a618af912cbb179b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.45％만큼의 맹독 효과, 공격-10.2％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "7c1ee87b267d6b6c0fcbd348c791e05920a6b536e5705d1f93fb77aa60287332"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.45",
+          "10.2",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "dddc88470cda23544c75b7dde430290064a2a159e774798e427761a0acd3d6a3",
+      "source_jp": "通常行動後、敵に対象の最大体力0.3％分の猛毒効果、攻撃-7.8％、20ターン継続。",
+      "source_sha256": "00b8e0239369ebbc9c290e4db7dd70b424d909c38b72093301d53d267f447349",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.3％만큼의 맹독 효과, 공격-7.8％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "83073fdf60c15a6d189d7e29c04f7a185487b66b8d839f272734361fed2dbe92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.3",
+          "7.8",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb4410c9c13ab30824e0f266bfeb73b10b4e42cdc373f4e426c20026abc69f84",
+      "source_jp": "通常行動後、敵に対象の最大体力0.7％分の猛毒効果、攻撃-12.6％、20ターン継続。",
+      "source_sha256": "6c36a880c09d6f027bc924edfbd24c2022ad3135fd95f24ece031603e9dd018e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.7％만큼의 맹독 효과, 공격-12.6％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "a4b8fd8d144de75f2a5ec58b7ad401e714516d0884a5cf5673080f80ac7a88d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.7",
+          "12.6",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca7e149095e5daa1e74cf08beeacedaf93ddd20a2443dbdeb9f83e59b1bea9ec",
+      "source_jp": "通常行動後、敵に対象の最大体力0.5％分の猛毒効果、攻撃-11％、20ターン継続。",
+      "source_sha256": "085f1762f92d284ce7302af32faa1777bd253f8a9364cd1264f6725667b8c471",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.5％만큼의 맹독 효과, 공격-11％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "a5003853dbda93a8a8229adf03b56f3f6e46fff94300c5b88dcaef0db14b7ec3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.5",
+          "11",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "605650a2080d2b1474108fdd599ad0e127b8a1f2a62a257043d7ae3c722ceccf",
+      "source_jp": "通常行動後、敵に対象の最大体力0.9％分の猛毒効果、攻撃-14.2％、20ターン継続。",
+      "source_sha256": "6f8e57e2f449ecd77763ef41c7bc9e5535a2cc6d8d2a3d1f4abfd26416c208ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11232/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 대상 최대 체력 0.9％만큼의 맹독 효과, 공격-14.2％, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b75dbc94ca4df05b7273d916032c3d780f69bdae659c14a64a1606345d06e39"
+      ],
+      "observation_refs": [
+        "feb8ae74f08b8db6ba2e3de78ad7095da39608063ebef68cac50d0055890c843"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.9",
+          "14.2",
+          "20"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7620e5b75760a637445f4632aff364ef518479f3d04e54d357191de237ca7275",
+      "source_jp": "桃糖甘渦",
+      "source_sha256": "915a501d0ad946e3475f05d7cc9346950feeef29f6a3860a79c54acafa287f54",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12271/level:1/ability_name",
+        "ability:12271/level:2/ability_name",
+        "ability:12271/level:3/ability_name",
+        "ability:12271/level:4/ability_name",
+        "ability:12271/level:5/ability_name",
+        "ability:12271/level:6/ability_name"
+      ],
+      "translation_ko": "복숭아 사탕의 달콤한 소용돌이",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "915a501d0ad946e3475f05d7cc9346950feeef29f6a3860a79c54acafa287f54"
+      ],
+      "observation_refs": [
+        "0d310c5d285e5716a1799789e663c3881a7695e300b79683c54aeed3071542b6",
+        "1e6d301f30813581ee273dfd27c8604ba79ced52c5aeb346d3818af7bfe269f5",
+        "9f78b8eae0b86635a74b3b96c8e68cf0eb8c7a97b259f724038b89d0589209cf",
+        "aa07edfab5ec39fce1d4972453e440efd7edc12817e813d9ab11a5cc660a979c",
+        "c7129ad27d56324a6eed4874949e61b26c59fb0c4dafc9b4e9369397a2daed53",
+        "dae7626bc754627e50ddc09d555bd90392894c406d92e5d476ebbef627b47c57"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "82b4b8f8ed619d7217d97ac2c9153da68d2a9dbbf346566b4a8a219e03600cc6",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃50％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数3倍。さらに対象の能力強化効果5個解除。\n[クールタイム：34ターン]",
+      "source_sha256": "71725d8a73a0791c52c554fb9d711ebf4fc96e6d8e161cb024af5989feb5e1fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12271/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해를 준다. 또한 대상에게 자신의 공격력 50% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 3배. 또한 대상의 능력 강화 효과를 5개 해제.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "729195a57637cf151e704e7d681608fe45650ce036ab53fbcf5f91684725e956"
+      ],
+      "observation_refs": [
+        "1204c97d21c7bc823a38afc37c03ce39d64ce73c09d0863a1f66386edcf6d85e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "5",
+          "3",
+          "5",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a38cac282db1600deb2488c2a4fdae9419c5eb96857113f52f7dc16ddef641f",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃30％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数3倍。さらに対象の能力強化効果3個解除。\n[クールタイム：34ターン]",
+      "source_sha256": "788627ea7a68cca7f11b5055a9cc669eeb4087b246ba6b7480f550f40215ca22",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12271/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해를 준다. 또한 대상에게 자신의 공격력 30% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 3배. 또한 대상의 능력 강화 효과를 3개 해제.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "729195a57637cf151e704e7d681608fe45650ce036ab53fbcf5f91684725e956"
+      ],
+      "observation_refs": [
+        "1a6b9095e41234d6ef4956ac50e31af6a0a2f32aa7d254230d12ccb6cf0f5b0a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "30",
+          "5",
+          "3",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dfeec6801a6ab137cedb60cf3b98d8017b19a17f17aa6fc604a18c87640a29e4",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃45％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数3倍。さらに対象の能力強化効果4個解除。\n[クールタイム：34ターン]",
+      "source_sha256": "aabe12bbd747a8681583aef93bc7e62f041951433815dc1f98a8f2e3afe714ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12271/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해를 준다. 또한 대상에게 자신의 공격력 45% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 3배. 또한 대상의 능력 강화 효과를 4개 해제.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "729195a57637cf151e704e7d681608fe45650ce036ab53fbcf5f91684725e956"
+      ],
+      "observation_refs": [
+        "1bdc7b49c524f6ac711e9431b945fd3dcf560c34296f2b856140e4f406bf3236"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "45",
+          "5",
+          "3",
+          "4",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5303bc19aae4b869c936deb775a9e83a4dea6418e96e516df7573bdd2d9eb011",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃40％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数3倍。さらに対象の能力強化効果4個解除。\n[クールタイム：34ターン]",
+      "source_sha256": "9336febd710d329acacee55709dc75629802cf68ceb36991b022ebcb03af3a6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12271/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해를 준다. 또한 대상에게 자신의 공격력 40% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 3배. 또한 대상의 능력 강화 효과를 4개 해제.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "729195a57637cf151e704e7d681608fe45650ce036ab53fbcf5f91684725e956"
+      ],
+      "observation_refs": [
+        "5cbf577c7e8ab53d5c31d4cc14c8d51e8ea6e61d54ee61575ea747a205849437"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "40",
+          "5",
+          "3",
+          "4",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c981314ef6dc0c52787d2af47de0c8089c9d527c6c5fd2dab49b22da0677b06",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃25％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数3倍。さらに対象の能力強化効果2個解除。\n[クールタイム：34ターン]",
+      "source_sha256": "4534aa365bed9d4aba76478abecc7a81766196372d798db73ec456be8ca28f73",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12271/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해를 준다. 또한 대상에게 자신의 공격력 25% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 3배. 또한 대상의 능력 강화 효과를 2개 해제.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "729195a57637cf151e704e7d681608fe45650ce036ab53fbcf5f91684725e956"
+      ],
+      "observation_refs": [
+        "90b9c72f7a06aa43839db0f7a5e47b799d3d8630f7e662722f8940af4e028b8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "5",
+          "3",
+          "2",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86b7df46a0ddaa89680bf549da47c070c35653a52ee8a05b060f83831f6dd69a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃35％×味方のストライカーの人数の通常追加ダメージ。味方のストライカーが5人以上の場合、追加ダメージの回数3倍。さらに対象の能力強化効果3個解除。\n[クールタイム：34ターン]",
+      "source_sha256": "cbcbad1af7b43d1666556e3fa4418cfd06be7a2a63c7bf5e919c2990c6273b1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12271/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해를 준다. 또한 대상에게 자신의 공격력 35% × 아군 스트라이커 수만큼 일반 추가 피해를 준다. 아군 스트라이커가 5명 이상인 경우 추가 피해 횟수 3배. 또한 대상의 능력 강화 효과를 3개 해제.\n[쿨타임: 34턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "729195a57637cf151e704e7d681608fe45650ce036ab53fbcf5f91684725e956"
+      ],
+      "observation_refs": [
+        "a2d5410441ef27d5796142b20989724609ba13370e82b1e03490b9612bf1dae4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "35",
+          "5",
+          "3",
+          "3",
+          "34"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

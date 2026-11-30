@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "027052bb4cdfc43273e993866ccb92387f02aa1ebfd2f322ff45e683164245bf",
+      "source_jp": "ろけっとすたーと",
+      "source_sha256": "7baf810d512bfb82377fee26682cd1ba0b0e6dcc4ecc94364091b03b74306484",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15401/level:1/ability_name",
+        "ability:15401/level:2/ability_name",
+        "ability:15401/level:3/ability_name",
+        "ability:15401/level:4/ability_name",
+        "ability:15401/level:5/ability_name",
+        "ability:15401/level:6/ability_name"
+      ],
+      "translation_ko": "로켓 스타트",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7baf810d512bfb82377fee26682cd1ba0b0e6dcc4ecc94364091b03b74306484"
+      ],
+      "observation_refs": [
+        "0799d3e2e65316fb2eb02647b4e9829f9a1bffb3288a70cbbef741f23dac1c2d",
+        "83532c9356e7fb710e3fef2f7b311ee75aa186efb755417e1997fe86b5b205fc",
+        "98ea37445e5341b48f1aa716666bc07ced560c1dfb82b8038845dc07cf7acd41",
+        "a223bf8f5065c0b55b0b897bdfce14ce4b7b37bebd5e4b671c4a61d8134fd233",
+        "dcea214759e2bc0a2e589bcc388983cdcc0950d715121b3a3ae9f6f6860877f7",
+        "ef9f5a20e563d1bfe07c50f430022a73ec0bfb9473c41cac06b697831891e30c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "949cdaa48974663e2f7d976d8267cef1987403b3e61c1acc7265a5a3c3fed4a9",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・敵に自身の攻撃×50%の追加ダメージ\n・自身の運動モードを解除。休憩モードになる\n\n休憩モード：\n・自身の体力を自身の防御×50%分回復\n・自身を運動モードにする。99ターン継続\n[クールタイム：30ターン]",
+      "source_sha256": "909805c4f8044e455dc70b47d3a64b2b3de1892c7d142ef47d446b7985dffdb2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15401/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해.\n루나 스트라이크 후, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・적에게 자신의 공격력×50%의 추가 피해\n・자신의 운동 모드를 해제하고 휴식 모드가 된다\n\n휴식 모드:\n・자신의 체력을 자신의 방어력×50%만큼 회복\n・자신을 운동 모드로 전환. 99턴 지속\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1ce0333169eafb8315d7a901352d42a4bca0f9bbfbe14b3ef84bfa92b6cf6b7"
+      ],
+      "observation_refs": [
+        "1e02f15b10ec725472d9bc69dbae6e2f2429d959f92bc85442cdd48cff99607f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "50",
+          "99",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "534ae9993b1be81e28022c4c11ccf1c38246c5dd1e22d895e5f662b65f5864e2",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・敵に自身の攻撃×500%の追加ダメージ\n・自身の運動モードを解除。休憩モードになる\n\n休憩モード：\n・自身の体力を自身の防御×500%分回復\n・自身を運動モードにする。99ターン継続\n[クールタイム：30ターン]",
+      "source_sha256": "ea88c62d330db3ded86ba63a69863171fce6002e2237277ebb76f74ff4dbe140",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15401/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해.\n루나 스트라이크 후, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・적에게 자신의 공격력×500%의 추가 피해\n・자신의 운동 모드를 해제하고 휴식 모드가 된다\n\n휴식 모드:\n・자신의 체력을 자신의 방어력×500%만큼 회복\n・자신을 운동 모드로 전환. 99턴 지속\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1ce0333169eafb8315d7a901352d42a4bca0f9bbfbe14b3ef84bfa92b6cf6b7"
+      ],
+      "observation_refs": [
+        "2010215f1af7dc5003fad4379929949e956529cdd6292cacefc72827f85b1ec1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "500",
+          "500",
+          "99",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c5dc17858c51fd94945e7b91661051579f45ea12953cc39fc867e44fd4634285",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・敵に自身の攻撃×300%の追加ダメージ\n・自身の運動モードを解除。休憩モードになる\n\n休憩モード：\n・自身の体力を自身の防御×300%分回復\n・自身を運動モードにする。99ターン継続\n[クールタイム：30ターン]",
+      "source_sha256": "43659fad282256b5a387a2086cf96f4c21cf659bca613b43e6be8e8cbdea37e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15401/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해.\n루나 스트라이크 후, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・적에게 자신의 공격력×300%의 추가 피해\n・자신의 운동 모드를 해제하고 휴식 모드가 된다\n\n휴식 모드:\n・자신의 체력을 자신의 방어력×300%만큼 회복\n・자신을 운동 모드로 전환. 99턴 지속\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1ce0333169eafb8315d7a901352d42a4bca0f9bbfbe14b3ef84bfa92b6cf6b7"
+      ],
+      "observation_refs": [
+        "50a2d45cbc0941260139becabc62f109c62f7f5fe810167364aaa325065a2694"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "300",
+          "300",
+          "99",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fce596ec833780d3a34d00a69d4860f14deaa692ad0ce86289b729cb9e149276",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・敵に自身の攻撃×200%の追加ダメージ\n・自身の運動モードを解除。休憩モードになる\n\n休憩モード：\n・自身の体力を自身の防御×200%分回復\n・自身を運動モードにする。99ターン継続\n[クールタイム：30ターン]",
+      "source_sha256": "df6e78bf6815bd84f40ba06074b969f0538c9cb3d7a8caae4a69c669f69e9a21",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15401/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해.\n루나 스트라이크 후, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・적에게 자신의 공격력×200%의 추가 피해\n・자신의 운동 모드를 해제하고 휴식 모드가 된다\n\n휴식 모드:\n・자신의 체력을 자신의 방어력×200%만큼 회복\n・자신을 운동 모드로 전환. 99턴 지속\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1ce0333169eafb8315d7a901352d42a4bca0f9bbfbe14b3ef84bfa92b6cf6b7"
+      ],
+      "observation_refs": [
+        "952a449cdda06f102225a5867ad228e1089c3477154586c536cc9f984832b930"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "200",
+          "200",
+          "99",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d78a1dbc7a389637265a8cf4f0c07b1fdf7bf74526b5855d804d26697f5663c6",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・敵に自身の攻撃×100%の追加ダメージ\n・自身の運動モードを解除。休憩モードになる\n\n休憩モード：\n・自身の体力を自身の防御×100%分回復\n・自身を運動モードにする。99ターン継続\n[クールタイム：30ターン]",
+      "source_sha256": "8cd10b0fb2ddc5168e483a559735b7a1220cae325f5fe9f7a1842c3f1cb64659",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15401/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해.\n루나 스트라이크 후, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・적에게 자신의 공격력×100%의 추가 피해\n・자신의 운동 모드를 해제하고 휴식 모드가 된다\n\n휴식 모드:\n・자신의 체력을 자신의 방어력×100%만큼 회복\n・자신을 운동 모드로 전환. 99턴 지속\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1ce0333169eafb8315d7a901352d42a4bca0f9bbfbe14b3ef84bfa92b6cf6b7"
+      ],
+      "observation_refs": [
+        "b861175ac10cd8f1bf7680e8198df360e6f2a378745c33859e140d7f1ba601a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "100",
+          "100",
+          "99",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2c358be282bf55294f2118f86371480a1f405edf54af7bb94989fbbff35966ba",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身のモードに応じて以下の効果を発動する。\n運動モード：\n・敵に自身の攻撃×400%の追加ダメージ\n・自身の運動モードを解除。休憩モードになる\n\n休憩モード：\n・自身の体力を自身の防御×400%分回復\n・自身を運動モードにする。99ターン継続\n[クールタイム：30ターン]",
+      "source_sha256": "bc1eb2fcbca838fc000724d88a462bb265386cf50b27afc2a65f6ceb43f62193",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15401/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해.\n루나 스트라이크 후, 자신의 모드에 따라 다음 효과를 발동한다.\n운동 모드:\n・적에게 자신의 공격력×400%의 추가 피해\n・자신의 운동 모드를 해제하고 휴식 모드가 된다\n\n휴식 모드:\n・자신의 체력을 자신의 방어력×400%만큼 회복\n・자신을 운동 모드로 전환. 99턴 지속\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f1ce0333169eafb8315d7a901352d42a4bca0f9bbfbe14b3ef84bfa92b6cf6b7"
+      ],
+      "observation_refs": [
+        "c2c39c132773141480874baa21a6cc904ccaeede1253bc85a438ed95be0bea74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "400",
+          "400",
+          "99",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

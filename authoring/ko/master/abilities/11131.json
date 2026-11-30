@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "27e0a78622ecccb0f55d89f38ffb9b3517079b19b99c39480ff3a8137474e1ce",
+      "source_jp": "エーテル剥奪",
+      "source_sha256": "f0973165c7a9fd7a98629c1a23240565543f52d750d2d3b113b497bcf2a8f838",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11131/level:1/ability_name",
+        "ability:11131/level:2/ability_name",
+        "ability:11131/level:3/ability_name",
+        "ability:11131/level:4/ability_name",
+        "ability:11131/level:5/ability_name",
+        "ability:11131/level:6/ability_name"
+      ],
+      "translation_ko": "에테르 박탈",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f0973165c7a9fd7a98629c1a23240565543f52d750d2d3b113b497bcf2a8f838"
+      ],
+      "observation_refs": [
+        "4ce74cb2a673dc65cb607ae3e788cd2c2967462839a76ffc212baffee2215c7d",
+        "536af5e8c8e56b2753143e52f18a3936acd7b7174708d06af8ee4b14c0cae6df",
+        "703577408b89bf56dcbd78c5f2d2f00086e36aad9bc132db9977fd64525970c9",
+        "9dff66d4358a335a5fd48e67dcfa3f77785bcf2203bb94a798817f42029b0a58",
+        "a597cd8f8f893b41d36e4d8ca739c5b569780e40e6bb0e877b3ff59bd6d65cab",
+        "cb9dadb3f193e7f2eda2e35b2eeaa6f0038c3b83d463af4775511ad66584be02"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c4f5fc1e47d6ca86dc02ce36638aef8e20e3f18c8d953f6f1c332d44bef28fbe",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象の攻撃と防御それぞれを自身の回避×0.6の割合減少、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "4bab7cfb18c3d2b5f617c31ddf54c4d9aaae3549d71976bf2336f7a61bcf5245",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11131/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상의 공격과 방어를 각각 자신의 회피×0.6의 비율만큼 감소, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02d649ffb966288ef7b658f17a188f04d52e5dbb58be77fda5d6b885fdb4d1f8"
+      ],
+      "observation_refs": [
+        "174abedb69b3d3fb4d1b244e60fa86a930b15c36f4c6fa52a680484fa0194b82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "0.6",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a62092ad76ee22bb629cea1613f7d257efc7e1ca7d00134ed9a48f6e9bfcb0d",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象の攻撃と防御それぞれを自身の回避×0.7の割合減少、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "b6605e7e65dbed9517c047c2d294d4060f2bddafe4019294d1f48a183d03f918",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11131/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상의 공격과 방어를 각각 자신의 회피×0.7의 비율만큼 감소, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02d649ffb966288ef7b658f17a188f04d52e5dbb58be77fda5d6b885fdb4d1f8"
+      ],
+      "observation_refs": [
+        "27448d4df3eefca54c89060a6f62de1d68a5907f9c646c243c2f7a45ecf8cf41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "0.7",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fa9dbd24c406b4de5268eaea6a26bc5cce9ff2ec94974115046d2ae72bbb46ce",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象の攻撃と防御それぞれを自身の回避×1の割合減少、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "710422f9773b3c40d8e24c7f2b8dcddca6b8d184af7c5a2569444d65655f21f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11131/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상의 공격과 방어를 각각 자신의 회피×1의 비율만큼 감소, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02d649ffb966288ef7b658f17a188f04d52e5dbb58be77fda5d6b885fdb4d1f8"
+      ],
+      "observation_refs": [
+        "3885750f0f5b51a56a706870c04efe7af829b99f5079f7e5defd6b6ad9103e55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "1",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ab9794a1e5321cab48de688c296f6528afc7cfe312a0e0364a0d631653b62e3b",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象の攻撃と防御それぞれを自身の回避×0.5の割合減少、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "fec45170ecfa4d6cee4bcc43f48d4d01c6add980d2b78d3391cf4cab8bf14cba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11131/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상의 공격과 방어를 각각 자신의 회피×0.5의 비율만큼 감소, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02d649ffb966288ef7b658f17a188f04d52e5dbb58be77fda5d6b885fdb4d1f8"
+      ],
+      "observation_refs": [
+        "40e9848a2b804a36c96807d5177cff26670fc91f04c3fd8ed984ba6a3937cf1d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "0.5",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b5a9eb3cb196382b66681cd3cdc1ba297954cbe6bd1c9ef690a74156651516b4",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象の攻撃と防御それぞれを自身の回避×0.8の割合減少、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "b81a2577126a086d3a4cbceb8e1fd54c3510d1484a2f11b540e27fbccebf23b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11131/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상의 공격과 방어를 각각 자신의 회피×0.8의 비율만큼 감소, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02d649ffb966288ef7b658f17a188f04d52e5dbb58be77fda5d6b885fdb4d1f8"
+      ],
+      "observation_refs": [
+        "5afd1c7936871d484578eedd2bf8dea5694e31ac14362dfcf5f72312a88a57a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "0.8",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0ca0cfb15d07c06d40e6ce2625637b9a1705f8acc36e8e9c14f451e7b469300",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象の攻撃と防御それぞれを自身の回避×0.9の割合減少、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "e25f05b4c6dfa837c58bfa245f83e6f99b35b0820c83a865976817916305945c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11131/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상의 공격과 방어를 각각 자신의 회피×0.9의 비율만큼 감소, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "02d649ffb966288ef7b658f17a188f04d52e5dbb58be77fda5d6b885fdb4d1f8"
+      ],
+      "observation_refs": [
+        "5e2af6af0445bd2c6aceafa70afc3f0cafb8911a20d91ef11cd484331741b6e3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "0.9",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

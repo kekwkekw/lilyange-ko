@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f25ee549c1eda7721c5888aafc83c680bf01bfa0e3e9e2b346c3df8e8556b4d7",
+      "source_jp": "ブラックボックス",
+      "source_sha256": "83f0d7758d200eb0aec1d329d76b8bd1500dfbeace3eaf04470f6e9e44bbcf80",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14321/level:1/ability_name",
+        "ability:14321/level:2/ability_name",
+        "ability:14321/level:3/ability_name",
+        "ability:14321/level:4/ability_name",
+        "ability:14321/level:5/ability_name",
+        "ability:14321/level:6/ability_name"
+      ],
+      "translation_ko": "블랙박스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "83f0d7758d200eb0aec1d329d76b8bd1500dfbeace3eaf04470f6e9e44bbcf80"
+      ],
+      "observation_refs": [
+        "03d9fa64557eba5d9a16b5d60e1661502b8a136d3156ef78c8ef38fe48f33a59",
+        "9c7e6832d485459dcecf40204ffdc68375c28e32a6f1b7d49460b161c09aa782",
+        "b2b854980c000a57d86f25f69d52782c393cfaa4a503f2f66f05a0dfd32f9306",
+        "b435e2ea9509a4027a54976e3eb3e680641ff72c0d78e2e9f2a2eecfbd16d12d",
+        "c62c517c47593bafafd0b70fdd4f7e5f98f18b20a9229b1e1b15dee4afa57074",
+        "cdf4080f207d7a3a3db6d449a16f2da0402c4f9e7c727ed805189bafb99bca34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fa36f080c791b3e7cea45f25ff1ee9e669be554375430ac437fac6f26786c81e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、攻撃対象に自身がラウンド中に受けたダメージと\n自身の防御を参照した追加ダメージ×7。\n(自身の防御が5000以上の場合、5000として参照)\n自身の会心耐性+25％。30ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "2df969dec300207f34e7a43eab68a995d84d421a19e87ef273e3add8d0ed0a93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14321/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n루나 스트라이크 후, 공격 대상에게 자신이 해당 라운드 동안 받은 피해와\n자신의 방어력을 참조한 추가 피해 ×7.\n(자신의 방어력이 5000 이상일 경우, 5000으로 참조)\n자신의 치명 내성 +25%. 30턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d41e764d04325458beb3d24ab65d61a14f83f88d87affdbdd1b5a5c8126fa7f1"
+      ],
+      "observation_refs": [
+        "35d024ad8e82f9a4154303496dbdc6b6d1c4e73f631b415fc2f0451e9e98fd34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "7",
+          "5000",
+          "5000",
+          "25",
+          "30",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a09b8ef70f9e75381a4adf0f2cfbe0461efd09299d2a6f8ff171eca3b129392",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、攻撃対象に自身がラウンド中に受けたダメージと\n自身の防御を参照した追加ダメージ×7。\n(自身の防御が5000以上の場合、5000として参照)\n自身の会心耐性+12.5％。20ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "cb6239f57189cf5432c5076896b079ff2924d582e74daa23c16b7f843702cd50",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14321/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n루나 스트라이크 후, 공격 대상에게 자신이 해당 라운드 동안 받은 피해와\n자신의 방어력을 참조한 추가 피해 ×7.\n(자신의 방어력이 5000 이상일 경우, 5000으로 참조)\n자신의 치명 내성 +12.5%. 20턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d41e764d04325458beb3d24ab65d61a14f83f88d87affdbdd1b5a5c8126fa7f1"
+      ],
+      "observation_refs": [
+        "694d679a89c6c71bbbfc5dc4ff1df70057edd2f65d1fad0e28535d1082c39ff2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "7",
+          "5000",
+          "5000",
+          "12.5",
+          "20",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7a43e4103d905ac34cecfafd94eb0235fafb6426d3691792b40e3d021d07d1ae",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、攻撃対象に自身がラウンド中に受けたダメージと\n自身の防御を参照した追加ダメージ×7。\n(自身の防御が5000以上の場合、5000として参照)\n自身の会心耐性+22.5％。28ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "4b9c49e3be4cbb4bfa0ebc1292612410d9fefe90855590517a16d427b22ea778",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14321/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해.\n루나 스트라이크 후, 공격 대상에게 자신이 해당 라운드 동안 받은 피해와\n자신의 방어력을 참조한 추가 피해 ×7.\n(자신의 방어력이 5000 이상일 경우, 5000으로 참조)\n자신의 치명 내성 +22.5%. 28턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d41e764d04325458beb3d24ab65d61a14f83f88d87affdbdd1b5a5c8126fa7f1"
+      ],
+      "observation_refs": [
+        "89564524817dee1fbce446ac88f2bd4e4847593380f888e042090d9269a53fac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "7",
+          "5000",
+          "5000",
+          "22.5",
+          "28",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "23bf0d1627dbeab8259bffd0cce92ccc4ce35c9ca7e5df1728a9ae2a48c87b78",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、攻撃対象に自身がラウンド中に受けたダメージと\n自身の防御を参照した追加ダメージ×7。\n(自身の防御が5000以上の場合、5000として参照)\n自身の会心耐性+17.5％。24ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "5b7a9a03d697275a9845142539d2740d60c01dda87d98ccd5f93edd5005f09a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14321/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해.\n루나 스트라이크 후, 공격 대상에게 자신이 해당 라운드 동안 받은 피해와\n자신의 방어력을 참조한 추가 피해 ×7.\n(자신의 방어력이 5000 이상일 경우, 5000으로 참조)\n자신의 치명 내성 +17.5%. 24턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d41e764d04325458beb3d24ab65d61a14f83f88d87affdbdd1b5a5c8126fa7f1"
+      ],
+      "observation_refs": [
+        "9d933a8f37214c071b41caae41d04e99ff6e1f0e09837f3e8b70c4807bedc265"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "7",
+          "5000",
+          "5000",
+          "17.5",
+          "24",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "431631520e417b783831e5f6422b997c9086ae67422288105fe69b68266c79d9",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、攻撃対象に自身がラウンド中に受けたダメージと\n自身の防御を参照した追加ダメージ×7。\n(自身の防御が5000以上の場合、5000として参照)\n自身の会心耐性+20％。26ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "b817693cbd205a6105a73456bf20421905993a0c70844a1a39614bfc044bca7c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14321/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n루나 스트라이크 후, 공격 대상에게 자신이 해당 라운드 동안 받은 피해와\n자신의 방어력을 참조한 추가 피해 ×7.\n(자신의 방어력이 5000 이상일 경우, 5000으로 참조)\n자신의 치명 내성 +20%. 26턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d41e764d04325458beb3d24ab65d61a14f83f88d87affdbdd1b5a5c8126fa7f1"
+      ],
+      "observation_refs": [
+        "c7e6b24e32190f559d4761df60d0f7fa66b9836c88e15514bc68377fa3cd356f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "7",
+          "5000",
+          "5000",
+          "20",
+          "26",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "30cc0e8eab9783ef19c213998934b46b8cfcc76580e28e0b9773bb915d72dcee",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、攻撃対象に自身がラウンド中に受けたダメージと\n自身の防御を参照した追加ダメージ×7。\n(自身の防御が5000以上の場合、5000として参照)\n自身の会心耐性+15％。22ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "aa3e4f40b165e8190857f36824f8c84d1d94b7f63bc0343b686ae6ccc710f91c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14321/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n루나 스트라이크 후, 공격 대상에게 자신이 해당 라운드 동안 받은 피해와\n자신의 방어력을 참조한 추가 피해 ×7.\n(자신의 방어력이 5000 이상일 경우, 5000으로 참조)\n자신의 치명 내성 +15%. 22턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d41e764d04325458beb3d24ab65d61a14f83f88d87affdbdd1b5a5c8126fa7f1"
+      ],
+      "observation_refs": [
+        "dd3705d4409ed0ba6fe20263006adcbfdcfecd9db79736df4011037a3b524acf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "7",
+          "5000",
+          "5000",
+          "15",
+          "22",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,887 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d3091a9b4166226562f17f0d397d40aa009285c54a135631e464c92e9fc2469e",
+      "source_jp": "防衛型ビットΣ",
+      "source_sha256": "cf544dba405bf37453b8728d5336322adc613db00c76d3fe0cb59ea8fa573f4e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12032/level:1/ability_name",
+        "ability:12032/level:10/ability_name",
+        "ability:12032/level:2/ability_name",
+        "ability:12032/level:3/ability_name",
+        "ability:12032/level:4/ability_name",
+        "ability:12032/level:5/ability_name",
+        "ability:12032/level:6/ability_name",
+        "ability:12032/level:7/ability_name",
+        "ability:12032/level:8/ability_name",
+        "ability:12032/level:9/ability_name"
+      ],
+      "translation_ko": "방어형 비트 Σ",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf544dba405bf37453b8728d5336322adc613db00c76d3fe0cb59ea8fa573f4e"
+      ],
+      "observation_refs": [
+        "0643dcc8ec56a03114482e8c731ec5b3aa16bc4baaf72ae049bed95d24a828da",
+        "36bdfa648db04e778f3bf38ada30a567f3e2b1a54f188b9ba1d0738032e906f9",
+        "78e987c2f7215a97bd47c0b7e4d83806b77f291cc6addce328357034274fff55",
+        "a2a93ab29ae98110a799ee1ba8d810bcae9b780153d33726685476cb375f8928",
+        "b0c240097eed8900035d632224ba057be389ebd08fb1d35e6872dd9ca7cbe5c6",
+        "be286bf76b2dec385364609512d7d65bcf8f6d6ce291aefe749b2dcdc4fe3a8c",
+        "de2a9824422ece5010664e4ce491fbcf396e252b557ff04cbf20b2913746a290",
+        "e610f660fb6dacb30892196672420873bdcaf6c95c4439e10eb5539a752b7ee8",
+        "e8dc5bd50f612cf41fdf7d151d2c2922bf0df1e87e22d890771cf3a4dfd1b8ec",
+        "fca36bb460f8ac57fa546a3b2132f16821334e6ab6e48c14ee3f5ff44f040af5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eab1de052234cfcb276706850977fa2f412e805cb7f4086e2df5fde428243eeb",
+      "source_jp": "支援対象に10％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "bfe692871415ac1d6c7192083410dbcf31ff516d6c386b3ecb0d2804e77c8d39",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 10% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "0b35a5c90fde0d23b3b362d5dbc5024e896364d3eacda10eaa2fe78eec092735"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "29bc66bdf28ac2180609c1b12ff6bd0f375e4cbe255906e847533d806149a4f8",
+      "source_jp": "支援対象に6.5％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "b82e60040733186e72f6db5a8f298c1fccad6890eb46e12981d204dc09ca30ad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 6.5% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "570327584290ba507ad9b3a49582843b2ddaf86b1d341b66262b6f685299cec6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a14e8fcc0c5313faf5cccc16c57e64c8e541fe35e7c0d3ce5b263bebabb53e33",
+      "source_jp": "支援対象に8％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "ba92354b5e992513d1e081d30671143303d68886dd1bbc0cd6d7d212d95d4d91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 8% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "5f7d21a8cc13eee540a3ed1e926156df842d5635e34e2788d63ea8940dbce628"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7482e85ea4ac9d3a0385666b549d85187dea4d3ea68f79470566fea7937f615e",
+      "source_jp": "支援対象に6％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "5b6643369b03b6f86f4508fe147c667e8f2e21dd08f772fa0cfb0e481027833c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 6% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "5fc8bd073f2ef36b69554d25608fa2c3c73b9cbb50960b6a520956a36e1479a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "bbdf9ae671c5b50e5088a8b2baf264211cc552bd652207cbe9ebec227f39c703",
+      "source_jp": "支援対象に5.5％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "23d5a81c1ea44c2735e71264d5fbbaeb627afbc545f03495bd1c7116e63295e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 5.5% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "799251a38609d14bb5dd38bf451fced2b1420ee0de9f565ebdf71382ddcfbbce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "12f95068b6037aec035ab6ca08683385d1c1ec5bd48f52ed83bc85429e7abdd3",
+      "source_jp": "支援対象に8.5％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "711c99a2d5c5dce095cd0407bf568055a4191529264ad9866af3dbf89d95cb42",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 8.5% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "7eb6216d0643f8096206ddb4b4c191cf92dbf13023b02619421e245df973a5e6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f9dd5c912633d952fdfc48652f72bee139a12853b5e9c3e02176c978af130142",
+      "source_jp": "支援対象に5％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "a36e9ea4fab4ab72a4c188e55ada9a2f0e7770c55b55d9b2928d805402262391",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 5% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "8a2bd6947060caad1a814a09553d17bc35c160a01c80d646c921bfcf300d1cbf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "02df0b3594a046100b160c4a8657d05582429b44c7704b75ba4f3fb633750dbb",
+      "source_jp": "支援対象に7.5％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "d9d7e09267504a09a8e8e92fcd160df2033776ff848c16dca1726e64ea1adcd2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 7.5% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "99e6586c1ebec6f694289af141c954363cc4d00de70507a686309de69792be38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b5183c606fb4992070252ddc56065a64cbe7b31c2cafb1d43ffdf7f2eb572ba9",
+      "source_jp": "支援対象に9％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "1e75e989ac07c30a173bc9947798cb99703a02156185389e9d27554d95578ed0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 9% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "d1a8c0a7d50e6bb38454dc70493d2f62910b3db9ae64f5796276c80f2615f41e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ea33c2fce22001d06cee3db3a50b4b4a42c6f4e58fd685f228981bf6b088ba8d",
+      "source_jp": "支援対象に7％のダメージカット効果、8ターン継続。対象がディフェンダーの場合、効果量2倍。",
+      "source_sha256": "cf96f246e675067bca681080514a885f1fa1c9205c1f99a7baa1de014cb59203",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 받는 피해 7% 감소 효과, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "03da4060112c770101376c82784d524a72e95a047701a9ca70b460f5a384f02a"
+      ],
+      "observation_refs": [
+        "e4c73117aeb8af373d5ab1ccad2bdf403f5dbd0ca8529ee32f2b851a5e6b0c04"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1442698be0fb10d66ce29fdfb7ec24f997966c69d1961d04162b9f2cfbd8255e",
+      "source_jp": "支援対象に対象の最大体力6.5％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "eb0b37bc1de018edd4c39eab1cc678be8a56f5187a98788500333d89b2d2c327",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 6.5%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "0cea414e855ffbce25a9b191650a2fc899e7c62cf68fa0feccf836bbdf6d6e7c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "68a400ea68f974b1a42ff043a730aa2ec075fa9e2778f2a66321cab6483c903f",
+      "source_jp": "支援対象に対象の最大体力7％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "17293cd0cd2b22af4c4e4715da2e91de4383eb31355f29cda435b4b2b4501181",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 7%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "0da4044a05188ebfd7ee27a0d83309a626d1023c299675bc0c3e9b8de11ecac3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "660d480acbf123b6d11fc69a6b87a23475596f6839524a474f537713bb222541",
+      "source_jp": "支援対象に対象の最大体力7.5％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "bd0825f20be2f304e6514452cad03e6a01056a125db41a5b6079851cfbe5a406",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 7.5%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "41504d03c2539f12951cca3bd9f4fa1d2cf2f07a0787710965b4f7cd37ae5169"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c3492f16b2e5a3e39ca882074f008a64e3bf7bdf8ff87fb24b1cca42d133b4be",
+      "source_jp": "支援対象に対象の最大体力9％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "507a475a9a19829132d31f016d92f58f5ee7ac830abbe78127eaf8fd458c6d43",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 9%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "41548de4d9ced81042426cfab7ebb99dda7cf94f0c7041b2d58e37e197a091fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a85d6a22f9ebf21b9ab72a1e319cb213f4789517dd2ba7f262a0a409d27d1e9c",
+      "source_jp": "支援対象に対象の最大体力6％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "c6fe36f765d223c96276cc3c283575ac369584616dd78f741f636daf7558e8f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 6%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "42f332edd4862651aa4fdcac4e6b67f13de32ff661056a99384e7f14811a0328"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d645068c9233ffecbf6a60e0499224421e83fd73d9e3080d2f669e59714621d7",
+      "source_jp": "支援対象に対象の最大体力8.5％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "9bcde21c464032549a389d8a2dae93bb399d21723ab26c89140c4fdd6f04e3b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 8.5%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "7d010da81d3e18ebe70f8b10ca6b30d026337c70606d0086e351f4e06cb2d7c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "887c7ad58e2eadacf7a9bcb0a5f17db661907cfde302f1dc2d7f84f3299e8a73",
+      "source_jp": "支援対象に対象の最大体力5.5％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "140297a62b02c50cc71703d018f055839800074f7ff80484ad82662779013d0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 5.5%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "a6682e5a849287fc46ddd64af0a0bb63dc0cb7dfbae8c61b375d56a1050144bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7699d8e5be1c2ba9deb6b766edcdc0a38adb0026f1592b853af87a685d6d9c75",
+      "source_jp": "支援対象に対象の最大体力8％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "866b41c618fd0ac5d77f6fb2d59270ceb2a619716f297b4cbfb37410cbc266e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 8%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "bc22ba98fb33b9ca1ca286da23d6a02b7012d4c23af24a895483edf2636f6605"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c52d54d5879492dae6e52dcddad0e81d15ddfad15dd2dee828f2ef018325343e",
+      "source_jp": "支援対象に対象の最大体力5％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "d56e7bef87f9c97507f07539a77adb936406b6da9ea7a452be2e6fd23915481a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 5%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "bc37274d8f2694fa49edd5fb3ca71037dd329cc1207d24daa9102ff4830e5292"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b46bfad31c640c875ec0741d49422e341fca4e49cba09ee7c98a2b7d00d0f11a",
+      "source_jp": "支援対象に対象の最大体力10％分の継続回復、8ターン継続。対象がディフェンダーの場合、効果量2倍。さらに対象の行動妨害効果、継続被害効果を3個ずつ解除。",
+      "source_sha256": "5e7632dfb14d4be2aeaf9261c4c56679ca22206b58bc89d84ed560bcb2af4ef2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 대상의 최대 체력 10%만큼 지속 회복, 8턴 지속. 대상이 디펜더인 경우, 효과량 2배. 추가로 대상의 행동 방해 효과와 지속 피해 효과를 각각 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5530fc42303a53fc5c5751d69ce835e85ff3a8e37d39032c1481297b0355081"
+      ],
+      "observation_refs": [
+        "d429d349113c6d02d930b0642d9d3eb7d3f94a3f678bf0d2210179a530be74ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8",
+          "2",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ebb9ba6ef85e0c5bbf497747e365f6891ffe99c2ed2a91b35157ba90da7aba5b",
+      "source_jp": "戦闘開始から28ターンの間、味方行動後、攻撃対象に自身の攻撃22.5％分の通常追加ダメージ。",
+      "source_sha256": "45963cd66d987020b48ea70a2af3f22a448b8001269fc25aa2d6504c579630ef",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 28턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 22.5%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "0757bbd8b16f29d9a8ddd7681af652c41710e4431e4dc476e473e5e6121411cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "28",
+          "22.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba07ae390978e56ae02bef08e8869eb889bb931642beee010f016b88de14fe14",
+      "source_jp": "戦闘開始から37ターンの間、味方行動後、攻撃対象に自身の攻撃28％分の通常追加ダメージ。",
+      "source_sha256": "463b317191837eecc2b4c61b2edd921ef2c18b287f8e7865ce48c9e8074ac6de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 37턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 28%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "15b6ae596ea32704d357cc71e9576093cda28249dfb555126d0fd594918748d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37",
+          "28"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "95ea477ad4e1c9d8ac9429dc269b7bd4b645e0df7d050d3dc51ef035879b5d3e",
+      "source_jp": "戦闘開始から19ターンの間、味方行動後、攻撃対象に自身の攻撃18％分の通常追加ダメージ。",
+      "source_sha256": "791d2a04bc0e56b70024108da3d706dea36d8fdb15c9a276d3fbb0ca15b02164",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 19턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 18%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "1b2856ef91c403b381e0f70727bae3c3a38c00ec100d8c38f79aee758a70bf2b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19",
+          "18"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d8e1a4df88421a93cc7dc2e04c0a0946d3d8f067fd4af0dccd7b0e99a417f4c9",
+      "source_jp": "戦闘開始から17ターンの間、味方行動後、攻撃対象に自身の攻撃16.5％分の通常追加ダメージ。",
+      "source_sha256": "d62e1e8d8b676942849f03fa94fe62fca523a1cf8e2fcc73e767379420a40afd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 17턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 16.5%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "4b867d3a4aa17b45fd045cf0b82e8b3285d99c013dba6d308c4104957b406829"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "17",
+          "16.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "650d9fc3c1febc3979dad55ff259a7180ea242e8ab694ff96801076dc9b49969",
+      "source_jp": "戦闘開始から31ターンの間、味方行動後、攻撃対象に自身の攻撃24％分の通常追加ダメージ。",
+      "source_sha256": "37df7a243a4a98a878be0b7e86dba9aadbdb95c1d3e7d90408abeed7cf05ffee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 31턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 24%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "6e3123ab8fa90752ce3b286852c2713c9ef736ee6f3992da6d4b2c0445169a16"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "31",
+          "24"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "20d952ce1e074b5b1e22ba4c9993c0bbb6806b3f86a81ffcc0bae9ac752bcbd9",
+      "source_jp": "戦闘開始から25ターンの間、味方行動後、攻撃対象に自身の攻撃21％分の通常追加ダメージ。",
+      "source_sha256": "36bab171ce98c6ac7fd226983644ac2f4d06a69a296224bf6cc30e6fbe360538",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 25턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 21%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "720bc27e2f0b65d65f8c82b05e1650e7c94350c6b9d77838b484aa19bd63a842"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "21"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3203e77a0c062e1280835c1da599cb3eaaa421ca96d4dbde49ddde781fbd5e7f",
+      "source_jp": "戦闘開始から15ターンの間、味方行動後、攻撃対象に自身の攻撃15％分の通常追加ダメージ。",
+      "source_sha256": "2fc887c18215b9f0188767b308131c6b31e76f52eab43a28d912cef425995eda",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 15턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 15%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "740d0e1e3b3f5d0bbd65f6530c16a6165bef0fb892763b8a69fa7d4f950c793c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "117aae3706741f03053250a6d8a34d173ef371431c04841a20829acabd2652e3",
+      "source_jp": "戦闘開始から40ターンの間、味方行動後、攻撃対象に自身の攻撃30％分の通常追加ダメージ。",
+      "source_sha256": "1b7cd49a69745fa08afe81fa226c5aed7a67ccba2f1ebf6ea21b087a233887ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 40턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 30%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "80c2d49ee3a859068b6100c8ddccc37895f17c4ae035bc065517531783ec88e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1909c31cba10211dfb7ae5de1b73707e808a587701e9e79c6f14dceb465de0b",
+      "source_jp": "戦闘開始から22ターンの間、味方行動後、攻撃対象に自身の攻撃19.5％分の通常追加ダメージ。",
+      "source_sha256": "996552c6dc21438e9e1db61fbc021170a1a91b41753dafe0f433c08ef109291c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 22턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 19.5%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "84c57565ed011c6cb8f6763e577630f0117ee21ad6ded4a3b8273454946ec183"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "19.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "28f8dee58176e4bbd5dc46c9a9e45b707f6636f579e35c87ffb70b85ed37f0fe",
+      "source_jp": "戦闘開始から34ターンの間、味方行動後、攻撃対象に自身の攻撃26％分の通常追加ダメージ。",
+      "source_sha256": "3487f4a30ad56b966938ef2cb4b89a239c36170325a29a6a4801dfa6be5c0832",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12032/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 후 34턴 동안, 아군 행동 후 공격 대상에게 자신의 공격력 26%만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e77bf23daa6444709280ee691432888bbb77f6edf163f0f5d1a81574d33ff98b"
+      ],
+      "observation_refs": [
+        "e62832bc3cb2a8a67c309ddd8a6c0912965832a2ae5b6f908bc0fa95ec03e5b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "26"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

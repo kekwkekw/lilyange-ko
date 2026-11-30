@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e21a55f5fbda3f8e65e43c9846d27343973990907190e91657f48860b9e15b3f",
+      "source_jp": "テストゥド・チャージ",
+      "source_sha256": "bdfec484c05f524501b9ec9bac8b45e1079cdc6ca4f345f14dfa333bfd4394a0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15341/level:1/ability_name",
+        "ability:15341/level:2/ability_name",
+        "ability:15341/level:3/ability_name",
+        "ability:15341/level:4/ability_name",
+        "ability:15341/level:5/ability_name",
+        "ability:15341/level:6/ability_name"
+      ],
+      "translation_ko": "테스투도 차지",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bdfec484c05f524501b9ec9bac8b45e1079cdc6ca4f345f14dfa333bfd4394a0"
+      ],
+      "observation_refs": [
+        "12d0ed8d59b58f5f75f1e963b53870d50b0717e0c43b8dbc885be98c1fac2120",
+        "2895f4d84d24b71f4747d48034962881e66721c036c278fc72be30063c93e032",
+        "51a8cf45b00669e4db9c7028da53ac662f5c1bea83563842644929195026a41c",
+        "5fabf2337c7d8e0fdbecf4c73b0106c486c02d91c413f4420671ff349bc2c9ff",
+        "643b5bb498cafdd2e3642a9c7718e7a09bddde5ef1193963c721aacc2cab4649",
+        "96e59601c9ed69851d40cdfd9901b6ed8ccde8f62987d7d922e265acfe506b1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "979e88530bf4c8c8d0a2081fb4f762372d68df8776d3c8c17054a2f608aa4018",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、味方ディフェンダーが3人以上の場合、\n味方ディフェンダーの攻撃+70%、会心率+40%。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "425ab7c5190fee88cecdd3121bfaf299bac13350502f766154b8dab260bfe4d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15341/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼의 피해.\n루나 스트라이크 후, 아군 디펜더가 3명 이상일 경우,\n아군 디펜더의 공격 +70%, 치명률 +40%. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f72245b475c30f153b6198e520af91af72c68a514c9b14c975ed45318190213"
+      ],
+      "observation_refs": [
+        "04cf1e02a37a8152618f53e45b90da1869486c74265edc8dd8064172266e3e65"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "3",
+          "70",
+          "40",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a44f3d20cd124e4034af2da6686828cf44b85af0bc4dbcdb53e8e0e7b4b2f3b1",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、味方ディフェンダーが3人以上の場合、\n味方ディフェンダーの攻撃+60%、会心率+35%。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "5a3f6e7a6bb551fe8a777d8eabb6285454c41eaae4612cb13649e48c21fd7882",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15341/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼의 피해.\n루나 스트라이크 후, 아군 디펜더가 3명 이상일 경우,\n아군 디펜더의 공격 +60%, 치명률 +35%. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f72245b475c30f153b6198e520af91af72c68a514c9b14c975ed45318190213"
+      ],
+      "observation_refs": [
+        "36f405b50062f6bb01e4c876bf3d047c556ec06f3da96caf4f486cfb6f5bea97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "3",
+          "60",
+          "35",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df670226956168cb67cac67cce7933f7eac2ccd12d0913753233b59590f31cea",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、味方ディフェンダーが3人以上の場合、\n味方ディフェンダーの攻撃+80%、会心率+45%。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "595e49e2ce03586f9cb5e1d91723c0238fbfad59f84a0e9289e753da454ab057",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15341/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼의 피해.\n루나 스트라이크 후, 아군 디펜더가 3명 이상일 경우,\n아군 디펜더의 공격 +80%, 치명률 +45%. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f72245b475c30f153b6198e520af91af72c68a514c9b14c975ed45318190213"
+      ],
+      "observation_refs": [
+        "f763ee0640202a9708ac1ce3e8db332998cb532737eddb83162f29e81fa01093"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "3",
+          "80",
+          "45",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74973ee5564d924e77d6e0322cc12780c635347c40dbc278bd8ed8e6ed1af47f",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、味方ディフェンダーが3人以上の場合、\n味方ディフェンダーの攻撃+50%、会心率+30%。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "10940a680de0f027f0e8d63561701a759f46846ab6de2cfb6a10e3d00e5680fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15341/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼의 피해.\n루나 스트라이크 후, 아군 디펜더가 3명 이상일 경우,\n아군 디펜더의 공격 +50%, 치명률 +30%. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f72245b475c30f153b6198e520af91af72c68a514c9b14c975ed45318190213"
+      ],
+      "observation_refs": [
+        "50406c4c74a22b24db7d65e5a0c46f3f755a8ef394b821e3137bccc41be5cd0b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "3",
+          "50",
+          "30",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8798953109270a3ac0ede9a918d352414dbcd2028d0d5d2033b4079276e241f9",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、味方ディフェンダーが3人以上の場合、\n味方ディフェンダーの攻撃+30%、会心率+20%。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "949f784f623b0c939adf572bc2ca583f5cc05625914a5f5f9bf3bf973583bfb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15341/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼의 피해.\n루나 스트라이크 후, 아군 디펜더가 3명 이상일 경우,\n아군 디펜더의 공격 +30%, 치명률 +20%. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f72245b475c30f153b6198e520af91af72c68a514c9b14c975ed45318190213"
+      ],
+      "observation_refs": [
+        "c1adc3d742b34dc16c654dfec5cf401f610eb918f4da9309d40afa0f75eed485"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "3",
+          "30",
+          "20",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c99b66411b2217c915c1359347ac8fe14cf0352db64a9ef77a980c87849c5e9",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、味方ディフェンダーが3人以上の場合、\n味方ディフェンダーの攻撃+40%、会心率+25%。14ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6db917b380d9c915755cee96bc047e727b2e9dbde86b569c2abecc422f4e535d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15341/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼의 피해.\n루나 스트라이크 후, 아군 디펜더가 3명 이상일 경우,\n아군 디펜더의 공격 +40%, 치명률 +25%. 14턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f72245b475c30f153b6198e520af91af72c68a514c9b14c975ed45318190213"
+      ],
+      "observation_refs": [
+        "fc1b9d78d3efce59c1da06550b734b1f273829fe68f509786c8d61930db97dcf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "3",
+          "40",
+          "25",
+          "14",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ae69e3aca482136681a6c267213afc9a5c954c75b7b758060d91d7b0e7c93796",
+      "source_jp": "今際のマズルフラッシュ",
+      "source_sha256": "8a25347c18060eeb6ebdbd214a50f0b20127805f548cde16372f71202012b48e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10171/level:1/ability_name",
+        "ability:10171/level:2/ability_name",
+        "ability:10171/level:3/ability_name",
+        "ability:10171/level:4/ability_name",
+        "ability:10171/level:5/ability_name",
+        "ability:10171/level:6/ability_name"
+      ],
+      "translation_ko": "최후의 머즐 플래시",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "84a9d7c87fb2bfc637c27bc0ac7aaf35b09ddaf64d3aa9363c05221356454ffc",
+        "9293894634e16074fb31983b131ae45bb090cc928ee4180c652bf4415200dfd2",
+        "a39ade10ab7a059ca18f46a55f62abd18743185fe0dcc595f963fb84cca8086a",
+        "aca60ff75a2c341573b2aab2fed7e9c873cc38ecd97c8f48f65097082b7bfba4",
+        "d26bb6bcf5a165c83b8925eaec107b3e480fb946a767b0ee43459ddc4c661f08",
+        "ed6545cc6730b394a0ca6cc229c67cee756acc0e748fd2bce90a7b29129ab13d",
+        "f0e58928fef25edd2b831b74e89bd7824a85d5e40c49f951cc17fde8720ac087"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d07bbd48f88f028098a3d4f2bac22e99d485998b59c07332dff7d9bb15700d8e",
+      "source_jp": "今際のマズルフラッシュ",
+      "source_sha256": "8a25347c18060eeb6ebdbd214a50f0b20127805f548cde16372f71202012b48e",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10171/level:1/ability_name",
+        "ability:10171/level:2/ability_name",
+        "ability:10171/level:3/ability_name",
+        "ability:10171/level:4/ability_name",
+        "ability:10171/level:5/ability_name",
+        "ability:10171/level:6/ability_name"
+      ],
+      "translation_ko": "최후의 머즐 플래시",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "84a9d7c87fb2bfc637c27bc0ac7aaf35b09ddaf64d3aa9363c05221356454ffc",
+        "9293894634e16074fb31983b131ae45bb090cc928ee4180c652bf4415200dfd2",
+        "a39ade10ab7a059ca18f46a55f62abd18743185fe0dcc595f963fb84cca8086a",
+        "aca60ff75a2c341573b2aab2fed7e9c873cc38ecd97c8f48f65097082b7bfba4",
+        "d26bb6bcf5a165c83b8925eaec107b3e480fb946a767b0ee43459ddc4c661f08",
+        "ed6545cc6730b394a0ca6cc229c67cee756acc0e748fd2bce90a7b29129ab13d",
+        "f0e58928fef25edd2b831b74e89bd7824a85d5e40c49f951cc17fde8720ac087"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a54863a1f19b2c676268df49d61b1893589202e63d3e33a415dbb4484fdfcfd1",
+      "source_jp": "敵に自身の攻撃150％のダメージ。さらにその敵に自身の攻撃×会心率×150％分の通常追加ダメージ、自身の攻撃10％分の火傷効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "bccf859626836268d3d88fb271286761e5c207a17bd5bb70bf185df14ec88ef6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10171/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 그 적에게 자신의 공격력×치명률×150%만큼의 일반 추가 피해, 자신의 공격력 10%만큼의 화상 효과, 8턴 동안 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "406a262c7ff09f91e6f506983dab9676df538f757185f0fb40949255363eb5d9"
+      ],
+      "observation_refs": [
+        "320adb8c10a85b56a5deb57ffac10f08ddbbae8dfb93b545687d51e913fa7e06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "150",
+          "10",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0f9075bccc9fdcdcaaf74e120f87f785e0496e0b145b66098ab6213798fde107",
+      "source_jp": "敵に自身の攻撃190％のダメージ。さらにその敵に自身の攻撃×会心率×270％分の通常追加ダメージ、自身の攻撃10％分の火傷効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "2fb25bad65eb1cbb350820d699ffa18f9e8247f55e146fac01dba0e337a8741a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10171/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 그 적에게 자신의 공격력×치명률×270%만큼의 일반 추가 피해, 자신의 공격력 10%만큼의 화상 효과, 8턴 동안 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "406a262c7ff09f91e6f506983dab9676df538f757185f0fb40949255363eb5d9"
+      ],
+      "observation_refs": [
+        "4265a572a0c6ccecc71dcacbb81691364d5f76f51c4ff3deb0742c7a19638297"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "270",
+          "10",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4e446237d746434002e8b9fbb3376ab3dbb665d556a64ac7339346fe44c557dc",
+      "source_jp": "敵に自身の攻撃160％のダメージ。さらにその敵に自身の攻撃×会心率×180％分の通常追加ダメージ、自身の攻撃10％分の火傷効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "76e7ef6490c0972f02e98f6c5dbc045d1f137c3685859b67e05b12ad67419b01",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10171/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 그 적에게 자신의 공격력×치명률×180%만큼의 일반 추가 피해, 자신의 공격력 10%만큼의 화상 효과, 8턴 동안 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "406a262c7ff09f91e6f506983dab9676df538f757185f0fb40949255363eb5d9"
+      ],
+      "observation_refs": [
+        "6d8144a52fb519c864b447534d3e49874160a9eb885735541c654fc9662f46e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "180",
+          "10",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba8dbde6c383ad6707df8c6f5e7720cc414e6c1bc95f84ef87cee58b3115bcb2",
+      "source_jp": "敵に自身の攻撃200％のダメージ。さらにその敵に自身の攻撃×会心率×300％分の通常追加ダメージ、自身の攻撃10％分の火傷効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "e72eaed14f29b893c85c7af82d597abfa9decbe97d2316911a3a60e08a5ab16f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10171/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 그 적에게 자신의 공격력×치명률×300%만큼의 일반 추가 피해, 자신의 공격력 10%만큼의 화상 효과, 8턴 동안 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "406a262c7ff09f91e6f506983dab9676df538f757185f0fb40949255363eb5d9"
+      ],
+      "observation_refs": [
+        "a1ad12b895044fd058572776838d91d3d5489faec8d1dd40acbcace0bad18fd1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "300",
+          "10",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bfe7f6c19489a84a663bad00a46809f8891a7d71170348690a9eb44b41b7d9a7",
+      "source_jp": "敵に自身の攻撃180％のダメージ。さらにその敵に自身の攻撃×会心率×240％分の通常追加ダメージ、自身の攻撃10％分の火傷効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "54c69c0084d864b254adfcbd4723cd7ee6d201ccc3ad577a821b41c304036d48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10171/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 그 적에게 자신의 공격력×치명률×240%만큼의 일반 추가 피해, 자신의 공격력 10%만큼의 화상 효과, 8턴 동안 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "406a262c7ff09f91e6f506983dab9676df538f757185f0fb40949255363eb5d9"
+      ],
+      "observation_refs": [
+        "c44c332cad5af68f66484d74bd6cae9cbb41224f5bbfed38cf76096a9641f8fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "240",
+          "10",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "78b99352162c325b1b53b796c67633884cf472c084b795d0c309dd3c1c9b2e15",
+      "source_jp": "敵に自身の攻撃170％のダメージ。さらにその敵に自身の攻撃×会心率×210％分の通常追加ダメージ、自身の攻撃10％分の火傷効果、8ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "fed6946d9c66e19678b8f59f11779977b529f50dd98a723a03dcf7f68ac69f6f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10171/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 그 적에게 자신의 공격력×치명률×210%만큼의 일반 추가 피해, 자신의 공격력 10%만큼의 화상 효과, 8턴 동안 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "406a262c7ff09f91e6f506983dab9676df538f757185f0fb40949255363eb5d9"
+      ],
+      "observation_refs": [
+        "ffb83c7fe19cde52ca7a55fa945b28144d6b62d9d573b5d2b00ff6d75f614cc1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "210",
+          "10",
+          "8",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

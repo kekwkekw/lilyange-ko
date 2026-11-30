@@ -1,0 +1,697 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "78f28b69c5c8a0bfab2cbd66633358d231947c80c1c6694371ec664366f7364d",
+      "source_jp": "孤独の墓守",
+      "source_sha256": "6cf53beb6e5bd3a22e6b60fd5e2e709537ecd6ef65de3fd65b6df72ed5fd37dd",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15112/level:1/ability_name",
+        "ability:15112/level:10/ability_name",
+        "ability:15112/level:2/ability_name",
+        "ability:15112/level:3/ability_name",
+        "ability:15112/level:4/ability_name",
+        "ability:15112/level:5/ability_name",
+        "ability:15112/level:6/ability_name",
+        "ability:15112/level:7/ability_name",
+        "ability:15112/level:8/ability_name",
+        "ability:15112/level:9/ability_name"
+      ],
+      "translation_ko": "고독한 묘지기",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6cf53beb6e5bd3a22e6b60fd5e2e709537ecd6ef65de3fd65b6df72ed5fd37dd"
+      ],
+      "observation_refs": [
+        "018b6474d58888e7ed64a1ed3dd8396c76ddb11873eec38a0fd846f5edb978f0",
+        "11be67d7a7be5ba3272075cc4ff76e51c9a794719c28ae1b13e7394d3869ed5c",
+        "1bf7ed7357f7382def0e422ed8d0aadaf2919ac31c22a367599da33e21ec5569",
+        "1d5e5b9ac4b308d0808aedd9d244f398030aa6d4da15e99a6baeb130c45b8a59",
+        "715ae3ed10b35a27306fc4e9d6e7a7952dc06610a06566b3c9e16a86d3e1725f",
+        "91baa9f1eaf850c5e8d15268205a3994589a366bbb0b6d57e92098f3493cdfaa",
+        "b6262ee1eca14124fb472396e08c12010b38ee507ffc820ceb597823331e182a",
+        "e46e36d62d1203fdab635b496b05ce6e8cbb917e1f8a08f4a9ff49c8f9504e28",
+        "e49c4016d254b107e47c045d830eb84b6054235f3842c2d1b60a9f1314fcf562",
+        "f5b093e500266665f6dfedecfc52ffe6ae6dcc80ed8c8ee05642379359c4f0bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4b53b150e23e10870d4eb7284dad308168544e54b611a38cee0980cdaf280a03",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力9％分回復。",
+      "source_sha256": "239b10357ca4d8b9bad1150759fa6de932eda2af37d9b319702a84607b0dd91b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:4/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 9％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "0b2ddf707635d17bf1e6f29046a44b7f55727d59a3c9cba0f393988172c8b696"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3f55ed038d7ead87dea4b29c164f31d12fb1b1cd0481553e79229c1638f60014",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力15％分回復。",
+      "source_sha256": "92032dff2d492db13bafeb391035b0a8e2775536c04b93b0ecf87d8a97d62026",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:10/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 15％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "1248a93eb2775c3c24778b71307071bad110f8fa7db294f5d9ffe516a717fa6c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f7d1c36217fba38f408408430e49cefe4e9ad7024065dc93e1e9c1fa21a127eb",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力11％分回復。",
+      "source_sha256": "c0f2f8324c31605dee6465c478b0225d19248174fa84666c621c3ac71fd7167f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:8/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 11％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "2bb91f9010aa64b54335af9844cdf125ba9fbaee8769f2fbd365aaeb9dfe1b6a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ee9aff9148d5343abbfc3a669e60b0b79b8b40db7e60da37179743204dc1a3a7",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力10.5％分回復。",
+      "source_sha256": "66b7a2c423ff019e18bfdc347a0db92adce200041ab94f57cdd966493bee39e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:7/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 10.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "2eeab30cc3f3386304f0587c3f6aecc2efb72318e14b808761107c31539fbf7b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6350fadfd05ef95b78cc07764c55fe610fe5856d0d8450c19651b335b3233c6e",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力7.5％分回復。",
+      "source_sha256": "a617fa58d1eca6a704e0a32afea42d9916e242ff400da7fc306e325a51280772",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:1/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 7.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "6ede3a71b2fbaa14a17aa78e6a09c9065500740287e5211e566c887e3884d3a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1c58251add44f932263056a2d6ce084d9ae6c929983daa8c063764b33edcc4f8",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力8.5％分回復。",
+      "source_sha256": "7460127df2b5af8a054d0c5bf1b0e46ac80a2424b6bdadb0121ec8d7f6c258b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:3/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 8.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "82598b7af03e352e9197ec112b2b9cc42c482483740a30c72cf19b1bb2116e31"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e24dfa6153edcefb4c60f390e641294dad80cae4bcd88f9da1ed8e5ee2325ec4",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力10％分回復。",
+      "source_sha256": "96187076dd16ab9cebfd896c791bfe61d324e0f72e40e0c5abb9d2e1c7c01816",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:6/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 10％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "a3a4fc0fdf5232789e23b62140af450055054570a550d7129b30d9cc0433acc4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "32f1cebaefb03c4797339c7974d9233a47cc00711e92c868b411df0e2338a034",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力9.5％分回復。",
+      "source_sha256": "45d58adf0b4393c48a9df01da59a1a2c88ade777a9cfba96c052fedbbf46ab12",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:5/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 9.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "d5b7992c4dca02b516c61d43906f80806a4a0c48fd172ab1ecfdff874f361d69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8bbaa26c396af37079bbf4902f6ac72130a728a0b1f00d717f2692085b2aa0a0",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力12.5％分回復。",
+      "source_sha256": "602137bcc351d71b860b5f2a0580fa3c080478df668e913443b574a0ef783617",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:9/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 12.5％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "e7801935e5ea1e900f0cce4f375456574fd35d5173c3a7a3bef1b6865986cce0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a78b042d055c67a2388fb250eb08371f44fa2ad9bbcfbca6b3490a2f8ccc95c",
+      "source_jp": "敵が倒れた後、味方全体の体力をそれぞれの最大体力8％分回復。",
+      "source_sha256": "856a0dde0695fe233db071bdabdccf95b7c5c1604d91c66207786bbb9cceca1d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:2/effect_description"
+      ],
+      "translation_ko": "적이 쓰러진 후, 아군 전체의 체력을 각자의 최대 체력 8％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "18f623abb70bd926de64720b8a2c91b69b30d50f64d66e27c0da5e2185b6d49b"
+      ],
+      "observation_refs": [
+        "f17b520ea821aa8e7e535f654e388a797097a9439703d8712299a18ff230971c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "073666b5283809b3adf2bb94e0629ee2b1ed706a9b6460e4a2c35a404d0b22ff",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×70％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×35％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "255439a4236ccd84962db926caaf6a1963c31414093438abc527e4db835a78e2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×70％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×35％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "1239ddd35d472c44887ebbb376d26ce9d0ad53d2db7d6ad1e0adb148a575a306"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "300",
+          "35",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd0db5b114ccfe303e88ab4df2162bd8a22a79339595c12a4bc8f0ed31e92b8c",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×50％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×25％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "09c15b54be6317febdd9dcbacf6949a96d40ecd66be35490f8809a38ab39b6b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×50％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×25％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "456ed5f488f9d96bff0dc42edb92aa2a71d3acadf9d544f65686a46b9baf9813"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "300",
+          "25",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cb1edc2d9c8f5c889757eb43d9ffc30a46c624bfda15b005ae7ba27633f72cc",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×65％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×32.5％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "947125a0f3bd6034ebed839dd8009810cd9efccd3a020b0f6f9e311fb6b2b1ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×65％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×32.5％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "4e8db02f8df6f4154cd1c64d52563e3d6da8a76fc32639ee68f6ee3eb1e41fdc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "300",
+          "32.5",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb8970a356a0faf6e235d8bb44d52f2f8c96fa1f3f4a98122401a41a9ad129a1",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×75％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×37.5％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "8b835daeccf1cf59e49f5e6fec6a431341a7dab8e0137962f514472584e40127",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×75％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×37.5％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "7886adb7825be72f76572bdb2864e2277dc83c7688f0abc33113cfa6b10797fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "300",
+          "37.5",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "da9f4bb206dac531a1b9ed498a02d91a02b478c3f6783229d31d89d5c602da27",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×55％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×27.5％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "baae97990de4676e159405e7bd743b92e4890cf59c2a53b067912adcfbc985da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×55％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×27.5％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "92c46fe1c09b7ec50fa351a16f758386f186302eccd56b121707cda37e0fcad1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "300",
+          "27.5",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9cb74b00598e881e3dc64ab41e83815217df0e24089173735855872d586a4c24",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×90％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×45％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "e1a663d2c7febe2f97c2fe98001c4208b444f9789d7867c553d81af4d641df2b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×90％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×45％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "a885bc67e77c90f92a48f90eff244b10223d370edbddfc089fbe925f575a3746"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "300",
+          "45",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "90f84c78a115078b093bad7ff956975d072165472ae4c493119d8ff96ab10824",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×80％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×40％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "ccc75648ee7a2194357d36e02e3d3a254dfe0c2124e2af641a9d80c4880aabe7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×80％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×40％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "c256c2f11608a6d5c15de211396e6331e6fb0531e7f6b2d9da1a7c51e4582a22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "300",
+          "40",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "04e554dd6f019bb1a57c5c4a9a33a375e2aee5b7775111a5ee1e585b4bb492ca",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×100％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×50％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "bc74ddc06c06a6f9e53e492bbc4d800239f975aea578a317740d42e75a7776fa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×100％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×50％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "f9e9c9c86fe9c637b66ecba42bb86666c2952a57ef17ff2ba7a7c4bbb93c9277"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "300",
+          "50",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d9a5e01c0d42d86da443a4193d563a9ce125563e7dac570617fd0e7e29a58042",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×60％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×30％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "44767aa4459a622325cb84fee0a796b1c278ee0b0a610faff3da69af4248eb57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×60％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×30％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "e389ed119b2a50e06a6d4e05c82967246b466adbcb24cd542cd6d384e7b66562"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "300",
+          "30",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "72a8b55539e11c817a060282c71ce3bd1aca7f75d2cf2821488fa139cd233f76",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・味方の倒れた数×85％分自身の攻撃がアップ。(最大300％)\n・敵の倒れた数×42.5％分自身の会心ダメージがアップ。(最大150％)\nどちらも14ターン継続。",
+      "source_sha256": "9298c34ae849e5fd23875c345667f7601c289d8622f6375a37af1678fb18e12d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 아래 효과 발동.\n・쓰러진 아군 수×85％만큼 자신의 공격력 증가. (최대 300％)\n・쓰러진 적 수×42.5％만큼 자신의 치명타 피해 증가. (최대 150％)\n둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "076d1c31e7be29d85ac6914631cf80e655c11bcb2f49a3170e2e100af2072537"
+      ],
+      "observation_refs": [
+        "f315032a1a06e2bc9391f37fbc3a95b7e85d8bbd12b7433d51c8d9107ee91d49"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "300",
+          "42.5",
+          "150",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "300f41a7d7b83a65be31e4ff933f2c121739299d9cb76581e10526c0734b9173",
+      "source_jp": "通常行動前、自身の体力割合に応じて下記の効果を発動。\n・80％以下：対象のバリアを解除。\n・50％以下：対象のヒットシールドを解除。\n・30％以下：対象の被ダメージ上限を解除。",
+      "source_sha256": "89913ca0b781e129c90ae9740226225d0abe9205d3bd29d7a0f7e244ae286d53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15112/level:1/effect_description",
+        "ability:15112/level:10/effect_description",
+        "ability:15112/level:2/effect_description",
+        "ability:15112/level:3/effect_description",
+        "ability:15112/level:4/effect_description",
+        "ability:15112/level:5/effect_description",
+        "ability:15112/level:6/effect_description",
+        "ability:15112/level:7/effect_description",
+        "ability:15112/level:8/effect_description",
+        "ability:15112/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신의 체력 비율에 따라 다음 효과 발동.\n・80％ 이하: 대상의 보호막을 해제.\n・50％ 이하: 대상의 히트 실드를 해제.\n・30％ 이하: 대상의 받는 피해 상한을 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1dd03911d644a74d3cffca0ecab29e0825c406d43ddcd3c9d137c02083e1ed7"
+      ],
+      "observation_refs": [
+        "1b7daa4cbfe875fea788fbb8c832b1b7eb8483d79defdb4d07fc33cc0c34c8cc",
+        "1c690369847dfb8bfdaf1d47bac804d6e01d416f6261e9c026dceacb7f6de772",
+        "2de163fc1767bb1a1e49eece195c912b61564042ec7f18ad885eac4c87a23891",
+        "30563f40820986a1121ba67277b38342b7eecda5c2d31ae33908d706cf9d31d5",
+        "66814f30fd1605de003c42f862c061e27b7e29bdfa0c1b219268a0739b657718",
+        "66b2386b59499dee580e6f8cbcdf29ce5dbbd8d40d540c7bb45da65fd7f0d1fc",
+        "6a8b8165e22e550243b8f678c3b7520cfedc0b6edc4152181aada61fbe9a6539",
+        "73f3cc7f6f4cadaec4869b61e777f0bef815ca962a7f2e35325c2c2cf42828fa",
+        "76ba246d0780d92a336b7f766614e167c0089a770a5eb8cf9cfe3ee3c0879eab",
+        "7a3da0edaa4ba8ccb4cf5a7b5dee2994b36f1ccdeb2026c0c0bdbbdfe3c2d70b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "50",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

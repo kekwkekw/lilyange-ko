@@ -1,0 +1,944 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a1d523cd04c4846f7e7307c5319e92e976749ee69c0c3e673b610333995171d0",
+      "source_jp": "天恵の水砲",
+      "source_sha256": "0bab3000d61959eab4d334d916bd673973b49a01c80ba8450ae842089e902a7c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13232/level:1/ability_name",
+        "ability:13232/level:10/ability_name",
+        "ability:13232/level:2/ability_name",
+        "ability:13232/level:3/ability_name",
+        "ability:13232/level:4/ability_name",
+        "ability:13232/level:5/ability_name",
+        "ability:13232/level:6/ability_name",
+        "ability:13232/level:7/ability_name",
+        "ability:13232/level:8/ability_name",
+        "ability:13232/level:9/ability_name"
+      ],
+      "translation_ko": "천혜의 물대포",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0bab3000d61959eab4d334d916bd673973b49a01c80ba8450ae842089e902a7c"
+      ],
+      "observation_refs": [
+        "227668c9782b47023669ef4c56ea39a0d896a13dd74730b5309b2cd8edcff4c1",
+        "269fa7a557f80d38de82a2e512c50b976cb5f1b2f3f64baef99ca371538dff99",
+        "3a5227109a7800e8ae5f9bf40ae96a7548ad225a72a5ed88c3597f2203785c1e",
+        "6d505a97149f83b0504fb73384e6e1ede6bd5d18b2c568f8b9bd2382bad7775a",
+        "8a77068475248319c0f88dff7ca3be2a278f16efcc1de74694e815456c80ab00",
+        "8ffe4cd5a638d4d8bd238bedff1d3d379c4611164fecf059bad15c2d5dad8b5f",
+        "afa855fe743d4189f08a94b263341747a64cca9e97fd7fdbb35baaabb7b5192d",
+        "cd1108a542cffa05baa48b98bd27a85afad9daa157a2522c7a37c54db0ce17fd",
+        "dab1a0d8ac561847f5e2a8569e1ffc74a386dda5add6a2636375e9d8ff846d10",
+        "e6bf87f9301d64c63730d9cb7cf2cd96a2e14e89a18f433ccc9bc99dddfbab06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "af5be69c4070012fb0ff95ddde4f052719b63568cf3631f0cdf2904e5d2279c6",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×10％攻撃アップ。\n味方のシューターの数×8.5％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "e1311407840cb6ad64c483a0b4ac108d8c4c8245bc87c874bfaba984ba9676be",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×10％만큼 공격력 상승.\n아군 슈터 수×8.5％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "12f52306bdff68703035536d28927fdcaff463d8640e67966608d252edb626a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "10",
+          "8.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "06a8a2c373e2dedb32923a7f2316dfaa803ee043e3e8eb8708a325cdd61e673a",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×8％攻撃アップ。\n味方のシューターの数×6.5％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "29a812706d4d173040182f88e7cac080f0538459e2efd633d5a501d5f332c46b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×8％만큼 공격력 상승.\n아군 슈터 수×6.5％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "271074113baf79a11200f2b965c06b51eddc4871b7c74d0eb44c9956e9b3196f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "8",
+          "6.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f90d09aef33dc042fc1924b7e8fe10e5fb2d7bf4ca7b94eebd9b36419600fb9",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×12％攻撃アップ。\n味方のシューターの数×9.5％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "668ebfa5c4532df6f5c66f5956c690199f82d00ba62db12d7c210a0d78c5864a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×12％만큼 공격력 상승.\n아군 슈터 수×9.5％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "5812eab7a2d1b4ed7cc28ec75474d9901da7d1a8d55798a991f352cb9df922be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "12",
+          "9.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3747126ea60561e559ad9b592249bbc24d5a099a970e505b71e2e0aee95ba46",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×9％攻撃アップ。\n味方のシューターの数×7.5％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "77a97effdcc7b0ede777f1bcd10762f2285fbc34b1e085a8c58279a8fac7d5de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×9％만큼 공격력 상승.\n아군 슈터 수×7.5％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "60dfa0a403299bcf68c0c994603010f3e6ac06c3c869436217d3f783b74b75c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "9",
+          "7.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "66a0fd9267601f17fbe858a1ad2808501c3b448a40b4347e09f981fe05f28891",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×9.5％攻撃アップ。\n味方のシューターの数×8％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "0f51c42bc2dbc2fb770ab46ad8d3cc74f9f20c7ab391e005c40a6212f9c38108",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×9.5％만큼 공격력 상승.\n아군 슈터 수×8％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "6444b8c8d64b2dc36df331649926d2e888ccc3251e54d1bb60b6398d4c07a91e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "9.5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "65a28f7304a8856a4887986716fe55c76b9ebda6d4d5fefbb25435d10fed1cbc",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×8.5％攻撃アップ。\n味方のシューターの数×7％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "e4cad8cab90c18e0047903aa5927bc3ca888dbb51e595500331b59c11e5e7278",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×8.5％만큼 공격력 상승.\n아군 슈터 수×7％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "6bb3d0ca58fa9b9c9e58ac0167303e7d10c4366704a31d2fa4342ee61b38ad2e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "8.5",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "046bd6ae539faf0c2693f10e1dab070802c0c20a63d081e0178483ac9d1d40a6",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×15％攻撃アップ。\n味方のシューターの数×12％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "ca19b3050cee3758bd871feac51de143d8430c163ed58e47f7bf2cd3bb3db2d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×15％만큼 공격력 상승.\n아군 슈터 수×12％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "7e8fe3bcba1e20e03873475d326852f33998fdde317ed91177491c6a8bc19c1e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "15",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9d68c15d1faafd51d94677e1c2ae3fb8f5f56ea949e2c7b26c4acf81cee6f044",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×7.5％攻撃アップ。\n味方のシューターの数×6％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "a757f44a69c97e5af9ad7092b509ade932762d33e8331cb56dda0527be5270de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×7.5％만큼 공격력 상승.\n아군 슈터 수×6％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "7f2ff825379f2526256b52ef83b71ed00b7c68efac6e75f0bb045d317f8de477"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "7.5",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "26072391cb952486eca07f597740609addd87c8d25544ed784873cacc7b38edc",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×13％攻撃アップ。\n味方のシューターの数×10％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "e2dd6eac33292738979f899e85a47787306ad144f763d3966266aa146e6f09fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×13％만큼 공격력 상승.\n아군 슈터 수×10％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "9f242815e32d45efb9e6e73130c604724276fd70ffb63ab63ab93a3f0b207779"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "13",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c069696450836836945aa719b1975f42209668f19b441f22e6191656aa26d1b3",
+      "source_jp": "戦闘開始前、自身に2連撃効果、自身の攻撃-30％。\n味方のストライカーの数×11％攻撃アップ。\n味方のシューターの数×9％会心ダメージアップ。\nすべて永続。",
+      "source_sha256": "842f43deee5c7ef58d30c5a5283c2bab28f5412555386462c4118f0c0ac908eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신에게 2연격 효과를 부여하고, 자신의 공격력 -30％.\n아군 스트라이커 수×11％만큼 공격력 상승.\n아군 슈터 수×9％만큼 치명타 피해 상승.\n모두 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6e00f6c0224108160597a330915c235ad1e324ad792efacd83348fa645fc9681"
+      ],
+      "observation_refs": [
+        "e90c6d11c2ffb46c2f3177c2ae6ce6d4bbfa9dcf25a093edab4dbbe6e5eecfdb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "30",
+          "11",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b388b7ea4820e35a873c2df697900c5892c04e15d3e79a7f198bbcfc4977daf4",
+      "source_jp": "2連撃",
+      "source_sha256": "6a90c94977c8610e57253844fd1993289307c0cb1426e8e490ffe56ff9fdf5eb",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13232/level:1/effect_name",
+        "ability:13232/level:10/effect_name",
+        "ability:13232/level:2/effect_name",
+        "ability:13232/level:3/effect_name",
+        "ability:13232/level:4/effect_name",
+        "ability:13232/level:5/effect_name",
+        "ability:13232/level:6/effect_name",
+        "ability:13232/level:7/effect_name",
+        "ability:13232/level:8/effect_name",
+        "ability:13232/level:9/effect_name"
+      ],
+      "translation_ko": "2연격",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6a90c94977c8610e57253844fd1993289307c0cb1426e8e490ffe56ff9fdf5eb"
+      ],
+      "observation_refs": [
+        "2e6f2c66c550c614bdae4cf9d4c6546969036ab137803c7bf8d97a29e316f0fd",
+        "4185bfc0b585aa33d16aa7f05d92721836e9716e19f618ba148f8db1a0a90fbd",
+        "52efc41499dba116f5e7e97e593ed82bcc2e5667ea49bb3a542a6a6d07b14428",
+        "8000f1e864c3fa99514c046d0216d9a5b777401d9e783a6fbb29d83eecf93409",
+        "9a1676aab19f4837bd57d890254b3650091fcf158dfd5469a8b90b5d4bc23c8d",
+        "a33bbc0865af784590e06af060eb365465e0f464c75b98224ff681ba9849d05c",
+        "aa9c5178c4b4a6533d3e75d5b7786fb2a4f2a52781a7f2e14783fd9c83cd98bf",
+        "d6c1b67fcb4bd08f07578ba2f9f61d0aa416d59eec87461316b2d3dd80bbe088",
+        "e5ead55d1ab03a697d76c0dd8889e03f594b259f9bb9b682954cdefbb37d7fcd",
+        "eacef5737eb9d410628e1d21d38ba64e721c5b7ca08f5591fb2c861494b73fd6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f9f99db9aff68a372b46d86c660abcd8141e2b6d34b544ede628513d3277b21",
+      "source_jp": "会心発生時、自身の攻撃×200％の貫通追加ダメージ。",
+      "source_sha256": "3bf33fbe8fb146382c307c7bd1eb95cb02efb524fed9958fdf2cd2dd986de5bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:10/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×200％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "85b29f473737b30df90414607ce1e76c1cb6be8ba8a7b2b95deaa0b36c701eb7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c1f80220882863bd0b4a454d5cd95f78879f6f7684ca6eef4c95dacb94fa048c",
+      "source_jp": "会心発生時、自身の攻撃×120％の貫通追加ダメージ。",
+      "source_sha256": "7e1f34127ff749e3449b11296176817fab249120c145d8232bb200258e4421d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:3/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×120％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "47e85eef8e0327eca2777eb4067f2182b953be302f8374f960e9fb7df4339706"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6ef3bb0da3d5500fe8f001aef42cad2b160c244b93450942362c03b45d769c66",
+      "source_jp": "会心発生時、自身の攻撃×130％の貫通追加ダメージ。",
+      "source_sha256": "44a4d869270cec3c26af54515a7585da2fb1b16c91fe2ead1e6a68ad9ed6b3a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:4/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×130％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "4882d6eb41cc7a4f200b4e15614843046818c41f263caf97558965621389f1c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "201b4894764693963d00a4311ad24a3f47ee8d9de301269b085fd8a8e77bf6dc",
+      "source_jp": "会心発生時、自身の攻撃×110％の貫通追加ダメージ。",
+      "source_sha256": "72b2ee530d044db9ea9f74649844db69933b856b9212c82287b62b67dc6b4000",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:2/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×110％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "7ff36d633accbe74fa91a7f3871d48d7e530cf95cb11bbcef0a15fab1f38a699"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "95060766a6818c397ee1b87413c95fa5a0420988d93acbddf0e5fa1b462c8b08",
+      "source_jp": "会心発生時、自身の攻撃×100％の貫通追加ダメージ。",
+      "source_sha256": "5995babf58be62c134900db43313f432720add651b8913b6ac1e2e2404abef1d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:1/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×100％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "8e46ee36fbe27502f82eb32b568d0078db6bc1dcb80bbe946b7a476a6102aa46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "efac9a38dc268c741328b5665d84eaf08da4fe6292124ba8e94d9ec47a5f8dd2",
+      "source_jp": "会心発生時、自身の攻撃×150％の貫通追加ダメージ。",
+      "source_sha256": "91698fc3792e0b4a3f7f2476156c9c01b92889e0763f9d464731b4c9488dfa7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:6/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×150％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "92cbd29cd3f2decd6df046c2fe2a9e42528c73e3c9b186499321256016f73ce2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4f4f848e55753df917ead6236822f0ab4bc07c21ddd641c18d4635b5fb6cb205",
+      "source_jp": "会心発生時、自身の攻撃×180％の貫通追加ダメージ。",
+      "source_sha256": "5d4a15b2ae2ea86fe7b6b897dfddf3d40fe488c693270f9a6afc791b836f0456",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:9/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×180％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "9a0a1f9c2e36257613970a42f99609306594fee742cacc45d543b0297eb4aa5a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6f4d7777769147b3c00f537a1e9794c525800800845774889df4275d6320b13f",
+      "source_jp": "会心発生時、自身の攻撃×170％の貫通追加ダメージ。",
+      "source_sha256": "b92f7b55e8b2c49e0d9110f334d8910049c70818d281330bc65e927daa43db2b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:8/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×170％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "b3a6581958cdefb7ebeafe75aafa5aa08d5bc6b1c460058675a05861e18bca54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7b1721915a16e3b8434015954b191d8423c15ce5d5293c7756cb6f82216e154e",
+      "source_jp": "会心発生時、自身の攻撃×140％の貫通追加ダメージ。",
+      "source_sha256": "477ad42a6a476ac36d30b40ffe0df572e1b8ad8161c12d5fdca3311ca837e24a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:5/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×140％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "f6ba4b42db4e024ac67336cdc4d61793a69715c00029036a928de5bb74227110"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8295360b7f324bec8779184e94ae33398ad386d2d925ec9078a73207d96640e7",
+      "source_jp": "会心発生時、自身の攻撃×160％の貫通追加ダメージ。",
+      "source_sha256": "492782bc17a09e1d03e539ab08131e0783047c6e40f0adc38015b4f20f0c7fa0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:7/effect_description"
+      ],
+      "translation_ko": "치명타 발생 시, 자신의 공격력×160％만큼의 관통 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a43a00d4de75d4a207dfbc55d6425074833c310b7238b2e965287a350ea01161"
+      ],
+      "observation_refs": [
+        "fbd2be1f5155508266ee0e0af7ec7546ee4903b3158828f0b24faada38eabf98"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fa79f249735cce3ec02d27a0bb3cedf2d38d179f9be63618d7be96d1e5fdc408",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.4％分の流血を付与。5ターン継続。",
+      "source_sha256": "e7164397c5b56aa41b55ab700598839d937a5fb6ddd9d600addac1c494a7e1fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.4％만큼의 출혈을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "0b75061582afe80696f40ac5c91aaa040c2b0538e303b261eee68e4be25f4bef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.4",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4b34b7adeb099efa1fc53ff58043ed07a8f2116938079acbcf0d2da28885be97",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.6％分の流血を付与。5ターン継続。",
+      "source_sha256": "77fa4b1f17e5e8fe3d332a2f8c2a9009935e917b9b014f87d2ca4d07ddcf9ddf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.6％만큼의 출혈을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "0d2c05818c9e3a948c595b03d5ec35e5e88a320183def11704bfa3e00c46b470"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.6",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a40a94d9daef4dc4ccb62f017fc9234f5371e79394a4e0483f47e3d793a8ab4",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.7％分の流血を付与。6ターン継続。",
+      "source_sha256": "f707a41dc12b3e4359e336e16f25a8e8d36221b7ec2a28a2215bed780ae863fe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:8/effect_description",
+        "ability:13232/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.7％만큼의 출혈을 부여. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "357a8f9ef3f799a7c118a11e683a6a5459138a234f3dbdfb225a35d85f2dc193",
+        "e03575fc0d1b4148ce1d88c9d742cfec173b90663d55339872a88c5c11c45862"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.7",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "640bf05a23e53b0ac94f3abfb5301d916c1ab1131deec91fe879800d388cbfe6",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×3％分の流血を付与。7ターン継続。",
+      "source_sha256": "e111cd37448f79a2e00147151d3e1ad597c35fc5a149d964239b4bfce1eefcad",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×3％만큼의 출혈을 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "5e847460feb232beadb613781b29ffb63a27bd0197102112b114172e51ec9700"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "be7d812fdb2ed7cea9fd56fbfb1e2f464581c1fbeb2eded9701c820e4fbb56cc",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.5％分の流血を付与。5ターン継続。",
+      "source_sha256": "3581cbb28488d69062fa6c0f33180fc86e0456270dc73c2c8abae85e9d36d544",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.5％만큼의 출혈을 부여. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "70310332ee4027f58ec8cdc84378e91997f38654f35b4ab4de6886de25966b8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "35d582d49addd8388ceb0605135ac84b7155fb58ab2b7922ba29611b91b44d17",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2％分の流血を付与。3ターン継続。",
+      "source_sha256": "10d51c7a34fe88571d4104bfb495e820b8fe5c6138f611e4845e71ec4a10efd5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2％만큼의 출혈을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "90827c6b4e03b41c4845da693a821424c7519702203eec337ca6fedd0fa94628"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cc8b24822b64fb3acfc434e5983679cee06d5f1da940cdb4911b2725ce9485ed",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.1％分の流血を付与。3ターン継続。",
+      "source_sha256": "d55100076f25353a446ae6e1ff8c99f09bc98a01bae57f42f2844d4eabe39ddb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.1％만큼의 출혈을 부여. 3턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "a597985e1bcec3774194271a6ee2ea3b4a7bc9911762bbb6a7351202d6e89399"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.1",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "daf14c387c8e8c29022e4f7a07431d7df0dfb3225491d82ae756bea9f6948d74",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.2％分の流血を付与。4ターン継続。",
+      "source_sha256": "2d3733aabbf4cb5f1bf8c97de79fd02c39fa32228503cc85f071944ce01c7767",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.2％만큼의 출혈을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "cb2ff3a3b3510155118e6d5e84c4a5a075f45589cb5ed5bda8a8f8546734677d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.2",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "101322b07dae7192693c2935deacb102147fe81ceec318478c9df1093ab7f084",
+      "source_jp": "通常行動後、対象がストライカーまたはシューターの場合、\n対象に自身の最大体力×2.3％分の流血を付与。4ターン継続。",
+      "source_sha256": "95edd8c399312b5bc88f84d2a62a588be04ebf44e0181593d9838441fd758f97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13232/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상이 스트라이커 또는 슈터일 경우,\n대상에게 자신의 최대 체력×2.3％만큼의 출혈을 부여. 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3b212d06bdf590df5b7ba950e29dc714bb01f5c29f865a4228069f9cfc1854a4"
+      ],
+      "observation_refs": [
+        "d4902fa0ab9f21153937a104b5bd87264fd76ce8c360e7916b8a46672b4da088"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.3",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

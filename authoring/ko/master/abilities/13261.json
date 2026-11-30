@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2d8b46d3754297c9396d945c7529a7fda023bb510d61a6e7b4af82f99abeab5a",
+      "source_jp": "すたーだすとれいん",
+      "source_sha256": "b5a0c49442157f4668d826ff9b6b9bf53cb9393ef29d4019a9048842cc5d2440",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13261/level:1/ability_name",
+        "ability:13261/level:2/ability_name",
+        "ability:13261/level:3/ability_name",
+        "ability:13261/level:4/ability_name",
+        "ability:13261/level:5/ability_name",
+        "ability:13261/level:6/ability_name"
+      ],
+      "translation_ko": "스타더스트 레인",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b5a0c49442157f4668d826ff9b6b9bf53cb9393ef29d4019a9048842cc5d2440"
+      ],
+      "observation_refs": [
+        "17c7e7b66b40b6c2e22669c6e6855b7b81926569457d30444dece44ad5213399",
+        "1d2ee8eac779a5f11115ab6777fd6a940f874eaa66eac4841bb7e363196103ff",
+        "6c9008123ced532c717577530738eeee32b0b0edc159cdf916b4ff9ddf4ee25d",
+        "6f573f5e6cc98e40d1269898824ca31b88c96ecd160e38fde32e014aeab57b86",
+        "846432e60f621fba8c1339acda852797ff205219c3017275c826dc3e74015260",
+        "c6fb97d90cbd3885b5c792fe7f99f7f36b3e78678b8cb6bd31dad5c519201e0c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e8848a83b05d6e70761e7960ab08f65db0f7fc2f99a71542579a84c4b4935a82",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n敵全体に回復禁止効果。15ターン継続。\n自身の体力が80％以上の場合、自身の攻撃×200％の追加ダメージ。\n[クールタイム：42ターン]",
+      "source_sha256": "6b08eaba418c6c123eb5189f8c60041df5ae65bedbfc2b0a5ddc5313f9397f96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13261/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n적 전체에 회복 금지 효과. 15턴 지속.\n자신의 체력이 80％ 이상인 경우, 자신의 공격력×200％만큼의 추가 피해.\n[쿨타임：42턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c36f08e1c7ddaec1339928d167a3479df9d736c253b3ffa5c4617ba1489cdbd0"
+      ],
+      "observation_refs": [
+        "571ff8e90462acd38f1f0bc8579eaa74e2ffa8e634e26ac4af783950e5285121"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "15",
+          "80",
+          "200",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "743c07daa94730d6f568b5ce58f888e0a8c529196222565e1b0e3dae2078abe5",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n敵全体に回復禁止効果。11ターン継続。\n自身の体力が80％以上の場合、自身の攻撃×160％の追加ダメージ。\n[クールタイム：42ターン]",
+      "source_sha256": "5784da424b5f478e89344fe43db46a39dd645372d27f8c3eedc1823993ea654b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13261/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n적 전체에 회복 금지 효과. 11턴 지속.\n자신의 체력이 80％ 이상인 경우, 자신의 공격력×160％만큼의 추가 피해.\n[쿨타임：42턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c36f08e1c7ddaec1339928d167a3479df9d736c253b3ffa5c4617ba1489cdbd0"
+      ],
+      "observation_refs": [
+        "220789ec2b4d99dc8831d098e67cef8c13c0bd4872145d6470efbee8b5c09bcf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "11",
+          "80",
+          "160",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "daaa46e90399f47efad81c07ccfb6ee3e081de4a980a4df1eab0498cc1a9d037",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n敵全体に回復禁止効果。12ターン継続。\n自身の体力が80％以上の場合、自身の攻撃×170％の追加ダメージ。\n[クールタイム：42ターン]",
+      "source_sha256": "af5e8b8b81cb18ef87ed106382f2b02362c39348bca744d4253c7575366100c8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13261/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n적 전체에 회복 금지 효과. 12턴 지속.\n자신의 체력이 80％ 이상인 경우, 자신의 공격력×170％만큼의 추가 피해.\n[쿨타임：42턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c36f08e1c7ddaec1339928d167a3479df9d736c253b3ffa5c4617ba1489cdbd0"
+      ],
+      "observation_refs": [
+        "c3b12ded6a6d8526d4a90c3d9ad03e6fd895335e7abf4e4b2696de6614af402c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "12",
+          "80",
+          "170",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a247e51f50bffb371c0eb28a3e2e56ebd2ad28daf61a47e6c4e8f683f9180949",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n敵全体に回復禁止効果。13ターン継続。\n自身の体力が80％以上の場合、自身の攻撃×180％の追加ダメージ。\n[クールタイム：42ターン]",
+      "source_sha256": "98ef9271314bf9303fe58bee5e9cf681e661f922d7a58cbbe9c15a1ddf65eb6e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13261/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n적 전체에 회복 금지 효과. 13턴 지속.\n자신의 체력이 80％ 이상인 경우, 자신의 공격력×180％만큼의 추가 피해.\n[쿨타임：42턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c36f08e1c7ddaec1339928d167a3479df9d736c253b3ffa5c4617ba1489cdbd0"
+      ],
+      "observation_refs": [
+        "d4aac329a447ce53d57d689d68156b1c164dfb647b94bfb41ca58f26063294ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "13",
+          "80",
+          "180",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "424fa2a10511a7a691a36d81a966622a6e4a4ec31869c46e7cd87b4fde05f68c",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n敵全体に回復禁止効果。10ターン継続。\n自身の体力が80％以上の場合、自身の攻撃×150％の追加ダメージ。\n[クールタイム：42ターン]",
+      "source_sha256": "a90b7f49bd9832a6983172acc3a8a88fe8621a47931816b8f626524cef2556b4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13261/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n적 전체에 회복 금지 효과. 10턴 지속.\n자신의 체력이 80％ 이상인 경우, 자신의 공격력×150％만큼의 추가 피해.\n[쿨타임：42턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c36f08e1c7ddaec1339928d167a3479df9d736c253b3ffa5c4617ba1489cdbd0"
+      ],
+      "observation_refs": [
+        "e0814819232fd5874a3b11a55fccd195d052ab8ff83371615ecea2a133c3fd11"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "80",
+          "150",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "904e7e2e427605279fcf470c5259ea916d6cc49739a80e2db44dc778545594ab",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n敵全体に回復禁止効果。14ターン継続。\n自身の体力が80％以上の場合、自身の攻撃×190％の追加ダメージ。\n[クールタイム：42ターン]",
+      "source_sha256": "c8397722b04ff263ddb1b2e1174db08ad3d02aa61d298dcb9399d90e3b02b6cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13261/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n적 전체에 회복 금지 효과. 14턴 지속.\n자신의 체력이 80％ 이상인 경우, 자신의 공격력×190％만큼의 추가 피해.\n[쿨타임：42턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c36f08e1c7ddaec1339928d167a3479df9d736c253b3ffa5c4617ba1489cdbd0"
+      ],
+      "observation_refs": [
+        "e4b5cb323e5702352e94afb333c9f8681a6acbe445845b9636adb7816cee5950"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "14",
+          "80",
+          "190",
+          "42"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7cf7b1b37225b99ecb1c71c1e74813cd4816c704e4efb243374fcf5b2606724e",
+      "source_jp": "さぷらいず・すぴりっつ",
+      "source_sha256": "6911027a668eead3de64f801094153fdd5226977e10054d18a86afb83ee9348b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11121/level:1/ability_name",
+        "ability:11121/level:2/ability_name",
+        "ability:11121/level:3/ability_name",
+        "ability:11121/level:4/ability_name",
+        "ability:11121/level:5/ability_name",
+        "ability:11121/level:6/ability_name"
+      ],
+      "translation_ko": "서프라이즈·스피리츠",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6911027a668eead3de64f801094153fdd5226977e10054d18a86afb83ee9348b"
+      ],
+      "observation_refs": [
+        "2902be04f56e9e96bd1976875839198074d065cef5f6ccf55582ae248a6ef69d",
+        "5f39fbf2cf76a2015edef6acc383369d496344743c95a1157716cd3fc012282f",
+        "6773bd7fa22ed20710e817d6a422e4500859465434975399b74d16d16a6d7227",
+        "a6c8eea8906299030a492b54215cce4bd1b13c771a9d3ab1f522c0d3e17891ee",
+        "c1c0311dbe40a5becd35535196f05a5d14d5332487bda32c06e213c5577a4d7a",
+        "d6f6db746fe087c9785c74b3d84d76a4731f18be474bdf9fcb2e954842399d3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "61f45314182208c68423966490fcb308b89d028671a630f80008be6e36432b91",
+      "source_jp": "自身の攻撃を自身の回避×2000分アップし、敵に自身の攻撃200％分のダメージ。さらに対象に気絶効果、6ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "427844ac2158960760e3285d22a14185dfe914b54da55c469ec95a6dc786ccc1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11121/level:6/effect_description"
+      ],
+      "translation_ko": "자신의 공격을 자신의 회피×2000만큼 증가시키고, 적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 기절 효과, 6턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "baa8f314b20be4829eb4731ed0d0d7097c508bbf0cdef7863a683fcc4d66c546"
+      ],
+      "observation_refs": [
+        "07b34092b24b2a98121b4c9eb6333c4e0549bd5856b78e5b00ec6f0cc64ace10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2000",
+          "200",
+          "6",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "42252668c41d7a194cc6ca5265983b93b4693f45f243bbb2bddbc7d3473a284e",
+      "source_jp": "自身の攻撃を自身の回避×1000分アップし、敵に自身の攻撃150％分のダメージ。さらに対象に気絶効果、3ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "fd9db02a8820f1a06c7ab19ad80f9d76001a3d66ec70ef38a1d4454ff695744d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11121/level:1/effect_description"
+      ],
+      "translation_ko": "자신의 공격을 자신의 회피×1000만큼 증가시키고, 적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 기절 효과, 3턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "baa8f314b20be4829eb4731ed0d0d7097c508bbf0cdef7863a683fcc4d66c546"
+      ],
+      "observation_refs": [
+        "39265a0bb184ca2db3a028967ba0de1ef5d154abaf3acee3a474d720caa3e6ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1000",
+          "150",
+          "3",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba4a9d4d37f1074eba084cb257169c2c6f0a82be616672b0313e44b812a725de",
+      "source_jp": "自身の攻撃を自身の回避×1200分アップし、敵に自身の攻撃160％分のダメージ。さらに対象に気絶効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "44493010bbf424f04347208b2938cc9fa7bf5996d151ed983367eaf4ca628fbf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11121/level:2/effect_description"
+      ],
+      "translation_ko": "자신의 공격을 자신의 회피×1200만큼 증가시키고, 적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 기절 효과, 4턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "baa8f314b20be4829eb4731ed0d0d7097c508bbf0cdef7863a683fcc4d66c546"
+      ],
+      "observation_refs": [
+        "4ec6076a57ce734fb2a065db6a42e1fe19dabc078bb3a2d709cf5b0fe61f2c7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1200",
+          "160",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6bdb439cd1e757eb787d93cd509c86e17b038b7494596b64e7f43a410259c4a5",
+      "source_jp": "自身の攻撃を自身の回避×1600分アップし、敵に自身の攻撃180％分のダメージ。さらに対象に気絶効果、5ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "f92e8b71a5af218d4d6d92b33871ace87a051945bf6582936f3e3d22e2b97242",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11121/level:4/effect_description"
+      ],
+      "translation_ko": "자신의 공격을 자신의 회피×1600만큼 증가시키고, 적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 기절 효과, 5턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "baa8f314b20be4829eb4731ed0d0d7097c508bbf0cdef7863a683fcc4d66c546"
+      ],
+      "observation_refs": [
+        "5cc58aa4b6ad42c7cf55cc3b4e52d017760ea44c9060ea915cc735657267dd60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1600",
+          "180",
+          "5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97baf47d72494ddba128c9c04c13aa3abc82291179b452d2daaabb75753c61b1",
+      "source_jp": "自身の攻撃を自身の回避×1400分アップし、敵に自身の攻撃170％分のダメージ。さらに対象に気絶効果、4ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "a833d675a7a26fbaad751a875e6d00909d20f590d0a1b738414753b4b071a633",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11121/level:3/effect_description"
+      ],
+      "translation_ko": "자신의 공격을 자신의 회피×1400만큼 증가시키고, 적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 기절 효과, 4턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "baa8f314b20be4829eb4731ed0d0d7097c508bbf0cdef7863a683fcc4d66c546"
+      ],
+      "observation_refs": [
+        "9370ff0b4fe014632d4501d3981f46eb4074653a5b60e92a984488d6441c3137"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1400",
+          "170",
+          "4",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d0dbdb20a097347acc55a8ec9407ca55fb09f8da5da5028b74f29f663da21921",
+      "source_jp": "自身の攻撃を自身の回避×1800分アップし、敵に自身の攻撃190％分のダメージ。さらに対象に気絶効果、5ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "26d597f4bb1e5bcce3d8ef57c6a6a02f723c85b9bcdbff73c48f0572d41ed69a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11121/level:5/effect_description"
+      ],
+      "translation_ko": "자신의 공격을 자신의 회피×1800만큼 증가시키고, 적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 기절 효과, 5턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "baa8f314b20be4829eb4731ed0d0d7097c508bbf0cdef7863a683fcc4d66c546"
+      ],
+      "observation_refs": [
+        "97c5887615757863eeaa110dcd26a31fda40208e10af61f070df90a8edb7c888"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1800",
+          "190",
+          "5",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

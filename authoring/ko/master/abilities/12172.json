@@ -1,0 +1,779 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "850ecb14f95729dcdf5157ea87c9c92b8b365beff28ee614faceeb4eee502f80",
+      "source_jp": "シンビオシス",
+      "source_sha256": "a7185f405fec8b95f55ee5012f4665759a10892d9118e9a2612b0781cec502e2",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12172/level:1/ability_name",
+        "ability:12172/level:10/ability_name",
+        "ability:12172/level:2/ability_name",
+        "ability:12172/level:3/ability_name",
+        "ability:12172/level:4/ability_name",
+        "ability:12172/level:5/ability_name",
+        "ability:12172/level:6/ability_name",
+        "ability:12172/level:7/ability_name",
+        "ability:12172/level:8/ability_name",
+        "ability:12172/level:9/ability_name"
+      ],
+      "translation_ko": "심비오시스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a7185f405fec8b95f55ee5012f4665759a10892d9118e9a2612b0781cec502e2"
+      ],
+      "observation_refs": [
+        "0723a78c05dcd748ea98e0024294c202e64edfb2412135ac1793d8bb203df58b",
+        "16b0ec6d60fc6b5f467f263a4c7ad8f22722dca648cc84d33a4b7b38c48fabb8",
+        "3c28fbc00753cc038dd174379783cbd683de482939dfafe47eb145eade76f88f",
+        "80dfe3650ad07d725fc856df715775d1f1cc69ca3895a1f0572a08e8a21c102b",
+        "a8fc362b607375bfd9716e264daed6af8aaa912bc025c6f2032f367f29bc93f0",
+        "ad97498c9f8d61531303668639729096e24d8f692b8e86a7184fb69c6ea02fe8",
+        "ade63ea19628fb443a6a66c602196e0349c0e597d60a1a77e63899afdc115f85",
+        "b282e43516dee7aedd3b68fc8eb6dfc9d4eff21c322f75cd9e80b2ad55e02249",
+        "c2aa4e307a15587e8241820fcc8f6e6ce57c1bc8f725c1c298027c849260ce3c",
+        "ef5d86d5dc3d5e88ba47fbb56bad12515f0f06ad2eaa1a056ccf0f3b5a4115f2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f34e302d55d8578c5dea5e0775d39dc9020d8b45959890bc4c5de69fce74309",
+      "source_jp": "被ダメージ後、攻撃してきた敵に拘束効果、8ターン継続。",
+      "source_sha256": "40c51aa63ff7a6b71ae3c3f56c8feb29b098e2751caaa86ea4c77967039f7398",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:10/effect_description",
+        "ability:12172/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신을 공격한 적에게 구속 효과 부여, 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "488a18ad7e2468a81aae303804357dae928a0dbf527f646822a65f6298535e8f"
+      ],
+      "observation_refs": [
+        "05c4e094c18453851fc01f141b71a6906fedbfc622e332a44a0fe7324d2fe079",
+        "85b1607192df00d1f5fb3d0156921994dceb268d20e4c2a9922ac0ce8dbc56ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b8808694ec56639b2f9a5ffff7ea8f722fe3fbf485670ce56641eb72f7f7c091",
+      "source_jp": "被ダメージ後、攻撃してきた敵に拘束効果、7ターン継続。",
+      "source_sha256": "bae828b533c26af44e6d9b4c458456e547a5162eec3817cb5bd510307666a2d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:7/effect_description",
+        "ability:12172/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신을 공격한 적에게 구속 효과 부여, 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "488a18ad7e2468a81aae303804357dae928a0dbf527f646822a65f6298535e8f"
+      ],
+      "observation_refs": [
+        "0ae5e485db90adaf292029765ffb8dcaaa56cb9d60a94019b3252e894463c671",
+        "87de3438923f814752ab06f756407e4b358267e56509ca0d78bde0ef7396e480"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b6a2e43b2e79e674cc00dc2f7cc427fd1c5fa4ca4d20d3b3eb3b27f86a6b32f2",
+      "source_jp": "被ダメージ後、攻撃してきた敵に拘束効果、4ターン継続。",
+      "source_sha256": "12fcc8043e51f94aebb126fe696fa25644ca418d3a233fed66c4074d79a24bc5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:1/effect_description",
+        "ability:12172/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신을 공격한 적에게 구속 효과 부여, 4턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "488a18ad7e2468a81aae303804357dae928a0dbf527f646822a65f6298535e8f"
+      ],
+      "observation_refs": [
+        "4bc92a755187c1a1a2dd37baecf32768f1642fa4f198669963de8a9975f38eb0",
+        "ddf1319540375e060d60fce8b1708648d3bec14f220f7ab160009a63d40fe16c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "78c3b25ead0a87dd05f9ec7cbfc61755598f065110328c29442c1960e95b20a8",
+      "source_jp": "被ダメージ後、攻撃してきた敵に拘束効果、6ターン継続。",
+      "source_sha256": "ee233cd03d8b68ca120455ac3d7bb0a0ceec8b954f1e07a84a214e4907a5e075",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:5/effect_description",
+        "ability:12172/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신을 공격한 적에게 구속 효과 부여, 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "488a18ad7e2468a81aae303804357dae928a0dbf527f646822a65f6298535e8f"
+      ],
+      "observation_refs": [
+        "91fd4c430507ed3260898b4f49c33af5ef2f6602b0c60b3b8bfe117c3cad3a44",
+        "e35cbbd5b67f6e840996ae760bab8f144b65112cc1a69943a5536d000b7d5b07"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fc960c97b1eafd0373547cbc52bb999538f07304c81d164b376f0cedc1f41460",
+      "source_jp": "被ダメージ後、攻撃してきた敵に拘束効果、5ターン継続。",
+      "source_sha256": "5217a63d0df8c9f7f6e87b4599b8bf3193b3d5bb5d28dbf736a89daf642ef2b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:3/effect_description",
+        "ability:12172/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신을 공격한 적에게 구속 효과 부여, 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "488a18ad7e2468a81aae303804357dae928a0dbf527f646822a65f6298535e8f"
+      ],
+      "observation_refs": [
+        "a0f01e69842a8227b217f18c9591ccd644d7591faf26e8c0695c6489e32594b7",
+        "f11ff0e1e9d970252cf7e31e1a8bcf8dc48dd541ba0b8b7f7ac7537f8145c0e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "767bc0dd0bb198d1b02bfd42dec8e28da5b7430b593f0869b58fd6e17ae968b4",
+      "source_jp": "拘束",
+      "source_sha256": "265e46ca42c055b5b5e9073c1431f313ac51f6dc7dc02422929ba2ea1f259dbd",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12172/level:1/effect_name",
+        "ability:12172/level:10/effect_name",
+        "ability:12172/level:2/effect_name",
+        "ability:12172/level:3/effect_name",
+        "ability:12172/level:4/effect_name",
+        "ability:12172/level:5/effect_name",
+        "ability:12172/level:6/effect_name",
+        "ability:12172/level:7/effect_name",
+        "ability:12172/level:8/effect_name",
+        "ability:12172/level:9/effect_name"
+      ],
+      "translation_ko": "구속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "265e46ca42c055b5b5e9073c1431f313ac51f6dc7dc02422929ba2ea1f259dbd"
+      ],
+      "observation_refs": [
+        "2295d6779b803145f8cdb064eb26be88a7d75e6c395e5fa51a2a6948cba6e8cc",
+        "26a2dc92f0223a3ec6032c3c97687d5aa3c72549522ecfded6f3347e06002e50",
+        "3ca0f572bd41abc8981becbf4834e8659ca3411bb86dfb97059fa29940f5851f",
+        "46705668521d9830afe2e1d9ef6374a5aeede1b5acc3a6882bb46361c3e46756",
+        "48451be8b076c382e0fbd7b3b296aca2ae903604e49691faa7d78fe49da77c6f",
+        "5246b1af0d400072ec62174a21bd73a17d7bdfb391c49c8a545856724e3b0394",
+        "860efd10e1fc4c7f763fccc5b612a6757f964aa87377ebf834652be237af56dd",
+        "a37be89ea7a025128cf11babc98dc908657161b93211468eb02b0b207ff712a0",
+        "c34aa46e727032b4556c50f6381046d815262800fa3296365864a2342ec58682",
+        "c8cba31b94417134dd5ce1da6889758441bf4e44549c62312ea60daa0f513a6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2e92b20fc544307ad861c081fa464094d881347578d81cefcce68952c44de46a",
+      "source_jp": "通常行動後、自身と後方1マスの味方に12％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "943d129584b6bca5a2b9e2b4786dc294a811c9e3144f3fbaaf01899d8aabfacb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 12％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "1ae24b0a7ba291171908ba74566a31f29ab6c5f6dae9dcddc6bfbef5ff6db6c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "12",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f825c83e5015e29fd5f201ededd92fb289c273df28c87d82c22e154631a0e8fb",
+      "source_jp": "通常行動後、自身と後方1マスの味方に30％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "f50d204c9d0e8b19c7a0c20f961f84b1a666ada5ef024dd26532a839a7076874",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 30％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "b111b90c36036735985035efeff2c91d56e29ab1021df3d6d57c2060fa1cd18c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "30",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "07316c61114d9df2d4f9c2f95486e25e921af25952bcdf3f1503a9630c5b46e2",
+      "source_jp": "通常行動後、自身と後方1マスの味方に22％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "a62f145cf033076bd6f58d71ce035132e970482f04b29159bde5e2ec8af26cb6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 22％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "4659ace766f73db87611e8c418c572e9509889cea6813819b715d10c3a8b93ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "22",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cf0cd9e855fc6d9dd7d222dcfa62cd78c69439cced48183993fe9bf00c7a9b88",
+      "source_jp": "通常行動後、自身と後方1マスの味方に26％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "7857f74ce2c6f77602109d6a6a18f7a98e69ae2d045573a5948353ee77f2ee53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 26％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "6489a947e89f3e6c9e99269a2a126dda651519d3e6be6fa8b4d1df245db34d62"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "26",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9eb830a1fe61c8f3f92e6d0b903d65ac0bfe4fc7e1cbe18ad2d935f35912a402",
+      "source_jp": "通常行動後、自身と後方1マスの味方に18％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "c3e3acdb20223c22432b85d92bd8a043fcf9021158c8f1959b8166f3b1bc3087",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 18％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "70a61552bca52d699f0d4ddc639fe932f018e6f04c855d99ae39cdbbda10ea32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "18",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "463bbea8bb9ce004f00c8d5167bc45e7073043355a28e761c551ae9481fcc221",
+      "source_jp": "通常行動後、自身と後方1マスの味方に24％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "840801df3ff62d18b57a133efee5ffd7da8236161fc18936a78aa2e674e7e7a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 24％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "7f2b74c3f1190e7f443871c3e5dac66954098e6528baa6218782dc22b88e0999"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "24",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "67a0650a1a3d3f5b52d75c3a4082bb1efc7e4ec38a909a6118564f841c7c4b5e",
+      "source_jp": "通常行動後、自身と後方1マスの味方に20％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "445dc7d730c5499e2b7a8d219196c3ce74b4e1342cf151ae0297e88d855eb7a8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 20％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "95c463cef572b70d39e605b3f2c90259b2775f7631354afa322cfebaf1811d2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "20",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9c6caf2a9b92496cfdda1b3a68e60e5e4e118cbf587ad627a2781d3d5898a0f1",
+      "source_jp": "通常行動後、自身と後方1マスの味方に28％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "d440fd56adb25e042278b14a44808e935c87a77368c6966e7f34ef830779ef1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 28％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "a2056124293555aae731361c1474bec0f10f42d18aeed205e0e3d031aa567163"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "28",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4991a2871ffc935de304119d00c7b39e4a79752065380248735b29e715c7cfc3",
+      "source_jp": "通常行動後、自身と後方1マスの味方に16％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "cf683b621bf1171406631c2db17bdc5aba2b6cf226e58115f82a0c6d318420ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 16％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "c664c98887d8a38789d37e192c309737d0c8fb02ce3e09877dcf1fd68edfbb92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "16",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b817a6061da838a89c1b1883f388cc25489bdfd4c84a2af0dd38ba308c4fbbe",
+      "source_jp": "通常行動後、自身と後方1マスの味方に14％のダメージカット効果、6ターン継続。さらに猛毒、麻痺を解除。",
+      "source_sha256": "e5339e361ec9a3936507bc5b54c19b0e7bced746045a12e64090bf82380d6d94",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신과 후방 1칸의 아군에게 14％의 피해 감소 효과 부여, 6턴 지속. 추가로 맹독과 마비를 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bf343197cee36e6f73fdbdfc53995b8198d7d59a8179c870b994b5495e827a8a"
+      ],
+      "observation_refs": [
+        "de96eafae024a0220148a9144e6cd3689a9e47c58e4fa427ee8f7adb946d278c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "14",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "176de0416afff422d3c359520f2846fd4130bd7754686af0a2beae9543ab1720",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×90％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "378a9938a3117aaf64a43bee8977141642be249076cd20a39878fa872dfdfe6d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×90％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "493f2bb1c4cbe307663fa2bf9ba35c8eeb7c80bf3d30d1782739f80009f41549"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4231362b1d47eb3ffb11ca6a1f9062b7e5670a6b4e6ad22cce6953f2208fc83c",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×85％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "dcac65d36be1fa39c43930b81e2252a44641fb815260a35b6566fa1ce2c85fd7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×85％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "5053a63f0f2dc0d4dae3f768704a8571098c028c02510b7b85a6079d675ba478"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a749b1b9eb11702b344f0780f8499f2731532f328c5e2a1214a9b76f4d6c1a24",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×70％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "a6228d10a9a0f3e8a2838ff32c3d7a95196975f04580b75521df805e45cdef1c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×70％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "53fee8d09d8e01d7fd7b614b80638d8cce17d4c8302dc908d06abf7addcd8f5c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65eb247a3e3f91fcaa56b1480a2dbb64321df660d19b931e8e6667dea52e0039",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×65％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "194c47e275f7d86537d8ef38c5bd6266e4b52886face6318838e68af65066fcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×65％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "5a599e401c4a90dfce2432af4e96bd1eeb4d22a069706969ca438b20bcd9eb79"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ecf943fd72a8bb769155d2d77d71c4f62c6acb8ed6b562fe5657ada943ca2d4a",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×50％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "95d8e14b3e30cc9b78740823ec11ea49718b32458104424d28c34c046dc9dc1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×50％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "646dc775cdee6f102251eb2b5d05e92a9f6e9bc7fb8f7465e98e9f24414b5e28"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5b6aa3c672706b9247f1d29404efa527ad6b9af26baf6a6de8000ee3ef6ed965",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×75％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "b49ce07d1da3076bcf7a92d36d87bfa7ec8716662fc42a34ac36125e06814243",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×75％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "740c798500af80a18825ac4c59240adc93863ef5d8fee7d1e0641aac81bcfb91"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c929ae389ffdac3a6d3ff08e6b6dad06fb592e4d833188c24baf9e5771dfa79d",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×80％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "b1940ca9bf1867b8e0754108673b1feef6e6352a9dd814a24f10ef09631f75fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×80％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "7eba5813eeb525466c47d8acceeb63b646aee2cfcc38d58f0cbb38d46008d0b7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "734445ad4e0ef00d72bdd478598fdf1408e3cee654cffd0fab55ed47e5230654",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×55％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "0a2a7a72363fd104748b02b34098f7d8a021b22a333ce74245c95a5b0da2a759",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×55％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "8d475827e17c9e67d56b63ab2f23971eb882dac83cf8317ea517208ff22b259d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5fd4bd3fe979461c42728c01cc11e1830a3a9913bf19e58d9cfe4929fb28690c",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×100％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "6de1d9a966e19ecbb98e5c034e26bd41ed25d25a910386bcc8c9ea84c095ec4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×100％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "a380f143ebc87f9902296ca04846b1e6944ebba6b921c725ef2a0c062f8a8b85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "cf75dbeae15ea40e50c8ac034f635940fe572be4dfecaa6855019f3733969b1b",
+      "source_jp": "通常行動後、敵に自身がこのバトル中に受けた合計ダメージ×60％分の通常追加ダメージ。対象が拘束状態の場合、追加ダメージの効果量2倍。",
+      "source_sha256": "4d7acc836c5d8a1550610fdf0bf900efee9cd0a848859630bb33a8072483b410",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12172/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신이 이번 전투에서 받은 총 피해×60％만큼의 일반 추가 피해. 대상이 구속 상태일 경우, 추가 피해의 효과량 2배.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "22e57e59484fa58908672908992981fd30b3679e2cc9379675994c348eaca688"
+      ],
+      "observation_refs": [
+        "ee02c5f6cd79898fa1129d0990e09ce5dcff2b0ab7f6a284f56749e4bdca214e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "2"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

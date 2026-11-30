@@ -1,0 +1,1276 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "578ad723a8ed65622c70e33593025f45052f1382cdc21e7d1f22f9be51f4e54c",
+      "source_jp": "タイム・トラベルトラブル",
+      "source_sha256": "108435e90491684db7429454e5b383284e6adb690ab9925252945fcc2d4989d5",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16042/level:1/ability_name",
+        "ability:16042/level:10/ability_name",
+        "ability:16042/level:2/ability_name",
+        "ability:16042/level:3/ability_name",
+        "ability:16042/level:4/ability_name",
+        "ability:16042/level:5/ability_name",
+        "ability:16042/level:6/ability_name",
+        "ability:16042/level:7/ability_name",
+        "ability:16042/level:8/ability_name",
+        "ability:16042/level:9/ability_name"
+      ],
+      "translation_ko": "타임 트래블 트러블",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108435e90491684db7429454e5b383284e6adb690ab9925252945fcc2d4989d5"
+      ],
+      "observation_refs": [
+        "0f566023dc87f141b8c21bb4a86f45a72c1deb6ab519e29ca9a5d5d9bdb65b18",
+        "0f6b2cf28ebd58fbb82a5084aa0bde0850699fdbd5a355d1903ffc73f7d99408",
+        "27b021e8be839e8bd365e2bc30258f1b3c4995faeead114f2b350fadd48581cb",
+        "5d9580ab88cf96d03fc55faf07a2462da00265c1d74abd27b8eae291638c32c7",
+        "6f7a2c9d981ea2b530047dc5708d8caa88ad509a90a50eda06bd404d871aa255",
+        "c0526501deae4e105c9a7bc8b6c09508c4ba586f8d070c7129fafd7cc084c454",
+        "c2a0168040623b2cec19151262449ee5aed00afd17dd910ab5045fa807612992",
+        "e3723ca47dffca0d79c3200224642a64f20a6aa9036f02a6b6c041bbc262e6f2",
+        "e563b9eb429297444f0256f223c4af158f2ece48779cbb28d2cba7b59efda858",
+        "fddcd51fa86395afd8989fe6ab2d70cd49041cebb1073ca6689bec3e0266efc0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ec7053a7c33e30de5c7ae1f3e2d39e7091abf09e4ce0685f9378701db3c4ee18",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。12ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。12ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。12ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。12ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを9ターン増加。",
+      "source_sha256": "529c6fea8fbd959e8df947b4e19bd2d0b739a185bbca30762989c80eacef4edc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 12턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 12턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 12턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 12턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 9턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "00e20e19175aaa577da01da265c007003ce9c8b9e4ba86033fdf956f968647ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "12",
+          "2",
+          "12",
+          "2",
+          "12",
+          "2",
+          "12",
+          "2",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "81407b3b5f5d122d3fa5827ddac6f3d0b8b0ef996ecea07568bdfa290f960662",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。16ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。16ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。16ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。16ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを13ターン増加。",
+      "source_sha256": "899562eef1137f98ddef2c7a23b7c9d82ebbc3e55d6f1beea41a0808d84908aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 16턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 16턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 16턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 16턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 13턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "10f9b03eff4d316e898fa4632535ae09592b526d974bb74741a1f914d5b064d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "16",
+          "2",
+          "16",
+          "2",
+          "16",
+          "2",
+          "16",
+          "2",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b2e6b93166d7095fbe1ca03a0a3c646d6969bb03d2ceb36cac25cd0fd36c536f",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。8ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。8ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。8ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。8ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを5ターン増加。",
+      "source_sha256": "90d1b16740d139d20e3f2424ec2ee8105ce91f9bb6c9b8bc4a894fd57eed62ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 8턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 8턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 8턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 8턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 5턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "4dde53bd26745b880053ba69ccf977045020455ef9cbac8d72b058fc115c7b3c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "8",
+          "2",
+          "8",
+          "2",
+          "8",
+          "2",
+          "8",
+          "2",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e4e1c0fe89ed4a78b804b637239432dfed67beb5f5a07011137f774acd08135e",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。10ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。10ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。10ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。10ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを7ターン増加。",
+      "source_sha256": "2b63416cf1d115537b014f61689300aa1fe1ca0045f541789d6f954b31452877",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 10턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 10턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 10턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 10턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 7턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "59479edbae4ec48debb3e1548f72c7e0a1cf1d64c2bd782e0c3a7c4b7e3e8da5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "10",
+          "2",
+          "10",
+          "2",
+          "10",
+          "2",
+          "10",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c2a6b57e3551febfac58f12a179ae730b68b82877c34c367c01891d845e33fb4",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。18ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。18ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。18ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。18ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを15ターン増加。",
+      "source_sha256": "aa4627642705714d1fe26b0c5a10f08f4f87f1f6e0255b28b700851c8b1353a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 18턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 18턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 18턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 18턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 15턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "64e546575896494b8b084f39073753edfa4224d00fdc7d29b4fb1dbb60c7b69f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "18",
+          "2",
+          "18",
+          "2",
+          "18",
+          "2",
+          "18",
+          "2",
+          "15"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "49b8fb5f8deb0fedc364aa0daa141769844a052b8339d46017974fab3c331b24",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。13ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。13ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。13ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。13ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを10ターン増加。",
+      "source_sha256": "b0582132c3fa733777ff96660e2a0636898422359167d31238a9740f23bf33d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 13턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 13턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 13턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 13턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 10턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "a40351cae2f470f743e264097f294cb57cd487b8c239df6ece54da6829031cbd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "13",
+          "2",
+          "13",
+          "2",
+          "13",
+          "2",
+          "13",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "49b0383e23fcfd301c9e0f4eee3daa038fc934465b6ca675531866f8bf44b03a",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。17ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。17ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。17ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。17ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを14ターン増加。",
+      "source_sha256": "8a134fa8a5c8a1e19293b304773414686da72a40259902ac186ea16e7e233c1f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 17턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 17턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 17턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 17턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 14턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "c9cd63215e45d002b617904265399718192f250e39fc6e3c3c39aebf4a3a54d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "17",
+          "2",
+          "17",
+          "2",
+          "17",
+          "2",
+          "17",
+          "2",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "584e94fe87d0f6da7f4a2778120fd35293a7c0f2391fb5ed6bd483d73f95f81d",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。15ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。15ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。15ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。15ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを12ターン増加。",
+      "source_sha256": "0af892a11c73c11e51afdfd83b46a4133428e518614e2fb175eea030ea08144f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 15턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 15턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 15턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 15턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 12턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "d7d909f57e6f396e392caf28a9aae5a908b9ff9261ac2b1b5204c2a9a9552fd1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "15",
+          "2",
+          "15",
+          "2",
+          "15",
+          "2",
+          "15",
+          "2",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cf6656c176e0e51b55bc64ccae7cac47f9406fe49a5e31ef98bf991c8318a7b",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。14ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。14ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。14ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。14ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを11ターン増加。",
+      "source_sha256": "1e781d120b686c2b81aa23f8874e612b60e44acafef36b04d8d790a897643019",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 14턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 14턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 14턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 11턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "dd64e3fb035fcdd89fee2130ecc25acce058de1a0fc465953254f802e89fd90b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "14",
+          "2",
+          "14",
+          "2",
+          "14",
+          "2",
+          "14",
+          "2",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1d509a798e710a8a9de113be4772c35dd7f871ea2b5761e9e162e13ed637b61a",
+      "source_jp": "戦闘開始前、敵の編成条件で下記効果が発動する。(優先度+1)。\nディフェンダー2人以上：敵ディフェンダーに防御強化禁止と攻撃耐性強化禁止を付与。11ターン継続。\nストライカー2人以上：敵ストライカーに沈黙を付与。11ターン継続。\nシューター2人以上：敵シューターに攻撃強化禁止と会心強化禁止を付与。11ターン継続。\nマジシャン2人以上：敵マジシャンに高速詠唱禁止を付与。11ターン継続。\nアシスター2人以上：敵アシスターのルナストライクのクールタイムを8ターン増加。",
+      "source_sha256": "fec476f7f95845548222aa770f96286b2153bd6412475a4314ed994945a90473",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 적의 편성 조건에 따라 다음 효과가 발동한다. (우선도 +1).\n디펜더 2명 이상: 적 디펜더에게 방어 강화 금지와 공격 내성 강화 금지를 부여. 11턴 동안 지속.\n스트라이커 2명 이상: 적 스트라이커에게 침묵을 부여. 11턴 동안 지속.\n슈터 2명 이상: 적 슈터에게 공격 강화 금지와 치명 강화 금지를 부여. 11턴 동안 지속.\n매지션 2명 이상: 적 매지션에게 고속 영창 금지를 부여. 11턴 동안 지속.\n어시스터 2명 이상: 적 어시스터의 루나 스트라이크 쿨타임을 8턴 증가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8292ba4facb8938cc93a4723cac75c1c7be1236c4d6dffd3d784c813f01d67d0"
+      ],
+      "observation_refs": [
+        "e88e2ebe2f732288164f828b81378fad2e44220727a3b4d19fb4bc36eb972851"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2",
+          "11",
+          "2",
+          "11",
+          "2",
+          "11",
+          "2",
+          "11",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e67ec622bc307864d368fefca99be33d0703fa2fa05237360e47d848dd116397",
+      "source_jp": "防御強化禁止+",
+      "source_sha256": "0c9220a8360c83b9d02e73ce03562f7d58d1affe7cbc72b935affeb221957ef4",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:16042/level:1/effect_name",
+        "ability:16042/level:10/effect_name",
+        "ability:16042/level:2/effect_name",
+        "ability:16042/level:3/effect_name",
+        "ability:16042/level:4/effect_name",
+        "ability:16042/level:5/effect_name",
+        "ability:16042/level:6/effect_name",
+        "ability:16042/level:7/effect_name",
+        "ability:16042/level:8/effect_name",
+        "ability:16042/level:9/effect_name"
+      ],
+      "translation_ko": "방어 강화 금지+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0c9220a8360c83b9d02e73ce03562f7d58d1affe7cbc72b935affeb221957ef4"
+      ],
+      "observation_refs": [
+        "24953938328281f6b2da3ab079562d7a59291aebbff91630a044e513a7f696e6",
+        "459f6054dc4489f721ccfcd47559d895b0c00a301464505c6efeabc095d1c3b0",
+        "4f782a5c0a3f8616094f29337170dd0b004aae5e41eda4aa94aa19ab039c2cd1",
+        "5ca3ed0b8c5050f6550b141fe8d7f24cb3ec6550719b53b4f4a26e31e915fefb",
+        "6d20d7bab0a2499f3505fdadad76135e00c29a1108fd6a14cd875806618b02e0",
+        "7362273cf89f9177e8322c84b50b1064601e925f61f045b9759d6cfd435c47d5",
+        "7c3ba130559ce99313eccd76f651cedd4dd78aa23f00b39fe54e58b5f4bc265f",
+        "c6576b5113b45383d70e319bf5a958e853b9e2e574f0d77b4c80e0610463fbf5",
+        "cd6024decd7b4b9431526f4a55239e5f259dbcde322a94ca8b4a1fb02e86de06",
+        "fd9b0dbbcaaf9350ac2663f5c3909e7ecea738ab9e543864be81cca92ed922c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "506971aa2e743b528968e3afc3c526b54f958a4a94fdc3d40ac9fb0edcc8f581",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+56%、攻撃耐性+23%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+27%。会心率+23%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+31%。14ターン継続。",
+      "source_sha256": "f025ee23a975a7ad5374527bd2275763179c6bb53dcf9f91964b174bd6f64a8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +56%, 공격 내성 +23%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +27%. 치명률 +23%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +31%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "0486165c507b1796f0a3f98951589444f7a588be3fcb4042401bb2b5333ab26f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "56",
+          "23",
+          "14",
+          "2",
+          "27",
+          "23",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "31",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b37007052f617d13c4c434afa1b25bcf98753cf99068f96fe309dc913e64ca20",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+50%、攻撃耐性+20%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+25%。会心率+20%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+25%。14ターン継続。",
+      "source_sha256": "7b4b7fa1b8c494e25c00fcf5f9020498f1b82025cd1309feaf3932a7cffd83d9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +50%, 공격 내성 +20%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +25%. 치명률 +20%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +25%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "0c63f204836fbef6a95d6ddf53298c1f6672d20ad5e96b87502d85487f01daa2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "50",
+          "20",
+          "14",
+          "2",
+          "25",
+          "20",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "25",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74808eae42a41196fa34224062415b3f6cd86d44e217686d662fedf9c4103d47",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+75%、攻撃耐性+35%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+35%。会心率+35%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+60%。14ターン継続。",
+      "source_sha256": "4362ff37995d8c2649cfb94c3ff08bbbea4fafa876f27d249eea49eba0a7e43b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +75%, 공격 내성 +35%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +35%. 치명률 +35%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +60%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "0e22bc0b350c2d3a299d9bd4005452a3080db3cd53520713c1f13958f0627d23"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "75",
+          "35",
+          "14",
+          "2",
+          "35",
+          "35",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "60",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9099b86a973134c539cf1ed7d8a9706d5d8de843d71b633d81da49fbad743c01",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+69%、攻撃耐性+31%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+32%。会心率+31%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+50%。14ターン継続。",
+      "source_sha256": "651cdf50f67470f74a2fdb330d1d11c43b459f3a315726141497d2a27a8b23df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +69%, 공격 내성 +31%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +32%. 치명률 +31%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +50%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "52ee7ce2c235ebcd12ae50aa9b17fb40b57f97c52f3ef1e397a760306b6156fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "69",
+          "31",
+          "14",
+          "2",
+          "32",
+          "31",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "660191e0fd23a361ce5c27c7f805df0804f49d38640d1017af6d8a00f66dd8af",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+58%、攻撃耐性+24%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+28%。会心率+24%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+33%。14ターン継続。",
+      "source_sha256": "c0fe5afd9243e476f41ef6311de97cf1f302b3f3c3864b22df3d48adc5900fb0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +58%, 공격 내성 +24%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +28%. 치명률 +24%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +33%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "959383656b0c5a12edafedcd57f5e0a16bcf7d5e2908fcf531d8e859fb297581"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "58",
+          "24",
+          "14",
+          "2",
+          "28",
+          "24",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "33",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9290d4bd3f9885db62d80bc3fc16c8a805271d482cf2bb87dfce176271501b2c",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+66%、攻撃耐性+29%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+31%。会心率+29%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+45%。14ターン継続。",
+      "source_sha256": "c834e7338a74722b81ec30aface989b3d1c9bf9aee7dcaa4d2de700ad13c3192",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +66%, 공격 내성 +29%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +31%. 치명률 +29%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +45%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "e121b147fdf02ef7fcbf4cbb1c4b42a43cf314433555447aaae5157fddbb48d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "66",
+          "29",
+          "14",
+          "2",
+          "31",
+          "29",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "45",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3cef75cfc6ae21f8bba53dcadd416ad0df355dc82eeadaa723585cfa3812198e",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+60%、攻撃耐性+25%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+29%。会心率+25%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+35%。14ターン継続。",
+      "source_sha256": "9d2f98c96fb21722cef6bee9e828c4593e402eb6addd53446507660d559c055e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +60%, 공격 내성 +25%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +29%. 치명률 +25%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +35%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "f020ead0727e26c1465c382beaf6a7338716919873c928fa53aa49e4b20fee63"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "60",
+          "25",
+          "14",
+          "2",
+          "29",
+          "25",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "35",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a611cac01fac91b10239c5b5eb33d24ab7aa4a29d01a1cfeb3be28f87d79baac",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+54%、攻撃耐性+22%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+26%。会心率+22%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+28%。14ターン継続。",
+      "source_sha256": "a73fb5b8064a0cd70068e16d5f3579c2df5f207aaad5c312e3f5d2365e987a7b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +54%, 공격 내성 +22%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +26%. 치명률 +22%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +28%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "f2e7e6e2e87fab3e1e19e13d4c4ff111a4aa9da3978c51800ee2e1d373476f21"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "54",
+          "22",
+          "14",
+          "2",
+          "26",
+          "22",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "28",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "86b0b128d93d2c6e3ba20223f616431c6415fcc6049a762f6041191225139fea",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+63%、攻撃耐性+27%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+30%。会心率+27%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+40%。14ターン継続。",
+      "source_sha256": "37ba2180597a427327b037519763eaa0fbaae56bb90e31a552e2cdea12556381",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +63%, 공격 내성 +27%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +30%. 치명률 +27%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +40%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "f3397784540503c4ad9735a87c818953e1fec27c0acd89bd65151442b9fcb156"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "63",
+          "27",
+          "14",
+          "2",
+          "30",
+          "27",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "40",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "58b12a36eecd97b5940a3595bdbe15290ca9a6beddfd99fc63c3d42a60380e5d",
+      "source_jp": "戦闘開始前、味方の編成条件で下記効果を発動する。\nディフェンダー2人以上：味方全体の防御+72%、攻撃耐性+33%、\n　　　　　　　　　　　  自身に挑発効果を付与。14ターン継続。\nストライカー2人以上：味方全体の攻撃+33%。会心率+33%。14ターン継続。\nシューター2人以上：味方全体のルナストライクのクールタイムを20ターン短縮。\nマジシャン2人以上：味方マジシャンに高速詠唱を付与。14ターン継続。\nアシスター2人以上：味方全体の会心ダメージ+55%。14ターン継続。",
+      "source_sha256": "f241cddcc283fbe89b9358664cbbfb17acbc95181c7376d66f1a837cfbd5de17",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군의 편성 조건에 따라 다음 효과를 발동한다.\n디펜더 2명 이상: 아군 전체의 방어 +72%, 공격 내성 +33%,\n자신에게 도발 효과를 부여. 14턴 동안 지속.\n스트라이커 2명 이상: 아군 전체의 공격 +33%. 치명률 +33%. 14턴 동안 지속.\n슈터 2명 이상: 아군 전체의 루나 스트라이크 쿨타임을 20턴 단축.\n매지션 2명 이상: 아군 매지션에게 고속 영창을 부여. 14턴 동안 지속.\n어시스터 2명 이상: 아군 전체의 치명타 피해 +55%. 14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e6c794cf60c1fd4f4c371044867df16225db66ab51cca7ed5f6da4d32a2c1fa5"
+      ],
+      "observation_refs": [
+        "fd41a00fc39acc42dbeefbd06bcd869ad85e8959aefd6ed1163f3c9a186f9faa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "72",
+          "33",
+          "14",
+          "2",
+          "33",
+          "33",
+          "14",
+          "2",
+          "20",
+          "2",
+          "14",
+          "2",
+          "55",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ca03765a3c8d5800a43421ed038b5bef86d2e93d5f041995c8fd45b8994e932e",
+      "source_jp": "被ダメージ前、自身の防御+6%。7ターン継続。重複可。\n自身の攻撃×防御4%の反撃。\n味方の生存人数が6人以上の場合、自身の防御4%分、自身の体力を回復。",
+      "source_sha256": "cab6dc50700bbbe03b5b0efdfbf31f32c83d072e63f57bff86f535d52e7179ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +6%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×4%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 4%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "0f8f097a7266d7d2f823d061d01b0d51c96918519d4202b8e29dea361e35ff90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "7",
+          "4",
+          "6",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5248e5bec55e9ec52751f34099202ffd853f19354891bb91dddce92ccac07718",
+      "source_jp": "被ダメージ前、自身の防御+8%。7ターン継続。重複可。\n自身の攻撃×防御4.8%の反撃。\n味方の生存人数が6人以上の場合、自身の防御6%分、自身の体力を回復。",
+      "source_sha256": "8edbe88fcf79e285639b65495de985d741080cd11dbec4a17a675e9125e51fb6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +8%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×4.8%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 6%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "29fdfd109dab7ca8fb5226b2c871b21ecf9f9ac5276f55dd41b6431d53ec2e94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "7",
+          "4.8",
+          "6",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a19d7e53de3d1a3c50828a9aa13bd3e4541faa1ae248356096b3f24ca975d038",
+      "source_jp": "被ダメージ前、自身の防御+6.5%。7ターン継続。重複可。\n自身の攻撃×防御4.2%の反撃。\n味方の生存人数が6人以上の場合、自身の防御4.5%分、自身の体力を回復。",
+      "source_sha256": "8f26000a78119a3497e9ebd340257c2da42498bcd2647e01361916e44ed123df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +6.5%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×4.2%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 4.5%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "77bf70034d51663de092d09cc55a5c18543fa96da4b2991590c8b40958218885"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "7",
+          "4.2",
+          "6",
+          "4.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "707d18de4e78cc991d9e17f040e4a3c9f3a1f693b6e4225d8a6717f7b2581f3d",
+      "source_jp": "被ダメージ前、自身の防御+10%。7ターン継続。重複可。\n自身の攻撃×防御6%の反撃。\n味方の生存人数が6人以上の場合、自身の防御9%分、自身の体力を回復。",
+      "source_sha256": "cdb0504f6c4a142e81a83449ca4c647c156df816f384eb1b2cbec26cd2ccb27b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +10%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×6%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 9%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "a020c5e4efa97494636005fc694c2adccbb607ee13242957edd0f911417b2690"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "7",
+          "6",
+          "6",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5475a4b06db841a0e9051964b921c459ec18f37413c3eeff1d4a7b8a04bf8844",
+      "source_jp": "被ダメージ前、自身の防御+9.5%。7ターン継続。重複可。\n自身の攻撃×防御5.4%の反撃。\n味方の生存人数が6人以上の場合、自身の防御7.5%分、自身の体力を回復。",
+      "source_sha256": "3de02737c523f775cab05b083f12288837b1ca909ef5b6ab98373d927f3c2349",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +9.5%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×5.4%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 7.5%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "a942e18cf1097d880d2fd047aa46f27dc2434bdaa227b01146b069899320e6b3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9.5",
+          "7",
+          "5.4",
+          "6",
+          "7.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eeae1fc96a2c0ded3b51d0cb81868c3e6d8f58f65528bd02c141749fbb96a387",
+      "source_jp": "被ダメージ前、自身の防御+5%。7ターン継続。重複可。\n自身の攻撃×防御3%の反撃。\n味方の生存人数が6人以上の場合、自身の防御3%分、自身の体力を回復。",
+      "source_sha256": "a094b9b4e60f91310d3e6306ad1d30a362e33121d8e02806ee91ad60a279388e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +5%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×3%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 3%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "d57a3abe347a53d2d2f3e092e3f90aab350c24630731310fb3c264b723d779c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "7",
+          "3",
+          "6",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8aab45ba0895a0b772ca7f01d9a15804ab4058a87aefe4e4c2cc1550f5e502a7",
+      "source_jp": "被ダメージ前、自身の防御+7.5%。7ターン継続。重複可。\n自身の攻撃×防御4.6%の貫通ダメージの反撃。\n味方の生存人数が6人以上の場合、自身の防御5.5%分、自身の体力を回復。",
+      "source_sha256": "ed0819043f72eb01c38127de0c2e3f18e74353ff8d0ce55108284a88c4a6d821",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어 +7.5%. 7턴 동안 지속. 중첩 가능.\n자신의 공격×방어 4.6%만큼의 관통 피해로 반격.\n아군 생존 인원이 6명 이상인 경우, 자신의 방어 5.5%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fffd569b25612fdf286455123cef06abcd389d999c0685752b826fa801d6b4e5"
+      ],
+      "observation_refs": [
+        "e00a3029342e8d8673934c4be0ebacfdeca4a16a920dffe327428bda023c0b34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "7",
+          "4.6",
+          "6",
+          "5.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c0ed3f10a9187fe8263385b2137b14ebafc248bf5033f48ff63e10590773a30",
+      "source_jp": "被ダメージ前、自身の防御+8.5%。7ターン継続。重複可。\n自身の攻撃×防御5%の反撃。\n味方の生存人数が6人以上の場合、自身の防御6.5%分、自身の体力を回復。",
+      "source_sha256": "4cd83e12994ca7f495425368dfaf36fb7311e304f29bbace8125aebeedc0fdcb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +8.5%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×5%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 6.5%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "eb65ccb5434279b44d9dc34a056dd1efa422bc9dd922570f9a705a34c896f76a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "7",
+          "5",
+          "6",
+          "6.5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02363d802f9e3500337cd5dcd77ad47fe6fd067f9095747da2a99141071a2cec",
+      "source_jp": "被ダメージ前、自身の防御+7%。7ターン継続。重複可。\n自身の攻撃×防御4.4%の反撃。\n味方の生存人数が6人以上の場合、自身の防御5%分、自身の体力を回復。",
+      "source_sha256": "c77e9c14679b28dcc6bf66870ab36449e51b3b4412b37d972aaa253db13a4321",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +7%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×4.4%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 5%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "11e895596f9e05d6bb10afb4b59424d8c95b61ba02305fcd2cc2622b66b0eea1"
+      ],
+      "observation_refs": [
+        "fa266fdb9e131a9594fa51e5814e004341e2a51fc7f77a9786408514bbbbb7ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "7",
+          "4.4",
+          "6",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

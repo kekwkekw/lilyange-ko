@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7e9881713a411f79ef0f81832a02a4df540591747a2170bec0b5faec257a2b5b",
+      "source_jp": "涙は宝石となって",
+      "source_sha256": "0736c0b572bd362b2714b0ce72364acc95d64fa5910965d1eb2d176841833860",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10351/level:1/ability_name",
+        "ability:10351/level:2/ability_name",
+        "ability:10351/level:3/ability_name",
+        "ability:10351/level:4/ability_name",
+        "ability:10351/level:5/ability_name",
+        "ability:10351/level:6/ability_name"
+      ],
+      "translation_ko": "눈물은 보석이 되어",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0736c0b572bd362b2714b0ce72364acc95d64fa5910965d1eb2d176841833860"
+      ],
+      "observation_refs": [
+        "0580bd74510d37b82cce0cf80e6ff05bb1467d34bc87c7cfc86f81d0fea357de",
+        "171eb24c8e3c93349a53e7113d96b7d24ce6b0d86438e051ca7bc539d72a1742",
+        "26b60802f6e9a19e5ec22019693d8343857cb75f796c5004de4d0befd3937cfc",
+        "5fa97d104ad0175f0485bbb36db2b6bf9cf8bfc0835dfcda28307e91ce080764",
+        "a0c945f1df0e0a22a1694cc8e3cd15e7f4d581c8a0fd9ccfb9599138de8812d8",
+        "b5ba2025df3b5f2487474b19bf2f8756902efc38da256558e4106c1026bfaf67"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "80b512f47127d392fb5196e2333aa7afdfea19724a6cc8f34283b77d05fe00b7",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の防御150％分の通常追加ダメージ。自身の防御+30％、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "6050fd0cd1c1390f973bd8342645d22ee98dca7940ddeb237eb87dd52c941529",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10351/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 추가로 해당 적에게 자신의 방어력 150%만큼의 일반 추가 피해. 자신의 방어력+30%, 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdba42907d466cdc2f36193189e69cd920903ad18ac3149a102fd7ea0814aef4"
+      ],
+      "observation_refs": [
+        "67f48a7cccd9c4f417de1ead6f3ee2a533cead31ff3783dee4697abed9ef60ed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "150",
+          "30",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e25d4b537ea3e1e2e5f036139a10a8ace9ce4924aa4495d92fdf71f1fac5d694",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の防御90％分の通常追加ダメージ。自身の防御+14％、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "cb2226ae0895f67f9d01038b6bc9c743009eb998f372b6e5ddee03728b486ff9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10351/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 추가로 해당 적에게 자신의 방어력 90%만큼의 일반 추가 피해. 자신의 방어력+14%, 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdba42907d466cdc2f36193189e69cd920903ad18ac3149a102fd7ea0814aef4"
+      ],
+      "observation_refs": [
+        "b1217cadfe73de8d849f4579395ea243811ac9f62d96ecef032e15ac776672c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "90",
+          "14",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84efd8514a9167bfa893dc9b913e766c8e15f169051e2bfbd8b26756ede48790",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の防御80％分の通常追加ダメージ。自身の防御+10％、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "36c9fe5bca4d80801ab7b47255391cef2ffb94160c6ab3930b8ace1f9cef46c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10351/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 추가로 해당 적에게 자신의 방어력 80%만큼의 일반 추가 피해. 자신의 방어력+10%, 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdba42907d466cdc2f36193189e69cd920903ad18ac3149a102fd7ea0814aef4"
+      ],
+      "observation_refs": [
+        "b1ba7e75ef2d637b9ae263910f41952847e958b8bc7a36ec8383b78fda0865dd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "80",
+          "10",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2ef1d0c9594b4b209cb197a42c8a63aa06483baee9bb75c78be564de94e93968",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の防御130％分の通常追加ダメージ。自身の防御+26％、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "9c8f06ee361235f94b7bc38c63e0fb1f3337c23c3af816b37132cb05e4f9c91f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10351/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 추가로 해당 적에게 자신의 방어력 130%만큼의 일반 추가 피해. 자신의 방어력+26%, 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdba42907d466cdc2f36193189e69cd920903ad18ac3149a102fd7ea0814aef4"
+      ],
+      "observation_refs": [
+        "bcfd93b69e08403566a200bc782c8928f777dc1653d87fa4996345b29786ad9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "130",
+          "26",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a0271583fb6d56bbd886c04c83a803d6a188eca3a41fdf54be661f211310990",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の防御100％分の通常追加ダメージ。自身の防御+18％、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "891664e20271f074d7e01924adba06c8a74c4ec9dc69b26df8c242303f56b4ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10351/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 추가로 해당 적에게 자신의 방어력 100%만큼의 일반 추가 피해. 자신의 방어력+18%, 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdba42907d466cdc2f36193189e69cd920903ad18ac3149a102fd7ea0814aef4"
+      ],
+      "observation_refs": [
+        "bf1592cb6901b5078e2b2af68db1147dfe04d073463910586616b2c97208b252"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "100",
+          "18",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1b994ef48757068b34ea1a51d71fb7f74f2845b36d8e803c7ab8c362da684262",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の防御110％分の通常追加ダメージ。自身の防御+22％、挑発効果、15ターン継続。\n[クールタイム：30ターン]",
+      "source_sha256": "eca2e3075dde4c32460811f21b881d9cb5666db3cccc84eb6ed17fb99846a357",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10351/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 추가로 해당 적에게 자신의 방어력 110%만큼의 일반 추가 피해. 자신의 방어력+22%, 도발 효과 부여, 15턴 지속.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cdba42907d466cdc2f36193189e69cd920903ad18ac3149a102fd7ea0814aef4"
+      ],
+      "observation_refs": [
+        "ff7af364403cfb175d311ff0100d04303f1944988649f5ad91eda14caada91dc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "110",
+          "22",
+          "15",
+          "30"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

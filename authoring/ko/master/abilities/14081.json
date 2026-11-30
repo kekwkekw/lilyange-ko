@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "bee94a063cad47b2fa145459964ef357dd8063400a44c5b3af5ba52508bc32ee",
+      "source_jp": "ルミナスカーテン",
+      "source_sha256": "bb07f05ce51ce482451065a5d308dd7f33d486f20574c0c7fe1b05ffea71640f",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14081/level:1/ability_name",
+        "ability:14081/level:2/ability_name",
+        "ability:14081/level:3/ability_name",
+        "ability:14081/level:4/ability_name",
+        "ability:14081/level:5/ability_name",
+        "ability:14081/level:6/ability_name"
+      ],
+      "translation_ko": "루미너스 커튼",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bb07f05ce51ce482451065a5d308dd7f33d486f20574c0c7fe1b05ffea71640f"
+      ],
+      "observation_refs": [
+        "5534bc859411278f01fe97842e605d463ee3d9a4ba466e7b942e2ad96d40e73b",
+        "6dc0ac3af3371b5117ebeb0d58d659bcda8a5dc12db5f12f2fb6b8a83d218947",
+        "9a37441fe5bb21536b5b2148ddacc3d5c32838a6aba49d08509475b22043fde5",
+        "b6fbf413e78dfc051817326144ced351f722f155a44a906c99e5527e139f1016",
+        "d0c3406bfd96bb25e9295a95a1e112a82e30286a5f4c56f4ef38fc415505d26b",
+        "e80effa85cc39b01747287d5222b90377ea554db9b1fcb4afa3175e20f00889e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fda6b9cadf7d95c1ecfac229958f12a254db90a1adb5af7f2bc61463e9471d13",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、敵のディフェンダーの攻撃耐性と会心耐性を-10％。14ターン継続。\n自身とその周囲8マスに固定値750のバリアを付与。18ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "ce14fe4c3477f1861a913a091465156ff414550b9de1d7ca0ac9a7b3ed5459c6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14081/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 적 디펜더의 공격 내성과 치명 내성을 -10％. 14턴 지속.\n자신과 그 주변 8칸에 고정값 750의 보호막을 부여. 18턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5ff08191231f7f5727a7f94f01f1de818fd61249e1761d7f52e410c85619d1a"
+      ],
+      "observation_refs": [
+        "1f0782e6869ed16e5a8d446036527d4ca8892928239908c0231fd69e7f11af3b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "10",
+          "14",
+          "8",
+          "750",
+          "18",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2c88fdff0b65bd55cd0a934b5415d05b93747a67a5bb078812846822fb5a5193",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、敵のディフェンダーの攻撃耐性と会心耐性を-10％。14ターン継続。\n自身とその周囲8マスに固定値750のバリアを付与。17ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "495effa08d60187db1aeb4c0ca4c0ec19f9541ce71d400b4730ad4c6d68d7597",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14081/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 적 디펜더의 공격 내성과 치명 내성을 -10％. 14턴 지속.\n자신과 그 주변 8칸에 고정값 750의 보호막을 부여. 17턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5ff08191231f7f5727a7f94f01f1de818fd61249e1761d7f52e410c85619d1a"
+      ],
+      "observation_refs": [
+        "351fd7e7c5b179ca71019b2e6633496f4f2d92775b2e778ed6498a93f6534157"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "10",
+          "14",
+          "8",
+          "750",
+          "17",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3b42ff890646361f661e7dcb0a5a18b227bf16b5b945b195dcfb3874cdf3dd8d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、敵のディフェンダーの攻撃耐性と会心耐性を-10％。14ターン継続。\n自身とその周囲8マスに固定値750のバリアを付与。15ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "1884b5eaf743f4a6b6122edeaaf0c990b901851b60996fd473e0e5965d737dc4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14081/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 적 디펜더의 공격 내성과 치명 내성을 -10％. 14턴 지속.\n자신과 그 주변 8칸에 고정값 750의 보호막을 부여. 15턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5ff08191231f7f5727a7f94f01f1de818fd61249e1761d7f52e410c85619d1a"
+      ],
+      "observation_refs": [
+        "55f432a84aa7fdeeb044bf8481ba8ebc2e9c9f34231a48be8eb1c120ddb743ac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "14",
+          "8",
+          "750",
+          "15",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d283739878a50b823ad7c07f41c0eefe87401e6bef82d3009ff43e062753f92e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、敵のディフェンダーの攻撃耐性と会心耐性を-10％。14ターン継続。\n自身とその周囲8マスに固定値750のバリアを付与。16ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "a12748fdda3954ec79c336145b46e07d2a72a67d540ae06f44dc5085d659410a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14081/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 적 디펜더의 공격 내성과 치명 내성을 -10％. 14턴 지속.\n자신과 그 주변 8칸에 고정값 750의 보호막을 부여. 16턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5ff08191231f7f5727a7f94f01f1de818fd61249e1761d7f52e410c85619d1a"
+      ],
+      "observation_refs": [
+        "b1745a6e6c25d086664cc7d39d8a42127bd31fabae197a37f00a4f80914e0337"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "10",
+          "14",
+          "8",
+          "750",
+          "16",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3b393a3bc2e9c8018805d58d4b12da5bf1e9b02ea3a6f504e7137c339bf4ebab",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、敵のディフェンダーの攻撃耐性と会心耐性を-10％。14ターン継続。\n自身とその周囲8マスに固定値750のバリアを付与。20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "6c269a7003d5fcf9f2c99cbee1aa785e1fba72a5c156dbceff8bd7e86e5537c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14081/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 적 디펜더의 공격 내성과 치명 내성을 -10％. 14턴 지속.\n자신과 그 주변 8칸에 고정값 750의 보호막을 부여. 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5ff08191231f7f5727a7f94f01f1de818fd61249e1761d7f52e410c85619d1a"
+      ],
+      "observation_refs": [
+        "f75846038d95bc4608b3e68f8d1132ead3a916904eec88c598a5a29b9e6b0fbc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "10",
+          "14",
+          "8",
+          "750",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "98a081b0fe8ca0b0bb945415fc64107cdfb1ddaef83b7f2dde1bac79ff15e18e",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、敵のディフェンダーの攻撃耐性と会心耐性を-10％。14ターン継続。\n自身とその周囲8マスに固定値750のバリアを付与。19ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "442e38848c83b6089cc12c3b7df7b44d5679a05c8103bb156912766285c6179f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14081/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 적 디펜더의 공격 내성과 치명 내성을 -10％. 14턴 지속.\n자신과 그 주변 8칸에 고정값 750의 보호막을 부여. 19턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d5ff08191231f7f5727a7f94f01f1de818fd61249e1761d7f52e410c85619d1a"
+      ],
+      "observation_refs": [
+        "f561075fa87ddcb85e551c28445e0e9f50b15199d772f4a7d8559bd33440873e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "10",
+          "14",
+          "8",
+          "750",
+          "19",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

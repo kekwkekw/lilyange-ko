@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a87292ddf564d026064c04eec65b08d9bd4f70e1dfa40d5ddcee863a13421465",
+      "source_jp": "よーい、どんっ！",
+      "source_sha256": "3d1b4aa137a87325e5404430adc3850e22edc43f73bc9bb78936dfad378dcaea",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15391/level:1/ability_name",
+        "ability:15391/level:2/ability_name",
+        "ability:15391/level:3/ability_name",
+        "ability:15391/level:4/ability_name",
+        "ability:15391/level:5/ability_name",
+        "ability:15391/level:6/ability_name"
+      ],
+      "translation_ko": "준비, 땅!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3d1b4aa137a87325e5404430adc3850e22edc43f73bc9bb78936dfad378dcaea"
+      ],
+      "observation_refs": [
+        "0edab5d9fb4375356207029d54f468c33de25c601117ad34161c6d19a9efcd19",
+        "356be7a7707f3b7f09b68cf2c522450b0d916c1766eb18dc4796a84a79bdb35f",
+        "cb2b976adf4e0f1d34723a77f4258c69fc31b0765e6193de2cd03c246e601e5e",
+        "d72f85bf6a12369292002698098cd8d3181e2c42544b73a35da90f0583f53601",
+        "e257a6882abedae566ee1ecd22aa56a54a37ce41ad7c022638227b52843898bd",
+        "f7fffe4dcd5cf3b7458ad0e6550a62c1646e224555c752974251bdfa1e1737a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "665c50f06b7ff8494916bbd98bf8d8727f0847419c7d2ec4cd78dabb5de9dbde",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、\n攻撃対象に自身の攻撃×90%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+3回。\n[クールタイム：65ターン]",
+      "source_sha256": "f1da02f098fc16b6e79e327309c1636385d0c755fb23e7db2e3bf74afc9f97a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15391/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해.\n루나 스트라이크 후,\n공격 대상에게 자신의 공격력×90%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+3회.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fdf222847c2db5eedd00b7ac79a007011b860ee97b8041b9f0e441c081e2d80"
+      ],
+      "observation_refs": [
+        "583173be4ba62b91cf220887e04ef709455fd2d6569449edd0f13b4485563200"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "90",
+          "6",
+          "3",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c124b3048f005912f8e8e5c53e7b369933e194aea1bf0f2a35a748938c42c9c7",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、\n攻撃対象に自身の攻撃×80%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+3回。\n[クールタイム：65ターン]",
+      "source_sha256": "cb6962708128663fbc4420acc234d87c12a9ebcf78e42bd187366facee338dde",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15391/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해.\n루나 스트라이크 후,\n공격 대상에게 자신의 공격력×80%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+3회.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fdf222847c2db5eedd00b7ac79a007011b860ee97b8041b9f0e441c081e2d80"
+      ],
+      "observation_refs": [
+        "6004034dc96c18ae1b435bd0d3af5ccf9ca0856219d48bf38f06dbd3e810e5c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "80",
+          "6",
+          "3",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0275fef088420760c69ff49d58066dce9b230cf50a2fcbba2db76e98cfe8455b",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、\n攻撃対象に自身の攻撃×60%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+3回。\n[クールタイム：65ターン]",
+      "source_sha256": "e2ae13ef533fbb29d80520016002270c1699541f600cde711b32e65575d172d7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15391/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해.\n루나 스트라이크 후,\n공격 대상에게 자신의 공격력×60%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+3회.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fdf222847c2db5eedd00b7ac79a007011b860ee97b8041b9f0e441c081e2d80"
+      ],
+      "observation_refs": [
+        "608a5d6fafd283ffe642426f7eb30e1296415aec9fc6df30a84a4145cc1e594e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "60",
+          "6",
+          "3",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2ff15cf129211440ea3703e3b2df18e11eea872010296ccc5b240366d6db13ff",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、\n攻撃対象に自身の攻撃×40%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+3回。\n[クールタイム：65ターン]",
+      "source_sha256": "4e1a57e5a00299a3a79863ab27e7ab01efcc9b31692239a41fbeb42a14cb1ec8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15391/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해.\n루나 스트라이크 후,\n공격 대상에게 자신의 공격력×40%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+3회.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fdf222847c2db5eedd00b7ac79a007011b860ee97b8041b9f0e441c081e2d80"
+      ],
+      "observation_refs": [
+        "92b7cf61232826ee3e805b227a25f1a4c2e8711435c085738c879fd4317ed4d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "40",
+          "6",
+          "3",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "35bd83286eb20d634644c663dabd2c3ef93f2cc4aeae34cdbe2177454836ca77",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、\n攻撃対象に自身の攻撃×70%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+3回。\n[クールタイム：65ターン]",
+      "source_sha256": "14fc16b0d17ae7e4c7a5919a7d63de2a0d48d21ea5872ea52b0cc6ec7293cb7c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15391/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해.\n루나 스트라이크 후,\n공격 대상에게 자신의 공격력×70%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+3회.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fdf222847c2db5eedd00b7ac79a007011b860ee97b8041b9f0e441c081e2d80"
+      ],
+      "observation_refs": [
+        "a872445133c72ec7f2b2acabc237d560ed93163c4115ad703b41233e94c3b25e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "70",
+          "6",
+          "3",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2e61ac4745180667d9b7c0941a7d16be035d8cd413735ad3ef0b291226917885",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、\n攻撃対象に自身の攻撃×50%の固定追加ダメージ。\n味方ストライカーが6人以上の場合、追加ダメージ回数+3回。\n[クールタイム：65ターン]",
+      "source_sha256": "4c3541ac26f681e558e5daec9f66ee11bfdc1bd7af9455db270abd17511fd94b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15391/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해.\n루나 스트라이크 후,\n공격 대상에게 자신의 공격력×50%의 고정 추가 피해.\n아군 스트라이커가 6명 이상인 경우, 추가 피해 횟수+3회.\n[쿨타임: 65턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9fdf222847c2db5eedd00b7ac79a007011b860ee97b8041b9f0e441c081e2d80"
+      ],
+      "observation_refs": [
+        "ca41714f028a9633b106a2d58f858e87fe66062016bdf46953a3b7a163f7910b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "50",
+          "6",
+          "3",
+          "65"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

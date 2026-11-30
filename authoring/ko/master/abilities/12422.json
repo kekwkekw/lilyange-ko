@@ -1,0 +1,631 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5a50ecbd32f72d8cc2423e2561deb491a4d7c15fc41ca508483c0b21b11f4c5a",
+      "source_jp": "愛を知った人形",
+      "source_sha256": "60486710e6ae82d48fe7818a5d934f909817e60425e89ce41066191d55aed2e6",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12422/level:1/ability_name",
+        "ability:12422/level:10/ability_name",
+        "ability:12422/level:2/ability_name",
+        "ability:12422/level:3/ability_name",
+        "ability:12422/level:4/ability_name",
+        "ability:12422/level:5/ability_name",
+        "ability:12422/level:6/ability_name",
+        "ability:12422/level:7/ability_name",
+        "ability:12422/level:8/ability_name",
+        "ability:12422/level:9/ability_name"
+      ],
+      "translation_ko": "사랑을 알게 된 인형",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "60486710e6ae82d48fe7818a5d934f909817e60425e89ce41066191d55aed2e6"
+      ],
+      "observation_refs": [
+        "0d471494c1226adf2a0defc61566c3f403ce4c2bf3ede49be67df8c046b5829d",
+        "103f29116baf5888be901757915d1b96b3fd6828fa6f017f4721902219647692",
+        "12c63de02b6b7c1dd01122a986ca6d73dbf1e8578055edaf24c1b8de35cce498",
+        "1592bd0b36c0775ee3b99868f03f77a7ca54d0adc40d2aae0babb2abcfbb707a",
+        "474768d94dda21746646cbd280adf6928cb09579865bf749e8087a90ccf877d3",
+        "4b2b25ac6d76321b338afd1b9f629e697d9b1d4c7e4e5ea6bf8667764e80fbf3",
+        "56971b34bf21ca8aa7204f2808362c2361191e06e810b117e95cd0c68eefa33b",
+        "ba3715525b9a65be6a247a2cd39b22ad4f0f84c6db207f8690fdf3d1c983a96c",
+        "e441746cb4a296fa73c563ab81a89a31131164014b52dd4de268d250be43f7fc",
+        "e79742bca4e257062935aded38bece9d83f0849041e743a47dc0a90a336fd2c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "230be13819fc307f297078f517a9d2715fecd59bfc8c8a1e8cabd33d85d3b83b",
+      "source_jp": "ラウンド開始前、自身の攻撃を7.5％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "b14affb099d721fb8ac233bb2ea98513f1df53a749264ae4709b04f8e999ac64",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 7.5% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "3bd0de7389ae0c032d3d11bd30ab54c45b30e3d95119fe93c34593572e643aac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ef078eb4dd439a43f8369b1e2a6c401dbed172473737785c1ba75bd2d7c188e8",
+      "source_jp": "ラウンド開始前、自身の攻撃を10％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "6de23cb8b217c7387d68b13e0e6ec407a11fd708dade838c053e4617294c6ca0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 10% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "a15f08e0a4826fc325410af515059aa242c8868f4eda323f88b867741b5bf15b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4f51aefd4039fbc857e8b9454df6edef1dd90f59366cfa77d0581ca8a8ac744c",
+      "source_jp": "ラウンド開始前、自身の攻撃を9％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "4d9245e9ef173cea6c7dcac5e9eb676ada2540aaf2c8adb87256b78d522f4d41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 9% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "51bcccaa860bf15b1a627fe91bf23db22734e0cd571276f43183d721a68a99d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "73063890b65631555f0098a8514be07ab91eabd14fbfd0ec4a2b86ae385dec03",
+      "source_jp": "ラウンド開始前、自身の攻撃を7％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "07948f127ef003d44c43015268bd2d216108f915a7b59641f3ea9285bce6ac96",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 7% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "592de6efd9878e6e3a59e6e319f04934966dad3bccf6fc845364fa321a2a186b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "39504d39f9d30273434705de3e62b0cfd2242845cf9a396cb9a96d399c0c4668",
+      "source_jp": "ラウンド開始前、自身の攻撃を5.5％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "7ef38f91a93783f6c2889adb8ffc06f4794ff4296fd3a8e5bcaa1a55b77b35f5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 5.5% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "60a5725bb0c99f8ed784cebed55b19cda19eef7f1e88cf5a07d496f390a9f7c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a62150366809dc77005702179fcf3e84bded6eff0ad94931843bc0942f62e32d",
+      "source_jp": "ラウンド開始前、自身の攻撃を8.5％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "3a1f4f28628efd784b3f87af2a6b2276827aaae072fd99ad9e843df413f877de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 8.5% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "638318cb87308950f34e78833790da5bdcc4826a3f8020a2ba1a90a4478c4358"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "57b9ffbdf87d43ebc8ff245db4a97aab655ae8bfe729a80d950ccc26363733fc",
+      "source_jp": "ラウンド開始前、自身の攻撃を6％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "12274c6a1fb42d1a47cdca0a4715803ff9aedda567acfda0fe2248cef87c3487",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 6% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "7c8f24002a6dcde217e65c96c135b378efa8abe7feb2fb714a93708214f5933b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb45eaf289a490e925c3268c28e1ced0ec0012cce9281bb726ccb057fc86d609",
+      "source_jp": "ラウンド開始前、自身の攻撃を6.5％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "d0a868654abeca2758a0f1b2765737b0fd542d7900bc19b27ea6c41933ab6ed6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 6.5% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "80248bd35ebd3e0cc56bb8f077c798543eaf314ddb74b1c1803776bfc62cf142"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2d7af41c91e020e1347d1e78d91c8412a4bc9d144eeeed13da0255085c5a6d95",
+      "source_jp": "ラウンド開始前、自身の攻撃を5％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "235108774c49ae2a062ca3f203738a01af227dc5c106f04b4bfe6cb674e9831e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 5% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "8e79d1e0e7977b179c40eedc5776c0064b6bf419953557f8bc37560ac614ae71"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "21b65ec97bacd1c5d8040ce35ea1b1e9ba868bd30c9cb17eb1f90b551a015ee6",
+      "source_jp": "ラウンド開始前、自身の攻撃を8％×相手の戦闘不能数の分アップ、永続。",
+      "source_sha256": "b5c3fb45e2cf815b7ba5c6cf4b943d0755273c94ed2791e41f40abe4367b23aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격력이 8% × 전투 불능 상태인 상대의 수만큼 증가, 영구 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8c53ec5f08243554163d1f6f4c1aabf2f91ee17b7e624750f9ab6e0b2b2433cb"
+      ],
+      "observation_refs": [
+        "ab86553987567a90f2cc105033720bde5be3cec06cf3dd79b3b96959c9367ea2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "45151621b9901ef3e18edb7c546b667dde41da8f257d8aec1dacadf89f1a52b4",
+      "source_jp": "被ダメージ後、攻撃してきた相手に魅了効果、20ターン継続。",
+      "source_sha256": "cbd2082e084202946554901e6f6219c086e73ca0a24b2f6e77d8e38645e6b770",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:1/effect_description",
+        "ability:12422/level:10/effect_description",
+        "ability:12422/level:2/effect_description",
+        "ability:12422/level:3/effect_description",
+        "ability:12422/level:4/effect_description",
+        "ability:12422/level:5/effect_description",
+        "ability:12422/level:6/effect_description",
+        "ability:12422/level:7/effect_description",
+        "ability:12422/level:8/effect_description",
+        "ability:12422/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대에게 매료 효과 부여, 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ecf47a03113a133e6e311c96212cd89e0cbd818b7bd1c30dc219b48504f48a80"
+      ],
+      "observation_refs": [
+        "2961ccac9448bd493d47f79352bdba640feae4bf23cdf010f4ae3f3aa10f06b9",
+        "52b3a240bd6715d775f30cf301107946137368972dc2e73b38bc55ccf823d580",
+        "7374a5cbf72da7e4b4cb92a8358fd2ad976e8f4901b2fb0cd0c6870b55031c0c",
+        "74f9206f8dc4dbe76934e06d3140d0ebf6e0fbae04426e6e2f7158bf45981fe3",
+        "782889c79d30636ef8ee55def6f42d6eb7156679b942318384046f5f1f2ee025",
+        "8e57fb5d82ae915a14076b158b251db833c002d93d7b9318a3745c4567ce98af",
+        "a5852bfca800b93f2c432bada29c4e1b9cd34d90db5b33f0869639e19a134e33",
+        "bbda5f8268f9937708e1aafaf79d58e0516c0a6b5d9b0d3ebb1b92cbb968bba8",
+        "ea1e8b16910f0c0d630fef69d4565e6282f91c4bf9b12511835f0c95c05bc1a1",
+        "fbaf5b3d982cca9eb5af921a878e54bc4553d81479e4b1405c01de6290add7c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a103b47302b22563d1feee0d691a64b1e6e148c3ff559c085bb3d9c99d45bd24",
+      "source_jp": "通常行動後、自身の攻撃70％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの23.5％分回復。",
+      "source_sha256": "6b5abfb661dfb10624a1e217337a9b87282562047d6825d09471a3ae7bbba32e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 70%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 23.5%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "0df92ce3a14dd3aaab3935ab088116e47c3dda0a5c449fc102d331816f3d242c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "3",
+          "23.5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "50acc87c268cec121e002bae1c4f6970a166a711cc5ea97105f66705d31842e8",
+      "source_jp": "通常行動後、自身の攻撃43％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの17％分回復。",
+      "source_sha256": "39d47f1b911de11198e78a6f2f28043b98d76a616d42a0b71fa78db0c9a40de6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 43%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 17%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "1e6e90c07b1404ec1e78a264bab6f3694bee2c8f397d190c54bfd8cdbafe77aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "43",
+          "3",
+          "17"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1d1729554c59356851341492d1a7e3b3378f0375b95c0d8cccc35e7b5dc2f23a",
+      "source_jp": "通常行動後、自身の攻撃51％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの19％分回復。",
+      "source_sha256": "803e128d2b10221cb20e4075b07fa011eb2aba953b73048b3804aad46fc5c1d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 51%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 19%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "2a4b5779ba6ad272084cc11b4e32a8efac54c19865e5c83c2162a8409dec4ad4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "51",
+          "3",
+          "19"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "300b402a9d7413be8362b30f81bf0dd346c98a5d9ea2e3d06400b188f4fbf5c0",
+      "source_jp": "通常行動後、自身の攻撃75％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの25％分回復。",
+      "source_sha256": "b6c23f51862b3cc378fc0f87df327de4de4a763f1b962652a9e215796cddb706",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 75%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 25%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "2f3bc8f173c3e1be68b4514aaf2a6e2a3070ffbeef69b63d0e64fc9f5a05f017"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "3",
+          "25"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "83bafea8bbb8f44acc6be8f0d03031a1833a3d15b7656936529b24aec9cc4b16",
+      "source_jp": "通常行動後、自身の攻撃35％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの15％分回復。",
+      "source_sha256": "e4141ebf51454a03a41840debba1c584a9e7497ba2c5caeb9c5a5809edc3e027",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 35%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 15%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "442176eb3336125d565cf86d7a07108403cce36451926657d77de541e6b6cb14"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "3",
+          "15"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2d2cdd6f53b140db0b05f38307e98b8142cfad6f446a1765f6f9a3c224167c89",
+      "source_jp": "通常行動後、自身の攻撃39％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの16％分回復。",
+      "source_sha256": "da7431c49028c158a5d65fc8737e085eeafbe1b0f05e57054cf564e16bce7d45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 39%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 16%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "48b494bafa01822fc8e2c96a43da5216c557272d7b9c78205c87f90ee60f9ad0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "39",
+          "3",
+          "16"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4dd928e2e0e0529d635e98821a846f4d779d86c30c2a9e769d657d327d72775d",
+      "source_jp": "通常行動後、自身の攻撃60％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの21％分回復。",
+      "source_sha256": "ef17ef38da2a768ead4c1cfe8eabcb9d273177503ff262f2e49426814da93254",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 60%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 21%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "6752a39ce3fe07f594f7a7b11765c229373b6395213b85818210f65e1fe2ef10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "3",
+          "21"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6ca3e11f0b8d7c7a84cdeca2926fd15bfa89faa4890b6a5d74f1a540a9299f22",
+      "source_jp": "通常行動後、自身の攻撃55％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの20％分回復。",
+      "source_sha256": "6d07f7909b0c5f8efc31b013e4932c04a4bebbb2530aea503456c68ce0647085",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 55%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 20%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "c85ecb8b7c71c8c29bc2f5ed2c7ffad1d6dd7aee31ac9b7795e3cc1195222aab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "3",
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eec48ba50a772d3aafdbf3cdb84bb02e95388e78a47e1aea362edd47198be2b4",
+      "source_jp": "通常行動後、自身の攻撃47％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの18％分回復。",
+      "source_sha256": "d038bb342599ec4c9bdb1587e6d43975cc96100a9e8a4f795bdbefaf57db9bae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 47%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 18%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "e30c71f848706f6b3fbf95bae451c14fa87aa18e9ac825740cec1d9614ce58f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "3",
+          "18"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "510dfbf7e7b5bd47af8e5259d8c207c0e91504e17453b38334e43d394afe9b55",
+      "source_jp": "通常行動後、自身の攻撃65％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力3倍。さらに自身の体力を与えたダメージの22％分回復。",
+      "source_sha256": "37510cfa189caec55c86ccd282eb4ecfe80e89bca2be09e635cd995b3ddff944",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12422/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 65%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 3배. 또한 자신의 체력을 가한 피해의 22%만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e2fb30475ac2aac29f3cb1d0e5106ee692b97cfdd5c5e1e077bdc0244e6caedb"
+      ],
+      "observation_refs": [
+        "e49960f4d2813a22e263f042461ad057f1a7554fa32e8608104c68314358bd21"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "3",
+          "22"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,543 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9a96ae72ae48abb3510f676a39b5e0d10a9faa5cc676389371b84a9b0705117f",
+      "source_jp": "戦場のウェイトレス",
+      "source_sha256": "b29fb5a1c7cd401882cb5ea17df4b19d34291bfaa28e6581babb455c1e7f1fb1",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11292/level:1/ability_name",
+        "ability:11292/level:10/ability_name",
+        "ability:11292/level:2/ability_name",
+        "ability:11292/level:3/ability_name",
+        "ability:11292/level:4/ability_name",
+        "ability:11292/level:5/ability_name",
+        "ability:11292/level:6/ability_name",
+        "ability:11292/level:7/ability_name",
+        "ability:11292/level:8/ability_name",
+        "ability:11292/level:9/ability_name"
+      ],
+      "translation_ko": "전장의 웨이트리스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b29fb5a1c7cd401882cb5ea17df4b19d34291bfaa28e6581babb455c1e7f1fb1"
+      ],
+      "observation_refs": [
+        "0c88905af5ddcfaea4070adec9b510b32cd1c5ea18ac2d2d944f1e3ce538936e",
+        "26568ed1f1ceba2b31590b4d40534834babbe793ec0c2d77e3b450055b6fe4c7",
+        "2c89876ffe92330dc49226a0ccd0aa4983f4bd2a2073cde0ec2b5453ad9ac066",
+        "32bda29723993845f26b85fe8f028c2fd638b9e3b7b3ceab559a7374c7310ef2",
+        "7692e9aea63b149a533fbe01293e189fbc18d83e7b5116b48cd4131779f63000",
+        "7cf08215ddd5e6fa9e78c1ce5920d339781d441e92b05596671ab881483f07ff",
+        "89200fbd59e9d65333a7211165d3967a267e5575af3f7b021890cd6396c5c1ea",
+        "aaabd1918abb3f85fd66f13fb613f372288da5703441021557b992d517f20014",
+        "e89b58414fe56dd916d91cc0249a5a74e2bc80d37a7418d5f4abc1d76a7b6f27",
+        "fcc81fac1da21061979bb67ccd8704dfbc2a3fa7125107d01227c6a418203602"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4ce76873a1374a388dfa1fa6a5d5c291b31e29b7dfaf38efe03245950cf323ce",
+      "source_jp": "通常行動後、自身に挑発効果、最大体力10％分の継続回復、8ターン継続。",
+      "source_sha256": "2b888d75bfd3eb0783b4e29f9a0339eace699505b1061116be934f0e1f2ae431",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:4/effect_description",
+        "ability:11292/level:5/effect_description",
+        "ability:11292/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 최대 체력 10％만큼의 지속 회복을 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ab44b4cfd9de708927e2f64bc6d7413b488f14940eaaea1d4b8547ee971e40b1"
+      ],
+      "observation_refs": [
+        "176b70b7b46579dd8cb6ce094d40f7e29b085efb74267fbb93da315c9fe9d99f",
+        "8a1f614d8ad8b5897c4c2862a6f45d620db5025ce72e6b86c66e19c29024d7ef",
+        "b61d06f30d01ae5133a6e6e4b64e6b8f60da552a2f2702ca4f47b24cc046bf69"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7649a3121cba10a43b388ef009c8ca4ca106c0d9362eeb6ac5ca05cfbc36571c",
+      "source_jp": "通常行動後、自身に挑発効果、最大体力20％分の継続回復、8ターン継続。",
+      "source_sha256": "e61738f9c71cc6da88be12946deccb889b0f95e43bf296714773363f5acac38d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 최대 체력 20％만큼의 지속 회복을 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ab44b4cfd9de708927e2f64bc6d7413b488f14940eaaea1d4b8547ee971e40b1"
+      ],
+      "observation_refs": [
+        "a83bfa15173f071ec53b2bfb1f51d83a976ceb7287a2787a3470f88d2653f147"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5dd2600686331cdf42fef7bfa6d5fe3818c6906c37aafc0ab92af32f7091222c",
+      "source_jp": "通常行動後、自身に挑発効果、最大体力5％分の継続回復、8ターン継続。",
+      "source_sha256": "0fea88b34541fead128fc98da135c646a7f03f7fb18ac598985d3349fc634752",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:1/effect_description",
+        "ability:11292/level:2/effect_description",
+        "ability:11292/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 최대 체력 5％만큼의 지속 회복을 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ab44b4cfd9de708927e2f64bc6d7413b488f14940eaaea1d4b8547ee971e40b1"
+      ],
+      "observation_refs": [
+        "6cb4523226ea54e50531c50693a0d9f51334aa081a13a41ad0fc3caf851bca76",
+        "a46a2c0af73a545d447c830b24d5fe61bafe7be76ca45a79d022ceddfd64b59c",
+        "f05ba4599cb94294c0e211c92f432d7b9e47b2423c38e11ecf607a516ac0a000"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fdd3bd84075e63b1e7aa9553524dbef42d9f41ee32ee833d6747c78076891b84",
+      "source_jp": "通常行動後、自身に挑発効果、最大体力15％分の継続回復、8ターン継続。",
+      "source_sha256": "f37950dd473d1eb9c9fadd01a0367e8b07ae91fd06db10ebd47dfcfd5c72b1ac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:7/effect_description",
+        "ability:11292/level:8/effect_description",
+        "ability:11292/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 도발 효과와 최대 체력 15％만큼의 지속 회복을 부여하며, 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ab44b4cfd9de708927e2f64bc6d7413b488f14940eaaea1d4b8547ee971e40b1"
+      ],
+      "observation_refs": [
+        "95d6815f61129bd9858b584519adfe38df6feb02dd91f337eaa95e2335e8cccd",
+        "ce46eaa595063b2f717deeb1c4c4e2b519140c57426f8d3cd810285c241be0d8",
+        "e9e4c58f9f8085da515de0525ad8b47008949a2287bbb519485cf935808672ee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5844296dbeeed877369def7ed2a6230a3cf8962602c482976200af9da2462152",
+      "source_jp": "通常行動後、味方全体の体力を自身の最大体力20％分回復。",
+      "source_sha256": "1060388ea5e3ec4ab959081c6a04f7daf77d4123b6acdaf616a50ca4cd03326d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:1/effect_description",
+        "ability:11292/level:2/effect_description",
+        "ability:11292/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 체력을 자신의 최대 체력 20％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4cc15a0d6b4e67558619ad6dd3a1ea3d99018251c0a74c3c885e542620c0081"
+      ],
+      "observation_refs": [
+        "16fabc557b8aaa406c3ccdd7855f9ba96fe18cd76e852ad02dca2fda5587259a",
+        "4eea22bebe3083397c25f6daf4c5ae9e6bb8e1f6a2e21a424305247435d8e6b3",
+        "97bef8704390bef1b029d03b00909cce15f6823cb1707c6a7b3b30ff0964066b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "294102409084deab1a739a2af47e0d139c4e9900c24e18ef4c92e2b671125580",
+      "source_jp": "通常行動後、味方全体の体力を自身の最大体力30％分回復。",
+      "source_sha256": "eb0edcfdf6e5bcf2a36107dcd7982e5c9d79b2dbde99c9ca69ece6816451e226",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:4/effect_description",
+        "ability:11292/level:5/effect_description",
+        "ability:11292/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 체력을 자신의 최대 체력 30％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4cc15a0d6b4e67558619ad6dd3a1ea3d99018251c0a74c3c885e542620c0081"
+      ],
+      "observation_refs": [
+        "182f90472246a1e7c64d56248def6af3093584f8c6a9d1760bc4eb128933a723",
+        "3325e8e2c1221782f7ff58869d30f1fd272bbfbc10f0ec6e52e633cb73c438b5",
+        "77116245ef5228c1b46acef1702577d7fa79710d304be19b7f2130ba2166f569"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "10ba7c90539ee0c0b3753e617c46975261e5957a3817b592b3c285fe6ba9ad3f",
+      "source_jp": "通常行動後、味方全体の体力を自身の最大体力50％分回復。",
+      "source_sha256": "0a8354a5000567f20cf3db7f4e55c6840a1648e14092d3a30f16a8fb59b19c8b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 체력을 자신의 최대 체력 50％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4cc15a0d6b4e67558619ad6dd3a1ea3d99018251c0a74c3c885e542620c0081"
+      ],
+      "observation_refs": [
+        "b9eaca75b08d080242d11ddd9f0dbed016babb913698eb063c1736a3b1f487a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "230869479120add769f8407574c8fc3ff6389469d380bcd9a64e7850a2b6b451",
+      "source_jp": "通常行動後、味方全体の体力を自身の最大体力40％分回復。",
+      "source_sha256": "8ba93ec9603eeb7136a23b65c57ce391cd0ba0942bff2d576d82938bcb2ff767",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:7/effect_description",
+        "ability:11292/level:8/effect_description",
+        "ability:11292/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 아군 전체의 체력을 자신의 최대 체력 40％만큼 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b4cc15a0d6b4e67558619ad6dd3a1ea3d99018251c0a74c3c885e542620c0081"
+      ],
+      "observation_refs": [
+        "b31629173ebd8bccedd37f2add7d16ec4501ba0cec347f72579019ba22b3df57",
+        "b6a580e67bd56d66c08f08e56cc64fb5b11cbbfa4874726e9cddee6388e98ce1",
+        "ca243ed3c6cf335124789f9d6e41ec059557f1edff87a247afe6e99f345dd6ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9a241e31d0793aa146370ece0966ca97ff940e292f53e0f8a7f684d8bae4366f",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力80％分の通常追加ダメージ。",
+      "source_sha256": "933985e6c3df9fb30f565e65ad6a01b20a83939ee31166545031929e8c4b28cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 80％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "63c2e6c47f7029b659b36cbd7dd13f4d6e8c8d189767e5ca6f0cb75114aeded8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ca2bd1060f0705ce364a05c0b26d9fd6a2a1a557c86282da9935f59684a0af32",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力44％分の通常追加ダメージ。",
+      "source_sha256": "915d9379488b6067df4b64ce68ede83ccdbc6c38527588362f986a5bcc987909",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 44％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "2191ae1932d327762e8f30279740a91106e6fd5311a8f0f8fe08dec2386730ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a8b33a8bc6d662ee0b8380c5c5ff0d596da64954f6afba6f06190b9189293511",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力48％分の通常追加ダメージ。",
+      "source_sha256": "add5f110cbcb4a25aa2be2c05fe3df0d55faa02e639530dc55653f25ccb044f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 48％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "3aff17be93de2b40ff908c70ae4cb5dbe5b74bd97323ee8a56c1a1b5f56ade46"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "541aefd8bb7b2c1b05c358555ca0da612d05398402e2fdb70f25347128b2db18",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力52％分の通常追加ダメージ。",
+      "source_sha256": "7823cd5827dfb60f7c5ff677f484cd274333adf9a4970b8004b68508332b6b1d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 52％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "51416e42c31704d28367490592cda93efa7c708230ca83853c569214b35daf8c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "52"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f3532abc87b64a852ffcdde418e78bf51cb59c3037182ef5e88850eb7158e2f4",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力56％分の通常追加ダメージ。",
+      "source_sha256": "06a2a07e70b29a577231367ce88c52a134ed925b49760cfd1f1dd6116976d21f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 56％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "76705e4b568bd44a8814041d04519b878fd9cd27fc3b37629d31711e94bb9494"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "56"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aa899f2edf432ee801445a3718df1475927865f2cef4a411397a3ee84bcea1c2",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力60％分の通常追加ダメージ。",
+      "source_sha256": "f638534e34aea32cbc3b114ec66ed0d655388d22147daac618399da175998893",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 60％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "924beeec484889618692ae62cad16d0043fe95417d909e56298cb260629ccba0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a1b1f22eb16f275697591df73eeb39058e946a8d5e371f33accd5b1bbb0227b1",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力70％分の通常追加ダメージ。",
+      "source_sha256": "ffa75f1cc255c37a78c7101d763507a991655b8c7baaaef33c80116bd2db53b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 70％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "92781e8ce253255291d48a26f3b37b47257357d2f0b5b590aa633534afb720b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b160982b799b07d3c3b39fa84ba992abf0834255dcfb3921c0a1a473ccfa3705",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力40％分の通常追加ダメージ。",
+      "source_sha256": "52643a380abf5a7d57001f4b654ee94291931864204101658c075725674866c9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 40％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "9edada7e94a27aa152d81fb6837a4e21dd3fbcd0ef57a96cb405d198806be7c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4557b4f587917d664e6ceeeccfb5a9a21834aa67b9295ee6f389992d380e7a15",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力75％分の通常追加ダメージ。",
+      "source_sha256": "791bbb0be7713369989ec82ca60f91f22b6c2cbc163160e3ba3f45df643be36f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 75％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "bd2d8b5c6bfcea88934a777784e7dac306546bc802bbd5dfd28e7c9504a27810"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f6d71db7214ac87e1f77c67eea10103f9ad9c83f3486aed7ff4399a6d32c8df2",
+      "source_jp": "被ダメージ後、攻撃してきた敵に自身の最大体力65％分の通常追加ダメージ。",
+      "source_sha256": "9f4eab23c5511c3f85f63a7baa7f7fd6dc9faddc8a96bbbcd4e75964c4df105a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11292/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 공격해 온 적에게 자신의 최대 체력 65％만큼의 일반 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfce9a9b5504c63134aa75e4b2087b08d08729360b94b6c2c75b7ab60ec9b933"
+      ],
+      "observation_refs": [
+        "e9f22f9e85e39edc5cfaa1c1106a0e0b2c4970edb65965e2093d649b78f41390"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

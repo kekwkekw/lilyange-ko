@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c3154a130a7d5f320bf2e99ade92d4257254c3db8ec191d314dd324019e8994f",
+      "source_jp": "あなたのための人形劇",
+      "source_sha256": "92fad7a027e22c03c98b799dc95fbc2836cc4ad786247ee274b83eb54559c111",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12421/level:1/ability_name",
+        "ability:12421/level:2/ability_name",
+        "ability:12421/level:3/ability_name",
+        "ability:12421/level:4/ability_name",
+        "ability:12421/level:5/ability_name",
+        "ability:12421/level:6/ability_name"
+      ],
+      "translation_ko": "당신을 위한 인형극",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "92fad7a027e22c03c98b799dc95fbc2836cc4ad786247ee274b83eb54559c111"
+      ],
+      "observation_refs": [
+        "35b80b36f76dd73288aa31c560b920bee21f904adedfe1dd996d88e7ae3e94de",
+        "3bac219760e5b8ddcaae4cb2b464d921bbf0759842b769bb35b9ad1224e504f0",
+        "64c33ce34f23247dd8c976756861bf5d386bd86d0d392acda8bfdd53c18e4a4d",
+        "a1dc48853d470a7d177a9ae396bf7dd29ca69380e91d2421e30ec88be27ff1e1",
+        "baabbcf9680d9c33461a4752fb2c0588d87ed3ca62fa200b8d8f38d7924ecece",
+        "cf6b075de7ab34d2f04d1305c2367a9b74a95465a320c027bd766393430e8930"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d693616f8cc627cf8bf008d7de945fd2879324a98bfaae669beb82871a0b42b5",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃100％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力4倍。対象に気絶効果、6ターン継続、対象が魅了状態の場合、気絶のターン数2倍。\n[クールタイム：32ターン]",
+      "source_sha256": "9bbe75c2c5d6524f3e4670a71a9cef2181c61f710a6578870124b0e61fbc263a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12421/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 또한 대상에게 자신의 공격력 100%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 4배. 대상에게 기절 효과 부여, 6턴 지속, 대상이 매료 상태일 경우 기절 턴 수 2배.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c624a69f3d681a449f1e6fc45f6c02f4688f1e89ad8b8c68bf5c73ef2f4e77de"
+      ],
+      "observation_refs": [
+        "de398712f987e85749c53901371cf54fdb75bd423115d466d52d3aff6a00c4b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "4",
+          "6",
+          "2",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74230561aba37b23810c6b30cce8d03b0284159e39f42f715ae62b0b4ea4fd12",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃80％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力4倍。対象に気絶効果、5ターン継続、対象が魅了状態の場合、気絶のターン数2倍。\n[クールタイム：32ターン]",
+      "source_sha256": "4d5a6a6701fcf7070cf5ad2b7f9f9e692c15aaf12e33c53df49659ab31b60999",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12421/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 또한 대상에게 자신의 공격력 80%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 4배. 대상에게 기절 효과 부여, 5턴 지속, 대상이 매료 상태일 경우 기절 턴 수 2배.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c624a69f3d681a449f1e6fc45f6c02f4688f1e89ad8b8c68bf5c73ef2f4e77de"
+      ],
+      "observation_refs": [
+        "43e7b6ffd02a6462d7df26038fb7195595eb7995a8a7ce76f59065164fdabdb2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "4",
+          "5",
+          "2",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "16ee5a6cd517f4c659f40194c150710b8d6499720084fbdc7bb7118b32d5fc23",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃90％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力4倍。対象に気絶効果、5ターン継続、対象が魅了状態の場合、気絶のターン数2倍。\n[クールタイム：32ターン]",
+      "source_sha256": "aab12cb4a5aa2d0332a2628ba7e722fefeb5499d6dc9abbde92be54720902ea1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12421/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 또한 대상에게 자신의 공격력 90%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 4배. 대상에게 기절 효과 부여, 5턴 지속, 대상이 매료 상태일 경우 기절 턴 수 2배.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c624a69f3d681a449f1e6fc45f6c02f4688f1e89ad8b8c68bf5c73ef2f4e77de"
+      ],
+      "observation_refs": [
+        "638d8e8a59ef2f86dd254de151c87ca8afbcbf5c2e5fb09cf856bc227dd402fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "4",
+          "5",
+          "2",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "942e27ba95265b9de3471b5a4fd5d41563027397b7e6164f3844d716d5e24f11",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃70％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力4倍。対象に気絶効果、4ターン継続、対象が魅了状態の場合、気絶のターン数2倍。\n[クールタイム：32ターン]",
+      "source_sha256": "b24367d6d48a4b129b1f4dcaa2c6c25d8fdee4a2600ffdbc162bc004a28957cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12421/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 또한 대상에게 자신의 공격력 70%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 4배. 대상에게 기절 효과 부여, 4턴 지속, 대상이 매료 상태일 경우 기절 턴 수 2배.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c624a69f3d681a449f1e6fc45f6c02f4688f1e89ad8b8c68bf5c73ef2f4e77de"
+      ],
+      "observation_refs": [
+        "9dd086da8c834ef2bec3a9e7d9383897f2ca53255712fea86e0c2a1e023d2427"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "4",
+          "4",
+          "2",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "816a592a164bd6fb90fb9561e7a0e0cd4fe5c893d5df20e61ae0f31af16c32ef",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃60％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力4倍。対象に気絶効果、4ターン継続、対象が魅了状態の場合、気絶のターン数2倍。\n[クールタイム：32ターン]",
+      "source_sha256": "864d9fc0926bc05cfbaf4c4720576bc6a8aa6998166c2a71e09f1f3c97b01d61",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12421/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 또한 대상에게 자신의 공격력 60%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 4배. 대상에게 기절 효과 부여, 4턴 지속, 대상이 매료 상태일 경우 기절 턴 수 2배.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c624a69f3d681a449f1e6fc45f6c02f4688f1e89ad8b8c68bf5c73ef2f4e77de"
+      ],
+      "observation_refs": [
+        "b3605a409d6082ef42616678ced049eccfc9e9c4c0b4fb37d0f17fa02b6db716"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "4",
+          "4",
+          "2",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e1af77316b070cc9a7a7c3b34503bd316651c0e48ef98d8dddcbeeaca355bcea",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃50％分の通常追加ダメージ、対象が魅了状態の場合、追加ダメージの威力4倍。対象に気絶効果、3ターン継続、対象が魅了状態の場合、気絶のターン数2倍。\n[クールタイム：32ターン]",
+      "source_sha256": "a532056907d6d829ebfe4b7bd568063a7dabcae501c0ad396517bcab9ab4317e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12421/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 또한 대상에게 자신의 공격력 50%만큼의 일반 추가 피해, 대상이 매료 상태일 경우 추가 피해의 위력 4배. 대상에게 기절 효과 부여, 3턴 지속, 대상이 매료 상태일 경우 기절 턴 수 2배.\n[쿨타임: 32턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c624a69f3d681a449f1e6fc45f6c02f4688f1e89ad8b8c68bf5c73ef2f4e77de"
+      ],
+      "observation_refs": [
+        "fac46133dc5b4f6083ff6be531e78b3fae5f6ec7880284fd62f8a9c951fb269e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "4",
+          "3",
+          "2",
+          "32"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "ad083e582a5492897a3e2ea5053d1ae09a665ead903756cf5928422c372fdc87",
+      "source_jp": "隕不壊瑠之（インフェルノ）",
+      "source_sha256": "180e20c686a094637ce7a109fbe2653a1c8020d0beb9a3cecf3680e186a4f14b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14201/level:1/ability_name",
+        "ability:14201/level:2/ability_name",
+        "ability:14201/level:3/ability_name",
+        "ability:14201/level:4/ability_name",
+        "ability:14201/level:5/ability_name",
+        "ability:14201/level:6/ability_name"
+      ],
+      "translation_ko": "인페르노",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "180e20c686a094637ce7a109fbe2653a1c8020d0beb9a3cecf3680e186a4f14b"
+      ],
+      "observation_refs": [
+        "09b18609b25370699876570cf548976ecb1d7cdf8dde810641d8ec84a00bdbfe",
+        "6776d447fe198ba02459ce0894774b4c07434427a1ca6e33ad1f7fb7aed8bafa",
+        "8b5d0e2eca32dfc27bc48df388d35709180394c420a2fa9f5bb5b81dbd8e0a00",
+        "b2c9d0fd7f41638ab2b4882a25a2ffbb76b5992f6d98998aade61f3f1365aa02",
+        "ecd2e5e4e4973f27e1b5341cbf5073124cc2b7a0c02c4a39066e50ddd720c3fe",
+        "fc886844f4403f02501a7672dbe912516c42da53beeda992060b0a1437f37ae8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "34beafae4779299b81e7c164c62c9e9e96b1b97c0b8325222f1d264e83b90275",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の体力を最大体力25％分消費。\n・攻撃対象を中心に9マスの範囲に自身の攻撃120％の追加ダメージ×4。\n・自身に封印を付与。14ターン継続。\n[クールタイム：95ターン]",
+      "source_sha256": "b56e3ec1054f97fae56fd540288a9c1378ce640ac33b5769dd443977e6882723",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14201/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신의 체력을 최대 체력의 25％만큼 소모.\n・공격 대상을 중심으로 9칸 범위에 자신의 공격력 120％의 추가 피해×4.\n・자신에게 봉인을 부여. 14턴 지속.\n[쿨타임: 95턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b9198d3ca6d96871ca2bf7e92db70261853f71a38e53863eae9bfdaba95a725"
+      ],
+      "observation_refs": [
+        "72daa68d610c3fd01d919c41b88f7a97eb8077511df74bcc8211a05be6de8691"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "25",
+          "9",
+          "120",
+          "4",
+          "14",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4976e3aa70b992dd755557f60dcb987eab27d6f456873fabe1964122e5091c1",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の体力を最大体力25％分消費。\n・攻撃対象を中心に9マスの範囲に自身の攻撃85％の追加ダメージ×4。\n・自身に封印を付与。14ターン継続。\n[クールタイム：95ターン]",
+      "source_sha256": "ec5a7174071fe9eee16ccb7ae85771519e4df74080d626e1930f97716877c4e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14201/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신의 체력을 최대 체력의 25％만큼 소모.\n・공격 대상을 중심으로 9칸 범위에 자신의 공격력 85％의 추가 피해×4.\n・자신에게 봉인을 부여. 14턴 지속.\n[쿨타임: 95턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b9198d3ca6d96871ca2bf7e92db70261853f71a38e53863eae9bfdaba95a725"
+      ],
+      "observation_refs": [
+        "367d0a0977ebca31171a1b47e643ff7fc04cab421bf3b650271ff78dac697dbb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "25",
+          "9",
+          "85",
+          "4",
+          "14",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a694f304d6f14ac658dce172b293f0e21191a6f2284e6f6452d84b3e1ba0936d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の体力を最大体力25％分消費。\n・攻撃対象を中心に9マスの範囲に自身の攻撃80％の追加ダメージ×4。\n・自身に封印を付与。14ターン継続。\n[クールタイム：95ターン]",
+      "source_sha256": "b8dd2cd4f4e9f8a6844b41fdc4c38881e3fe92f438941deb483ee0835350c1e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14201/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신의 체력을 최대 체력의 25％만큼 소모.\n・공격 대상을 중심으로 9칸 범위에 자신의 공격력 80％의 추가 피해×4.\n・자신에게 봉인을 부여. 14턴 지속.\n[쿨타임: 95턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b9198d3ca6d96871ca2bf7e92db70261853f71a38e53863eae9bfdaba95a725"
+      ],
+      "observation_refs": [
+        "389137e0233102701f05becbbed41e142b4088c9ca7cec4e1f9708530d9ddb2c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "25",
+          "9",
+          "80",
+          "4",
+          "14",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "38bd0853afbfcad6bed4b737cda1188c3b9dc9da43d45aae27874926005911ad",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の体力を最大体力25％分消費。\n・攻撃対象を中心に9マスの範囲に自身の攻撃95％の追加ダメージ×4。\n・自身に封印を付与。14ターン継続。\n[クールタイム：95ターン]",
+      "source_sha256": "44aa425a3328fc36d969b4d8ae868dcbc24f828e8f1ff5cd2b937c1e489614f7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14201/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신의 체력을 최대 체력의 25％만큼 소모.\n・공격 대상을 중심으로 9칸 범위에 자신의 공격력 95％의 추가 피해×4.\n・자신에게 봉인을 부여. 14턴 지속.\n[쿨타임: 95턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b9198d3ca6d96871ca2bf7e92db70261853f71a38e53863eae9bfdaba95a725"
+      ],
+      "observation_refs": [
+        "c148f0b55ea88ee589551b23851ca38c0beb814d8a5ace783c9c2dc7eee2c346"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "25",
+          "9",
+          "95",
+          "4",
+          "14",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ef45cfe7d5491e1b90ff5eb89b45c096f842e5e1c988cb579fbaf5d47007f58",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の体力を最大体力25％分消費。\n・攻撃対象を中心に9マスの範囲に自身の攻撃100％の追加ダメージ×4。\n・自身に封印を付与。14ターン継続。\n[クールタイム：95ターン]",
+      "source_sha256": "e7f2f905d25369ae3f6b407038e914784ccf3b0c0cd286203df945d32377ac61",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14201/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신의 체력을 최대 체력의 25％만큼 소모.\n・공격 대상을 중심으로 9칸 범위에 자신의 공격력 100％의 추가 피해×4.\n・자신에게 봉인을 부여. 14턴 지속.\n[쿨타임: 95턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b9198d3ca6d96871ca2bf7e92db70261853f71a38e53863eae9bfdaba95a725"
+      ],
+      "observation_refs": [
+        "c9caeff66aec687ff525ad474c59e905d90da5a8cfdd47d4b63882f39eedbb2d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "25",
+          "9",
+          "100",
+          "4",
+          "14",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3de4ae9dc6ad2e1f683256708133c7e7b738625f245d2c292cce5bd90d012900",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の体力を最大体力25％分消費。\n・攻撃対象を中心に9マスの範囲に自身の攻撃90％の追加ダメージ×4。\n・自身に封印を付与。14ターン継続。\n[クールタイム：95ターン]",
+      "source_sha256": "b7698767a700b6f0fb9049fe979ca7f8eac6a9cf114b22e3cb499444a3db12b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14201/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신의 체력을 최대 체력의 25％만큼 소모.\n・공격 대상을 중심으로 9칸 범위에 자신의 공격력 90％의 추가 피해×4.\n・자신에게 봉인을 부여. 14턴 지속.\n[쿨타임: 95턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b9198d3ca6d96871ca2bf7e92db70261853f71a38e53863eae9bfdaba95a725"
+      ],
+      "observation_refs": [
+        "fe7e4a23e69ba3cec68c47b8033b23f91209c6f5a25e6785f68a75aedce57d53"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "25",
+          "9",
+          "90",
+          "4",
+          "14",
+          "95"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

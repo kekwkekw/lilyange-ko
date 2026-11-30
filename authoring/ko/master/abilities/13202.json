@@ -1,0 +1,1061 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9a4e0966ce8cf7ec6c3742eb19dfc53bd512b71342526df6e70369194301abfc",
+      "source_jp": "スパークリング・ステージ",
+      "source_sha256": "a23709c2c9a3e35635257bf37dbf69af491f57516d65580c77ac8ebaf3ea6add",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13202/level:1/ability_name",
+        "ability:13202/level:10/ability_name",
+        "ability:13202/level:2/ability_name",
+        "ability:13202/level:3/ability_name",
+        "ability:13202/level:4/ability_name",
+        "ability:13202/level:5/ability_name",
+        "ability:13202/level:6/ability_name",
+        "ability:13202/level:7/ability_name",
+        "ability:13202/level:8/ability_name",
+        "ability:13202/level:9/ability_name"
+      ],
+      "translation_ko": "스파클링 스테이지",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a23709c2c9a3e35635257bf37dbf69af491f57516d65580c77ac8ebaf3ea6add"
+      ],
+      "observation_refs": [
+        "49080cd66cdcb65f9c6f183efb2a8cb56a1a8c6abb048d1677e1a5e9c32981e1",
+        "4eb785e57124c153def0311187e0ceaa59b9ac0378827d1f1ae2883c71d0c23a",
+        "573ab6ada5f868cb2766e833d94c52d1cd41cae1dd5db88bb24829d3812131c4",
+        "94e0366e929d2d397b5c5b25722b1b1fc3909b3df3b23c67f104fd60a4c572f1",
+        "9a6b0cfec7020099b2ff3cdd6132f6aa7cfdbb1fc6de9625f937ddecd30eac54",
+        "b05d171624c4b160ea64aee797640b1a88dc483c899d633d3084b483679e4c76",
+        "dd7502349b59f37ae5098cba3633e2e601c5d61a5c1d138247ebf63f434a1f72",
+        "e279bc7b3817f1525277c247214f51f668bfa6e5b7fc2077679340bcb572e816",
+        "ee33327acbb6d0d7773897981502a668be933d30a7e6c6ef375b06054563774f",
+        "f44c860e7e8418c3fc8de948bc0d3a3a1fe3418dd22ef0754535478bc02accc6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0e911d05315a93bca374d2e086dcbdf15fb7f23d3475a7a1f9b0ca5bd9f5d1c7",
+      "source_jp": "ラウンド開始前、自身の体力が85％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n7ターン継続。",
+      "source_sha256": "92688a417073a438cf68e2e1aef51b5b5d94df72038d999d24cd9458b6afd706",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 85％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "150033ae482261de76b6b77b1b8c594f1377098e283a1795ec18bdf9766b60af"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a21f2449a3cc60e87cc0c2bb7470a4a6d55922f2f57358637d3925ca909c9ee7",
+      "source_jp": "ラウンド開始前、自身の体力が85％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n6ターン継続。",
+      "source_sha256": "32b5f11af28386617051af1cce4900c22c3c80ae7b41082eae42742ca947a22f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 85％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "21fae200e32077c3dc507f5ef4181920f78bd2edabca1e75fe21a61f3da708ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f81e45ed8dcf1c6bb67c57edca214dae5f18697a86fd0a606d649d1a88627a4",
+      "source_jp": "ラウンド開始前、自身の体力が80％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n8ターン継続。",
+      "source_sha256": "cf4b75a09639de925ad115823aaca8189c454ba3ef2251e2815920b91ee61feb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 80％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "552dd97dae4c65a173887e0d0d0495350443f5bfafba38344cdd70c44c7582d9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5d77992c0f8bd371e9af3b39a6bcd2501cf9e3fe04daabb3ea1c7de3563fed45",
+      "source_jp": "ラウンド開始前、自身の体力が70％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n12ターン継続。",
+      "source_sha256": "277ba0b2110a28606dd6a6c520c1e2456e24d43619531e301736c6d5ff98647e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 70％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n12턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "6f9bb1a8e65f82036b1fc98956aba6cd9f481d48bdaeb83cd3563a9e1c172b90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b1cae0505fd9f262aa7ff02812914bba9d9925d917798f19280b482bb3077fe2",
+      "source_jp": "ラウンド開始前、自身の体力が70％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n11ターン継続。",
+      "source_sha256": "625fdb1dc7d6eb0b369eaeadfcba8b253a5249aefa7fcf9962d54d3f2aa3dc19",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 70％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n11턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "761b853717734e850dbcb48f9d26d7828966d455ac7bbfbf4a98e679a1ff13b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "11"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c6905f88d36a96508f0ecfee43402b28c9924406c0cde6ee9c865cfc70ccca9e",
+      "source_jp": "ラウンド開始前、自身の体力が65％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n14ターン継続。",
+      "source_sha256": "e5f05319a5f9c8f0abd000e8d3f57f600f671915c4734bd17ad38f71c183e3c7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 65％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n14턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "a230c5e78c401b28c20fb5a46341fb65e509991eb06ba216ef7aa4b953aeb884"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7a61d7a33ec68fa057994c659233fe8a555a24fa16d9d9c3db62aee1892a8ff6",
+      "source_jp": "ラウンド開始前、自身の体力が75％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n9ターン継続。",
+      "source_sha256": "0fe12e4f43818d75bb31d498882c993460a05851f16870242a61613e127bdc4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 75％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n9턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "c8673ec46d754acd0c7b460108f8b733f891af3b569715508ead8dcd18085b3e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a5a56f03e3e0fffe403b3c16335af3b56650d42ad6ea5c69d65e0aaa66deace5",
+      "source_jp": "ラウンド開始前、自身の体力が70％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n13ターン継続。",
+      "source_sha256": "00c18cc6b9602692b5aba48493847c2c70287dd164e1370cebced87d1502030c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 70％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n13턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "cbece5ba1f70ce74963b401b81439bc56a66452681575baa532e14cc89057485"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ce2bad789cef86ff5240fa7f68fc531c42d30fb19109cda652ad81a5e0df3ec8",
+      "source_jp": "ラウンド開始前、自身の体力が75％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n10ターン継続。",
+      "source_sha256": "18fd5ee4a602051200f020aeffdfe1bf03bf07ad2704da1ac66d60221981cd5d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 75％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "d7ba2d011d680ad6a71badd82d5204b3a78c0a1bf864204a88d67aafe3dd11d7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3ab8033db29c38db344b5fcf194ebb05efe7e9c656bdcaa015f5b32dc088639",
+      "source_jp": "ラウンド開始前、自身の体力が90％以上の場合、\n味方全体に麻痺、感電の解除効果＆麻痺、感電耐性を付与。\n5ターン継続。",
+      "source_sha256": "b140ee9285cc563d7b2a45ee3eb44e7eda688038cdd4cbe74307e9dd7ea54e98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 체력이 90％ 이상인 경우,\n모든 아군에게 마비 및 감전 해제 효과와 마비 및 감전 내성을 부여.\n5턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "62834841243e835cfa6fbe61c746fc97057d0c40e3ba7b047f94c2fbd989fbbc"
+      ],
+      "observation_refs": [
+        "f3dde075ec161350b6a04ca8038331e5355da5b1fa0f5f45094d218cfc2860b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84dee5db1b5ef4bfc3d7d0b9e91fdab2ee4d97b297ffa225887093727be0e48c",
+      "source_jp": "麻痺耐性+",
+      "source_sha256": "2a3b7784b932a4b8592df0494b0e5b3d48908a404bc4853ecfda48c5f47e213e",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13202/level:1/effect_name",
+        "ability:13202/level:10/effect_name",
+        "ability:13202/level:2/effect_name",
+        "ability:13202/level:3/effect_name",
+        "ability:13202/level:4/effect_name",
+        "ability:13202/level:5/effect_name",
+        "ability:13202/level:6/effect_name",
+        "ability:13202/level:7/effect_name",
+        "ability:13202/level:8/effect_name",
+        "ability:13202/level:9/effect_name"
+      ],
+      "translation_ko": "마비 내성+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2a3b7784b932a4b8592df0494b0e5b3d48908a404bc4853ecfda48c5f47e213e"
+      ],
+      "observation_refs": [
+        "2c7ef99ea41e2c4977ad0fb0deccc531c2ed2aea4ceda44aa255a30d1d0f59ab",
+        "350bc7a7ace35ff506e989bef1c0d791db7cfd6455bd4d51c0d825db3e2224a0",
+        "374d2a33b034010da9b9eb61524b66ba7d11766c2685cf1e732959df4f73f3f0",
+        "389d5f7a268efc398812a8c1a0a27a7bb84da8e9e8c0a0d5166b7537e178b765",
+        "928a1e1e46edbc2e55da332a9c1e22557f44c0daa5ff9a6faab29d6023a4623c",
+        "a60d9bab849d7c3154e2bf7c8db5567faa15cbd812a20bdb6c8defd8209a446b",
+        "c98c6d2203ba2be7fe1a6befd53a8440ab75a78a68070c79c2122c0b0789ba3f",
+        "cd6887cac5d75ee3ff3b5d903d8b37bbe4ed9167ccfafb1b09051c3bc016e465",
+        "d85207313ddf6b3e6c5a0c28b46223a37c745fef18a118d500ea2d2b4ea8cdcf",
+        "d88fd22967a0d5e3d0ed0ceb77c2a16fa368a2a1ef988361cb953e1cd5842555"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0785dbaa1cfa9cb8d59a1bb26d4089e5ce78e13d042c120a13023c848b0c8093",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃7.5％分の感電を付与。3ターン継続。\n被ダメージ後、対象に麻痺を付与。2ターン継続。",
+      "source_sha256": "a01e8a2d575a880af566e92e4bdb702e48906b8d33a3e5f0ed7debe808f79e95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:1/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 7.5％만큼 감전을 부여. 3턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "06636cec87d7caf793b50d4cd892a9720feeebe49fd7ce038f952ed9d49f6b66"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "3",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b55df3adb28285fac90d8cfa416173ec071a86cde784bec19131452fa334eec",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃9.5％分の感電を付与。4ターン継続。\n被ダメージ後、対象に麻痺を付与。2ターン継続。",
+      "source_sha256": "ac9ef478d3035da797718b549c2b8ef3e7c3da94e5e2f9259ecfbc3d0216836e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:3/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 9.5％만큼 감전을 부여. 4턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "06fa0078bce6905ce010c8166cfbf2fc292323ce14af212d04222996156ca0f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9.5",
+          "4",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "206a9185a6a905454f6e8276e129c0ae9e3672549404028f4642076dbc2540e4",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃8.5％分の感電を付与。3ターン継続。\n被ダメージ後、対象に麻痺を付与。2ターン継続。",
+      "source_sha256": "4cf118c186dc84218ed1587eecbfbaf9b3e59b839c77944cde778e859334da16",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:2/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 8.5％만큼 감전을 부여. 3턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "14e1ef83d2866568bdb43bed544e946ad1a2231778c2fd723507c4983b531fda"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "3",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "832dbddd960c048d892558624602741001e5dd30de5321ebae69061f87311966",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃15％分の感電を付与。7ターン継続。\n被ダメージ後、対象に麻痺を付与。5ターン継続。",
+      "source_sha256": "ecc5d6aac57ad271717c85d19adf090c0bdc3dd764761a82ba6d239bd805e82f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:10/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 15％만큼 감전을 부여. 7턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 5턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "402dcff19e52867a901da18bafddc8aac2f4f9a6cafb66f228d6831e67bcb529"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "7",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f15ae5c976a44ac0e49d8b1d0203f669763dfa691c6b5eec03f2145eb18da7d",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃12％分の感電を付与。5ターン継続。\n被ダメージ後、対象に麻痺を付与。3ターン継続。",
+      "source_sha256": "3c451f5b44deed2737e2b6c253fcc36e4b8c98f43cd834b23a24cb203d740812",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:6/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 12％만큼 감전을 부여. 5턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "2ce4ec932036d828f13669442bcda002303673dcb5b6fc3b6d7f8afc03ae2f81"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "5",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b54e5233f4ab213296ba555e45cffebd544a7dc32fe54115b48206be4889ae95",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃14.5％分の感電を付与。6ターン継続。\n被ダメージ後、対象に麻痺を付与。4ターン継続。",
+      "source_sha256": "be5334f8d1240f8b2db2fe6aa4fe448717430835f11e97cfd004965c66e94633",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:9/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 14.5％만큼 감전을 부여. 6턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "339b695911b2716a83309c7bebbe2705d38459ad65e4d815f6d132f6a8eebf32"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14.5",
+          "6",
+          "4"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9bfa2f85a210da4cb3256bdf1294157adb7f2e1e10c9c0e341d75b1eeb369009",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃13％分の感電を付与。6ターン継続。\n被ダメージ後、対象に麻痺を付与。3ターン継続。",
+      "source_sha256": "df6b23aad14a793ecff5e5a3f858ec2b4c672990e6f040320b4726c723b61af4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:7/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 13％만큼 감전을 부여. 6턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "38bb0da426ed87bbb312c525de37ba6bb0640cbbeb773f08a53f680bf266746a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "6",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "da87ff4c97e5e305334b926e8b9ec1f7e512f42511d9869fc6bba0322181b464",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃14％分の感電を付与。6ターン継続。\n被ダメージ後、対象に麻痺を付与。3ターン継続。",
+      "source_sha256": "9b8a8b7d24a3150848c11d0c62cd0d38ead23261f2ca401d8d997ca14e687855",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:8/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 14％만큼 감전을 부여. 6턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "8808e6ab668304febe3fd279699570d6dc87aa9320111c1a88d1977be5c903c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "6",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "85df87aeddb1da3a3447035523f90096fe6a14c52c9be08ab790b4f39ada8bf4",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃10％分の感電を付与。4ターン継続。\n被ダメージ後、対象に麻痺を付与。3ターン継続。",
+      "source_sha256": "46f27790a2b5f007310967b9e898b956e9949884012dc82f53a1cce3915374d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:4/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 10％만큼 감전을 부여. 4턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "db69f70e948acf846b67ca8c8e817d9238ebc786684cfe0db270d36e0485f4ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "4",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5d36f8f1cc93d882fa530d03b7a512553f646183cc351b4d0c5da3da526f63c0",
+      "source_jp": "敵の通常行動後、対象に自身の攻撃11％分の感電を付与。5ターン継続。\n被ダメージ後、対象に麻痺を付与。3ターン継続。",
+      "source_sha256": "e1f46b77eb016815c5fa9dd931851e38f1b5cdb0dc9836719b82a5fa77014409",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:5/effect_description"
+      ],
+      "translation_ko": "적의 일반 행동 후, 대상에게 자신의 공격력 11％만큼 감전을 부여. 5턴 동안 지속.\n피해를 받은 후, 대상에게 마비를 부여. 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4df6315f136be468100a41bdfbcae962597f4bb0e5317857d213796636adb31d"
+      ],
+      "observation_refs": [
+        "ed26ff9d29120d4f928f2476484ada0e3e82d1662ee93422432994c7c4d17692"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "5",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cec758337aef4eda2581308d357bb6ea9ea8ff9b599358515e8e4e7a5a32666a",
+      "source_jp": "感電付与+",
+      "source_sha256": "d942c7a0003304bd7d007a8a4d780577bcdbcd830e8e78ff9e3c09c24bb37327",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13202/level:1/effect_name",
+        "ability:13202/level:10/effect_name",
+        "ability:13202/level:2/effect_name",
+        "ability:13202/level:3/effect_name",
+        "ability:13202/level:4/effect_name",
+        "ability:13202/level:5/effect_name",
+        "ability:13202/level:6/effect_name",
+        "ability:13202/level:7/effect_name",
+        "ability:13202/level:8/effect_name",
+        "ability:13202/level:9/effect_name"
+      ],
+      "translation_ko": "감전 부여+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d942c7a0003304bd7d007a8a4d780577bcdbcd830e8e78ff9e3c09c24bb37327"
+      ],
+      "observation_refs": [
+        "141443481e870653b0eca7b8954930c1e0146f91abe24c350a6bd2c77522f02b",
+        "2a999b905204e129aeb638eb5214757ffbf53c1f2c5571b1b88c81b7ba7aa54d",
+        "2ccdddb94ff09bb3d897ad6b52aae2c80615407ee96336bb1a2928febbcc632f",
+        "43fb93bf29e5187a145e33fe1cec1391937479dca26b8174f3d8a5105347f86a",
+        "6d539b58cf229df754db03cd8039dfeedfda2741139379941fe86b75bc5ba8f8",
+        "8fbf7218dd6ac987ee3656f600655f02ac70a94ac1c7a1bac8f35d5e8c1c74cc",
+        "b2f6d8bc0fdbb963483fb58144f17a0dcf0bc3f7ac75967f8c21e36c7afa0daa",
+        "c151b4af0fc416709ab2caa1d2af8a5a06a5446ca8cf265203df214a7e894f43",
+        "c62446f8529056e2099caff73cb87381dc3710d051cddc8b711fd90fa83fa1e4",
+        "f419def885a45823964bf1f453d2ab8f2c2d1ce41937758e085a234cbbd8db22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4bdf0d7e0ce5263a775cbbfcf5d8077a8cfb8594d7b67e7b05f37eabb52f1b7e",
+      "source_jp": "支援対象に自身のバフの数×7％会心ダメージをアップ。\n(最大200％アップ)\n会心率+38％、対象がストライカーの場合、効果量2倍。すべて9ターン継続。",
+      "source_sha256": "678aeacceee4abb56c71fb03917de57652be1d32b77f0274ce476fbf1b7b17a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:9/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×7％만큼 증가.\n(최대 200％ 증가)\n치명률 +38％, 대상이 스트라이커인 경우 효과량 2배. 모두 9턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "1ca98d388101f99ff7c07ff1f6e08cf70b7bed5ca3477c4265a85b28aea1882b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "200",
+          "38",
+          "2",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3f22f72faf510e543a22182cd64dfe47f11959e7612557a3efe1781bda08477a",
+      "source_jp": "支援対象に自身のバフの数×6％会心ダメージをアップ。\n(最大200％アップ)\n会心率+28％、対象がストライカーの場合、効果量2倍。すべて4ターン継続。",
+      "source_sha256": "c34c6b6b0d6bb51f4780a33b97bcce8f18aa4beb1869e2266e307df3228389de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×6％만큼 증가.\n(최대 200％ 증가)\n치명률 +28％, 대상이 스트라이커인 경우 효과량 2배. 모두 4턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "2300ece45fecc9c86dbd56ea84b758f0968ba8d3714ca82db6c3a664bb8e48a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "200",
+          "28",
+          "2",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "02e33081ea8201b7005c28d3781d8ea9e06319ecc9fb8f3eff9a3d0da644f568",
+      "source_jp": "支援対象に自身のバフの数×5％会心ダメージをアップ。\n(最大200％アップ)\n会心率+20％、対象がストライカーの場合、効果量2倍。すべて1ターン継続。",
+      "source_sha256": "b61eb103c00f30d2f89f4c6304b19da370faf266902a846b0af98f5e8efde428",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×5％만큼 증가.\n(최대 200％ 증가)\n치명률 +20％, 대상이 스트라이커인 경우 효과량 2배. 모두 1턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "3e0b786b77cbe12f807f010dc0533589e70581dae1c0b071fe7792386962a9bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "200",
+          "20",
+          "2",
+          "1"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7f00b08fa40339cd546421d94e26c1a0a3f89c10c423efc07a3be7d8f54aa341",
+      "source_jp": "支援対象に自身のバフの数×6％会心ダメージをアップ。\n(最大200％アップ)\n会心率+30％、対象がストライカーの場合、効果量2倍。すべて5ターン継続。",
+      "source_sha256": "18723b57f17f748f823f71618492028a29e7d01d89c74095631376b1d704ac3f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×6％만큼 증가.\n(최대 200％ 증가)\n치명률 +30％, 대상이 스트라이커인 경우 효과량 2배. 모두 5턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "532fa017eef99bd50e886ae3c95ab7e92dc49470cddea28c8981f41f6437aafe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "200",
+          "30",
+          "2",
+          "5"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "be009c204c42a1d5d9b6ca8c02c9042a49110f39b56d8d039829dd0de3772092",
+      "source_jp": "支援対象に自身のバフの数×5.5％会心ダメージをアップ。\n(最大200％アップ)\n会心率+24％、対象がストライカーの場合、効果量2倍。すべて3ターン継続。",
+      "source_sha256": "a1b3891cc4edb45f93d93ecc4010b875b45d19ca7a9f25b1d3979078287b1027",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×5.5％만큼 증가.\n(최대 200％ 증가)\n치명률 +24％, 대상이 스트라이커인 경우 효과량 2배. 모두 3턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "629e093fb02e96cab08e14c7cc8fbde6e2142a9a246b9aaaa4fb8ee238ceaced"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "200",
+          "24",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9628207a1f0b8527004cbd3b298b59f912302bb62d25da4f18a070ba27cbe9b8",
+      "source_jp": "支援対象に自身のバフの数×7％会心ダメージをアップ。\n(最大200％アップ)\n会心率+36％、対象がストライカーの場合、効果量2倍。すべて8ターン継続。",
+      "source_sha256": "954a837c8ce229ba0d7019ecf358c2e7c4b821bf1fd4a8f60f8879489a904fae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:8/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×7％만큼 증가.\n(최대 200％ 증가)\n치명률 +36％, 대상이 스트라이커인 경우 효과량 2배. 모두 8턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "7dbf893e97cedf3ec637be86474c719bc66748f6cf676c918546c076c737412a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "200",
+          "36",
+          "2",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f4d8a86e680150caae3024d1f9d6f23006b2af05f97a46dca1145f6e0f3b36c2",
+      "source_jp": "支援対象に自身のバフの数×7.5％会心ダメージをアップ。\n(最大200％アップ)\n会心率+40％、対象がストライカーの場合、効果量2倍。すべて10ターン継続。",
+      "source_sha256": "6203d8f7068c89da8ad7df455607beea10073928dc00b16949f97f14f8e4ecbb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:10/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×7.5％만큼 증가.\n(최대 200％ 증가)\n치명률 +40％, 대상이 스트라이커인 경우 효과량 2배. 모두 10턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "a5619c22df79ea181e3646117f17e34a9790263d2d9af17533c0f7b2a9e29b4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "200",
+          "40",
+          "2",
+          "10"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b24a3e5e9c9a2d3bd94d54ac442d29cfa34cff9ab5891a9ebb5826457047f088",
+      "source_jp": "支援対象に自身のバフの数×5.5％会心ダメージをアップ。\n(最大200％アップ)\n会心率+22％、対象がストライカーの場合、効果量2倍。すべて2ターン継続。",
+      "source_sha256": "5fbbe03f5a295ad60934cf39025220aadf5005520069981ec1264bd2eef05b17",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×5.5％만큼 증가.\n(최대 200％ 증가)\n치명률 +22％, 대상이 스트라이커인 경우 효과량 2배. 모두 2턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "a4bdb01771cb84f787c715a7adb023be10dd9277104a447a6f9fba918edee034"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5.5",
+          "200",
+          "22",
+          "2",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "20ad1d730059c18ffffcf0afd8da414f54fd065a860b20e3e1564d76933af4ba",
+      "source_jp": "支援対象に自身のバフの数×6.5％会心ダメージをアップ。\n(最大200％アップ)\n会心率+34％、対象がストライカーの場合、効果量2倍。すべて7ターン継続。",
+      "source_sha256": "502b3466173d54a8e4976c523b78625a2cca1827379cd084580a807ffbd2b580",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:7/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×6.5％만큼 증가.\n(최대 200％ 증가)\n치명률 +34％, 대상이 스트라이커인 경우 효과량 2배. 모두 7턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "ad81163c93134aec5468123fda12b39b4dc505455162ae337ec376053a75d6f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "200",
+          "34",
+          "2",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e005fd9e6f69d81f66ba2e89d19308f1e74214b6f12e2b5a506868f993851073",
+      "source_jp": "支援対象に自身のバフの数×6.5％会心ダメージをアップ。\n(最大200％アップ)\n会心率+32％、対象がストライカーの場合、効果量2倍。すべて6ターン継続。",
+      "source_sha256": "b401144d5242d8320d920cafe79aad216e2f5a0294c483a08fbe54e3f0f56d67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13202/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상의 치명타 피해를 자신의 버프 수×6.5％만큼 증가.\n(최대 200％ 증가)\n치명률 +32％, 대상이 스트라이커인 경우 효과량 2배. 모두 6턴 동안 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "108b1e24dedfa4e04b18e413260363a13ceda276042067327b53bbe21a58fd6a"
+      ],
+      "observation_refs": [
+        "d075aa9e74878dcdeb138cb393fbd90afb74dc412f4297cbc32eabb471a7b4d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "200",
+          "32",
+          "2",
+          "6"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

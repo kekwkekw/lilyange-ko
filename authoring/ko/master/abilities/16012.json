@@ -1,0 +1,1009 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5c5131ae360e9da033400868d04688c850bedde46d289d83ca4bc66c137ea7e8",
+      "source_jp": "参道降ろし",
+      "source_sha256": "32c4739c26fb9426002b10dbf933e044dfbb4fa509428ab660a44f86ae60dae1",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:16012/level:1/ability_name",
+        "ability:16012/level:10/ability_name",
+        "ability:16012/level:2/ability_name",
+        "ability:16012/level:3/ability_name",
+        "ability:16012/level:4/ability_name",
+        "ability:16012/level:5/ability_name",
+        "ability:16012/level:6/ability_name",
+        "ability:16012/level:7/ability_name",
+        "ability:16012/level:8/ability_name",
+        "ability:16012/level:9/ability_name"
+      ],
+      "translation_ko": "참배길 내림",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "32c4739c26fb9426002b10dbf933e044dfbb4fa509428ab660a44f86ae60dae1"
+      ],
+      "observation_refs": [
+        "11cac57ae20b1f30bec18005cbaa366f4fc070b681cc9e0fbc8bcdb6e55e4444",
+        "5b0cfe9f7d8f2f6ef259ca6e861e9108a2a242fc8624d8aae8afe6892cfd616c",
+        "5cb19ff0a590019aa533830de2ea2f44d1fafc70d53ef311501f08c199386e1f",
+        "5d720bb6dadfad3653ad7521cade78d21e1d8e6d17d8aff21ed6bc73dca1f67b",
+        "6f98ff8340bae18f9458e89f519f85315c4f7e6f07f2a47ebb14c6ca4426dce5",
+        "9172ee69b3e6de3e745de44701c25663233cef649de3d9876ac042291438b034",
+        "964f7f0bfe0a23fe8175c548f277556858f7aa9b7574e155255eae73139c9860",
+        "b3e6fc87749b105ebd96e1d5b2b9bed356984429b64a92db368edfddcc3971b2",
+        "cb8d5eadd0ece74defdca875573d9709e695a47347a8a6d9c74ceece621f4aca",
+        "fc9b784edce55bac7844e83053828efc46fe9228e57cbc8caf824c73c7aa1960"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "509120eeefd3b39a4ebbc741bcf05b450e1a717f3223451515be5a3d34be676c",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×85%分のバリアを付与。50ターン継続",
+      "source_sha256": "fe0abe11f96177b904d8fac9dfaf3ee9804e655d5996f3ed8e690dbc9f310e55",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×85%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "236525d68bd3390753cdd2322c82642326e65976f25d516f83ceb82b0a535967"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "aaed97f4ed888eb8b2a0bbda67c55690dc9787d87619d9fe8268bedc982ecf7c",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×100%分のバリアを付与。50ターン継続",
+      "source_sha256": "0364ce68022a9e259414a788569e8df9d0d5f1d9c93ea25aecffe5378c23b4ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×100%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "5fda757e3a4300a6c3c1083dcaa11311be985e479bbd2bd43a60049764f7d5df"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b0b2add218924ae92ab382f1fd5b8027aacd2630806e8f3f4d6489d38b44d03f",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×70%分のバリアを付与。50ターン継続",
+      "source_sha256": "1c80301abba92ff71d4084f42a9fac14cd03209ba4685a8c3f870afd8bbead60",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×70%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "3c1b2e174ff71546a24dee08e3faf0e90254a118970eacebcb82576f7c842b52"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f14a2505656041bccc0477d0e98f355f95cf06bcda1f29264162f56b8111ae8e",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×75%分のバリアを付与。50ターン継続",
+      "source_sha256": "1d864500d7792e84b06a641170d90a803bea59fe678e6ee16044cc23ba95bc8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×75%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "5b03e858061f60b8462aaa58230d249c225759061ec868391ca0a76649689889"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9799ff63f5a4f312deea0e1b4148d800f6a8b6a03ef1582f263796a9e50b8a56",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×80%分のバリアを付与。50ターン継続",
+      "source_sha256": "4bca20619634dc73e4d603d3cc32d3a8f0fa77bc56299b911244caee3ba2f665",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×80%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "5f8af00bcaf0505d9c31fe5e84c663b50860553f905196d61629b289c0fcada8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ccf6bfa440ab75f3aa6c80fa7e4959704169f46009d18b31e1073b85449dfb35",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×90%分のバリアを付与。50ターン継続",
+      "source_sha256": "3b22d3bcaa525a52825d202058a2740247deca4307db92a5b668d95209c001c1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×90%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "8388e8e0710b670ef2059ee6af1fec0ffad5fd4f0dfea0be507a972105d4cd17"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f82db96b5f81fde22d26951c17d2c0ba30f5f7a16198937f6903c6fb531632de",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×65%分のバリアを付与。50ターン継続",
+      "source_sha256": "4065472a3fa9bb87109ae5e039f21b9e7141dd98af69b40c801d2762fefdab4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×65%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "89bea759630caa2bb56f508f0d5220ffd833a40ce8bea15f154373b5eb842c90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b93a0cca0b47fbae57bb571a2e5aa2f3aa27d004ca72efae735b6c9b57b377ea",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×95%分のバリアを付与。50ターン継続",
+      "source_sha256": "3f76350fee5c63583063b83986a043bb97d9d4287388d77f574cdaab86b3baed",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×95%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "c55d6b3f960b4ec76ccdadab3847c8353a091538c643fb1381ea2327ae5d4a8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5bbbeaafc91006586a913e1e4816e81b0dffeddb2cda7550943ffab5188272e4",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×55%分のバリアを付与。50ターン継続",
+      "source_sha256": "5606c7915c0d648b6c0c41017757faacee350d5b09c5603c91a12bbbae762d48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×55%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "e1f7b5f1dcbfbff9da26b686f0206563c0229ea5cf5fd87bd0a219f56beca111"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a5b6d5c1bd9394b31ea3864c0f995d928becf6acb763d0be5c7a011038764cfb",
+      "source_jp": "戦闘開始前、味方全体に対象の最大体力×60%分のバリアを付与。50ターン継続",
+      "source_sha256": "8e6f501254de65676bb81c5d0e9e63b4939ec6c65a73e7d0b133dfda24652a3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 전체에게 대상의 최대 체력×60%만큼의 보호막을 부여. 50턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f495d495f49cc87d92b51c385861c24e77782a3de9274e7fd2aaffd3e2791bd9"
+      ],
+      "observation_refs": [
+        "ed8192da376c8085052407a6b3381e758915348bb48a74c8743e54134474d9b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9f7297ed20bb71f5718c3e37843d0f1673867c6d2e1a83d588f1c32d0b5a6e5a",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×30%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×6%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "940b3b275236202ee6495f9e48e15895e9196301fad25c6a183d04b13c1015ab",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×30%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×6%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "0dc925f3d1c1e162e055ea10dbeda1a1a3ee18bc5320bd1845a21648fb483c27"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "14",
+          "6",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "332dcf157c6124dd170f9f7ff40d003835d0c8a51aebd3fc069f7f652e82225d",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×15%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×3%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "ef028194b3ae9b589cd433531affeea4f05085bb8e2cd3922e91f047af9de8b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×15%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×3%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "362b73df9ea43f7573929cf5744a5c6fda5bd529ea4d5510516fc5e7424f66fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "14",
+          "3",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "59dca5ade3714e0d01672e69096d837aaa6195dcc70642f2d8b640f2cf628c88",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×25%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×5%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "428843b2fc187e9c99d805be39b08cd6fcb3f2c303615541fa0bb6bbc53cb8a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×25%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×5%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "3b4a49c35be266548e80d358c84e183d8b9c7dc0546f5ad6b8088f96fcf38df4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "14",
+          "5",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3dd11f8be33b4569679e77bd34f2f1ac7bb1fef4f5b17f3cf0edb582a7d25a83",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×45%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×9%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "1aec521d89892e3cc498abc921801573f48cf751eb9aa0646299d6f28197f1cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×45%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×9%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "5c002f4cfb798a5f42e07cbd25c77aa7af8f68703b6248ee9c0ff331f6186a10"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "14",
+          "9",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba5f3eb7caf97b2a56b5312ac749cc68c36a4c8f2e98c8bf667b24dc9d2bbf53",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×50%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×10%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "0a1a9f3807831d90b41e033884303a9f06147d5bdfc518ba9506c2877492e922",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×50%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×10%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "faec6a379025053e2eb08c052fb5254dbaa1c9673f12b80f4fe99ffd76df9c08"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "14",
+          "10",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ad5eb85d94806d2adc7625e8600319967109db9988a6bbcd1d11bf7c0a666d8",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×20%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×4%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "67432f018721967ea84e53fa8c1a70151720a15939c1a8b45f97662e6f59862c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×20%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×4%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "5fc51c3cf1dc59584ef4669f9c2685032fa88b2a7f1c9aa0676a54f5fe58d072"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "14",
+          "4",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "41376033241ae17470ee0de44cb9001832ae4178b95b4bd3c12151bbfe2b26ce",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×35%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×7%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "06db90047529d91912a480848ae3d2be2925cded301f07cd8116d3d78b86370c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×35%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×7%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "d0b717626cad00128927d9a6405925bd1ce9c7c396778e4d32ed6b59fc7c13bc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "14",
+          "7",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "77292d1375f3b43c90b6f38e3534d2f849f44f19b9ea22896941d60cfa42ed73",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×10%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×2%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "70af8333ed712940d2cabd469ad72ad1a03a9963716cf0451e0ef5e881420df3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×10%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×2%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "d455aef94706fcbb1121e19feb21580c31a7744cfee67d36fa2b779c1a5bd991"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "14",
+          "2",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "536f57fe10082b51c4ef4e0758566534bcf2da583481ae1cd5d293c3c05ff09b",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×40%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×8%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "6b669f3825227f26f9d4ee5259992d805d1a460700754070fb8efb74b91a3193",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×40%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×8%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "de56091220810cee1ad199e3659be031a1b9c58ccef09567fb9e19f3600e8ab8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "14",
+          "8",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "677708f8868729beb7f9a7123a1d00bc0e726c00994bec6ff534ae62499aafeb",
+      "source_jp": "ラウンド開始前、以下の効果を発動する。\n・味方全体に対象の最大体力×5%の反撃効果を付与。14ターン継続\n・味方全体に対象の最大体力×1%の感電を5ターン付与する反撃効果を付与。14ターン継続",
+      "source_sha256": "99419e9bdd715123482d39ff56b51a3d6524609f256c6e0aa99d29935c1e076e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과를 발동한다.\n・아군 전체에게 대상의 최대 체력×5%의 반격 효과를 부여. 14턴 지속\n・아군 전체에게 대상의 최대 체력×1%의 감전을 5턴 동안 부여하는 반격 효과를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a9c0685e0128df63b876b7f08c9cc0b36c16d20de9e4e106c1e50b888332b12c"
+      ],
+      "observation_refs": [
+        "e21fdb7e1cbeac5464154adf83f2db20b84ecd0b6ee140ea83e3f92740ea0061"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "14",
+          "1",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "643da66e1d9065a90de00919eba3cdcd70cc118c6c87ea09288e8a18abd70dc2",
+      "source_jp": "反撃+",
+      "source_sha256": "f02551e2e96a3817659a446e2597ccbff4bc9b24cf75087d24f9e57420d1ebc8",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:16012/level:1/effect_name",
+        "ability:16012/level:10/effect_name",
+        "ability:16012/level:2/effect_name",
+        "ability:16012/level:3/effect_name",
+        "ability:16012/level:4/effect_name",
+        "ability:16012/level:5/effect_name",
+        "ability:16012/level:6/effect_name",
+        "ability:16012/level:7/effect_name",
+        "ability:16012/level:8/effect_name",
+        "ability:16012/level:9/effect_name"
+      ],
+      "translation_ko": "반격+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f02551e2e96a3817659a446e2597ccbff4bc9b24cf75087d24f9e57420d1ebc8"
+      ],
+      "observation_refs": [
+        "2fdf1e913eedd4465f9dd3f372518687eb1dac39509fd441ec8b1d714fe18c37",
+        "4ad3c9eeae4836c87b5e0966927ea103138251fa6eedd27cbc99d3267852e585",
+        "55687a8fae238d9f26e2cc5a8b910ae5a61ff4576fff4342ad8e4cde559e04d2",
+        "65455c288315f737e8458c24cc486584ed00cb55a9fabe9b4bdaed53c4242043",
+        "676d4a3bd405494ee4045fa0017459a77c0211ef7edd8a628f896a3dde102afb",
+        "73f4bf07823d3a288052d7eb8292ed671eb14a844043af6bce37cbe56c2e1a5c",
+        "814e7cf1ef9218b2f1822bd03f96d4b67aa2d2af09e149a3e3234c27f8d6d06a",
+        "9b91da80f240741988468610e76f5e53588f7270b958b6a59ecf493ba524440e",
+        "c9c9409242e7a38c0208f58dc96d5656dd80ecbcdab8d51bed30e635c9844218",
+        "e8663094ce96e769f9919582234cd16ce200bdc2f5f88bb891295a5f0449197a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "be13cbb46f1f000250c260f552de9cc18648d1ee6fd64c1c6c8540d5821d6072",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+22%。14ターン継続\n・支援対象に18%のダメージカットを付与。14ターン継続",
+      "source_sha256": "5c9cfa8881e4c00f84f6d4ce4e633844501e94f20a19d72b8c745cc4217cab93",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +22%. 14턴 지속\n・지원 대상에게 18%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "1803e04bfe5cc1f1161328f20f4172c3217ca9219a7030dad6b180fc89507974"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "14",
+          "18",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ac0a14bee4b3b41aa999f4d145b2d9aa3d0575fce5cfa7cc53a521e02d15a071",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+30%。14ターン継続\n・支援対象に20%のダメージカットを付与。14ターン継続",
+      "source_sha256": "e1bd48ad1797d455534905839dfb4290e49558f95ffb803a415c629c358d099c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +30%. 14턴 지속\n・지원 대상에게 20%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "1d6f2d17e0a3b1cf0e17ce906c85dcfa528eff393fba62c4ca9c1ca404233d7c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "14",
+          "20",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3cea46bdfa728f0ea2517aedeb839274048b232f1140f715ecad7141c3deccb5",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+26%。14ターン継続\n・支援対象に19%のダメージカットを付与。14ターン継続",
+      "source_sha256": "522e7b520173d96f2d04ff482ee9cb27a2e8df2499612006f0906ae3669133fd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +26%. 14턴 지속\n・지원 대상에게 19%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "1df22849cacbb055c9251e5c7e7c393811f1475917e027b8ce1fb3e50d7c243b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "14",
+          "19",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb690d5a2dcc9d6ff89ee18328f1b63574a65a8a2fdfbf5164c647b2a13d83d3",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+50%。14ターン継続\n・支援対象に25%のダメージカットを付与。14ターン継続",
+      "source_sha256": "a67abf11ac9d7561b885030f440781906c23b9387dd8694680ee41ca875b9595",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +50%. 14턴 지속\n・지원 대상에게 25%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "bae87fdc6492d3d29c47a4f393645101ec5769c260defc78d2376cefef893e24"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "14",
+          "25",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "295285ed486a2a338725b4c6eb1c797646fd676893cd90b341bfe162da361aa5",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+42%。14ターン継続\n・支援対象に23%のダメージカットを付与。14ターン継続",
+      "source_sha256": "dfec7b220b0ec1875953c971f376f82c86f8bf28fb0dd5c1e3ae3d564c64f3d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +42%. 14턴 지속\n・지원 대상에게 23%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "6e345afea723042a656701342b65056404fb54adbc00a7a02201583d973eeaef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42",
+          "14",
+          "23",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d822fbe65945a2dbeab845abe7e194bc03e3bad1e6c0077bf6d8bc8a5c1dcb96",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+46%。14ターン継続\n・支援対象に24%のダメージカットを付与。14ターン継続",
+      "source_sha256": "a9da7654c4f382eacee7463eef7866cb4b940f7a1ebf1ce2619ba8347c9af47b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +46%. 14턴 지속\n・지원 대상에게 24%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "71a6ee8d30657313be495d290ea7af9f281c1c342f7a4c8fb57d768569e41aed"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "46",
+          "14",
+          "24",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "69afb527633fdfad02605c104d9dc33353316e113210db3322aa1b8de8dbea09",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+34%。14ターン継続\n・支援対象に21%のダメージカットを付与。14ターン継続",
+      "source_sha256": "8db53a9fee2fdd32b8ce3006e57ba6e92fae70c5258a81e8c20d4d5a1b32863a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +34%. 14턴 지속\n・지원 대상에게 21%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "88a772f294d72bfd95b241f5c631616d3a196b208692d0733ace2a40e7c8bebe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "34",
+          "14",
+          "21",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a52a47ce4360f14728b758700d457a6b55fd85ccc44f252a26ab49f28bb84dd",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+38%。14ターン継続\n・支援対象に22%のダメージカットを付与。14ターン継続",
+      "source_sha256": "a1f49935417348c37126b34cb43ec2c2e63b5d8e074f0073b136d5dd2d6b93c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +38%. 14턴 지속\n・지원 대상에게 22%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "afe26bcb38fcfd1dcf2a90030c345bcb5ffdda126f3d0944d40ccb1cbb4bc1c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "14",
+          "22",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1db1f78169384951b475bef0a6e932fabcf2cd49e9d8f310d12c4a2ad95c0622",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+18%。14ターン継続\n・支援対象に17%のダメージカットを付与。14ターン継続",
+      "source_sha256": "739e1edd936c280f73d4b5d4a4ec85010291bbce2b9fc065140b3db4f47317bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +18%. 14턴 지속\n・지원 대상에게 17%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "db20bfb3aeec02536a85abfa4b53bcf16a07ec0b83608f2fee589cd03fd735e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "14",
+          "17",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "237b2a86082388ae9a7b766170f29dcb600d5c732d3c9aee3a92f5b5d4c095dc",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・支援対象の与ダメージ+14%。14ターン継続\n・支援対象に16%のダメージカットを付与。14ターン継続",
+      "source_sha256": "062525f3fd790c39776402f453e482a95f4eeda507923aee0953c12ecb641a44",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16012/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・지원 대상이 주는 피해 +14%. 14턴 지속\n・지원 대상에게 16%의 피해 감소를 부여. 14턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7005ccfd6cee7f4ee02d69bf53164c7542f0f891a9a18c768163d968d64680e1"
+      ],
+      "observation_refs": [
+        "e79ed9d53ffbbd3a41071b9919f1fb1fab7a16a3fbf3150308ce13cf89bf9fc2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "14",
+          "16",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

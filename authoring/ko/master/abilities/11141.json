@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2efdb2c9baac48d107fe711121d3d6be43a2a41c683fa67978491598ff51e447",
+      "source_jp": "エストディア・シエンプレ",
+      "source_sha256": "ef30df32e6fa3989c1b066eb1fa41506235e9426c04488e7a9a208f0a80b38a0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11141/level:1/ability_name",
+        "ability:11141/level:2/ability_name",
+        "ability:11141/level:3/ability_name",
+        "ability:11141/level:4/ability_name",
+        "ability:11141/level:5/ability_name",
+        "ability:11141/level:6/ability_name"
+      ],
+      "translation_ko": "에스토디아·시엠프레",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef30df32e6fa3989c1b066eb1fa41506235e9426c04488e7a9a208f0a80b38a0"
+      ],
+      "observation_refs": [
+        "6023fff9eeaeead8642559170fc54d74336bfb84fbefe445b204bb15680b4192",
+        "6fbe82acf07eb75c152a2cca9f3ef1428be03da72dd3641e2ea9fe6ab564ea5f",
+        "825a890e7a5bf03fec74308096142cbffd066777fc2c3d0c48aa6b5968f615d9",
+        "96da85677c5dc9f9d03211ef2f0a3025e7c80d75ffc663b8ea4026bc710a457e",
+        "d5b0887097b2f8b9e05a6d0e11836be5f746f23bccfbd65f7da7f0b2624213a1",
+        "e22240eb0a9532a4d89a17149d0275905ce17dc785c6bfa73b920510155017da"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ad720d00b41d6a19c51d9fd368667263a49d75fe45e7a0b688ba7192e4911b76",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに自身の防御+18％、永続、重複可。敵に自身の防御270％分の通常追加ダメージ。\n[クールタイム：20ターン]",
+      "source_sha256": "06b8ed48772b58f684b17f5b741eff5d3bf33196faf5504dce5150e3b078e454",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11141/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼 피해. 추가로 자신의 방어 +18％, 영구 지속, 중첩 가능. 적에게 자신의 방어 270％만큼 일반 추가 피해.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "884a3322bf005177cdd0f41c9fd7a4be9b15d90a343bcdfe1cc23ce463319fc2"
+      ],
+      "observation_refs": [
+        "06e1880465b14f815518f50f0c3cf4f163b92d21bca29b9caa16fd7986820d48"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "18",
+          "270",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "aa46a06272bcb7e3fc105cd19003aa1c01c3ccb5b094f6fe7e2ab78acfe1b74e",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに自身の防御+12％、永続、重複可。敵に自身の防御180％分の通常追加ダメージ。\n[クールタイム：20ターン]",
+      "source_sha256": "238a45b8d32cda39a613d0f93a76d9c2e005a6fedd4b0b009f56fe6201cdb4f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11141/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼 피해. 추가로 자신의 방어 +12％, 영구 지속, 중첩 가능. 적에게 자신의 방어 180％만큼 일반 추가 피해.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "884a3322bf005177cdd0f41c9fd7a4be9b15d90a343bcdfe1cc23ce463319fc2"
+      ],
+      "observation_refs": [
+        "55085beb6600b27d04e2259f48cfa496721187928b984eea7093f517235c90f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "12",
+          "180",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "271e86eb8006d5628c2d296eee3b1656778ff6d7febd5cb8aaabea043400a154",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに自身の防御+20％、永続、重複可。敵に自身の防御300％分の通常追加ダメージ。\n[クールタイム：20ターン]",
+      "source_sha256": "53b1235e74ef31975992ed6f7206fed8624086884b106c0b3f075f7463ba463f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11141/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼 피해. 추가로 자신의 방어 +20％, 영구 지속, 중첩 가능. 적에게 자신의 방어 300％만큼 일반 추가 피해.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "884a3322bf005177cdd0f41c9fd7a4be9b15d90a343bcdfe1cc23ce463319fc2"
+      ],
+      "observation_refs": [
+        "5791b4046d409392d41bc8506bf6f7b3d16113b689100cc636ca6c3cc83ab184"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "20",
+          "300",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "31d3fa9aaa8bb9aaf6ab96a7a092d0297c3c93c6ac1761166ddb67b8cc2a6fb7",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに自身の防御+10％、永続、重複可。敵に自身の防御150％分の通常追加ダメージ。\n[クールタイム：20ターン]",
+      "source_sha256": "e158d8d819cbb9736154a8a60e4c6f40c8ded3510c859503729de7ee5cf96074",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11141/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼 피해. 추가로 자신의 방어 +10％, 영구 지속, 중첩 가능. 적에게 자신의 방어 150％만큼 일반 추가 피해.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "884a3322bf005177cdd0f41c9fd7a4be9b15d90a343bcdfe1cc23ce463319fc2"
+      ],
+      "observation_refs": [
+        "83d65bc74231d70c054700533a2cd5235c63a2dc6271efa96d4f2a1631185a7d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "150",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bfed08c9f46fefbf163ad3b380659e4c88d92fa5a362c4eb08a7cfaaa58cdc8f",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに自身の防御+16％、永続、重複可。敵に自身の防御240％分の通常追加ダメージ。\n[クールタイム：20ターン]",
+      "source_sha256": "d15393f24bbd9d8093acab208709b6d8390540f5e8e8ce956eb32a12567babd2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11141/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼 피해. 추가로 자신의 방어 +16％, 영구 지속, 중첩 가능. 적에게 자신의 방어 240％만큼 일반 추가 피해.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "884a3322bf005177cdd0f41c9fd7a4be9b15d90a343bcdfe1cc23ce463319fc2"
+      ],
+      "observation_refs": [
+        "b975815f3b9941a2c1293f6c7a640ce593a01d6dcfce06552415f1140fb78f94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "16",
+          "240",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9095a1bbcd4f554b6dcd060467dc5116f81183feb8e52b75f308e221198f8b48",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに自身の防御+14％、永続、重複可。敵に自身の防御210％分の通常追加ダメージ。\n[クールタイム：20ターン]",
+      "source_sha256": "b4ac67f2ae0efc5834109bb0f8efc04c98a15138fc9462e68b82ff4d14a4cfd0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11141/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼 피해. 추가로 자신의 방어 +14％, 영구 지속, 중첩 가능. 적에게 자신의 방어 210％만큼 일반 추가 피해.\n[쿨타임: 20턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "884a3322bf005177cdd0f41c9fd7a4be9b15d90a343bcdfe1cc23ce463319fc2"
+      ],
+      "observation_refs": [
+        "ebb49db51e53f3180c8a5d23d7919e1f61844b176f96923e899b847f5d596b82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "14",
+          "210",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

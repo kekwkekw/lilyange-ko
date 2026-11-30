@@ -1,0 +1,1057 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "dc53977ae053755cead9fd8bb5737084495c9115cb889ead09e161cef85f4738",
+      "source_jp": "芽吹きの季節",
+      "source_sha256": "cc6bc0aaf2acb1cb14f777dd9c66b9d636246aaad11f76f5485f1fe56374e6d0",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15072/level:1/ability_name",
+        "ability:15072/level:10/ability_name",
+        "ability:15072/level:2/ability_name",
+        "ability:15072/level:3/ability_name",
+        "ability:15072/level:4/ability_name",
+        "ability:15072/level:5/ability_name",
+        "ability:15072/level:6/ability_name",
+        "ability:15072/level:7/ability_name",
+        "ability:15072/level:8/ability_name",
+        "ability:15072/level:9/ability_name"
+      ],
+      "translation_ko": "싹트는 계절",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cc6bc0aaf2acb1cb14f777dd9c66b9d636246aaad11f76f5485f1fe56374e6d0"
+      ],
+      "observation_refs": [
+        "2ec5354446e9d13b26b66da7adb1d99b6c51993a6653e63873e36f29e7ee49e0",
+        "4bac0cb3b708dbeb4ff915bddcd4b5b3e930f18a56978e64781b44e29afccc0e",
+        "7aaae2ba69115f82e99a7ae9c3926a35329269741436f76fd86ad05a97dd3348",
+        "845686fd80a7cb92ce74dc7d06f7f22285ab12e8a3702295a4760bd659facc82",
+        "8e1b8bef4085a69dd1f9fad4dd33a39b7719220988c6b23c597aa3b20eddb47a",
+        "be5400333ac2fb439d1fa69b208ea8ed9981d458a35696169a036b4a0a07bfde",
+        "c6fcb8f52577abc2e5f852dddc1b184933808674812438325a69d39a936cb3a6",
+        "cf8a86c1796be0880a8a43c33b99509e12ba48ff5907685ea1733fb928aa6708",
+        "e0702aa8bd2532fc6a99ce1d1f7c53d83ee6cb5dffd46a4649450925afc80569",
+        "ea6cd796ce243a01e0dc09475785b0074e52258f3779d1c6af6971e783b93920"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "529dcbc64ed867ec21d601852b602290d3eae2db55f1bed91b477ea412bb2dea",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-10%。14ターン継続\n・敵全体の会心率を-15%。7ターン継続",
+      "source_sha256": "d81be4fd82b0a7c070f31636512000296dec4775b0434626aaf3c1630365594c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:1/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -10%. 14턴 지속\n・적 전체의 치명률 -15%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "1766a50c2d2731d4bdd3051c3261504f3b3a7cac84f4afa7f240a71cdb92e357"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "14",
+          "15",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "383bd533b8563ef4c54aea9796498b3fb07ac33cf36bb09193fc3266c36bb5f4",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-18%。14ターン継続\n・敵全体の会心率を-24%。7ターン継続",
+      "source_sha256": "5be30ebeac76f98f1ad9f859478c102178e0c7bacf223a7118473196d2ab0c16",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:8/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -18%. 14턴 지속\n・적 전체의 치명률 -24%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "198c67879d9541a58cac375589ee9895ad304a5072214f1d76b6d63fd1ca2638"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "18",
+          "14",
+          "24",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7aff253b8756244800db301f54ccfa2f29eb0921775b8e2eff0fac57af18e03",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-14%。14ターン継続\n・敵全体の会心率を-19%。7ターン継続",
+      "source_sha256": "4c3f159c25e0df5f06b87751fb76ba8b5f38ec5c6ac4ead121921910f6b85d91",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:5/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -14%. 14턴 지속\n・적 전체의 치명률 -19%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "3840597edcb03356475dcde6af5fcbc72bafaba394084d91bf31db7ee71b44a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "14",
+          "19",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9108f8ae88013124431933c0ae43460cb53d23e77a4a74fe990540494d3d2dfe",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-22%。14ターン継続\n・敵全体の会心率を-30%。7ターン継続",
+      "source_sha256": "55deb7823440354c2d86fdb2a16b63493d69624df749369da7167eea3185aee7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:10/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -22%. 14턴 지속\n・적 전체의 치명률 -30%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "4fc5b57a3cdaa7595314eae62b3290e5def54b12d3f7fc008fe2ca9d1fb4282e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "22",
+          "14",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1aec32a85e0083738ed3e94d92f05055330ade8431b44152c59bfe3b082bdd43",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-19.5%。14ターン継続\n・敵全体の会心率を-26%。7ターン継続",
+      "source_sha256": "f2594f6efb07996b6540a2b94d8c77d95fd604ffd727937c3fbbb1a05cd20c34",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:9/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -19.5%. 14턴 지속\n・적 전체의 치명률 -26%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "4fcf7190c19e94781854db504e650d2f8dd8d3e0b7db0bf070f7e5bad4525c37"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "19.5",
+          "14",
+          "26",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7dee21751def800b73058d9c79f8c3a071227d11d10ee77aa41965ccca4bd507",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-16.5%。14ターン継続\n・敵全体の会心率を-22%。7ターン継続",
+      "source_sha256": "d8dbefa5b59fd13d948d8afe1a1f4f45bfa3680a3b657a633fa81ea0ab5219f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:7/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -16.5%. 14턴 지속\n・적 전체의 치명률 -22%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "740616c14ac8650be30882df54a1b70fde4f5d4f4233611027b1e212b33c25aa"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "16.5",
+          "14",
+          "22",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "74318be44f4fa70d45a8be0595486d40d503675cd2f01a4e432585e035dc0d9e",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-13%。14ターン継続\n・敵全体の会心率を-18%。7ターン継続",
+      "source_sha256": "1de4cedb300160534bdb625569ed2026778232785335064e7f81027ade30ce83",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:4/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -13%. 14턴 지속\n・적 전체의 치명률 -18%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "7f898bf0c9e00789527f51d9dc4e35cd3d378bb2ed4d694f0af42e46b0c3fa50"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "14",
+          "18",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3e932a6f57d8b379a16516a0286854a2e68592c4e52438e74bfcb3aa8b4a8322",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-11%。14ターン継続\n・敵全体の会心率を-16%。7ターン継続",
+      "source_sha256": "c48ba9cd6bf90080e3dc83ca08e5edb1a62ba930bfcc883cb887151d59909526",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:2/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -11%. 14턴 지속\n・적 전체의 치명률 -16%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "8addbb1461c748547fa6a6bd50caf74e8469d7506b8cb552c2dbb26deac4187e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "14",
+          "16",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "efdea8d36a0c5496496d2a25f630fe6fa58458ed2b5c495d65d51e83d2734333",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-12%。14ターン継続\n・敵全体の会心率を-17%。7ターン継続",
+      "source_sha256": "c757fb678580a8f259dd388563539453e2fc5d7a12568fcccc345673639d013a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:3/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -12%. 14턴 지속\n・적 전체의 치명률 -17%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "91c40dcd9589c8b878e8600f77374e7d310f9266a99e7dfb6681c12ffdfb8355"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "14",
+          "17",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8015b1e31e3b7220a8f89f942d3cac3ff8d27856cd774cb842729b7038cdcd8f",
+      "source_jp": "敵が倒れた時、下記の効果を発動。\n・敵全体の攻撃と防御を-15%。14ターン継続\n・敵全体の会心率を-20%。7ターン継続",
+      "source_sha256": "b68aa8db50f6287d76255c523c06c62a4744c73acb49a5aa70a454ae3ae0c175",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:6/effect_description"
+      ],
+      "translation_ko": "적이 쓰러졌을 때, 아래 효과 발동.\n・적 전체의 공격력과 방어력 -15%. 14턴 지속\n・적 전체의 치명률 -20%. 7턴 지속",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dfe7aeaa08bf032fbb3110a0203f287a8ffcc136f6391b58329a7a1eef33f392"
+      ],
+      "observation_refs": [
+        "e08bca8217145d844b113f1368de9c097f4b130301973d9599c6db37b81cf588"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "14",
+          "20",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4056146c8ac704c510114814faef16b6966db732e2e89b8665ca8718ded1d3bc",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の22％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×6%分アップ。14ターン継続。",
+      "source_sha256": "cdbbad3710cbc1cad7ee095105085353097817cd451a1b28108ef7e4276ac28b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 22％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×6%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "0229c12a284645aec2c917ebcd0fd5c7acd57adcc77b7b6f808d57ea34c59d45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "22",
+          "14",
+          "3",
+          "6",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "488cba0b3ab4c62e1c8260ab396d2a3b455e9c2e96a4dcc152b7d9c872984642",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の20％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×5%分アップ。14ターン継続。",
+      "source_sha256": "dfb982975972b7633015934b975a2a6204e837fca385401c20ec8cf6f6cfc78f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 20％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×5%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "142f3476c0b8c348c21cc339aac7a6b58b3c2bc4b99893e5c0a804d31e7e5aac"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "20",
+          "14",
+          "3",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9c35ae192a80acc434642a3354c7df0dc2937b3f97b8e435f43b4156e5577c68",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の18％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×4%分アップ。14ターン継続。",
+      "source_sha256": "0733a7e82dd17294ff2d73d9fcab9c6f827d5d781677a98f0ede397b4c5d4302",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 18％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×4%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "984c38a5a645ec486cfa9a139ccc3fb77407e488bbfad8f805c0eb2fc793335d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "18",
+          "14",
+          "3",
+          "4",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "279781b8d1c25db10b6bff08418c1189413a0a9b733f59009c417a1e0368b6ac",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の28％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×9%分アップ。14ターン継続。",
+      "source_sha256": "28c21c30af1086a2a1212c56e04198f5eb1d0106c4d2119b8224df3f3cca1678",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 28％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×9%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "9bc3a4baa7ba6987615c66574df3ee9ffd9aa500ea4e8ea8a5a59828f46d72d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "28",
+          "14",
+          "3",
+          "9",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b975ea78e0543c622d24495c35d47fd0e48736da11131a8434f8307e5efbc0ed",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の30％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×10%分アップ。14ターン継続。",
+      "source_sha256": "00e973115c2b5cd0f5af2d15b20197d6f7453c5497bf6fcb4e797d7d984f072b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 30％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×10%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "a5eb4e1e5af9b1320e5af93905923a5cf83d755821251319f8612d6d94946520"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "30",
+          "14",
+          "3",
+          "10",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "20b56d19946eef7787afd94fc420873163eacad2fe0c80297077c1c185da0924",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の16％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×3%分アップ。14ターン継続。",
+      "source_sha256": "5e67bcc06eef50fe7f04d187c09ffc48ed9b0f0edf455c023baa6e5128c3787d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 16％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×3%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "b5aea62efd83df745c9ac8c094f939330417a0df91d2f6efb6a466ecf777af8d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "16",
+          "14",
+          "3",
+          "3",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1056e59722f616bac20a5f79a61997817b5dddc502fe7272577152af851049b7",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の26％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×8%分アップ。14ターン継続。",
+      "source_sha256": "433d772fb31f7cc5b299d84e9bb1b5b74e7543ca544c0512f7973d941b0006e1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 26％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×8%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "c31dc15520b5f0f9258f26ecff69048f9a8d625507734034bef06bd54cfce99c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "26",
+          "14",
+          "3",
+          "8",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "187e888ff84124bfe30b8cf6ee3fbab32cc9ba2cbbcabd6b9838d380fdb48b87",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の24％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×7%分アップ。14ターン継続。",
+      "source_sha256": "c35bffc56e9ecfdd7f1be886ddf5fd6102d30db917e65bb830a8cb903da452eb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 24％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×7%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "cab2c07b62451e6bfa57cf0c74f9a43f8120e0e98b4ffdf49d8f4452ea0bae4a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "24",
+          "14",
+          "3",
+          "7",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb07df701974dd9d8cb03c181e0bb049c0b64bf64df2cab6dc85cbcb7498d09d",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の14％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×2%分アップ。14ターン継続。",
+      "source_sha256": "a361f784fee5278065e8ae7ee0ba906b992505fea162e804b7ae4da7b7273896",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 14％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×2%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "ce9cdaf5e99116976eea315735dec833764cc83df7ffbe2e0812b9a8e9af1cb9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "14",
+          "14",
+          "3",
+          "2",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4cb87e50ccf5130602cb01ba59a14316342a17d1dc32dbf3b5b35e7a58ffad71",
+      "source_jp": "ラウンド開始時、下記の効果を発動。\n・味方の数が6人以上の場合、味方全体に自身の\n　最大体力の12％分のバリアを付与。14ターン継続。(3回まで発動)\n・自身の攻撃と会心率を味方の数×1%分アップ。14ターン継続。",
+      "source_sha256": "00278fe2682bad0130a032ee8aefe6385146eb31ddffe90330f5c49f976dec0b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 시, 아래 효과 발동.\n・아군이 6명 이상일 경우, 아군 전체에 자신의\n　최대 체력 12％만큼의 보호막 부여. 14턴 지속. (3회까지 발동)\n・자신의 공격력과 치명률이 아군 수×1%만큼 증가. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20da3d31c6e0be9ef7af70a68e82153b991253f33ce0757973339cc38e318283"
+      ],
+      "observation_refs": [
+        "fc327f464367516d6a6c27198fc7ac3538628d516dbe6608e94343d2e4967628"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "12",
+          "14",
+          "3",
+          "1",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "91561afbbc4690ce9d32b53b78288b40a392f61bb8812b7b8e57f72bf06e282d",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×9%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃21％分の追加ダメージ×2",
+      "source_sha256": "9c2d146f026e2593b4567b01aa3c7453650062568adf6608fa472e89a36225f8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×9%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 21％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "1a04398dcfda74534c9ca48e526c35eda6c3a602e9d9388278145911fd02abb0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "1",
+          "6",
+          "21",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "062f7ef689dfc192534ea717795c252e4c6a3163f656e87b7f797a797e8f41f9",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×8.5%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃18％分の追加ダメージ×2",
+      "source_sha256": "6560af7407dddff69e535f4b31922d6556ea4d9145c13fb75d240496cb3f2340",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×8.5%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 18％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "2340ee9bbb76b53980b9efb7fec56d1930cddacccb5f0d3f9be94c326a09e6c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "1",
+          "6",
+          "18",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f378e0054a8a7797dafb69e4e6c7f9067a219e333affd5ce3fc802cec002bc0c",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×6.5%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃6％分の追加ダメージ×2",
+      "source_sha256": "8c4c3551d2037d4110f0c7358824c2fa676cb7bc64df4f397c7abff5e2531da9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×6.5%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 6％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "296d7bc00c81c00449df5d13e0f3a5982304a5eef3cd420bcb1bd7d617e64ede"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6.5",
+          "1",
+          "6",
+          "6",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eb96994116ff28f726df23e0ac9d283a175a7061d17a0fc94a23cf74c6ca296f",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×7.5%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃12％分の追加ダメージ×2",
+      "source_sha256": "f3e721ed895d8f785bd93b7d5bb2ccf3feb6e05c690db4584baa4d17d6faa215",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×7.5%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 12％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "3b0ec3502d8edef8954613a32707e7076edd7c1037b658af4e5fb71a672a9e05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "1",
+          "6",
+          "12",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d01524d014a60dfe92b814b27afad3e55af4ebfb6459505cb9c391ce5c67ce09",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×6%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃3％分の追加ダメージ×2",
+      "source_sha256": "6b41d9e6a7997fb11b46f4105558a444a44e08ab5f105248c886d01319d36a57",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×6%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 3％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "3c6034299a3810f647e6a6e45556880e5e86af8ce0a628606fd424334dc1fa99"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "1",
+          "6",
+          "3",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8c96129adc253c569bd87ac260507f999910a13e225c54e373084dce03bd03c9",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×11%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃27％分の追加ダメージ×2",
+      "source_sha256": "dcf4f85c2243761bf8226c6de79f94df25cb3e7db703ea73577105f23bd270ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×11%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 27％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "9533f6ceddb612690ac6bdadefcfeba0118500b63e63533c646ef39a16b05fce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "1",
+          "6",
+          "27",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0812e93b92583b994976eadefa6252ef64294318dc9cd8a0eff8fcd45cd5ccc6",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×12%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃30％分の追加ダメージ×2",
+      "source_sha256": "d8f1844b0b913e1368d110e1ea4e90622ec5d26b93ded04aa98ceef9f5d5904a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×12%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 30％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "9d6c851e34a53fd359e4b904d271140d7d03e9574ada66d651708563e8600e28"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "1",
+          "6",
+          "30",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "192186c3abc68bb1c55d6f141039d85baf9a5c93a0c3998a7b8ad96556c920c2",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×8%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃15％分の追加ダメージ×2",
+      "source_sha256": "6f3711c51cdaf56dab96de016667c03269a88d792660b3392b0bb20992fdc3b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×8%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 15％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "c102369cf5428a82dc565aadafea60b92bef0d21573fdc17486e25fb844a8e90"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "1",
+          "6",
+          "15",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c05057bc462768587961ac41720bf262a46ecb3cceae8c103206ee08e0152c58",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×7%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃9％分の追加ダメージ×2",
+      "source_sha256": "8c8bdb660a3f015e93911fd27aebf25bbce99da9178679827d977c7a997d2044",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×7%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 9％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "cf0309e1471a39355d6c35ab7201036f7c87da28aa8bef054f14b6e9f014419e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "1",
+          "6",
+          "9",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b471666e5eedc0a10a92fc70a722a3cdbce563a56f1a56cd0398d99ee7a7f69e",
+      "source_jp": "通常行動前、下記の効果を発動。\n・自身の会心ダメージを味方の数×10%分アップ。1ターン継続\n通常行動後、味方の数が6人以上の場合、\n味方の数×自身の攻撃24％分の追加ダメージ×2",
+      "source_sha256": "30f065133ecda179d4c8d62f4910894a2549586ff7a28ee098a978e02d7742db",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15072/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 아래 효과 발동.\n・자신의 치명타 피해가 아군 수×10%만큼 증가. 1턴 지속\n일반 행동 후, 아군이 6명 이상일 경우,\n아군 수×자신의 공격력 24％만큼의 추가 피해×2",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa15e7ad8eddf8ca4791113a8161ddf46ee5cb5038106602226e3c212c0d0761"
+      ],
+      "observation_refs": [
+        "fe6e18fba6c8ef6c70b1df5aab11ab78af725ff14a2d0d7cc08b529c750a1dc4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1",
+          "6",
+          "24",
+          "2"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

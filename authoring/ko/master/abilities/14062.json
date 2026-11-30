@@ -1,0 +1,795 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5c3aecda40a82a78a7f45985fc47c6f073ffe80ee306f808fa434dae166219f5",
+      "source_jp": "アライメントリンク",
+      "source_sha256": "acb08805ee8e108377e53d1cbaec75249cfdd02e71eb56ae2fd535dc3a69facb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14062/level:1/ability_name",
+        "ability:14062/level:10/ability_name",
+        "ability:14062/level:2/ability_name",
+        "ability:14062/level:3/ability_name",
+        "ability:14062/level:4/ability_name",
+        "ability:14062/level:5/ability_name",
+        "ability:14062/level:6/ability_name",
+        "ability:14062/level:7/ability_name",
+        "ability:14062/level:8/ability_name",
+        "ability:14062/level:9/ability_name"
+      ],
+      "translation_ko": "얼라인먼트 링크",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "acb08805ee8e108377e53d1cbaec75249cfdd02e71eb56ae2fd535dc3a69facb"
+      ],
+      "observation_refs": [
+        "1455a5c556685a391b59155ab7db593ae33ea887c63467e967e72217f323e456",
+        "1d86e479d1ed682ebc41d6ee26e866417d5f21a403a96b492472adc1d8a583a8",
+        "2dc62d80db6e2b9174a44e94917ff7bc90783dce90a9459bc3f1fdd1ad4e7134",
+        "7dff8c18a36bbea8ac64dd6361e50e5778b89d8fb363ff6a1c4fd0bf6d93180f",
+        "984a118038ba64381d28a8f106a8249627fc61924adae226169e2e8d5ef73e59",
+        "a9d46900a36f6e5e63a09bb4e22f73d8e78c708344b6c9cb40fd593344e86261",
+        "b163867c2b43245a36636524e0074673aabe70a6f878927e5cd04660e508822e",
+        "ba61206387aec694f7462f30b39c2084a5f61aae57253591111f6fab66166f53",
+        "cdeb55eea8befdf8b1911dd7b2f01994e4b179c466d525656eeb28ded375b20c",
+        "ffe2755a7b7958f33c3b035c6760fb62431cfea8b6be2bf161a327c27f1f9f6d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f71a398582e95c43692a7256015be81d1e665e7ebbcf05dc57ce0a7b29ba4ec4",
+      "source_jp": "ターン終了時、自身が沈黙、幻覚、魅了、暗闇、拘束、封印耐性を付与された場合、\n自身以外の味方全体にもその効果を付与する。2ターン継続。",
+      "source_sha256": "7a991dc5146e97b75790577cd77d53454cff5e2a576917747e3e3cbce924628f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:1/effect_description",
+        "ability:14062/level:10/effect_description",
+        "ability:14062/level:2/effect_description",
+        "ability:14062/level:3/effect_description",
+        "ability:14062/level:4/effect_description",
+        "ability:14062/level:5/effect_description",
+        "ability:14062/level:6/effect_description",
+        "ability:14062/level:7/effect_description",
+        "ability:14062/level:8/effect_description",
+        "ability:14062/level:9/effect_description"
+      ],
+      "translation_ko": "턴 종료 시, 자신이 침묵, 환각, 매료, 암흑, 구속, 봉인 내성을 부여받은 경우,\n자신을 제외한 아군 전체에도 해당 효과를 부여한다. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4ba0bc928d9641c2d53b4cf722a763fc2a903669a23ebe7afb14406bf0251906"
+      ],
+      "observation_refs": [
+        "125a9601c9e55ab07f84cf4fe8f31596cfc3b73846988e01ab258b06a7a974a4",
+        "3109d3d2089711e525a81aa45df30af559ace8d4c1bb9a012d0e5f482522196a",
+        "7285798b6cd60f89f0a7eed2cffb367ecfad9f15e32ddd1194d84e89ed6ff6dc",
+        "7701087308283621562f2b217c4e182613c447e0bbb03034d0d519ba2b4679f3",
+        "7c81638226772d776a04b5421725ec9537bf801308e9a222fa9b27d4d8fe6aa6",
+        "9a4c847e28c346f284632433751114c493daa57014f9a616ddc8fa232ba54f1c",
+        "a67e9a4d43636acc8dc85a45a5d59824ede77753beb345bc82e7a91ca4e26c0b",
+        "b7fa860546f20c673844ef9543ebfc2dd11c9050cf4f0802243c3965fb2a5d59",
+        "c642eff230187c80376fb8b1a6e9fdfc543c74bbca297c38d5cd20c4ec61d649",
+        "cf32eb07e04cbee27685ff90a653d5176c0833c8bba6159e8acc8b91c3038c34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f8bda43ccd77d7b64594d375afe48643872e0939bfe0952c0373d95580cfd500",
+      "source_jp": "沈黙耐性",
+      "source_sha256": "67ffe049e67325a4bfa6b566c5ca15cbae3ebfbbc99245cef20ee1d53f764d8f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14062/level:1/effect_name",
+        "ability:14062/level:10/effect_name",
+        "ability:14062/level:2/effect_name",
+        "ability:14062/level:3/effect_name",
+        "ability:14062/level:4/effect_name",
+        "ability:14062/level:5/effect_name",
+        "ability:14062/level:6/effect_name",
+        "ability:14062/level:7/effect_name",
+        "ability:14062/level:8/effect_name",
+        "ability:14062/level:9/effect_name"
+      ],
+      "translation_ko": "침묵 내성",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "67ffe049e67325a4bfa6b566c5ca15cbae3ebfbbc99245cef20ee1d53f764d8f"
+      ],
+      "observation_refs": [
+        "0c25a875fea29b418b80066271ec81ba7ccf7a0fe77d2939fddc460c8ce363da",
+        "17b33cfd2a598202091ae032b6d6bd2861932a5c7caf9b9a5ba75fcde11aabff",
+        "383dfca2a05a13a48278df6626484d281e5715556346b91a453c35dac035c61c",
+        "40b65d3b60f83a8d217c1cce7067c18aceefd34b5e691ac13244a79a2e266895",
+        "6926b9f4166e72a780e9ab1cfbeb322b3192d80a7ff68cca1c80e4f9db52438e",
+        "6d7ffd859b32a8a2d6b124b05108aafc05f4445915f57b60d80906aee712dd3b",
+        "83e6beb4be8837f71dd292ae9e8620ff0b19c81c41d592f07682e6f1fe6e7776",
+        "8ec62d3af4e0fe5a2538e3294c0b1dc59535877d8b10ce932ac50325aefacb66",
+        "a81ab17ec199cd09a5975a1ab0cf9612292013f7582a4f0e1ed331ac924a9316",
+        "e3ea46ed53691323c92932880a5060f129b7fa7b57ac59e8bddef84188f2248f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f1740c2846ae3649e9f8a7e0ed3ce90dd0f06df4661570b03b16451580ecb852",
+      "source_jp": "ラウンド開始前、自身の回避+15％。重複可。40ターン継続。\n自身の回避×300％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "0bac56c89c7a328537789757d2e6084bc7e020b9ede45f7a8de840fc727b66dd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +15％. 중첩 가능. 40턴 지속.\n자신의 회피 ×300％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "daeae0418bb3a013144b900d0eafc9e170960507cfe501e34306d8a73314e3ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "40",
+          "300",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "92ca0309383bd17b13c6521fb03e79ee914c3ca112f4e006f05e4c0c1791dece",
+      "source_jp": "ラウンド開始前、自身の回避+10％。重複可。40ターン継続。\n自身の回避×250％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "52628ecb5b2545a2d69f8ba8f0fbe43a39d1ddc6e561ae333fedc97ca4aa094a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +10％. 중첩 가능. 40턴 지속.\n자신의 회피 ×250％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "383cfe0e264a8c757dcdbe518278fdab017e3fb979078627d760ddc998f33bc3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "40",
+          "250",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d829f0628109134dfb54fdf3c29194a4285a8bf07cfa56f5cf81d95398d7bbcd",
+      "source_jp": "ラウンド開始前、自身の回避+11％。重複可。40ターン継続。\n自身の回避×270％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "0d4fa56f76b37bdc4986495241da5db7cebe8d7696767702c5cb6d7df12a5a82",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +11％. 중첩 가능. 40턴 지속.\n자신의 회피 ×270％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "5c64ca450bedefffcc0a8f3592011e4563f348903e7d9cce573885214feb4fb5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "40",
+          "270",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "527e4ad07560a9fa5a2c55e9697005e80d7d1fed8943b52154661ea6839a6471",
+      "source_jp": "ラウンド開始前、自身の回避+10.5％。重複可。40ターン継続。\n自身の回避×260％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "93737574f8da6b1add9948f02d93d9fe2e2a43d77b48e506c944d40d0e89f005",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +10.5％. 중첩 가능. 40턴 지속.\n자신의 회피 ×260％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "87dfb5f3b85e214d785f18fee7f08d2a5f6ed3b418cf40945c0fa6355925151b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10.5",
+          "40",
+          "260",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "979536fa9ede324f68a4ea3b6adf7096be335a8c088e8158fe53232ef6c15e26",
+      "source_jp": "ラウンド開始前、自身の回避+11.5％。重複可。40ターン継続。\n自身の回避×280％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "77df09efc0040884ec48da7ba02cb0901f1eb393023302c073083c3ef60f4262",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +11.5％. 중첩 가능. 40턴 지속.\n자신의 회피 ×280％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "a0fd36edaca2a6dc74f3e8acc8359e84de2461342cd6463b108e4ffafd699106"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11.5",
+          "40",
+          "280",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "735ffebb95eba87da2ba3fde2b4943268abb13ea36800de3e8df08a5a2e54fa6",
+      "source_jp": "ラウンド開始前、自身の回避+9.5％。重複可。40ターン継続。\n自身の回避×240％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "8309bb053d075a366abacedeaacde70242faeadf6006ea5c38382f8cb9a21822",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +9.5％. 중첩 가능. 40턴 지속.\n자신의 회피 ×240％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "c6f939830722948ee49dcf3e6682e450b5d55ad1780e86b6cc8911f8a44b8c59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9.5",
+          "40",
+          "240",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "29c57e7664a940ad408e525c8efb0cbfa9fe7e8b7b04d65f8915b293a6531d5d",
+      "source_jp": "ラウンド開始前、自身の回避+9％。重複可。40ターン継続。\n自身の回避×230％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "ada2d591464036954f82b1504cc358147688e6691b6f1a10ed159d8ef13501d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +9％. 중첩 가능. 40턴 지속.\n자신의 회피 ×230％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "e89d5cc912349e9d50e1cb85fffaf5ccb413ff7869fa0d5c3e051289d0e978e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "40",
+          "230",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1eabee5017c70fe713a659d5c7d4a3ecca5b38b82ef3eb74bd46931322fb6055",
+      "source_jp": "ラウンド開始前、自身の回避+8.5％。重複可。40ターン継続。\n自身の回避×220％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "e70464fdeec6f21a5486198bbc1044bf5d848cbb9c4b45e87d49e45e89310af4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +8.5％. 중첩 가능. 40턴 지속.\n자신의 회피 ×220％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "f3a910e5852ff55544e351297cc74639b2b4860a11051414d79f131977fd720a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8.5",
+          "40",
+          "220",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3b8a7226944314d84eb90718e4e4856cb3cbc87408907082ed5b040f9204f1b5",
+      "source_jp": "ラウンド開始前、自身の回避+8％。重複可。40ターン継続。\n自身の回避×210％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "84b3a7f54142bfce675becbf8ee9ac4f6aec3d89d5d4c21e5ccfb9ba92bbb710",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +8％. 중첩 가능. 40턴 지속.\n자신의 회피 ×210％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "f4992484675e78784e7390e815773c21cc23b797540da23d075242d455c90cc9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "40",
+          "210",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "16190af2ec8b1314d424b613f6e2b1b4ff7aa106d8259c02384f30068501a6e6",
+      "source_jp": "ラウンド開始前、自身の回避+7.5％。重複可。40ターン継続。\n自身の回避×200％自身の会心ダメージがアップ。14ターン継続。(最大300％アップ)",
+      "source_sha256": "0a5b4d2d6ab28761b8992b18f02536b9d334e4f413000965133ab22b7c3b5312",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 회피 +7.5％. 중첩 가능. 40턴 지속.\n자신의 회피 ×200％만큼 자신의 치명타 피해 증가. 14턴 지속. (최대 300％ 증가)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3868e4e6561da03af3be45337133f78f47a731cb98e8fbcfa62094c3be9d8680"
+      ],
+      "observation_refs": [
+        "f86ceeea94ea3e6ed0e8c98dff2dd0ad410344f4083d364cfb36d3c6db743e55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7.5",
+          "40",
+          "200",
+          "14",
+          "300"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "258b1105a3097be952819476caa668fc9ff584d7e99ec9ce104ec4bce5398bc9",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×75％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "77852f96e609ab1d7972026d392f354c9724afcd98bda39446d791ae2f7b482d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×75％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "02c178f39f1afdd92b5517556c1df0c0257317d0d464550d77e8ace30d29f1ba"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "00a6844bec32874fc8e3b0d09c44d09d2276d8eefe9c4a286e4c4b9bf93bcf1b",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×100％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "5a996f3037e75ba185c0dcaa0ab1f5d86285b84c20e97ad1e76e82767be03a20",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×100％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "b1e2af7838d16ef8c906f948b3a73d0010da3e0f4d9b3fe22e8f62af8546a7bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9a1fb6dd7f63f53a7677e9248181a11030c97aaa1fadfdb3d05ee364cbebf7b8",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×80％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "46a756607cf6b28e4f2a44a4b9bd0fe44c7ce7d2c5fc7437d90a911ec12c0bd5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×80％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "1111b95badbbdbb3b9e38bdbda7e8ddc4b81996db1268d30fb42000d23c96863"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d7fdeb3fc071b1ba6c220e1592bf5838e10c192c9ea012e5bfc5a33cb11de5d",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×60％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "37a5ca2ce0ea7f6779a773eba01c350acd4d1deed2e9227bb750ea2a9204b9f3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×60％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "2ee911ed61eec2419fbd565283be2f6b2e5bb26e4a9d7b8bc93e2ef810afc35b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "932557e15e5f99d7394dd06e5a2395f65df83b6ae8a57fed7241ef5b56ab1d31",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×90％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "9b9b9306597dcb59fe7283b4cfad073e3f4b75a2effcd31323dd5d9ba4b6a254",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×90％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "446f3f83caece8ef14e5cbf6a76568bbd3a28ef5279b5c761dcd2ee46686287a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1f4c73a2a29e0cd0d9624071afea07d3205fe31aa0192b49ae23e5e1a6aff160",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×70％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "dcab6667e07f028fd684286643928c8e475a2c96bd9191400ce1bfab07b7354d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×70％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "64ee8601c1663a7b009df0f6a1f4983da9b5308add9e36bb9a9ad7a04a56f6e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "396de838d8f21b2bd1d7ef7e2842466584f9f42efb7f8e89f3b6bc89cf041dd5",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×65％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "9693538ba009a45716b17d0aca98cd0fc73066ecbd3aaffe616e1851cf1d992f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×65％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "6aa2b01e6624639999369436d6a397028a4022a020e4ccadff9f28657419d3c3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "21fed65ba3354fb68c399de69ec5b41e180fe8b58d5ed16fba6f7d8f5b00ef99",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×50％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "4d8ee80b4e325f695639b26a469d56d01e706b1b1494602d180c17116300ff7a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×50％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "a2fd05a1c9abcc59c05f3c3668c88978f19097a356ece0ddfa7096ea7120e03f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a306a43a0612c6a3f747d11a56bf0a4f255452f661ac41e63fa5115afaca8ddd",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×85％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "55ddb6be56c3ee94bbd999183ec70f6989f811cb536cdb5fd69b7bd36ff97072",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×85％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "ac76278e0be19eae4a9b9ccdc481a20700dfbfc3d3970014b2932009061e0f5f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8019f5e26ed0da7f9b7088cfe4a6d9caf3818c3f280104becb60c2ad483186cc",
+      "source_jp": "通常行動後、自身の回避に応じて攻撃×55％分の追加ダメージ。\n回避が10％毎に+1されていき、上限は5回まで。\n回避が30％以上の場合、攻撃対象のシューターに石化を付与。7ターン継続。",
+      "source_sha256": "8121a8ee8cdf47bc866d6d229f0c9e429a43971b2c7b2d84a06cd45f367d2887",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14062/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 회피에 따라 공격력 ×55％만큼의 추가 피해.\n회피가 10％마다 횟수가 +1씩 증가하며, 상한은 5회까지.\n회피가 30％ 이상인 경우, 공격 대상인 슈터에게 석화 부여. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a8e357623f2860095776626c3f1cb43bc54a37db28ab6c7796f34c2cc65cefda"
+      ],
+      "observation_refs": [
+        "ba29d2513b3da0d9f213e84875b9331581d4e68af228d030b57b7deded54ab92"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "10",
+          "1",
+          "5",
+          "30",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

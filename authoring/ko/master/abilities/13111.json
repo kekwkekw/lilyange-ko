@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "5b0ca538b554559a31be12251a244106a88b21e1c66326f79f96ecf41fc38698",
+      "source_jp": "ミオクローヌス",
+      "source_sha256": "f99c7386c39cb55fa9d59e303587b1ea21e9e2ea834eb8817418c0f3c7fad9eb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13111/level:1/ability_name",
+        "ability:13111/level:2/ability_name",
+        "ability:13111/level:3/ability_name",
+        "ability:13111/level:4/ability_name",
+        "ability:13111/level:5/ability_name",
+        "ability:13111/level:6/ability_name"
+      ],
+      "translation_ko": "미오클로누스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f99c7386c39cb55fa9d59e303587b1ea21e9e2ea834eb8817418c0f3c7fad9eb"
+      ],
+      "observation_refs": [
+        "0964f59f09346792502bc4b93f6e4d912c4922aedcd7a08eaa4f2021ec566afd",
+        "328e20f4deaeb215afcd9c59e834b43b8513f4c6f1af41962f3f2ac95a859d19",
+        "5041ecc42739ba359f0caf48f418872f9d503abb55b838113885627ed09364d1",
+        "6eaf3cc943a70826813f7f8a7dfb87cbe164c92f6fca6a18cd207a6e062dbe08",
+        "8d264efabcb9d20f1cbfb7f027f715444ed9ca3e06fbe8c5bd11b30472905234",
+        "d385f3a58af25c0049eb7ec597b52dd81bc0753a2e1abd33f18035dcd0947e06"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "63f719869320871f08e33a76f19384551a60b2fdcda53b238e0c10871a6bf10f",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n自身のルナフォースの効果発動条件をどれか一つ満たしている場合、 自身の攻撃200％分の固定追加ダメージ。\n自身に高速詠唱を付与。永続。\n対象に気絶効果。6ターン継続。\n[クールタイム：90ターン]",
+      "source_sha256": "66f6fabe96e4b49973e19f5aa34b41c15ba887b9fb745f3b30c317d2a8b33d45",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13111/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n자신의 루나 포스 효과 발동 조건 중 하나라도 충족한 경우, 자신의 공격 200％만큼의 고정 추가 피해.\n자신에게 고속 영창을 부여. 영구 지속.\n대상에게 기절 효과를 부여. 6턴 지속.\n[쿨타임: 90턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1e7f63d3cac44b9802b46f98ba59c59a86d4993e738cd897c0041c03a20ad0b"
+      ],
+      "observation_refs": [
+        "52f88a3f977c9b40b5d611aff1670df8e210fc2a485bf0e07520e20408c1c3c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "6",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c5cece1e3160240a1aff04e16ad2a6f7fe5482a253083c11dce805e4cecb515a",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n自身のルナフォースの効果発動条件をどれか一つ満たしている場合、 自身の攻撃180％分の固定追加ダメージ。\n自身に高速詠唱を付与。永続。\n対象に気絶効果。4ターン継続。\n[クールタイム：90ターン]",
+      "source_sha256": "5449fcc9b6987003b59fa09c8b8db5f6236d2a2f9eb02ac7c75499dbdf7adfb7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13111/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n자신의 루나 포스 효과 발동 조건 중 하나라도 충족한 경우, 자신의 공격 180％만큼의 고정 추가 피해.\n자신에게 고속 영창을 부여. 영구 지속.\n대상에게 기절 효과를 부여. 4턴 지속.\n[쿨타임: 90턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1e7f63d3cac44b9802b46f98ba59c59a86d4993e738cd897c0041c03a20ad0b"
+      ],
+      "observation_refs": [
+        "3efd5b3e69b4079733b27f01260be939a0df2ca89938bb25ebb794535e6a9c68"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "180",
+          "4",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cd639e8ec85bd29535896d75d61697b8b06d76bfb1f9eb7e6f98a0c6b51448b8",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n自身のルナフォースの効果発動条件をどれか一つ満たしている場合、 自身の攻撃170％分の固定追加ダメージ。\n自身に高速詠唱を付与。永続。\n対象に気絶効果。4ターン継続。\n[クールタイム：90ターン]",
+      "source_sha256": "b7fa5df7895dbbd2f50d4b2ae1b39793231fa4323a45bd91e4d8e8f7e704b6a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13111/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n자신의 루나 포스 효과 발동 조건 중 하나라도 충족한 경우, 자신의 공격 170％만큼의 고정 추가 피해.\n자신에게 고속 영창을 부여. 영구 지속.\n대상에게 기절 효과를 부여. 4턴 지속.\n[쿨타임: 90턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1e7f63d3cac44b9802b46f98ba59c59a86d4993e738cd897c0041c03a20ad0b"
+      ],
+      "observation_refs": [
+        "4813ede8c26247f77ec5cb4cf2149dd411453f6ff77fad71ae4a1dabf75a9e5a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "170",
+          "4",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c6b090d8d3c243fb91cf80407b142ea9054ebea4a4523c18fcdf4dbbcb99117c",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n自身のルナフォースの効果発動条件をどれか一つ満たしている場合、 自身の攻撃150％分の固定追加ダメージ。\n自身に高速詠唱を付与。永続。\n対象に気絶効果。3ターン継続。\n[クールタイム：90ターン]",
+      "source_sha256": "f67bce1b831d55008435fbbecd9951ec273ab41818496807905b57aea5aad563",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13111/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n자신의 루나 포스 효과 발동 조건 중 하나라도 충족한 경우, 자신의 공격 150％만큼의 고정 추가 피해.\n자신에게 고속 영창을 부여. 영구 지속.\n대상에게 기절 효과를 부여. 3턴 지속.\n[쿨타임: 90턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1e7f63d3cac44b9802b46f98ba59c59a86d4993e738cd897c0041c03a20ad0b"
+      ],
+      "observation_refs": [
+        "87c9d61c1c6e3c62e46b1431be6c5b4495c13587d4bc6b19d5854cc4a5cbac44"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "150",
+          "3",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "54d9cce6d7a7829476b8eb40bbd28e6fe8e983a20271970bdbecae3c2f5aa5c4",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n自身のルナフォースの効果発動条件をどれか一つ満たしている場合、 自身の攻撃190％分の固定追加ダメージ。\n自身に高速詠唱を付与。永続。\n対象に気絶効果。5ターン継続。\n[クールタイム：90ターン]",
+      "source_sha256": "9385de459ed337691c14e7c0e12da0fa926ce06c3255c962068791d155376c3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13111/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n자신의 루나 포스 효과 발동 조건 중 하나라도 충족한 경우, 자신의 공격 190％만큼의 고정 추가 피해.\n자신에게 고속 영창을 부여. 영구 지속.\n대상에게 기절 효과를 부여. 5턴 지속.\n[쿨타임: 90턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1e7f63d3cac44b9802b46f98ba59c59a86d4993e738cd897c0041c03a20ad0b"
+      ],
+      "observation_refs": [
+        "922c9f6c9129b4a371e9633383fd34cb6f3b5eb9a298c68169926db85f5a2ca3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "190",
+          "5",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "68951f68c65bf3ed6f8e16e050ef197ec6f050836fa9cd09e904c7da277e1c5d",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n自身のルナフォースの効果発動条件をどれか一つ満たしている場合、 自身の攻撃160％分の固定追加ダメージ。\n自身に高速詠唱を付与。永続。\n対象に気絶効果。3ターン継続。\n[クールタイム：90ターン]",
+      "source_sha256": "dc956689f9c6a0692b433aa48b102f0992ada73249abe823c878d020535d62aa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13111/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n자신의 루나 포스 효과 발동 조건 중 하나라도 충족한 경우, 자신의 공격 160％만큼의 고정 추가 피해.\n자신에게 고속 영창을 부여. 영구 지속.\n대상에게 기절 효과를 부여. 3턴 지속.\n[쿨타임: 90턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e1e7f63d3cac44b9802b46f98ba59c59a86d4993e738cd897c0041c03a20ad0b"
+      ],
+      "observation_refs": [
+        "fa488937a06a28afeae87a9a24f7bc7753fe8e1df3a70c701da7a1205e56f45e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "160",
+          "3",
+          "90"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

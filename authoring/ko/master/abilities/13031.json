@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2e88dd607938040b99d19c0c6527d6a2721f011f7751b49b9576dfe3ff880d6e",
+      "source_jp": "オフガード・プリンセス",
+      "source_sha256": "51af54166def3c3c978e9354406b9ef175cf4244ef4568cca6994ec73f78d7df",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13031/level:1/ability_name",
+        "ability:13031/level:2/ability_name",
+        "ability:13031/level:3/ability_name",
+        "ability:13031/level:4/ability_name",
+        "ability:13031/level:5/ability_name",
+        "ability:13031/level:6/ability_name"
+      ],
+      "translation_ko": "오프가드·프린세스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51af54166def3c3c978e9354406b9ef175cf4244ef4568cca6994ec73f78d7df"
+      ],
+      "observation_refs": [
+        "0fc9dc34b374336dcfe509c88892163147c7942514919b33ce9499d6fd67ceee",
+        "386b76d71ed5704801e0c26223f60c7f5af9245f0915f5bf6e5b18427ea72112",
+        "7aba1607ac3029acc1c7628a5015ed4de3f425f14520ceea096f6624d4458662",
+        "83dcb1bc3818758831bbda030a818a4d729a92396ff232b8a6466454097e9644",
+        "a3ecc5afa9ea4b15f9a273603e07974cc17b633e9fba5ea4dc8ff9099c4500ad",
+        "b2861f59d0d029995334d0d9b7f93a70f467299e1a51477fcb9de1ec83cdc904"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1541b9c5705a7d2fbab871734f061922241395036e24db8206a9fab74e378d2d",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃×対象のデバフ数×22.5％分の通常追加ダメージ。自身の現在体力が100％の場合、追加ダメージの回数4倍。\n[クールタイム：24ターン]",
+      "source_sha256": "79268de5a79d18ff81c033819b420dbd9deb903b14a4b894e9a5ef6a4ada8819",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13031/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％의 피해. 추가로 대상에게 자신의 공격력×대상의 디버프 수×22.5％의 일반 추가 피해. 자신의 현재 체력이 100％일 경우, 추가 피해 횟수 4배.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14dd8eb750b82e5f7a4afa856b88868b3ced64f41f885ffd259f00a98f620c7a"
+      ],
+      "observation_refs": [
+        "5e909de790ea8a12ae4aa4d860100fba13e6bc3236c0246bb5bbafad767ea453"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "22.5",
+          "100",
+          "4",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c9c2a144e4119a3951e5610e9c274336f4c7a0e8c75587c47dcb8fc56b902062",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃×対象のデバフ数×25％分の通常追加ダメージ。自身の現在体力が100％の場合、追加ダメージの回数4倍。\n[クールタイム：24ターン]",
+      "source_sha256": "5dc9264377d0f5a53165351d03a4256ad6eb6a4cc122001d81e48ea4f64ded7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13031/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％의 피해. 추가로 대상에게 자신의 공격력×대상의 디버프 수×25％의 일반 추가 피해. 자신의 현재 체력이 100％일 경우, 추가 피해 횟수 4배.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14dd8eb750b82e5f7a4afa856b88868b3ced64f41f885ffd259f00a98f620c7a"
+      ],
+      "observation_refs": [
+        "8db89af954fdbdcaa4f751082ac2b602c09e1e9658f11db2acff9597e502d145"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "25",
+          "100",
+          "4",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a4ac16d88690dca13081179e2745dea6877b4ec08bf3c84579c628051042fc94",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃×対象のデバフ数×15％分の通常追加ダメージ。自身の現在体力が100％の場合、追加ダメージの回数4倍。\n[クールタイム：24ターン]",
+      "source_sha256": "5caa47e8c94045c6ae177053ddd60c6aa8dbe80c3a7664836a5e28595d070629",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13031/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％의 피해. 추가로 대상에게 자신의 공격력×대상의 디버프 수×15％의 일반 추가 피해. 자신의 현재 체력이 100％일 경우, 추가 피해 횟수 4배.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14dd8eb750b82e5f7a4afa856b88868b3ced64f41f885ffd259f00a98f620c7a"
+      ],
+      "observation_refs": [
+        "7de4f73bdcf25eb3d3f90d343c9892b480892b662c03e3817a30370b4b0707c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "15",
+          "100",
+          "4",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee527286833fdefea615acdad83dd51caf501170abef8f171efad5ceb50a93bd",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃×対象のデバフ数×17.5％分の通常追加ダメージ。自身の現在体力が100％の場合、追加ダメージの回数4倍。\n[クールタイム：24ターン]",
+      "source_sha256": "395b5978bc37982838b0e39f35da70365db10720026998494c86361411eeb36b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13031/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％의 피해. 추가로 대상에게 자신의 공격력×대상의 디버프 수×17.5％의 일반 추가 피해. 자신의 현재 체력이 100％일 경우, 추가 피해 횟수 4배.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14dd8eb750b82e5f7a4afa856b88868b3ced64f41f885ffd259f00a98f620c7a"
+      ],
+      "observation_refs": [
+        "e3a9707ec3a7137bb153e90adc8310a1bf99645b8ed2de13b3be8d439d36caf8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "17.5",
+          "100",
+          "4",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6c0f3228c9a5a36198b09d29cd83641effe4cbfc95c8e390d646967d66ab4139",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃×対象のデバフ数×20％分の通常追加ダメージ。自身の現在体力が100％の場合、追加ダメージの回数4倍。\n[クールタイム：24ターン]",
+      "source_sha256": "1c97fb318a232d916f0a382358e18b83954a59394fb8978be35da2d681e5605f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13031/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％의 피해. 추가로 대상에게 자신의 공격력×대상의 디버프 수×20％의 일반 추가 피해. 자신의 현재 체력이 100％일 경우, 추가 피해 횟수 4배.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14dd8eb750b82e5f7a4afa856b88868b3ced64f41f885ffd259f00a98f620c7a"
+      ],
+      "observation_refs": [
+        "ea717698aa07d718e3195aa6fcc5a74c6a36bbb7e68763e0fcbce1cf60ff9328"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "20",
+          "100",
+          "4",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a112fdf6eb12d4b1832ca232d70a36cfed5ec506d0d7fb68a6e1654fddcb8e2a",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃×対象のデバフ数×12.5％分の通常追加ダメージ。自身の現在体力が100％の場合、追加ダメージの回数4倍。\n[クールタイム：24ターン]",
+      "source_sha256": "1bff1f5e85f6722d96d23e7c49bbcaff4efe5af2f33bc8a8874e553ea49b7505",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13031/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％의 피해. 추가로 대상에게 자신의 공격력×대상의 디버프 수×12.5％의 일반 추가 피해. 자신의 현재 체력이 100％일 경우, 추가 피해 횟수 4배.\n[쿨타임: 24턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "14dd8eb750b82e5f7a4afa856b88868b3ced64f41f885ffd259f00a98f620c7a"
+      ],
+      "observation_refs": [
+        "f55b82d97b6a7edcbd236ef113349912def853656a06751c8649b954be3aacde"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "12.5",
+          "100",
+          "4",
+          "24"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8a3dd154959d69e7c8725161e513279b7f3b345685027d19d37d9626d072b059",
+      "source_jp": "アナライゼーション",
+      "source_sha256": "57dbff0fd2fa8f33eaa393da69037d1aa5dbbbc7650c9772f825d7b852653b85",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13311/level:1/ability_name",
+        "ability:13311/level:2/ability_name",
+        "ability:13311/level:3/ability_name",
+        "ability:13311/level:4/ability_name",
+        "ability:13311/level:5/ability_name",
+        "ability:13311/level:6/ability_name"
+      ],
+      "translation_ko": "애널라이제이션",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "57dbff0fd2fa8f33eaa393da69037d1aa5dbbbc7650c9772f825d7b852653b85"
+      ],
+      "observation_refs": [
+        "3a7c85c85fcd850eebd52cff35dcfd958e0632564b7f0c932d04d6a524d9f9a4",
+        "637caab8a61c49949d64b225719ab222dfd6e07bd44b7b18952f4180c898b058",
+        "722de68eb3d0653523ad5af922f8c5f233e04c8deeed516a0563a9fa6d7f41fb",
+        "b3a0c1e014834cd584042362ed4599d961030e46c8bd4f9858f92340990ac9b8",
+        "b7342141b56f144e3c3b6679f85f5a981cf58c7398410f09b7bec5a5c3a910ca",
+        "e8a9222198f3c154baaaa62bc0cb44521d4a40e9d99e7b6db8a6103f72108566"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9b414c5c019de5eb584af6750db09276c07b3db8608992c30828c255c4dd2567",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、敵がいたずらの標的にある場合、敵全体に自身の\n攻撃45％分の貫通追加ダメージ×3。\nさらに、自身に最大体力7％分の継続回復。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "c4fe21d0ac79b0c68741069430af9154663bd030d5442b041eb05f5b1fae8720",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13311/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게 자신의\n공격력 45％만큼의 관통 추가 피해×3.\n또한 자신에게 최대 체력 7％만큼의 지속 회복을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9327888ee53b3b25d118d2e4b02de7ec0e2d53059661d5c8ada49f97f7893a8f"
+      ],
+      "observation_refs": [
+        "35d25f583b7c51ff93b2540b1af5529d8a735e50715e7283d8abf2c6afdfc7ae"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "45",
+          "3",
+          "7",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c446080f3908c327acbd96286dab06b89df1b400743a5e026ac0e6c129eb38d8",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、敵がいたずらの標的にある場合、敵全体に自身の\n攻撃60％分の貫通追加ダメージ×3。\nさらに、自身に最大体力9％分の継続回復。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "0fb103e9335a8241cffd3bdc53a61ac60b08b1030a16908f18742ba9b9970caf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13311/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게 자신의\n공격력 60％만큼의 관통 추가 피해×3.\n또한 자신에게 최대 체력 9％만큼의 지속 회복을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9327888ee53b3b25d118d2e4b02de7ec0e2d53059661d5c8ada49f97f7893a8f"
+      ],
+      "observation_refs": [
+        "6edebcbe464e58150ce178dd4037443b89c09f03a9933ea7ce74de96f1325dc5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "60",
+          "3",
+          "9",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "64260e47896e2e12288d77aa60aed2da63ed621ed8af8754b308a2258848513b",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、敵がいたずらの標的にある場合、敵全体に自身の\n攻撃35％分の貫通追加ダメージ×3。\nさらに、自身に最大体力5％分の継続回復。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "2222120118943984c8653222c6e2ff0581a4c11b94ff3b34eaa7efeec58110e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13311/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게 자신의\n공격력 35％만큼의 관통 추가 피해×3.\n또한 자신에게 최대 체력 5％만큼의 지속 회복을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9327888ee53b3b25d118d2e4b02de7ec0e2d53059661d5c8ada49f97f7893a8f"
+      ],
+      "observation_refs": [
+        "99c6f28f75f363995b77864f747d9de7eb4841eb7d221820b458bb471259b074"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "35",
+          "3",
+          "5",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df5014c0afe7595927c09a1486b514a293672df3650d368fdd00cf2df7606bf5",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、敵がいたずらの標的にある場合、敵全体に自身の\n攻撃30％分の貫通追加ダメージ×3。\nさらに、自身に最大体力4％分の継続回復。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "6fc8caf715cdda9e7c2013a1a11ffc4f47bc51041938de5e4177c230f4ac3cb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13311/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게 자신의\n공격력 30％만큼의 관통 추가 피해×3.\n또한 자신에게 최대 체력 4％만큼의 지속 회복을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9327888ee53b3b25d118d2e4b02de7ec0e2d53059661d5c8ada49f97f7893a8f"
+      ],
+      "observation_refs": [
+        "bf843858ffb1b5d5bdcdfece7d3909fc8277a3bc95279bada1957b7f3e310e81"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "30",
+          "3",
+          "4",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b119cf8b237faa71b1e653c67f25ffee026e4594a7995443303edc11f5bc3ea",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、敵がいたずらの標的にある場合、敵全体に自身の\n攻撃50％分の貫通追加ダメージ×3。\nさらに、自身に最大体力8％分の継続回復。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "97ea10b3ac2fbb7c189a355b48bf4a978dd80c8c5cce701f719dc4217f897e66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13311/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게 자신의\n공격력 50％만큼의 관통 추가 피해×3.\n또한 자신에게 최대 체력 8％만큼의 지속 회복을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9327888ee53b3b25d118d2e4b02de7ec0e2d53059661d5c8ada49f97f7893a8f"
+      ],
+      "observation_refs": [
+        "c95473124f6bc578724fab257ae00a7907bf2c2b12575c2f6d05fd835fb79e05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "3",
+          "8",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "115570d1b023d9434f71e57c1b4f46fd77ecfad56b1839119dd4bdb8bb11a0c2",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、敵がいたずらの標的にある場合、敵全体に自身の\n攻撃40％分の貫通追加ダメージ×3。\nさらに、自身に最大体力6％分の継続回復。14ターン継続。\n[クールタイム：45ターン]",
+      "source_sha256": "2bb9c1fdc81342920fcae4e9a21e2bd27d8a384ef9532b4131635f6f44848d23",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13311/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 적이 장난의 표적으로 지정된 경우, 모든 적에게 자신의\n공격력 40％만큼의 관통 추가 피해×3.\n또한 자신에게 최대 체력 6％만큼의 지속 회복을 부여. 14턴 지속.\n[쿨타임: 45턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9327888ee53b3b25d118d2e4b02de7ec0e2d53059661d5c8ada49f97f7893a8f"
+      ],
+      "observation_refs": [
+        "dc908d48e9cf0096103ad0b9c60c757ac42158ecc95fb780516ae692da12e744"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "40",
+          "3",
+          "6",
+          "14",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

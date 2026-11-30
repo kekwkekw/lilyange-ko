@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "a7ebf61ccba33d86add82b088f4722d22cb81a7a605d432730e0f39b3eee483f",
+      "source_jp": "衆魂の合鍵",
+      "source_sha256": "d6f91013ea144d002d43dea4816c5f5aac4fa26e7d279523e51d983f746dc158",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13181/level:1/ability_name",
+        "ability:13181/level:2/ability_name",
+        "ability:13181/level:3/ability_name",
+        "ability:13181/level:4/ability_name",
+        "ability:13181/level:5/ability_name",
+        "ability:13181/level:6/ability_name"
+      ],
+      "translation_ko": "뭇 영혼의 합열쇠",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0b1898f129e4e01661476bec332e659f7bb934570f9b26599679c66babeb87a8",
+        "27dd426bc5c921e45820e8aa2c8306ae476d9d34f62c5c7ca7142595e29583c4",
+        "2b16ea9ad995352c0a4517c076ee498b8cb85473bc8862db1395c9ed44a1342e",
+        "6199907b15817392a7689e447ac9a51b068811be61585a029b9c572cbc8f88f1",
+        "a3a922ff4a6872ddbdd52d68e25d07de7ac517c7c328ef88c59a080b730199f4",
+        "a86e5dfa5fbc18ca79cd468f902587ea96d3009d8dd61e0e4d08c3f27eebf0bd",
+        "d5617cd13207f43656c4ffee216fffedaaa08df9c9d131bd20bbcc21ee18000f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "eb2e73aa091f49651c5f228a35d7da5d3aa5349e3d0f09882b10f80c41ef73f1",
+      "source_jp": "衆魂の合鍵",
+      "source_sha256": "d6f91013ea144d002d43dea4816c5f5aac4fa26e7d279523e51d983f746dc158",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:13181/level:1/ability_name",
+        "ability:13181/level:2/ability_name",
+        "ability:13181/level:3/ability_name",
+        "ability:13181/level:4/ability_name",
+        "ability:13181/level:5/ability_name",
+        "ability:13181/level:6/ability_name"
+      ],
+      "translation_ko": "뭇 영혼의 합열쇠",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0b1898f129e4e01661476bec332e659f7bb934570f9b26599679c66babeb87a8",
+        "27dd426bc5c921e45820e8aa2c8306ae476d9d34f62c5c7ca7142595e29583c4",
+        "2b16ea9ad995352c0a4517c076ee498b8cb85473bc8862db1395c9ed44a1342e",
+        "6199907b15817392a7689e447ac9a51b068811be61585a029b9c572cbc8f88f1",
+        "a3a922ff4a6872ddbdd52d68e25d07de7ac517c7c328ef88c59a080b730199f4",
+        "a86e5dfa5fbc18ca79cd468f902587ea96d3009d8dd61e0e4d08c3f27eebf0bd",
+        "d5617cd13207f43656c4ffee216fffedaaa08df9c9d131bd20bbcc21ee18000f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fdedfef006bef54b6fe215f8679d30fb48766e947f3f833ff3f9cb899f54b332",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\n自身を除く味方に対象の最大体力10％のダメージを与える。\nその後、味方の数×自身の攻撃50％の追加ダメージ。\n味方のシューターの数×9％会心ダメージがアップ。18ターン継続。\n[クールタイム：44ターン]",
+      "source_sha256": "f2f705eb82c8c721fc7fc9f38a0a852136b129770e4034d840eed87766b5ac6e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13181/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼 피해.\n자신을 제외한 아군에게 대상의 최대 체력 10％만큼 피해를 준다.\n그 후, 아군 수×자신의 공격력 50％만큼 추가 피해.\n아군 슈터 수×9％만큼 치명타 피해 증가. 18턴 동안 지속.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4970dde7cffa4421f372cd2593130992af01bffb01ea9ee894e57c9d44af054"
+      ],
+      "observation_refs": [
+        "37cc92693e993ca3f9fe40936924f277df142c3820c289babaae5f56730f05f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "10",
+          "50",
+          "9",
+          "18",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "80199df15b5c6ca7bacbb6b3e45ede2092020081360106d5d2d5ab96d91a4905",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\n自身を除く味方に対象の最大体力10％のダメージを与える。\nその後、味方の数×自身の攻撃60％の追加ダメージ。\n味方のシューターの数×10％会心ダメージがアップ。20ターン継続。\n[クールタイム：44ターン]",
+      "source_sha256": "2068cae7f07e421a16267f149f23b73e92f28842e83a43f0b3cb581aa00a3958",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13181/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼 피해.\n자신을 제외한 아군에게 대상의 최대 체력 10％만큼 피해를 준다.\n그 후, 아군 수×자신의 공격력 60％만큼 추가 피해.\n아군 슈터 수×10％만큼 치명타 피해 증가. 20턴 동안 지속.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4970dde7cffa4421f372cd2593130992af01bffb01ea9ee894e57c9d44af054"
+      ],
+      "observation_refs": [
+        "5954e4b57645e7bf9433f40d8e0447447c9e018dcc951943dfbce9aaa696e9ad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "10",
+          "60",
+          "10",
+          "20",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2fec09ef05b14a15e104c376774502cdd0c0464ce1a75acb031509e192cc4361",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\n自身を除く味方に対象の最大体力10％のダメージを与える。\nその後、味方の数×自身の攻撃35％の追加ダメージ。\n味方のシューターの数×6％会心ダメージがアップ。12ターン継続。\n[クールタイム：44ターン]",
+      "source_sha256": "70e475923afdaeed75075f2a2edbe4229a05e7b4805693bfd07ea5ce872c51c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13181/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼 피해.\n자신을 제외한 아군에게 대상의 최대 체력 10％만큼 피해를 준다.\n그 후, 아군 수×자신의 공격력 35％만큼 추가 피해.\n아군 슈터 수×6％만큼 치명타 피해 증가. 12턴 동안 지속.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4970dde7cffa4421f372cd2593130992af01bffb01ea9ee894e57c9d44af054"
+      ],
+      "observation_refs": [
+        "8111adfa464f970e6325be91230883877df7ab7ea789f870e1b9ed708c3511ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "10",
+          "35",
+          "6",
+          "12",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e45d574d8eff5400c6cb6ce846dbec0fdee6665ae37c3d5f56509ebdcfe31c62",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\n自身を除く味方に対象の最大体力10％のダメージを与える。\nその後、味方の数×自身の攻撃30％の追加ダメージ。\n味方のシューターの数×5％会心ダメージがアップ。10ターン継続。\n[クールタイム：44ターン]",
+      "source_sha256": "92e1c49b9755719e83ac5bfe6238e7bde52ca50efa9ab25a41745d872537bf1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13181/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼 피해.\n자신을 제외한 아군에게 대상의 최대 체력 10％만큼 피해를 준다.\n그 후, 아군 수×자신의 공격력 30％만큼 추가 피해.\n아군 슈터 수×5％만큼 치명타 피해 증가. 10턴 동안 지속.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4970dde7cffa4421f372cd2593130992af01bffb01ea9ee894e57c9d44af054"
+      ],
+      "observation_refs": [
+        "841fb5498953d860a1b213f0a158a78e68cbf4c7ee027e35b577d088bd88ff2a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "10",
+          "30",
+          "5",
+          "10",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "980b7076bb86e1540e071652c8c3c296bbd7ca60c057168ddcbad9ac9a60aaae",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\n自身を除く味方に対象の最大体力10％のダメージを与える。\nその後、味方の数×自身の攻撃40％の追加ダメージ。\n味方のシューターの数×7％会心ダメージがアップ。14ターン継続。\n[クールタイム：44ターン]",
+      "source_sha256": "bdd1807b43f8ead34767b2c76e8045587458602bbb8683618af3aedaaaf38b87",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13181/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼 피해.\n자신을 제외한 아군에게 대상의 최대 체력 10％만큼 피해를 준다.\n그 후, 아군 수×자신의 공격력 40％만큼 추가 피해.\n아군 슈터 수×7％만큼 치명타 피해 증가. 14턴 동안 지속.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4970dde7cffa4421f372cd2593130992af01bffb01ea9ee894e57c9d44af054"
+      ],
+      "observation_refs": [
+        "8e6cd38dbaa5e1c3601eee60806eb1e2bd3f58b94770da005de72642862dad83"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "10",
+          "40",
+          "7",
+          "14",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "82326dc95778221359986d647be585b729622a12d984a8a5a26cb3f2d12d34da",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\n自身を除く味方に対象の最大体力10％のダメージを与える。\nその後、味方の数×自身の攻撃45％の追加ダメージ。\n味方のシューターの数×8％会心ダメージがアップ。16ターン継続。\n[クールタイム：44ターン]",
+      "source_sha256": "19d7cf1d8c76178fca4883fc1635bb4ceaed0e8cbb56121fdbe9ad01116cc2ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13181/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼 피해.\n자신을 제외한 아군에게 대상의 최대 체력 10％만큼 피해를 준다.\n그 후, 아군 수×자신의 공격력 45％만큼 추가 피해.\n아군 슈터 수×8％만큼 치명타 피해 증가. 16턴 동안 지속.\n[쿨타임: 44턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4970dde7cffa4421f372cd2593130992af01bffb01ea9ee894e57c9d44af054"
+      ],
+      "observation_refs": [
+        "bd92ae6ae43c065e126f09f73c3c67c0c28d5e3d73bac545851523b1423a2d59"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "10",
+          "45",
+          "8",
+          "16",
+          "44"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

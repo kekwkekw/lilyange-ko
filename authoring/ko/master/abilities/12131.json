@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9b1df50f99fa268fe37a2fb3f32c982d85d074bc80f3dcba8e4ed86f2efa941e",
+      "source_jp": "スイート・カスケード",
+      "source_sha256": "9899181b878e7e1b9ed9c4a1354a1cf56d694a3e664488281b455095ba6c0a87",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12131/level:1/ability_name",
+        "ability:12131/level:2/ability_name",
+        "ability:12131/level:3/ability_name",
+        "ability:12131/level:4/ability_name",
+        "ability:12131/level:5/ability_name",
+        "ability:12131/level:6/ability_name"
+      ],
+      "translation_ko": "스위트 캐스케이드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9899181b878e7e1b9ed9c4a1354a1cf56d694a3e664488281b455095ba6c0a87"
+      ],
+      "observation_refs": [
+        "05fef59e55034e9e4c438380e5f226f0b60516769f9c270942015fb7c7f94fd1",
+        "0ab45dcef30d6bd9683bcab53844b31ad9960d042a81bfccfab37246bd0b5d5c",
+        "171e9248a046d2cfd2bccaa26ce08af09e4363c019c571c00b73941b6f0b6305",
+        "9011f70632ec56c50d177337feb820bb729582ed00c7188f00beec080d4ec2cc",
+        "a61e254d143459d8b5667d54cd1903c65e9775e8666e85a03674db40eafcd5d4",
+        "cbb8cceb38a646bde330b20d638e352324b1a05c6ae111d38f401864d767d66a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "a23eddfe96a9afcee57112acf9b790f00229b8034d8f340c11e209bc4f9e4173",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。さらに対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの40％分アップ、2ターン継続。敵に被ダメージ上昇状態の敵がいる場合、効果量1.5倍。\n[クールタイム：40ターン]",
+      "source_sha256": "bbe2bc3d6f8af8259ad96121a549b78b81ad31d298a4996b853f38ec8abf613c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12131/level:1/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시 효과 부여, 2턴 지속. 추가로 대상의 공격, 치명률, 치명타 피해를 각각 자신의 공격, 치명률, 치명타 피해의 40％만큼 증가, 2턴 지속. 적 진영에 받는 피해 증가 상태인 적이 있을 경우, 효과량 1.5배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a618777a925141cd36584d8829219892392b0026ec6f83b5eef5da5d7cdc3f26"
+      ],
+      "observation_refs": [
+        "1ac31a00f50a516447a1593baa6fe68c802283ca9217d5cba1d380b3ca8065f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "40",
+          "2",
+          "1.5",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9af868689e880faebf5a12dbda456a8547d83a1bd31d556928f20d99ab2bcb1f",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。さらに対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの80％分アップ、2ターン継続。敵に被ダメージ上昇状態の敵がいる場合、効果量1.5倍。\n[クールタイム：40ターン]",
+      "source_sha256": "49f5176d90e722434636f823214a486fcc2fc338a75ec38dd6294524023c9432",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12131/level:6/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시 효과 부여, 2턴 지속. 추가로 대상의 공격, 치명률, 치명타 피해를 각각 자신의 공격, 치명률, 치명타 피해의 80％만큼 증가, 2턴 지속. 적 진영에 받는 피해 증가 상태인 적이 있을 경우, 효과량 1.5배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a618777a925141cd36584d8829219892392b0026ec6f83b5eef5da5d7cdc3f26"
+      ],
+      "observation_refs": [
+        "450597c197d6c210e7abca309810b2925ae87f15e02ef357928bde99ca6a6588"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "80",
+          "2",
+          "1.5",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "488c0209e111a959a8095e287273e94b66e56bb055de70ddbbe423a58db32b80",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。さらに対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの56％分アップ、2ターン継続。敵に被ダメージ上昇状態の敵がいる場合、効果量1.5倍。\n[クールタイム：40ターン]",
+      "source_sha256": "2626c2e7b8ed6fd41fc2e38f39eafba3d11941b0e74f8382911c2148bc5e16a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12131/level:3/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시 효과 부여, 2턴 지속. 추가로 대상의 공격, 치명률, 치명타 피해를 각각 자신의 공격, 치명률, 치명타 피해의 56％만큼 증가, 2턴 지속. 적 진영에 받는 피해 증가 상태인 적이 있을 경우, 효과량 1.5배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a618777a925141cd36584d8829219892392b0026ec6f83b5eef5da5d7cdc3f26"
+      ],
+      "observation_refs": [
+        "54202eaff3247bcddbcfea15faf9c65f5dfff4fc0747592854c0e482c4f137fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "56",
+          "2",
+          "1.5",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "00776bc672c564cf8cf0f7d8ce9942551956f2517e4cc5dfea59eb1fd820e02f",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。さらに対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの72％分アップ、2ターン継続。敵に被ダメージ上昇状態の敵がいる場合、効果量1.5倍。\n[クールタイム：40ターン]",
+      "source_sha256": "bb57be622cabe1ee1f90cb31a17493882b0e4b683cff7d2c5ccadefa2034803b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12131/level:5/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시 효과 부여, 2턴 지속. 추가로 대상의 공격, 치명률, 치명타 피해를 각각 자신의 공격, 치명률, 치명타 피해의 72％만큼 증가, 2턴 지속. 적 진영에 받는 피해 증가 상태인 적이 있을 경우, 효과량 1.5배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a618777a925141cd36584d8829219892392b0026ec6f83b5eef5da5d7cdc3f26"
+      ],
+      "observation_refs": [
+        "b3599ee23c072252fe962b2402320d9787cd35888e4519cfb3094cbd6cf3305c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "72",
+          "2",
+          "1.5",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "708d45c37f7fc8770956ec5cf17e62dcc3d380bcd39d3edc802e3a606316f859",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。さらに対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの64％分アップ、2ターン継続。敵に被ダメージ上昇状態の敵がいる場合、効果量1.5倍。\n[クールタイム：40ターン]",
+      "source_sha256": "f64ee46ac0b84ccbb2e03a138206b577054fe0bf1bd3a31b19a96961c41db4e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12131/level:4/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시 효과 부여, 2턴 지속. 추가로 대상의 공격, 치명률, 치명타 피해를 각각 자신의 공격, 치명률, 치명타 피해의 64％만큼 증가, 2턴 지속. 적 진영에 받는 피해 증가 상태인 적이 있을 경우, 효과량 1.5배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a618777a925141cd36584d8829219892392b0026ec6f83b5eef5da5d7cdc3f26"
+      ],
+      "observation_refs": [
+        "b48f089b944ef5d3faaff28cbb219803e413f724b6e19be1652935ba2fc57011"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "64",
+          "2",
+          "1.5",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e26348d73d00101adba10c2466da6496a02c6a53b51acd6e9f37cb30058bce81",
+      "source_jp": "支援対象に挑発無視を付与、2ターン継続。さらに対象の攻撃、会心率、会心ダメージを自身の攻撃、会心率、会心ダメージの48％分アップ、2ターン継続。敵に被ダメージ上昇状態の敵がいる場合、効果量1.5倍。\n[クールタイム：40ターン]",
+      "source_sha256": "1f1546b418d7f8d41fb74b0f1b55f4daa7433cabf93f390c47f24093a7031451",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12131/level:2/effect_description"
+      ],
+      "translation_ko": "지원 대상에게 도발 무시 효과 부여, 2턴 지속. 추가로 대상의 공격, 치명률, 치명타 피해를 각각 자신의 공격, 치명률, 치명타 피해의 48％만큼 증가, 2턴 지속. 적 진영에 받는 피해 증가 상태인 적이 있을 경우, 효과량 1.5배.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a618777a925141cd36584d8829219892392b0026ec6f83b5eef5da5d7cdc3f26"
+      ],
+      "observation_refs": [
+        "f7f9f231c420c51c2077b978ec634cc80129e38404ac018fbbe15da8df2769b6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "48",
+          "2",
+          "1.5",
+          "40"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

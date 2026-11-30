@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "2688a35336a8789621123596518374bdb1b6c3d1f7f707ce272281cccb885c54",
+      "source_jp": "爆炸僵尸斗争",
+      "source_sha256": "f305d514545b8170e6bf9ed94fdfc62343ee9e657767c9adf72caa74a9cf8ead",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13281/level:1/ability_name",
+        "ability:13281/level:2/ability_name",
+        "ability:13281/level:3/ability_name",
+        "ability:13281/level:4/ability_name",
+        "ability:13281/level:5/ability_name",
+        "ability:13281/level:6/ability_name"
+      ],
+      "translation_ko": "폭발 좀비 투쟁",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f305d514545b8170e6bf9ed94fdfc62343ee9e657767c9adf72caa74a9cf8ead"
+      ],
+      "observation_refs": [
+        "01e9e2c082a23862873539bc5ddf303bf22007526a52eda6126211621b19eb4d",
+        "780075fc6dfb472de1fc17c96d4b6aafd658801b2e6f7ed1a96ca5a7306c4ceb",
+        "ad648f21e6f7786cf2e061d1c5631b76e633534f257e5af26886b2ebf005db40",
+        "ba230b029e52962d2d90c9656d130f32ba6a17209e1da00c4ed92f795f98bca5",
+        "ba6833a3eb1912211d4ec090f67629a9b063f72fae36cb1384bdab0792c227b0",
+        "c4ecda1f712c54f5944f3ad674cf24e05df8b5d3cbba0cb9e178fe4d4e40b3d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "47fdc3b2968e9d7a3efec4efc837d3962ea8bc5afc7d49bcb9f089d8a0bf5845",
+      "source_jp": "ルナストライク前、自身のバフ数が7個以上の場合、\n自身の会心率+100％。1ターン継続。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身のバフが3個以上の場合、敵に自身の攻撃×120％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。\n[クールタイム：38ターン]",
+      "source_sha256": "b1ddfd1bee779abd2329134c6dcf1ced74384d762683554ed6af6dc991926836",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13281/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 버프가 7개 이상일 경우,\n자신의 치명률+100％. 1턴 지속.\n적에게 자신의 공격력 200％만큼의 피해.\n루나 스트라이크 후, 자신의 버프가 3개 이상일 경우, 적에게 자신의 공격력×120％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.\n[쿨타임: 38턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0800daba596217059009558f4b60074ba16884101b44f13c1be2f324208c3203"
+      ],
+      "observation_refs": [
+        "4bb907bd60bbddf67512c203f120fbefd34099660cc218fcf3872480eecfe02c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "1",
+          "200",
+          "3",
+          "120",
+          "2",
+          "2",
+          "2",
+          "8",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10a84c87474b22656693fdd5590c42526d4dc7148c6e441d6cd14d6d7ed152b3",
+      "source_jp": "ルナストライク前、自身のバフ数が7個以上の場合、\n自身の会心率+100％。1ターン継続。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身のバフが3個以上の場合、敵に自身の攻撃×70％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。\n[クールタイム：38ターン]",
+      "source_sha256": "3247944b13b3d0fdf8d652b05c1dfab848c143e1d517d5934a10af7dd0155e4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13281/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 버프가 7개 이상일 경우,\n자신의 치명률+100％. 1턴 지속.\n적에게 자신의 공격력 160％만큼의 피해.\n루나 스트라이크 후, 자신의 버프가 3개 이상일 경우, 적에게 자신의 공격력×70％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.\n[쿨타임: 38턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0800daba596217059009558f4b60074ba16884101b44f13c1be2f324208c3203"
+      ],
+      "observation_refs": [
+        "3a55b60e58c7b99c69c2e805dffb563c7e2148e3d54ca85f7eb6623984c9c63b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "1",
+          "160",
+          "3",
+          "70",
+          "2",
+          "2",
+          "2",
+          "8",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4d1e4973f41b631e42a8db177cb523d32b471e0e7588112f33c24b3d2c126399",
+      "source_jp": "ルナストライク前、自身のバフ数が7個以上の場合、\n自身の会心率+100％。1ターン継続。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身のバフが3個以上の場合、敵に自身の攻撃×90％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。\n[クールタイム：38ターン]",
+      "source_sha256": "02e99ea2d7cf19c9a3cc466c906cea4eef859cf9871f7ecce9898d8f05543dfe",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13281/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 버프가 7개 이상일 경우,\n자신의 치명률+100％. 1턴 지속.\n적에게 자신의 공격력 180％만큼의 피해.\n루나 스트라이크 후, 자신의 버프가 3개 이상일 경우, 적에게 자신의 공격력×90％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.\n[쿨타임: 38턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0800daba596217059009558f4b60074ba16884101b44f13c1be2f324208c3203"
+      ],
+      "observation_refs": [
+        "8583621d7c534ac5d61df6b319f9b0fbf3fb2495e441939be3a1efae1b97ce9c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "1",
+          "180",
+          "3",
+          "90",
+          "2",
+          "2",
+          "2",
+          "8",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f27d0639ab3211f9602abfb9d96653d10a23e5e90c09bf1365128c1085735d63",
+      "source_jp": "ルナストライク前、自身のバフ数が7個以上の場合、\n自身の会心率+100％。1ターン継続。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身のバフが3個以上の場合、敵に自身の攻撃×60％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。\n[クールタイム：38ターン]",
+      "source_sha256": "c1f55e2cf7ff71c9a1471d11ae6604cfa4e36919e7d7fae3e2031b9a895342d5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13281/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 버프가 7개 이상일 경우,\n자신의 치명률+100％. 1턴 지속.\n적에게 자신의 공격력 150％만큼의 피해.\n루나 스트라이크 후, 자신의 버프가 3개 이상일 경우, 적에게 자신의 공격력×60％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.\n[쿨타임: 38턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0800daba596217059009558f4b60074ba16884101b44f13c1be2f324208c3203"
+      ],
+      "observation_refs": [
+        "b83b8c647200dd64f8d0b186a2d240a3bdb436d778739aa5f714908f57b73178"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "1",
+          "150",
+          "3",
+          "60",
+          "2",
+          "2",
+          "2",
+          "8",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1299e9e71134b599836a46ccbfc212639da47d335013f39066715f511648b08f",
+      "source_jp": "ルナストライク前、自身のバフ数が7個以上の場合、\n自身の会心率+100％。1ターン継続。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身のバフが3個以上の場合、敵に自身の攻撃×100％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。\n[クールタイム：38ターン]",
+      "source_sha256": "e804fa993ec93c2426f9c77ee3504e4d2b73a8c8082f8f3e35c47ce4b2063fdd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13281/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 버프가 7개 이상일 경우,\n자신의 치명률+100％. 1턴 지속.\n적에게 자신의 공격력 190％만큼의 피해.\n루나 스트라이크 후, 자신의 버프가 3개 이상일 경우, 적에게 자신의 공격력×100％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.\n[쿨타임: 38턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0800daba596217059009558f4b60074ba16884101b44f13c1be2f324208c3203"
+      ],
+      "observation_refs": [
+        "dcdfc5e1b1c53fc3624e68c6ff1126fb02810585a8bb0c07687d2f4be7ea54c1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "1",
+          "190",
+          "3",
+          "100",
+          "2",
+          "2",
+          "2",
+          "8",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bf1bb9f20cee65fe871bff76a3a012f8ca66f66fca329e958221c7b310f2970f",
+      "source_jp": "ルナストライク前、自身のバフ数が7個以上の場合、\n自身の会心率+100％。1ターン継続。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身のバフが3個以上の場合、敵に自身の攻撃×80％分の\n通常追加ダメージ×2。\n以降バフが2個増えるごとに追加ダメージ回数+2（上限8回）。\n[クールタイム：38ターン]",
+      "source_sha256": "c72386368f408605cfea8f1b4abbb0c8ebe57c4e2be9a136b0205ba3a6865efb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13281/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 버프가 7개 이상일 경우,\n자신의 치명률+100％. 1턴 지속.\n적에게 자신의 공격력 170％만큼의 피해.\n루나 스트라이크 후, 자신의 버프가 3개 이상일 경우, 적에게 자신의 공격력×80％만큼의\n일반 추가 피해×2.\n이후 버프가 2개 늘어날 때마다 추가 피해 횟수+2（최대 8회）.\n[쿨타임: 38턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0800daba596217059009558f4b60074ba16884101b44f13c1be2f324208c3203"
+      ],
+      "observation_refs": [
+        "f24a151dca9f9c639b0378af96466555e30045936802170e5db00f89f5856227"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "100",
+          "1",
+          "170",
+          "3",
+          "80",
+          "2",
+          "2",
+          "2",
+          "8",
+          "38"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

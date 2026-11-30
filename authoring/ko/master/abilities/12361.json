@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "d2df87a9ac7add8eab988b7ff1bc7ac7b8b9ae600be77fff48293f1c1b8d7994",
+      "source_jp": "黎明を告げる鐘",
+      "source_sha256": "a7470496ba613047407075615a57c1e680c9a4d683283577429130f87e837f16",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12361/level:1/ability_name",
+        "ability:12361/level:2/ability_name",
+        "ability:12361/level:3/ability_name",
+        "ability:12361/level:4/ability_name",
+        "ability:12361/level:5/ability_name",
+        "ability:12361/level:6/ability_name"
+      ],
+      "translation_ko": "여명을 알리는 종",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "219672d6eea2c9bd17feda11e911cc9cd82e5f40197f7f67df528ebb4e2d5f0f",
+        "484dcbdc58f2ca20058dabf602d025e4468f296eddfa7558cbcf10c9de3260ae",
+        "57c7f4c645aa14f005a18297a21a82fdc45fa13263e331c0ea74c8f3b35a0cf2",
+        "60b39ce1c307c2e457b414333ba4d877c58f4e43464824effe2a0c9c0dd009d5",
+        "beebdb54bfc04fde4806fcdc254d37a7ce15f802df34a996b1aacae03857519d",
+        "dcaa2d90b5c2a3c5ee773c3949e514bc6699ecbb19d58709cb03af359308957b",
+        "f6645b9b894095c960d4ffbe840f8a24d6947877f004bfaeae585fc7776368e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f4e519a844e8bdffe24f67a11c6c2df9a116c44d5d932fc8581650acd9c89e98",
+      "source_jp": "黎明を告げる鐘",
+      "source_sha256": "a7470496ba613047407075615a57c1e680c9a4d683283577429130f87e837f16",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:12361/level:1/ability_name",
+        "ability:12361/level:2/ability_name",
+        "ability:12361/level:3/ability_name",
+        "ability:12361/level:4/ability_name",
+        "ability:12361/level:5/ability_name",
+        "ability:12361/level:6/ability_name"
+      ],
+      "translation_ko": "여명을 알리는 종",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "219672d6eea2c9bd17feda11e911cc9cd82e5f40197f7f67df528ebb4e2d5f0f",
+        "484dcbdc58f2ca20058dabf602d025e4468f296eddfa7558cbcf10c9de3260ae",
+        "57c7f4c645aa14f005a18297a21a82fdc45fa13263e331c0ea74c8f3b35a0cf2",
+        "60b39ce1c307c2e457b414333ba4d877c58f4e43464824effe2a0c9c0dd009d5",
+        "beebdb54bfc04fde4806fcdc254d37a7ce15f802df34a996b1aacae03857519d",
+        "dcaa2d90b5c2a3c5ee773c3949e514bc6699ecbb19d58709cb03af359308957b",
+        "f6645b9b894095c960d4ffbe840f8a24d6947877f004bfaeae585fc7776368e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8dc924102741b42423d8230db9e2f981043c762e9c49e5cdbceed5feb2e4729e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象の能力強化効果を全て解除し、自身の攻撃100％分の通常追加ダメージ。対象がシューターかマジシャンの場合、追加ダメージの回数3倍。\n[クールタイム：26ターン]",
+      "source_sha256": "47581087190af3c7d86db497a4551352c8f383a0cf85b1d43bf8d4d4ce80228c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12361/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 또한 대상의 능력 강화 효과를 모두 해제하고, 자신의 공격 100％만큼의 일반 추가 피해. 대상이 슈터 또는 매지션일 경우, 추가 피해 횟수 3배.\n[쿨타임：26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f0b5203c33b757b621fe901c261ddbe1624b6dd57eb3b6b14dc216a928b7961"
+      ],
+      "observation_refs": [
+        "0d74d5438fe440a9cc353bce4ace4172653888e79ca09248b363a251d2f284d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "100",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "33dca2c91f8d196aef4f46939686754c75c7787ef448fe2996dd9a3eccc542f1",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象の能力強化効果を全て解除し、自身の攻撃70％分の通常追加ダメージ。対象がシューターかマジシャンの場合、追加ダメージの回数3倍。\n[クールタイム：26ターン]",
+      "source_sha256": "095c3c8d978075f7aa3508aa2eb72a011d55186015bd7b1b0dc541a53ec2b73f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12361/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 또한 대상의 능력 강화 효과를 모두 해제하고, 자신의 공격 70％만큼의 일반 추가 피해. 대상이 슈터 또는 매지션일 경우, 추가 피해 횟수 3배.\n[쿨타임：26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f0b5203c33b757b621fe901c261ddbe1624b6dd57eb3b6b14dc216a928b7961"
+      ],
+      "observation_refs": [
+        "5741213493b0755c47292dabdcbfc969ae837da45bb2be00500c7932f4b8fdb1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "70",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "be5f74ac6f35c5f9c7123713dd17b7d89e0e3282545826f95aad3979d2c66101",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象の能力強化効果を全て解除し、自身の攻撃80％分の通常追加ダメージ。対象がシューターかマジシャンの場合、追加ダメージの回数3倍。\n[クールタイム：26ターン]",
+      "source_sha256": "041f2e22bf2a76ae12f396c58b16dc50eeccd292ef88f35e249a7767b6a68438",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12361/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 또한 대상의 능력 강화 효과를 모두 해제하고, 자신의 공격 80％만큼의 일반 추가 피해. 대상이 슈터 또는 매지션일 경우, 추가 피해 횟수 3배.\n[쿨타임：26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f0b5203c33b757b621fe901c261ddbe1624b6dd57eb3b6b14dc216a928b7961"
+      ],
+      "observation_refs": [
+        "5e3d05636bb9b6da770fd9afd240ed7c2408099c303850f218040c89a85a18ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "80",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a8ce9ae6c5cc4db0739bf4239b9a78d53a86ee2016891ddb9bdc10695458facc",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象の能力強化効果を全て解除し、自身の攻撃60％分の通常追加ダメージ。対象がシューターかマジシャンの場合、追加ダメージの回数3倍。\n[クールタイム：26ターン]",
+      "source_sha256": "dc6d262158a466d2e642fc7791ee75949d5c1c4057593d4953bfdc56090282df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12361/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 또한 대상의 능력 강화 효과를 모두 해제하고, 자신의 공격 60％만큼의 일반 추가 피해. 대상이 슈터 또는 매지션일 경우, 추가 피해 횟수 3배.\n[쿨타임：26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f0b5203c33b757b621fe901c261ddbe1624b6dd57eb3b6b14dc216a928b7961"
+      ],
+      "observation_refs": [
+        "6dd8f3e0ca6838e85cd9a69b9740038e4e558826b3efb271401bd8d2211c47ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "60",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2a2a91829db4f4bdfa89445b3bf695d10e3e89ef89ecc9666bedb3f97cde7c8f",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象の能力強化効果を全て解除し、自身の攻撃50％分の通常追加ダメージ。対象がシューターかマジシャンの場合、追加ダメージの回数3倍。\n[クールタイム：26ターン]",
+      "source_sha256": "ccda7528835734bf1f166553f80ddb22d45992bffc1981cba6168ca5e41b7b59",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12361/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 또한 대상의 능력 강화 효과를 모두 해제하고, 자신의 공격 50％만큼의 일반 추가 피해. 대상이 슈터 또는 매지션일 경우, 추가 피해 횟수 3배.\n[쿨타임：26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f0b5203c33b757b621fe901c261ddbe1624b6dd57eb3b6b14dc216a928b7961"
+      ],
+      "observation_refs": [
+        "c686a273efd158b03906a69919a9481dc279c9104bebe1e6db9a197fea7401cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4ccf3d883bdb59a58dce734878bcbc38f1ac11b753928d12c7fc4311ecef8ac3",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象の能力強化効果を全て解除し、自身の攻撃90％分の通常追加ダメージ。対象がシューターかマジシャンの場合、追加ダメージの回数3倍。\n[クールタイム：26ターン]",
+      "source_sha256": "15d570078fac47dae3cf7e7bdc66c42caf621259bce103a17b78f597f877c587",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12361/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 또한 대상의 능력 강화 효과를 모두 해제하고, 자신의 공격 90％만큼의 일반 추가 피해. 대상이 슈터 또는 매지션일 경우, 추가 피해 횟수 3배.\n[쿨타임：26턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5f0b5203c33b757b621fe901c261ddbe1624b6dd57eb3b6b14dc216a928b7961"
+      ],
+      "observation_refs": [
+        "d66eba5ce550dc31b411dc358f761e6a3323c67565d0d7696ffce0547e8d73bf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "90",
+          "3",
+          "26"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

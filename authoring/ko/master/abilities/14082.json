@@ -1,0 +1,987 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "08e4966769eb8146da6be413caa69b62869165606abb8cf9885632bada55eb9d",
+      "source_jp": "ロイヤルヴェール",
+      "source_sha256": "bde199a128d20530e5537726e84cae727fbb2525c57d4a55995bced24db86761",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14082/level:1/ability_name",
+        "ability:14082/level:10/ability_name",
+        "ability:14082/level:2/ability_name",
+        "ability:14082/level:3/ability_name",
+        "ability:14082/level:4/ability_name",
+        "ability:14082/level:5/ability_name",
+        "ability:14082/level:6/ability_name",
+        "ability:14082/level:7/ability_name",
+        "ability:14082/level:8/ability_name",
+        "ability:14082/level:9/ability_name"
+      ],
+      "translation_ko": "로열 베일",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bde199a128d20530e5537726e84cae727fbb2525c57d4a55995bced24db86761"
+      ],
+      "observation_refs": [
+        "12816afdcc86f4ee6cb05519434ad60a252492c413605ecbb670be8fa7f78376",
+        "2587233849a8170b4514085b109f1a0df0df344ac15e6e561178c9c7145d2da0",
+        "26615535dba1c186a9d7e01675ff87298c9e82adc2998764509f6692e6cd5425",
+        "6993f907bb6f4aa7712a4e2a2ca9dfdacdf2699b95adfa1486c735d7e67ddea1",
+        "6bb8282aad12472ee7bd1152de7d83ffb2d7c5bc5a2e5cccaff910b0973ae837",
+        "70f70d860d2f5f508556de95971cb94a5dd39cf5b302feae6ed2c9f75694448a",
+        "75eb8f5b3f3f2fa9a726f9d012bc9f495fe93958f08c856501fdbd2a6815d954",
+        "9ae05959810be3601264bc021e180a70844ffe13bdaf38bcb840c1900d95b83a",
+        "ab186cc6fcc37c2ad25a5444071d1ceb104a3653966111bbce7dc310552ed71a",
+        "b583e73da1cde8e3b0394f1df6e6691750b8551ff796e1fb8b1cdb07ce595fb0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2077a9b7661e440b510710d06aeb7bf72deb9112e899601fe952df08f7110eff",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+85％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+8.5％。どちらも12ターン継続。",
+      "source_sha256": "0511f58aa830df30593a03844b37facce3ffcded4e08e5622454bd1497f94148",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +85％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +8.5％. 둘 다 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "1c0956fddbb69379a5806566412f280c3a1cfe01ca4b866bf39ac5accf0b60b0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "85",
+          "5",
+          "8.5",
+          "12"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "83f14acb0be19d61050bd0985e625ec2701439e59d156b267996ad72bbf26541",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+80％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+8％。どちらも11ターン継続。",
+      "source_sha256": "c882f035e37980d529d04c7045823ec8ef03eb4769b6017c485c6e6e7ee71f4c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +80％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +8％. 둘 다 11턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "3ed9d04960bf2c90ccff144cc9ccac2c705b39f1b32e8d0db0dd36607393abe5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "80",
+          "5",
+          "8",
+          "11"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "195cf509e9bfbd430f76f0de3c42233860e37afa2133c1f296aa9c1613cdc9c8",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+90％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+9％。どちらも13ターン継続。",
+      "source_sha256": "9c88adc5bec8491213439fdc9a021449ef80cb21a120a93fce11b4d0223b17a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +90％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +9％. 둘 다 13턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "43ba7c53ac0857362e60b4430a537dfb45bc2393031fe1c2907bda17d15fb058"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "90",
+          "5",
+          "9",
+          "13"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c89ae306939bb6ba25db5e5510a8b58df115f2cbd26694bbd711b50858575974",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+70％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+7％。どちらも9ターン継続。",
+      "source_sha256": "91a39886a727bead27053f2e68a32c8827360e4103d1c596db69c2206c3e73f1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +70％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +7％. 둘 다 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "5726c5db78bfbca5fe1881d3e3f449cd029d3ef2bd296f985aed6413f6912c54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "70",
+          "5",
+          "7",
+          "9"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f01a44a6111ec406c362ca520150863c28d75bb63318dba0f05913a2ac51d75c",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+75％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+7.50％。どちらも10ターン継続。",
+      "source_sha256": "80a840fb2dfe3a0fe4eb454eff06304cce51b2473b383ad159ef93e2e735cfdd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +75％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +7.50％. 둘 다 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "75cfb51b6c65dedce9f8b57c333cba2786338282f35ed681503c7a54196a6d1c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "75",
+          "5",
+          "7.50",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "540c6f5ca019dc30179cb23bc898529768b663c159cd413a92eb378013a465a8",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+100％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+10％。どちらも14ターン継続。",
+      "source_sha256": "c73f552249ae28667418446eff6b165db8e1c825efe6aaa3d265bc2105f584f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +100％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +10％. 둘 다 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "984cf8f168eff4702f8e0a2bcb3fcde27f8ab3997e79a20e696f34710c0882c9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "100",
+          "5",
+          "10",
+          "14"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e10642b71e100d8ea0890d4371c76559670be3ea7be5958bfe79486e607c277c",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+55％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+5.5％。どちらも6ターン継続。",
+      "source_sha256": "ee719ca4a4d334acab2106a62980ba948b2d1653501722e34cdcd3cea473f9c8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +55％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +5.5％. 둘 다 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "9945172cec715497fc6ad7ca0db2517654446ceef2ec84f20b8e9246c3c5cd97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "55",
+          "5",
+          "5.5",
+          "6"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e66586286b838dfc725906e88d566ed5868d06c042a8897fc10461a47fe213a1",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+65％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+6.5％。どちらも8ターン継続。",
+      "source_sha256": "22429da87e1b1f47e68ca8873670429fe8b0bbb018afa519cdb8a2a81fd76637",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +65％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +6.5％. 둘 다 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "d51d682f410572adb02db0e5e795c72b19c1da9db7de93a55f3b5828461da2fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "65",
+          "5",
+          "6.5",
+          "8"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d2f1a2bb07d8fafea87a74914b0db5f03f837cd1db6366f33258c6c3a6c6bca3",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+60％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+6％。どちらも7ターン継続。",
+      "source_sha256": "53a37fbf09a2325cf7155a6be4fe1afd515b1f5a9d2df0dc2433b74130616488",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +60％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +6％. 둘 다 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "e6037a08bf977ed219181ff1f247b8c59de3e30deae4995279fd24e024237ec8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "60",
+          "5",
+          "6",
+          "7"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2026d7a33a21eae3f7beeba2d0b60d61dffe4a38eeaee5a451a2db24a3876333",
+      "source_jp": "ラウンド開始前、自身のバフが数が5個以上の場合、自身の防御+50％、自身のデバフの数が5個以上の場合、自身の攻撃耐性+5％。どちらも5ターン継続。",
+      "source_sha256": "230177867f543a7b1adb95dae09f199c11adc9bbbbd650cded19a6cf302d0f2e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 버프가 5개 이상일 경우 자신의 방어력 +50％, 자신의 디버프가 5개 이상일 경우 자신의 공격 내성 +5％. 둘 다 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d3d766cff0bdaf9c2fa636d0ecfe5f906a6c4e769d556ccc9e2897e658cc3c06"
+      ],
+      "observation_refs": [
+        "fdb192f0c3bc36dc011f646fb53c350575ce511caf42403a1f72c69194e98fd0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "50",
+          "5",
+          "5",
+          "5"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "972750f6cfd4a8586b1cdd374ea9f907fca780824e8ea9ea45f70421d427a4ac",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。10ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを20ターン短縮。",
+      "source_sha256": "ce2ddde002eff7115a69c7d03197fa0d47c40e13fdc9f3074a07b7d5311c239d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 10턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 20턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "02df8c82d3de98375f00c8a9c43e76c0dbecc8a8c03debaaae82f335b25c0aee"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "10",
+          "5",
+          "20"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cea10fe8be743d763c4cf8ad37543b8a4393d47d63276ea26b91446dac6fe7c",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。6ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを11ターン短縮。",
+      "source_sha256": "0f8d4eaf08257fd4c4e7e425a6aa8b909676ab36cf9cf52904772df0d052c7d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 6턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 11턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "89699bb30a4c2d7246a159900a551ca7d980f3c055fcb71405323490d18ac4b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "6",
+          "5",
+          "11"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "26bd88186937550f04322d25f8143e6070561e705a999d90a05b8895371d5af5",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。7ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを13ターン短縮。",
+      "source_sha256": "8a5ad7f79ba47caacc10c3071160692634c59a212ca55fd70243ae28c6cf81d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 7턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 13턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "9c76be4fd72509dfcc6f43b45029ff6129da8ded85802dd1e93a4765161957c2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "7",
+          "5",
+          "13"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "25559ae1f0369ffa3e42d966eb6b7634483a2f4ce47e0ee8a9f635ac93f49c7b",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。9ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを19ターン短縮。",
+      "source_sha256": "26b0e783fe674892a422757bf37becef7b4d40d19095c96485ce45dced2d08cf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 9턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 19턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "9e07576f8beae78f0b5041c8a19df9219c0481d6083c239fbfc91998c6f3e95d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "9",
+          "5",
+          "19"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5ae4ab236b57b605563230b366351e96110caa5aa064db060262e0e70cd64770",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。7ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを14ターン短縮。",
+      "source_sha256": "18b410b4c16186005f404d2318e2f7b802484a5cd8eef2e4bf41640894750e9c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 7턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 14턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "a4fe6c49e133595e9d08aeb3b15c63e9e68e8c5becdb2468734bd908575fe9f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "7",
+          "5",
+          "14"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cef5497dc5453968b985a3e015e8f86d600a2cd9ba02c1b0992ae879f1ca499c",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。7ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを15ターン短縮。",
+      "source_sha256": "75fe1b548454589a5ea2d28bbec2c890866eea1db2c22234b1c40ef0a57b9f40",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 7턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 15턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "b7a57f97818c8fb35a6b00ae90bb5f7fe80d4b1498b0a792ae7d979dc0f08b48"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "7",
+          "5",
+          "15"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e1d6c9d60e2f67265a491e167c4286c25c0c7d7f597e630d60044f763f084232",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。6ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを12ターン短縮。",
+      "source_sha256": "f9ea33d7b52bd23faa2c0abe424e5c592bd5ff97b3dc1880d6bbcb2a98f8654d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 6턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 12턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "d18fff666f4a21fb5f00800ffa478dcddd606269782bed28c317971960838e54"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "6",
+          "5",
+          "12"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c6ceea414c1e4b5ffe94b72bf6090ce042b1257c387f666da55a1e80ca3e0145",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。5ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを10ターン短縮。",
+      "source_sha256": "1a1f8cbb86a32ad7e90501653126b30644c30c53970c67b147f4cb63b4f8494b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 5턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 10턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "e7376da5807c3bef9028751191f5602a6c0d328fb48e917cb9979e9b2f0f7707"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "5",
+          "5",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "069a27a8f81457fb1057891d10c446035afd82750df23158a4c466eaec68a4ac",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。8ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを18ターン短縮。",
+      "source_sha256": "6c4baa09d02705c3367be80d712c270695a01cbeb85c1fe7e777cf950513e022",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 8턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 18턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "ea097028330068833a024f1ac43b58822e1daa50301fb05961e455c4efd4c6cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "8",
+          "5",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e1d622393aacc6b09973cb44c0e7da93ad15e25b61c065ccee658d6723b026bb",
+      "source_jp": "通常行動後、自身のバフの数が5個以上の場合、自身に固定値750のバリアを付与。8ターン継続。\n自身のデバフの数が5個以上の場合、自身のルナストライクのクールタイムを17ターン短縮。",
+      "source_sha256": "24fbf968c97befe1fb8eb93bca93cd4d695120c43b74dca13ed6278fcaed5543",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 자신의 버프가 5개 이상일 경우, 자신에게 고정값 750의 보호막을 부여. 8턴 지속.\n자신의 디버프가 5개 이상일 경우, 자신의 루나 스트라이크 쿨타임을 17턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cd4c2a90de4d5dcd4a571d39da300aed94210a82d6c496350516c75e78dfe92b"
+      ],
+      "observation_refs": [
+        "ef81597ee141a15dc65cb042dcd54d82f03e1394411709580f7ebb9d3f575461"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "750",
+          "8",
+          "5",
+          "17"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f3f1c12357fca071ae9700d0f7f9eeb06ce1d9c1485186d66b3c66a03a90a270",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×75％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。7ターン継続。",
+      "source_sha256": "536b323d0d66edf482f5bfcad75cd1a00b67ad29ac562d20a1fdc86a87b873a3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×75％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "01219f7613441c32fd5dc8f9d220eb7e0930096f4463e378cf49f0d027c38e3d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "75",
+          "5",
+          "3000",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57c1ed4140d51c2612e04e3dd7d14e3ef57466aec24764978456c7aac5579dc2",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×50％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。5ターン継続。",
+      "source_sha256": "f4bd34eace09aa66c0762e1ccd174e6d2e0915779e9ed0aa63467e65cae15251",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×50％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 5턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "1b00ec0b41bafb2f8b9470529557947a5726928917b0c4b8a1300a3832b9d2f8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "50",
+          "5",
+          "3000",
+          "5"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6008a2f897a5763a0ebf0091d32a025aaafeeb37d96c1d7154496b1a9a2c03ec",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×90％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。9ターン継続。",
+      "source_sha256": "340612a218c7e930aeaa6356ae42d1f907e4f8f2058b3e2c7e437d2027efde4b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×90％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 9턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "278becff4e4574942fd6be81386ee181bf883c57f6847516e9cd177063e91343"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "90",
+          "5",
+          "3000",
+          "9"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "879a719e22ff6acb2d0748f8248c69f1f74d8090c489dc7d3e6d50f2e79fba56",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×55％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。6ターン継続。",
+      "source_sha256": "10b0cdd76744315a4250c98259d9041b333bbe216dd0fa731a88c4f9e1fb26f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×55％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "2ea1940cf39c50582936bdfae8c2bbcfdab5c992df8c13388150319c527571f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "55",
+          "5",
+          "3000",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8d5ba46172dd83cb87b6741104c69fe56b71f92fa7f02bb42b210e7294e4cdd6",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×60％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。6ターン継続。",
+      "source_sha256": "4881449d5eb97285f456cc60f6cf5fd30c883d5ce1a7b4a42ada08c517e9758c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×60％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 6턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "51d4109a8eaa9dd16b398d2e68bde5e1c217a070ddf83e14df3d934c1ea6a21f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "60",
+          "5",
+          "3000",
+          "6"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "66ce445de699d4ecca6d6ce1e9b2fa264cb41ce93eca334e10b62d9eee52a395",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×100％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。10ターン継続。",
+      "source_sha256": "bb59d5a9096d39bce2efa8e9160d5a2d66a7dd45f1287ade4a38946caffef423",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:10/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×100％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 10턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "7feaf5f7cdeab5a2dfa14d96c6a81b978a4d1ed0eee92886cfbb8dc328604d34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "100",
+          "5",
+          "3000",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e96196ef7e3e80b0edeaa8321c417213a8a6e484716df7251505405f3b7cf169",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×80％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。8ターン継続。",
+      "source_sha256": "83400b7ef51071643147c6b2a6721e87b0f3a55c7c467e781716817956ae1293",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×80％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "b44db5f8493172f8be8b639a6c1b4459b4217fa9c41fb05cc12f0b965ed54e27"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "80",
+          "5",
+          "3000",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "97ad94425aa73d08c7b4d8ba2fa86b68fdb6aa7d76a4b9562314a99b781831ae",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×65％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。7ターン継続。",
+      "source_sha256": "0510ca04415ff7360f8d6c27eb37ecac09000fc7b6751c34f36d3a10da2025fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×65％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "bdc95992d5935c2f0680284c81907f990bb73d46954a7f0c901d86b036a7712d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "65",
+          "5",
+          "3000",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0b55acadfcf84c88af566f45c845872d731c34f757fa7dc97bd9705d886af16b",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×85％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。8ターン継続。",
+      "source_sha256": "236e5d57bfeedcb461912d5b6f3159c676729fd1b8edd423b43426fb5c13e586",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×85％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 8턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "bfa70f148e0e1d87bd5d96986c318ad473d60e8709e3be70ab6c2c4142c5a2f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "85",
+          "5",
+          "3000",
+          "8"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ed2e335c5163872f5d6640d022a831040ec01ffccef7bb6bfb26235471e895b4",
+      "source_jp": "被ダメージ後、自身のバフの数が5個以上の場合、自身の防御×70％の反撃効果。\n自身のデバフの数が5個以上の場合、自身の被ダメージ上限を3000に固定。7ターン継続。",
+      "source_sha256": "500f388d014578a7c498af765efc789dab946e85a8b536517ba6af3ce14971fb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14082/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후, 자신의 버프가 5개 이상일 경우, 자신의 방어력×70％의 반격 효과.\n자신의 디버프가 5개 이상일 경우, 자신이 받는 피해 상한을 3000으로 고정. 7턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "837168fdf68cf2d245801db25680503fa1b3160e557638a395358568f928b694"
+      ],
+      "observation_refs": [
+        "f61441e246a9cd915b15a655c967b25bc176f0e957a4b2ebcfe8213bef90c689"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "70",
+          "5",
+          "3000",
+          "7"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

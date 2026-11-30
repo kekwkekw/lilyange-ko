@@ -1,0 +1,476 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "6fffda0c7f8a7303cfb5b7d14be97d7cfc27993fb50fdc664f0207de93a6247d",
+      "source_jp": "高速戦闘用装衣",
+      "source_sha256": "3fddde6e4d1ccefbe35cd9b5248b0332830026d96545e9d9e93d4471956e820a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14092/level:1/ability_name",
+        "ability:14092/level:10/ability_name",
+        "ability:14092/level:2/ability_name",
+        "ability:14092/level:3/ability_name",
+        "ability:14092/level:4/ability_name",
+        "ability:14092/level:5/ability_name",
+        "ability:14092/level:6/ability_name",
+        "ability:14092/level:7/ability_name",
+        "ability:14092/level:8/ability_name",
+        "ability:14092/level:9/ability_name"
+      ],
+      "translation_ko": "고속 전투용 의복",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fddde6e4d1ccefbe35cd9b5248b0332830026d96545e9d9e93d4471956e820a"
+      ],
+      "observation_refs": [
+        "25c8388026c71d5cbcacc163f6527e2dd6a380cf12d25d3f1a2a70cffaf6fc6c",
+        "34b5d9a1425b653d3dbfc9c45e4c1a89391da4c5ecb72201b6474a280989ef7b",
+        "3f5b999a1ced1f37664b5f8c307ff0a224850cee4ca61f1a2f25e3b2b398bd22",
+        "5863d92f8b9c9366f5059d87f5610fd3ed23f73b010cea89c8be21acc46d8807",
+        "801bddf4051e19cf92775572c936c123d5ebb5e1fa84f3d6c014aecdd0efd70b",
+        "80e78dc22362128ebd20a0fb9beaefbacfe9f4be96b2323d7331c25bf5fa3dbb",
+        "9e19df6c194225b78ac41fdf79165065f8aff30a16de1918d65c7d40086f89c7",
+        "ce52c83e85369255d166aae18a365c8f79637b85ca048dc1622acef7fcb3316a",
+        "da1fc8afdf83a547b6ef6af40293235b79d1dc7314e239a079aa09e805487cf2",
+        "ff523674957a077db8a812f1424d05a67c1bed8de124556634e71c2cead84a2b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "85294819301da15478a2225b162e636ea52eabb7ecf3278f3052dbba1ac64185",
+      "source_jp": "戦闘開始前、編成人数が5人以下の場合、自身に挑発無視と高速詠唱を付与。30ターン継続。",
+      "source_sha256": "9756b22baba4296c89b3539612f9e4c55582fc1f5fb8a9b43ce95820d3843560",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:1/effect_description",
+        "ability:14092/level:10/effect_description",
+        "ability:14092/level:2/effect_description",
+        "ability:14092/level:3/effect_description",
+        "ability:14092/level:4/effect_description",
+        "ability:14092/level:5/effect_description",
+        "ability:14092/level:6/effect_description",
+        "ability:14092/level:7/effect_description",
+        "ability:14092/level:8/effect_description",
+        "ability:14092/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 편성 인원이 5명 이하일 경우, 자신에게 도발 무시와 고속 영창을 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "75ef9e73cf7fd190a5bad4c21c213dfb974aa86dcecc1d0441e6481f0a00666b"
+      ],
+      "observation_refs": [
+        "027a3dd058baf38cb9835d730f15faeb2ad86e252e4df6d1bc47675405ea0903",
+        "04f00a7daebcb44c17ef2d1f0d556b72bca9da5522221c9e1457cb856c0d6807",
+        "143b34b2b017cea95b33ffa502632784a305306779b58f2c13c33c96690b2f27",
+        "23c91c16a567cce16133337c77ab0da809a89a97f04dd63acfe8879e9e2ff6c3",
+        "24d93a8389c5cca967aeef8d0a63a8b94e696757d14480b6d018e58327a9b882",
+        "2f021e31c313876b151c0fcf90e374edf8f22eaf88a5e5e6386f59a17f7b9e68",
+        "2f4f255982ef6f069025d7f72e8384305750aab339516cb19e8a128b7b4c473f",
+        "5b97e2f70fbdd6f4e1065463fa4b8cc7b97b809fad4f320bf6b4468a3953edaf",
+        "bbcc42f5c8aa32d7d93edec399f0b635f9be05e19575fa5a6430f935779afddf",
+        "e24522a23bdfd10db38d6c7ce2269242ac2b3d926ebb5c522ca17a9da39e3f29"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "30"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "180917b33f2399793e499296668a6a1acea1621d7fd0635e08d49dea84b44a18",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃150%分の追加ダメージ。",
+      "source_sha256": "9f16003e7cd2073cfb0370c0d3e0d1385a735018cf9909cdc953001c7e8e2ce4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:10/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 150%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "8c08c54a09df7c0f1e3f518e83894a33579c7517bb11e69a0131ae3982780ee9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "150"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "de36c64047bddcbd24e87ace43bc73fc7b0953b4ec10a57a63a0e71f428a3c24",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃115%分の追加ダメージ。",
+      "source_sha256": "c7f68a119c964dcfe9fb273656d16645fc707ffcb9c4f8905df04d5296d9cade",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:4/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 115%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "279b10e73d5540f3568d4c835decd7a1fa8a8f8798a18cc8b00374aa212ef739"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "115"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "88df472156468c98aeb29dfcb65f672191c427db8562d3f6ebd98074467b1a38",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃105%分の追加ダメージ。",
+      "source_sha256": "de0be8172dce73bcf560f97b68d4fc4e2bf7b02bf2f74fcaf65fe7c6e7dcab98",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:2/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 105%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "7727041d552da13009fe0fc257c38c2251b0766c393b2b1d7b8c7d4f161cf03d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "105"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7ba75efd17ae38a7469e1065769e7b25f1e4c7443d2dd854fc521deb3e271868",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃100%分の追加ダメージ。",
+      "source_sha256": "b72d77f921064891456e82d24e55e96b2be1c1fb794f27bfeebaa34b2845bc9b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:1/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 100%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "9b5cdcea1358ed4e7377faf4d526f52576a1944d328da324637bec2987c36fe0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e1ade7f597880d1f945090271bc630b2fdd3ae349ad3a55fa31c73cb2dcc8499",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃140%分の追加ダメージ。",
+      "source_sha256": "75665776a6a4889643c77e8a1e8b7724844153b7410dd3425f1bd44fe651ea0a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 140%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "ac620afc7f3d28c61d884a04fd264f984ad7072d7d9ba1076880d419cb45c5d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "140"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2bdd68f02e1a29fc1f3a8936db769a56ea46df103805837a126d8cec1e2f30fa",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃120%分の追加ダメージ。",
+      "source_sha256": "9ac4e315f22880c661dc0c0360b5902339725003ae2d7334841c99220dee8637",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:5/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 120%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "b3c6fede8dff1d940c06ed5cdec047d35a4af4ab3987c09da04812e172f2823e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "120"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a3e31472067a0c474e69403f4e51165c2100156f77d62aebb4d814fd9caba515",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃130%分の追加ダメージ。",
+      "source_sha256": "8e0f51b515ece686e0119a60047b8cab582b61d1ec66e9164b54bee0263e0b76",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:7/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 130%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "c8901ae62c51134668109ce9a1160f55075bd48f0ed80929ad5ecd87903db0fc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "130"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "08f82ceda1c5d66257b5f017324cadf17aae31ec1794f4aeed5fc90ebd8753a5",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃110%分の追加ダメージ。",
+      "source_sha256": "d3f7d1f35235ce03b86c0361c8c027cb01c23cdc9da76d9bc80bd1ad2fd9e2e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:3/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 110%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "c8cd9799d60bab2890416724bebcb88683d837528e06eb2ff566400940c3500b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "110"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e9fc024125ec72da18e9aa4a02b9a22a6b6d5138f874d24cdebd296f06acf293",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃135%分の追加ダメージ。",
+      "source_sha256": "2f4ff905df41f3fc97ececa3ec0940bf8bc1e3b6bcfdf1986053a83c4b821c7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:8/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 135%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "db6a5971d34045adf02ede77f238429fbbc136d85bea090f1a92458de7263a5b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "135"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "67db739b2820ebc71bf0c9694a6cbb238551b0c9547c5ac0fad1f26ca45710ac",
+      "source_jp": "通常行動とルナストライク前、メイン攻撃対象に星痕が付与されていた場合、自身の会心率を+100%。2ターン継続。\n通常行動後、メイン攻撃対象に星痕が付与されていた場合、敵全体に自身の攻撃125%分の追加ダメージ。",
+      "source_sha256": "b2c7f9bf3db60b70106a65b7614e32f00a86c8627a0fea097963834cf1a38abd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:6/effect_description"
+      ],
+      "translation_ko": "통상 행동 및 루나 스트라이크 전에 주 공격 대상에게 성흔이 부여되어 있을 경우, 자신의 치명률을 +100%. 2턴 지속.\n통상 행동 후, 주 공격 대상에게 성흔이 부여되어 있을 경우, 적 전체에 자신의 공격력 125%만큼의 추가 피해.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "51d46fa73b1e23da7916e9dfca44c48c485561983672840369fdec0dcc3e415b"
+      ],
+      "observation_refs": [
+        "fba61dd8d97b3975b095e79906ecc41d5b3e5c27cc51d1266780f91d6d1ace39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "125"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6ea89d0085028df0be133b23860aabc7506cd55ebbbb79e2cc2cd59ef8a3c5d5",
+      "source_jp": "通常行動後、メイン攻撃対象に星痕を付与する。",
+      "source_sha256": "317b926944be6f04fe4a108e075e6608cf4deef5940d4922dd36c08dfa0d029c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14092/level:1/effect_description",
+        "ability:14092/level:10/effect_description",
+        "ability:14092/level:2/effect_description",
+        "ability:14092/level:3/effect_description",
+        "ability:14092/level:4/effect_description",
+        "ability:14092/level:5/effect_description",
+        "ability:14092/level:6/effect_description",
+        "ability:14092/level:7/effect_description",
+        "ability:14092/level:8/effect_description",
+        "ability:14092/level:9/effect_description"
+      ],
+      "translation_ko": "통상 행동 후, 주 공격 대상에게 성흔을 부여한다.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "317b926944be6f04fe4a108e075e6608cf4deef5940d4922dd36c08dfa0d029c"
+      ],
+      "observation_refs": [
+        "04ef7c37137afcc2da8c0a3112de64e0ceb82299b4dc92f209bd692b1beee3e1",
+        "24269d23fadd7d8b053b7405a75823b35878bf281e36c5ad130676bdaa6a194b",
+        "35f1f69c45ca76d48027e16b0cabdcae524e8c5532079cadef0ca34678373a66",
+        "37623f062e51eed490df0f220b950231c535a2dab1aa59ed3060431769a995e9",
+        "3f61d12aa00b926051038ab3f24f23ac53e912306b728c5f032d6b39c61ea973",
+        "437853de935a3e6a638929bd520d1e556f63fb563dc39363d6d1a69d7059904a",
+        "8ac120635a474b3e745bb6f748a9af35c2c949050edfd4367348bcae66f617b1",
+        "b5525d5c2ddb9be46d7b0e82d5a3f9dfc67c6c3dd99faacee335650ed8575590",
+        "d85a08e31ed32d82c30b42226767dcad5bc3c2462c8ab680129a4cccbd9d8e2a",
+        "dac063c971b2b75fdfe928562ad9e204ba63753ff45e5c999d0d6323b6eb1e85"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c678af7164a9c0909e67019c84e6bdd6fec334533de67070bdae53d5ff1608ad",
+      "source_jp": "星痕",
+      "source_sha256": "b97408c4375f812aced211a43f4ae8f28efdbabca19f55624584a76dcbec5356",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14092/level:1/effect_name",
+        "ability:14092/level:10/effect_name",
+        "ability:14092/level:2/effect_name",
+        "ability:14092/level:3/effect_name",
+        "ability:14092/level:4/effect_name",
+        "ability:14092/level:5/effect_name",
+        "ability:14092/level:6/effect_name",
+        "ability:14092/level:7/effect_name",
+        "ability:14092/level:8/effect_name",
+        "ability:14092/level:9/effect_name"
+      ],
+      "translation_ko": "성흔",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b97408c4375f812aced211a43f4ae8f28efdbabca19f55624584a76dcbec5356"
+      ],
+      "observation_refs": [
+        "31f42c56cabf16b5bd127f77084709998a0e5bbda5f7fea40bdb38d293b0c5cf",
+        "44e524e0d5c7fbb7f9bae69c223652ac46cb76d1a865d488b9ee60571dfadd20",
+        "490e9976e8bfd5d0fd128d36edbf6d24bc1137a503f5869ce08dfaddb3fa8234",
+        "4c815e5e1e7dbec7c74735f21f5dfe7c864e8cec12896b7c395522675216c160",
+        "6a0e1512ac0e659cc2e51d46b988547b9cf5832d3679319b67aef3c902a5eec7",
+        "7e8f29ac6d15b0fa430f282ad17e03dc81bb515f269904ae75e1d6330784425a",
+        "8b95d9ba6531be61c1ed4bfea3684ffa8fa7c5080f1699d32305bf90c837e396",
+        "9f9490037f63a288932ea27dc05b92d2ab76826e23f3c0b2b9cf839afbb02859",
+        "a2275fb48dfc6f75e17c514099d8c024a0d74178325a3996087ce904366aa4dc",
+        "d9716f91fa4275dcca74c7a6522b3a9c97f98218ff027c66b2119f95a87494c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

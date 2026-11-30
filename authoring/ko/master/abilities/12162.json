@@ -1,0 +1,887 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9b3248c8de0404036d3a92dba49065c9e67cb09208b1624ce0b5922d4583b9c3",
+      "source_jp": "マジックリロード",
+      "source_sha256": "243161628adaca119c13fe6c5e76ea3c3eef650a1bdbb82c17c4e6b9f97d448d",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12162/level:1/ability_name",
+        "ability:12162/level:10/ability_name",
+        "ability:12162/level:2/ability_name",
+        "ability:12162/level:3/ability_name",
+        "ability:12162/level:4/ability_name",
+        "ability:12162/level:5/ability_name",
+        "ability:12162/level:6/ability_name",
+        "ability:12162/level:7/ability_name",
+        "ability:12162/level:8/ability_name",
+        "ability:12162/level:9/ability_name"
+      ],
+      "translation_ko": "매직 리로드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "243161628adaca119c13fe6c5e76ea3c3eef650a1bdbb82c17c4e6b9f97d448d"
+      ],
+      "observation_refs": [
+        "29c15f4648cc0621bafa84167aa3b8b9fe8ae9c71087dc38ef7b29245e873edf",
+        "3bf6fb34ab5c562353918583ba5e0926c363e48ffb268e91aa545869d585ded4",
+        "53d116ebb03b2ae41f2086525adc794276c25eda686a8893f35e5c00b4f8b598",
+        "5bb53ba72f471b0be58638a181b3a853943b80a44b5a79d436d3f1add572a656",
+        "7a7b2e7960019044d2c9cc5e8b2a0218eeb087b7aff623fdbf4e25574bec9906",
+        "925f489e010c904aeeb956ce259cbf630f017e30dd7f24e9e5ca51ac4a5eb499",
+        "a2264e79285258fb21f72d8529f508311624d5a470b1d6984a42505b99f7cfc3",
+        "c3c20f2e74cca1e24fdc3db0516bae1d00814ca983186f206eea9857eb62b23b",
+        "e42ed6a4bf100b4ad51c2c16b4f2482a0eccc084f6ef95989ee219adacf286a5",
+        "f2d6ca8bf112c1734bcaf265d860d3b99c3ad5911903b78465400e40a762b92d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "211b32d18c501807c544dc19d098f1fc3839d03773d35143bda2cfea1462f475",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×2.75％分アップ、自身の会心率を味方のマジシャンの数×5.5％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "2ef23268dd272acf4b447b0920556e3c3dbbaac02398f9abb9e83b6cadfdd402",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×2.75％만큼 증가, 자신의 치명률을 아군 매지션 수×5.5％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "07b4ef2db708732d835d73240a72e08d37e818de62f5e87440484da930d9f6ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.75",
+          "5.5",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0ff7060c658de4eb9fe7c5f6bff1926e4477efadc521211dbbeb0dec1b75467b",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×4％分アップ、自身の会心率を味方のマジシャンの数×8％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "e47a34e7525d251b345956b48e6f279af498ece7cc977874bbbe992ac18b6f24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×4％만큼 증가, 자신의 치명률을 아군 매지션 수×8％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "1522396d07e41436ba53ded48d3330cc4c939669a22808b3a07c6738c0713445"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "8",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4e0b81f2cb9899ac4846fc89670844e1f3e98f588d7632c245f4753dfc5cb282",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×3.75％分アップ、自身の会心率を味方のマジシャンの数×7.5％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "c8df834e6c6126178a162bac15c7e2f5ffc955b3fef8020876d081456e2cfe67",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×3.75％만큼 증가, 자신의 치명률을 아군 매지션 수×7.5％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "452ec2245ebd2586c552090e76d1c3455c3dd628d3a8d6db575b8a9b592d5d7f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.75",
+          "7.5",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5a07edaa006d181a17b3f8e5488b38e31049e63e007912054d94031547c091a2",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×4.5％分アップ、自身の会心率を味方のマジシャンの数×9％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "35b64defb20bfd84e45a313c1b6809de95abe6204d1c51329cd3d1cf21289463",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×4.5％만큼 증가, 자신의 치명률을 아군 매지션 수×9％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "651b97e8143f4d9104f6a50321c93d3595e83fddaee256599d9e0b53e33b0f34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "9",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "05675dba51e96bdd0d28604d149f12d4dfb0067255897477962d1152ef1f4d74",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×5％分アップ、自身の会心率を味方のマジシャンの数×10％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "1444970cbe145ac13bd076948c21123d1d2985741ce1f66a659928d62406782c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×5％만큼 증가, 자신의 치명률을 아군 매지션 수×10％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "b258f82d778ea532cc65345e59615c03369deaa7687526088b327afd10fb4eea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "10",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "95cb9befc972a36fe9d6b97633ab0b3c4e9b7c0ed2b2ee84f4d2ea45ab61a8d9",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×3.5％分アップ、自身の会心率を味方のマジシャンの数×7％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "38dd051af5902e4cea90d476b87e702a865b160ea8267315b3ed0d55b6aa1d97",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×3.5％만큼 증가, 자신의 치명률을 아군 매지션 수×7％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "baf4e92b6a553b282187f74239c07ab569cff120b59240afd9b5cb3f1917ff42"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "7",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "80997df3af2121744d7693b42d8cd93b216e8b29e6541b6e9e749cd2e160f838",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×4.25％分アップ、自身の会心率を味方のマジシャンの数×8.5％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "0b1efb11562c5d5d9601a9f8fb1a5bd10c2e0e1f1565b2b9d4c3109adf080756",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×4.25％만큼 증가, 자신의 치명률을 아군 매지션 수×8.5％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "c518e346c73949235891bf3d0c001ae9c8fd76157c27474abd048a244be99365"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.25",
+          "8.5",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fb1de6225e9a401fafb63bb9a3d8edee1814d6d634abc22eaa582fbfe4954e6b",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×2.5％分アップ、自身の会心率を味方のマジシャンの数×5％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "af63c51a656442830767fece5c412d5a57c4206530c5708e3dd008b76ee11494",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×2.5％만큼 증가, 자신의 치명률을 아군 매지션 수×5％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "df5529e400ec05c5d55d7781c2fb216739ef0e7e22cf087eddeea444dd60fc19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "5",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1734c0136f0641242aa88670ff749e219f678823b1ebfa6f7b4e860b6b783a2a",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×3.25％分アップ、自身の会心率を味方のマジシャンの数×6.5％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "5cc6c512992c3dc5fc96e1faf59bc8694a433e404ad4f8f82f8cb60cb1fb3e1e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×3.25％만큼 증가, 자신의 치명률을 아군 매지션 수×6.5％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "f5302926c77f395c02aa8d068cd3741c8660580daec6878ae039d62e5b7f9075"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.25",
+          "6.5",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c6220b7cd774671f5d21f7f7ca4c424a10da57199cabb79f94b44a74f646bbaf",
+      "source_jp": "戦闘開始前、自身の攻撃を敵のマジシャンの数×3％分アップ、自身の会心率を味方のマジシャンの数×6％分アップ、自身に挑発無視効果、全て60ターン継続、解除不可。",
+      "source_sha256": "eb29543d5fb42e2912661f17f36bcc210e99691d7bd3e89348295df74157176c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 자신의 공격을 적 매지션 수×3％만큼 증가, 자신의 치명률을 아군 매지션 수×6％만큼 증가, 자신에게 도발 무시 효과 부여, 모두 60턴 지속, 해제 불가.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a45304a46cf3ab42cb93931bfab618b4176bcb79b5af0b275072da5c2d596724"
+      ],
+      "observation_refs": [
+        "fdfc48784d4bf4d5fe65fb4db2ed35a9a0f8f9515d1ef7c796847d5b6e82ccf6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "6",
+          "60"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "585d859d5146e1a6c00781bad49e2709dde27c862456676dbfb3f9c7c406bcc6",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+32.5％、1ターン継続。",
+      "source_sha256": "64b545d487fe7d941088d0f5708e4d68675f9be4dab6e093bdb10cd0a944f22e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+32.5％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "10228004806a85ec7b87379be7bf36e9033694daa27196c62eab8b542673676c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32.5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "675e9d4048beb37571fcf07893fa986f3f2f08f2793de06d7f952709bf118201",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+42.5％、1ターン継続。",
+      "source_sha256": "2864ec48c35275b1f84c86a8e39498d6fa506c7bfeec5df7f2506e7730902221",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+42.5％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "1f343dc65030ef503da6414ab04cbfd0970faa98ede0781a6f0c2a78514860f4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "42.5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9c9275954b8980ab904b8a61fd564c36ee29872ba32552485174304dd07755b1",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+35％、1ターン継続。",
+      "source_sha256": "240e7140f7a2138b8c0fb345addc857d35858bd88a6a97cdea5d0115949980c4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+35％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "2c6fe30dae9ca18e2891e2f5500a3a69ab5477e308921cc9443bbec55bede649"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4816a87d85cfdd50b339b6c2c37482166958e7df519d1b8fcc227078d51f5207",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+40％、1ターン継続。",
+      "source_sha256": "6ef2cfcce91d7b91b1a23eb6428e01c818f25ef3677abfeb46e7426d4e799d1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+40％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "62b6ce779931f71072ba5801ade958917afc36b656468b0386ff6c4102f32a03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0fba673399d08d76f85adcf7755927b192740f78edda0d13a719f0cd81c8275a",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+50％、1ターン継続。",
+      "source_sha256": "0da724c5c8f9e22290aab601826a2b538a3bee9ec3dd531ff3a1382fea8e1a92",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+50％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "ab9c7f76a93898ccd0a164310999a00c30ffa32eaeb933ad883038021a254065"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8dc5b064d2802ed399bdcd6a0014014f47655b723d34624b1c6e50a439c65bc6",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+27.5％、1ターン継続。",
+      "source_sha256": "7a22bf2139e0df20a6175acb35ba454050ca69389868f7392bc3b33366ef1cf0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+27.5％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "8d11c9c8926d562858e95a6ff174a2f0132ac167bd54b0c527ac12be920c7629"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27.5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b6a2ef85aab440a303764459ffd7f54eb77a2bab4bbc60c0e7dd9e6433471a20",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+37.5％、1ターン継続。",
+      "source_sha256": "8aa5eda20fc3fccdf3e4b9e39849a534cfde851c0859f84f599fe3f650e403a4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+37.5％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "a6cf46e08d705c6a331e2f718832630c20020be68bec515f7c744dc05cc705d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "37.5",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "836ce07cc7dae89a3da91dfcf468373979b720eff79bd2081114fa70593f71ae",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+25％、1ターン継続。",
+      "source_sha256": "e0112d9452911ea889c8f2db1a64d1dedcec5949b01e15ba8349e98c97a172df",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+25％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "b0377d1aa2f01cb248159edb11cc07e9b9cd8a203c4987141831cc0a4dea964d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "750b75b8a7a0b355c05ec6941c7936e9980354bac7ce43c82090abcf50e4f6fe",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+30％、1ターン継続。",
+      "source_sha256": "0644cce0f4136647511e3091b8fadaa6a065a3a85e331549d72c0fcff1e17a29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+30％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "b7f2788760ff6cbff09f6ddd6488594b63220539221f120c16ed40f13bcb1f95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "fab0e1a4e2ff62bd2789411fd873529963cd90f6787d475012f061e5fb34fd60",
+      "source_jp": "通常行動前、対象がマジシャンの場合、自身の攻撃+45％、1ターン継続。",
+      "source_sha256": "79855f21da302fd276d20dbdcf47af719fb13959d7eb1e23dbdb67e17fd1a9b5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 대상이 매지션일 경우, 자신의 공격+45％, 1턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e14e1f7c40654e097230bcf55727bde65a9f5a99e7eefd25d9632ee745dc4507"
+      ],
+      "observation_refs": [
+        "dc7effb8f8f74409619f09134053b346966c5da42778f7061ab34e6e82e79530"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ac0478ae2c64f57ad9a0a738de9e88c1a8d04c65d25896c4a3c7d94ff4d28299",
+      "source_jp": "通常行動後、敵に自身の攻撃66％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を2個解除。",
+      "source_sha256": "72a7b30982c3555eccd496d8c591b393cdcbe1075ea89fe1320a270892a5cddc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 66％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "19b9d095e90a0806a7949ef47966cf925f059546346714dc024e6d480d5e745b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "66",
+          "50",
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "4b5ab3dbbc8e43259028a187cc5919225294109b11651ff0ad05cb0a4b66cd0e",
+      "source_jp": "通常行動後、敵に自身の攻撃48％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を1個解除。",
+      "source_sha256": "451206eaa25c852f7a4124dddc283a5c45a3ce5c4ce722f536995d4e4fbd62ba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 48％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "1f5b2bf69cc6e51d5649b14d4a07bd020efec93021125c2f014193ca0aaaef97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "48",
+          "50",
+          "3",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "19c01cc0adc492143afb86febd3746ec6ed37babe56864c702cec30809ab8c94",
+      "source_jp": "通常行動後、敵に自身の攻撃57％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を1個解除。",
+      "source_sha256": "6afb40c0e5239ff67e5ab98193514954a8a01079b611423daad986bc95ebb8a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 57％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "3b027a95a47d2ccff54765165b2aa425f1a1f94b8b38f4293ac6a76fc215a209"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "57",
+          "50",
+          "3",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "5bb6b90af148dddfa9ba41ba4809f2761b0717851b1dca450a4c620f6ea43533",
+      "source_jp": "通常行動後、敵に自身の攻撃75％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を3個解除。",
+      "source_sha256": "8fa2b6595869b9c25ca592c1a375ff976fbe767ff21dbbf05c8bba1b62b315ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 75％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 3개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "6543a45392dfedd4eb7b6bb289a99c93ba8d2b431319608726e2887b0da13d82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "50",
+          "3",
+          "3"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a42451cf28a6449249085f32a9dc634787c777bc4b42583a90cc345e221fcba",
+      "source_jp": "通常行動後、敵に自身の攻撃63％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を2個解除。",
+      "source_sha256": "5b7b283f0ef790ab2351c86834f6ffc329de93a44258c655ecefbf11b5cfe646",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 63％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "7468d9555e863f41323d36d80539f39318066576399430e4cd98e9d909fe4b19"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "63",
+          "50",
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "173ff154c0c5d703f8be12ba4f35dc54c2478430e8dd52f2fbdb8643d99e3fda",
+      "source_jp": "通常行動後、敵に自身の攻撃70％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を2個解除。",
+      "source_sha256": "6f3ca71769aa6a29bb949cf7a25a3a760a3e0cac9a41d5c7a824c411aff7850e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 70％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 2개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "90ea4db0ac42d6dd87e024777bf235212ebd2dbffa1dc43cea5d01ab84d4b2ab"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "50",
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e9eb80b032d7465761620375f5bff2970dcef8a9fdbb2129209c942d1183a533",
+      "source_jp": "通常行動後、敵に自身の攻撃51％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を1個解除。",
+      "source_sha256": "75d8f958132b33f354bc99df49e9a72a5b3b4f569eefaa68ce58d2cc7521fcf6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 51％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "a379cac2e980d933a0eeb17199cca122e58863a788b2f8c6d0bc8dd7c5d7706b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "51",
+          "50",
+          "3",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9b32612549118ce9dfe754f23c7ff96fa719d298f967526a07737fc26f10e94a",
+      "source_jp": "通常行動後、敵に自身の攻撃54％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を1個解除。",
+      "source_sha256": "2a9861565919d0c2a5d07ad2b89e1139d51a3c43d072f28ca4e2047541009ab9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 54％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "b51388e62dff8d86ca92cf99b34919b9e3ab12c3eb97c1205dcb7c50b60722f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "54",
+          "50",
+          "3",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "856ef4a8edaef9bba7b615ec0c581f838aa7ad1ca5f18c1237b6c735167876e7",
+      "source_jp": "通常行動後、敵に自身の攻撃45％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を1個解除。",
+      "source_sha256": "cf10ee0466ea7551333405d677288aad839f490074c1968610744b30f96b748e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 45％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "dbbbb8f6d3d54f1e2537c6e5f678fa9c0c192640793ddd9943f30d6791b44e75"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "50",
+          "3",
+          "1"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e3c3af286df248f1deb9837216da05f89a343af005ceec1f16b7da222b1f4eba",
+      "source_jp": "通常行動後、敵に自身の攻撃60％分の直接追加ダメージ。対象の体力が50％以下の場合、追加ダメージの回数3倍。対象の能力強化効果を1個解除。",
+      "source_sha256": "d08d837a20a81741e9f2112b4c0f092649db08ba656bfe6c6f51384bb9bab9c5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12162/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 적에게 자신의 공격 60％만큼의 직접 추가 피해. 대상의 체력이 50％ 이하일 경우, 추가 피해 횟수 3배. 대상의 능력 강화 효과를 1개 해제.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d2d859937927fd2c5b3294575662384e670cb42baf944855956a1f0d22f04e81"
+      ],
+      "observation_refs": [
+        "e684141b396178c033517c67fbc602eaeb5f44501309839c16396c781a86aa64"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "50",
+          "3",
+          "1"
+        ],
+        "newlines": []
+      }
+    }
+  ]
+}

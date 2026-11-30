@@ -1,5 +1,16 @@
-# CDN manifests verify exact artifact bytes on every platform.
+# Hash-bound artifacts must keep exact bytes on every platform.
 manifest.json -text
 translations/ko/** -text
+authoring/** -text
+bindings/** -text
+catalog/** -text
+policy/** -text
+review/** -text
 docs/translation-review/20261130/AUTHORITY_FREEZE.json -text whitespace=cr-at-eol
 docs/translation-review/20261130/HOLD_POLICY_FROZEN.md -text
+*.py text eol=lf
+*.cs text eol=lf
+*.csproj text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.ttf binary

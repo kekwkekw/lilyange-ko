@@ -1,0 +1,987 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9210a8a8a2c7d782d6d00e3b059d724aec0c124c03bc9ed51febeb031bd36a46",
+      "source_jp": "けーやくのたいか",
+      "source_sha256": "c55a9e30d327db03eae063a666c8c35c0f4c070b7f1a8a49b1a08e925549996e",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13332/level:1/ability_name",
+        "ability:13332/level:10/ability_name",
+        "ability:13332/level:2/ability_name",
+        "ability:13332/level:3/ability_name",
+        "ability:13332/level:4/ability_name",
+        "ability:13332/level:5/ability_name",
+        "ability:13332/level:6/ability_name",
+        "ability:13332/level:7/ability_name",
+        "ability:13332/level:8/ability_name",
+        "ability:13332/level:9/ability_name"
+      ],
+      "translation_ko": "계~약의 대가",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c55a9e30d327db03eae063a666c8c35c0f4c070b7f1a8a49b1a08e925549996e"
+      ],
+      "observation_refs": [
+        "2a338824312dea963ef04ea53adfa45f641a2e035cc80794bcd054f4d68104ff",
+        "4aba50969e4e584360279b153c3b8908fc3529a174fc9fdb80665a5ab1c6f620",
+        "4b95a17e0f5bccdc642b1e0da52cec73cff7bbf06138e423ce954e0be1d11fa9",
+        "683702e1b645a3b8b30e6ac9afca5bd1a18d7225bddf89172b2a0787b6944cdf",
+        "6bc149c40e4ff1a4a1ebb422d3a48e88dd53854968b5e691ce2f06dfd12679cf",
+        "8a505ea6ba10c4f607877b94fe076d317b6fe3e128edb3622c51bf5b618dfecb",
+        "ae99d2ea1653b2f5e5cf6cf54b95e10a0fc0f9c340ac642773080e902b19047b",
+        "d384c8440b03ddd6286b9aad724e2e1f8542756e926fd0aa0e628c06c92bc055",
+        "dded50dce998f1ca2d0a24332b4f3acc99268cb2d5dc3d0505c0bf7b25736ec8",
+        "f68d45f9d951713c02ac377e183cd73cf56eaf51c151823fec4ed6ea31a5c47a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "65dd94904023fac1a41e940f0b373511cd47df0e5b59c31615986a21d4363322",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+150％。50ターン継続。\nさらに、ルナストライクのクールタイムを50ターン短縮。",
+      "source_sha256": "750dec7d6668abf6bfd3880db019746d97418874d9d91726632f76c036d80376",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +150%. 50턴 지속.\n추가로 루나 스트라이크의 쿨타임을 50턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "c56667129fa2a084b4efd8807201143355bcf9ae2b4ceab8e429514c42a610d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "50"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "380506a775d76b486acd786b73a00ae93fc3599440cf6188cfd9b70c2a78e126",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+95％。35ターン継続。\nさらに、ルナストライクのクールタイムを35ターン短縮。",
+      "source_sha256": "aa588c554b8422b044cabd90c221031f2d3f647fac6ad9e0712243819e4031bf",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +95%. 35턴 지속.\n추가로 루나 스트라이크의 쿨타임을 35턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "319213f709560e57c1d34da2816a25909876edfb2064cddff3ab3baf556a7d0d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "35",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f0215ffc800e78bc30b5692d04dc495076b8a230ce406a597c9fc4602b907d52",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+75％。25ターン継続。\nさらに、ルナストライクのクールタイムを25ターン短縮。",
+      "source_sha256": "8417d69a0d8318db9e83d7fc17dd00363d6fb47f3f28385a2428111d31607d8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +75%. 25턴 지속.\n추가로 루나 스트라이크의 쿨타임을 25턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "3a949522664e089519a852a0a67f409412eab6762c03c38be05aa0c1e3f9a736"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "25",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "2f9fd42789d011b0eba302436e58eaad56ebf890feb76b448e2d3a43bf2963ef",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+120％。41ターン継続。\nさらに、ルナストライクのクールタイムを41ターン短縮。",
+      "source_sha256": "94d5d2c1272d9d7966cc8433265360bb32508c84ba10febe6a716226edeb2ff8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +120%. 41턴 지속.\n추가로 루나 스트라이크의 쿨타임을 41턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "516631eab3469a755f26d48ed9724fa35a76c7a1302fd3968a7933694181c389"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "41",
+          "41"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "56b533bce7f7544238222013d4a1b3349bcdb8fe91d8df2032845b7af77c54f7",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+85％。31ターン継続。\nさらに、ルナストライクのクールタイムを31ターン短縮。",
+      "source_sha256": "76e59c8b1e67d15e2e3ea93bc06e5929e5063c1cc19ff01f8abb4d9d18c92c48",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +85%. 31턴 지속.\n추가로 루나 스트라이크의 쿨타임을 31턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "5b4a743a259ddf65005cb873e40dbcb25f4723bc2048b2b1e84890db29c2aa9f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "85",
+          "31",
+          "31"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0ce75fe2894a648213cbc832822aaf11ad3e55796e1ebab8a324d768937a83a1",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+100％。37ターン継続。\nさらに、ルナストライクのクールタイムを37ターン短縮。",
+      "source_sha256": "f2c9f1e9bb1ce083c59a756204701152a7f88604aec7b7e377dea61f6000ea4a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +100%. 37턴 지속.\n추가로 루나 스트라이크의 쿨타임을 37턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "65e8a78a4171aa20525c86b60eeb1af9a419a7538bb55eb74510585db160dd67"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "37",
+          "37"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "95de9a42592410428a5d8f3e582883520fe0323ffbdc6dcf054a00a687a314e1",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+90％。33ターン継続。\nさらに、ルナストライクのクールタイムを33ターン短縮。",
+      "source_sha256": "3c8d731198dc6d4c8983b7252acdf81431a3099177653d595c3ad9c6cbe7abfd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +90%. 33턴 지속.\n추가로 루나 스트라이크의 쿨타임을 33턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "7f3bb0024725107f7baa5f0342ed93891c8142e47faad1175de18392d24d9695"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "33",
+          "33"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ff77fc7ad4ae72c4e5d8932ad3f4339c6feca6dfbe90fd54b915b20dc2835a8b",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+80％。27ターン継続。\nさらに、ルナストライクのクールタイムを27ターン短縮。",
+      "source_sha256": "e54163f04d0b302ead1f11bd49f4ce95bb5c5576756820dccd53db9fe6f6d7ca",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +80%. 27턴 지속.\n추가로 루나 스트라이크의 쿨타임을 27턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "8a8a55113b12ff246068b54b76df817b8b115f6abc69eb7e6091d3c381642d5c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "27",
+          "27"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d70f19ba3f1e1621efb21c2f275a296f19098ee196702c7acd10b728ebbb1fe3",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+130％。45ターン継続。\nさらに、ルナストライクのクールタイムを45ターン短縮。",
+      "source_sha256": "02d6adadfa8a3d757d46e02b120d16386a87923cb265834e0bbdaeb39ca16e3d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +130%. 45턴 지속.\n추가로 루나 스트라이크의 쿨타임을 45턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "bf449a2af32b80f02fc8785359c746536284e32e7b5bb66dc3845bc008b74f70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "45",
+          "45"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a73aaaec236a2419e42dfd004f1b9fba6cb2721029b918522078be95cfed99b1",
+      "source_jp": "戦闘開始前、味方にアシスターを含まない場合、味方のマジシャンの\n攻撃+110％。39ターン継続。\nさらに、ルナストライクのクールタイムを39ターン短縮。",
+      "source_sha256": "aa1e946b2a162d86d586a320fddf4efa537c05fddb9f94655d3f4c23d0ef378f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 어시스터가 없을 경우, 아군 매지션의\n공격력 +110%. 39턴 지속.\n추가로 루나 스트라이크의 쿨타임을 39턴 단축.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1849dc3103a4d7fd9a88106ea56f11068b7124a27ca25513c851158704f7cd7d"
+      ],
+      "observation_refs": [
+        "d65d9ba6a3a9091c6aa3b5302cc57446396e48c73ef4cc8f703d5c3a1e836462"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "39",
+          "39"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "461c680078dfc4f11e5a81939ffd46304ca5964691f20b93b25f5b243ebed13f",
+      "source_jp": "通常行動後、対象に幻覚効果。3ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "9b8f48c89843b1e18c48fce825cbb637262fcf23a3378aa160998fc91484c87f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 3턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "204a7f7a32641c41ae0e1071e855910bcf820b650ed155634fdcbb8e2db9f738"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "158d0c1c610bd84022fbb4d2275cca31fbc860dc05e834803d220c301dd35a32",
+      "source_jp": "通常行動後、対象に幻覚効果。4ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "41046e3f1b435810d7a71beab69f789ddaf817cc5f467721f2b4aa58bfa0da5e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 4턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "836244274ba52d5ae660e8915e580de7a0364ae2d6f07ef382262cf73b74da34"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f7bfd426490f48808d03fcc3e1134595c145e6e5059846e2a3037d142a5f720a",
+      "source_jp": "通常行動後、対象に幻覚効果。5ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "a7fdb9f80a291a4a3d53cc3a42df3a39bb65515a2d3656cdc96d09133020a641",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 5턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "8d3a0555ea8296d777cbb5dd7a1ed5c564f97b3fea053dbbd6b33e25b152b24e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1fdddaba3e70f629e2e4e66cc70fee7db36a0adb608aad3399ed7e09519dfe17",
+      "source_jp": "通常行動後、対象に幻覚効果。7ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "a126a89653a3a43b4757fa5c5deaf6e3cf4ab108bd4f2b516e639f5d6d9a0555",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 7턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "9f341a98b3812f48d9016b32f1b5d9704fa2d56f6d74fcc7d5ef0a37d697165f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5cfb4589a8c426fb3a35923d0a117f4dbaf2ad847c3c361405dc171a83211cb5",
+      "source_jp": "通常行動後、対象に幻覚効果。10ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "1ef6a9c53345411cce29d8d45c6fec61c442edcdf8fd1e099ab695301bc6be1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 10턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "a00bc925c400e291fdc3c5b0d6636bcd454c07b261d63ccdf4daeedbc021558e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "975f0c21dd2225b5e581c68cf079380fd887015071308088089dc39d1e023706",
+      "source_jp": "通常行動後、対象に幻覚効果。9ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "1a38609fa7c301b537d702a74a33c0bdc2c78744207e34eeab7a663857b9089f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 9턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "a5ce096b09e89813b21402bda96b68a2617afb464a4bd34f0553bad5182009b2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cac0a3e677034b131120a6cd8fa7ecd23e30e0562e897e016b42aff162ea674e",
+      "source_jp": "通常行動後、対象に幻覚効果。2ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "85aee86efac53817824376c6d3c182e7fdbb51f47553a7fd496d0affa10e83bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 2턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "cb35fe786091f9d009e0f92ad6c5bb6db92bc6f08d0215518dae9b4faa0ad512"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "30147e979588ab9727b151290bd7f54e0f4bcb1dc95bd817c6ab40539322ea24",
+      "source_jp": "通常行動後、対象に幻覚効果。6ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "2b5b17f4f77e70dc37ce812e6aaa732823fbd10a2a652e4b31667e7f66767dc0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 6턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "da6e237c3836dc3015e9d822f84d0c95b8ec9e55a04742d35b8bcb45bf2746c6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "286973b0b92c5d8ce14ffcee12800b2783ac57d4c5fe6f05f92665d91f94f15e",
+      "source_jp": "通常行動後、対象に幻覚効果。8ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "4ddc428c5f86ef697570dd9be968fabb82ddc8cc98aa28f592e04fdd75f54b66",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 8턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "e0a37a9b9cf3a35387dd26896e67fc90a4735bda117c8cb1d872bb8ea1e8aa1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9b144eedb44f27fc3dd4aaa8af8d18b90765432802a8278b2b25ad24eac3e750",
+      "source_jp": "通常行動後、対象に幻覚効果。1ターン継続。\n自身のバフ数が5個以上の場合、\n幻覚効果の範囲がメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "309707622348f87f29471df05bce38a09e87a4b7056c994dff41cb8eb115a8a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 대상에게 환각 효과. 1턴 지속.\n자신의 버프 수가 5개 이상일 경우,\n환각 효과의 범위가 주 공격 대상을 중심으로 한 9칸으로 확장.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "535ce4eaa1673a0c3cc0befefdf908abf623436522b45e90d4a9bc4f1941c3df"
+      ],
+      "observation_refs": [
+        "e8157d4f14212a951db5ead80c4a59662bcbcbf3a57f51e7a992e04986cfab9b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "5",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0f675a6c0b150d5b1cb2370346a43c6c391a3acef0524ee193bc715d50773392",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。11ターン継続。\nその後、味方全体のルナストライクのクールタイムを39ターン短縮。\n敵のマジシャンの攻撃-60％。14ターン継続。",
+      "source_sha256": "3a3f2e707abf580b077aff12800878bf781740ba555a01f9c7a5705d327feee7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:7/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 11턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 39턴 단축.\n적 매지션의 공격력 -60%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "26d10b01328f450f93345d7b7235c81aa0d58076fe9b42856be6dffac468f82a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "39",
+          "60",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "eb3158d91da4ed4c95bec32523cdfc01006bc8f017d46d289bfd1e08eb16a902",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。8ターン継続。\nその後、味方全体のルナストライクのクールタイムを33ターン短縮。\n敵のマジシャンの攻撃-45％。14ターン継続。",
+      "source_sha256": "02b4e0e624c7f149ca521d2e6946937133436c00fc1ff64e479951ced1678457",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:4/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 8턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 33턴 단축.\n적 매지션의 공격력 -45%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "37356acffe273b0d66031765bf4e45ad3f3241628af46e337101f4773d9e677b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "33",
+          "45",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d760a5eaecbda197926a9a7378337566e092e23937d65fcc16922a3f205ffe73",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。9ターン継続。\nその後、味方全体のルナストライクのクールタイムを35ターン短縮。\n敵のマジシャンの攻撃-50％。14ターン継続。",
+      "source_sha256": "b3fe897a09d4dc55be21c07f0564eb59815dfecec949f2aab79b9d5d8c26c076",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:5/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 9턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 35턴 단축.\n적 매지션의 공격력 -50%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "4974f5a0d6c27de26865f32057976de0c73d67b66da89169b20256fcd4b4a9d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "35",
+          "50",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9510f36fa7326b3be715042072015fcff3cfbb40aed42b8f4f1d09fa24c35dcd",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。7ターン継続。\nその後、味方全体のルナストライクのクールタイムを31ターン短縮。\n敵のマジシャンの攻撃-40％。14ターン継続。",
+      "source_sha256": "e39ffbb2eef7292124245f3a15a0f5eeadbf2bebc355314c57499c58ac1efc28",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:3/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 7턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 31턴 단축.\n적 매지션의 공격력 -40%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "7d45d4d501e6cb1e50ef5b47f297bc485077edd483ed00fc3352b0e37489cd1f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7",
+          "31",
+          "40",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb830b42a74bf619334ad2c080787728f21eb97fa80bd796e159265b51962e92",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。6ターン継続。\nその後、味方全体のルナストライクのクールタイムを27ターン短縮。\n敵のマジシャンの攻撃-35％。14ターン継続。",
+      "source_sha256": "fc6f96a16a7b4005415eb8badaf3ec80ed1b44db9c2f2a2e9bcfff0cf424e74c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:2/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 6턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 27턴 단축.\n적 매지션의 공격력 -35%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "98857a401989c3461751336bf0a8ab490c0e212f86e5c53953320c7dfbdba6f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "6",
+          "27",
+          "35",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "667555c4ca7addd4199b05d05a1677ec2361adc17cc3d39bb2603be0c856fc7f",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。14ターン継続。\nその後、味方全体のルナストライクのクールタイムを50ターン短縮。\n敵のマジシャンの攻撃-80％。14ターン継続。",
+      "source_sha256": "7429d278a3064386056ce79a12a7e2847cea46e8eb0dba4d3c5254e8d1f3d8ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:10/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 14턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 50턴 단축.\n적 매지션의 공격력 -80%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "d8b5a3839deb656fddeb882c5644423e5a42085776fc26c3157486ebf4a55d35"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "50",
+          "80",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee2b5d20641d0f45a61dbbbf8e53b0dc09a13e1143dc6466e02a7778acd1015f",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。5ターン継続。\nその後、味方全体のルナストライクのクールタイムを25ターン短縮。\n敵のマジシャンの攻撃-30％。14ターン継続。",
+      "source_sha256": "019749ea853e47010fd812f2fb4182980be707246040a94744c90696951f648f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:1/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 5턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 25턴 단축.\n적 매지션의 공격력 -30%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "c7a9e46904e0af11b8270ad5e31b769360efc089485abb48c595b1946acc2794"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "25",
+          "30",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fdf42af3153403a6a53767f4d20f8055b203af82dcfd7a5e69c9085f727ca61b",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。12ターン継続。\nその後、味方全体のルナストライクのクールタイムを41ターン短縮。\n敵のマジシャンの攻撃-65％。14ターン継続。",
+      "source_sha256": "496ce707994a6764097da80b5e609833e597b57c7f0f5f59146d287297ebcc3e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:8/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 12턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 41턴 단축.\n적 매지션의 공격력 -65%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "ce55ab3aaeac08790fe97e39a6f54e2093d5b201b8d474608d5f2c9df167caf6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "12",
+          "41",
+          "65",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "187e8fa6e09c052133655cf138f3d81f36a4c71928d01aa72f9a54b93344d36d",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。13ターン継続。\nその後、味方全体のルナストライクのクールタイムを45ターン短縮。\n敵のマジシャンの攻撃-70％。14ターン継続。",
+      "source_sha256": "3c6b7576c5796ff34644c9cde387c41c6da497a2c25274fb8dd62f28c644862d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:9/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 13턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 45턴 단축.\n적 매지션의 공격력 -70%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "e86036564e67a490a5c7f171669c99a4442472b104a1582aa0365a7f975bbfc2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "45",
+          "70",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "44a3616d328ec203c1b911cd51931b017d486765172e24ebe1227fdad4131377",
+      "source_jp": "自身が戦闘不能になった後、敵全体に沈黙と封印を付与。10ターン継続。\nその後、味方全体のルナストライクのクールタイムを37ターン短縮。\n敵のマジシャンの攻撃-55％。14ターン継続。",
+      "source_sha256": "484ad17103f78f371a000944e9a7a44e6150991a3d52326e089c303eb3994071",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13332/level:6/effect_description"
+      ],
+      "translation_ko": "자신이 전투 불능이 된 후, 적 전체에게 침묵과 봉인 부여. 10턴 지속.\n그 후, 아군 전체의 루나 스트라이크 쿨타임을 37턴 단축.\n적 매지션의 공격력 -55%. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f92863b04a130de5a21ee28b8709c58e3df1515d8f4d051005d59454163b6c00"
+      ],
+      "observation_refs": [
+        "f1dae50dbef1a6f64c207b05da140042131a1ed2e0c74dee8dcecf000d2a60cd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "37",
+          "55",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

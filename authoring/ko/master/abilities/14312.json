@@ -1,0 +1,1097 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3a2bb656dd005d61b2a6bf23928ae0a32fb5f37c021203fe8d70601244e13c1f",
+      "source_jp": "積み上げろ♥推しへの愛の山",
+      "source_sha256": "5b3c4dceb4beaf5ce1e9f370e1f9a673cabb8a22954f569dcd11a1d12278cb79",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14312/level:1/ability_name",
+        "ability:14312/level:10/ability_name",
+        "ability:14312/level:2/ability_name",
+        "ability:14312/level:3/ability_name",
+        "ability:14312/level:4/ability_name",
+        "ability:14312/level:5/ability_name",
+        "ability:14312/level:6/ability_name",
+        "ability:14312/level:7/ability_name",
+        "ability:14312/level:8/ability_name",
+        "ability:14312/level:9/ability_name"
+      ],
+      "translation_ko": "쌓아 올려라♥최애를 향한 사랑의 산",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5b3c4dceb4beaf5ce1e9f370e1f9a673cabb8a22954f569dcd11a1d12278cb79"
+      ],
+      "observation_refs": [
+        "042171e03d2dff501ab96753ff60e90ff3917b37aefd8367b0700b597dd21202",
+        "2f36da57c86286591b4b21c99abde72a32f94df9411ce7ab991eb33653fdd635",
+        "3ddbb3046ae5172f79b0fdc63bfbc20d310fead9ced95198077f579112e4e78b",
+        "4c0e9e8d73769c1ef5d3ef1560104810fd96d721baa780040737d53a72e49b76",
+        "9bfdd1ef7a0c2c823e03cc1e4ac33600789f541189c9815aa318b59931b5c6da",
+        "a9e59e4ab3d4a43865f0815fe9de471382a2964410cea8729f9379aae6bcf00a",
+        "b5a399e3ff5149735afdcffa611b408cb3e30ed50855228bd8e313917f9925e6",
+        "e3b0df02a67b5bfb5249972829bcee02d45ab2271866282838dbe837c356512c",
+        "ebfb66d585f3bdb36906204184d850401b923e11cdd108593f12ab40bbb7cee8",
+        "f706edafaceb56acbb33be3e150552e3ca1ac87beea41e96be79c55297f044e1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9010200ba09b0bd3fa1e458594bb44cbeb03fc43fc47118ce023cd88948e73c8",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+45%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+45%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×45％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "51cb2ab2c693c88a1fc5d3cc48e9880284a742364b1903815ed766f919496ebd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+45%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+45%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×45％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "1c3fea7076b30a016dad5393f0c45830fea525b270b0c1b4123dc8421b4b1a0e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "45",
+          "5",
+          "5000",
+          "2",
+          "45",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "45",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f78344e70feff2ee21929ea90b73d76bbed39a70a95c90f885e388ce1b7990c3",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+40%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+40%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×42.5％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "006303a25e2b415ad1ce3fdeba4fa04de055d9e4f4c402c0e5692002e02e21c2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+40%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+40%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×42.5％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "1fb184f539218db24153e7d9fe3f33e14360c131a5d76ce0cb54bdee93cd091f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "40",
+          "5",
+          "5000",
+          "2",
+          "40",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "42.5",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "63da18daba52369e00a329a12f169c9fb0f6296ca4b1ab12bb90cf1258f71f86",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+50%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+50%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×50％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "21b63704c4d58f4b1dbc92d88c2f56745f738e8e011e023cacbc7d8baf7c05dc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+50%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+50%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×50％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "305fbf011ab714cc96879d8600db2e27dbf39391836bd3d7ee0139d2a7b7a6b5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "50",
+          "5",
+          "5000",
+          "2",
+          "50",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "50",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3e3b6b814841bd143b6bbb5efe58780208932a0223dc7668f0672b44a109943f",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+35%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+35%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×40％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "b77aa9714010fd09fd23a14d0766cc540cdf4b00e79d155b29b7fb208b65f5a0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+35%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+35%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×40％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "3ed6b6b44d2ba0d9b6c8d2aaff1e3c4924d1ed81c84320f785995154889281c5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "35",
+          "5",
+          "5000",
+          "2",
+          "35",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "40",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "afe1a2b5b9d16b2e3f87bae08be7846b149a9a8d7ad4299c65cc38a2e295dcde",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+15%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+15%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×30％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "8a90f47b110f0bfb6af59bb306ef1c6311638621872ca424f1fef985f052a996",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+15%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+15%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×30％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "78d347894ccfd3fe3334149361176b95e42d7147765389d664fd9e295905330c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "15",
+          "5",
+          "5000",
+          "2",
+          "15",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "30",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c971cee79d887d479202d1ceb5b954e231a1d1fc3a23d3874f4f21443f08dd77",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+20%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+20%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×32.5％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "297772ce4c76208f63336bc1df84624035d705c7a0db6931799cdd044e0ac2b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+20%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+20%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×32.5％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "84e188077f102292a598b6f3c697a3618df004f27a5d9929e6f5b0243b71e7a2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "20",
+          "5",
+          "5000",
+          "2",
+          "20",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "32.5",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f66e279fe9f052323c0f9099327aac36eaa4de32568b342628e5b5ffcbf7f164",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+5%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+5%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×25％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "c024170886fdf8e847a567249e85e1bee696c5e4a9ced43a1dcb2ae5fdf4dd8e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+5%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+5%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×25％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "be61c95e65e4f28372a5ab6abebbfe424113fdde2cfa4801ba998d5a141cb189"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "5",
+          "5",
+          "5000",
+          "2",
+          "5",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "25",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "da4eb169d105b881961fa8b5a2f2331d5e2ffc04869de58d9885088706eb12a7",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+30%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+30%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×37.5％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "2a44a16f6d0e266f2c9a25ba9c137d9369c71030d3793d922c1948fa317e6ac0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+30%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+30%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×37.5％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "cc5269281fe7132386e722d98ac353679675772e515516cee245718a892e4dc0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "30",
+          "5",
+          "5000",
+          "2",
+          "30",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "37.5",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7c758188084a70e59686f31eb2892bf538b0483cd53402e63f03b29b2657161",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+25%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+25%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×35％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "ae27d4b105da86d73b4f9a5bd42eb33bbfbc0de2b130083b94826d0b5ae8cc8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+25%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+25%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×35％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "ebaebede1b5a1a2ddd63ce58c073d117caa7c6f85803268f677dda57dfc78d9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "25",
+          "5",
+          "5000",
+          "2",
+          "25",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "35",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a341ff97e9f993b8dc6621b39499f61778c18b7733ab97ddbe0a018d71a0286b",
+      "source_jp": "ラウンド開始前、自身の攻撃に応じて下記の効果を発動。\n・3000以上の時：自身と上下2マスの攻撃を+10%。5ターン継続。\n・5000以上の時：自身と上下2マスの会心ダメージを+10%。\n　5ターン継続。\n・8000以上の時：自身と上下2マスのクールタイムを\n　5ターン短縮。\nまた、経過ラウンド数×27.5％分自身の会心ダメージがアップ。\n5ターン継続。(最大250％)",
+      "source_sha256": "ba04b7bb0cc6028b1528fa8e2a326f36ed3ef4eab9457e83524dddc90ee4a7bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 자신의 공격에 따라 아래 효과 발동.\n・3000 이상일 때: 자신과 상하 2칸에 있는 아군의 공격+10%. 5턴 지속.\n・5000 이상일 때: 자신과 상하 2칸에 있는 아군의 치명 피해+10%.\n　5턴 지속.\n・8000 이상일 때: 자신과 상하 2칸에 있는 아군의 쿨타임을\n　5턴 단축.\n또한 경과한 라운드 수×27.5％만큼 자신의 치명 피해 증가.\n5턴 지속. (최대 250％)",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5c6f657c1b30f742096f98e048289081f84f26dcf5e0e2a80b9f358b4d053d15"
+      ],
+      "observation_refs": [
+        "ee673a5e58265e6fdb9c4d579d8d67c407255b320c248128d156335a3b6ca531"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3000",
+          "2",
+          "10",
+          "5",
+          "5000",
+          "2",
+          "10",
+          "5",
+          "8000",
+          "2",
+          "5",
+          "27.5",
+          "5",
+          "250"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "62b23d6f5d73bc2f034a5adba4175a0929c2b3a01091da061f3342994269065e",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-4%。2ターン継続。",
+      "source_sha256": "c96bbbc269fc8397ba71154b855ad53d8df06e39345ded99a8579a1cdcb91ce9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-4%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "078b59c595f657c63271e8a55ecaaaca1f4bce43a4435373103a1db57921b677"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "25c5aa3fb74a42d3d435109460c4a997ae484c862feec6612c29b19942f9ee4a",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-3.5%。2ターン継続。",
+      "source_sha256": "a3356c3d3cf6581d1854563362d6d09993a926c97bde4cd99338bf25e97710ff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-3.5%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "31ac792fb627560032da81fe9de08551bb8db2ef9be44d8ac23376e2df1b6010"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "97d1fcd8a803e6e7a5bed53a6ba73e968a22c4d2623fb0196728a47945c49991",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-5%。2ターン継続。",
+      "source_sha256": "5882fd603268571ea954a42f49e005a631a5d58983d1cf79ca83d7f7fc9fc02c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-5%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "473cec298b9cc4154b9e30bc1afd282a62a4bed62408cece96f1bd5e1be8581c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "661816f21f0abca57681f2094f2c358a759fb8677f0bbc82ecfce46cf61d69a0",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-1%。2ターン継続。",
+      "source_sha256": "531b0af7cedf3f624cbbe8b7e30c1308f3c68efcc9f18ce0c350eb57cc90aa41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-1%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "4ce29dacdfe653a2faa686c28f583f67915c71e4bfd9c0813c27b6fb2b88f28a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2b04b3c497a1a79991d6c50508534e611a33c0633a5133c2dfdce1b6d2b188e2",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-4.5%。2ターン継続。",
+      "source_sha256": "4b87b7022bd57e9e3b323784064e32a9dd10fea1c0427d7e4207e59223c6f592",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-4.5%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "72b403be893efcde337a1b889455dd6cbbe195afdc91096d4ef2db38da2da1a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "4.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0f44caac82069c5d36c3ed63e6830dfa50c4faab7d2a3ed8967f071218154cf7",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-0.5%。2ターン継続。",
+      "source_sha256": "7761125bfd0bc3143c39650df23612fc67e44106a2954d63ba63788c7434c0ce",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-0.5%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "9376ac2fa9a65e484396734d86b3d4f449c32f3cce8a057caa31fd5ae2e1ce68"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "433d79fd8994bf3f9cbca1d4f03ed38ba286bf379b7db566d2c6d62e951f880f",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-2.5%。2ターン継続。",
+      "source_sha256": "bd22eea930e16a5453418c0d661eae203aaa450a72e99c0692b1c125593405e4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-2.5%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "b4d684d328c857d571925e52dc713efd40b8d9edf935b5e86991b4fc756ebb9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c0d08f814b5b9ded96e1d5f03131faa3483cbfca1327313aa8c533e00fd7f7b5",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-1.5%。2ターン継続。",
+      "source_sha256": "d7a5ed87b78112b8872a354a9219deefdcedd93be669d558eaa9492a81a9d1b6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-1.5%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "c6355a26adb541ef5890b7b5e8bb000f759492adb63506e4d5fbb1aea6c384e0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1.5",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2dbde31addc5f54236a4f3d04e3724a213b9e92f64fcee7cf86cfbb2dc35ef00",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-3%。2ターン継続。",
+      "source_sha256": "ad2410273423e3b8de3210ce63db0e856c53a345c5abfe0ec6648b60c227834d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-3%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "db9444ec913592fa98511c24e37949018483f41bb3ace70a7bed4d07b8668c05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b960e975f797a3864988569f5e3a6d5b564c48bfff6c799a0d67ae001312299",
+      "source_jp": "通常行動前、攻撃対象の攻撃耐性を-2%。2ターン継続。",
+      "source_sha256": "35f17fd99f744db3649895b9cdc2e87b87d8d65142644ce157f691df56f85d53",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 공격 대상의 공격 내성-2%. 2턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "81ad0d88d1ea5b3160cb2ef8a7faa66b635080ebe7d78dd7e9fa8a255904c4b5"
+      ],
+      "observation_refs": [
+        "fa67cdf897d6542635df1011e30ea8fdc81373ae58683d0cea6835dcce277950"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "62a63620bdb154e51d52ec2135f186f6154fe3645101952c90e4683ea91579e8",
+      "source_jp": "通常行動後、自身の攻撃100％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "e4c9a7ad0a191ce54b3125c1920c917cafd96c714d8d51ad8b6c69402ce83c02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 100%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "088b36861c7aaaf555eb5cedf7898ec9dfda3ce2d462ffd4d1eb65558873ace5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "335e0d5c94f71796b6703d22af520a9fe014ed8944e4d9e5b91162254f877c94",
+      "source_jp": "通常行動後、自身の攻撃40％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "d843facb2e7bb9e4d3b6bb221f9a6fd5b105581e4d4845c864a3f9060b3e9cdc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 40%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "31087a35290960114f64fc2fc0b78abc302246ae215538c5ac710fb067229a09"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "acdc496b27f1db3fc53a8df7a4402acde3f6c2aeed51100fbad19d867e35f604",
+      "source_jp": "通常行動後、自身の攻撃50％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "4c08753767f6a2830796eb2ee05926c14f097d51405a75d18a7ab8afaa0e2880",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 50%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "41695a3b03cb2c3492b320c567e35d57956d3b21e68f4c7b51f1e78484a22f97"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f565c1b618fb2694e7541a31c81785c0a94d53fece5b1c7f4d4b3efab23c2985",
+      "source_jp": "通常行動後、自身の攻撃70％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "b6950d8f82b715bf1e27f6ac4c703d39c6d6c40a9e8ccf49ccce74c9e1a7d58f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 70%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "82ce0ccd840e58cd2a9883247100f3c525f1f044e6bfc63647d984a393efea41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5a4fec28cb3a5e6b584e7ae12b28ab18dec9467d37cf8b82d07410d01f1842de",
+      "source_jp": "通常行動後、自身の攻撃60％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "0000c08e3d331c2c4fb8a15ea3d39e182272c274f0803edb6a8f461cbed7100d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 60%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "884c0cda721bfa22cef926cf078243f07f41cedffa4e8371d54f1b92e51fdfa5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "161c02fd047f1f7c67e427a176eed4c912f8620369c4f3b82408d8818be617b0",
+      "source_jp": "通常行動後、自身の攻撃30％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "92226d06c48eb5694ec43c51e1f180ce122cae2a51c8e3bd3fbfe5235aae21a7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 30%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "a2247a86307499c7cb3627e62083696b76dc5f0f6a50038e4be486f9c91fb5ff"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb107c7529f713d130155bd65eebcf4323f4fbb49a4e26465bf74d770b732b42",
+      "source_jp": "通常行動後、自身の攻撃80％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "5caf9036b44882e5a078ede729d340ee3186c40bb78770a33cf3a5867ab1e216",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 80%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "ab6a6b47bf452a40a3e4e3d599e53d26d9bf144dd6b5a8c7e82ef5b5e5ceaffe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "babcbb2129eb88415d36b42e98896b0145710a94c6c9f602e3cc967fd3ecf09a",
+      "source_jp": "通常行動後、自身の攻撃20％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "45bca1db75fb661443ac16940460ee9ee1351d9ce473d36524249f26db7ab200",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 20%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "aec47d5cff6e4df83099cc6618e4fccb8b9152c3f84809bc2a54a1490778c3be"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "365b18c24b37f15c4473ee615c9b3751ae7b2c27f28408ef08c289f4867dc460",
+      "source_jp": "通常行動後、自身の攻撃90％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "b946cca7578ab2c29a6bdb7fbbd709a2e97d4784d26fa3e748cfdc05e74948f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 90%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "c4aa7d73ef6b565f5029bd3edfd6183130ccaa7614e51d112cddf91b8d9f4235"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7d8bfad188ba89c7192650aab51867d6f74a924c855b43a103e4d5052b89e7f6",
+      "source_jp": "通常行動後、自身の攻撃10％の追加ダメージ×2。\n自身の攻撃が8000以上の場合、追撃回数+2。",
+      "source_sha256": "1a40bfd98b757b9de6f5b10e1ccd7911ac93f416a39fea65a6d10616ac56bc8c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14312/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 공격력 10%만큼 추가 피해 ×2.\n자신의 공격력이 8000 이상일 경우, 추가 공격 횟수 +2.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b33d4036cf0ea39477a36d94d0f7d21dc9c0404ac2e17c1c0ffa4fc0c9fcc447"
+      ],
+      "observation_refs": [
+        "cc378c84d557c68396e1e5aa25220c756e3b174abd2a31a9f87a28deb0a8f1b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "2",
+          "8000",
+          "2"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

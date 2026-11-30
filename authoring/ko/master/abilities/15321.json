@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f3ba9faad3b3515319b9087f6ebf4d9c1ee4f35c4a8c1e27ee38a0da36a665e7",
+      "source_jp": "トライデント・デパルチャー",
+      "source_sha256": "cfe0765ca1490b43aac5503f6091415603e677caec789d11bccfa704eb6120cb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15321/level:1/ability_name",
+        "ability:15321/level:2/ability_name",
+        "ability:15321/level:3/ability_name",
+        "ability:15321/level:4/ability_name",
+        "ability:15321/level:5/ability_name",
+        "ability:15321/level:6/ability_name"
+      ],
+      "translation_ko": "트라이던트 디파처",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cfe0765ca1490b43aac5503f6091415603e677caec789d11bccfa704eb6120cb"
+      ],
+      "observation_refs": [
+        "0fd8cf469e317f5b59a0186bc1be713b5b791665e57ea6fe57488c46ad06a54e",
+        "92650869163849a1a185e00fb7d77988a2c850df10e6301fc3528e21e4977024",
+        "a985647c5dd36150f921e140598e3ffa99e35dc00091315ad59c36deaa30ae4c",
+        "c9e96cc2a429e1a714b6a10a35ea4461b9b2900e3cd1d575d85611a3133c1d53",
+        "d5de6a544e6a1a10c0b088ac219ca802ea1d7bcd0438b1d4f0188056665dad73",
+        "e8f03f5e8e0a657b2813506031a4ddb703be81cf444660e55215a7c5de7d7397"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "78b4cd2f3aff60241d7be560dfbf1a15a91a6b314ac3808125a5cd61b7de96b2",
+      "source_jp": "ルナストライク前、自身の防御+110%。14ターン継続。\n敵に自身の攻撃190％分のダメージ。\nルナストライク後、自身の防御が6000以上だった場合、\n対象に攻撃耐性×防御210%分の追加ダメージ。\n[クールタイム：70ターン]",
+      "source_sha256": "8aab2f29d29b6785b0c03aeab2536cf1d14a149d6623c831f0304673b9bf0e39",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15321/level:5/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 방어+110%. 14턴 지속.\n적에게 자신의 공격 190％만큼 피해.\n루나 스트라이크 후, 자신의 방어가 6000 이상인 경우,\n대상에게 공격 내성×방어×210%만큼 추가 피해.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a572827fe72c38793f5576dd8df5923f3fe12a1172e90fbdfbf33990faf4670"
+      ],
+      "observation_refs": [
+        "1118aa7e3f17bf06ef44d424917036d9fbbc988aac6f3955980c839fd799b9f9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "14",
+          "190",
+          "6000",
+          "210",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5c7a71cf6add6be6bb929ce2ea295e535ded9fffdc354bbd1c63a890edb46d84",
+      "source_jp": "ルナストライク前、自身の防御+80%。14ターン継続。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、自身の防御が6000以上だった場合、\n対象に攻撃耐性×防御180%分の追加ダメージ。\n[クールタイム：70ターン]",
+      "source_sha256": "4ea9b32bf98050b764ab459701efdd76a4da4f036a0deebcc4e7fdb39a0729af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15321/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 방어+80%. 14턴 지속.\n적에게 자신의 공격 160％만큼 피해.\n루나 스트라이크 후, 자신의 방어가 6000 이상인 경우,\n대상에게 공격 내성×방어×180%만큼 추가 피해.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a572827fe72c38793f5576dd8df5923f3fe12a1172e90fbdfbf33990faf4670"
+      ],
+      "observation_refs": [
+        "2c8d48dc5aec3ef30940808c2b979a1589e764e7308aed145a393be2dba2438b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "14",
+          "160",
+          "6000",
+          "180",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "049bf8a930d7a84678c553e524afb194d68c6515deb524cfa184439cccd3dec4",
+      "source_jp": "ルナストライク前、自身の防御+70%。14ターン継続。\n敵に自身の攻撃150％分のダメージ。\nルナストライク後、自身の防御が6000以上だった場合、\n対象に攻撃耐性×防御170%分の追加ダメージ。\n[クールタイム：70ターン]",
+      "source_sha256": "e2a36df41f6e4078149e9b83ebd7fa895014bdd714a0ced17ad94baf56de30d3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15321/level:1/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 방어+70%. 14턴 지속.\n적에게 자신의 공격 150％만큼 피해.\n루나 스트라이크 후, 자신의 방어가 6000 이상인 경우,\n대상에게 공격 내성×방어×170%만큼 추가 피해.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a572827fe72c38793f5576dd8df5923f3fe12a1172e90fbdfbf33990faf4670"
+      ],
+      "observation_refs": [
+        "57ecaee0583e0f785d6a19dae4cd8f2f87ac29efa3f5dc74bcdb46652c48f29c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "14",
+          "150",
+          "6000",
+          "170",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a1584bdeb69f6664ff7fdcdb58bfeeff2c80b03222c409468b912708251f3d0c",
+      "source_jp": "ルナストライク前、自身の防御+90%。14ターン継続。\n敵に自身の攻撃170％分のダメージ。\nルナストライク後、自身の防御が6000以上だった場合、\n対象に攻撃耐性×防御190%分の追加ダメージ。\n[クールタイム：70ターン]",
+      "source_sha256": "aa7f4556f9cf3dc713cca05de1ab1837eb9b3d5800645cb0d4f3d5f85ce1e6cc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15321/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 방어+90%. 14턴 지속.\n적에게 자신의 공격 170％만큼 피해.\n루나 스트라이크 후, 자신의 방어가 6000 이상인 경우,\n대상에게 공격 내성×방어×190%만큼 추가 피해.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a572827fe72c38793f5576dd8df5923f3fe12a1172e90fbdfbf33990faf4670"
+      ],
+      "observation_refs": [
+        "5e1207a895d6aabb04c1d191be2924abc22281a77f7243da194a393e07a2b806"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "14",
+          "170",
+          "6000",
+          "190",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4bc496b17dfa4f9c78e83454c2d4e6323325db5b933870193fe549348b64f379",
+      "source_jp": "ルナストライク前、自身の防御+120%。14ターン継続。\n敵に自身の攻撃200％分のダメージ。\nルナストライク後、自身の防御が6000以上だった場合、\n対象に攻撃耐性×防御220%分の追加ダメージ。\n[クールタイム：70ターン]",
+      "source_sha256": "de00a0ef199cb458180d7d704fe4d96f956a27e3ad0f3c5c3b9be1688a5db419",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15321/level:6/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 방어+120%. 14턴 지속.\n적에게 자신의 공격 200％만큼 피해.\n루나 스트라이크 후, 자신의 방어가 6000 이상인 경우,\n대상에게 공격 내성×방어×220%만큼 추가 피해.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a572827fe72c38793f5576dd8df5923f3fe12a1172e90fbdfbf33990faf4670"
+      ],
+      "observation_refs": [
+        "e2cb30dbf26b2fc597b1251ef7991ed34151ad5d69a940bd9382e424974e19fd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "14",
+          "200",
+          "6000",
+          "220",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "abad5d599e96f9252589762311c74b83e8c8cad2fdccd400e88bfaf126e5f713",
+      "source_jp": "ルナストライク前、自身の防御+100%。14ターン継続。\n敵に自身の攻撃180％分のダメージ。\nルナストライク後、自身の防御が6000以上だった場合、\n対象に攻撃耐性×防御200%分の追加ダメージ。\n[クールタイム：70ターン]",
+      "source_sha256": "cc637653304788cd7def49d8ed6d62eb9cc0bd275f2f20d96c881c5c891b9a68",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15321/level:4/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 방어+100%. 14턴 지속.\n적에게 자신의 공격 180％만큼 피해.\n루나 스트라이크 후, 자신의 방어가 6000 이상인 경우,\n대상에게 공격 내성×방어×200%만큼 추가 피해.\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "7a572827fe72c38793f5576dd8df5923f3fe12a1172e90fbdfbf33990faf4670"
+      ],
+      "observation_refs": [
+        "f92273753127f7cdde515ce186268da45b9523052d800899dc9d0945c73aae38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "14",
+          "180",
+          "6000",
+          "200",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

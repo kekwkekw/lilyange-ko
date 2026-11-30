@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7a13a9df800528a8052eeb4477d871a711d87ec11d57d8b3278799395c9d952d",
+      "source_jp": "弱憎凶食",
+      "source_sha256": "562c60d5ff4c2c436131bf72cb71c40ca24702f5a058f756ce4a16e0867edb5b",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12411/level:1/ability_name",
+        "ability:12411/level:2/ability_name",
+        "ability:12411/level:3/ability_name",
+        "ability:12411/level:4/ability_name",
+        "ability:12411/level:5/ability_name",
+        "ability:12411/level:6/ability_name"
+      ],
+      "translation_ko": "약증흉식",
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "562c60d5ff4c2c436131bf72cb71c40ca24702f5a058f756ce4a16e0867edb5b"
+      ],
+      "observation_refs": [
+        "0801cd8cd814ced892b3638abc9c5e3cbb71cf97a635e21877414578af4f0fcc",
+        "61d47436cb9ad7f3db4de978b0c7cd9bb235c6d43c26cbbe50c53990ddbe2a83",
+        "96f7e7389ae9986ef4f5d90348d90ffa4d17dce07d3f266b888a2070bfe19aad",
+        "cb7b2c32f945919dc3715a4f0b19ad9fe94465eead99bb757e0eb48a66b02657",
+        "cfe3281e8a755e49b38d04c7e18d25dc247565700b4a699270106be91e02d8a0",
+        "eec98cf0c7b6e702e5195cd40851f6cf3c6aba94661d60540f6ac418ab09d6d5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "6ac0f80ece39d4c3d1fdb44615579c2daf2ccb60bd3a888301e6f0982202910b",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃250％分の通常追加ダメージ、自身の現在体力が50％以上の場合、追加ダメージの回数2倍。対象に自身の攻撃10％分の火傷効果、5ターン継続。自身の体力全回復。\n[クールタイム：100ターン]",
+      "source_sha256": "e5b721f33d298e1f52ab1e8103b9135cc070d8012740a28a2632e4f46b289dc1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12411/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼의 피해. 또한 대상에게 자신의 공격력 250%만큼의 일반 추가 피해, 자신의 현재 체력이 50% 이상일 경우 추가 피해 횟수 2배. 대상에게 자신의 공격력 10%만큼의 화상 효과 부여, 5턴 지속. 자신의 체력을 모두 회복.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10227e8235707e12994d3a870d2669d9eedecb468d75fa4ff76d610f0d92ba6b"
+      ],
+      "observation_refs": [
+        "02448fe2487d6969f4d0bac90f1382f0a5ade05ee742b96c01857a5f64cb5a78"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "250",
+          "50",
+          "2",
+          "10",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "84f588617c5308eb7f0faf0081510a40142340becd7990aee4e2e0a33bebdafd",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃300％分の通常追加ダメージ、自身の現在体力が50％以上の場合、追加ダメージの回数2倍。対象に自身の攻撃12％分の火傷効果、5ターン継続。自身の体力全回復。\n[クールタイム：100ターン]",
+      "source_sha256": "df31b976393aa8f04abd3f6aa00d7c77e628c0252d5ad5888e52cac4c1ffcb8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12411/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼의 피해. 또한 대상에게 자신의 공격력 300%만큼의 일반 추가 피해, 자신의 현재 체력이 50% 이상일 경우 추가 피해 횟수 2배. 대상에게 자신의 공격력 12%만큼의 화상 효과 부여, 5턴 지속. 자신의 체력을 모두 회복.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10227e8235707e12994d3a870d2669d9eedecb468d75fa4ff76d610f0d92ba6b"
+      ],
+      "observation_refs": [
+        "0f85a0dbcfd74c36232bd9a967082fdbca82df75c44c621833ceff661ae473cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "300",
+          "50",
+          "2",
+          "12",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e3d44ccb032f831e0d1da38de301d93ae133ff427d2701ff0453698dca5e0604",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃350％分の通常追加ダメージ、自身の現在体力が50％以上の場合、追加ダメージの回数2倍。対象に自身の攻撃14％分の火傷効果、5ターン継続。自身の体力全回復。\n[クールタイム：100ターン]",
+      "source_sha256": "0d46e8ee4f307b5ab7aef38c507e0d7f2b08ca6b8b25a3c6a238c6d10309ca12",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12411/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼의 피해. 또한 대상에게 자신의 공격력 350%만큼의 일반 추가 피해, 자신의 현재 체력이 50% 이상일 경우 추가 피해 횟수 2배. 대상에게 자신의 공격력 14%만큼의 화상 효과 부여, 5턴 지속. 자신의 체력을 모두 회복.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10227e8235707e12994d3a870d2669d9eedecb468d75fa4ff76d610f0d92ba6b"
+      ],
+      "observation_refs": [
+        "111147ee60d9f48cc47e4331753d9ec0242b6ed27fe696d68278db3d5fb01ab8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "350",
+          "50",
+          "2",
+          "14",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7cb0177322e4acba59704e859a5d0355ba3e38ea8a757c8bbc18b23c3eca0c1",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃400％分の通常追加ダメージ、自身の現在体力が50％以上の場合、追加ダメージの回数2倍。対象に自身の攻撃16％分の火傷効果、5ターン継続。自身の体力全回復。\n[クールタイム：100ターン]",
+      "source_sha256": "f9477147f72338766a0bb2651aa5903ac9f228d38b8d17ab5b1094e4af7be615",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12411/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼의 피해. 또한 대상에게 자신의 공격력 400%만큼의 일반 추가 피해, 자신의 현재 체력이 50% 이상일 경우 추가 피해 횟수 2배. 대상에게 자신의 공격력 16%만큼의 화상 효과 부여, 5턴 지속. 자신의 체력을 모두 회복.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10227e8235707e12994d3a870d2669d9eedecb468d75fa4ff76d610f0d92ba6b"
+      ],
+      "observation_refs": [
+        "2db852106350b3e69b62bea221393488881c0a00d0450b68b1ba4a53d0469759"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "400",
+          "50",
+          "2",
+          "16",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cc33c2001c635d4722e38f3fbc65e38512aa2a9f65460fa56a5d64e82e0ac9b6",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃450％分の通常追加ダメージ、自身の現在体力が50％以上の場合、追加ダメージの回数2倍。対象に自身の攻撃18％分の火傷効果、5ターン継続。自身の体力全回復。\n[クールタイム：100ターン]",
+      "source_sha256": "4c3231be4064e74767f8ef2aa07f0bc25aaef1c71f338d5589e89e546b56b160",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12411/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼의 피해. 또한 대상에게 자신의 공격력 450%만큼의 일반 추가 피해, 자신의 현재 체력이 50% 이상일 경우 추가 피해 횟수 2배. 대상에게 자신의 공격력 18%만큼의 화상 효과 부여, 5턴 지속. 자신의 체력을 모두 회복.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10227e8235707e12994d3a870d2669d9eedecb468d75fa4ff76d610f0d92ba6b"
+      ],
+      "observation_refs": [
+        "32ca98b0fe3ef6272543eb1c0a750bf36d890b14095b0c24bcb8534fd12d0e89"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "450",
+          "50",
+          "2",
+          "18",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "73049760c0f33296ddda8ccd12d52138ac3f2d6cb962ffb5639bcafa4ed69ce3",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃500％分の通常追加ダメージ、自身の現在体力が50％以上の場合、追加ダメージの回数2倍。対象に自身の攻撃20％分の火傷効果、5ターン継続。自身の体力全回復。\n[クールタイム：100ターン]",
+      "source_sha256": "c4af3e85f4b9d7562ac1383afc3b8186a5a8711f9d84d0e5ec840511b5811862",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12411/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼의 피해. 또한 대상에게 자신의 공격력 500%만큼의 일반 추가 피해, 자신의 현재 체력이 50% 이상일 경우 추가 피해 횟수 2배. 대상에게 자신의 공격력 20%만큼의 화상 효과 부여, 5턴 지속. 자신의 체력을 모두 회복.\n[쿨타임: 100턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "10227e8235707e12994d3a870d2669d9eedecb468d75fa4ff76d610f0d92ba6b"
+      ],
+      "observation_refs": [
+        "491664b256a4355cd888b8ce64897daf7a64355ec833a7f97e55a230e4b8f745"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "500",
+          "50",
+          "2",
+          "20",
+          "5",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

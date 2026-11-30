@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c6fd04fa25a21b1623b8b3f75b04903112b9a9c02d39f9060b85a8418f433726",
+      "source_jp": "プレゼントですよーっ！",
+      "source_sha256": "a63ed9bd73996129dc7b18e94369993f3a2a428334ca4ae4cbc49fb409ffa72a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14141/level:1/ability_name",
+        "ability:14141/level:2/ability_name",
+        "ability:14141/level:3/ability_name",
+        "ability:14141/level:4/ability_name",
+        "ability:14141/level:5/ability_name",
+        "ability:14141/level:6/ability_name"
+      ],
+      "translation_ko": "선물이에요~!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a63ed9bd73996129dc7b18e94369993f3a2a428334ca4ae4cbc49fb409ffa72a"
+      ],
+      "observation_refs": [
+        "3748366d592a6846d7ab9f9247e3e9cb6365c3edb043088993abd1fea5f916c3",
+        "43b7abb2ffa79454704504920d4cbb90c07f01c93fa8bb54f64c9a82177c03a6",
+        "48bc538d8be7a9b1d2001b896bd475aa2b96ba04aa43c134999e69f09a372b24",
+        "5f1578ea407e1f207a9e1d16450a5a10306fc1b76688922bcda54693261f0eba",
+        "b897c268d9f40802913187a633f41f15d49009d5c69c205b3c6ef6420e00296f",
+        "df69a37c38f454732b87854adc473674e74658e24b773cfdd59c7b0f21f095b8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "3cdff9f264bfbeea3cc168414d2981097c191e7ef89b918e30818329f03e5861",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、味方全体の能力弱化と敵全体の能力強化を各3個ずつ解除。\n敵マジシャンに能力上昇禁止効果。14ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "a16694a400554b546988f8612a4512c08079d77f0ca65aee173b1e7ef01251a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14141/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해.\n루나 스트라이크 후, 아군 전체의 능력 약화와 적 전체의 능력 강화를 각각 3개씩 해제.\n적 매지션에게 능력 상승 금지 효과를 부여. 14턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8bdb097617817e25666643488d3dc53754fb3c09d61dbb4aa1a2ea60bad842c6"
+      ],
+      "observation_refs": [
+        "7f81f99e53d1b4a9390f6ae7cab5eb7b8332fd4611ac14058ee33dee1eb21c9e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "3",
+          "14",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "13fc626dddf9a9d865223d7e896aa2d5598e1f9834b19c6d614ccea3ed40a1eb",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、味方全体の能力弱化と敵全体の能力強化を各3個ずつ解除。\n敵マジシャンに能力上昇禁止効果。12ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "b1431605c0671e6029999c62cd0a381ef455e589c300cc2c26cde3ada058980f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14141/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해.\n루나 스트라이크 후, 아군 전체의 능력 약화와 적 전체의 능력 강화를 각각 3개씩 해제.\n적 매지션에게 능력 상승 금지 효과를 부여. 12턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8bdb097617817e25666643488d3dc53754fb3c09d61dbb4aa1a2ea60bad842c6"
+      ],
+      "observation_refs": [
+        "b5b74b1bba6d40fd64f9c189f6c2e73717e7a9885ec07176a33bf8487f80e8fe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "3",
+          "12",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1d4145869e0ddd16601aeff64e29e31bd532596a3440d0c1945b451973f86936",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、味方全体の能力弱化と敵全体の能力強化を各3個ずつ解除。\n敵マジシャンに能力上昇禁止効果。10ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "e587d1a1d1bef58ca8b728e2311140ddcadca8dc6116173f2c566689d7da74e5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14141/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 아군 전체의 능력 약화와 적 전체의 능력 강화를 각각 3개씩 해제.\n적 매지션에게 능력 상승 금지 효과를 부여. 10턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8bdb097617817e25666643488d3dc53754fb3c09d61dbb4aa1a2ea60bad842c6"
+      ],
+      "observation_refs": [
+        "baefd8736173b149db41e4416d9ce0b7a30c1b73dc27a76773f06f0f9884ee45"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "3",
+          "10",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ba7fe192121aadd3dac65c1de8e07d8c9e900dbc5ca5207c7baedbebbdeddf8c",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、味方全体の能力弱化と敵全体の能力強化を各3個ずつ解除。\n敵マジシャンに能力上昇禁止効果。13ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "049abbaaf686d34ef4e801d4062d8709a9b8b0fba5c7277bf715dfb403f4690a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14141/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해.\n루나 스트라이크 후, 아군 전체의 능력 약화와 적 전체의 능력 강화를 각각 3개씩 해제.\n적 매지션에게 능력 상승 금지 효과를 부여. 13턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8bdb097617817e25666643488d3dc53754fb3c09d61dbb4aa1a2ea60bad842c6"
+      ],
+      "observation_refs": [
+        "bd4cdbfa2e25184271ddc8845a4e3b9ca526773fdbd4aef18ea31fa442c2687d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "3",
+          "13",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a9344112ab6edc534afb56c8a1df76aba1937c646efad5fe0bfc564b5fc3f13b",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、味方全体の能力弱化と敵全体の能力強化を各3個ずつ解除。\n敵マジシャンに能力上昇禁止効果。9ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "faa930d350acf6794be130298d8e4d93507f933d81461a66b7781b27d183002e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14141/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해.\n루나 스트라이크 후, 아군 전체의 능력 약화와 적 전체의 능력 강화를 각각 3개씩 해제.\n적 매지션에게 능력 상승 금지 효과를 부여. 9턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8bdb097617817e25666643488d3dc53754fb3c09d61dbb4aa1a2ea60bad842c6"
+      ],
+      "observation_refs": [
+        "eb69ef9348aab0516567384645f6c86013676fb5457a8f702a01edf8c35af2a9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "3",
+          "9",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "07f376ae14c47b053b3038f70acacfc81cb57f70c3382b298e0ca0191ef48809",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、味方全体の能力弱化と敵全体の能力強化を各3個ずつ解除。\n敵マジシャンに能力上昇禁止効果。11ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "3268acb9f8036dd6520e3b5eb2babb59d681c66102c05eebad2676e836f3515a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14141/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해.\n루나 스트라이크 후, 아군 전체의 능력 약화와 적 전체의 능력 강화를 각각 3개씩 해제.\n적 매지션에게 능력 상승 금지 효과를 부여. 11턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8bdb097617817e25666643488d3dc53754fb3c09d61dbb4aa1a2ea60bad842c6"
+      ],
+      "observation_refs": [
+        "f9ab365dd95129495355b619d90e9705dfbdd1f663b3a832bbb2e6f2560cc2ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "3",
+          "11",
+          "35"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

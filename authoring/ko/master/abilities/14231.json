@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c3a18e37a84916b348b7313f4eca6431c2b3368776c512169b29260829ac1d54",
+      "source_jp": "バケーション・モイライ",
+      "source_sha256": "38fab471ec77cba383d5c01019f04f136410338d9a646d65b4623b54c3e6ebb7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:14231/level:1/ability_name",
+        "ability:14231/level:2/ability_name",
+        "ability:14231/level:3/ability_name",
+        "ability:14231/level:4/ability_name",
+        "ability:14231/level:5/ability_name",
+        "ability:14231/level:6/ability_name"
+      ],
+      "translation_ko": "베케이션 모이라이",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "46c1b39060367f3215ce986668d224ad65afad957a1cb306b6fee64b3a3a3731",
+        "46e6b4ec80efd754abf9948b7247f5ba08e6f147cdd1fd4fdff1b5fc041dbdad",
+        "a63e73fb090e87aad0c079b23fb5bb0dced0f4717900232097872186985a6fe2",
+        "bd2b57e3919f74420630008524635e14a4e0aead72c2bbcbc30c2035a7fd92f2",
+        "c0e6a761ac71cdf9987ad7f450a31413e177d3eeed37fd8a6a41e552da7244e0",
+        "d8a3bc69dece04bcec6510cce255559b3ba571bff829a8e5d9040696a27c8440",
+        "fe283b3fe61c13898ffcb44128d4a24b4dde167ad825b20b38a1c5f0bcac4e9b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d568a0c68f5884a562eb6f97497a2c3055b229acb17b2423031dfbb6896973ba",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　8ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　8ターン継続。\n・自身の攻撃×会心率×130％の追加ダメージ×3回。\n[クールタイム：48ターン]",
+      "source_sha256": "b3d8ef1baa1d6d4fa2910714a016180caa9268af631180b066424733baeaa30a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14231/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해.\n루나스트라이크 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 8턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 8턴 지속.\n・자신 공격×치명률×130% 추가피해×3회.\n[재사용대기:48턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "495f25e9f3cb57345e33ae7d1c7bb88787156f134134943a173c073da5e5e3a1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "50",
+          "8",
+          "30",
+          "8",
+          "130",
+          "3",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1e9457200103b826e1f436e8a455c10b794bd909550245bfb3c02c6232068f17",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　7ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　7ターン継続。\n・自身の攻撃×会心率×110％の追加ダメージ×3回。\n[クールタイム：48ターン]",
+      "source_sha256": "b896b2d65a2c7aa108e100dedec610dc7e661918109fb30c19d0561f7b4ffa4d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14231/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해.\n루나스트라이크 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 7턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 7턴 지속.\n・자신 공격×치명률×110% 추가피해×3회.\n[재사용대기:48턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "de12f01da7d33fa135e7c93d3ccd047d80ec2e8b6ddc0d180bd0d5cb6b97c85a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "7",
+          "30",
+          "7",
+          "110",
+          "3",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7fffb37f5322536bb84f194b30ce672ff0f847428ec3612440ba36d3493529d8",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　10ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　10ターン継続。\n・自身の攻撃×会心率×170％の追加ダメージ×3回。\n[クールタイム：48ターン]",
+      "source_sha256": "a8aa2112edaaf6f5faba0b3106ed5f8f23cea4ef01373c307cef53a9ce0989fc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14231/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해.\n루나스트라이크 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 10턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 10턴 지속.\n・자신 공격×치명률×170% 추가피해×3회.\n[재사용대기:48턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "104975d601c5ac79a2cfd12047e7aef7cba3e8c9867d5c544fc83f279149c463"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "50",
+          "10",
+          "30",
+          "10",
+          "170",
+          "3",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1a98220714bc7ceea3952ab257a98a3bc279b3ecb46cc5ee848043c1ff0bc595",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　11ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　11ターン継続。\n・自身の攻撃×会心率×190％の追加ダメージ×3回。\n[クールタイム：48ターン]",
+      "source_sha256": "8cd31b6e14ebceb79afd050c35e84d6ab2f5c11dae72fce7c0d10ddff735a52b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14231/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해.\n루나스트라이크 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 11턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 11턴 지속.\n・자신 공격×치명률×190% 추가피해×3회.\n[재사용대기:48턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "13b3345d79aba652b42d90c6e0a4c5daba399560d8637a6830181da638047365"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "50",
+          "11",
+          "30",
+          "11",
+          "190",
+          "3",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3c6ddbb8d562d536b3421f8fa898660f3651d405f6d56d5d59df4496de5f7d90",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　12ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　12ターン継続。\n・自身の攻撃×会心率×220％の追加ダメージ×3回。\n[クールタイム：48ターン]",
+      "source_sha256": "21579c336b9a88b6d9131012598975246989fb54ad1aa94bd6fe3118185cbaaa",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14231/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해.\n루나스트라이크 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 12턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 12턴 지속.\n・자신 공격×치명률×220% 추가피해×3회.\n[재사용대기:48턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5326248a53c45648bd659948b32d417bffe1e900a0d66caabc0ab208a49adbce",
+        "e36b41ab17cc65671a840b5f5a32a65286f129b3ef3697762ee70e4670c8a7c8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "50",
+          "12",
+          "30",
+          "12",
+          "220",
+          "3",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d87bf71249313259656ec85bbd28187ebba84da39e976c73db5770b9cfd9089a",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記の効果を発動。\n・自身の会心率が50％以上の場合、対象に攻撃強化禁止を付与。\n　9ターン継続。\n・自身の攻撃耐性が30％以上の場合、対象に防御強化禁止を付与。\n　9ターン継続。\n・自身の攻撃×会心率×150％の追加ダメージ×3回。\n[クールタイム：48ターン]",
+      "source_sha256": "f02edefe38a40f95e920b6f9882268b74d2bea6ac98aeec5e71e8a95778854d8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14231/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해.\n루나스트라이크 후 아래 효과 발동.\n・자신 치명률 50% 이상이면 대상에게 공격강화금지, 9턴 지속.\n・자신 공격내성 30% 이상이면 대상에게 방어강화금지, 9턴 지속.\n・자신 공격×치명률×150% 추가피해×3회.\n[재사용대기:48턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b047e009373d0f31a019b98cd6b97c805fe8985e9ec3cd4182a1fd582b83275d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "50",
+          "9",
+          "30",
+          "9",
+          "150",
+          "3",
+          "48"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "31d26577355448f87949910b75dd419113d38fd1bdb745d38e654ec2758821e8",
+      "source_jp": "バケーション・モイライ",
+      "source_sha256": "38fab471ec77cba383d5c01019f04f136410338d9a646d65b4623b54c3e6ebb7",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:14231/level:1/ability_name",
+        "ability:14231/level:2/ability_name",
+        "ability:14231/level:3/ability_name",
+        "ability:14231/level:4/ability_name",
+        "ability:14231/level:5/ability_name",
+        "ability:14231/level:6/ability_name"
+      ],
+      "translation_ko": "베케이션 모이라이",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "46c1b39060367f3215ce986668d224ad65afad957a1cb306b6fee64b3a3a3731",
+        "46e6b4ec80efd754abf9948b7247f5ba08e6f147cdd1fd4fdff1b5fc041dbdad",
+        "a63e73fb090e87aad0c079b23fb5bb0dced0f4717900232097872186985a6fe2",
+        "bd2b57e3919f74420630008524635e14a4e0aead72c2bbcbc30c2035a7fd92f2",
+        "c0e6a761ac71cdf9987ad7f450a31413e177d3eeed37fd8a6a41e552da7244e0",
+        "d8a3bc69dece04bcec6510cce255559b3ba571bff829a8e5d9040696a27c8440",
+        "fe283b3fe61c13898ffcb44128d4a24b4dde167ad825b20b38a1c5f0bcac4e9b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

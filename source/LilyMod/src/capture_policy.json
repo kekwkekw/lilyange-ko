@@ -1,0 +1,1443 @@
+{
+  "schema": "lilyange-capture-policy-v2",
+  "revision": "20261128.1",
+  "endpoints": {
+    "/character_book_index": {
+      "properties": {
+        "characters_book": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "book_number": {
+                "type": "number"
+              },
+              "class_id": {
+                "type": "number"
+              },
+              "unit_base_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "hp": {
+                "type": "number"
+              },
+              "attack": {
+                "type": "number"
+              },
+              "defense": {
+                "type": "number"
+              },
+              "crit_rate": {
+                "type": "number"
+              },
+              "crit_damage": {
+                "type": "number"
+              },
+              "dodge_rate": {
+                "type": "number"
+              },
+              "attack_resistance": {
+                "type": "number"
+              },
+              "crit_resistance": {
+                "type": "number"
+              },
+              "hp_growth": {
+                "type": "number"
+              },
+              "attack_growth": {
+                "type": "number"
+              },
+              "defense_growth": {
+                "type": "number"
+              },
+              "chara_name": {
+                "type": "text",
+                "category": "character_names"
+              },
+              "character_info": {
+                "elements": {
+                  "properties": {
+                    "id": {
+                      "type": "number"
+                    },
+                    "character_id": {
+                      "type": "number"
+                    },
+                    "info_type": {
+                      "type": "number"
+                    },
+                    "voice_id": {
+                      "type": "number"
+                    },
+                    "text": {
+                      "type": "text",
+                      "category": "character_info"
+                    }
+                  },
+                  "entity": {
+                    "kind": "character_info",
+                    "key": "id"
+                  }
+                }
+              },
+              "ult_group": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "ability_level": {
+                    "type": "number"
+                  },
+                  "ability_range": {
+                    "type": "number"
+                  },
+                  "skip_range": {
+                    "type": "number"
+                  },
+                  "cooldown": {
+                    "type": "number"
+                  },
+                  "ability_effect": {
+                    "type": "number"
+                  },
+                  "ability_name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_range_url": {
+                    "type": "url"
+                  },
+                  "ability_set1": {
+                    "properties": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "description": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "ability_icon": {
+                        "type": "url"
+                      }
+                    },
+                    "entity": {
+                      "kind": "ability_set",
+                      "key": "id"
+                    }
+                  },
+                  "ability_set2": {
+                    "properties": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "description": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "ability_icon": {
+                        "type": "url"
+                      }
+                    },
+                    "entity": {
+                      "kind": "ability_set",
+                      "key": "id"
+                    }
+                  },
+                  "ability_set3": {
+                    "properties": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "description": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "ability_icon": {
+                        "type": "url"
+                      }
+                    },
+                    "entity": {
+                      "kind": "ability_set",
+                      "key": "id"
+                    }
+                  }
+                },
+                "entity": {
+                  "kind": "skill",
+                  "key": "id"
+                }
+              },
+              "passive_group": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "ability_level": {
+                    "type": "number"
+                  },
+                  "ability_range": {
+                    "type": "number"
+                  },
+                  "skip_range": {
+                    "type": "number"
+                  },
+                  "cooldown": {
+                    "type": "number"
+                  },
+                  "ability_effect": {
+                    "type": "number"
+                  },
+                  "ability_name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_range_url": {
+                    "type": "url"
+                  },
+                  "ability_set1": {
+                    "properties": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "description": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "ability_icon": {
+                        "type": "url"
+                      }
+                    },
+                    "entity": {
+                      "kind": "ability_set",
+                      "key": "id"
+                    }
+                  },
+                  "ability_set2": {
+                    "properties": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "description": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "ability_icon": {
+                        "type": "url"
+                      }
+                    },
+                    "entity": {
+                      "kind": "ability_set",
+                      "key": "id"
+                    }
+                  },
+                  "ability_set3": {
+                    "properties": {
+                      "id": {
+                        "type": "number"
+                      },
+                      "name": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "description": {
+                        "type": "text",
+                        "category": "skills"
+                      },
+                      "ability_icon": {
+                        "type": "url"
+                      }
+                    },
+                    "entity": {
+                      "kind": "ability_set",
+                      "key": "id"
+                    }
+                  }
+                },
+                "entity": {
+                  "kind": "skill",
+                  "key": "id"
+                }
+              }
+            },
+            "entity": {
+              "kind": "character",
+              "key": "id"
+            }
+          }
+        }
+      }
+    },
+    "/equipment_book_index": {
+      "properties": {
+        "equipment_book": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "type": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "max_rank": {
+                "type": "number"
+              },
+              "main_type1": {
+                "type": "number"
+              },
+              "main_value1": {
+                "type": "number"
+              },
+              "main_glow1": {
+                "type": "number"
+              },
+              "main_type2": {
+                "type": "number"
+              },
+              "main_value2": {
+                "type": "number"
+              },
+              "main_glow2": {
+                "type": "number"
+              },
+              "material_exp": {
+                "type": "number"
+              },
+              "sale_price": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "equipment"
+              },
+              "description": {
+                "type": "text",
+                "category": "equipment"
+              },
+              "image_url": {
+                "type": "url"
+              },
+              "image_name": {
+                "type": "label"
+              },
+              "release_date": {
+                "type": "label"
+              }
+            },
+            "entity": {
+              "kind": "equipment",
+              "key": "id"
+            }
+          }
+        }
+      }
+    },
+    "/character_ability_info": {
+      "properties": {
+        "ult_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "ability_level": {
+                "type": "number"
+              },
+              "ability_range": {
+                "type": "number"
+              },
+              "skip_range": {
+                "type": "number"
+              },
+              "cooldown": {
+                "type": "number"
+              },
+              "ability_effect": {
+                "type": "number"
+              },
+              "ability_name": {
+                "type": "text",
+                "category": "skills"
+              },
+              "ability_range_url": {
+                "type": "url"
+              },
+              "ability_set1": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_icon": {
+                    "type": "url"
+                  }
+                },
+                "entity": {
+                  "kind": "ability_set",
+                  "key": "id"
+                }
+              },
+              "ability_set2": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_icon": {
+                    "type": "url"
+                  }
+                },
+                "entity": {
+                  "kind": "ability_set",
+                  "key": "id"
+                }
+              },
+              "ability_set3": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_icon": {
+                    "type": "url"
+                  }
+                },
+                "entity": {
+                  "kind": "ability_set",
+                  "key": "id"
+                }
+              }
+            },
+            "entity": {
+              "kind": "skill",
+              "key": "id"
+            }
+          }
+        },
+        "passive_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "ability_level": {
+                "type": "number"
+              },
+              "ability_range": {
+                "type": "number"
+              },
+              "skip_range": {
+                "type": "number"
+              },
+              "cooldown": {
+                "type": "number"
+              },
+              "ability_effect": {
+                "type": "number"
+              },
+              "ability_name": {
+                "type": "text",
+                "category": "skills"
+              },
+              "ability_range_url": {
+                "type": "url"
+              },
+              "ability_set1": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_icon": {
+                    "type": "url"
+                  }
+                },
+                "entity": {
+                  "kind": "ability_set",
+                  "key": "id"
+                }
+              },
+              "ability_set2": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_icon": {
+                    "type": "url"
+                  }
+                },
+                "entity": {
+                  "kind": "ability_set",
+                  "key": "id"
+                }
+              },
+              "ability_set3": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "skills"
+                  },
+                  "ability_icon": {
+                    "type": "url"
+                  }
+                },
+                "entity": {
+                  "kind": "ability_set",
+                  "key": "id"
+                }
+              }
+            },
+            "entity": {
+              "kind": "skill",
+              "key": "id"
+            }
+          }
+        }
+      }
+    },
+    "/mission_index": {
+      "properties": {
+        "daily_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "weekly_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "achievement_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "namecard_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "chara_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "tutorial_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "event_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "stage_daily_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "stage_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "vote_daily_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "vote_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "max": {
+                "type": "number"
+              },
+              "item_type": {
+                "type": "number"
+              },
+              "item_id": {
+                "type": "number"
+              },
+              "rarity": {
+                "type": "number"
+              },
+              "category": {
+                "type": "number"
+              },
+              "reward_item_value": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "item_description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "icon_url": {
+                "type": "url"
+              }
+            },
+            "entity": {
+              "kind": "mission",
+              "key": "id"
+            }
+          }
+        },
+        "chara_tuto_word": {
+          "type": "text",
+          "category": "live_ui"
+        },
+        "chara_url": {
+          "type": "url"
+        }
+      }
+    },
+    "/shop_index": {
+      "properties": {
+        "shop_canvas": {
+          "properties": {
+            "shop_chara_name": {
+              "type": "text",
+              "category": "live_ui"
+            },
+            "shop_chara_word": {
+              "type": "text",
+              "category": "live_ui"
+            },
+            "bg": {
+              "type": "url"
+            },
+            "shop_chara": {
+              "type": "url"
+            },
+            "shop_chara_voice_url": {
+              "type": "url"
+            },
+            "shop_list2": {
+              "elements": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "display_order": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "live_ui"
+                  },
+                  "img_url": {
+                    "type": "url"
+                  },
+                  "m_shop_item": {
+                    "elements": {
+                      "properties": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "tab_type": {
+                          "type": "number"
+                        },
+                        "type": {
+                          "type": "number"
+                        },
+                        "product_id": {
+                          "type": "number"
+                        },
+                        "payment_type": {
+                          "type": "number"
+                        },
+                        "price": {
+                          "type": "number"
+                        },
+                        "payment_item_id": {
+                          "type": "number"
+                        },
+                        "name": {
+                          "type": "text",
+                          "category": "live_ui"
+                        },
+                        "description": {
+                          "type": "text",
+                          "category": "live_ui"
+                        },
+                        "notice_text": {
+                          "type": "text",
+                          "category": "live_ui"
+                        },
+                        "image_url": {
+                          "type": "url"
+                        },
+                        "m_shop_item_set": {
+                          "elements": {
+                            "properties": {
+                              "id": {
+                                "type": "number"
+                              },
+                              "set_id": {
+                                "type": "number"
+                              },
+                              "item_type": {
+                                "type": "number"
+                              },
+                              "item_id": {
+                                "type": "number"
+                              },
+                              "num": {
+                                "type": "number"
+                              },
+                              "category": {
+                                "type": "number"
+                              },
+                              "rarity": {
+                                "type": "number"
+                              },
+                              "name": {
+                                "type": "text",
+                                "category": "live_ui"
+                              },
+                              "description": {
+                                "type": "text",
+                                "category": "live_ui"
+                              },
+                              "image_url": {
+                                "type": "url"
+                              },
+                              "preview_url": {
+                                "type": "url"
+                              }
+                            },
+                            "entity": {
+                              "kind": "shop_set_item",
+                              "key": "id"
+                            }
+                          }
+                        }
+                      },
+                      "entity": {
+                        "kind": "shop_item",
+                        "key": "id"
+                      }
+                    }
+                  }
+                },
+                "entity": {
+                  "kind": "shop_group",
+                  "key": "id"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/loginpass_index": {
+      "properties": {
+        "chara_url": {
+          "type": "url"
+        },
+        "loginpass_list": {
+          "elements": {
+            "properties": {
+              "id": {
+                "type": "number"
+              },
+              "name": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "description": {
+                "type": "text",
+                "category": "live_ui"
+              },
+              "url": {
+                "type": "url"
+              },
+              "day_list": {
+                "elements": {
+                  "properties": {
+                    "login_pass_id": {
+                      "type": "number"
+                    },
+                    "day": {
+                      "type": "number"
+                    },
+                    "item_type": {
+                      "type": "number"
+                    },
+                    "item_id": {
+                      "type": "number"
+                    },
+                    "item_value": {
+                      "type": "number"
+                    },
+                    "rarity": {
+                      "type": "number"
+                    },
+                    "category": {
+                      "type": "number"
+                    },
+                    "name": {
+                      "type": "text",
+                      "category": "live_ui"
+                    },
+                    "description": {
+                      "type": "text",
+                      "category": "live_ui"
+                    },
+                    "icon_url": {
+                      "type": "url"
+                    }
+                  },
+                  "entity": {
+                    "kind": "loginpass_day",
+                    "key": "day"
+                  }
+                }
+              },
+              "shop_data": {
+                "properties": {
+                  "id": {
+                    "type": "number"
+                  },
+                  "tab_type": {
+                    "type": "number"
+                  },
+                  "type": {
+                    "type": "number"
+                  },
+                  "product_id": {
+                    "type": "number"
+                  },
+                  "payment_type": {
+                    "type": "number"
+                  },
+                  "price": {
+                    "type": "number"
+                  },
+                  "payment_item_id": {
+                    "type": "number"
+                  },
+                  "name": {
+                    "type": "text",
+                    "category": "live_ui"
+                  },
+                  "description": {
+                    "type": "text",
+                    "category": "live_ui"
+                  },
+                  "notice_text": {
+                    "type": "text",
+                    "category": "live_ui"
+                  },
+                  "image_url": {
+                    "type": "url"
+                  },
+                  "m_shop_item_set": {
+                    "elements": {
+                      "properties": {
+                        "id": {
+                          "type": "number"
+                        },
+                        "set_id": {
+                          "type": "number"
+                        },
+                        "item_type": {
+                          "type": "number"
+                        },
+                        "item_id": {
+                          "type": "number"
+                        },
+                        "num": {
+                          "type": "number"
+                        },
+                        "category": {
+                          "type": "number"
+                        },
+                        "rarity": {
+                          "type": "number"
+                        },
+                        "name": {
+                          "type": "text",
+                          "category": "live_ui"
+                        },
+                        "description": {
+                          "type": "text",
+                          "category": "live_ui"
+                        },
+                        "image_url": {
+                          "type": "url"
+                        },
+                        "preview_url": {
+                          "type": "url"
+                        }
+                      },
+                      "entity": {
+                        "kind": "shop_set_item",
+                        "key": "id"
+                      }
+                    }
+                  }
+                },
+                "entity": {
+                  "kind": "shop_item",
+                  "key": "id"
+                }
+              }
+            },
+            "entity": {
+              "kind": "loginpass",
+              "key": "id"
+            }
+          }
+        }
+      }
+    },
+    "/home_index": {
+      "properties": {
+        "help": {
+          "elements": {
+            "type": "text",
+            "category": "live_ui"
+          }
+        },
+        "home_canvas": {
+          "properties": {
+            "banner_url": {
+              "elements": {
+                "type": "url"
+              }
+            },
+            "side_banner": {
+              "elements": {
+                "properties": {
+                  "url": {
+                    "type": "url"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "selectors": [
+    "character_id",
+    "chara_id",
+    "equipment_id",
+    "gacha_id",
+    "box_id",
+    "event_id",
+    "story_id",
+    "chapter_id",
+    "quest_id",
+    "type",
+    "page",
+    "tab",
+    "category"
+  ],
+  "static_hosts": {
+    "lilyange.webaccel.saikyo.biz": [
+      "/img/",
+      "/Build/"
+    ],
+    "dok6uc0hyhl8f.cloudfront.net": [
+      "/WebGL/",
+      "/Android/"
+    ],
+    "dja6bo108gfe4.cloudfront.net": [
+      "/movie/"
+    ]
+  }
+}

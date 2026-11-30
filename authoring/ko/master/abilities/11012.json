@@ -1,0 +1,1038 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "c67b0bcb020a3480969611fb667e0802b06e0ca8d0ac83c348b1b73d2ae884d8",
+      "source_jp": "最新鋭・最高級・最高性能",
+      "source_sha256": "754e855efd55dd1464054e95b21e0a4eb9a2972a0cff4d506bed9ff906f33506",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:11012/level:1/ability_name",
+        "ability:11012/level:10/ability_name",
+        "ability:11012/level:2/ability_name",
+        "ability:11012/level:3/ability_name",
+        "ability:11012/level:4/ability_name",
+        "ability:11012/level:5/ability_name",
+        "ability:11012/level:6/ability_name",
+        "ability:11012/level:7/ability_name",
+        "ability:11012/level:8/ability_name",
+        "ability:11012/level:9/ability_name"
+      ],
+      "translation_ko": "최첨단·최고급·최고 성능",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "12a0eca62cc949ae88e615d58fa211b0f32847058103028015d55ef45b1cc172",
+        "49437177bb94e8d14c114c9eeeb10d8e20f530f4be73c9989b75bbcaba915209",
+        "4cdc4f17ef4deeeb89590a5555b43ffe39809834e8bb87fdf721dad08999b5ce",
+        "6af58ecf05be32607b22d817da1d0e01aef91fe6b4f5bffe9f30509807070f50",
+        "72884259ec9954d9178fbedbbc9300a45e4086739faa15c668741ae6eb77cb68",
+        "a43965dd4d2ef7810a627df6813e70bfc82ef90b335566f3f3db7d2d1d8ba7eb",
+        "c60791f09b5657d85c9aeba29185b1d058832c3f497a298495fcca8122284eea",
+        "dd9500f473f811a57812f10d05e0ae1d019dadc267f3c81f889eb2c9285f9dcb",
+        "ddadaa7573bb4596561fbac56bc0d186890a7edb6cb30962481d983a75dc5335",
+        "e696bab634b8a2f19ef6617d6418e3027fb831b9622ad5bbac6f43caecbdd70d",
+        "eaa68476d73cc3555bba4faa3a128b516f7bdb1c6b82c634ff5dec7097bd44a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2a43d61c0b7004b86fdf0adbd95e245f1c9b9f2d9c824c6199dc50ec4daf9c93",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+10％、永続、重複可、最大100％。自身の攻撃耐性+10％、永続、重複可、最大50％。",
+      "source_sha256": "d8533a41a320977cec55f4630c7565c895ef4ab10f1da970cb3e85b666328568",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+10%, 영구·중첩 가능·최대 100%. 공격내성+10%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3f61bc43821a42c1341ae8ec841bc2511130ef7cff7c0a9ad345d6694df10ea6",
+        "b0a81b416c1849cb76e8d58133d2b3b928faa89f39bdaecac4d558765f1dc74b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "10",
+          "100",
+          "10",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "09dd348c1573bf4f2e2656c37625c6b7438235c5fc62900d7ab4dad1a5bd44b2",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃50％分の固定追加ダメージ、自身の攻撃20％分の感電効果、10ターン継続。",
+      "source_sha256": "e137624ff3fa756ce37a33b79c8800d9b1f6af4fe493c49f520e4909c32f9f0c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:10/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 50% 고정추가피해, 자신 공격 20% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "78007b71ed738104f533494dda14059a447922b17b8ef0c381fd5a3721c05f3f",
+        "e1784c35a43846ec9226d30c60f3ead05339a96d7af6c250fc1b56c0170d59a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "7f42396074269c36090173ee32ae8e83858f8f7ab66e9c52d7ca10e991ee30f4",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×25％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×50％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×100％\n攻撃耐性50％～：攻撃してきた相手の攻撃×200％",
+      "source_sha256": "4b930aa44d0f0c0ffecd9e9515a2cf1ea89e7d83c71efde3dffb160afd2d40bb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:10/effect_description"
+      ],
+      "translation_ko": "피격 전 자신 공격내성에 따라 공격자에게 상대 공격 기반 고정추가피해.\n공격내성 0~15%:상대 공격×25%\n15~30%:상대 공격×50%\n30~50%:상대 공격×100%\n50% 이상:상대 공격×200%",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "95f969eaaf7024f089726693814d4c8c7654e348849c3a1441aba2396e26ad41",
+        "e7448dab788f8f75647d3ce64ae413934fb915a91bf3fd07f2683c2999f367ca"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "25",
+          "15",
+          "30",
+          "50",
+          "30",
+          "50",
+          "100",
+          "50",
+          "200"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b3981fa4ebbb43e2f90e0cd9d14e4ae01fd9892db9a788d222a924329b540afa",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃41％分の固定追加ダメージ、自身の攻撃16％分の感電効果、10ターン継続。",
+      "source_sha256": "9965ed5ca6001413de3eee4f99e9f0e7fe7b6020b8fa81827cacd95dc820d450",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:7/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 41% 고정추가피해, 자신 공격 16% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "09918550bd833a46c303bef25a79c2c4580a0d3c29621054caa63ae7326940c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "41",
+          "16",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "e944ab9c98c6c17ad1992b9aa05cfbd1ae0ac69a99b7489e0ceb0e27e7547beb",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃25％分の固定追加ダメージ、自身の攻撃10％分の感電効果、10ターン継続。",
+      "source_sha256": "05c3051547b7a0783aa5190a220b85e79eb50a8c151f963b1cd1345cdf1e6c4e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:1/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 25% 고정추가피해, 자신 공격 10% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "1a9bcbb68525de929c7dd572f311e896828316f4c6d8ec03bf45dfc0e259c597"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "10",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "26094b9327052198e255f77665839273cdc61ae3ed34f79c92eefaf346e83833",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+6％、永続、重複可、最大100％。自身の攻撃耐性+6％、永続、重複可、最大50％。",
+      "source_sha256": "f04c25c266027d2899cde72d8e8301e3b9cefa0f3fdf20371c9b0d8190e6e7b3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+6%, 영구·중첩 가능·최대 100%. 공격내성+6%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2b602f4c8af63aece5817c97cd9500b89497da6b8c768bc4d75df1f1fa8a9f38"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "6",
+          "100",
+          "6",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8c7c6e397878e8c3ae8c1210fe44fe8e19cb76f0577913b0f25d0a1c2a52dd24",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+9％、永続、重複可、最大100％。自身の攻撃耐性+9％、永続、重複可、最大50％。",
+      "source_sha256": "3d81363ee6ad6e3df41bccbf0087a80cb22a32c97756441ad74c68a3c7b9c4a9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+9%, 영구·중첩 가능·최대 100%. 공격내성+9%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2e7a5ed3b3483f43d32d10ef20643414363cafc485c19f63ba2a1c32bf5b6f51"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "9",
+          "100",
+          "9",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "9655ca30f87da56f73c73bb05a7ae31a9001bf52971afd96672ab9ff78d8ef3e",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+5.5％、永続、重複可、最大100％。自身の攻撃耐性+5.5％、永続、重複可、最大50％。",
+      "source_sha256": "667d02c3460504da912b66ab156ed87c907af94ea44a2289072d47facc45e867",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+5.5%, 영구·중첩 가능·최대 100%. 공격내성+5.5%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "302ca8bbb1438c0fef579bf72ad5eeb7d0b474c8de42054839b895c455e6dca0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "5.5",
+          "100",
+          "5.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f83ea24b187005ba7d02a1e2fb8578c9eb925fe4822e234e4b4046a719793fbc",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+7.5％、永続、重複可、最大100％。自身の攻撃耐性+7.5％、永続、重複可、最大50％。",
+      "source_sha256": "8f50b26a515e08fcdd9a3d8b903b1a9885e06daf37a80479de80e418c3b1b43b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+7.5%, 영구·중첩 가능·최대 100%. 공격내성+7.5%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "36212bdb855e45ee747486550c7f1d3ac3d3daf2f935653049388917dcfec4d3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "7.5",
+          "100",
+          "7.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "626ff39127d4cf701133b94c806a78a2b324c4e3ace8b8d218dbec6cb2304961",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃27％分の固定追加ダメージ、自身の攻撃11％分の感電効果、10ターン継続。",
+      "source_sha256": "973f5ebd82b21491dfdb0975b51099fd4e812e54cd622bbf30e78fae87c16417",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:2/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 27% 고정추가피해, 자신 공격 11% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5d17c78e4d885c6b5a9f495e993a38078bd97de0a0e326a88a47af2f429d1a74"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "27",
+          "11",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f85fc801f3882e6c10168d2a7d69a1b2da02619fadc53df540161899b5fbd636",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+8％、永続、重複可、最大100％。自身の攻撃耐性+8％、永続、重複可、最大50％。",
+      "source_sha256": "407d90840584807d563aa90907e0527d24a05e26474c44f09ea344ac54e5164a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+8%, 영구·중첩 가능·최대 100%. 공격내성+8%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "5f00a01f0e8789d79b3114e564d39a0012116ef6d4b48afb1c14d2018d3791b4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8",
+          "100",
+          "8",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "46719d3105e07f28e7f9e0284aca578b8fc5208f9c277d6615887d611ae5f125",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃29％分の固定追加ダメージ、自身の攻撃12％分の感電効果、10ターン継続。",
+      "source_sha256": "50900c1eb069c71b46b4ce5705d2df31556e2297ef0e12e9d890fec68d6b6034",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:3/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 29% 고정추가피해, 자신 공격 12% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6c5ce5909b3e7cbcf5db23bacbce7ed2af9bf3dfd0fe15d6633dcc17bdf3381d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "29",
+          "12",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0bc2d6a7018a7ec059d05ad60917c153d5c4be39fb133b52d806e50242fe1f44",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃44％分の固定追加ダメージ、自身の攻撃17％分の感電効果、10ターン継続。",
+      "source_sha256": "e2b8a51d45e015abd851a80a622a311f19481ff823b3c54471f50c086be3845a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:8/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 44% 고정추가피해, 자신 공격 17% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6ddb0259ee02539d6107a00ef72b46c54a5a5feee95fa17ec67ae4a45aaab9ce"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "44",
+          "17",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1d8d8f15b6a46d4edfc30d16e5190b7eedbba258061a0d8670b92cfee6917955",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃32％分の固定追加ダメージ、自身の攻撃13％分の感電効果、10ターン継続。",
+      "source_sha256": "85262c73977bb4c84a7309937b6ab99e80855e94c466d2f56164eb3dbdeac0ec",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:4/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 32% 고정추가피해, 자신 공격 13% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "793e229619b943730e203250fa0589e1a45c3f73f20fe8f8e2d554d264c1efa4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "32",
+          "13",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f86052202bad76bc0c4c1195f9902dd2708003e8691b7ab214c936a14b130935",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+7％、永続、重複可、最大100％。自身の攻撃耐性+7％、永続、重複可、最大50％。",
+      "source_sha256": "4977f6c8ec983fce73e5780e9956e359ec7511ffe3724c422faf01c822f4c467",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+7%, 영구·중첩 가능·최대 100%. 공격내성+7%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "89604dc8cb38d8cdcdf2e19aa5dc6e36c24528e5bae8f1eb54114cd9325a2e27"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "7",
+          "100",
+          "7",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "ba5c00454477b4a6836a42793b7eafacd924295b9846ca86106f5b6215a94953",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃35％分の固定追加ダメージ、自身の攻撃14％分の感電効果、10ターン継続。",
+      "source_sha256": "697ac9b9dd18cc1fdbc256ae6b2dafd91950e69b35246cb70c961f9e02cceff2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:5/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 35% 고정추가피해, 자신 공격 14% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "aea7ecd2387cd2f218c7ccbe50edcf5baa387a3cc7b891fdfc199c4ec9a38d23"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "14",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "0b25a289d4f49f488b0319aefe1414b600d1d893b034047a7bf8fe26be29dd6b",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+5％、永続、重複可、最大100％。自身の攻撃耐性+5％、永続、重複可、最大50％。",
+      "source_sha256": "c02931f20cdc90c5c47167276f7707b5ea845c86396059fb812d6b72b34f4a07",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+5%, 영구·중첩 가능·최대 100%. 공격내성+5%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c353ed12d47921609bf2fe94d953fb1c470d7f26d0283e4894afcbec6456734f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "5",
+          "100",
+          "5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "c8cde09fb08ac5c45c9b55db00c2734657017df6647d68f5d0dbab0cac610f97",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃38％分の固定追加ダメージ、自身の攻撃15％分の感電効果、10ターン継続。",
+      "source_sha256": "e324502fcad5191c633c8a838bdffe8d3bf0312b78302e05bb9c0eede4fd22a5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:6/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 38% 고정추가피해, 자신 공격 15% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "c90e9da5008d1cc73455b62bf190dfc932567a582b154c92f69322074115f536"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "38",
+          "15",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "da0298b2a8dc8a448215d2221515dfb20066965ba02e209139a4cd4fd7e84f83",
+      "source_jp": "回避成功時、攻撃してきた相手に相手の攻撃47％分の固定追加ダメージ、自身の攻撃18.5％分の感電効果、10ターン継続。",
+      "source_sha256": "a16a4c5c69caf3aea006d004850d8f868014fa6f382b09d588490beb441f6ec4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:9/effect_description"
+      ],
+      "translation_ko": "회피 성공 시 공격자에게 상대 공격 47% 고정추가피해, 자신 공격 18.5% 감전, 10턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d3349854ba37b42914f03095238eaa6dca15c6b714739292630924f8a177ab56"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "47",
+          "18.5",
+          "10"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "976e47c404f329b13566a3ea32887252718205f5ef9671ec6e62faa29663651c",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+8.5％、永続、重複可、最大100％。自身の攻撃耐性+8.5％、永続、重複可、最大50％。",
+      "source_sha256": "943eb7e21dedd18037db902aeeb5fe13739a90df8a7a7bf499c0667a85951364",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+8.5%, 영구·중첩 가능·최대 100%. 공격내성+8.5%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e226acfbba72aa09d0541f16e8e7de47028af24917f711b11c850d2167313bad"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "8.5",
+          "100",
+          "8.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "f59cb87bd03333ba000f187f75ac45a96ef63e86d61ac845af5f98fd96cbc191",
+      "source_jp": "ラウンド開始前、自身に挑発効果、14ターン継続。自身の回避+6.5％、永続、重複可、最大100％。自身の攻撃耐性+6.5％、永続、重複可、最大50％。",
+      "source_sha256": "8213f11c94ee4e4d66db3b19519bc74260296a9c40eb1373c4abcae28677a87c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 전 자신 도발, 14턴 지속. 회피+6.5%, 영구·중첩 가능·최대 100%. 공격내성+6.5%, 영구·중첩 가능·최대 50%.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "ec5cd49ce51979ae46a18962ef325c46c29cde6e51e6525a43db6693c4764b05"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14",
+          "6.5",
+          "100",
+          "6.5",
+          "50"
+        ],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "67c3ae59fb1804f9a309cea46f88804262804407ce49fde015ab2db915c2af70",
+      "source_jp": "最新鋭・最高級・最高性能",
+      "source_sha256": "754e855efd55dd1464054e95b21e0a4eb9a2972a0cff4d506bed9ff906f33506",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:11012/level:1/ability_name",
+        "ability:11012/level:10/ability_name",
+        "ability:11012/level:2/ability_name",
+        "ability:11012/level:3/ability_name",
+        "ability:11012/level:4/ability_name",
+        "ability:11012/level:5/ability_name",
+        "ability:11012/level:6/ability_name",
+        "ability:11012/level:7/ability_name",
+        "ability:11012/level:8/ability_name",
+        "ability:11012/level:9/ability_name"
+      ],
+      "translation_ko": "최첨단·최고급·최고 성능",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "12a0eca62cc949ae88e615d58fa211b0f32847058103028015d55ef45b1cc172",
+        "49437177bb94e8d14c114c9eeeb10d8e20f530f4be73c9989b75bbcaba915209",
+        "4cdc4f17ef4deeeb89590a5555b43ffe39809834e8bb87fdf721dad08999b5ce",
+        "6af58ecf05be32607b22d817da1d0e01aef91fe6b4f5bffe9f30509807070f50",
+        "72884259ec9954d9178fbedbbc9300a45e4086739faa15c668741ae6eb77cb68",
+        "a43965dd4d2ef7810a627df6813e70bfc82ef90b335566f3f3db7d2d1d8ba7eb",
+        "c60791f09b5657d85c9aeba29185b1d058832c3f497a298495fcca8122284eea",
+        "dd9500f473f811a57812f10d05e0ae1d019dadc267f3c81f889eb2c9285f9dcb",
+        "ddadaa7573bb4596561fbac56bc0d186890a7edb6cb30962481d983a75dc5335",
+        "e696bab634b8a2f19ef6617d6418e3027fb831b9622ad5bbac6f43caecbdd70d",
+        "eaa68476d73cc3555bba4faa3a128b516f7bdb1c6b82c634ff5dec7097bd44a7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "627e2a3afe3e26441890ca0777e122c959dd7f4f1ec3cf4be805c8ce6b74ba3f",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×12.5％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×25％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×50％\n攻撃耐性50％～：攻撃してきた相手の攻撃×100％",
+      "source_sha256": "f60445a1e1dd17cdf31b62d8c1ef2bccddeafa8f64ab638ae6883c4aa0a1f3a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×12.5％\n공격 내성 15～30％: 공격한 상대의 공격×25％\n공격 내성 30～50％: 공격한 상대의 공격×50％\n공격 내성 50％～: 공격한 상대의 공격×100％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "21106c47e030703adabb4e30611a97d2a8a871afe5bfb3e586cbd68d2b7f25f7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "12.5",
+          "15",
+          "30",
+          "25",
+          "30",
+          "50",
+          "50",
+          "50",
+          "100"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "15a29986830effebfc06ddb69e83c59ec4832e5dd5e8f4cd7f866e4fef451404",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×16％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×32％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×65％\n攻撃耐性50％～：攻撃してきた相手の攻撃×130％",
+      "source_sha256": "114f3ed040ed627a9028bc9dc7db7d54f1f988376408277d2e1b6ec1364e760d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:4/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×16％\n공격 내성 15～30％: 공격한 상대의 공격×32％\n공격 내성 30～50％: 공격한 상대의 공격×65％\n공격 내성 50％～: 공격한 상대의 공격×130％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "3c912e4c64c9e77b72c38c89d261dec4371c526809d2b662224e16bf8a5d7d60"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "16",
+          "15",
+          "30",
+          "32",
+          "30",
+          "50",
+          "65",
+          "50",
+          "130"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7077edd365a06dbfa0ddd6a68354be568781b79d2bc47dfd5c0596662c977cc0",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×19％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×38％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×75％\n攻撃耐性50％～：攻撃してきた相手の攻撃×150％",
+      "source_sha256": "ebd8e3970c5584ff36c9cfd62116f5fa4bb1737a6ab7749443d685672a0b7d85",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:6/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×19％\n공격 내성 15～30％: 공격한 상대의 공격×38％\n공격 내성 30～50％: 공격한 상대의 공격×75％\n공격 내성 50％～: 공격한 상대의 공격×150％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "4cd5904a5f28651052689c7da961251e792bdb06e5189db2a95d4729d2815a37"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "19",
+          "15",
+          "30",
+          "38",
+          "30",
+          "50",
+          "75",
+          "50",
+          "150"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "28221e58197450154421b37288858a32771c76c07acdd01f6d178c3fbd52d92c",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×23.5％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×47％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×90％\n攻撃耐性50％～：攻撃してきた相手の攻撃×185％",
+      "source_sha256": "d67372b91ef4c84f2f4fb55a66d628e904d2c9d1ffbc9ad7a13aa762a2919b36",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:9/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×23.5％\n공격 내성 15～30％: 공격한 상대의 공격×47％\n공격 내성 30～50％: 공격한 상대의 공격×90％\n공격 내성 50％～: 공격한 상대의 공격×185％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "69abb74eec8a021bf2d65b842d098cc34d128bfedb4d3ff8076a76ededb63617"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "23.5",
+          "15",
+          "30",
+          "47",
+          "30",
+          "50",
+          "90",
+          "50",
+          "185"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ec2754519b870e4c51f81cc3efe8224781b63dab98625e9c3c0be5b13950a45c",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×20.5％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×41％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×80％\n攻撃耐性50％～：攻撃してきた相手の攻撃×160％",
+      "source_sha256": "b618246a95c9ae52f2f63e8634bca3cf1b3064fb63f8bc9a76fb208003a2686a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:7/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×20.5％\n공격 내성 15～30％: 공격한 상대의 공격×41％\n공격 내성 30～50％: 공격한 상대의 공격×80％\n공격 내성 50％～: 공격한 상대의 공격×160％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "6e39bc1fc6cc3c7d937dc37fa5df600a472bd83e3efd4631ec3349fd654ed114"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "20.5",
+          "15",
+          "30",
+          "41",
+          "30",
+          "50",
+          "80",
+          "50",
+          "160"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "976945229b1a16750854136298569fbe82e3e810ff8904e35f63b19a12b63b85",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×17.5％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×35％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×70％\n攻撃耐性50％～：攻撃してきた相手の攻撃×140％",
+      "source_sha256": "4c7d70cffcbb80480791f3e5699ee4fccb45ff0d594be8badf2655b4148b0f83",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:5/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×17.5％\n공격 내성 15～30％: 공격한 상대의 공격×35％\n공격 내성 30～50％: 공격한 상대의 공격×70％\n공격 내성 50％～: 공격한 상대의 공격×140％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "86f6abfbfd2705f7f25ae1056bb9203f5c7d5e34e90914eb57449d61b61c3e30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "17.5",
+          "15",
+          "30",
+          "35",
+          "30",
+          "50",
+          "70",
+          "50",
+          "140"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ada14ec8375b2172e4785932328b22ded8c18ebe4befbd78e90e6f035898e36b",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×13.5％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×27％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×55％\n攻撃耐性50％～：攻撃してきた相手の攻撃×110％",
+      "source_sha256": "a868b7514fe3c8e806f54ca58c6397f313acf067eb88360f1b54b3cea5294a02",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:2/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×13.5％\n공격 내성 15～30％: 공격한 상대의 공격×27％\n공격 내성 30～50％: 공격한 상대의 공격×55％\n공격 내성 50％～: 공격한 상대의 공격×110％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "9e70babbab6afd865210e7a1d275b21a753fb07cc96717065d86068d59ac26ea"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "13.5",
+          "15",
+          "30",
+          "27",
+          "30",
+          "50",
+          "55",
+          "50",
+          "110"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a4a0f6844ebd243f63abef4b1478187fc043311a5600e9af6a3d1cf839777145",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×22％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×44％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×85％\n攻撃耐性50％～：攻撃してきた相手の攻撃×170％",
+      "source_sha256": "6054aceff1d338dfa500f28679422ed7d92ceedefe9fa9b2da3e8afe111da94b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×22％\n공격 내성 15～30％: 공격한 상대의 공격×44％\n공격 내성 30～50％: 공격한 상대의 공격×85％\n공격 내성 50％～: 공격한 상대의 공격×170％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "b610241e86bb455a5e3bfede8a6ead5ea93a65b2cb9ebd5e90f10b7bf4267d41"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "22",
+          "15",
+          "30",
+          "44",
+          "30",
+          "50",
+          "85",
+          "50",
+          "170"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "3715d859af10f728d1adc1cf37d1104553f47ba3c8900819ce426d181ec7557c",
+      "source_jp": "被ダメージ前、自身の攻撃耐性に応じて攻撃してきた相手に相手の攻撃を基にした固定追加ダメージ\n攻撃耐性0～15％：攻撃してきた相手の攻撃×14.5％\n攻撃耐性15～30％：攻撃してきた相手の攻撃×29％\n攻撃耐性30～50％：攻撃してきた相手の攻撃×60％\n攻撃耐性50％～：攻撃してきた相手の攻撃×120％",
+      "source_sha256": "5fc776cde49fc8254fc06a6f8529ff74c94a0ab3994721255689f16b020077d4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:11012/level:3/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 공격 내성에 따라 공격한 상대에게 상대의 공격을 기반으로 한 고정 추가 피해\n공격 내성 0～15％: 공격한 상대의 공격×14.5％\n공격 내성 15～30％: 공격한 상대의 공격×29％\n공격 내성 30～50％: 공격한 상대의 공격×60％\n공격 내성 50％～: 공격한 상대의 공격×120％",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "05fb59f99e4c45655be181260325d1247a12b3fa8067d0614c54e349c92571cb"
+      ],
+      "observation_refs": [
+        "c8ac470d2f303d95bad91384ff88d09be65a143b304c6c788c16fedf099698e7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "0",
+          "15",
+          "14.5",
+          "15",
+          "30",
+          "29",
+          "30",
+          "50",
+          "60",
+          "50",
+          "120"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

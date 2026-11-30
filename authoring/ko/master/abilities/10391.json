@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "9f0478008308ffcc724b9bd68be457a6cc4b573eb71d0a09419ca6a62420c472",
+      "source_jp": "同族ノ血　誇リト為リテ",
+      "source_sha256": "e143ce88c35be85d994a6eda892aa04df7613572522274533966c83bc1c795f5",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10391/level:1/ability_name",
+        "ability:10391/level:2/ability_name",
+        "ability:10391/level:3/ability_name",
+        "ability:10391/level:4/ability_name",
+        "ability:10391/level:5/ability_name",
+        "ability:10391/level:6/ability_name"
+      ],
+      "translation_ko": "동족의 피, 긍지로 삼아",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e143ce88c35be85d994a6eda892aa04df7613572522274533966c83bc1c795f5"
+      ],
+      "observation_refs": [
+        "0156aebafc241637608b848eff41d03721f958fc6a5482526eec5670b84e9b68",
+        "4d435ca5880b390be4fb7a6ce63174328db6a7f902cf67a810b6103500de6098",
+        "74835a31ac5b89974162d313ab9d5fda018c0f2a07765e68db344ecd3deab014",
+        "8692af29cc9166d04d2bbaa37eebd83c67185581003c342b81d8c582a3d02ac1",
+        "8ff3edd363673f81c3d5c9a53152f67ab1830d49d44b27cd25ff01d2ab5ebb0a",
+        "9c9f88b16d84cfdc75df01a2567fb940de8bb49ef6f25cb34f5685cb79deb730"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "76435abfdd4251dfa6d2857e8c1a1f0e57c5d0122acb488f5f9b1b82f13cb214",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の最大体力25％分の通常追加ダメージ、気絶効果、2ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "0fac803b10f8422acefaf86888b4108764b1b8032dc9e058360150cbe85b3e3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10391/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170%만큼 피해. 추가로 해당 적에게 자신의 최대 체력 25%만큼 일반 추가 피해와 기절 효과 부여, 2턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa5758ca89fff07a75e023efef14d3935ccc42051b2a5fb8fc6d0a8d252d718b"
+      ],
+      "observation_refs": [
+        "2dd21189b8cec5e58acaf41f8f36ca46551f923d39f819b1d1df2cf901169a1a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "25",
+          "2",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f1db66e83b3bb2dcea733b89e060d2d55cb439bd9dc2aadea6f30dfa115df5f5",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の最大体力40％分の通常追加ダメージ、気絶効果、4ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "7dece9f4a604da650fed555b161c12aff55c8ca0dc1abeb7f1dd568e080f8c95",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10391/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200%만큼 피해. 추가로 해당 적에게 자신의 최대 체력 40%만큼 일반 추가 피해와 기절 효과 부여, 4턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa5758ca89fff07a75e023efef14d3935ccc42051b2a5fb8fc6d0a8d252d718b"
+      ],
+      "observation_refs": [
+        "bbd32194414e5d2e56de935c5444dafae61642bc0d332f52de431f21a77d4a63"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "40",
+          "4",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "fb93b98251e6ff5737206767bd3dea4b3dc95d8225fffb0ad931001b235f64cc",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の最大体力15％分の通常追加ダメージ、気絶効果、2ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "c4a1c045f77389639e4bbc44b25385f730c6848d58f5752a09f665db79c2203b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10391/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150%만큼 피해. 추가로 해당 적에게 자신의 최대 체력 15%만큼 일반 추가 피해와 기절 효과 부여, 2턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa5758ca89fff07a75e023efef14d3935ccc42051b2a5fb8fc6d0a8d252d718b"
+      ],
+      "observation_refs": [
+        "61f565aabd2383b96e32c0319df5a0e252d38dbd7e71007ba9d5a8d644f5ec79"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "15",
+          "2",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "bb730d1458484ebf12074da946d0d220120e9d9f2f7fbd294d8a951c3a6ffc63",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の最大体力30％分の通常追加ダメージ、気絶効果、3ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "e87c247317e4577297b045748d095b90cec7bc91ab65c2bd16996d75197af900",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10391/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180%만큼 피해. 추가로 해당 적에게 자신의 최대 체력 30%만큼 일반 추가 피해와 기절 효과 부여, 3턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa5758ca89fff07a75e023efef14d3935ccc42051b2a5fb8fc6d0a8d252d718b"
+      ],
+      "observation_refs": [
+        "aa2cf962fc32ac977cc634e7ab941532dcf27a6c7ef35056002f3cb096d4cdcc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "30",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c78238556bf4fb96cb65defb9999ae3da18444e4fc0f0e1f0ccf11a2d512be41",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の最大体力20％分の通常追加ダメージ、気絶効果、2ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "742fc12d5d272b56a8c7736680094df3639414363684fa87ec89fdc2f63512b8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10391/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160%만큼 피해. 추가로 해당 적에게 자신의 최대 체력 20%만큼 일반 추가 피해와 기절 효과 부여, 2턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa5758ca89fff07a75e023efef14d3935ccc42051b2a5fb8fc6d0a8d252d718b"
+      ],
+      "observation_refs": [
+        "cf9a4651cc31ae59e75a2f9710bbebce187901dc2a5daf7b7fe389201dc7907a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "20",
+          "2",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f50f5994ef1217746c75299edb8cd40b8ec4eebba554f6232deebb45ee8a1dc2",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の最大体力35％分の通常追加ダメージ、気絶効果、3ターン継続。\n[クールタイム：35ターン]",
+      "source_sha256": "5a9b49b4faabfb6b0e1cd2d0b1d0f4200c284fd89fc7e9b7d879e777a8d8e97a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10391/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190%만큼 피해. 추가로 해당 적에게 자신의 최대 체력 35%만큼 일반 추가 피해와 기절 효과 부여, 3턴 지속.\n[쿨타임: 35턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aa5758ca89fff07a75e023efef14d3935ccc42051b2a5fb8fc6d0a8d252d718b"
+      ],
+      "observation_refs": [
+        "e5e551707b20ac598560ebbee96f487ee8811d1b09972cbb662c8a36bcb84dfe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "35",
+          "3",
+          "35"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

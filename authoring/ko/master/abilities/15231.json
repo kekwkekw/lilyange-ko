@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "38654d998be489297693811bbded1d334f9e21fb3c32d2129bb98ee615fd7ff6",
+      "source_jp": "ブレイジング・サービス",
+      "source_sha256": "d1b7548394e01f83c38bc07b7536ac1ea6cc236768965a4d0ada25032c2ba365",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15231/level:1/ability_name",
+        "ability:15231/level:2/ability_name",
+        "ability:15231/level:3/ability_name",
+        "ability:15231/level:4/ability_name",
+        "ability:15231/level:5/ability_name",
+        "ability:15231/level:6/ability_name"
+      ],
+      "translation_ko": "블레이징 서비스",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d1b7548394e01f83c38bc07b7536ac1ea6cc236768965a4d0ada25032c2ba365"
+      ],
+      "observation_refs": [
+        "07a4da228f43211e763ce21ced4b0605040e81356c023fc032e0c371ec5773aa",
+        "3eb12f716e0fe0e463aa1b164059c5e95dbcdb5fe7f154c70bf3107cce002046",
+        "82277628459d5e42e194a707641432504561e44cbc5ab5fd4838a8e680e11acb",
+        "a33ee7c93c9d5e556420f28ec9a13fee6c0687a953546a731718c827d174e87f",
+        "d36d612671fc2518d1969607b20dd2e45f267aa49e8f44f3bcaf426531628f1e",
+        "fa155ff5f383f6a3c271735753c5e3931d28c030a338a45d4a2226653b6969cb"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "05db120a2a409c7bbe8176c271849e1de5f357079a7eff5dff6b99e7e19aee03",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。\nルナストライク後、下記効果を発動。\n・自身に自身の最大体力1％分の火傷を付与。15ターン継続。\n・攻撃対象に自身の攻撃160％分の追加ダメージ×2。\n[クールタイム：40ターン]",
+      "source_sha256": "a0ac3644ef5226e4e62dc8b240490a5903951da2821bb75e11a01f3b529a1712",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15231/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200%만큼 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신에게 자신의 최대 체력 1%만큼 화상을 부여. 15턴 동안 지속.\n・공격 대상에게 자신의 공격력 160%만큼 추가 피해×2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb6d29c00454de478974d0c5cb01552a9b42d552ae1730082ed8ab4fce9e165b"
+      ],
+      "observation_refs": [
+        "2061bc4e3a1a835c1033acf565936f2f36139e572732148943ae1b40a70f3669"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "1",
+          "15",
+          "160",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "752e4af30f443591123a591f45878f70d93622fcaac3a565ccbd5e1611091195",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。\nルナストライク後、下記効果を発動。\n・自身に自身の最大体力4％分の火傷を付与。15ターン継続。\n・攻撃対象に自身の攻撃130％分の追加ダメージ×2。\n[クールタイム：40ターン]",
+      "source_sha256": "142e257ccc7e57474930f374e4a04fa79f623de2258e553e762ebb8c7e6e6f62",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15231/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170%만큼 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신에게 자신의 최대 체력 4%만큼 화상을 부여. 15턴 동안 지속.\n・공격 대상에게 자신의 공격력 130%만큼 추가 피해×2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb6d29c00454de478974d0c5cb01552a9b42d552ae1730082ed8ab4fce9e165b"
+      ],
+      "observation_refs": [
+        "449a9018736eac1377a4e2fcacf547ff518cafb9a9f5ff5daa895c609773176f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "4",
+          "15",
+          "130",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "05db42b12b9eb4527730df596ef235bf239eda3d0bdcc07af5fa355c2e186525",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。\nルナストライク後、下記効果を発動。\n・自身に自身の最大体力5％分の火傷を付与。15ターン継続。\n・攻撃対象に自身の攻撃120％分の追加ダメージ×2。\n[クールタイム：40ターン]",
+      "source_sha256": "babee7eda1c0e2e5568e72d35d1de0bd7b104fc9afa70832007f1181321858d1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15231/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160%만큼 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신에게 자신의 최대 체력 5%만큼 화상을 부여. 15턴 동안 지속.\n・공격 대상에게 자신의 공격력 120%만큼 추가 피해×2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb6d29c00454de478974d0c5cb01552a9b42d552ae1730082ed8ab4fce9e165b"
+      ],
+      "observation_refs": [
+        "683237ac08f6872c3fab1ce82f3dfc6e47bfbc993ed29a31a13b10e00f2308e4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "5",
+          "15",
+          "120",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "65982a6e803d84d35ea4156f3d58383c62589398a25954deae8f42092831e2fb",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。\nルナストライク後、下記効果を発動。\n・自身に自身の最大体力2％分の火傷を付与。15ターン継続。\n・攻撃対象に自身の攻撃150％分の追加ダメージ×2。\n[クールタイム：40ターン]",
+      "source_sha256": "70242e48ce95c1ec76824d40c8db2c4ac7ed3d99af9800c249e50c12561f7b5e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15231/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190%만큼 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신에게 자신의 최대 체력 2%만큼 화상을 부여. 15턴 동안 지속.\n・공격 대상에게 자신의 공격력 150%만큼 추가 피해×2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb6d29c00454de478974d0c5cb01552a9b42d552ae1730082ed8ab4fce9e165b"
+      ],
+      "observation_refs": [
+        "9c9f8164204553357d62dbe82c70f43f542c0dab8b5e735dc7fad9af49e92f30"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "2",
+          "15",
+          "150",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f5323197c42223fb09670348626b89745a186b0a77b8764b11ed4b80b9afffe",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。\nルナストライク後、下記効果を発動。\n・自身に自身の最大体力3％分の火傷を付与。15ターン継続。\n・攻撃対象に自身の攻撃140％分の追加ダメージ×2。\n[クールタイム：40ターン]",
+      "source_sha256": "172536f5d809f554cbc7e958f1103bca9a40c3d5ce1fbb8a35da11d3d80c940f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15231/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180%만큼 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신에게 자신의 최대 체력 3%만큼 화상을 부여. 15턴 동안 지속.\n・공격 대상에게 자신의 공격력 140%만큼 추가 피해×2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb6d29c00454de478974d0c5cb01552a9b42d552ae1730082ed8ab4fce9e165b"
+      ],
+      "observation_refs": [
+        "d90242d59374b5e1b8883219084d61905d49af530d1bea6d4d4e16a6837422d1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "3",
+          "15",
+          "140",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6628bec9ec873cf24f1bf53a86a93c7c7c1f59ef996cdff5152aa2e870d91f4d",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。\nルナストライク後、下記効果を発動。\n・自身に自身の最大体力6％分の火傷を付与。15ターン継続。\n・攻撃対象に自身の攻撃100％分の追加ダメージ×2。\n[クールタイム：40ターン]",
+      "source_sha256": "812576524079b19f7c42c38cfc30470e6783fda78f4c383a2f1c9999cf0878b2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15231/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150%만큼 피해.\n루나 스트라이크 후, 아래 효과를 발동.\n・자신에게 자신의 최대 체력 6%만큼 화상을 부여. 15턴 동안 지속.\n・공격 대상에게 자신의 공격력 100%만큼 추가 피해×2.\n[쿨타임: 40턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb6d29c00454de478974d0c5cb01552a9b42d552ae1730082ed8ab4fce9e165b"
+      ],
+      "observation_refs": [
+        "f3ba2958c2feb9f299526e716231d07b705d4a3a2f746ae9646e1ea5407f9b82"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "6",
+          "15",
+          "100",
+          "2",
+          "40"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

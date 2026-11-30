@@ -1,0 +1,1019 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e892bd3ec7502c7d872b7b4f72f43a9da0c27b18b34f128471f86720be23dc75",
+      "source_jp": "夏でもサンタは大忙しでしゅ！",
+      "source_sha256": "2856bffc3d7238ee195813de99f61a9f67807eff7735fcbb79c223e91e8037c5",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15132/level:1/ability_name",
+        "ability:15132/level:10/ability_name",
+        "ability:15132/level:2/ability_name",
+        "ability:15132/level:3/ability_name",
+        "ability:15132/level:4/ability_name",
+        "ability:15132/level:5/ability_name",
+        "ability:15132/level:6/ability_name",
+        "ability:15132/level:7/ability_name",
+        "ability:15132/level:8/ability_name",
+        "ability:15132/level:9/ability_name"
+      ],
+      "translation_ko": "여름에도 산타는 엄청 바쁘다구여!",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2856bffc3d7238ee195813de99f61a9f67807eff7735fcbb79c223e91e8037c5"
+      ],
+      "observation_refs": [
+        "1f9c1825364065877996435d8bbb54310585414bab107afad38482bec3a25d61",
+        "35b96cf4f04dc3899e295f271a51ab870a76283124d37c073e674371dc51fc5f",
+        "3f747445a85109f77d02970ceee7085172992222976d16f23b5efa2d2a9bb716",
+        "83070ea65307b3590b010f847a33dee128a2b092ef6e860bafd03365c3f6e5b3",
+        "c15b7016c103b3c3f91b7ff5702de623a08c6228bcac0c47a7d939a4466b9bf9",
+        "cfa9c229f9c1a5c30cb3e3e57e65fc636df25fab4a2dc6e2a8aa205017fd2d49",
+        "d10b6887c35537e32b2bd772177d895ab17c83d49c61b715b9a0bae863875afd",
+        "e64f9589c578f1bc9decf3e4d4630f2c44769a8f6625f76d99187951bf5f641e",
+        "ed7723ab6ba0eb83d0cafb2fd4be81ecef6f31b88213fda3fef07a7d1f66ac9a",
+        "fd1490970e9e5a8b1b8a6cfd1eb736429a67f8a0f0761049a8ab7d01b9819be6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "37bc80809777754e4c6774b1a202199a69564d8066b0b74a6256db9d423205de",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+40％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "25f6cc78149bf0aaa448381f48b9776275b39e1203a096268ccb9423267b79f4",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+40％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "2f63ce1d269226f785b5950fc509ba4f2b39985382d7055e4b9ce5cc979b3882"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5833ffcb1f7a5cd81cab7805faa04da316d0152f3c56878da0d3764b35655cf2",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+75％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "bc7debea8fedbd690cf835b77b16cfd653cf381cea090a7389e8bcf46d33e6e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+75％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "38fb43bc6ee563e7532fa2708cf3131194a81f590945cbae18d90733f769c363"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "668fbc41fbd88279c1e91d409f99e03ea5f04e134defbbe6cdb39aa9c2c71d3f",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+45％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "03066a5c851218da4ee9460790f3f7c7f714028c41d0c43283fb75d998e3ef1a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+45％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "5901f4a646dc82122c48fe241342fc2b1aa02cd58dd68c248dcb4e9d72bfc971"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "24c6fe9078016506a5a838f1665821543027c70ad51f2e14eb375a93bbbe35ed",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+70％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "bd0485c1e50b2efa2dc723e25226b6a899b3790f4b8119a76a3af59c50144083",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+70％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "699009f596c972380de1e11a19fd5015809d0a9692996fd2b41b5bb51810d66e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d5ff39c707e5929058a30170645b83d5f3a26d7bf964af9a27c361d9bc5c5760",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+55％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "9a364b202c3d207df3d5922205affe03c8f3c003c5f2621b270a08ed29f85e7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+55％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "791ec67c930c412f00ed412938ffb332192e7c6e6dde388b6ec89909a194909e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a40d2a92ec81afa4823a7cf0721465afcfdad85e4ef4935b5822956b47cd3b4",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+50％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "b7ae8c4638e9e489c91faa3bc38da066f72533acfb55e22e9afd3f72e481c6f6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+50％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "a2e2a9ee19cf60e41b2d08a1365fe535112d5645c614b97c4a6f315098fcc80f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1f24055d25f9b123d33aab55f72a556920c0a52cb6558908663818b7bb64a256",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+35％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "9b31e966865551bb3a31bfb5a28f3c1a6dfd05ad1bc5bb6f1980bc1b6f1a5187",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+35％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "aeb40c3102f3f9d3497a053fb3928689b2b8bb6220e0bce5da72b7f06bbc3b33"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "93a3f1be222439a326f7a0408ad623d908678d914f3e5e9f25ac050e1de120d3",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+30％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "98f1c2d108c49f9f8e3dac401e9ade9d330930067b775842bca8478f04ac9493",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+30％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "c3b030d006e7efd2415b2f4dce6233e168fa88c4bd0dbe403186131758d8e593"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0805b33029e6341ded8d074867cd94457fe10aaf469a8af2ed10881b73384479",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+65％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "7e0e45712cbafd285d0743191b1d39a045770ce221d5601da473c0d4ef100866",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+65％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "d2198a174094c5bd1890c87fccc33e667c9124d74a689aab0663428a602b703c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "66c3a47ecdee5a793ca77b3f13e838340e0fadb46b09e003e3f2e66097b839c5",
+      "source_jp": "戦闘開始前、味方ディフェンダーの防御+60％。100ターン継続。\n自身が戦闘不能になると消失。",
+      "source_sha256": "3875757a34021bdf0d5e0dc955f0583ea9ae73630168c76d77a848e5a64f444f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 디펜더의 방어력+60％. 100턴 지속.\n자신이 전투 불능이 되면 소멸.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6d3314cda8fce83419f431bdb087809aca90431e84ad0a3d18b9c980d3ffc82c"
+      ],
+      "observation_refs": [
+        "e00322a3cae58d2d5cff7fe57d9e63eed0dfd03f8c85a7790eeb5a1c2f375e8e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "100"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc44e7f5b065689da4fa39c4f769280330066568b48ec1a53b54f7c819866cca",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力2.5％分の\n　継続回復効果。4ターン継続。\n・自身の防御+20％。重複可。12ターン継続。",
+      "source_sha256": "18a555ba0e13c3997ec4663caf7802006ed5896afdd3fbe7fa0d0baa0f2dacba",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:1/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 2.5％만큼의\n　지속 회복 효과를 부여. 4턴 지속.\n・자신의 방어력+20％. 중첩 가능. 12턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "05b8d0207f8912f4b2f7181ac587ae96a7bb6bb1cea2cf05532df00e1a00ec95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2.5",
+          "4",
+          "20",
+          "12"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9bb544e88f0bc56c59c7776fa94c4c96b4c82eda9f23cfe585ba50e3f2997ff2",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力2.6％分の\n　継続回復効果。4ターン継続。\n・自身の防御+22.5％。重複可。13ターン継続。",
+      "source_sha256": "0115af110788b9f13537819b529bffe44aa4984df8b50d1986b8687785ae7e3a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:2/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 2.6％만큼의\n　지속 회복 효과를 부여. 4턴 지속.\n・자신의 방어력+22.5％. 중첩 가능. 13턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "319635a4fb1880517978cffdf0f13615a5792f5ef07e6554db80b41d95b1970d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2.6",
+          "4",
+          "22.5",
+          "13"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "94ebee5a76cc57266d7de528e03f944ac09c5a616080c272e3c4e691870453ad",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力2.8％分の\n　継続回復効果。5ターン継続。\n・自身の防御+27.5％。重複可。15ターン継続。",
+      "source_sha256": "ace1c4262db1cd6a9e87a591b68cc24a8b768fa2398f8929d9a75b577981a2da",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:4/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 2.8％만큼의\n　지속 회복 효과를 부여. 5턴 지속.\n・자신의 방어력+27.5％. 중첩 가능. 15턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "4276ce56fbabbaf2f2c069a2c47209ab8b76413fe1f4fc4b5bf051df4e7a61c0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2.8",
+          "5",
+          "27.5",
+          "15"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "6a596aa50721ee90df86cc86bd14fafd9083d8d98e7aeb51d06a004724993d6c",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力4％分の\n　継続回復効果。7ターン継続。\n・自身の防御+37.5％。重複可。19ターン継続。",
+      "source_sha256": "4a59c763dd1b87ec7d1c28ecfbd0f1fb39adbcac3524eed49b25b24e9ebbf869",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:8/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 4％만큼의\n　지속 회복 효과를 부여. 7턴 지속.\n・자신의 방어력+37.5％. 중첩 가능. 19턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "731687fe184dfa44863ba6973c4d5b6c0d2d6173521b8d9da26f193283f2815e"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "4",
+          "7",
+          "37.5",
+          "19"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ee580605d1c37252baa6aef74be2f7ad67d3457c7ebf8270aff30ca941feedd1",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力2.9％分の\n　継続回復効果。6ターン継続。\n・自身の防御+30％。重複可。16ターン継続。",
+      "source_sha256": "655dec142773a6d68586b70be99296e71e0a5064f212e09a977a2fc144407b3c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:5/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 2.9％만큼의\n　지속 회복 효과를 부여. 6턴 지속.\n・자신의 방어력+30％. 중첩 가능. 16턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "94c914249d7128858790323602ff29a2f33570c24b6cd8618b0d6dadfcfec5d6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2.9",
+          "6",
+          "30",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9610acc1ba28aadeb61fa7e37478cf282322fc1939f9f23b1e9525e55cd673a4",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力2.7％分の\n　継続回復効果。5ターン継続。\n・自身の防御+25％。重複可。14ターン継続。",
+      "source_sha256": "0543215d63df0d160b404af6ec468fbfa1923a5f9eca8efd9f42ec026d8b44ee",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:3/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 2.7％만큼의\n　지속 회복 효과를 부여. 5턴 지속.\n・자신의 방어력+25％. 중첩 가능. 14턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "9587be0e077f85d7847e155a868b76d854fd4de26ceb7c4a5289c6ea2f50e266"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "2.7",
+          "5",
+          "25",
+          "14"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f7ae5c847cd60c1ff8d8d495abf5b64de90b194da514d3e13d3a2f0c342a1124",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力4.5％分の\n　継続回復効果。7ターン継続。\n・自身の防御+40％。重複可。20ターン継続。",
+      "source_sha256": "e13de64817d38eca1e5d450ceb05aca3cfd805cf1f23f8ce1e001581da9593ea",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:9/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 4.5％만큼의\n　지속 회복 효과를 부여. 7턴 지속.\n・자신의 방어력+40％. 중첩 가능. 20턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "9f3c37417ccdca5c1dd1fb43c1b3b720129f05abe61894fa48cdefd6bda4418b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "4.5",
+          "7",
+          "40",
+          "20"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b907616b4bc7366f7ee9de89a20c03800efe830ae7f96a31727787ef0d18f22b",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力5％分の\n　継続回復効果。8ターン継続。\n・自身の防御+45％。重複可。25ターン継続。",
+      "source_sha256": "0a9f765aed11eb14d22f4b6851e51799937c3dc597c5c1707545ef3f381b1045",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:10/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 5％만큼의\n　지속 회복 효과를 부여. 8턴 지속.\n・자신의 방어력+45％. 중첩 가능. 25턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "bcd5bbba7c7c3d6cde2d7f72fc9854052f7c2a9e7c0f7114cb4395217d5bc4c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "5",
+          "8",
+          "45",
+          "25"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d88e62e726d57ba5a46348f56dee5335c08434d494c5e4a92bcb429b648e199e",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力3.5％分の\n　継続回復効果。6ターン継続。\n・自身の防御+35％。重複可。18ターン継続。",
+      "source_sha256": "84d6ac574cc435957b85489d6e13e1df1a8266778026a3137ce051b6db646789",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:7/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 3.5％만큼의\n　지속 회복 효과를 부여. 6턴 지속.\n・자신의 방어력+35％. 중첩 가능. 18턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "e32919374dcd32bc77ef6038402a07c966416ba24c49e05ce66a9b40f2c76acd"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "3.5",
+          "6",
+          "35",
+          "18"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "16d58728c896fd806d3e37fa6b68c173349d67c5261e291a18f87c42c0338017",
+      "source_jp": "ラウンド開始前、下記の効果を発動。\n・ディフェンダーが2人以上の場合、自身に最大体力3％分の\n　継続回復効果。6ターン継続。\n・自身の防御+32.5％。重複可。17ターン継続。",
+      "source_sha256": "a893881f781857fb3049bf10c99423a79d05f596e268d399cd7670c9f283d315",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:6/effect_description"
+      ],
+      "translation_ko": "라운드 시작 전, 다음 효과 발동.\n・디펜더가 2명 이상일 경우, 자신에게 최대 체력 3％만큼의\n　지속 회복 효과를 부여. 6턴 지속.\n・자신의 방어력+32.5％. 중첩 가능. 17턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c79521ec96faa1e76bb77f652816f9623c45c3caaf46d3643684b4cf1712eaf6"
+      ],
+      "observation_refs": [
+        "ed2a0a7fc3dc818a126dab5883d3debae345c15ced4033fee18a7d488509c4a4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2",
+          "3",
+          "6",
+          "32.5",
+          "17"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "03306bbce9b6105be88409d84d728aa9a8713508a1956d04f8ea3225fcd198de",
+      "source_jp": "継続回復+",
+      "source_sha256": "994633a4174b45c8e9bf6512fb00aed4a509d0004c7c1ea2798eb4b3da2ad04c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15132/level:1/effect_name",
+        "ability:15132/level:10/effect_name",
+        "ability:15132/level:2/effect_name",
+        "ability:15132/level:3/effect_name",
+        "ability:15132/level:4/effect_name",
+        "ability:15132/level:5/effect_name",
+        "ability:15132/level:6/effect_name",
+        "ability:15132/level:7/effect_name",
+        "ability:15132/level:8/effect_name",
+        "ability:15132/level:9/effect_name"
+      ],
+      "translation_ko": "지속 회복+",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "994633a4174b45c8e9bf6512fb00aed4a509d0004c7c1ea2798eb4b3da2ad04c"
+      ],
+      "observation_refs": [
+        "02d621bb731127de892ccb6f1ecafeed17c2dc7aa39673dca4d0e716bbc123c4",
+        "337f020ac2f8e0749b557356fd6fa6774eef02d73131d4f24edea52bd8f4ceb8",
+        "3c59b37bd51402c99fe06bb6c6d91c5bbb975001847b131687f73fa22821e042",
+        "7f7fec7cb89da220af91f5a59b37fbb60286256f8ffd44f0f2bf2ea69cd27f63",
+        "929a0174638c3988b5ae0ff9714baf7532b241d856b9f4ff4344e7f39e0968ef",
+        "97347a621a3c5c72420d51ad5596380125f354d11dac28e0ac1aa3ce1a58a2d8",
+        "ba5165bc6320b0f9519ddcaa83d1fc0a105367461c47ef385d71c9b5957017d1",
+        "c8d1ec0f471bd11198ab70202aa9aff9828e8b7885cd5f01c9f42acebea0c1a7",
+        "d49f59bf81df730d4b38b0fef3d478d7762dc260c1514923bd7034a7b7ad27b2",
+        "e251d73725fb7a9c58e07efb4c0a1a2e1a583b66b2706e8ffad828a1ba0752d4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "8275ac118679cb5f6a4f5d5ad2e4554790de181adef5db154b6e6418824110fd",
+      "source_jp": "通常行動後、自身の防御180％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "1175c2a77bf34edbf876fe177b3b2035c9975af6a4fe8ee033c757ec404a11af",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 180％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "113c7ca8bbeda292a7ce269d31865ac14fd9a1ee3be7aa3ad576f408cdecd325"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "91d78b0ec94578fbf96ba466b867114f526a21a508f64f84f14e7f9ff961a108",
+      "source_jp": "通常行動後、自身の防御130％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "6c695db2206dedd2972c47f45fb1c73aad16223da8d0bfaa2a82946a7938cddd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 130％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "23142c74b5e6bf147df3cdd6543f82c421b51bec959633b6b31247c72cdcb902"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "130",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "624d15fdc7419d0ba6e3321b22e8cfe29570b3de54f9679137954e808ecadd91",
+      "source_jp": "通常行動後、自身の防御160％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "05d837d6cf8c562c307a990542cf931f92ee760d82e10533b8ab4af4cbe6391d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 160％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "37b85a37b0f7e81448c7cfecdb74887187be3059a5d644d2bfa682ff39ee78cf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a16921cf165333f415cf5df06495b711eb21e1cab1b3f110071a19bf7b31bf35",
+      "source_jp": "通常行動後、自身の防御100％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "88074bed6313e1ecfa5c0bdc21c600c5ce926f99ab7fe0351451438fa0ba0572",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 100％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "4b12d3aea8537f35a130c08c398e908f854d0dceb3d09f0faabd89ede5f3708a"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "207f96ef8c1687538720919f03c14f81165a861abb0e95994303ad52066c4b6c",
+      "source_jp": "通常行動後、自身の防御90％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "0232f45447b424f51a4828616e777811ae2d50b1d52b7d18a407bc8b562cea37",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 90％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "501879cc1ad9e166170d1ffd8e7aba44e4c4ee18b8587c7006fa72ce70fc5206"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "90",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "57b44694fd048a05d8eccefbf9bdc8ceb8b602ae4b0df9a6545613c449db1598",
+      "source_jp": "通常行動後、自身の防御110％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "705fb0521375491a3ac480ddc45b311617a8e32976113e8b8ef80529ecbf59bc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 110％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "8806455e850fc7fcefb732b9bad5a0cf8a84b84c70a7a36d3f86c2a8e6ac7d29"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "cb9bc1ba6a2d88fdf7de63ab31a3ba2ea51741aebc7fe27d3dd9bc645b7f1cd4",
+      "source_jp": "通常行動後、自身の防御120％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "584f2ba7b8a530941a2224de4318189b30ed8dafc28a4f61746b6b4a4e89eb24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 120％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "8e17341bf3cd16c3a6fdb4fbc4881da57ad8bb6a6b9c5eeb7e75419bdd1e3047"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "120",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c29d664eafbcf9ad4a2446fb07f706179c21d957b857831cbe66125c89a66ce",
+      "source_jp": "通常行動後、自身の防御140％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "924423cc8415c5042c50174dc958880faa3795dab9ca3d5a310180da0eef5e7f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 140％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "96a56b3e27d286a3b703b8884c42f084c31bf6628bae99c53781a0774b66e088"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d03f6bd79f2fb03126beb9a69a8964fc7c274a0efd40b5cea413019afc0adb23",
+      "source_jp": "通常行動後、自身の防御170％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "a661d4a1bd8bfbf8a1d6bb088fae42ce95d5fcb80f2f8596951d25a2cb63af29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 170％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "ba3432869491d2596b91990e87d46872879d36e108fac2171363fcfa10668177"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a84db70bcdfe4bb384b171a168d2991b2435821831a9a231a773868974dfa45a",
+      "source_jp": "通常行動後、自身の防御150％分の追加ダメージ。\n味方ディフェンダーが2人以上の場合、追加ダメージ回数+3。",
+      "source_sha256": "68b43060a42ba50a0e7340343f4ab66c9d87c35f5a74804f2a0dc2aeeb3a7cff",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15132/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 150％만큼의 추가 피해.\n아군 디펜더가 2명 이상일 경우, 추가 피해 횟수+3.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0fbfe2ad91c807ea92cb99c25c3fb56c2407a6ef5997e4b49361b2a3a5ba72f6"
+      ],
+      "observation_refs": [
+        "e825a10fe8b1e5a1397bccbd8ddb2d8be0d2c171c80dfaf3d63a95ad7755719f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "2",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

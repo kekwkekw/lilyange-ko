@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1b3c8270a40c99f371d8fbd61217de8d095b56fe5af6350d7289677c3e4ff2f5",
+      "source_jp": "フォースブレイド",
+      "source_sha256": "89bbaed84bb581b0a3bcae600bdcb8a3465b8eb29028d7d7f36959b1f8d22556",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:13041/level:1/ability_name",
+        "ability:13041/level:2/ability_name",
+        "ability:13041/level:3/ability_name",
+        "ability:13041/level:4/ability_name",
+        "ability:13041/level:5/ability_name",
+        "ability:13041/level:6/ability_name"
+      ],
+      "translation_ko": "포스 블레이드",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "89bbaed84bb581b0a3bcae600bdcb8a3465b8eb29028d7d7f36959b1f8d22556"
+      ],
+      "observation_refs": [
+        "0a8630de5ee7c5c7f5cb38900ec04d0076a7157215672059732d59cd02975202",
+        "0de86b150c970400614ee3fb46ec660a0cc1f17856cb3521200924d37cacc5f5",
+        "ae5a8b6fc7af360bd80ff015c3aa5ba5528acc9a566b25a208573c11dfbd063e",
+        "eab6629dd2db11a0baac3f547bd384dbeb50e366336336983edea06263b4446e",
+        "eff5181c322756a4e048e39556e0b4ae8c5979771e22f37bce8248a1a102bc4a",
+        "f679f67394f0351ad0e1b39019ec2ff8ab22c3bdda6748002a0179347e02a9a6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d4925c44b2c20dc844a2ea2c9dd2db26d4acf2ea42156d0dff088f767414bb44",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃×自身の減少した体力割合×175％分の通常追加ダメージ。現在体力が20％以下の味方に攻撃+35％、体力30％回復、20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "b147f284a0b477f315ba079697a8e424e2a62127b727abb540cae175f3583f7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13041/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％의 피해. 추가로 대상에게 자신의 공격력×자신이 잃은 체력 비율×175％의 일반 추가 피해. 현재 체력이 20％ 이하인 아군에게 공격력 +35％, 체력 30％ 회복, 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd73e7f2f126993b40699acdf7c479fbdd9ba3a3199065236949fffb504db21f"
+      ],
+      "observation_refs": [
+        "12a64d314ce9e50e9720f08c06bd9627ce0a783c181248fdb39a5fa689803641"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "175",
+          "20",
+          "35",
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "10f02c6d4b298ae72b6dd6bb115869bb7d431116c1877a4db5d822388d817c7f",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃×自身の減少した体力割合×225％分の通常追加ダメージ。現在体力が20％以下の味方に攻撃+45％、体力30％回復、20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "023f141e93af26059cc54b535ed7e796e4a59e7ac33aae1119a31f0dadc049a2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13041/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％의 피해. 추가로 대상에게 자신의 공격력×자신이 잃은 체력 비율×225％의 일반 추가 피해. 현재 체력이 20％ 이하인 아군에게 공격력 +45％, 체력 30％ 회복, 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd73e7f2f126993b40699acdf7c479fbdd9ba3a3199065236949fffb504db21f"
+      ],
+      "observation_refs": [
+        "5f5c3009ee8dcd4e1db3163ebe82439dfb74375cd403da029c65a383e72b65ef"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "225",
+          "20",
+          "45",
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e227efd26d0998f49f49dd9ad64035033f81748988efcf9cd81c8cd1df9a7971",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃×自身の減少した体力割合×250％分の通常追加ダメージ。現在体力が20％以下の味方に攻撃+50％、体力30％回復、20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "fb9d2f988d1571bf6d7f22a656bab585aa44eb643374a3b70685244b2cd3a0a1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13041/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％의 피해. 추가로 대상에게 자신의 공격력×자신이 잃은 체력 비율×250％의 일반 추가 피해. 현재 체력이 20％ 이하인 아군에게 공격력 +50％, 체력 30％ 회복, 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd73e7f2f126993b40699acdf7c479fbdd9ba3a3199065236949fffb504db21f"
+      ],
+      "observation_refs": [
+        "fa3d0bc1f2d459929c263ec3539bea65f7f5c7327cbbf2e3b8fe880c32a01a68"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "250",
+          "20",
+          "50",
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "69cd6834e361cb2bfe4bace87624e0895bbbf40363409fb8d6d2f44b0467765c",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃×自身の減少した体力割合×200％分の通常追加ダメージ。現在体力が20％以下の味方に攻撃+40％、体力30％回復、20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "60646882bb025410fddb6272b81677982f0cc9c9c03232e20e7da2db7f208bb1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13041/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％의 피해. 추가로 대상에게 자신의 공격력×자신이 잃은 체력 비율×200％의 일반 추가 피해. 현재 체력이 20％ 이하인 아군에게 공격력 +40％, 체력 30％ 회복, 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd73e7f2f126993b40699acdf7c479fbdd9ba3a3199065236949fffb504db21f"
+      ],
+      "observation_refs": [
+        "6918df40c3a962c744b2a6cf053eabee108f87fe18b3b5364e0b29da518d41b1"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "200",
+          "20",
+          "40",
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a0f60b49eada6f08c7b60bb11b8cc07c23d7ccd776baae1d607cf40f0f64ebac",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃×自身の減少した体力割合×150％分の通常追加ダメージ。現在体力が20％以下の味方に攻撃+30％、体力30％回復、20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "a4108c136c4ffa0b6fa87b736590d2584b5ef7fb96795c3d55d45052a28d5f29",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13041/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％의 피해. 추가로 대상에게 자신의 공격력×자신이 잃은 체력 비율×150％의 일반 추가 피해. 현재 체력이 20％ 이하인 아군에게 공격력 +30％, 체력 30％ 회복, 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd73e7f2f126993b40699acdf7c479fbdd9ba3a3199065236949fffb504db21f"
+      ],
+      "observation_refs": [
+        "8d4c4668d9a9c280af5af955f52225a69424e61debc88dc5b35961d560dc34c7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "150",
+          "20",
+          "30",
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c18c95c2677da8dad2b2ce5f3b03c42a4c5229ed96f4f357e518259dc337d6ce",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃×自身の減少した体力割合×125％分の通常追加ダメージ。現在体力が20％以下の味方に攻撃+25％、体力30％回復、20ターン継続。\n[クールタイム：50ターン]",
+      "source_sha256": "d2262626ca5df0db2c1efbfb61c7120e6f2af5de519829e3a47835e4b85d26f2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13041/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％의 피해. 추가로 대상에게 자신의 공격력×자신이 잃은 체력 비율×125％의 일반 추가 피해. 현재 체력이 20％ 이하인 아군에게 공격력 +25％, 체력 30％ 회복, 20턴 지속.\n[쿨타임: 50턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd73e7f2f126993b40699acdf7c479fbdd9ba3a3199065236949fffb504db21f"
+      ],
+      "observation_refs": [
+        "97766119e03e411d675d74d500143d602f9645b3088dc3aea3e62c0c11f432cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "125",
+          "20",
+          "25",
+          "30",
+          "20",
+          "50"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

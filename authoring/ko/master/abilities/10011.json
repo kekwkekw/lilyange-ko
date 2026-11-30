@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "e7b7f41a385f6027467fc5edb8c9e3593af5effd3afe5d3bf8b8c67a26c438db",
+      "source_jp": "ハートブレイクアンカー",
+      "source_sha256": "d80dd7755beb325aa2531842ac3f1eb5f3af36b0cd4d752c39c444abcc88971c",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:10011/level:1/ability_name",
+        "ability:10011/level:2/ability_name",
+        "ability:10011/level:3/ability_name",
+        "ability:10011/level:4/ability_name",
+        "ability:10011/level:5/ability_name",
+        "ability:10011/level:6/ability_name"
+      ],
+      "translation_ko": "하트브레이크 앵커",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2e6e3c91de2f09652303bbba124fa55cc330db035d1c171a2c3cd6875b813b11",
+        "6b08a9c83294fd03f79926300e104137be5dac546be0171481198a01415f149f",
+        "8db111b2c3a9a19b9259d562c07e689ad240d63347e6088c487403da56600b25",
+        "965a71b38462214b21c891bd55f7a4e8267e4ffdb38462cf21e223c07da34d54",
+        "c3273d1439ba952c0f5044ea6c12a291dce66347c398959dd2e25184f32b3663",
+        "d397777897ad59fcaeab273541d6f53f1e939399e9c6cde4e6f2e8f0582fa653",
+        "f48ae1de2d2df7a7147bb4c7a766ab30daaaf28d181b773439536ee7437e726b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "d318727b6a82010078ee6fedcf4b7288b93479ab55befd2df19cdd4af0430771",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらにその敵に自身の攻撃50％分の通常追加ダメージを与え、自身の攻撃+5％、15ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "4bc12f647b920046ef64896ebc1f13fd275b72f49d8abd83f9540af0b6227412",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10011/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 150% 피해. 추가로 공격 50% 일반추가피해, 자신 공격+5%, 15턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a3c65ffcf70805c1344e1cb9136fb5160121123a1c489b06cace6fa2e4e015c4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "50",
+          "5",
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a3463956f08f67aea31caaab9cfc7aabca7a2fadb28a27b72e90c96acfbaad05",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらにその敵に自身の攻撃55％分の通常追加ダメージを与え、自身の攻撃+5％、15ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "5aa2ac8d919761446b8e0f1ea2cf3e18db023503bb7bb8c6dbcc641531fb93d2",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10011/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 160% 피해. 추가로 공격 55% 일반추가피해, 자신 공격+5%, 15턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "b7acd7f459849ab2c7a1300e8c624d9f36a48ddcf6c57249b8eca44f24e01bcc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "55",
+          "5",
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4296dfe7ea197128560a80df8e09fd3aea862c2fc1df0eff86678d61edd2a2a3",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらにその敵に自身の攻撃60％分の通常追加ダメージを与え、自身の攻撃+7％、15ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "58471c43bcc656a8646a97ba1632794731b80e1748965d052ef4454e62502003",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10011/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 170% 피해. 추가로 공격 60% 일반추가피해, 자신 공격+7%, 15턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "3e43d648010ab748faca1499d914df5f90985ca0173fdb1ad97a7dc0312e3ff3"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "60",
+          "7",
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "83b41af17a5ea5b1c1668409a5364a07bf4d37b40980c1ee6ff4f23aadf117cc",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらにその敵に自身の攻撃80％分の通常追加ダメージを与え、自身の攻撃+10％、15ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "6db5bd762bc357fd05632007e45c4a312455adf5cddaba6ca8adfdf1e0c3bf18",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10011/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 200% 피해. 추가로 공격 80% 일반추가피해, 자신 공격+10%, 15턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "84a7af066fdfe824377d770e6771420224d1a6b8b5563ffeae4a74c415370bfa",
+        "ce120f1da17b59e82af1c7da9fc953cb1ef82310d436d4f7947c19a89f33cae4"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "80",
+          "10",
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "a7ee6287b12e1b55a7e31504650946364d95ba555b36ff0c4838a44b4ea97913",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらにその敵に自身の攻撃70％分の通常追加ダメージを与え、自身の攻撃+10％、15ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "8e562374ce9c0ef7006413d6852d8c114d176386de2c88fa7f6f7398b44610bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10011/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 190% 피해. 추가로 공격 70% 일반추가피해, 자신 공격+10%, 15턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d6215e8f7484d3755584c7fdd63184bb549fea40f99c89954e2e02fcbb6b6c95"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "70",
+          "10",
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ea4ad5f56c04404da14e56b62b64b8805420203bea182a18bde312dc70c09684",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらにその敵に自身の攻撃65％分の通常追加ダメージを与え、自身の攻撃+7％、15ターン継続。\n[クールタイム：25ターン]",
+      "source_sha256": "ce902b088170f0a00f50b9af937f8ddc5f9d12b1b0fb6b273e21c4ff3370d748",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10011/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신 공격 180% 피해. 추가로 공격 65% 일반추가피해, 자신 공격+7%, 15턴 지속.\n[재사용대기:25턴]",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d790c787f05e68ff941250857efd4256456ddf81d65b5b17fc07accc34183326"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "65",
+          "7",
+          "15",
+          "25"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1fb600460fce9380b6cc18e21365d02d4c6c4fd1bfec1df300efd99de85ef1cc",
+      "source_jp": "ハートブレイクアンカー",
+      "source_sha256": "d80dd7755beb325aa2531842ac3f1eb5f3af36b0cd4d752c39c444abcc88971c",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:10011/level:1/ability_name",
+        "ability:10011/level:2/ability_name",
+        "ability:10011/level:3/ability_name",
+        "ability:10011/level:4/ability_name",
+        "ability:10011/level:5/ability_name",
+        "ability:10011/level:6/ability_name"
+      ],
+      "translation_ko": "하트브레이크 앵커",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2e6e3c91de2f09652303bbba124fa55cc330db035d1c171a2c3cd6875b813b11",
+        "6b08a9c83294fd03f79926300e104137be5dac546be0171481198a01415f149f",
+        "8db111b2c3a9a19b9259d562c07e689ad240d63347e6088c487403da56600b25",
+        "965a71b38462214b21c891bd55f7a4e8267e4ffdb38462cf21e223c07da34d54",
+        "c3273d1439ba952c0f5044ea6c12a291dce66347c398959dd2e25184f32b3663",
+        "d397777897ad59fcaeab273541d6f53f1e939399e9c6cde4e6f2e8f0582fa653",
+        "f48ae1de2d2df7a7147bb4c7a766ab30daaaf28d181b773439536ee7437e726b"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "28bb8a4abe539af85d7ffb8ca6ec6f49b05ccc523b04778e2d35174cf3052421",
+      "source_jp": "魄断刀",
+      "source_sha256": "3143a5d47e9fdcb5b7e3bd99d8074a9cacab7304edd32bfaac257e6a13e75852",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12151/level:1/ability_name",
+        "ability:12151/level:2/ability_name",
+        "ability:12151/level:3/ability_name",
+        "ability:12151/level:4/ability_name",
+        "ability:12151/level:5/ability_name",
+        "ability:12151/level:6/ability_name"
+      ],
+      "translation_ko": "백단도",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3143a5d47e9fdcb5b7e3bd99d8074a9cacab7304edd32bfaac257e6a13e75852"
+      ],
+      "observation_refs": [
+        "94df95ce1b03b9d620df5373a2f054712391c16af13b5f55c9d79d9fcf22a8f1",
+        "9ba6365a0893b34587d096281fc2fa8880909604955c70cfa6122321e58a6c9d",
+        "addb084b4ad92a317672fce55eb8fcbcb6f131d6b0b2e2ffc942603be951948f",
+        "b4d2aa8625c53bc23706b21aa682727225965e9862de4f73bb11d18271f74573",
+        "c951bc1e38104b9f513a2987e1a5999a533c2cd13a951ddcb6cdb84c8f5f696a",
+        "d26f72ab265fec152891b94ebb86dcc4f0915a3e527ef81e24de36b1d323870d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "24a066c835428cb64967fe4a1fc0982ded7be631862d1a8b8d5512a93d59d198",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身の攻撃48％分の通常追加ダメージ×5回。会心発生時、追加ダメージの回数2倍。対象に気絶効果、6ターン継続。\n※味方からの加速スキルでクールタイムを短縮することができない\n[クールタイム：70ターン]",
+      "source_sha256": "044a16bbdf2fe621dcb1f59b9b3beb6385db25f9a3e2b98e74b29aecb9656652",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12151/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 160％만큼의 피해. 추가로 대상에게 자신의 공격 48％만큼의 일반 추가 피해×5회. 치명타 발생 시, 추가 피해 횟수 2배. 대상에게 기절 효과 부여, 6턴 지속.\n※아군의 가속 스킬로 쿨타임을 단축할 수 없음\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad89f2e14077e4f42cd5149273881cc3963e00f0a9dc5eb4832c88fdff05fee2"
+      ],
+      "observation_refs": [
+        "16a0698ab85cfe5aee05fca55eaa7c704f92c8434d1ccb2cf6ca7c695093e232"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "48",
+          "5",
+          "2",
+          "6",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "014fea09d4306a7e8a99bf41d18ce053645ff044c958f827521b3827f8ddcd0e",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身の攻撃80％分の通常追加ダメージ×5回。会心発生時、追加ダメージの回数2倍。対象に気絶効果、6ターン継続。\n※味方からの加速スキルでクールタイムを短縮することができない\n[クールタイム：70ターン]",
+      "source_sha256": "94a71f1148a716969d5412b93149b79a56284736902a0b3ec02339b3322bd045",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12151/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 200％만큼의 피해. 추가로 대상에게 자신의 공격 80％만큼의 일반 추가 피해×5회. 치명타 발생 시, 추가 피해 횟수 2배. 대상에게 기절 효과 부여, 6턴 지속.\n※아군의 가속 스킬로 쿨타임을 단축할 수 없음\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad89f2e14077e4f42cd5149273881cc3963e00f0a9dc5eb4832c88fdff05fee2"
+      ],
+      "observation_refs": [
+        "3888d1f34e24c3bb9ea4ae38799d89ba45493f67dda81004d3b2dacb6ddc179f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "80",
+          "5",
+          "2",
+          "6",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc201be8dd2e867ff1f8a5a6948f757f8293011e142c82d4b152eb4addef09a2",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身の攻撃40％分の通常追加ダメージ×5回。会心発生時、追加ダメージの回数2倍。対象に気絶効果、6ターン継続。\n※味方からの加速スキルでクールタイムを短縮することができない\n[クールタイム：70ターン]",
+      "source_sha256": "1b3a149d4823ed0dea25ae6892b35ed99ffd6a034a01bb0ff35c1a684903cd1b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12151/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 150％만큼의 피해. 추가로 대상에게 자신의 공격 40％만큼의 일반 추가 피해×5회. 치명타 발생 시, 추가 피해 횟수 2배. 대상에게 기절 효과 부여, 6턴 지속.\n※아군의 가속 스킬로 쿨타임을 단축할 수 없음\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad89f2e14077e4f42cd5149273881cc3963e00f0a9dc5eb4832c88fdff05fee2"
+      ],
+      "observation_refs": [
+        "4e331b0b7f81b408f562d20b33cfe5a36b72fda67d225e9c8eb513c2e5c65abe"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "40",
+          "5",
+          "2",
+          "6",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "27df4763159debd51cf5eea54bd386ec7b223e36570bf778627862bc6a00233b",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身の攻撃72％分の通常追加ダメージ×5回。会心発生時、追加ダメージの回数2倍。対象に気絶効果、6ターン継続。\n※味方からの加速スキルでクールタイムを短縮することができない\n[クールタイム：70ターン]",
+      "source_sha256": "25458a604b13fdbf993610213cdb2bd152fcfcbcc55482b3b627484143a420de",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12151/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 190％만큼의 피해. 추가로 대상에게 자신의 공격 72％만큼의 일반 추가 피해×5회. 치명타 발생 시, 추가 피해 횟수 2배. 대상에게 기절 효과 부여, 6턴 지속.\n※아군의 가속 스킬로 쿨타임을 단축할 수 없음\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad89f2e14077e4f42cd5149273881cc3963e00f0a9dc5eb4832c88fdff05fee2"
+      ],
+      "observation_refs": [
+        "7fd164242b8833df2f80d13b4494557454bfcff0afcc1b70c64762ebe3855d39"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "72",
+          "5",
+          "2",
+          "6",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ac8eb527708aa4c9b758035e9650132dd0c28f8251fc82158db74e446a0273e8",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身の攻撃56％分の通常追加ダメージ×5回。会心発生時、追加ダメージの回数2倍。対象に気絶効果、6ターン継続。\n※味方からの加速スキルでクールタイムを短縮することができない\n[クールタイム：70ターン]",
+      "source_sha256": "f39630458e4d0f2e9413f35f79d0d88092e2adce91a9f2ddfdff74bdd8a0cabc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12151/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 170％만큼의 피해. 추가로 대상에게 자신의 공격 56％만큼의 일반 추가 피해×5회. 치명타 발생 시, 추가 피해 횟수 2배. 대상에게 기절 효과 부여, 6턴 지속.\n※아군의 가속 스킬로 쿨타임을 단축할 수 없음\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad89f2e14077e4f42cd5149273881cc3963e00f0a9dc5eb4832c88fdff05fee2"
+      ],
+      "observation_refs": [
+        "984350748f992b6bab57f612f7f748bfde94e615172533c1b48cfc2578d4aee9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "56",
+          "5",
+          "2",
+          "6",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "895d74a3e4da1998c67268ed27cbccd7c48f1a6e2115a8d260ce9860674204bf",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身の攻撃64％分の通常追加ダメージ×5回。会心発生時、追加ダメージの回数2倍。対象に気絶効果、6ターン継続。\n※味方からの加速スキルでクールタイムを短縮することができない\n[クールタイム：70ターン]",
+      "source_sha256": "a0ebab8ed8d09350145867d8ed5c48776b5af2b7ddb1703345b219139d82717c",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12151/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격 180％만큼의 피해. 추가로 대상에게 자신의 공격 64％만큼의 일반 추가 피해×5회. 치명타 발생 시, 추가 피해 횟수 2배. 대상에게 기절 효과 부여, 6턴 지속.\n※아군의 가속 스킬로 쿨타임을 단축할 수 없음\n[쿨타임: 70턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ad89f2e14077e4f42cd5149273881cc3963e00f0a9dc5eb4832c88fdff05fee2"
+      ],
+      "observation_refs": [
+        "af88aba17b840b1744461de85813571045226d978e7ed1d37e2ac918e5ccdf87"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "64",
+          "5",
+          "2",
+          "6",
+          "70"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

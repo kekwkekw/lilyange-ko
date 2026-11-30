@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "4a637c60dac65b13969aacaffd031482ed1d459cc483cfa05948ee79cc86b5b3",
+      "source_jp": "カレンデュラ",
+      "source_sha256": "808c972bcf667510682d0327159171ad5b535c7b2a29ab5ff5a630601b3a4364",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:12171/level:1/ability_name",
+        "ability:12171/level:2/ability_name",
+        "ability:12171/level:3/ability_name",
+        "ability:12171/level:4/ability_name",
+        "ability:12171/level:5/ability_name",
+        "ability:12171/level:6/ability_name"
+      ],
+      "translation_ko": "칼렌둘라",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "808c972bcf667510682d0327159171ad5b535c7b2a29ab5ff5a630601b3a4364"
+      ],
+      "observation_refs": [
+        "0d6f25f7b4143598babdbaf4ead8e0d2bc395433725e0a0728edb13ed8138ce6",
+        "2890ed2ae31b7ee3f75482343551c20a3c73de3ac0e0f3c9e2d407c36e3f4f24",
+        "641174f094528ec32adba716edc26f551a08924d884d6ff3871b4f8cd883cc43",
+        "78830324b3edd02182d5286f4a0fbbfffed0bb959e274fb3f4b15ab60ccf6c15",
+        "88256d1abea9f8925fc4e768e97e6179574134a5540b68a8cfcbb88e8dcd6a82",
+        "b70b788fc5b0799ab30153f2f500b9d05c8756c6aabb9898c9cbe8e4267987f6"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "2845b96d5ea740c3c536df652e434d09892b9aba3a693602fbe54cfe594c13f7",
+      "source_jp": "敵に自身の攻撃150％分のダメージ。さらに対象に自身がこのバトル中に受けた合計ダメージ×100％分の通常追加ダメージ。\n[クールタイム：18ターン]",
+      "source_sha256": "75f282d1cab4127532bcd8c94cf7036031508b02050c001f2ce82220ee3afcc5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12171/level:1/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 150％만큼의 피해. 추가로 대상에게 이번 전투 중 자신이 받은 총 피해×100％만큼의 일반 추가 피해.\n[쿨타임：18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d204a4ce6bd3fd395d0e5823de094f6e618a80c0604f7d29746d9cc768ec5e6"
+      ],
+      "observation_refs": [
+        "0244c2384d058d8e21736f56152db0a5ebb797819d65ba93ef1da96edb2f906c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "150",
+          "100",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "9f64bd76d2688ed73f638a3eaac7e48e336b9cb51df69526aa3fbcc57dcf94aa",
+      "source_jp": "敵に自身の攻撃160％分のダメージ。さらに対象に自身がこのバトル中に受けた合計ダメージ×120％分の通常追加ダメージ。\n[クールタイム：18ターン]",
+      "source_sha256": "752ef3692f84bf3b516522531fde88819e0b6bfea6558d1abf3c8f408a853061",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12171/level:2/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 160％만큼의 피해. 추가로 대상에게 이번 전투 중 자신이 받은 총 피해×120％만큼의 일반 추가 피해.\n[쿨타임：18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d204a4ce6bd3fd395d0e5823de094f6e618a80c0604f7d29746d9cc768ec5e6"
+      ],
+      "observation_refs": [
+        "13f9cf0bf3e1430f0514a89f78be82f9fcb7e0b216aee3f3e08180abd13f53cc"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "160",
+          "120",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "059a8b4f3dd506b09945304e131967f33bf9aa97cbbb73364ddd682fd41bfc17",
+      "source_jp": "敵に自身の攻撃170％分のダメージ。さらに対象に自身がこのバトル中に受けた合計ダメージ×140％分の通常追加ダメージ。\n[クールタイム：18ターン]",
+      "source_sha256": "537e147e66648359f5f6ba80cf28849e3bae41fffde735def59c461bb247b6cd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12171/level:3/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 170％만큼의 피해. 추가로 대상에게 이번 전투 중 자신이 받은 총 피해×140％만큼의 일반 추가 피해.\n[쿨타임：18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d204a4ce6bd3fd395d0e5823de094f6e618a80c0604f7d29746d9cc768ec5e6"
+      ],
+      "observation_refs": [
+        "1b27c5aaa182b0742f8e46b64efa6a0bff79038d48f1f62bc2f9ff5089a76ac8"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "170",
+          "140",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4c28d9e0c9489c39b27725cb64cd2ed0dc574a43aa3ffb58695356f6be8f8859",
+      "source_jp": "敵に自身の攻撃190％分のダメージ。さらに対象に自身がこのバトル中に受けた合計ダメージ×180％分の通常追加ダメージ。\n[クールタイム：18ターン]",
+      "source_sha256": "dc0b06b79733345b49255df4e3187125071001e3465b30bab5bf0d7c9fbbdcd3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12171/level:5/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 190％만큼의 피해. 추가로 대상에게 이번 전투 중 자신이 받은 총 피해×180％만큼의 일반 추가 피해.\n[쿨타임：18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d204a4ce6bd3fd395d0e5823de094f6e618a80c0604f7d29746d9cc768ec5e6"
+      ],
+      "observation_refs": [
+        "27fcca29b22856483830bebe6088d38041ec4804d616b46ad60a90b265147ff7"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "190",
+          "180",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e4e744a68e011a280b0c5d2a67d1e30b7a98fba5dd7a0310d101a02f9fc251a3",
+      "source_jp": "敵に自身の攻撃200％分のダメージ。さらに対象に自身がこのバトル中に受けた合計ダメージ×200％分の通常追加ダメージ。\n[クールタイム：18ターン]",
+      "source_sha256": "a9b3772b50c68a7822c563ca46b304938d0230940b7e2c34f50dd8df52fc8342",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12171/level:6/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 200％만큼의 피해. 추가로 대상에게 이번 전투 중 자신이 받은 총 피해×200％만큼의 일반 추가 피해.\n[쿨타임：18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d204a4ce6bd3fd395d0e5823de094f6e618a80c0604f7d29746d9cc768ec5e6"
+      ],
+      "observation_refs": [
+        "435c0605a363543ba1e6089f85c8c16d9fc1f9c7816261d426b8aafa46c24a21"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "200",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "df25abe695d0a9e14528dc7fce03ee2f2306968984005c5c99b1523457b24445",
+      "source_jp": "敵に自身の攻撃180％分のダメージ。さらに対象に自身がこのバトル中に受けた合計ダメージ×160％分の通常追加ダメージ。\n[クールタイム：18ターン]",
+      "source_sha256": "559567e9e38d66b3632ae6a3c9e0e38747cbd589e11e5c59eadd8741e3e3325e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:12171/level:4/effect_description"
+      ],
+      "translation_ko": "적에게 자신의 공격력 180％만큼의 피해. 추가로 대상에게 이번 전투 중 자신이 받은 총 피해×160％만큼의 일반 추가 피해.\n[쿨타임：18턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d204a4ce6bd3fd395d0e5823de094f6e618a80c0604f7d29746d9cc768ec5e6"
+      ],
+      "observation_refs": [
+        "e7509f604e9a290526a480393a4c1ed86ae4e166f234153ec2441592f4adbf07"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "180",
+          "160",
+          "18"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    }
+  ]
+}

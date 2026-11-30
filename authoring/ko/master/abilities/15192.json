@@ -1,0 +1,1007 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "f55f2f56a4a90c3ad5380c724a7718bfa670fe0456cb202a7d4678a1006dc81b",
+      "source_jp": "ブルームが一等賞ね！",
+      "source_sha256": "6c8df53b6dfeb86c7caa8851b76e508f029caf021f125228138eb6b1e9ba36b7",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:15192/level:1/ability_name",
+        "ability:15192/level:10/ability_name",
+        "ability:15192/level:2/ability_name",
+        "ability:15192/level:3/ability_name",
+        "ability:15192/level:4/ability_name",
+        "ability:15192/level:5/ability_name",
+        "ability:15192/level:6/ability_name",
+        "ability:15192/level:7/ability_name",
+        "ability:15192/level:8/ability_name",
+        "ability:15192/level:9/ability_name"
+      ],
+      "translation_ko": "블룸이 일등이네!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "287916b407c935c3416603c2b7084851d012a9e82e72bbb14cb918debec73498",
+        "366df7db9bfb2b8d9c2d8702dcd90504a6a3842c4339592d0c5496d7f73c75f7",
+        "3e4196e4ce090abb69ac2262d184e32c3cff3ae9fddfed2c8a48ee820ade08b3",
+        "4b752c92fffd71fbe4fafa946841badbeea1cb085b329e4f8b03f27cd3b64f10",
+        "6a237e688ea68e8957516eb14c92a1a47b07abeb95af17391cf2ece6ae59d6aa",
+        "8364d7db1849a598198470e3621c2bb92b628cfbb7f1fd3dc7a4f405ed6900cb",
+        "9209672e697f39a931763013ca4fe431c68ca63fbb245d6242fb839f2452974f",
+        "b568640ad6ac2010efc51393a01793df4d22ff1f8f9bf7a5f7d0ce20eb2d30bc",
+        "e00eb0a4ed65307046e69a12769b080eeacf0b00466b3ba08ce5232b76ebd69f",
+        "f3f0f6dc412ab117987aaa73ba61cc81accc9eae40416256acce3d452d3fa14f",
+        "f63ec33ee1fbe185064033b429072043133e86996f25b101a100cfda1446d51c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "b283d1568adc318044409d838da58b572b2a96f1ca9895f91eb6fa1d08fe4ed9",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+30％、攻撃耐性+5％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "74a6eba05e990231587b292f3153a7db486e729bdeaa5ebd137d3ec808509bfb",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:1/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군 편성에 디펜더가 없을 경우,\n자신의 방어력 +30%, 공격 내성 +5%. 28턴 지속.\n추가로 자신에게 도발 효과를 부여한다. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6f9c5adc3361fe23b7f12d632526cd4dc1cc59b46b1ae402d07fc421cfb26356"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "5",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "60d8ac9706b7147e57c7c81de08216be1d154bd724092b5700efc3cab1ad2161",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-8％、攻撃耐性-4％。1ターン継続。",
+      "source_sha256": "eea0a9ffb649b56e3db5a82b2f2d46db00e5e5f4c4d0c59cead5439accb94359",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -8%, 공격 내성 -4%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "aefd7ab1c5ef7cfba6c2e164e83169fa269e5716a6a9fa035f78f740c072b790"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "4",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e72e89654dd887ea55e4d51d3472588072e8be19557bb1424350c4d32061bd05",
+      "source_jp": "通常行動後、自身の防御40％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "6b094f6f858197602003514cd3ed2bdfa7d0618aaefd5be51db9a7340b263c41",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 40%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "fcdb8cb274ef4f0699a3111029b938703aeaf1d085f8fd13494192f5e0984bd9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "29cc498bb5080d80f3e3b777463f5f0845418213b7671a7c14c989deed8d2390",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-30％、攻撃耐性-11％。1ターン継続。",
+      "source_sha256": "62956d80cea6b684bf097334fa8419d3e1ed8a9e96568d783b286f5c4a8570ae",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -30%, 공격 내성 -11%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0787993bcc00c6feea7bdce98720fa4fdbdd61e75f0fdf251ce08139a9013af5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "11",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "613851e8939e5637531ea0af4a1a766fbac245fb77f3937baa1f0d4799799c89",
+      "source_jp": "通常行動後、自身の防御155％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "4b92f2f22f53b3c13b4142d49f6268974bc24654da4ad64e9e15c9191a82c2e6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 155%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "0eb0d7d8a512ae6ae464594ee1de19d8185e5d975e37f3bfa6011e9f2129ec8d",
+        "75df7b3c73e269e064c8b4cbfb116e4738ff8b9b332032ba0e49ec7af46f6b89"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "155",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "1bfb9888081db1b9242c679a045cff7f2eea9252e4d25cfd48d35b634641ebec",
+      "source_jp": "通常行動後、自身の防御140％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "1f23621c3fe776af911b5e7e73dcfd0ce27508f05f641bfd7c5bfdba4541f018",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 140%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "2cfe8680d979dd79cc2f5ec1598c2b3f6a65151facb75d21c44bdcb7231a2d94"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "140",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "f392c026910441cc6553444104d751f447bf96e22f675e3bf5d414b64ab9b393",
+      "source_jp": "通常行動後、自身の防御110％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "d37ed83d3a670bc7da705981e11dbe7e09917d8a8c2745a911a772d81e54e4e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 110%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "4083c6d256cd53a83e392f09de00cea9f7a3d7ba53c80f537ef9d12de73686ec"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "110",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "4520cd8055d88ecafb57971fee6f3edf68b7e82bd980dac3779bd41575ef7d6e",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-9％、攻撃耐性-5％。1ターン継続。",
+      "source_sha256": "f5bd68a43f2dd4b220e5f8b52aa55f3e1b580e591e12be777a7ea502d7f21b7d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -9%, 공격 내성 -5%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "6d992974fb36add75929885cd671919102829a016b99b97363af7a7d608657e9"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "5",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "0a9ddf330bc03bdf0c18797122712665c23ba8f77e19ca2611c1c1fb38ed6ca3",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-35％、攻撃耐性-13％。1ターン継続。",
+      "source_sha256": "8c553081dcefa1dda43d7ab471eea17cb9f907b975338303c1a99bb32d965ec1",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:9/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -35%, 공격 내성 -13%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7b7962bc9f65d214323e2ff7eb8c2bd3e0f093fb97d6c09a4b09f9e71fae8121"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "13",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "7c08a94b84176e5edbf372ecbca4eef4eb43b87c3cf21f638d8d91003d7d2617",
+      "source_jp": "通常行動後、自身の防御95％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "f62c0fe03805e22274d60d0ee1f30e18fa8a2ec19f98120bc540218fe05995d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 95%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "7bd2613327dc2ad208335f54d0a1ad14ecead1ff6c6d172be545f3f05abd8741"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "95",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "ea74301b9f7f9fe2e03ed4707cde749af52545c8a8f94492f70b063bbbafe12a",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-45％、攻撃耐性-15％。1ターン継続。",
+      "source_sha256": "8f11047bcfe9760bb6e7822e2263a2fab7849ea091fb600ff5d32e9de5c2a225",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -45%, 공격 내성 -15%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "84d14783d347de8d7c8300395753a3e1d95d4e156e2e7f1caf820da02430454a",
+        "ccee1db49783b08671233cda5e313dd76a0241ad4c6922b4c7b0619411ef8d55"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "15",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "92bd465a2abf00577479030af0bdca10859b1b8353e8f950705c338db2bd9a96",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-13％、攻撃耐性-7％。1ターン継続。",
+      "source_sha256": "a905030011ef705924db5d2b6e82932c07422288712507c6ef3718f39f371d25",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -13%, 공격 내성 -7%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "8e8f23fb3e82b17825752dc972425d7017f5caeb69b3fa529869239e594087f5"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "13",
+          "7",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d00b2f37da89124635145fab808d538fe3e2012e1f49d3b5a8a92f9bc2de770e",
+      "source_jp": "通常行動後、自身の防御50％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "ccff39e81da462a5dc2aa91f1e4aa6d5eb8aadcf1e08524985910b431e2f3a51",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:2/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 50%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "911200940028538a138997e5164759499d4fbe35249ae642f4012083711de97f"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5fc5d464c791a8dfc456b76a569baa3322699173916d3ba2ac3b2170ff5a0379",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-20％、攻撃耐性-9％。1ターン継続。",
+      "source_sha256": "472cb9f6ccd95dae9b3965e193b4c8184aa6b978289960fd11cb798e8b047cb6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:6/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -20%, 공격 내성 -9%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9f6273c03c5f72bd50b314fe1b46cb2e5397cf3c5b5a46a598f1feef806f9e03"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "20",
+          "9",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "291dc4418a00dd471204f74ac4fcdc8b41cd87a0cd38d67b2483ae2587694772",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-11％、攻撃耐性-6％。1ターン継続。",
+      "source_sha256": "2ee7176a9bf49a11ad2dfa02f2b89377bb34373cb2d51fdf85f82231339cbf55",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -11%, 공격 내성 -6%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "9f7ac38e096a25b8fb9f3aab9b536e032fea03d59a0948fa946b1b1b82290226"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "11",
+          "6",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "dc4e5b852b1f1e2a0ae3f30fe92235952972f5169854addb26078a2f6968d51e",
+      "source_jp": "通常行動後、自身の防御70％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "68b22c0788e2384a007c1acdf9c2db721b351a88f8c311d5431553e21df6b8bd",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:4/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 70%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a0847e77b8bec8901cb8fdef22ac536faefd42b1323357c9fa4a167c140bb468"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d07c07708f90b4abfe94b15191a6ab3fb664ea2318e4e97498ddedabb27ab2eb",
+      "source_jp": "通常行動後、自身の防御80％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "cc3c126ae2d3fc47cda9e6935aea8a6577d23dc2ce10f689a802779d9b760ecc",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 80%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "a3c84d2526d5ad9401d1626f8db5db8c291c571f297d0b297af7f4ff2589da24"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "80",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "78f8ead0da4ec144afc81dbc92db6c2ce195ca35ecd4f7b6d4b7230ed18ceb45",
+      "source_jp": "通常行動後、自身の防御125％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。",
+      "source_sha256": "9880c1410406f4ff255ccd321c727b5e6d1e575100faf6a46b1c7de0c4bfd1e3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:8/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 125%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "bdce514671e85ed81724b89288d664cdb4f106e3466f23ff75f1cbc392b7eeb0"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "125",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "5f1bfad63a862afc2ffd06029ae16a0d9e50986970d5bb8b3f364172e92fa63e",
+      "source_jp": "通常行動後、自身の防御60％分の追加ダメージ×3。\n対象に幻覚と暗闇を付与。14ターン継続。\n味方のアシスターの数が、1人以下の場合、\n幻覚と暗闇の効果範囲をメイン攻撃対象を中心とした9マスに拡張。\n",
+      "source_sha256": "62f872d20b56b63045ee3ae8bf86aaebc75a3cfa28a80a362e6addcce77f2d79",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:3/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신의 방어력 60%만큼의 추가 피해를 3회 준다.\n대상에게 환각과 암흑을 부여한다. 14턴 지속.\n아군 어시스터가 1명 이하일 경우,\n환각과 암흑의 효과 범위를 주 공격 대상을 중심으로 한 9칸으로 확대한다.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "d05d2de385d989f92e9ce862b1fa15d8eabe30fa847a97c26efc5a2f862d4585"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "3",
+          "14",
+          "1",
+          "9"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "b6ec17ffb40c34704d2f4b63eeb29bdb8e2453582285584b81a593fe0a863630",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-15％、攻撃耐性-8％。1ターン継続。",
+      "source_sha256": "378bf2042c4e79fc914f653664e95d2a13bb92140f180d9aa667a621e760a3c3",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:5/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -15%, 공격 내성 -8%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e1dabb48560fb61b5df106796ad6d13b07882e123d42a33dd316c2a816e6e879"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "15",
+          "8",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "e34088fb8878d3f03a8e538e72fbd85c06b67ad3a68191fccd38b3d6cb1b47d0",
+      "source_jp": "通常行動前、自身が挑発状態の場合、\n攻撃対象の防御-25％、攻撃耐性-10％。1ターン継続。",
+      "source_sha256": "bb8c511fb16b41b6fedce13416e3cdc0a068be31e5315c236ec9649d4f0caf3b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:7/effect_description"
+      ],
+      "translation_ko": "일반 행동 전, 자신이 도발 상태일 경우,\n공격 대상의 방어력 -25%, 공격 내성 -10%. 1턴 지속.",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "e21392bf9bbfff7ef33f6d2953153055b8a4da4bf57f759b4a3f17d13961f080"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "25",
+          "10",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "251229a9e660d95b785e2562cb76770461a9c40f2e83523f1b24be6eff55670a",
+      "source_jp": "ブルームが一等賞ね！",
+      "source_sha256": "6c8df53b6dfeb86c7caa8851b76e508f029caf021f125228138eb6b1e9ba36b7",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "ability:15192/level:1/ability_name",
+        "ability:15192/level:10/ability_name",
+        "ability:15192/level:2/ability_name",
+        "ability:15192/level:3/ability_name",
+        "ability:15192/level:4/ability_name",
+        "ability:15192/level:5/ability_name",
+        "ability:15192/level:6/ability_name",
+        "ability:15192/level:7/ability_name",
+        "ability:15192/level:8/ability_name",
+        "ability:15192/level:9/ability_name"
+      ],
+      "translation_ko": "블룸이 일등이네!",
+      "publication": "publish",
+      "review_status": "published_baseline",
+      "decision_refs": [],
+      "observation_refs": [
+        "287916b407c935c3416603c2b7084851d012a9e82e72bbb14cb918debec73498",
+        "366df7db9bfb2b8d9c2d8702dcd90504a6a3842c4339592d0c5496d7f73c75f7",
+        "3e4196e4ce090abb69ac2262d184e32c3cff3ae9fddfed2c8a48ee820ade08b3",
+        "4b752c92fffd71fbe4fafa946841badbeea1cb085b329e4f8b03f27cd3b64f10",
+        "6a237e688ea68e8957516eb14c92a1a47b07abeb95af17391cf2ece6ae59d6aa",
+        "8364d7db1849a598198470e3621c2bb92b628cfbb7f1fd3dc7a4f405ed6900cb",
+        "9209672e697f39a931763013ca4fe431c68ca63fbb245d6242fb839f2452974f",
+        "b568640ad6ac2010efc51393a01793df4d22ff1f8f9bf7a5f7d0ce20eb2d30bc",
+        "e00eb0a4ed65307046e69a12769b080eeacf0b00466b3ba08ce5232b76ebd69f",
+        "f3f0f6dc412ab117987aaa73ba61cc81accc9eae40416256acce3d452d3fa14f",
+        "f63ec33ee1fbe185064033b429072043133e86996f25b101a100cfda1446d51c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      }
+    },
+    {
+      "entry_id": "1173a7bd217f3c81a5cc7dc652e5191564289948577bd2d02a64f7fba9cba8b8",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+75％、攻撃耐性+15％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "978c6209e5d110086ef4a648bdf076a1c1818c662bc36ebbc8cca86cbbd74cac",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:10/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+75％, 공격 내성+15％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "15152c3f955d6a70269121cf79bfbfe84d496c74f67736ce7fadfb1ad1bb9794"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "75",
+          "15",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "c1cdf73d180b341e97a86159717153016a58c0dfdd357ae175c48a5a988c7b1f",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+70％、攻撃耐性+13％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "8a1411090fef5bb8d88fcac853fdc7a74b59806181dcd3d60dddddc8c544304e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:9/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+70％, 공격 내성+13％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "2f2c6343f9efc161d2d9d6a1f14907f7ba0ac3a6d2692d2375a4baa56f3a2e70"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "70",
+          "13",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "275a7efab29c330f780381c86253878133fc17930b2611a24ad653cc715b2a69",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+65％、攻撃耐性+12％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "aa469e665199f77471665166c4ab0a571da21b7b751bd766afbcca6702189fa9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:8/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+65％, 공격 내성+12％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "32880b53a21d10f706e1f9de7e3393ba195150b04d4aeafe532b236cae1a59d2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "65",
+          "12",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "abf8fa22897c9f4acba15650724107d5e7d7226299d1c943d13d69ecbb48724d",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+60％、攻撃耐性+11％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "f37b51f602195906852bebb6c3121fbca927c024a328d47a6178227cb3c140d6",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:7/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+60％, 공격 내성+11％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "38b86fc45c049326620797a6978f8bd2c797581f8e27b0cdb2065e52ddeb9c22"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "60",
+          "11",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "8a65c7e0016d50cd27c3d033df23ef26610446634a41b10ddb9da029a289878b",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+35％、攻撃耐性+6％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "4a3c6f8075e49b9d531fc3e126231a229bfa4240915120999bebc15218dc77c0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:2/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+35％, 공격 내성+6％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "6bd0c1d6782065173976c3abae324879ba9c88d702793e9cf532e80e82a342e2"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "6",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d754f3b0d9ee799a7dc215c33b7efc5917eb6bed8e091bc1e6b93b2c7fc31293",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+45％、攻撃耐性+8％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "64c0fb185d87a5d7457616a8a16ac62a382da1d0ebbe5aa6528ed056a88b2fe7",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:4/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+45％, 공격 내성+8％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "7636e3c4dcd72bd4e659a0f3f49c0b76d3b35e469f5a71ef19265d6fc8e89f5d"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "45",
+          "8",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "093c91e4b7c54b4dadb09fdceadedac247c1bf431e5d5ce91c19709847faa686",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+50％、攻撃耐性+9％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "9b71a048b8f28872f7d599a0fa73627dcf184cebc5c2e581ccdf1247eb9d4c8a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:5/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+50％, 공격 내성+9％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "a11cb8fd3d838f8d323f85a4908a0fc971d678eae0d64d8f52c621e4596bcfaf"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "9",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d993479b35a7b94c504eff9496f43ad217037e1db62ed9f73ca7a2b2dae15985",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+40％、攻撃耐性+7％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "9506ac856817300d2c2c293e2d9913d7580bd919ee7b99d0d609606ba2f6168e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:3/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+40％, 공격 내성+7％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "de91d1f5d82ddee6410c795f6460ebdae971f1e82cfec81008a5f10b754fc86c"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "7",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "d3048c409f31e21ae08a6cfcb69f79b051bf2a17dcb92868f7fa183b5da91827",
+      "source_jp": "戦闘開始前、味方にディフェンダーを含まない場合、\n自身の防御+55％、攻撃耐性+10％。28ターン継続。\n更に、自身に挑発効果を付与。30ターン継続。",
+      "source_sha256": "2ebdbc92ae07ebbbc9695b98a1f47df256eed577a8f02a61fb2777a9daa74d24",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:15192/level:6/effect_description"
+      ],
+      "translation_ko": "전투 시작 전, 아군에 디펜더가 없을 경우,\n자신의 방어+55％, 공격 내성+10％. 28턴 지속.\n또한, 자신에게 도발 효과를 부여. 30턴 지속.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "8d0aa2cd61e421cc7e3ef1619928c9efbdd3d61e8b2a41b61238846d33e08142"
+      ],
+      "observation_refs": [
+        "fe0eace3e1471de2b41223d7e5fe010f907031212a0782724123051a195a5473"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "55",
+          "10",
+          "28",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}
