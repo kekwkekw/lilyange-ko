@@ -73,7 +73,7 @@ def domain_for(endpoint,path,records):
 
 def recover_record(r,export,cache,payloads):
     """Recover identifiers lost by the old normalized export, never by guessing names."""
-    out={k:r[k] for k in ('record_id','category','entity_id','field','source_tier','endpoint','path_pattern','source_jp','character_id','equipment_id','ability_id','ability_level','info_type','input_sha256','source_sha256','raw_response_sha256') if k in r}
+    out={k:r[k] for k in ('record_id','category','entity_id','field','source_tier','endpoint','path_pattern','source_jp','character_id','equipment_id','ability_id','ability_level','effect_id','effect_slot','info_type','input_sha256','source_sha256','raw_response_sha256') if k in r}
     if r.get('input_file') and r.get('input_line') and export:
         name=r['input_file'];p=safe(export,name)
         if p.is_file():
@@ -208,11 +208,18 @@ def withheld_sources(root):
     ids={r['id'] for r in rows(units)}
     return {r['source_sha256'] for r in rows(decisions) if ids.intersection(r.get('unit_ids',[]))}
 
+def binding_source(root,b,e):
+    source=e['source_jp']
+    if b.get('composition'):
+        spec=b['composition'];rules=read(Path(root)/'authoring/ko/ui/compositions.json')
+        source+=spec['separator']+rules[spec['rule']]['source_suffix']
+    return source
+
 def compile_cdn(root,out):
     root=Path(root).resolve();out=Path(out).resolve()
     if out.exists():raise ValueError('Output must be a new directory')
     config,entries=load_authoring(root);layout=read(root/'bindings/runtime_layout.json');manifest=copy.deepcopy(layout['base_manifest'])
-    ui={};names={};api={};used=set()
+    ui={};names={};api={};used=set();held=withheld_sources(root)
     def insert(mapping,jp,ko):
         if jp in mapping and mapping[jp]!=ko:raise ValueError('Unrepresentable context collision: '+jp[:70])
         mapping[jp]=ko
@@ -220,7 +227,11 @@ def compile_cdn(root,out):
         rel,e=entries[b['entry_id']]
         if rel!=b['authoring_file']:raise ValueError('Binding owner mismatch')
         if e['publication']!='publish':continue
-        ko=e['translation_ko'];jp=e['source_jp']
+        ko=e['translation_ko'];jp=binding_source(root,b,e)
+        if b.get('composition'):
+            if e['source_sha256'] in held or digest(jp.encode()) in held:continue
+            spec=b['composition'];note=read(root/'authoring/ko/ui/compositions.json')[spec['rule']]
+            ko+=spec['separator']+note['translation_suffix']
         if not isinstance(ko,str) or not ko.strip():raise ValueError('Empty published translation')
         if e['review_status'] not in ('published_baseline','accepted','project_provisional'):raise ValueError('Unreviewed entry cannot publish')
         target=api.setdefault(b['endpoint'],{}).setdefault(norm(b['path']),{}) if b['kind']=='api' else ui if b['kind']=='ui' else names if b['kind']=='name' else None
@@ -242,15 +253,17 @@ def compile_cdn(root,out):
     for rel in layout['assets']:shutil.copyfile(safe(root,rel),_parent(safe(out,rel)))
     for sc,(b,doc) in scenarios.items():
         write(out/b['path'],doc,True,b.get('trailing_newline',True));index[sc]={**file_ref(out,b['path']),'count':len(doc['fragments'])}
-    core={'ui':ui,'names':names,'api_dict':api,'api_templates':read(root/'authoring/ko/ui/patterns.json'),'scenario_index':index,'ui_scoped':{}}
+    from observed_text_routes import compile_patterns
+    core={'ui':ui,'names':names,'api_dict':api,'api_templates':compile_patterns(root,entries),'scenario_index':index,'ui_scoped':{}}
     for k,doc in core.items():
         rel=manifest['core'][k]['path'];write(out/rel,doc,k=='scenario_index');manifest['core'][k]=file_ref(out,rel)
     for name,ref in manifest.get('reference_texts',{}).items():
         shutil.copyfile(root/f'authoring/ko/reference/{name}.jsonl',_parent(out/ref['path']));manifest['reference_texts'][name]=file_ref(out,ref['path'])
-    manifest['stats'].update(ui_entries=len(ui),names_entries=len(names),ui_scoped_entries=0,api_dict_endpoints=len(api),api_dict_entries=sum(len(d) for p in api.values() for d in p.values()),scenario_scripts=len(index),scenario_fragments=sum(r['count'] for r in index.values()))
+    manifest['stats'].update(ui_entries=len(ui),names_entries=len(names),ui_scoped_entries=0,api_dict_endpoints=len(api),api_dict_entries=sum(len(d) for p in api.values() for d in p.values()),api_templates_entries=len(core['api_templates']),scenario_scripts=len(index),scenario_fragments=sum(r['count'] for r in index.values()))
     inputs=[root/'authoring/manifest.json',root/'bindings/runtime.json',root/'bindings/scenarios.json',root/'bindings/runtime_layout.json',root/'authoring/ko/ui/patterns.json',root/'policy/HOLD_POLICY_FROZEN.md']+[root/p for p in config['files']]+[root/b['authoring_file'] for b in read(root/'bindings/scenarios.json').values()]
     inputs.extend(root/f'authoring/ko/reference/{name}.jsonl' for name in manifest.get('reference_texts',{}))
     inputs.extend(p for p in (root/'policy').rglob('*') if p.is_file() and p not in inputs)
+    inputs.extend(root/p for p in ('authoring/ko/ui/compositions.json','catalog/observations.jsonl','review/source_decisions.jsonl','review/withheld_units.jsonl') if (root/p).exists())
     manifest['authoring']={'schema':1,'input_digest':fingerprint_inputs(root,inputs),'entries':len(entries),'bindings':len(read(root/'bindings/runtime.json')['bindings']),'runtime_contract':1}
     write(out/'manifest.json',manifest)
     return {'ok':True,'entries':len(entries),'used_entries':len(used),'scenario_scripts':len(index),'manifest_sha256':digest((out/'manifest.json').read_bytes())}
@@ -258,6 +271,9 @@ def compile_cdn(root,out):
 def ingest(root,master,out,apply_reuse=False):
     """Crawler adapter. Stage new/revised sources; attach exact reuse only to known schemas."""
     root=Path(root);out=Path(out);config,entries=load_authoring(root);records=verified_master(master)
+    from observed_text_routes import private_record,eligible_records
+    private_count=sum(private_record(r) for r in records)
+    records=[r for r in records if not private_record(r)]
     schema=defaultdict(set)
     for ep,p,cat in read(root/'policy/field_roles.json'):schema[(ep,norm(p))].add(cat)
     bindings=read(root/'bindings/runtime.json');present=set();lookup=defaultdict(list);withheld=withheld_sources(root)
@@ -265,7 +281,7 @@ def ingest(root,master,out,apply_reuse=False):
     for b in bindings['bindings']:
         rel,e=entries[b['entry_id']]
         if b['kind']=='api':
-            present.add((b['endpoint'],b['path'],e['source_sha256']))
+            present.add((b['endpoint'],b['path'],digest(binding_source(root,b,e).encode())))
     pending=[];additions=[];seen=set()
     for r in records:
         if r['category']=='scenarios':continue
@@ -290,13 +306,13 @@ def ingest(root,master,out,apply_reuse=False):
         catalog=root/'catalog/observations.jsonl'
         observations=list(rows(catalog)) if catalog.exists() else []
         known={r['record_id'] for r in observations}
-        for r in records:
+        for r in eligible_records(root,records):
             if r['category']!='scenarios' and r['record_id'] not in known:
                 observations.append(recover_record(r,None,{},{}));known.add(r['record_id'])
         jsonlines(catalog,observations)
         bindings['bindings'].extend(additions);write(root/'bindings/runtime.json',bindings)
         config['binding_count']=len(bindings['bindings']);write(root/'authoring/manifest.json',config)
-    report={'reusable_bindings':len(additions),'pending_sources':len(pending),'scenario_pending':len(scenario_pending),'applied':apply_reuse,'master_manifest_sha256':digest((Path(master)/'manifest.json').read_bytes())};write(out/'report.json',report);return report
+    report={'reusable_bindings':len(additions),'pending_sources':len(pending),'scenario_pending':len(scenario_pending),'excluded_private_rows':private_count,'applied':apply_reuse,'master_manifest_sha256':digest((Path(master)/'manifest.json').read_bytes())};write(out/'report.json',report);return report
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)

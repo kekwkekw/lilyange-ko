@@ -21,7 +21,7 @@ def connect(root,out,apply=False,extra_observations=None):
             by_source[e['source_sha256']].append((rel,e))
     doc=c.read(root/'bindings/runtime.json');present=set()
     for b in doc['bindings']:
-        if b['kind']=='api':present.add((b['endpoint'],c.norm(b['path']),entries[b['entry_id']][1]['source_sha256']))
+        if b['kind']=='api':present.add((b['endpoint'],c.norm(b['path']),c.digest(c.binding_source(root,b,entries[b['entry_id']][1]).encode())))
     additions=[];pending=[];seen=set();counts=Counter()
     for rule in policy['routes']:
         s=rule['source']

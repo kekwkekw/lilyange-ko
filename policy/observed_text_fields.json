@@ -1,0 +1,2066 @@
+{
+  "schema": 1,
+  "evidence": "A90 menu captures 2026-12-01; menus-03 input snapshot",
+  "source_manifest_sha256": "2c4149e7bd1dac72fed21cf12caa24707c31a09be65cd1b0194b2c0a6352eb31",
+  "fields": [
+    {
+      "endpoint": "/apollo_base_index",
+      "path": "apollo_base_canvas.meltpod_energy[*].use_item.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/apollo_base_index",
+      "path": "apollo_base_canvas.meltpod_energy[*].use_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/apollo_base_index",
+      "path": "apollo_base_canvas.plant_energy[*].use_item.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/apollo_base_index",
+      "path": "apollo_base_canvas.plant_energy[*].use_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/bgm_index",
+      "path": "bgm_data.bgm_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/bgm_index",
+      "path": "bgm_data.bgm_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/bgm_index",
+      "path": "bgm_data.bgm_list[*].vocal",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].chara_name",
+      "categories": [
+        "character_names"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "categories": [
+        "character_profiles",
+        "character_voice_lines"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set2.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set2.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set3.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set3.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].ult_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].ult_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].ult_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.character_equipment_list[*][*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.character_equipment_list[*][*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_accounting_item_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_accounting_item_list[*].get_from[*].type",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_accounting_item_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_accounting_item_list[*].use_for[*].type",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].name",
+      "categories": [
+        "character_names"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_set2.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_set2.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_set3.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_passive_group.ability_set3.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_ult_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_ult_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_ult_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_set2.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_set2.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_set3.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].passive_group.ability_set3.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].ult_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].ult_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].ult_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_piece_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_piece_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_equipment_list[*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_equipment_list[*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_strengthen_item_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_strengthen_item_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_rank_reward",
+      "path": "character_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_rank_reward",
+      "path": "reward_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_rank_reward",
+      "path": "reward_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_skin",
+      "path": "skin_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_skin",
+      "path": "skin_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/character_story_index",
+      "path": "character_list[*].chara_name",
+      "categories": [
+        "character_names"
+      ]
+    },
+    {
+      "endpoint": "/character_story_index",
+      "path": "character_list[*].story[*].story_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/daily_quest_index",
+      "path": "daily_quest_canvas.chapter_list[*].chapter_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/daily_quest_index",
+      "path": "daily_quest_canvas.chapter_list[*].quest_list[*].prize_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/daily_quest_index",
+      "path": "daily_quest_canvas.chapter_list[*].quest_list[*].prize_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/daily_quest_index",
+      "path": "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/equipment_book_index",
+      "path": "equipment_book[*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/equipment_book_index",
+      "path": "equipment_book[*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_lobby_index",
+      "path": "event_quest_lobby_canvas.chapter_list[*].chapter_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_lobby_index",
+      "path": "event_quest_lobby_canvas.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_lobby_index",
+      "path": "event_quest_lobby_canvas.word",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.event_item_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.event_item_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].conditions_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].prize_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].prize_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].stage_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].use_item_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].use_item_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/event_quest_special",
+      "path": "SpecialCharacterList[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].exchange_item[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].exchange_item[*].equipment.description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].exchange_item[*].equipment.name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].exchange_item[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].exchange_item[*].use_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_use_item[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_use_item_group[*][*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].from",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].weight",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].chara_name",
+      "categories": [
+        "character_names"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_set2.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_set2.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_set3.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].passive_group.ability_set3.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].ult_group.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].ult_group.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "chara_list[*].ult_group.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].banner_date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].m_gacha_ticket.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].m_gacha_ticket.gacha_ticket_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.bonus.character_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.bonus.msg",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.bonus.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.normal.character_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.normal.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "info_text[*].text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "m_gacha.limit_date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "m_gacha.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_trade",
+      "path": "trade_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/gacha_trade",
+      "path": "trade_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/guide_index",
+      "path": "guideDataList[*].data[*].text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/guide_index",
+      "path": "guideDataList[*].title",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/harvest",
+      "path": "get_item[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/harvest",
+      "path": "plant_canvas.item_list[*][*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/harvest",
+      "path": "plant_canvas.item_list[*][*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/harvest",
+      "path": "plant_canvas.plant_energy[*].use_item.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/harvest",
+      "path": "plant_canvas.plant_energy[*].use_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "home_canvas.home_chara[*].name",
+      "categories": [
+        "character_names"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "home_canvas.home_chara[*].text[*]",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "home_canvas.mission_alert[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "home_canvas.mission_panel_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "home_canvas.random_candidate_list[*].name",
+      "categories": [
+        "character_names"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "home_canvas.random_candidate_list[*].text[*]",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_firstHalf_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_firstHalf_list[*].text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_only_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_only_list[*].text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_secondHalf_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_secondHalf_list[*].text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.badge_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.baseFrame_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.default_baseFrame.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.default_iconFrame.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.iconFrame_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.user_select.baseFrame.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/home_index",
+      "path": "profile_canvas.user_select.iconFrame.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/logbo_index",
+      "path": "LoginBonusData[*].bonusList[*].itemList[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/logbo_index",
+      "path": "LoginBonusData[*].date_text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/logbo_index",
+      "path": "LoginBonusData[*].mLoginBonus.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].day_list[*].day_text_date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].day_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].day_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.m_shop_item_set[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.m_shop_item_set[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/meltpod_index",
+      "path": "meltpod_canvas.coin[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/meltpod_index",
+      "path": "meltpod_canvas.coin[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/meltpod_index",
+      "path": "meltpod_canvas.equipment_list[*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/meltpod_index",
+      "path": "meltpod_canvas.equipment_list[*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/meltpod_index",
+      "path": "meltpod_canvas.meltpod_energy[*].use_item.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/meltpod_index",
+      "path": "meltpod_canvas.meltpod_energy[*].use_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "achievement_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "achievement_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "achievement_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "chara_tuto_word",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "daily_list[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "daily_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "daily_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "daily_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "event_list[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "event_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "event_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "event_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "mission_categories_infolist[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "namecard_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "namecard_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "namecard_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "stage_daily_list[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "stage_daily_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "stage_daily_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "stage_daily_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "weekly_list[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "weekly_list[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "weekly_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "weekly_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/plant_index",
+      "path": "plant_canvas.item_list[*][*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/plant_index",
+      "path": "plant_canvas.item_list[*][*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/plant_index",
+      "path": "plant_canvas.plant_energy[*].use_item.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/plant_index",
+      "path": "plant_canvas.plant_energy[*].use_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/preparation_soubi",
+      "path": "preparation_soubi.character_equipment_list[*][*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/preparation_soubi",
+      "path": "preparation_soubi.character_equipment_list[*][*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/preparation_soubi",
+      "path": "preparation_soubi.user_equipment_list[*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/preparation_soubi",
+      "path": "preparation_soubi.user_equipment_list[*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/present_index",
+      "path": "present_list[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/present_index",
+      "path": "present_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/present_index",
+      "path": "present_list[*].msg",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/present_index",
+      "path": "present_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].equipment.description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].equipment.name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.prize_set[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.prize_set[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.stage_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.star_mission[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].chapter_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].comment",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].prize_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].prize_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].quest_list[*].conditions_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].quest_list[*].episode_desc",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].quest_list[*].prize_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].quest_list[*].prize_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].quest_list[*].stage_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_index",
+      "path": "quest_canvas.chapter_list[*].synopsis",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.chapter_quest[*].stage_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.character_equipment_list[*][*].description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.character_equipment_list[*][*].name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.skill.ability_name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.skill.ability_set1.description",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.skill.ability_set1.name",
+      "categories": [
+        "skills"
+      ]
+    },
+    {
+      "endpoint": "/random_box_content",
+      "path": "rate_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/random_box_content",
+      "path": "rate_list[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_chara_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_chara_word",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].equipment.description",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].equipment.name",
+      "categories": [
+        "equipment"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].notice_text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].soldout_info",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].soldout_label",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.game_bgm.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.game_bgm.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.missions[*].date",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.missions[*].item_description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.missions[*].item_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.missions[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.record_bgm.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.record_bgm.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.title_bgm.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_info",
+      "path": "snowroll_info.title_bgm.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.achievement_firstHalf.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.achievement_firstHalf.text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.achievement_secondHalf.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.achievement_secondHalf.text",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.badge[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.baseFrame.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/snowroll_ranking",
+      "path": "snowroll_ranking.ranking_list[*].name_card.iconFrame.description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/story_index",
+      "path": "story_canvas.chapter_item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/story_index",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/story_index",
+      "path": "story_canvas.eventchapter_list[*].story_list[*].story_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/story_index",
+      "path": "story_canvas.item.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/story_index",
+      "path": "story_canvas.mainstory_list[*].story_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_lobby_index",
+      "path": "tower_quest_lobby_canvas.chapter_list[*].chapter_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_lobby_index",
+      "path": "tower_quest_lobby_canvas.name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_lobby_index",
+      "path": "tower_quest_lobby_canvas.word",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.chapter_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.prize_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.prize_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.quest_list[*].conditions_name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.quest_list[*].episode_desc",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.quest_list[*].prize_list[*].description",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.quest_list[*].prize_list[*].name",
+      "categories": [
+        "live_ui"
+      ]
+    },
+    {
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.quest_list[*].stage_name",
+      "categories": [
+        "live_ui"
+      ]
+    }
+  ]
+}

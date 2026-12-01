@@ -45,6 +45,10 @@ python -m unittest discover -s tools -p test_lily_cdn.py -v
 
 기존 crawler의 수집 기능은 유지하며 새 adapter가 완료된 `unified-master`를 받습니다. `tools/build_lilytrans_cdn.py`는 과거 ZIP 복원용으로 남아 있으며, 현재 CDN 배포에는 사용하지 않습니다.
 
+2026-12-01 메뉴 수집 이후에는 `export_authoring_delta.py --capture-dir <기기에서 회수한 폴더> --out <새 작업 폴더> --apply-reuse`로 반입부터 재사용 연결까지 실행할 수 있습니다. `policy/observed_text_fields.json`의 실제 표시 필드를 대상으로 연결하며 계정 정보·사용자 이름·채팅은 정본 입력에서 제외합니다. 상세 동선과 명령은 [인증 수집 안내](tools/crawler/README_HYBRID.md)에 있습니다.
+
+숫자 제목의 `authoring/ko/ui/patterns.json` 항목은 승인된 제목의 `base_entry_id`를 참조할 수 있습니다. 빌더가 현재 제목 번역으로 런타임 정규식·포맷을 생성하며, 검수 보류 원문은 매칭에서 제외합니다. 장비 설명의 최대 강화 주석은 `authoring/ko/ui/compositions.json`에 한 번 정의하고, API binding의 `composition`이 본문 번역을 참조합니다. 본문 번역을 고치면 조합된 설명도 다음 빌드에 반영됩니다.
+
 새 원문·새 경로·문맥 충돌은 `pending.jsonl`, 시나리오 위치·해시 불일치는 `scenario_pending.jsonl`로 분리됩니다. `--apply-reuse`는 새 번역을 만들거나 유보 결정을 해제하지 않습니다. 일괄 번역·검수 결과를 정본에 반영하면 연결된 배포 경로가 함께 생성됩니다.
 
 홈 대사처럼 같은 문자열이 다른 데이터 모양으로 표시되는 경우는 `policy/display_routes.json`에 확인된 경로 관계를 기록합니다. 예를 들어 도감의 `info_type`을 홈 응답의 `text.<음성 코드>`에 연결합니다. 위 crawler adapter는 이 규칙도 함께 적용하며 결과를 `display_routes/`와 최상위 `report.json`에 기록합니다. 전체 문구가 같고 게시 가능한 번역이 하나로 합의할 때만 연결하며, 유보 원문·문맥 충돌은 자동 확장하지 않습니다. 새 경로를 임의 추측하거나 홈 대사를 전역 UI 사전에 넣지 않습니다.

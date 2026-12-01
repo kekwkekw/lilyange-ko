@@ -39,5 +39,455 @@
     ],
     "source_regex": "^([0-9０-９]+)月([0-9０-９]+)日$",
     "ko_format": "{0}월 {1}일"
+  },
+  {
+    "id": "date_story_number_90e6daaa30f4",
+    "source_regex": "^デートストーリー([0-9①-⑳]+)$",
+    "ko_format": "데이트 스토리 {0}",
+    "endpoint": "/character_story_index",
+    "paths": [
+      "character_list[*].story[*].story_name"
+    ],
+    "observation_ref": "000e7b17d0526245ee095e1e694340a56d78cead959bbfed414fd07de4391e40"
+  },
+  {
+    "id": "title_stem_424fab8aa0eba611_3fa40dcada83",
+    "base_entry_id": "f970f2d6db8bdcd77bdc84e9bc12d50f5c3a9084a9a8c2986517bb6053fbcefe",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "0012dff3ae194f40fb65752639b3fea3a5cc15fde1acc11d135bbc92239d1d4e"
+  },
+  {
+    "id": "h_story_number_90e6daaa30f4",
+    "source_regex": "^Hストーリー([0-9①-⑳]+)$",
+    "ko_format": "H 스토리 {0}",
+    "endpoint": "/character_story_index",
+    "paths": [
+      "character_list[*].story[*].story_name"
+    ],
+    "observation_ref": "003c86d1c9994c5d26a2ab4e044142d2594da5210d3754c3ee782b74d4954e3c"
+  },
+  {
+    "id": "title_stem_424fab8aa0eba611_b8da15e5e5bc",
+    "base_entry_id": "f970f2d6db8bdcd77bdc84e9bc12d50f5c3a9084a9a8c2986517bb6053fbcefe",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].conditions_name"
+    ],
+    "observation_ref": "00672a23460d335c7ecbab2db8ec090888363b8d4da93d82b8c145f70aa3735c"
+  },
+  {
+    "id": "title_stem_425b2c4994fa0255_3fa40dcada83",
+    "base_entry_id": "6f2df9a3f0a14b83f45fe172aa4606a65ff74428c37d35acf348b92f071965ae",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "00707a393a08b7035bded6c034a54130fce4c303f686f68ba6d7d9304f2bf92a"
+  },
+  {
+    "id": "title_stem_8ef7a54d80848651_3fa40dcada83",
+    "base_entry_id": "65fa98d3031b88a44f5c80c295ed3a20a1443366c04b89f36775d4204f5625b1",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "00d229c339cf31e6925bc7590f600c439ea8053f70fed8a0e34e4b630c4fc4bc"
+  },
+  {
+    "id": "title_stem_4c0a708f67761c16_7027584e6698",
+    "base_entry_id": "938376157241bd973f3b5c542e926e8f59cad83cd2817e5f2fbdaf80c332287f",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "0104bf18a38a51de191ddb0787088826d4c4681154cfda9e5e25a83bcc4d142e"
+  },
+  {
+    "id": "title_stem_e9d56f9bc9dab17a_3fa40dcada83",
+    "base_entry_id": "4c39df3768bc247214474a3774da6ad1f031669791e692f5d681f8e316ad1bd5",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "0151b2d163c547e99687a482893b08489684674c8d7d84c084a9d15e24580909"
+  },
+  {
+    "id": "main_quest_number_7027584e6698",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}-{2}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "016da4dc2ed263c454ddf507315c99617878079ccb39ace73328f538d2c11afe"
+  },
+  {
+    "id": "main_quest_number_b8da15e5e5bc",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}-{2}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].conditions_name"
+    ],
+    "observation_ref": "01732e4fbe4eefae4fa20ce88421e8febb020d279c25e773c334086bcde7ec6e"
+  },
+  {
+    "id": "title_stem_a037e83b57e1ed30_7027584e6698",
+    "base_entry_id": "1828b087b47cc901ad554e0b4da992a14c7d012b088c0b9113b502d9ecacff2a",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "01c11815dc660829f9635e87ad1200950e7c1de6e6c8a3689396cfc021f8545b"
+  },
+  {
+    "id": "title_stem_e9d56f9bc9dab17a_7027584e6698",
+    "base_entry_id": "4c39df3768bc247214474a3774da6ad1f031669791e692f5d681f8e316ad1bd5",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "030de550a1784fc588adbf17a4b136bdf3d09267e4b597ead7ee079e5f613215"
+  },
+  {
+    "id": "title_stem_5a9a44829f581f1d_7027584e6698",
+    "base_entry_id": "816105f397e04475901b2d56e5ddcab09a77fcdbbbcb0abbd86855a5c6bd55cc",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "035d2cf6a1ef8b7a1186e47bb075fd95186d726aa66e89aaf738af5f94719fbf"
+  },
+  {
+    "id": "main_quest_part_number_7027584e6698",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "036ba2d7f25c3c7a3e2bcb98d5abe8134211a51e8dfc76e9adc19f42bdb98c62"
+  },
+  {
+    "id": "title_stem_a037e83b57e1ed30_3fa40dcada83",
+    "base_entry_id": "1828b087b47cc901ad554e0b4da992a14c7d012b088c0b9113b502d9ecacff2a",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "04473a8f1bed30e3c0725139faedf579b318e0fc8492bb65fe399447a8e69e9e"
+  },
+  {
+    "id": "main_quest_part_number_b8da15e5e5bc",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].conditions_name"
+    ],
+    "observation_ref": "05a837b606a40b43486bd3d83f2093982ed78c0a1e1ae4ff8499551467aff519"
+  },
+  {
+    "id": "title_stem_f9884f46312895fa_7027584e6698",
+    "base_entry_id": "6d43812d14710ed0d0c1914bd6b61018ddf22c347b200112c30a68383e7098f4",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "05af80327db5c66a3f2e3701b78ef4ea93bbcac12e98849e8d8fdef9be528240"
+  },
+  {
+    "id": "title_stem_b8d9458fb15cf280_203787f252fd",
+    "base_entry_id": "30601682e4671ebf091ab0ad8d93c98d60628ce7f4473188f440ac5096eb5021",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "09914266db11c8133851c1131e8fd55ef95b9afed4a28c0991d2e9b29a4ba4e2"
+  },
+  {
+    "id": "title_stem_5a9a44829f581f1d_3fa40dcada83",
+    "base_entry_id": "816105f397e04475901b2d56e5ddcab09a77fcdbbbcb0abbd86855a5c6bd55cc",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "09c6c2af2b0203236d800f9c83062e084895877c80648b1c1bb10dc6bf69db56"
+  },
+  {
+    "id": "title_stem_323541fc6d695cbf_203787f252fd",
+    "base_entry_id": "0a147133727d8be8252abbf2d8daebe09e355db0141fe0bfd390a582b86e7908",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "09f555fccc87f4f3cbd3c7b259f7915998f8a0d388feca67ec837bb08af35c56"
+  },
+  {
+    "id": "event_stage_number_25439378f1b1",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)イベントステージ([0-9]+)$",
+    "ko_format": "{0}이벤트 스테이지 {1}",
+    "endpoint": "/event_quest_main_index",
+    "paths": [
+      "event_quest_canvas.quest_list[*].conditions_name"
+    ],
+    "observation_ref": "0a0be7f207168e14d2e30077b4c8eeae3a62c75ed13f460010c466bdc35424c7"
+  },
+  {
+    "id": "event_stage_number_1cb47823c40f",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)イベントステージ([0-9]+)$",
+    "ko_format": "{0}이벤트 스테이지 {1}",
+    "endpoint": "/event_quest_main_index",
+    "paths": [
+      "event_quest_canvas.quest_list[*].stage_name"
+    ],
+    "observation_ref": "0a9d1938b55765f59df1c68cff5eed08f04b31443d6db71588c0baee21339bcf"
+  },
+  {
+    "id": "title_stem_5c0916189d82d193_3fa40dcada83",
+    "base_entry_id": "b150c96b0d8d26505a3afa5707d5869cbb52b94b136a70026c6169bca6f3d596",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "0ac3e94aa15572016f87cb7833e299faf8b0c9901812662cba1db95236bf89f6"
+  },
+  {
+    "id": "title_stem_74560edc13fdbf42_848da4f1a4e9",
+    "base_entry_id": "35a75c28a550d658c64690bc861890f59317af349a5b92c1642010747ea55f83",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "observation_ref": "0b99d07214ec362ed47400096d03fe674ecaf515af90451850403d160c392a18"
+  },
+  {
+    "id": "title_stem_8ef7a54d80848651_7027584e6698",
+    "base_entry_id": "65fa98d3031b88a44f5c80c295ed3a20a1443366c04b89f36775d4204f5625b1",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "0bc411f40a4f24015b4ca387fcbf463cc394a0a8738e34bbb4a5089dfc2f3a4c"
+  },
+  {
+    "id": "title_stem_b229b5ab9d46c2f3_3fa40dcada83",
+    "base_entry_id": "e985d6c411e39282439b5ef96dd6c8a519836bb6f51ce8b36090c736c0a52552",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "0ca7b94652acc8c4a8fcc32a1d0088f05975d849aa27e90c71923d2f47b6c2ed"
+  },
+  {
+    "id": "title_stem_edca47a6c6d9d76a_203787f252fd",
+    "base_entry_id": "17f6d47590e2d0eb3106483b9dbfbca0ad6f81623a14da09dcacc3b679fa867d",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "0df57c9034894f32cc5685a84f316c17d4edbb23cd592c12414f3db9c2302404"
+  },
+  {
+    "id": "title_stem_30c054fe10b42902_7027584e6698",
+    "base_entry_id": "ea1e224dc7b2dba196f7ce4c64474e7d312e19d5f3e6fe246592793d45aab8b3",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "1188dd455ec07a7fd121f77b075863190ea02f6bca58f82786224ba9b2705c64"
+  },
+  {
+    "id": "title_stem_b229b5ab9d46c2f3_7027584e6698",
+    "base_entry_id": "e985d6c411e39282439b5ef96dd6c8a519836bb6f51ce8b36090c736c0a52552",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "1467afebeb18954d4adb86503991dfacd8fe363af36b525efad5130f8cd56c1c"
+  },
+  {
+    "id": "title_stem_c4c414d95d4662cb_3fa40dcada83",
+    "base_entry_id": "a32412b1a2c5980593dc99ee887fd8b9b1cb500be90a25699e5e8c83d1e87794",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "14745d8c0be8904ee35336259a90855bb5a6f75e5deded30f2c7a27cafc46343"
+  },
+  {
+    "id": "title_stem_ec5b53f762a3fe79_203787f252fd",
+    "base_entry_id": "93681ca5e530dbf12f831d8389d962494af8860bc9037cbf900fb7ad649c89f1",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "148b3f33150f6534d2cc842a79a5469dc90ca03d833ca5b866b53e7b03729c81"
+  },
+  {
+    "id": "title_stem_f9884f46312895fa_3fa40dcada83",
+    "base_entry_id": "6d43812d14710ed0d0c1914bd6b61018ddf22c347b200112c30a68383e7098f4",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "14feed4a26d4443d39a448086fb16f3a681b26c03869ee832b8523fecf54978d"
+  },
+  {
+    "id": "title_stem_30c054fe10b42902_3fa40dcada83",
+    "base_entry_id": "ea1e224dc7b2dba196f7ce4c64474e7d312e19d5f3e6fe246592793d45aab8b3",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "1c156d5799535332774caf47781f8216c28894370f5f1935d77751dbddb571db"
+  },
+  {
+    "id": "title_stem_5c0916189d82d193_7027584e6698",
+    "base_entry_id": "b150c96b0d8d26505a3afa5707d5869cbb52b94b136a70026c6169bca6f3d596",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "1c3c2471a9a9548f146f9bb181021291968e0229310f6d36f756962af82ddf91"
+  },
+  {
+    "id": "title_stem_d9a3d3819dbc8838_203787f252fd",
+    "base_entry_id": "0c22c3166ffa1a713b2940ee0407441122c725ba5be19f536ddbf0e7e25cd363",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "1dee6446be2a3bc39b295de6049f7eaa7384586f19140eb40205cb5567a87e6c"
+  },
+  {
+    "id": "title_stem_b137bcdfb1ce05c4_203787f252fd",
+    "base_entry_id": "1b39ca1338f1b2deda4ba7d7d0c24f7a742f0556a0c4d55d7d4634e5bc78b2ee",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "20fd1652d1cfff4efc110fdbe5cc8071a704829bdca514f6c26c21dfa56d4120"
+  },
+  {
+    "id": "title_stem_c4c414d95d4662cb_7027584e6698",
+    "base_entry_id": "a32412b1a2c5980593dc99ee887fd8b9b1cb500be90a25699e5e8c83d1e87794",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "2810900618a97a46babb8757bf84591bed744f154691ecd3a774827ef169b045"
+  },
+  {
+    "id": "title_stem_424fab8aa0eba611_7027584e6698",
+    "base_entry_id": "f970f2d6db8bdcd77bdc84e9bc12d50f5c3a9084a9a8c2986517bb6053fbcefe",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "282f7f055a7c02be1336862a2e821625a489287800a88d449640babcbd658c9c"
+  },
+  {
+    "id": "title_stem_4c0a708f67761c16_3fa40dcada83",
+    "base_entry_id": "938376157241bd973f3b5c542e926e8f59cad83cd2817e5f2fbdaf80c332287f",
+    "strip_number": false,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "observation_ref": "2dd6a6b0996fbfa0f169ab9ceef6f71e26a2b5090778d597aae2ca752d61f84b"
+  },
+  {
+    "id": "title_stem_425b2c4994fa0255_7027584e6698",
+    "base_entry_id": "6f2df9a3f0a14b83f45fe172aa4606a65ff74428c37d35acf348b92f071965ae",
+    "strip_number": false,
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "36f8cf80a04add245cf56af4cd0c90c9eb267999a512add0ddc966c7fe915821"
+  },
+  {
+    "id": "title_stem_b31bf89eccb46256_203787f252fd",
+    "base_entry_id": "0af9e627ef24344e0e3c614f9773257e6a99b7b5608bf6f9a1b1a759af9bb636",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "38085d51bc6b075986b89e3d23b5a6713c2b0a244e105c2bf4a6d9edeec420ea"
+  },
+  {
+    "id": "title_stem_489d0948cd039c75_203787f252fd",
+    "base_entry_id": "1aaa4dae33d7990e2fe60f7ca11454c5b8da92814a5e3aad0e16d89ec5a65737",
+    "strip_number": true,
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "observation_ref": "3a2ccaa6de768e8b6d6b619e23b4282a0ef8d61594324e489d390d483844bee5"
+  },
+  {
+    "id": "title_stem_4145d5c78805b28c_848da4f1a4e9",
+    "base_entry_id": "0df3a2506fb341a7a05ab57ce3099a4260f960ea720adcdc2fcb91c01af7c160",
+    "strip_number": true,
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "observation_ref": "3f35480ea65c43f35cfea29ad62ec8dd218c3f09323361831022edcdab61de79"
+  },
+  {
+    "id": "main_quest_part_number_6478e84449e7",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_preparation",
+    "paths": [
+      "quest_preparation_canvas.chapter_quest[*].stage_name"
+    ],
+    "observation_ref": "a81dafc1bc0a80140c1cf1cff44219d8045dff65262e0530caad439cfba7b14d"
+  },
+  {
+    "id": "main_quest_part_number_6adf2bde3b1d",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_detail",
+    "paths": [
+      "quest_detail_canvas.quest_detail.stage_name"
+    ],
+    "observation_ref": "b6318a8d27ec937bade5883264ddece8b2146ab2242edfb5d6af6b17032e1914"
   }
 ]

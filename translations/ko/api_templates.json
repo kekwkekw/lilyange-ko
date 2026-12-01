@@ -39,5 +39,410 @@
     ],
     "source_regex": "^([0-9０-９]+)月([0-9０-９]+)日$",
     "ko_format": "{0}월 {1}일"
+  },
+  {
+    "id": "date_story_number_90e6daaa30f4",
+    "source_regex": "^デートストーリー([0-9①-⑳]+)$",
+    "ko_format": "데이트 스토리 {0}",
+    "endpoint": "/character_story_index",
+    "paths": [
+      "character_list[*].story[*].story_name"
+    ]
+  },
+  {
+    "id": "title_stem_424fab8aa0eba611_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^自由と解放の機械([0-9]+)$",
+    "ko_format": "자유와 해방의 기계 {0}"
+  },
+  {
+    "id": "h_story_number_90e6daaa30f4",
+    "source_regex": "^Hストーリー([0-9①-⑳]+)$",
+    "ko_format": "H 스토리 {0}",
+    "endpoint": "/character_story_index",
+    "paths": [
+      "character_list[*].story[*].story_name"
+    ]
+  },
+  {
+    "id": "title_stem_424fab8aa0eba611_b8da15e5e5bc",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].conditions_name"
+    ],
+    "source_regex": "^自由と解放の機械([0-9]+)$",
+    "ko_format": "자유와 해방의 기계 {0}"
+  },
+  {
+    "id": "title_stem_425b2c4994fa0255_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^終と始まりの星([0-9]+)$",
+    "ko_format": "끝과 시작의 별 {0}"
+  },
+  {
+    "id": "title_stem_8ef7a54d80848651_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^神と天啓の星([0-9]+)$",
+    "ko_format": "신과 계시의 별 {0}"
+  },
+  {
+    "id": "title_stem_4c0a708f67761c16_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^美と享楽の星([0-9]+)$",
+    "ko_format": "미와 향락의 별 {0}"
+  },
+  {
+    "id": "title_stem_e9d56f9bc9dab17a_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^緑と獣の星([0-9]+)$",
+    "ko_format": "녹음과 짐승의 별 {0}"
+  },
+  {
+    "id": "main_quest_number_7027584e6698",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}-{2}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ]
+  },
+  {
+    "id": "main_quest_number_b8da15e5e5bc",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}-{2}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].conditions_name"
+    ]
+  },
+  {
+    "id": "title_stem_a037e83b57e1ed30_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^月と常闇の星([0-9]+)$",
+    "ko_format": "달과 영원한 어둠의 별 {0}"
+  },
+  {
+    "id": "title_stem_e9d56f9bc9dab17a_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^緑と獣の星([0-9]+)$",
+    "ko_format": "녹음과 짐승의 별 {0}"
+  },
+  {
+    "id": "title_stem_5a9a44829f581f1d_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^辺境の星([0-9]+)$",
+    "ko_format": "변방의 별 {0}"
+  },
+  {
+    "id": "main_quest_part_number_7027584e6698",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ]
+  },
+  {
+    "id": "title_stem_a037e83b57e1ed30_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^月と常闇の星([0-9]+)$",
+    "ko_format": "달과 영원한 어둠의 별 {0}"
+  },
+  {
+    "id": "main_quest_part_number_b8da15e5e5bc",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].conditions_name"
+    ]
+  },
+  {
+    "id": "title_stem_f9884f46312895fa_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^白夜と砂の星([0-9]+)$",
+    "ko_format": "백야와 모래의 별 {0}"
+  },
+  {
+    "id": "title_stem_b8d9458fb15cf280_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^ルナクエスト\\(ストライカー\\)\\ レベル([0-9]+)$",
+    "ko_format": "루나 퀘스트(스트라이커) 레벨 {0}"
+  },
+  {
+    "id": "title_stem_5a9a44829f581f1d_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^辺境の星([0-9]+)$",
+    "ko_format": "변방의 별 {0}"
+  },
+  {
+    "id": "title_stem_323541fc6d695cbf_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^ルナクエスト\\(ディフェンダー\\)\\ レベル([0-9]+)$",
+    "ko_format": "루나 퀘스트(디펜더) 레벨 {0}"
+  },
+  {
+    "id": "event_stage_number_25439378f1b1",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)イベントステージ([0-9]+)$",
+    "ko_format": "{0}이벤트 스테이지 {1}",
+    "endpoint": "/event_quest_main_index",
+    "paths": [
+      "event_quest_canvas.quest_list[*].conditions_name"
+    ]
+  },
+  {
+    "id": "event_stage_number_1cb47823c40f",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)イベントステージ([0-9]+)$",
+    "ko_format": "{0}이벤트 스테이지 {1}",
+    "endpoint": "/event_quest_main_index",
+    "paths": [
+      "event_quest_canvas.quest_list[*].stage_name"
+    ]
+  },
+  {
+    "id": "title_stem_5c0916189d82d193_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^宴と平和の星([0-9]+)$",
+    "ko_format": "연회와 평화의 별 {0}"
+  },
+  {
+    "id": "title_stem_74560edc13fdbf42_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^ぷにぷに番付～最強リリアン決定戦～([0-9]+)$",
+    "ko_format": "푸니푸니 순위전 ~최강 릴리안 결정전~ {0}"
+  },
+  {
+    "id": "title_stem_8ef7a54d80848651_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^神と天啓の星([0-9]+)$",
+    "ko_format": "신과 계시의 별 {0}"
+  },
+  {
+    "id": "title_stem_b229b5ab9d46c2f3_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^魔と叡智の星([0-9]+)$",
+    "ko_format": "마법과 예지의 별 {0}"
+  },
+  {
+    "id": "title_stem_edca47a6c6d9d76a_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^経験値クエスト\\ レベル([0-9]+)$",
+    "ko_format": "경험치 퀘스트 레벨 {0}"
+  },
+  {
+    "id": "title_stem_30c054fe10b42902_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^毒と腐敗の星([0-9]+)$",
+    "ko_format": "독과 부패의 별 {0}"
+  },
+  {
+    "id": "title_stem_b229b5ab9d46c2f3_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^魔と叡智の星([0-9]+)$",
+    "ko_format": "마법과 예지의 별 {0}"
+  },
+  {
+    "id": "title_stem_c4c414d95d4662cb_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^火と荒野の星([0-9]+)$",
+    "ko_format": "불과 황야의 별 {0}"
+  },
+  {
+    "id": "title_stem_ec5b53f762a3fe79_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^装備強化クエスト\\ レベル([0-9]+)$",
+    "ko_format": "장비 강화 퀘스트 레벨 {0}"
+  },
+  {
+    "id": "title_stem_f9884f46312895fa_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^白夜と砂の星([0-9]+)$",
+    "ko_format": "백야와 모래의 별 {0}"
+  },
+  {
+    "id": "title_stem_30c054fe10b42902_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^毒と腐敗の星([0-9]+)$",
+    "ko_format": "독과 부패의 별 {0}"
+  },
+  {
+    "id": "title_stem_5c0916189d82d193_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^宴と平和の星([0-9]+)$",
+    "ko_format": "연회와 평화의 별 {0}"
+  },
+  {
+    "id": "title_stem_d9a3d3819dbc8838_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^ルナクエスト\\(アシスター\\)\\ レベル([0-9]+)$",
+    "ko_format": "루나 퀘스트(어시스터) 레벨 {0}"
+  },
+  {
+    "id": "title_stem_b137bcdfb1ce05c4_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^ルナクエスト\\(マジシャン\\)\\ レベル([0-9]+)$",
+    "ko_format": "루나 퀘스트(매지션) 레벨 {0}"
+  },
+  {
+    "id": "title_stem_c4c414d95d4662cb_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^火と荒野の星([0-9]+)$",
+    "ko_format": "불과 황야의 별 {0}"
+  },
+  {
+    "id": "title_stem_424fab8aa0eba611_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^自由と解放の機械([0-9]+)$",
+    "ko_format": "자유와 해방의 기계 {0}"
+  },
+  {
+    "id": "title_stem_4c0a708f67761c16_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^美と享楽の星([0-9]+)$",
+    "ko_format": "미와 향락의 별 {0}"
+  },
+  {
+    "id": "title_stem_425b2c4994fa0255_7027584e6698",
+    "endpoint": "/quest_index",
+    "paths": [
+      "quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^終と始まりの星([0-9]+)$",
+    "ko_format": "끝과 시작의 별 {0}"
+  },
+  {
+    "id": "title_stem_b31bf89eccb46256_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^ルナクエスト\\(シューター\\)\\ レベル([0-9]+)$",
+    "ko_format": "루나 퀘스트(슈터) 레벨 {0}"
+  },
+  {
+    "id": "title_stem_489d0948cd039c75_203787f252fd",
+    "endpoint": "/daily_quest_index",
+    "paths": [
+      "daily_quest_canvas.chapter_list[*].quest_list[*].stage_name"
+    ],
+    "source_regex": "^ステラクエスト\\ レベル([0-9]+)$",
+    "ko_format": "스텔라 퀘스트 레벨 {0}"
+  },
+  {
+    "id": "title_stem_4145d5c78805b28c_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^夜空を裂く一輪の火花([0-9]+)$",
+    "ko_format": "밤하늘을 가르는 한 송이 불꽃 {0}"
+  },
+  {
+    "id": "main_quest_part_number_6478e84449e7",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_preparation",
+    "paths": [
+      "quest_preparation_canvas.chapter_quest[*].stage_name"
+    ]
+  },
+  {
+    "id": "main_quest_part_number_6adf2bde3b1d",
+    "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+    "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}",
+    "endpoint": "/quest_detail",
+    "paths": [
+      "quest_detail_canvas.quest_detail.stage_name"
+    ]
   }
 ]

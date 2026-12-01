@@ -73,7 +73,37 @@ class AuthoringTest(unittest.TestCase):
   c.compile_cdn(self.root,self.base/'out');self.assertIn('/character_book_index',c.read(self.base/'out/translations/ko/api_dict.json'))
   with patch.object(c,'verified_master',return_value=[rec,new]):second=c.ingest(self.root,master,self.base/'again',True)
   self.assertEqual(second['reusable_bindings'],0)
-  self.assertEqual(len(list(c.rows(self.root/'catalog/observations.jsonl'))),2)
+  self.assertEqual(len(list(c.rows(self.root/'catalog/observations.jsonl'))),1)
+
+ def test_private_fields_are_not_authoring_observations(self):
+  from observed_text_routes import private_record
+  self.assertTrue(private_record({'endpoint':'/home_index','path_pattern':'user_data.name'}))
+  self.assertTrue(private_record({'endpoint':'/chat_index','path_pattern':'chat_data.message_list4[*].message'}))
+  self.assertFalse(private_record({'endpoint':'/quest_index','path_pattern':'quest_canvas.chapter_list[*].comment'}))
+
+ def test_equipment_composition_tracks_base_and_holds(self):
+  c.write(self.root/'authoring/ko/ui/compositions.json',{'note':{'source_suffix':'(注記)','translation_suffix':'(주석)'}})
+  b=dict(self.bindings[0],composition={'rule':'note','separator':'\n\n'})
+  c.write(self.root/'bindings/runtime.json',{'bindings':[b]})
+  c.compile_cdn(self.root,self.base/'composed')
+  mapping=c.read(self.base/'composed/translations/ko/api_dict.json')['/character_ability_info']['ult_list[*].ability_set1.name']
+  self.assertEqual(mapping,{'追撃\n\n(注記)':'추격\n\n(주석)'})
+  sid=c.digest('追撃\n\n(注記)'.encode())
+  c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'held'}]);c.jsonlines(self.root/'review/source_decisions.jsonl',[{'source_sha256':sid,'unit_ids':['held']}])
+  c.compile_cdn(self.root,self.base/'held_composed')
+  self.assertEqual(c.read(self.base/'held_composed/translations/ko/api_dict.json'),{})
+
+ def test_numeric_template_keeps_withheld_title_untranslated(self):
+  from observed_text_routes import compile_patterns
+  c.write(self.root/'authoring/ko/ui/patterns.json',[{'id':'title','endpoint':'/story_index','paths':['titles[*]'],'base_entry_id':'one','strip_number':False}])
+  sid=c.digest('追撃2'.encode())
+  c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'held'}]);c.jsonlines(self.root/'review/source_decisions.jsonl',[{'source_sha256':sid,'unit_ids':['held']}])
+  c.jsonlines(self.root/'catalog/observations.jsonl',[{'source_jp':'追撃2'}])
+  _,entries=c.load_authoring(self.root);rule=compile_patterns(self.root,entries)[0]
+  import re
+  self.assertIsNone(re.fullmatch(rule['source_regex'],'追撃2'))
+  self.assertEqual(re.fullmatch(rule['source_regex'],'追撃3').group(1),'3')
+  self.assertEqual(rule['ko_format'],'추격 {0}')
 
  def test_scenario_guard_and_protected_format(self):
   doc={'fragments':{'1:0':{'g':'a'*64,'m':0,'lh':'x','t':'공격력 10% 상승'}}}

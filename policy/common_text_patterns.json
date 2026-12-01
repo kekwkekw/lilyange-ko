@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "scope": "Observed story/quest title fields only; existing dictionary entries take precedence.",
+  "patterns": [
+    {
+      "id": "main_quest_number",
+      "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)-([0-9]+)$",
+      "ko_format": "{0}메인 퀘스트 {1}-{2}"
+    },
+    {
+      "id": "main_quest_part_number",
+      "source_regex": "^((?:【HARD】|【VERY HARD】)?)メインクエスト([0-9]+)部([0-9]+)-([0-9]+)$",
+      "ko_format": "{0}메인 퀘스트 {1}부 {2}-{3}"
+    },
+    {
+      "id": "event_stage_number",
+      "source_regex": "^((?:【HARD】|【VERY HARD】)?)イベントステージ([0-9]+)$",
+      "ko_format": "{0}이벤트 스테이지 {1}"
+    },
+    {
+      "id": "date_story_number",
+      "source_regex": "^デートストーリー([0-9①-⑳]+)$",
+      "ko_format": "데이트 스토리 {0}"
+    },
+    {
+      "id": "h_story_number",
+      "source_regex": "^Hストーリー([0-9①-⑳]+)$",
+      "ko_format": "H 스토리 {0}"
+    }
+  ]
+}
