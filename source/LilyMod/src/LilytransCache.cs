@@ -390,7 +390,50 @@ namespace LilyMod
                 if (!ReferenceEquals(trimmed, norm) && trimmed.Length > 0 && apiCross.TryGetValue(trimmed, out ko)) return true;
             }
 
-            return TryTranslateUiPattern(trimmed, out ko);
+            if (TryTranslateUiRules(trimmed, out ko) || TryTranslateUiPattern(trimmed, out ko))
+                return true;
+
+            // Serialized rich text may wrap independently translated labels in formatting tags.
+            // Preserve tags, numeric spans and whitespace; never replace arbitrary substrings.
+            var spans = Regex.Split(jp, @"(<[^<>]+>|\r\n|\n|\r)");
+            if (spans.Length > 1)
+            {
+                bool changed = false;
+                for (int i = 0; i < spans.Length; i++)
+                {
+                    string span = spans[i];
+                    if (string.IsNullOrWhiteSpace(span) || span.StartsWith("<")) continue;
+                    string body = span.Trim();
+                    if (TryTranslateUi(body, out string translated) && translated != body)
+                    {
+                        int start = span.IndexOf(body, StringComparison.Ordinal);
+                        spans[i] = span.Substring(0, start) + translated + span.Substring(start + body.Length);
+                        changed = true;
+                    }
+                }
+                if (changed) { ko = string.Concat(spans); return true; }
+            }
+            return false;
+        }
+
+        private static bool TryTranslateUiRules(string source, out string ko)
+        {
+            ko = null;
+            if (source.Length > 8192 || !_apiTemplates.TryGetValue("/__ui", out var rules)) return false;
+            foreach (var rule in rules)
+            {
+                if (rule.Method != "UI" || rule.CompiledRegex == null) continue;
+                try
+                {
+                    var match = rule.CompiledRegex.Match(source);
+                    if (!match.Success || match.Index != 0 || match.Length != source.Length) continue;
+                    ko = FormatRegexTemplate(match, rule.KoFormat);
+                    if (ko != source) return true;
+                }
+                catch (RegexMatchTimeoutException) { }
+            }
+            ko = null;
+            return false;
         }
 
         private static readonly Regex RxPartChapter = new Regex(@"^(\d+)部(\d+)章(?:\s*(.+))?$", RegexOptions.Compiled);
@@ -399,6 +442,10 @@ namespace LilyMod
         private static readonly Regex RxSeconds = new Regex(@"^(\d+)秒$", RegexOptions.Compiled);
         private static readonly Regex RxMinutes = new Regex(@"^(\d+)分$", RegexOptions.Compiled);
         private static readonly Regex RxHours = new Regex(@"^(\d+)時間$", RegexOptions.Compiled);
+        // A countdown arrives as one string; translating individual units cannot match it.
+        private static readonly Regex RxDuration = new Regex(
+            @"^(?:(?<remaining>あと|残り)\s*)?(?:(?<days>\d+)日(?:と(?=\d))?\s*)?(?:(?<hours>\d+)時間(?:と(?=\d))?\s*)?(?:(?<minutes>\d+)分(?:と(?=\d))?\s*)?(?:(?<seconds>\d+(?:\.\d+)?)\s*秒)?$",
+            RegexOptions.Compiled);
         private static readonly Regex RxUntilDate = new Regex(@"^(\d{1,2}/\d{1,2}\s+\d{1,2}:\d{2})\s*まで$", RegexOptions.Compiled);
         private static readonly Regex RxRemainDays = new Regex(@"^あと(\d+)日$", RegexOptions.Compiled);
         private static readonly Regex RxSuffixNum = new Regex(@"^(.+?)(\d+)$", RegexOptions.Compiled);
@@ -424,6 +471,22 @@ namespace LilyMod
                     ? $"{m.Groups[1].Value}부 {m.Groups[2].Value}장"
                     : $"{m.Groups[1].Value}부 {m.Groups[2].Value}장 {rest}";
                 return true;
+            }
+
+            m = RxDuration.Match(half);
+            if (m.Success)
+            {
+                var parts = new List<string>(4);
+                if (m.Groups["days"].Success) parts.Add(m.Groups["days"].Value + "일");
+                if (m.Groups["hours"].Success) parts.Add(m.Groups["hours"].Value + "시간");
+                if (m.Groups["minutes"].Success) parts.Add(m.Groups["minutes"].Value + "분");
+                if (m.Groups["seconds"].Success) parts.Add(m.Groups["seconds"].Value + "초");
+                if (parts.Count > 0)
+                {
+                    ko = string.Join(" ", parts);
+                    if (m.Groups["remaining"].Success) ko += " 남음";
+                    return true;
+                }
             }
 
             m = RxSeconds.Match(half);
@@ -1071,6 +1134,20 @@ namespace LilyMod
             return false;
         }
 
+        public static bool ContainsJapanese(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return false;
+            for (int i = 0; i < s.Length; i++)
+            {
+                char c = s[i];
+                if ((c >= '\u3040' && c <= '\u30FF') ||
+                    (c >= '\u4E00' && c <= '\u9FFF') ||
+                    (c >= '\uFF66' && c <= '\uFF9F'))
+                    return true;
+            }
+            return false;
+        }
+
         public static string Sha256Hex(string s)
         {
             return Sha256BytesHex(Encoding.UTF8.GetBytes(s ?? ""));
@@ -1283,7 +1360,9 @@ namespace LilyMod
                     }
                     if (!string.IsNullOrEmpty(rule.SourceRegex))
                     {
-                        rule.CompiledRegex = new Regex(rule.SourceRegex, RegexOptions.Compiled);
+                        rule.CompiledRegex = rule.Method == "UI"
+                            ? new Regex(rule.SourceRegex, RegexOptions.Compiled, TimeSpan.FromMilliseconds(100))
+                            : new Regex(rule.SourceRegex, RegexOptions.Compiled);
                         string epKey = NormalizeEndpoint(rule.Endpoint);
                         if (!map.TryGetValue(epKey, out var bucket))
                         {

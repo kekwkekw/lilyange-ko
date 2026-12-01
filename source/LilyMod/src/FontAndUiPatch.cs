@@ -349,6 +349,11 @@ namespace LilyMod
             }
         }
 
+        private static bool IsAlreadyPureKorean(string s)
+        {
+            return LilytransStore.ContainsHangul(s) && !LilytransStore.ContainsJapanese(s);
+        }
+
         private static bool IsDialoguePrinterComponent(TMP_Text instance)
         {
             if (instance == null) return false;
@@ -363,7 +368,7 @@ namespace LilyMod
             {
                 if (string.IsNullOrEmpty(value) || !LilytransStore.Config.EnableUiTranslation)
                     return;
-                if (LilytransStore.ContainsHangul(value))
+                if (IsAlreadyPureKorean(value))
                     return;
                 if (IsDialoguePrinterComponent(__instance))
                     return;
@@ -386,7 +391,7 @@ namespace LilyMod
             {
                 if (string.IsNullOrEmpty(__0) || !LilytransStore.Config.EnableUiTranslation)
                     return;
-                if (LilytransStore.ContainsHangul(__0))
+                if (IsAlreadyPureKorean(__0))
                     return;
                 if (IsDialoguePrinterComponent(__instance))
                     return;
@@ -413,7 +418,7 @@ namespace LilyMod
                     return;
 
                 string current = __instance.text;
-                if (string.IsNullOrEmpty(current) || LilytransStore.ContainsHangul(current))
+                if (string.IsNullOrEmpty(current) || IsAlreadyPureKorean(current))
                     return;
 
                 if (LilytransStore.TryTranslateUi(current, out var ko))
@@ -439,7 +444,7 @@ namespace LilyMod
                 if (string.IsNullOrEmpty(current))
                     return;
 
-                if (!LilytransStore.ContainsHangul(current) && LilytransStore.TryTranslateUi(current, out var ko))
+                if (!IsAlreadyPureKorean(current) && LilytransStore.TryTranslateUi(current, out var ko))
                 {
                     LogHit("Legacy.OnEnable", current, ko);
                     __instance.text = ko;
@@ -461,7 +466,7 @@ namespace LilyMod
             {
                 if (string.IsNullOrEmpty(text) || !LilytransStore.Config.EnableUiTranslation)
                     return;
-                if (LilytransStore.ContainsHangul(text))
+                if (IsAlreadyPureKorean(text))
                     return;
 
                 if (LilytransStore.TryTranslateUi(text, out var ko))
@@ -484,7 +489,7 @@ namespace LilyMod
                     return;
 
                 if (LilytransStore.Config.EnableUiTranslation &&
-                    !LilytransStore.ContainsHangul(value) &&
+                    !IsAlreadyPureKorean(value) &&
                     LilytransStore.TryTranslateUi(value, out var ko))
                 {
                     LogHit("LegacyUI", value, ko);

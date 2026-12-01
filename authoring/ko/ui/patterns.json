@@ -989,5 +989,126 @@
       "story_canvas.eventchapter_list[*].story_list[*].story_name"
     ],
     "observation_ref": "f4f0341bf563b1a0f790a21b6182d962fb016d84c3126e7eb9e8e718c5386cb2"
+  },
+  {
+    "id": "ui_plant_level",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^植物園\\s+(Lv[0-9０-９]+)$",
+    "ko_format": "식물원 {0}",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_meltpod_level",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^メルトポッド\\s+(Lv[0-9０-９]+)$",
+    "ko_format": "멜트 포드 {0}",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_until_datetime",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2}\\s+[0-9０-９]{1,2}:[0-9０-９]{2}(?::[0-9０-９]{2})?)\\s*まで$",
+    "ko_format": "{0}까지",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_stamina_cost",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^スタミナ\\s*[:：]\\s*([0-9０-９]+)$",
+    "ko_format": "스태미나 : {0}",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_challenge_count",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^残り挑戦可能数\\s*([0-9０-９]+/[0-9０-９]+)$",
+    "ko_format": "남은 도전 횟수 {0}",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_drop_bonus",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ドロップ量\\s*([+＋]?[0-9０-９]+(?:[.．][0-9０-９]+)?[%％])$",
+    "ko_format": "드롭 수량 {0}",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_clear_to_unlock",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^(.{1,300})をクリアすると開放されます。$",
+    "ko_format": "{0} 클리어 시 개방됩니다.",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_confirm_story_unlock",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^「(.{1,300})」を解放しますか[？?]$",
+    "ko_format": "「{0}」을 개방할까요?",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_remaining_count",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^あと([0-9０-９]+)回$",
+    "ko_format": "{0}회 남음",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_gain_boost_remaining",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^獲得量UP[!！]\\s*あと([0-9０-９]+)回$",
+    "ko_format": "획득량 UP! {0}회 남음",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+  },
+  {
+    "id": "ui_snow_goal_distance",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ゴールまで\\s+([0-9０-９]+(?:[.．][0-9０-９]+)?\\s*m)$",
+    "ko_format": "골인까지 {0}",
+    "basis": "Observed SnowRollCanvas/GoalText; distance preserved."
   }
 ]

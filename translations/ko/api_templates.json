@@ -894,5 +894,115 @@
     ],
     "source_regex": "^全星必見！？最高級素材で１からチョコ作ってみた！([0-9]+)$",
     "ko_format": "온 우주 필견!? 최고급 재료로 １부터 초콜릿을 만들어 봤다! {0}"
+  },
+  {
+    "id": "ui_plant_level",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^植物園\\s+(Lv[0-9０-９]+)$",
+    "ko_format": "식물원 {0}"
+  },
+  {
+    "id": "ui_meltpod_level",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^メルトポッド\\s+(Lv[0-9０-９]+)$",
+    "ko_format": "멜트 포드 {0}"
+  },
+  {
+    "id": "ui_until_datetime",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2}\\s+[0-9０-９]{1,2}:[0-9０-９]{2}(?::[0-9０-９]{2})?)\\s*まで$",
+    "ko_format": "{0}까지"
+  },
+  {
+    "id": "ui_stamina_cost",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^スタミナ\\s*[:：]\\s*([0-9０-９]+)$",
+    "ko_format": "스태미나 : {0}"
+  },
+  {
+    "id": "ui_challenge_count",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^残り挑戦可能数\\s*([0-9０-９]+/[0-9０-９]+)$",
+    "ko_format": "남은 도전 횟수 {0}"
+  },
+  {
+    "id": "ui_drop_bonus",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ドロップ量\\s*([+＋]?[0-9０-９]+(?:[.．][0-9０-９]+)?[%％])$",
+    "ko_format": "드롭 수량 {0}"
+  },
+  {
+    "id": "ui_clear_to_unlock",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^(.{1,300})をクリアすると開放されます。$",
+    "ko_format": "{0} 클리어 시 개방됩니다."
+  },
+  {
+    "id": "ui_confirm_story_unlock",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^「(.{1,300})」を解放しますか[？?]$",
+    "ko_format": "「{0}」을 개방할까요?"
+  },
+  {
+    "id": "ui_remaining_count",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^あと([0-9０-９]+)回$",
+    "ko_format": "{0}회 남음"
+  },
+  {
+    "id": "ui_gain_boost_remaining",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^獲得量UP[!！]\\s*あと([0-9０-９]+)回$",
+    "ko_format": "획득량 UP! {0}회 남음"
+  },
+  {
+    "id": "ui_snow_goal_distance",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ゴールまで\\s+([0-9０-９]+(?:[.．][0-9０-９]+)?\\s*m)$",
+    "ko_format": "골인까지 {0}"
   }
 ]

@@ -1,0 +1,47 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Text.Json;
+using UnityEngine;
+using UnityEngine.UI;
+using Il2CppTMPro;
+
+namespace LilyMod
+{
+    // Explicit local request only. No upload and no automatic recurring scene scan.
+    internal static class UiInspection
+    {
+        private static string PathOf(Component component)
+        {
+            var parts = new List<string>();
+            for (var t = component.transform; t != null; t = t.parent) parts.Add(t.name);
+            parts.Reverse();
+            return string.Join("/", parts);
+        }
+
+        internal static void PollRequest()
+        {
+            string request = Path.Combine(LilytransStore.RootDir, "inspect_ui.request");
+            if (!File.Exists(request)) return;
+            try
+            {
+                File.Delete(request);
+                var rows = new List<object>();
+                foreach (var text in UnityEngine.Object.FindObjectsOfType<Text>())
+                    if (text != null && text.gameObject.activeInHierarchy)
+                        rows.Add(new { kind = "Text", path = PathOf(text), text = text.text });
+                foreach (var text in UnityEngine.Object.FindObjectsOfType<TMP_Text>())
+                    if (text != null && text.gameObject.activeInHierarchy)
+                        rows.Add(new { kind = "TMP", path = PathOf(text), text = text.text });
+                foreach (var image in UnityEngine.Object.FindObjectsOfType<Image>())
+                    if (image != null && image.gameObject.activeInHierarchy && image.sprite != null)
+                        rows.Add(new { kind = "Image", path = PathOf(image), sprite = image.sprite.name,
+                            width = image.sprite.rect.width, height = image.sprite.rect.height });
+                File.WriteAllText(Path.Combine(LilytransStore.RootDir, "ui_inspection.json"),
+                    JsonSerializer.Serialize(rows, new JsonSerializerOptions { WriteIndented = true }), System.Text.Encoding.UTF8);
+                LilyModCore.Log?.Msg("[LILY-UI] Saved requested local UI inspection.");
+            }
+            catch (Exception ex) { LilyModCore.Log?.Warning("[LILY-UI] Inspection failed: " + ex.Message); }
+        }
+    }
+}
