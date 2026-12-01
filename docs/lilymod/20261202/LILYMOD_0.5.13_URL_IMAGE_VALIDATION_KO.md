@@ -24,14 +24,25 @@
 | `mgacha/4315/gacha_img_1` | 같은 화면의 보조 레이어에서 한국어 표시 | PASS |
 | `mgacha/4316/gacha_img` | 가챠 4316 주 배너에서 한국어 표시 | PASS |
 | `mgacha/4316/gacha_img_1` | 같은 화면의 보조 레이어에서 한국어 표시 | PASS |
-| `Story_ririan_button_ver1` | 스토리 루트 버튼의 실제 Sprite가 `LilyMod:Story_ririan_button_ver1`임을 화면·UI 검사로 확인 | PASS |
+| `Story_ririan_button_ver1` | 용어 교정 배포 후 `리리안 스토리` 표시와 실제 Sprite 적용을 확인 | PASS |
 | `Story_ririan_button_ver2` | 현재 계정 상태에서 변형이 활성화되지 않음 | NOT_CHECKED |
 | `help/story_1.png` | `/character_story_index`의 최초 도움말 이미지로 보이나 현재 상태에서 도움말 팝업이 다시 나타나지 않음 | NOT_CHECKED |
 | `landing/popup_bnr_26120103` | `/home_index`의 로그인 팝업 항목이며 현재 세션에서 재표시되지 않음 | NOT_CHECKED |
 
 실제 표시가 확인된 5개는 2400×1080 화면에서 잘림·비율 왜곡·레이어 위치 이탈이 없었다. 나머지 3개도 카탈로그와 A90 캐시의 키·파일·SHA-256 일치는 앞선 356개 연결/352개 PNG 검증에서 확인됐다. 단, 그 정적 무결성을 실제 표시 PASS로 확대하지 않았다. 도움말·로그인 팝업을 다시 띄우기 위한 앱 데이터나 열람 상태 초기화는 검증 위험에 비해 필요성이 낮아 수행하지 않았다.
 
-로컬 화면 근거는 `D:\A90_ROOT\a90_lilymod_validation_20261202`의 `129_0513_gacha_4315.png`, `130_0513_gacha_4316.png`, `132_0513_story_buttons_ready.png`, `story_root_ui_inspection.json`에 보존한다.
+로컬 화면 근거는 `D:\A90_ROOT\a90_lilymod_validation_20261202`의 `129_0513_gacha_4315.png`, `130_0513_gacha_4316.png`, `159_termfix_story.png`, `story_root_ui_inspection.json`에 보존한다.
+
+## 스토리 버튼 용어 교정
+
+최초 실기 화면에서 `릴리안 스토리`가 표시되어 정본을 역추적했다. 용어 교정 완료 PNG는 남아 있었으나 HOLD 해제 커밋 `778ee3c`가 교정 전 두 PNG와 `translation_ko`를 게시한 병합 오류였다. 재생성 없이 보존된 완료본으로 교체했다.
+
+- 교정 배포 커밋: `4fc157c`
+- ver1 PNG SHA-256: `d634903b4b748d606199217576a4957c7623966fa39ae8966860745f456e7ff8`
+- ver2 PNG SHA-256: `9a6548680e3cf8e381f1d2c6d4a4443b7bb8a8bc32c4f82507cc3cf7f6c29d41`
+- A90 이미지 카탈로그 SHA-256: `cc3e09cc4db6f724493b4cc2bdc4564d1fe7379427925910828c5fd70ced1404`
+- 기기에 CDN 파일을 수동 전송하거나 앱 데이터를 초기화하지 않음
+- ver1 `리리안 스토리` 실제 표시 PASS, ver2는 현재 상태에서 활성화되지 않아 NOT_CHECKED
 
 ## 별도 잔존 항목
 
