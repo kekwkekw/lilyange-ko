@@ -443835,6 +443835,132 @@
       "evidence_level": "reviewed_display_route",
       "route_id": "home_voice_by_info_type",
       "observation_ref": "f88ffb5db2279e4dc222e9f6cfd35ca00535e5d695f207fba1f16bba0e02ba5a"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].chara_name",
+      "entry_id": "5038e00998174d643e5a246a533bf7b20c0bec747d25993c42b3730e90924888",
+      "authoring_file": "authoring/ko/master/characters/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "106dc958b000c57e2f4d048ae3d2adbb0d849ab5002858a97eaf0dbd84c8feec"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_story_index",
+      "path": "character_list[*].chara_name",
+      "entry_id": "5038e00998174d643e5a246a533bf7b20c0bec747d25993c42b3730e90924888",
+      "authoring_file": "authoring/ko/master/characters/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "06e100a431449add71c7e161384cce309db56498a3007c89459dede6096344b5"
+    },
+    {
+      "kind": "name",
+      "entry_id": "5038e00998174d643e5a246a533bf7b20c0bec747d25993c42b3730e90924888",
+      "authoring_file": "authoring/ko/master/characters/hold_resolved_20261201.json"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "entry_id": "db0c56b82cc516641d15f98f1e0d5861f3ab6ce03c6419bff16cf0ce47cc8ec7",
+      "authoring_file": "authoring/ko/master/character_info/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "2d01a253cc7c0e2b475eb02fdfbd5d488f99c2f095e4edafccfd6f45d5a23c66"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/exchange_index",
+      "path": "exchange_canvas.exchange_list[*].exchange_item[*].name",
+      "entry_id": "673de6fca5a9a58e66c94222ac795c520c61b68eabdd9d1eb666c4e421aad203",
+      "authoring_file": "authoring/ko/master/items/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "8466d3bf4e07d8d57021d205f6b84f1995630ed137ece440e94677adf52f19ea"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "entry_id": "ac34576150ada9a4e6877a349ecad91a89434aae3950dc0964fc8d201d2690d8",
+      "authoring_file": "authoring/ko/master/character_info/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "29ab53253c9cc0d76db5c28fbde28e876640387803e6d24c88855244ef789e56"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "entry_id": "ff1d9d5be057bff4308cbf817b0171b90d8ff3319c5de67aa720c68d3ddee0ce",
+      "authoring_file": "authoring/ko/master/character_info/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "35261c9da24d2ec15898b135d8512f58e04f6c12af7189db41ebe69c98e9639e"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "entry_id": "57198e38208987a76b33b0bb42ccb0d3584348cbd069c22a7c4a60102ddf67dc",
+      "authoring_file": "authoring/ko/master/character_info/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "d4967e73fcb6b60d152879ae2e974362e50903ac610a6b504343c5bb951e5909"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_index",
+      "path": "character_index_canvas.user_character_list[*].next_ult_group.ability_set1.description",
+      "entry_id": "1ca77158be1397b4e4130e1d17272bdd62e63ab3ac1354eb76ae95d65e6ae198",
+      "authoring_file": "authoring/ko/master/abilities/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "a1f37880fc49052eedd9d14a1f3ee4580ac4d18cbef00786a03954d0955ab492"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].passive_group.ability_set3.description",
+      "entry_id": "9fea4edeecaac83e4618aa85e9875ef672a7e12ae653f6b691642193497a24b9",
+      "authoring_file": "authoring/ko/master/abilities/hold_resolved_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "b8f2e915fe892a9f9eb00684ede1431235635cd6474adc740c71ec118a9daec0"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/home_index",
+      "path": "home_canvas.home_chara[*].text.10019",
+      "authoring_file": "authoring/ko/master/character_info/hold_resolved_20261201.json",
+      "entry_id": "ac34576150ada9a4e6877a349ecad91a89434aae3950dc0964fc8d201d2690d8",
+      "evidence_level": "reviewed_display_route",
+      "route_id": "home_voice_by_info_type",
+      "observation_ref": "29ab53253c9cc0d76db5c28fbde28e876640387803e6d24c88855244ef789e56"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/home_index",
+      "path": "home_canvas.random_candidate_list[*].text.10019",
+      "authoring_file": "authoring/ko/master/character_info/hold_resolved_20261201.json",
+      "entry_id": "ac34576150ada9a4e6877a349ecad91a89434aae3950dc0964fc8d201d2690d8",
+      "evidence_level": "reviewed_display_route",
+      "route_id": "home_voice_by_info_type",
+      "observation_ref": "29ab53253c9cc0d76db5c28fbde28e876640387803e6d24c88855244ef789e56"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/home_index",
+      "path": "home_canvas.home_chara[*].name",
+      "authoring_file": "authoring/ko/master/characters/hold_resolved_20261201.json",
+      "entry_id": "5038e00998174d643e5a246a533bf7b20c0bec747d25993c42b3730e90924888",
+      "evidence_level": "reviewed_display_route",
+      "route_id": "home_character_names",
+      "observation_ref": "106dc958b000c57e2f4d048ae3d2adbb0d849ab5002858a97eaf0dbd84c8feec"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/home_index",
+      "path": "home_canvas.random_candidate_list[*].name",
+      "authoring_file": "authoring/ko/master/characters/hold_resolved_20261201.json",
+      "entry_id": "5038e00998174d643e5a246a533bf7b20c0bec747d25993c42b3730e90924888",
+      "evidence_level": "reviewed_display_route",
+      "route_id": "home_character_names",
+      "observation_ref": "106dc958b000c57e2f4d048ae3d2adbb0d849ab5002858a97eaf0dbd84c8feec"
     }
   ]
 }

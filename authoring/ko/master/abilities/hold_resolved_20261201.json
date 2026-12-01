@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "1ca77158be1397b4e4130e1d17272bdd62e63ab3ac1354eb76ae95d65e6ae198",
+      "source_jp": "ルナストライク前、自身の攻撃をメイン攻撃対象のバフ数×40％アップ。\n10ターン継続。(最大500％アップ)\nその後、対象の攻撃上昇効果をすべて解除。\n敵に自身の攻撃160％分のダメージ。\nルナストライク後、敵全体に敵全体に自身の現状体力30％分の\n固定追加ダメージ。\n[クールタイム：28ターン]",
+      "source_sha256": "36dae6a25e4be2822696c68988aaf294fe4a538addd839076c3befee56c8de7e",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13351/level:2/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 주 공격 대상의 버프 수×40％만큼 자신의 공격 상승.\n10턴 지속. (최대 500％ 상승)\n이후 대상의 공격 상승 효과를 모두 해제.\n적에게 자신의 공격 160％만큼의 피해.\n루나 스트라이크 후, 적 전체에 자신의 현재 체력 30％만큼의\n고정 추가 피해.\n[쿨타임: 28턴]",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40",
+          "10",
+          "500",
+          "160",
+          "30",
+          "28"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "hold_resolution_20261201:36dae6a25e4be2822696c68988aaf294fe4a538addd839076c3befee56c8de7e"
+      ],
+      "observation_refs": [
+        "a1f37880fc49052eedd9d14a1f3ee4580ac4d18cbef00786a03954d0955ab492"
+      ]
+    },
+    {
+      "entry_id": "9fea4edeecaac83e4618aa85e9875ef672a7e12ae653f6b691642193497a24b9",
+      "source_jp": "通常行動後、自身にバリアが付与されていた場合、対象に回復禁止効果。\n10ターン継続。\nまた、自身の体力が100％の場合、自身の攻撃力×180％の追加ダメージ。",
+      "source_sha256": "8cfb30113fa0a04090c36320011caa62d10412421e1471cdf948816375be4bb5",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:13262/level:10/effect_description"
+      ],
+      "translation_ko": "일반 행동 후, 자신에게 보호막이 부여되어 있던 경우, 대상에게 회복 금지 효과.\n10턴 지속.\n또한 자신의 체력이 100％인 경우, 자신의 공격력×180％만큼의 추가 피해.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "100",
+          "180"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "hold_resolution_20261201:8cfb30113fa0a04090c36320011caa62d10412421e1471cdf948816375be4bb5"
+      ],
+      "observation_refs": [
+        "b8f2e915fe892a9f9eb00684ede1431235635cd6474adc740c71ec118a9daec0"
+      ]
+    }
+  ]
+}
