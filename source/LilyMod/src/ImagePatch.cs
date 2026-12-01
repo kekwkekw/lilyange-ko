@@ -35,6 +35,7 @@ namespace LilyMod
         private static readonly Dictionary<string, byte[]> Payloads = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Texture2D> Textures = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Sprite> Sprites = new(StringComparer.Ordinal);
+        private static readonly Dictionary<int, Sprite> HitSources = new();
         private static readonly HashSet<int> OwnObjects = new();
         private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
         private static readonly HashSet<string> UrlMisses = new(StringComparer.Ordinal);
@@ -55,6 +56,10 @@ namespace LilyMod
                 var setOverride = AccessTools.PropertySetter(typeof(Image), "overrideSprite");
                 if (setOverride != null)
                     harmony.Patch(setOverride, prefix: new HarmonyMethod(typeof(ImagePatch), nameof(SetSpritePrefix)));
+
+                harmony.Patch(AccessTools.Method(typeof(Il2Cpp.ButtonShape), "IsRaycastLocationValid"),
+                    prefix: new HarmonyMethod(typeof(ImagePatch), nameof(ButtonShapePrefix)),
+                    finalizer: new HarmonyMethod(typeof(ImagePatch), nameof(ButtonShapeFinalizer)));
 
                 var imgEnable = AccessTools.Method(typeof(Image), "OnEnable");
                 if (imgEnable != null)
@@ -396,10 +401,11 @@ namespace LilyMod
                 var image = __0.GetComponent<Image>();
                 if (image != null)
                 {
-                    string spriteKey = replacement.name + ":full";
+                    var original = image.sprite;
+                    string spriteKey = replacement.name + ":full:" + (original != null ? original.GetInstanceID() : 0);
                     if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
                     {
-                        sprite = Sprite.Create(
+                        sprite = original != null ? CreateReplacementSprite(original, replacement) : Sprite.Create(
                             replacement,
                             new Rect(0, 0, replacement.width, replacement.height),
                             new Vector2(0.5f, 0.5f));
@@ -415,10 +421,11 @@ namespace LilyMod
                 var renderer = __0.GetComponent<SpriteRenderer>();
                 if (renderer != null)
                 {
-                    string spriteKey = replacement.name + ":renderer";
+                    var original = renderer.sprite;
+                    string spriteKey = replacement.name + ":renderer:" + (original != null ? original.GetInstanceID() : 0);
                     if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
                     {
-                        sprite = Sprite.Create(
+                        sprite = original != null ? CreateReplacementSprite(original, replacement) : Sprite.Create(
                             replacement,
                             new Rect(0, 0, replacement.width, replacement.height),
                             new Vector2(0.5f, 0.5f));
@@ -461,6 +468,59 @@ namespace LilyMod
             var tex = LoadTexture(key);
             if (tex == null) return original;
             if (original.texture == tex) return original;
+            var sprite = CreateReplacementSprite(original, tex);
+            sprite.name = "LilyMod:" + sourceName;
+            Object.DontDestroyOnLoad(sprite);
+            Sprites[spriteKey] = sprite;
+            OwnObjects.Add(sprite.GetInstanceID());
+            return sprite;
+        }
+
+        internal static int PhysicsShapeCount(Sprite sprite)
+        {
+            return sprite != null ? sprite.GetPhysicsShapeCount() : 0;
+        }
+
+        internal static Sprite HitSource(Sprite sprite)
+        {
+            return sprite != null && HitSources.TryGetValue(sprite.GetInstanceID(), out var source) && source != null
+                ? source : sprite;
+        }
+
+        private sealed class ShapeRaycastState
+        {
+            public Image Image;
+            public Sprite Display;
+        }
+
+        private static void ButtonShapePrefix(Il2Cpp.ButtonShape __instance, out ShapeRaycastState __state)
+        {
+            __state = null;
+            var image = __instance._image;
+            if (image == null) image = __instance.GetComponent<Image>();
+            if (image == null) return;
+            var display = image.m_Sprite;
+            var source = HitSource(display);
+            if (source == display) return;
+            __state = new ShapeRaycastState { Image = image, Display = display };
+            // ButtonShape reads this backing field synchronously. No setter, renderer
+            // invalidation or callback: only its original hit test sees the source sprite.
+            image.m_Sprite = source;
+        }
+
+        private static void ButtonShapeFinalizer(ShapeRaycastState __state)
+        {
+            if (__state?.Image != null) __state.Image.m_Sprite = __state.Display;
+        }
+
+        // ButtonShape tests Sprite physics polygons, not its rendered mesh or alpha.
+        // Sprite.Create defaults to no physics shape: losing these polygons makes
+        // translated quest panels reject every touch. Retain the source for the game's
+        // own polygon test; do not marshal Vector2 collections through stripped invokers.
+        private static Sprite CreateReplacementSprite(Sprite original, Texture2D tex)
+        {
+            if (original.texture == tex) return original;
+            var rect = original.rect;
             var pivot = original.pivot;
             var sprite = Sprite.Create(
                 tex,
@@ -470,10 +530,7 @@ namespace LilyMod
                 0,
                 SpriteMeshType.FullRect,
                 original.border);
-            sprite.name = "LilyMod:" + sourceName;
-            Object.DontDestroyOnLoad(sprite);
-            Sprites[spriteKey] = sprite;
-            OwnObjects.Add(sprite.GetInstanceID());
+            HitSources[sprite.GetInstanceID()] = HitSource(original);
             return sprite;
         }
 

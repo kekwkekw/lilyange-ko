@@ -36,7 +36,15 @@ namespace LilyMod
                 foreach (var image in UnityEngine.Object.FindObjectsOfType<Image>())
                     if (image != null && image.gameObject.activeInHierarchy && image.sprite != null)
                         rows.Add(new { kind = "Image", path = PathOf(image), sprite = image.sprite.name,
-                            width = image.sprite.rect.width, height = image.sprite.rect.height });
+                            width = image.sprite.rect.width, height = image.sprite.rect.height,
+                            raycastTarget = image.raycastTarget,
+                            physicsShapeCount = ImagePatch.PhysicsShapeCount(image.sprite),
+                            hitSource = ImagePatch.HitSource(image.sprite).name,
+                            hitSourceShapeCount = ImagePatch.PhysicsShapeCount(ImagePatch.HitSource(image.sprite)),
+                            buttonShape = image.GetComponent<Il2Cpp.ButtonShape>() != null });
+                foreach (var button in UnityEngine.Object.FindObjectsOfType<Button>())
+                    if (button != null && button.gameObject.activeInHierarchy)
+                        rows.Add(new { kind = "Button", path = PathOf(button), interactable = button.IsInteractable() });
                 File.WriteAllText(Path.Combine(LilytransStore.RootDir, "ui_inspection.json"),
                     JsonSerializer.Serialize(rows, new JsonSerializerOptions { WriteIndented = true }), System.Text.Encoding.UTF8);
                 LilyModCore.Log?.Msg("[LILY-UI] Saved requested local UI inspection.");
