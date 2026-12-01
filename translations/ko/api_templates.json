@@ -444,5 +444,455 @@
     "paths": [
       "quest_detail_canvas.quest_detail.stage_name"
     ]
+  },
+  {
+    "id": "title_stem_cf1bf30237cc473e_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^夏だ！ぷにぷにSummerVacation！([0-9]+)$",
+    "ko_format": "여름이다! 말랑말랑 SummerVacation! {0}"
+  },
+  {
+    "id": "title_stem_10eef671e4d61dd5_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^仰げど遠し桃の花([0-9]+)$",
+    "ko_format": "올려다봐도 아득한 복사꽃 {0}"
+  },
+  {
+    "id": "title_stem_f8fa9de0b5da86cd_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^ヒミツのほーかご([0-9]+)$",
+    "ko_format": "비밀의 방과 후 {0}"
+  },
+  {
+    "id": "title_stem_cd3b2e249175768d_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^生涯警護♥　アサシン・ブライド([0-9]+)$",
+    "ko_format": "평생 경호♥　어쌔신 브라이드 {0}"
+  },
+  {
+    "id": "title_stem_9ef50eb4a114f7e0_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^天使とメイドと雨宿り([0-9]+)$",
+    "ko_format": "천사와 메이드와 비 피하기 {0}"
+  },
+  {
+    "id": "title_stem_4607921250943511_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^心を動かせ♥ショコラ・デイ([0-9]+)$",
+    "ko_format": "마음을 움직여라♥쇼콜라 데이 {0}"
+  },
+  {
+    "id": "title_stem_6bd711a0c587f0c0_3fa40dcada83",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.mainstory_list[*].story_name"
+    ],
+    "source_regex": "^プロローグ([0-9]+)$",
+    "ko_format": "프롤로그 {0}"
+  },
+  {
+    "id": "title_stem_815ec5b4e5cfb3cd_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^ページの隙間でお茶会を([0-9]+)$",
+    "ko_format": "페이지 틈새에서 다과회를 {0}"
+  },
+  {
+    "id": "title_stem_03fe2a4705cf3d65_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^桜の下、きみと羽ばたく([0-9]+)$",
+    "ko_format": "벚꽃 아래, 너와 함께 날갯짓을 {0}"
+  },
+  {
+    "id": "title_stem_2f5430fee160f969_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^渚のEcholocation([0-9]+)$",
+    "ko_format": "물가의 Echolocation {0}"
+  },
+  {
+    "id": "title_stem_f838e08f4dc51515_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^驚異の獣人パワー！？ケットの爆走体力テスト([0-9]+)$",
+    "ko_format": "경이로운 수인 파워!? 켓의 폭주 체력 테스트 {0}"
+  },
+  {
+    "id": "title_stem_3724d8f00e6d0786_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^仙女が夢見た蜃気楼([0-9]+)$",
+    "ko_format": "선녀가 꿈꾼 신기루 {0}"
+  },
+  {
+    "id": "title_stem_e0b35e41c367e161_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^聖夜の小さなプレゼント([0-9]+)$",
+    "ko_format": "성야의 작은 선물 {0}"
+  },
+  {
+    "id": "title_stem_50f1c166ff536ed1_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^ラビット・ラチェット！([0-9]+)$",
+    "ko_format": "래빗 래칫! {0}"
+  },
+  {
+    "id": "title_stem_4e22404e5b6dfea1_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^あなたが一番ビッグバン([0-9]+)$",
+    "ko_format": "당신이 최고 빅뱅 {0}"
+  },
+  {
+    "id": "title_stem_64e339930ace5818_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^日帰り！雪と氷のファンタジー満喫旅([0-9]+)$",
+    "ko_format": "당일치기! 눈과 얼음의 판타지를 만끽하는 여행 {0}"
+  },
+  {
+    "id": "title_stem_871fd4aa547825a2_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^恐怖！！宇宙の片隅にあった禁断の霊域！？([0-9]+)$",
+    "ko_format": "공포!! 우주 한구석에 있던 금단의 영역!? {0}"
+  },
+  {
+    "id": "title_stem_e4b6ca4b0f2d6196_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^倶に天を戴く百合([0-9]+)$",
+    "ko_format": "함께 하늘을 이고 선 백합 {0}"
+  },
+  {
+    "id": "title_stem_f3ae93c4624b1b03_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^プロローグシナリオ([0-9]+)$",
+    "ko_format": "프롤로그 시나리오 {0}"
+  },
+  {
+    "id": "title_stem_595dfbbd58b6ee32_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^星を越えて癒やしをお届け！([0-9]+)$",
+    "ko_format": "별을 넘어 치유를 배달! {0}"
+  },
+  {
+    "id": "title_stem_64e339930ace5818_1cb47823c40f",
+    "endpoint": "/event_quest_main_index",
+    "paths": [
+      "event_quest_canvas.quest_list[*].stage_name"
+    ],
+    "source_regex": "^日帰り！雪と氷のファンタジー満喫旅([0-9]+)$",
+    "ko_format": "당일치기! 눈과 얼음의 판타지를 만끽하는 여행 {0}"
+  },
+  {
+    "id": "title_stem_6aac2afed20f3879_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^魂の輝きは宝石の如く([0-9]+)$",
+    "ko_format": "영혼의 빛은 보석과 같이 {0}"
+  },
+  {
+    "id": "title_stem_010396ee9a579a85_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^愛満開！和と【結束と隷属の機械】([0-9]+)$",
+    "ko_format": "사랑 만개! 화와 【결속과 예속의 기계】 {0}"
+  },
+  {
+    "id": "title_stem_bb9c72f0cd1bcd24_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^衝撃!!　実験用の森に潜む狂気の吸血鬼!!([0-9]+)$",
+    "ko_format": "충격!!　실험용 숲에 숨어 있는 광기의 흡혈귀!! {0}"
+  },
+  {
+    "id": "title_stem_d4ee308ab3687525_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^Anniversary！コズミック・ワンダーランド([0-9]+)$",
+    "ko_format": "Anniversary! 코즈믹 원더랜드 {0}"
+  },
+  {
+    "id": "title_stem_2f3a979960d69722_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^甘美な誘惑♥ショコラ・デイ([0-9]+)$",
+    "ko_format": "감미로운 유혹♥쇼콜라 데이 {0}"
+  },
+  {
+    "id": "title_stem_f4aefe9a089fe8dd_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^祭り囃子と夏の宇宙([0-9]+)$",
+    "ko_format": "축제 가락과 여름의 우주 {0}"
+  },
+  {
+    "id": "title_stem_20e4e4a2266c8177_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^サマータイム・バカンスループ([0-9]+)$",
+    "ko_format": "서머타임 바캉스 루프 {0}"
+  },
+  {
+    "id": "title_stem_06fac7499c64d3f8_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^星空じゃんぷ！あなたのもとへ！([0-9]+)$",
+    "ko_format": "별하늘 점프! 당신 곁으로! {0}"
+  },
+  {
+    "id": "title_stem_90a5f7bfb171b2d1_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^宙の波間で揺蕩う影([0-9]+)$",
+    "ko_format": "우주의 물결 사이로 일렁이는 그림자 {0}"
+  },
+  {
+    "id": "title_stem_9ae384450155f1f9_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^幼甘祭のあま～い罠([0-9]+)$",
+    "ko_format": "요칸사이의 달콤~한 함정 {0}"
+  },
+  {
+    "id": "title_stem_df9fbe58ad4e4561_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^突撃！ブライダルのWedding\\ Plan([0-9]+)$",
+    "ko_format": "돌격! 브라이덜의 Wedding Plan {0}"
+  },
+  {
+    "id": "title_stem_2b22f60024b977b2_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^夜ふかし少女の流れ星([0-9]+)$",
+    "ko_format": "밤새우는 소녀의 별똥별 {0}"
+  },
+  {
+    "id": "title_stem_4037379f005366f6_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^ちびっこサンタラグシェ降臨！？([0-9]+)$",
+    "ko_format": "꼬마 산타 라그셰 강림!? {0}"
+  },
+  {
+    "id": "title_stem_8c634c41c8b90202_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^星の海を越えて、かの船へ([0-9]+)$",
+    "ko_format": "별의 바다를 넘어, 그 배로 {0}"
+  },
+  {
+    "id": "title_stem_687632e200550167_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^幼甘祭のもっとx2あま～い罠([0-9]+)$",
+    "ko_format": "요칸사이의 더욱x2 달콤~한 함정 {0}"
+  },
+  {
+    "id": "title_stem_64e339930ace5818_25439378f1b1",
+    "endpoint": "/event_quest_main_index",
+    "paths": [
+      "event_quest_canvas.quest_list[*].conditions_name"
+    ],
+    "source_regex": "^日帰り！雪と氷のファンタジー満喫旅([0-9]+)$",
+    "ko_format": "당일치기! 눈과 얼음의 판타지를 만끽하는 여행 {0}"
+  },
+  {
+    "id": "title_stem_cca2dc46249fd35d_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^ようこそ！星立桜花女学院へ([0-9]+)$",
+    "ko_format": "어서 오세요! 성립 앵화 여학원에 {0}"
+  },
+  {
+    "id": "title_stem_8b8f9ca29823eec3_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^魔法学校優等生ジュリアの一日([0-9]+)$",
+    "ko_format": "마법학교 우등생 줄리아의 하루 {0}"
+  },
+  {
+    "id": "title_stem_a25e7a6d9b64997d_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^魔獣ヨーウィーからの挑戦状！([0-9]+)$",
+    "ko_format": "마수 요위의 도전장! {0}"
+  },
+  {
+    "id": "title_stem_38674cecd2176a11_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^イリアの中のBlackBox([0-9]+)$",
+    "ko_format": "일리아 안의 BlackBox {0}"
+  },
+  {
+    "id": "title_stem_94ed9fb892d7dc4d_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^星と砂糖のマリアージュ([0-9]+)$",
+    "ko_format": "별과 설탕의 마리아주 {0}"
+  },
+  {
+    "id": "title_stem_5c66be87e9625d11_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^神様と巫女の煤払い([0-9]+)$",
+    "ko_format": "신과 무녀의 연말 대청소 {0}"
+  },
+  {
+    "id": "title_stem_464a537c4757f8d5_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^今夜だけは、魔法を脱ぎ捨てて([0-9]+)$",
+    "ko_format": "오늘 밤만은, 마법을 벗어던지고 {0}"
+  },
+  {
+    "id": "title_stem_dbf35f86ddaa5ded_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^大怪盗セーヌ参上！！([0-9]+)$",
+    "ko_format": "대괴도 세느 등장!! {0}"
+  },
+  {
+    "id": "title_stem_89f00ce3af80ba0e_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^超特急！ワ～プ宅配便！([0-9]+)$",
+    "ko_format": "초특급! 워~프 택배편! {0}"
+  },
+  {
+    "id": "title_stem_18af1e465eb8d916_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^経験不問♥　派遣会社スクワッドファミリー([0-9]+)$",
+    "ko_format": "경력 무관♥　파견 회사 스쿼드 패밀리 {0}"
+  },
+  {
+    "id": "title_stem_edacb8f997a29ba2_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^宙の波間で揺蕩う影\\ プロローグ([0-9]+)$",
+    "ko_format": "우주의 물결 사이로 일렁이는 그림자 프롤로그 {0}"
+  },
+  {
+    "id": "title_stem_0ffd11d89a502a0d_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^魔と叡智の深淵([0-9]+)$",
+    "ko_format": "마법과 예지의 심연 {0}"
+  },
+  {
+    "id": "title_stem_68598f504f42dc71_848da4f1a4e9",
+    "endpoint": "/story_index",
+    "paths": [
+      "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    ],
+    "source_regex": "^全星必見！？最高級素材で１からチョコ作ってみた！([0-9]+)$",
+    "ko_format": "온 우주 필견!? 최고급 재료로 １부터 초콜릿을 만들어 봤다! {0}"
   }
 ]

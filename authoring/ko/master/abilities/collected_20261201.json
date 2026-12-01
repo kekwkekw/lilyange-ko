@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "3782b812d3f5ed37ffea873b80dc32cb0500257d8c257ff20fa239b61c184eef",
+      "source_jp": "被ダメージ後、敵味方全体の防御-5％。20ターン継続。重複可。",
+      "source_sha256": "dfc5c1a8af95821ac04bfdccd6740d0cee37698a30581231cdfbb2be1dbf56d0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10300400/level:1/effect_description"
+      ],
+      "translation_ko": "피해를 받은 후 적과 아군 전체의 방어-5％. 20턴 지속. 중첩 가능.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "20"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "collected_20261201:dfc5c1a8af95821ac04bfdccd6740d0cee37698a30581231cdfbb2be1dbf56d0"
+      ],
+      "observation_refs": [
+        "177f62bf6f9e6ea0f43df1abb6d514f855d1fc47d90244f45ceeaf69e5a69cd4",
+        "7821c61b933e786eb85dc1afbfa04a3b503900afd1c81edd96d57c7179459b71"
+      ]
+    },
+    {
+      "entry_id": "2e29d25a8020fd530e378a4017d002787d1a98eef92a245610be19a210f2f859",
+      "source_jp": "通常行動後、自身のデバフが5個以上の場合、自身に気絶効果。\n3ターン継続。",
+      "source_sha256": "83a737dbbe9a25f9407253d39508416509e6f8907a3d3af525444814d50186e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:10300100/level:1/effect_description"
+      ],
+      "translation_ko": "일반 행동 후 자신에게 걸린 디버프가 5개 이상이면 자신에게 기절 효과.\n3턴 지속.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "3"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "project_provisional",
+      "decision_refs": [
+        "collected_20261201:83a737dbbe9a25f9407253d39508416509e6f8907a3d3af525444814d50186e9"
+      ],
+      "observation_refs": [
+        "01d4f2c971f50dc06f1bc45af36dc553ffe2263fb66007107fcb25c7dd8baa42",
+        "64fe38c6de5b4a1f9402b0fcb18db068836eea36fe134d2edd0f8148441cc978",
+        "fa10e3a603a51b9846d0c3c7c7387893d4a997b439fa18e213c83e9b12181ae8"
+      ]
+    }
+  ]
+}
