@@ -4,7 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.5.6", "LilyAndroid")]
+[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.5.11", "LilyAndroid")]
 [assembly: MelonGame]
 
 namespace LilyMod
@@ -32,8 +32,8 @@ namespace LilyMod
                 if (LilytransStore.Config.TargetFrameRate > 0)
                     UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
                 if (LilytransStore.Config.EnableAuthCapture)
-                    Log.Msg($"[LILY-CAPTURE] Sanitized auth master capture ENABLED -> {AuthCapture.CaptureDir}");
-                Log.Msg("[LILY] Initialization complete (v0.5.6).");
+                    Log.Msg($"[LILY-CAPTURE] Sanitized auth capture ENABLED (mode={LilytransStore.Config.CaptureMode}) -> {AuthCapture.CaptureDir}");
+                Log.Msg("[LILY] Initialization complete (v0.5.11).");
             }
             catch (Exception ex)
             {
@@ -241,7 +241,7 @@ namespace LilyMod
                     if (LilytransStore.TryTranslateScenario(scriptName, lineIndex, inlineIndex, text, playerName, out var ko))
                     {
                         text = ko;
-                        if (_naniLogCount < 20)
+                        if (_naniLogCount < LilytransStore.Config.MaxDebugLogs)
                         {
                             _naniLogCount++;
                             LilyModCore.Log?.Msg($"[LILY-NANI] [{scriptName}:{lineIndex}:{inlineIndex}] -> {ko}");
@@ -430,7 +430,7 @@ namespace LilyMod
             {
                 if (Uri.TryCreate(url, UriKind.Absolute, out var uri))
                 {
-                    string path = uri.AbsolutePath;
+                    string path = uri.AbsolutePath.TrimEnd('/');
                     // Handle paths like /api/quest_detail or /quest_detail -> last segment "/quest_detail"
                     int lastSlash = path.LastIndexOf('/');
                     return lastSlash >= 0 ? path.Substring(lastSlash) : "/" + path;
@@ -438,7 +438,7 @@ namespace LilyMod
             }
             catch { }
             int q = url.IndexOf('?');
-            string clean = q >= 0 ? url.Substring(0, q) : url;
+            string clean = (q >= 0 ? url.Substring(0, q) : url).TrimEnd('/');
             int ls = clean.LastIndexOf('/');
             return ls >= 0 ? clean.Substring(ls) : "/" + clean;
         }
@@ -446,11 +446,16 @@ namespace LilyMod
         private static bool IsBlockedEndpoint(string ep)
         {
             if (string.IsNullOrEmpty(ep)) return true;
-            return ep.Equals("/user_chars", StringComparison.OrdinalIgnoreCase)
-                || ep.IndexOf("character_data", StringComparison.OrdinalIgnoreCase) >= 0
+            // Keep auth/session and character-save integrity endpoints strictly untouched.
+            return ep.IndexOf("character_data", StringComparison.OrdinalIgnoreCase) >= 0
                 || ep.IndexOf("VerifyCharData", StringComparison.OrdinalIgnoreCase) >= 0
-                || ep.IndexOf("login", StringComparison.OrdinalIgnoreCase) >= 0 && ep.IndexOf("loginpass", StringComparison.OrdinalIgnoreCase) < 0
+                || (ep.IndexOf("login", StringComparison.OrdinalIgnoreCase) >= 0 && ep.IndexOf("loginpass", StringComparison.OrdinalIgnoreCase) < 0)
                 || ep.IndexOf("create_session", StringComparison.OrdinalIgnoreCase) >= 0;
+        }
+
+        private static bool IsTranslationBlockedEndpoint(string ep)
+        {
+            return ep.Equals("/user_chars", StringComparison.OrdinalIgnoreCase);
         }
 
         private static void GetDataCorotinePrefix(string url, Il2CppSystem.Collections.Generic.Dictionary<string, string> param, ref Il2CppSystem.Action<string> onSuccess)
@@ -461,8 +466,8 @@ namespace LilyMod
                 string ep = ExtractEndpoint(url);
                 if (IsBlockedEndpoint(ep)) return;
 
-                bool shouldTranslate = LilytransStore.ShouldTranslateApi(ep);
-                bool shouldCapture = AuthCapture.ShouldCapture(ep);
+                bool shouldTranslate = !IsTranslationBlockedEndpoint(ep) && LilytransStore.ShouldTranslateApi(ep);
+                bool shouldCapture = AuthCapture.IsGameRequest(url) && AuthCapture.ShouldCapture(ep);
                 if (!shouldTranslate && !shouldCapture) return;
 
                 System.Collections.Generic.Dictionary<string,string> captureSelectors = null;
@@ -489,7 +494,7 @@ namespace LilyMod
                             if (shouldTranslate)
                             {
                                 finalResp = LilytransStore.TranslateApiJson(ep, resp) ?? resp;
-                                if (!ReferenceEquals(finalResp, resp) && finalResp != resp && _apiLogCount < 20)
+                                if (!ReferenceEquals(finalResp, resp) && finalResp != resp && _apiLogCount < LilytransStore.Config.MaxDebugLogs)
                                 {
                                     _apiLogCount++;
                                     LilyModCore.Log?.Msg($"[LILY-API #{_apiLogCount}] Translated endpoint '{ep}' ({resp.Length} -> {finalResp.Length} chars)");

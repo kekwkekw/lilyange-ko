@@ -507,7 +507,8 @@ namespace LilyMod
 
         private static void LogHit(string source, string original, string translated)
         {
-            if (LoggedHits.Count >= MaxLoggedHits || !LoggedHits.Add(original))
+            int limit = LilytransStore.Config?.MaxDebugLogs ?? 200;
+            if (LoggedHits.Count >= limit || !LoggedHits.Add(original))
                 return;
 
             LilytransStore.Log.Msg($"[LILY-UI] ({source}) \"{original}\" -> \"{translated}\"");

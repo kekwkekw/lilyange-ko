@@ -25,6 +25,8 @@ namespace LilyMod
         public bool EnableScenarioTranslation { get; set; } = true;
         public bool EnableImageTranslation { get; set; } = true;
         public bool EnableAuthCapture { get; set; } = false;
+        public string CaptureMode { get; set; } = "broad";          // "broad" (all non-auth endpoints, PII-stripped) or "strict" (7-endpoint policy)
+        public int MaxDebugLogs { get; set; } = 200;
         public int TargetFrameRate { get; set; } = 0;
 
         // Network stability (Addressables AssetBundle timeout/retry/concurrency)
@@ -189,6 +191,8 @@ namespace LilyMod
                         EnableScenarioTranslation = GetBool(root, "EnableScenarioTranslation", true),
                         EnableImageTranslation = GetBool(root, "EnableImageTranslation", true),
                         EnableAuthCapture = GetBool(root, "EnableAuthCapture", false),
+                        CaptureMode = GetStr(root, "CaptureMode", "broad"),
+                        MaxDebugLogs = GetInt(root, "MaxDebugLogs", 200),
                         TargetFrameRate = GetInt(root, "TargetFrameRate", 0),
                         EnableNetworkStabilityPatch = GetBool(root, "EnableNetworkStabilityPatch", true),
                         AssetBundleTimeoutSeconds = GetInt(root, "AssetBundleTimeoutSeconds", 30),
@@ -228,6 +232,8 @@ namespace LilyMod
                     w.WriteBoolean("EnableScenarioTranslation", Config.EnableScenarioTranslation);
                     w.WriteBoolean("EnableImageTranslation", Config.EnableImageTranslation);
                     w.WriteBoolean("EnableAuthCapture", Config.EnableAuthCapture);
+                    w.WriteString("CaptureMode", Config.CaptureMode);
+                    w.WriteNumber("MaxDebugLogs", Config.MaxDebugLogs);
                     w.WriteNumber("TargetFrameRate", Config.TargetFrameRate);
                     w.WriteBoolean("EnableNetworkStabilityPatch", Config.EnableNetworkStabilityPatch);
                     w.WriteNumber("AssetBundleTimeoutSeconds", Config.AssetBundleTimeoutSeconds);
@@ -299,7 +305,10 @@ namespace LilyMod
             try
             {
                 string baseUrl = Config.CdnBaseUrl.TrimEnd('/');
-                using var manifestReq = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl}/manifest.json");
+                // raw.githubusercontent.com advertises a short shared-cache lifetime. A unique
+                // manifest query avoids receiving the previous deployment during that window.
+                string manifestNonce = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();
+                using var manifestReq = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl}/manifest.json?v={manifestNonce}");
                 manifestReq.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
                 using var manifestResp = await Http.SendAsync(manifestReq).ConfigureAwait(false);
                 manifestResp.EnsureSuccessStatusCode();
@@ -325,7 +334,8 @@ namespace LilyMod
                             continue;
                     }
 
-                    byte[] bytes = await Http.GetByteArrayAsync($"{baseUrl}/{relPath}").ConfigureAwait(false);
+                    byte[] bytes = await Http.GetByteArrayAsync(
+                        $"{baseUrl}/{relPath}?sha={Uri.EscapeDataString(expectedSha ?? "")}").ConfigureAwait(false);
                     if (!string.IsNullOrEmpty(expectedSha) &&
                         !string.Equals(Sha256BytesHex(bytes), expectedSha, StringComparison.OrdinalIgnoreCase))
                     {
@@ -391,7 +401,10 @@ namespace LilyMod
                 if (!ReferenceEquals(trimmed, norm) && trimmed.Length > 0 && apiCross.TryGetValue(trimmed, out ko)) return true;
             }
 
-            if (TryTranslateUiRules(trimmed, out ko) || TryTranslateUiPattern(trimmed, out ko))
+            // Asset-backed UI labels can bypass the translated API response. Reuse only
+            // complete registered leaf rules, with the same ambiguity/withheld guards.
+            if ((trimmed.Length <= 8192 && ContainsJapanese(trimmed) && TryTranslateUiLabel(trimmed, out ko)) ||
+                TryTranslateUiRules(trimmed, out ko) || TryTranslateUiPattern(trimmed, out ko))
                 return true;
 
             // Serialized rich text may wrap independently translated labels in formatting tags.

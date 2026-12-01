@@ -147,7 +147,9 @@ namespace LilyMod
                 string json = File.Exists(catalogPath) ? File.ReadAllText(catalogPath, Encoding.UTF8) : null;
                 if (json == null || !string.Equals(LilytransStore.Sha256FileHex(catalogPath), expectedCatalogSha, StringComparison.OrdinalIgnoreCase))
                 {
-                    using var req = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl.TrimEnd('/')}/translations/ko/images.json");
+                    using var req = new HttpRequestMessage(
+                        HttpMethod.Get,
+                        $"{baseUrl.TrimEnd('/')}/translations/ko/images.json?sha={Uri.EscapeDataString(expectedCatalogSha)}");
                     req.Headers.CacheControl = new CacheControlHeaderValue { NoCache = true };
                     using var resp = await client.SendAsync(req).ConfigureAwait(false);
                     resp.EnsureSuccessStatusCode();
@@ -176,7 +178,9 @@ namespace LilyMod
                         {
                             return;
                         }
-                        using var req = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl.TrimEnd('/')}/translations/ko/{entry.File}");
+                        using var req = new HttpRequestMessage(
+                            HttpMethod.Get,
+                            $"{baseUrl.TrimEnd('/')}/translations/ko/{entry.File}?sha={Uri.EscapeDataString(entry.Sha256 ?? "")}");
                         req.Headers.CacheControl = new CacheControlHeaderValue { NoCache = true };
                         using var resp = await client.SendAsync(req, ct).ConfigureAwait(false);
                         resp.EnsureSuccessStatusCode();
