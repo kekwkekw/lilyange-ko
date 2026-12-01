@@ -37,6 +37,7 @@ namespace LilyMod
         private static readonly Dictionary<string, Sprite> Sprites = new(StringComparer.Ordinal);
         private static readonly HashSet<int> OwnObjects = new();
         private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
+        private static readonly HashSet<string> UrlMisses = new(StringComparer.Ordinal);
         private static string LoadedCatalogSha;
         private static readonly Dictionary<string, ImageEntry> PhraseGroups = new(StringComparer.Ordinal);
 
@@ -316,6 +317,13 @@ namespace LilyMod
                     harmony.Patch(method, prefix: new HarmonyMethod(typeof(ImagePatch), nameof(LoadTexture2DUrlPrefix)));
                     count++;
                 }
+                else if (method.Name == "LoadTexture" && args.Length == 4 &&
+                         args[0].ParameterType == typeof(GameObject) && args[1].ParameterType == typeof(string) &&
+                         args[2].ParameterType == typeof(Il2CppSystem.Action))
+                {
+                    harmony.Patch(method, prefix: new HarmonyMethod(typeof(ImagePatch), nameof(LoadTextureUrlPrefix)));
+                    count++;
+                }
             }
             LilytransStore.Log?.Msg($"[LILY-IMG] URL image hooks registered: {count}.");
         }
@@ -323,7 +331,23 @@ namespace LilyMod
         private static Texture2D UrlReplacement(string url)
         {
             if (Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || string.IsNullOrEmpty(url)) return null;
-            try { return LoadTexture(UrlKey(url)); }
+            try
+            {
+                string key = UrlKey(url);
+                var result = LoadTexture(key);
+                if (result == null && Uri.TryCreate(url, UriKind.Absolute, out var uri) &&
+                    !string.IsNullOrEmpty(uri.Query))
+                {
+                    // The game appends a build revision such as ?2606161000 to every public image.
+                    // Prefer a revision-specific catalog entry when present, then fall back to the
+                    // canonical path used by the authoring catalog.
+                    result = LoadTexture("url:" + uri.GetLeftPart(UriPartial.Path));
+                }
+                if (result == null && url.IndexOf("/img/", StringComparison.OrdinalIgnoreCase) >= 0 &&
+                    UrlMisses.Count < 40 && UrlMisses.Add(key))
+                    LilytransStore.Log?.Msg($"[LILY-IMG] URL miss: {url}");
+                return result;
+            }
             catch (Exception ex)
             {
                 LilytransStore.Log?.Warning($"[LILY-IMG] URL replacement unavailable: {ex.Message}");
@@ -352,6 +376,75 @@ namespace LilyMod
         private static bool LoadTexture2DUrlPrefix(string __1, Il2CppSystem.Action<Texture2D> __2)
         {
             return GetTexture2DUrlPrefix(__1, __2);
+        }
+
+        private static bool LoadTextureUrlPrefix(GameObject __0, string __1, Il2CppSystem.Action __2)
+        {
+            if (__0 == null) return true;
+            var replacement = UrlReplacement(__1);
+            if (replacement == null) return true;
+            try
+            {
+                bool applied = false;
+                var raw = __0.GetComponent<RawImage>();
+                if (raw != null)
+                {
+                    raw.texture = replacement;
+                    applied = true;
+                }
+
+                var image = __0.GetComponent<Image>();
+                if (image != null)
+                {
+                    string spriteKey = replacement.name + ":full";
+                    if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
+                    {
+                        sprite = Sprite.Create(
+                            replacement,
+                            new Rect(0, 0, replacement.width, replacement.height),
+                            new Vector2(0.5f, 0.5f));
+                        sprite.name = replacement.name;
+                        Object.DontDestroyOnLoad(sprite);
+                        Sprites[spriteKey] = sprite;
+                        OwnObjects.Add(sprite.GetInstanceID());
+                    }
+                    image.sprite = sprite;
+                    applied = true;
+                }
+
+                var renderer = __0.GetComponent<SpriteRenderer>();
+                if (renderer != null)
+                {
+                    string spriteKey = replacement.name + ":renderer";
+                    if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
+                    {
+                        sprite = Sprite.Create(
+                            replacement,
+                            new Rect(0, 0, replacement.width, replacement.height),
+                            new Vector2(0.5f, 0.5f));
+                        sprite.name = replacement.name;
+                        Object.DontDestroyOnLoad(sprite);
+                        Sprites[spriteKey] = sprite;
+                        OwnObjects.Add(sprite.GetInstanceID());
+                    }
+                    renderer.sprite = sprite;
+                    applied = true;
+                }
+
+                if (!applied)
+                {
+                    LilytransStore.Log?.Warning($"[LILY-IMG] LoadTexture target has no supported renderer: {__0.name} ({__1})");
+                    return true;
+                }
+
+                __2?.Invoke();
+                return false;
+            }
+            catch (Exception ex)
+            {
+                LilytransStore.Log?.Warning($"[LILY-IMG] LoadTexture replacement failed: {ex.Message}");
+                return true;
+            }
         }
 
         private static Sprite TranslateSprite(Sprite original)
