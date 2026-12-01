@@ -254,7 +254,7 @@
       "story_canvas.eventchapter_list[*].story_list[*].story_name"
     ],
     "source_regex": "^ぷにぷに番付～最強リリアン決定戦～([0-9]+)$",
-    "ko_format": "푸니푸니 순위전 ~최강 릴리안 결정전~ {0}"
+    "ko_format": "푸니푸니 순위전 ~최강 리리안 결정전~ {0}"
   },
   {
     "id": "title_stem_8ef7a54d80848651_7027584e6698",
@@ -542,7 +542,7 @@
       "story_canvas.eventchapter_list[*].story_list[*].story_name"
     ],
     "source_regex": "^驚異の獣人パワー！？ケットの爆走体力テスト([0-9]+)$",
-    "ko_format": "경이로운 수인 파워!? 켓의 폭주 체력 테스트 {0}"
+    "ko_format": "경이로운 수인 파워!? 케트의 폭주 체력 테스트 {0}"
   },
   {
     "id": "title_stem_3724d8f00e6d0786_848da4f1a4e9",
@@ -963,7 +963,10 @@
       "*"
     ],
     "source_regex": "^(.{1,300})をクリアすると開放されます。$",
-    "ko_format": "{0} 클리어 시 개방됩니다."
+    "ko_format": "{0} 클리어 시 개방됩니다.",
+    "translate_captures": [
+      0
+    ]
   },
   {
     "id": "ui_confirm_story_unlock",
@@ -973,7 +976,10 @@
       "*"
     ],
     "source_regex": "^「(.{1,300})」を解放しますか[？?]$",
-    "ko_format": "「{0}」을 개방할까요?"
+    "ko_format": "「{0}」 개방할까요?",
+    "translate_captures": [
+      0
+    ]
   },
   {
     "id": "ui_remaining_count",

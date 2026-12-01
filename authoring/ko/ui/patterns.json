@@ -1065,7 +1065,10 @@
     ],
     "source_regex": "^(.{1,300})をクリアすると開放されます。$",
     "ko_format": "{0} 클리어 시 개방됩니다.",
-    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels.",
+    "translate_captures": [
+      0
+    ]
   },
   {
     "id": "ui_confirm_story_unlock",
@@ -1075,8 +1078,11 @@
       "*"
     ],
     "source_regex": "^「(.{1,300})」を解放しますか[？?]$",
-    "ko_format": "「{0}」을 개방할까요?",
-    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels."
+    "ko_format": "「{0}」 개방할까요?",
+    "basis": "Observed A90 menu display; UI-only whole-string rule, preserves captured numbers/labels.",
+    "translate_captures": [
+      0
+    ]
   },
   {
     "id": "ui_remaining_count",

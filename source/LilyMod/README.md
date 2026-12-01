@@ -11,3 +11,13 @@ The result is `bin/Release/net10.0/LilyMod.dll`. Back up the installed DLL/confi
 For online updates, `UserData/LilyMod/config.json` should use `CdnBaseUrl=https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main`. An existing `UserData/LilyMod/cdn/` directory is an intentional local override; archive it outside that path when restoring normal CDN operation. Cached translations remain usable on a network failure.
 
 0.5.2 removes the unused ui_scoped download and excludes conflicting translations from cross-endpoint fallback. The existing endpoint/path mappings and scenario source guards remain in effect.
+
+UI templates may opt in to translating captured labels with `translate_captures: [0]`, where zero refers to `{0}` / regex group 1. The unlock templates use this for known story and quest titles. The runtime resolves exact registered labels and unambiguous numeric title rules without recursively applying label templates. Unknown, withheld, or conflicting titles retain the original whole message. Older clients ignore this optional field, so the captured-title fix requires the rebuilt `LilyMod.dll` as well as the regenerated CDN templates.
+
+Run the isolated runtime regression checks with the .NET 9 SDK or later:
+
+```powershell
+dotnet run --project ../../tools/runtime_ui_tests/RuntimeUiTests.csproj -- <repository-or-generated-cdn-root> <result-json>
+```
+
+The harness compiles the production cache source with logging/image host stubs. It does not replace an Android game smoke test.

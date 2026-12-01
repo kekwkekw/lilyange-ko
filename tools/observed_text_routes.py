@@ -145,7 +145,11 @@ def compile_patterns(root,entries):
         if matches:
             original=rule['source_regex'].removeprefix('^')
             rule['source_regex']='^(?!(?:'+'|'.join(re.escape(s) for s in matches)+')$)'+original
-        re.compile(rule['source_regex'])
-        # Metadata stays in authoring; the runtime only receives its existing contract.
-        result.append({k:v for k,v in rule.items() if k in ('id','endpoint','method','paths','source_regex','ko_format')})
+        compiled=re.compile(rule['source_regex'])
+        captures=rule.get('translate_captures',[])
+        if 'translate_captures' in rule and (rule.get('method')!='UI' or not isinstance(captures,list) or
+                                            any(type(i) is not int or i<0 or i>=compiled.groups for i in captures)):
+            raise ValueError('Invalid translated UI capture indexes')
+        # The optional capture indexes are understood by the updated runtime; older clients ignore them.
+        result.append({k:v for k,v in rule.items() if k in ('id','endpoint','method','paths','source_regex','ko_format','translate_captures')})
     return result

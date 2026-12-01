@@ -64,6 +64,7 @@ namespace LilyMod
         public string SourceRegex;
         public string KoFormat;
         public Regex CompiledRegex;
+        public int[] TranslateCaptures = Array.Empty<int>();
     }
 
     public static class LilytransStore
@@ -427,13 +428,68 @@ namespace LilyMod
                 {
                     var match = rule.CompiledRegex.Match(source);
                     if (!match.Success || match.Index != 0 || match.Length != source.Length) continue;
-                    ko = FormatRegexTemplate(match, rule.KoFormat);
+                    Dictionary<int, string> captures = null;
+                    bool unresolved = false;
+                    foreach (int index in rule.TranslateCaptures)
+                    {
+                        if (index < 0 || index >= match.Groups.Count - 1) { unresolved = true; break; }
+                        string label = match.Groups[index + 1].Value;
+                        if (!ContainsJapanese(label)) continue;
+                        if (!TryTranslateUiLabel(label, out string labelKo)) { unresolved = true; break; }
+                        captures ??= new Dictionary<int, string>();
+                        captures[index] = labelKo;
+                    }
+                    // Unknown or withheld titles retain the original whole message.
+                    if (unresolved) continue;
+                    ko = FormatRegexTemplate(match, rule.KoFormat, captures);
                     if (ko != source) return true;
                 }
                 catch (RegexMatchTimeoutException) { }
             }
             ko = null;
             return false;
+        }
+
+        private static bool TryTranslateUiLabel(string source, out string ko)
+        {
+            ko = null;
+            string label = source.Replace("\r\n", "\n").Trim();
+            if (_ui.TryGetValue(label, out ko) || _names.TryGetValue(label, out ko) ||
+                (_apiCrossFallback != null && _apiCrossFallback.TryGetValue(label, out ko)))
+                return !ContainsJapanese(ko);
+
+            // Only registered, complete leaf rules are eligible. No recursive UI calls.
+            string normalized = NormalizeFullWidthDigits(label);
+            string candidate = null;
+            foreach (var rules in _apiTemplates.Values)
+            foreach (var rule in rules)
+            {
+                bool titleRule = rule.Id != null &&
+                    (rule.Id.StartsWith("title_stem_", StringComparison.Ordinal) ||
+                     rule.Id.StartsWith("main_quest_", StringComparison.Ordinal) ||
+                     rule.Id.StartsWith("event_stage_", StringComparison.Ordinal) ||
+                     rule.Id.StartsWith("date_story_number_", StringComparison.Ordinal) ||
+                     rule.Id.StartsWith("h_story_number_", StringComparison.Ordinal));
+                if (rule.CompiledRegex == null || rule.TranslateCaptures.Length != 0 ||
+                    (rule.Method != "UI" && !titleRule)) continue;
+                try
+                {
+                    var match = rule.CompiledRegex.Match(normalized);
+                    if (!match.Success || match.Index != 0 || match.Length != normalized.Length) continue;
+                    bool numericLabel = true;
+                    for (int i = 1; i < match.Groups.Count; i++)
+                        if (ContainsJapanese(match.Groups[i].Value) || ContainsHangul(match.Groups[i].Value))
+                        { numericLabel = false; break; }
+                    if (!numericLabel) continue;
+                    string translated = FormatRegexTemplate(match, rule.KoFormat);
+                    if (ContainsJapanese(translated)) continue;
+                    if (candidate != null && candidate != translated) return false;
+                    candidate = translated;
+                }
+                catch (RegexMatchTimeoutException) { }
+            }
+            ko = candidate;
+            return ko != null;
         }
 
         private static readonly Regex RxPartChapter = new Regex(@"^(\d+)部(\d+)章(?:\s*(.+))?$", RegexOptions.Compiled);
@@ -852,21 +908,21 @@ namespace LilyMod
             }
         }
 
-        private static string FormatRegexTemplate(Match match, string format)
+        private static string FormatRegexTemplate(Match match, string format, IReadOnlyDictionary<int, string> captures = null)
         {
             if (string.IsNullOrEmpty(format)) return match.Value;
 
             // Support Python/JSON style {0}, {1}, {2}... mapping to regex capture groups 1, 2, 3...
             if (format.IndexOf('{') >= 0)
             {
-                string result = format;
-                for (int g = 1; g < match.Groups.Count; g++)
+                // Replace tokens once so a literal {n} inside a label is never evaluated again.
+                return Regex.Replace(format, @"\{([0-9]+)\}", token =>
                 {
-                    string token = "{" + (g - 1) + "}";
-                    if (result.IndexOf(token, StringComparison.Ordinal) >= 0)
-                        result = result.Replace(token, match.Groups[g].Value);
-                }
-                return result;
+                    if (!int.TryParse(token.Groups[1].Value, out int index) || index >= match.Groups.Count - 1)
+                        return token.Value;
+                    if (captures != null && captures.TryGetValue(index, out string translated)) return translated;
+                    return match.Groups[index + 1].Value;
+                });
             }
 
             // Standard .NET regex replacement syntax ($1, $2...)
@@ -1357,6 +1413,13 @@ namespace LilyMod
                     else
                     {
                         rule.Paths = Array.Empty<string>();
+                    }
+                    if (rule.Method == "UI" && el.TryGetProperty("translate_captures", out var tc) && tc.ValueKind == JsonValueKind.Array)
+                    {
+                        var indexes = new List<int>();
+                        foreach (var value in tc.EnumerateArray())
+                            if (value.TryGetInt32(out int index)) indexes.Add(index);
+                        rule.TranslateCaptures = indexes.ToArray();
                     }
                     if (!string.IsNullOrEmpty(rule.SourceRegex))
                     {

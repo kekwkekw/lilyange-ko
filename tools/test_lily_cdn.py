@@ -114,4 +114,21 @@ class AuthoringTest(unittest.TestCase):
   doc['fragments']['1:0']['t']='공격력 20% 상승';c.write(self.root/rel,doc)
   with self.assertRaisesRegex(ValueError,'protected'):c.compile_cdn(self.root,self.base/'bad')
 
+ def test_ui_label_capture_contract_survives_build(self):
+  rule={'id':'ui_confirm_story_unlock','endpoint':'/__ui','method':'UI','paths':['*'],'source_regex':'^「(.+)」を解放しますか？$','ko_format':'「{0}」 개방할까요?','translate_captures':[0],'basis':'reviewed context'}
+  c.write(self.root/'authoring/ko/ui/patterns.json',[rule])
+  c.compile_cdn(self.root,self.base/'labels')
+  result=c.read(self.base/'labels/translations/ko/api_templates.json')[0]
+  self.assertEqual(result['translate_captures'],[0])
+  self.assertEqual(result['ko_format'],'「{0}」 개방할까요?')
+  self.assertNotIn('basis',result)
+
+ def test_ui_label_capture_rejects_invalid_group_and_scope(self):
+  from observed_text_routes import compile_patterns
+  for indexes,method in [([-1],'UI'),([1],'UI'),(['0'],'UI'),({},'UI'),([0],'GET')]:
+   rule={'id':'label','endpoint':'/__ui','method':method,'paths':['*'],'source_regex':'^「(.+)」$','ko_format':'「{0}」','translate_captures':indexes}
+   c.write(self.root/'authoring/ko/ui/patterns.json',[rule])
+   with self.subTest(indexes=indexes,method=method),self.assertRaisesRegex(ValueError,'capture'):
+    compile_patterns(self.root,{})
+
 if __name__=='__main__':unittest.main()
