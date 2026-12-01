@@ -1,4 +1,3421 @@
 {
   "schema": 1,
-  "images": {}
+  "images": {
+    "phrase:Equipment_Breaking the upper limit": {
+      "kind": "phrase",
+      "name": "Equipment_Breaking the upper limit",
+      "width": 576,
+      "height": 95,
+      "file": "images/assembly_equipment_limit.png",
+      "sha256": "a12d5c8b858a0f661106413203137100d0235d55141a132a89a82a589620c516",
+      "bytes": 64304,
+      "children": [
+        "RankUp_Font_Kyou",
+        "RankUp_Font_Ka",
+        "RankUp_Font_Gen",
+        "RankUp_Font_Kai",
+        "RankUp_Font_Totsu",
+        "RankUp_Font_Pa",
+        "RankUp_Font_ExMark"
+      ],
+      "bounds": [
+        -253,
+        0,
+        323,
+        95
+      ]
+    },
+    "phrase:Player_Rank_Up": {
+      "kind": "phrase",
+      "name": "Player_Rank_Up",
+      "width": 781,
+      "height": 72,
+      "file": "images/assembly_player_rank_up.png",
+      "sha256": "f13f3a093be14a092acdd09132d20cca7bdcb25aad40586c8afdef43449737ca",
+      "bytes": 68261,
+      "children": [
+        "RankUp_Font_Pu (1)",
+        "RankUp_Font_Re",
+        "RankUp_Font_I",
+        "RankUp_Font_Ya",
+        "RankUp_Font_EmDash",
+        "RankUp_Font_Ra",
+        "RankUp_Font_NN",
+        "RankUp_Font_Ku",
+        "RankUp_Font_A",
+        "RankUp_Font_Tsu",
+        "RankUp_Font_Pu (2)",
+        "RankUp_Font_ExMark"
+      ],
+      "bounds": [
+        -388,
+        0,
+        393,
+        72
+      ]
+    },
+    "phrase:Quest_Skip": {
+      "kind": "phrase",
+      "name": "Quest_Skip",
+      "width": 427,
+      "height": 74,
+      "file": "images/assembly_skip_complete.png",
+      "sha256": "8a6553ed6b9bdebacd9d459fee112a24787ba150311b69268ff20b03430a19d8",
+      "bytes": 32602,
+      "children": [
+        "RankUp_Font_Su",
+        "RankUp_Font_Ki",
+        "RankUp_Font_Tsu",
+        "RankUp_Font_Pu",
+        "RankUp_Font_Kan",
+        "RankUp_Font_Ryou",
+        "RankUp_Font_ExMark"
+      ],
+      "bounds": [
+        -222,
+        0,
+        205,
+        74
+      ]
+    },
+    "phrase:UserRank_LvDown_PopUp": {
+      "kind": "phrase",
+      "name": "UserRank_LvDown_PopUp",
+      "width": 486,
+      "height": 72,
+      "file": "images/assembly_rank_down.png",
+      "sha256": "e08db617461b2e1d2af2c828cb93181acfddb5dd0384b9f5b826e9d796c10eb1",
+      "bytes": 38602,
+      "children": [
+        "RankDown_Font_Ra",
+        "RankDown_Font_NN (1)",
+        "RankDown_Font_Ku",
+        "RankDown_Font_Da",
+        "RankDown_Font_U",
+        "RankDown_Font_NN (2)",
+        "RankDown_Font_Dot (1)",
+        "RankDown_Font_Dot (2)",
+        "RankDown_Font_Dot (3)"
+      ],
+      "bounds": [
+        -202,
+        -198,
+        284,
+        -126
+      ]
+    },
+    "phrase:UserRank_LvUp_PopUp": {
+      "kind": "phrase",
+      "name": "UserRank_LvUp_PopUp",
+      "width": 431,
+      "height": 72,
+      "file": "images/assembly_rank_up.png",
+      "sha256": "88d9bea59d8c5258fb7279d1cfe5feb7aa3e45143d61ee048213355fc4a1fe3b",
+      "bytes": 32511,
+      "children": [
+        "RankUp_Font_Ra",
+        "RankUp_Font_NN",
+        "RankUp_Font_Ku",
+        "RankUp_Font_A",
+        "RankUp_Font_Tsu",
+        "RankUp_Font_Pu",
+        "RankUp_Font_ExMark"
+      ],
+      "bounds": [
+        -202,
+        -198,
+        229,
+        -126
+      ]
+    },
+    "sprite:Anivlogo:960x307": {
+      "kind": "sprite",
+      "name": "Anivlogo",
+      "width": 960,
+      "height": 307,
+      "file": "images/9bb0bb7684ee.png",
+      "sha256": "f7a6a7683149b4ec1e338232581f217d5287ce0ccac720e96ef117deef0bc2e1",
+      "bytes": 319049
+    },
+    "sprite:Arena _ranking_window:550x592": {
+      "kind": "sprite",
+      "name": "Arena _ranking_window",
+      "width": 550,
+      "height": 592,
+      "file": "images/0169be1c36b3.png",
+      "sha256": "f8903176a2b991f31dbeaa5b6e5cf50d42d24574098dc3e15fe0d9cbaa769889",
+      "bytes": 42457
+    },
+    "sprite:ArenaFormation_save_button:182x63": {
+      "kind": "sprite",
+      "name": "ArenaFormation_save_button",
+      "width": 182,
+      "height": 63,
+      "file": "images/23031fe03158.png",
+      "sha256": "d71264460050a5a13cf061eeb84f4fb94b5177d217e4c85b1ca6f8edc0fc2fd5",
+      "bytes": 21548
+    },
+    "sprite:Arena_logo:481x194": {
+      "kind": "sprite",
+      "name": "Arena_logo",
+      "width": 481,
+      "height": 194,
+      "file": "images/680086e3111a.png",
+      "sha256": "6a64f01455b2d7375487c6dfd18ec7afc3a52547aa095a073de21f9159e6ba62",
+      "bytes": 113121
+    },
+    "sprite:Arena_ranking_button:144x89": {
+      "kind": "sprite",
+      "name": "Arena_ranking_button",
+      "width": 144,
+      "height": 89,
+      "file": "images/bb57e7e9dee4.png",
+      "sha256": "ee06565b6bc6068a2c7b1b2f77a940f6aa4702d73185c5cfb62652fd4f11e40a",
+      "bytes": 20110
+    },
+    "sprite:Beginner_Quest_lobby_event_period:409x47": {
+      "kind": "sprite",
+      "name": "Beginner_Quest_lobby_event_period",
+      "width": 409,
+      "height": 47,
+      "file": "images/50c5918685ad.png",
+      "sha256": "93e1b9f08e8287b6cc9d35d3441b2265bb47da60ee654b2ff7c68becdd7d14b6",
+      "bytes": 21194
+    },
+    "sprite:CT_cosmostower_logo:418x136": {
+      "kind": "sprite",
+      "name": "CT_cosmostower_logo",
+      "width": 418,
+      "height": 136,
+      "file": "images/d3d837ea7a31.png",
+      "sha256": "599e18765287311ef2432ab4774c38e974944749d12207120ef3fce361def6bc",
+      "bytes": 64280
+    },
+    "sprite:CT_defendertower_logo:418x136": {
+      "kind": "sprite",
+      "name": "CT_defendertower_logo",
+      "width": 418,
+      "height": 136,
+      "file": "images/0a67cfb0e80a.png",
+      "sha256": "8cad2075175417e1b876fdb6ffe26530576067ded6243c46e2067eb699141bb3",
+      "bytes": 62046
+    },
+    "sprite:CT_magiciantower_logo:418x136": {
+      "kind": "sprite",
+      "name": "CT_magiciantower_logo",
+      "width": 418,
+      "height": 136,
+      "file": "images/57fed041b439.png",
+      "sha256": "01af7b239006a935b48276c3972c2820be563ffb5e7ece928cb6b3a61cf61584",
+      "bytes": 66486
+    },
+    "sprite:CT_shootertower_logo:418x136": {
+      "kind": "sprite",
+      "name": "CT_shootertower_logo",
+      "width": 418,
+      "height": 136,
+      "file": "images/9405a47feb33.png",
+      "sha256": "d5ef43c0d8bc0bebb6d8790b9201b19d9e8cef1639196c433f529a707c7655db",
+      "bytes": 63553
+    },
+    "sprite:CT_strikertower_logo:418x136": {
+      "kind": "sprite",
+      "name": "CT_strikertower_logo",
+      "width": 418,
+      "height": 136,
+      "file": "images/f7e4cbad124b.png",
+      "sha256": "8c85f8bc4248a234fd4431f48ab2b4dee5dca58ac2300a32bd3725bc0141f849",
+      "bytes": 68933
+    },
+    "sprite:Character_Affinity_level_Bonus_button:125x27": {
+      "kind": "sprite",
+      "name": "Character_Affinity_level_Bonus_button",
+      "width": 125,
+      "height": 27,
+      "file": "images/7ec08b5bbd28.png",
+      "sha256": "b637ce1da561056795b22d137f8aad68a65b0606537f91cc7d71c2db2b9da426",
+      "bytes": 6973
+    },
+    "sprite:Character_Level_up_Reinforced_material_quest_button:144x49": {
+      "kind": "sprite",
+      "name": "Character_Level_up_Reinforced_material_quest_button",
+      "width": 144,
+      "height": 49,
+      "file": "images/c458d34c7fb9.png",
+      "sha256": "b9d5af9dde744f3b6c55bff7c24c1d488bef549d46d50253df915f4d849131fc",
+      "bytes": 13782
+    },
+    "sprite:Character_Skill_Luna_force:709x127": {
+      "kind": "sprite",
+      "name": "Character_Skill_Luna_force",
+      "width": 709,
+      "height": 127,
+      "file": "images/5aef5423ff29.png",
+      "sha256": "fc2d4f8298db6089e618771a8aba994847e691e227c7aa408829dbb819862e9e",
+      "bytes": 82447
+    },
+    "sprite:Character_Skill_Luna_strike:709x127": {
+      "kind": "sprite",
+      "name": "Character_Skill_Luna_strike",
+      "width": 709,
+      "height": 127,
+      "file": "images/a55980a17b41.png",
+      "sha256": "5884ce6211e817fe601918a2b3878801e7bb62c772f832e233631cb2d31136c9",
+      "bytes": 86013
+    },
+    "sprite:Character_status_Affinity_level_frame:276x109": {
+      "kind": "sprite",
+      "name": "Character_status_Affinity_level_frame",
+      "width": 276,
+      "height": 109,
+      "file": "images/b9ee2a5bbf13.png",
+      "sha256": "c70e13ad3f360fad9c185f3ca0e107f478552a62eb8da45bb46fcc1f7b518a44",
+      "bytes": 28558
+    },
+    "sprite:Dailypath_icon:201x113": {
+      "kind": "sprite",
+      "name": "Dailypath_icon",
+      "width": 201,
+      "height": 113,
+      "file": "images/2af5f85d06d4.png",
+      "sha256": "f1d7da29989269fb2b83a24a73afef17abd1b560828f15c994240e8150ca36bd",
+      "bytes": 43950
+    },
+    "sprite:Equipmentdictionary_notitem_tab:67x38": {
+      "kind": "sprite",
+      "name": "Equipmentdictionary_notitem_tab",
+      "width": 67,
+      "height": 38,
+      "file": "images/d21d6879296b.png",
+      "sha256": "0d67d7f2da0f8d87b7e9598c4a6c7902d7b6a30c9b9953fc41534724094b5901",
+      "bytes": 4922
+    },
+    "sprite:Equipmentdictionary_popup_window:247x232": {
+      "kind": "sprite",
+      "name": "Equipmentdictionary_popup_window",
+      "width": 247,
+      "height": 232,
+      "file": "images/a3fbf5ded366.png",
+      "sha256": "0e7d886c8a0004e4d9c658ce0074af84a761a76b161c3472bff3838f263bfbc7",
+      "bytes": 36492
+    },
+    "sprite:EventArena_logo:481x206": {
+      "kind": "sprite",
+      "name": "EventArena_logo",
+      "width": 481,
+      "height": 206,
+      "file": "images/2303b72ad507.png",
+      "sha256": "9a141a42c72df6a0d27fe04f7a647f49fc4d0d5c916b2f9bee66eae099e3a75c",
+      "bytes": 124355
+    },
+    "sprite:Event_Quest_Exchange_office:120x70": {
+      "kind": "sprite",
+      "name": "Event_Quest_Exchange_office",
+      "width": 120,
+      "height": 70,
+      "file": "images/fd8f4f321329.png",
+      "sha256": "269b7ba54d63639bb9a1429bf67a16d5fec32acd2218ba342ada6baecbf58203",
+      "bytes": 12287
+    },
+    "sprite:Event_Quest_Mission:120x70": {
+      "kind": "sprite",
+      "name": "Event_Quest_Mission",
+      "width": 120,
+      "height": 70,
+      "file": "images/4acee6101415.png",
+      "sha256": "b3f8c3e51939473a485b65a6251cd9eaa54d8b668e990c69f2d8f2d22b019dd4",
+      "bytes": 12247
+    },
+    "sprite:Event_Quest_SC_window:716x655": {
+      "kind": "sprite",
+      "name": "Event_Quest_SC_window",
+      "width": 716,
+      "height": 655,
+      "file": "images/f6e87ac0b2cb.png",
+      "sha256": "0d6ae729950dec48cb0eb56d3527efb088f1abd3a64fb6f15c23b6fcdc9a2362",
+      "bytes": 147387
+    },
+    "sprite:Event_Quest_Special_character:133x69": {
+      "kind": "sprite",
+      "name": "Event_Quest_Special_character",
+      "width": 133,
+      "height": 69,
+      "file": "images/67a247e1cd42.png",
+      "sha256": "4b69e42428f2a419f0fe93143436d86d3fd304a6ba0ae6a1b11049a7d654c841",
+      "bytes": 13780
+    },
+    "sprite:Event_Quest_lobby_category_button:178x43": {
+      "kind": "sprite",
+      "name": "Event_Quest_lobby_category_button",
+      "width": 178,
+      "height": 43,
+      "file": "images/47072ed300e0.png",
+      "sha256": "a8bf0344d890cb8bacabf5abf9c3a47dd06130545a653afadfb16a41bc55edec",
+      "bytes": 14616
+    },
+    "sprite:Event_Quest_lobby_event_period:393x47": {
+      "kind": "sprite",
+      "name": "Event_Quest_lobby_event_period",
+      "width": 393,
+      "height": 47,
+      "file": "images/5a0aabd9b1da.png",
+      "sha256": "9a92288799e8f925496c27813c98a60af32decb00a9ce9a3a918b7006eb45207",
+      "bytes": 19711
+    },
+    "sprite:Formation_keep_button:101x35": {
+      "kind": "sprite",
+      "name": "Formation_keep_button",
+      "width": 101,
+      "height": 35,
+      "file": "images/ee3309e099f7.png",
+      "sha256": "ae2d7e9ce2f2aef78a81d9ab4148fb1d808abd53882bdac5518cba1b3025c41e",
+      "bytes": 7391
+    },
+    "sprite:Formation_keep_window_Eventarena_logo:185x43": {
+      "kind": "sprite",
+      "name": "Formation_keep_window_Eventarena_logo",
+      "width": 185,
+      "height": 43,
+      "file": "images/50a3880464e9.png",
+      "sha256": "91550416d4edf50dc6c9d7b4173fcbfc0bcbbf8093b50cbdfacd8f0047a3c6fb",
+      "bytes": 14096
+    },
+    "sprite:Formation_keep_window_arena_logo:105x43": {
+      "kind": "sprite",
+      "name": "Formation_keep_window_arena_logo",
+      "width": 105,
+      "height": 43,
+      "file": "images/1e5fb7da1017.png",
+      "sha256": "5a17be8fc3bcb430069f6983b7a0cfbca744aa3f822a445a327b0befa73d095d",
+      "bytes": 7875
+    },
+    "sprite:Formation_keep_window_cosmostower_logo:86x43": {
+      "kind": "sprite",
+      "name": "Formation_keep_window_cosmostower_logo",
+      "width": 86,
+      "height": 43,
+      "file": "images/5146d3a287b8.png",
+      "sha256": "7b2ec1772928cf0938b96927d66d37253c6ae451d7ce0bc43fc1c3c80075f222",
+      "bytes": 8991
+    },
+    "sprite:Formation_limit:122x33": {
+      "kind": "sprite",
+      "name": "Formation_limit",
+      "width": 122,
+      "height": 33,
+      "file": "images/26154023f9e9.png",
+      "sha256": "fa1d4165f344397d11c022a11ddf7bf196bf0edb8bf570bcd0aed03717c6569a",
+      "bytes": 5638
+    },
+    "sprite:Formation_reset:119x35": {
+      "kind": "sprite",
+      "name": "Formation_reset",
+      "width": 119,
+      "height": 35,
+      "file": "images/35fc7c7080c3.png",
+      "sha256": "8bad87a99e159e6662b4530994d21ad08cec98b98d8f715d1fd0ca83460705fa",
+      "bytes": 6882
+    },
+    "sprite:Formation_sort_reset:99x35": {
+      "kind": "sprite",
+      "name": "Formation_sort_reset",
+      "width": 99,
+      "height": 35,
+      "file": "images/e36aacb05841.png",
+      "sha256": "069c5fb2620ebdf210d889b7e8ad6b6ccba03940967a04a85fc35f4bab078b12",
+      "bytes": 6545
+    },
+    "sprite:Formation_storage1:53x88": {
+      "kind": "sprite",
+      "name": "Formation_storage1",
+      "width": 53,
+      "height": 88,
+      "file": "images/9379eb4faa9b.png",
+      "sha256": "348837f8d52867d035e6e83dbb2a8525ae978e1d244444cd7b791d8c47ecfb9a",
+      "bytes": 6550
+    },
+    "sprite:Formation_storage2:53x88": {
+      "kind": "sprite",
+      "name": "Formation_storage2",
+      "width": 53,
+      "height": 88,
+      "file": "images/593735eb36bb.png",
+      "sha256": "377c34ba670e99aa921b76c8c62fae8d04801da82d7e5d98293fbb6fa87d1124",
+      "bytes": 8267
+    },
+    "sprite:Formation_suggest_button:101x35": {
+      "kind": "sprite",
+      "name": "Formation_suggest_button",
+      "width": 101,
+      "height": 35,
+      "file": "images/e1048aba31bc.png",
+      "sha256": "d1ddc9f0ac02d9daf9c9ffe12951f360f6b4d2f03d1e88897eae3f5e54f417d7",
+      "bytes": 5883
+    },
+    "sprite:Home_profile_ player_rank_bar:123x39": {
+      "kind": "sprite",
+      "name": "Home_profile_ player_rank_bar",
+      "width": 123,
+      "height": 39,
+      "file": "images/c8ce7bd8732b.png",
+      "sha256": "c60aea934b9c3107468c77fdb251954923efec066e9919e9882b0434e0e306a0",
+      "bytes": 7028
+    },
+    "sprite:Item_Acquisition_Font:358x75": {
+      "kind": "sprite",
+      "name": "Item_Acquisition_Font",
+      "width": 358,
+      "height": 75,
+      "file": "images/f7a46ad6beae.png",
+      "sha256": "cfc80f585e1791971b26a41ebe167c2878d5bffaabcef54d4cebe9a352af16e0",
+      "bytes": 33359
+    },
+    "sprite:Item_Buy_Font:356x74": {
+      "kind": "sprite",
+      "name": "Item_Buy_Font",
+      "width": 356,
+      "height": 74,
+      "file": "images/0c63cf55f42e.png",
+      "sha256": "bd24a6c52a2091809a2e94adb9d7762bfd6d6ff1bde880e9f5a07f4d13b4613a",
+      "bytes": 33471
+    },
+    "sprite:Item_contents_Breaking_the_upper_limit:76x30": {
+      "kind": "sprite",
+      "name": "Item_contents_Breaking_the_upper_limit",
+      "width": 76,
+      "height": 30,
+      "file": "images/96fa3b060837.png",
+      "sha256": "76dd7dfe2ecca57e0a398788ec7680d9213ba14f0f559d60af8aeff9d8b4dbef",
+      "bytes": 5210
+    },
+    "sprite:Main_Quest_complete_stamp:191x190": {
+      "kind": "sprite",
+      "name": "Main_Quest_complete_stamp",
+      "width": 191,
+      "height": 190,
+      "file": "images/dfb5456e3011.png",
+      "sha256": "985a9eef545236982a891e14a2d312943c0c13fe13d4cb95609c46fd0efdff9a",
+      "bytes": 55793
+    },
+    "sprite:Merchandise_BoxGacha:149x115": {
+      "kind": "sprite",
+      "name": "Merchandise_BoxGacha",
+      "width": 149,
+      "height": 115,
+      "file": "images/4ad07b291e1a.png",
+      "sha256": "2bfcf6ea92b6c31e74e67c28e3ea83696ad854fe0c70bfc3bd428c818675e440",
+      "bytes": 30852
+    },
+    "sprite:Merchandise_iconPath:93x79": {
+      "kind": "sprite",
+      "name": "Merchandise_iconPath",
+      "width": 93,
+      "height": 79,
+      "file": "images/f0fd70282391.png",
+      "sha256": "a0f993007b13835bf7eb87f46569b5a2c18e7e3e5b16adecdc17f849a76a6c0f",
+      "bytes": 17668
+    },
+    "sprite:Merchandise_icon_Beginner_panel:94x79": {
+      "kind": "sprite",
+      "name": "Merchandise_icon_Beginner_panel",
+      "width": 94,
+      "height": 79,
+      "file": "images/19dd2bb71d1c.png",
+      "sha256": "27615f353238e84dc1d6451ae83b4491c2093919cb9ffa12bb6bf302e1076ac6",
+      "bytes": 18640
+    },
+    "sprite:Merchandise_icon_Campaign:94x79": {
+      "kind": "sprite",
+      "name": "Merchandise_icon_Campaign",
+      "width": 94,
+      "height": 79,
+      "file": "images/7c0808c1dce0.png",
+      "sha256": "3021a6657194426662bd49975ff74613c085ef20445e4f29c7dd334f5a568987",
+      "bytes": 16692
+    },
+    "sprite:Merchandise_icon_Limited_time:96x80": {
+      "kind": "sprite",
+      "name": "Merchandise_icon_Limited_time",
+      "width": 96,
+      "height": 80,
+      "file": "images/365683fcd507.png",
+      "sha256": "7ddaf26417642f400b021cd538a217f102a890bdb96b66aba19e54654a84fc6f",
+      "bytes": 17124
+    },
+    "sprite:Quest_lobby_Arena:408x264": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Arena",
+      "width": 408,
+      "height": 264,
+      "file": "images/c534f169e37b.png",
+      "sha256": "d49de64e65c842c6e2724b48d1ad88d081d1bd8a21fb10a8386f8426f9a83541",
+      "bytes": 167503
+    },
+    "sprite:Quest_lobby_Arena_ver2:408x264": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Arena_ver2",
+      "width": 408,
+      "height": 264,
+      "file": "images/efdacf001793.png",
+      "sha256": "c40683fea35474344605878ccfccc69b6c64d182be4e2a82e8fd082cd6cb6a89",
+      "bytes": 161905
+    },
+    "sprite:Quest_lobby_Daily_quest:318x236": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Daily_quest",
+      "width": 318,
+      "height": 236,
+      "file": "images/e4a21d7c2d3b.png",
+      "sha256": "5e865122d37acda412da6016338a9f0d3b4a43d4dd63dc2653e3ba46d3030869",
+      "bytes": 111184
+    },
+    "sprite:Quest_lobby_Daily_quest_ver2:318x236": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Daily_quest_ver2",
+      "width": 318,
+      "height": 236,
+      "file": "images/5a91f6260acd.png",
+      "sha256": "274249b325b40b765d9cb465aab5d390d17354b69dd908871e0fbe605f4304aa",
+      "bytes": 124042
+    },
+    "sprite:Quest_lobby_Event_quest:312x294": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Event_quest",
+      "width": 312,
+      "height": 294,
+      "file": "images/034d83dcb90d.png",
+      "sha256": "70dd953c61a6a1b07f3ec05ddedc2fffe0f93e0d31487d6f7327ad8d3aba8a48",
+      "bytes": 113754
+    },
+    "sprite:Quest_lobby_Main_quest:518x530": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Main_quest",
+      "width": 518,
+      "height": 530,
+      "file": "images/8fadce0409db.png",
+      "sha256": "77a4c22aea1e585690630ff908e7cc8ba999c58aab05c99f84f310a3216fbd66",
+      "bytes": 356060
+    },
+    "sprite:Quest_lobby_Main_quest_ver2:518x530": {
+      "kind": "sprite",
+      "name": "Quest_lobby_Main_quest_ver2",
+      "width": 518,
+      "height": 530,
+      "file": "images/8c7b867e93dc.png",
+      "sha256": "90b0fc2111451566a783717cb0404f74d77cbb6fa8725fcdd8e87b926759c1f5",
+      "bytes": 357069
+    },
+    "sprite:Shop_merchandise_frame01:183x228": {
+      "kind": "sprite",
+      "name": "Shop_merchandise_frame01",
+      "width": 183,
+      "height": 228,
+      "file": "images/71f26ba87783.png",
+      "sha256": "7d21a3e524c34b33d580c2bbb5bea0dd171780f5f6adb46fbc999ba46f2670ce",
+      "bytes": 12554
+    },
+    "sprite:Shop_merchandise_frame02:183x228": {
+      "kind": "sprite",
+      "name": "Shop_merchandise_frame02",
+      "width": 183,
+      "height": 228,
+      "file": "images/57ba0124f441.png",
+      "sha256": "7b99dbb6900dd6967b2b690202ba7265c587267f6584592bbd8b6f207033f3d2",
+      "bytes": 42826
+    },
+    "sprite:Story_event_button_ver1:335x190": {
+      "kind": "sprite",
+      "name": "Story_event_button_ver1",
+      "width": 335,
+      "height": 190,
+      "file": "images/da629e69f374.png",
+      "sha256": "803dbb30c85043eb87ee75c2a67440f3c51a45c66cec9decc2ec7536c1f103b0",
+      "bytes": 126033
+    },
+    "sprite:Story_event_button_ver2:335x190": {
+      "kind": "sprite",
+      "name": "Story_event_button_ver2",
+      "width": 335,
+      "height": 190,
+      "file": "images/e4989a708e8a.png",
+      "sha256": "2c22ffc1936894f49e02f57d954c0994df7d21b5fa2440ccb3004f6317f76896",
+      "bytes": 133347
+    },
+    "sprite:Story_library_button_ver1:695x159": {
+      "kind": "sprite",
+      "name": "Story_library_button_ver1",
+      "width": 695,
+      "height": 159,
+      "file": "images/156fed2be69c.png",
+      "sha256": "03fccee684916d3cc86ac5ca7e3062ae47741419501eb633e9606de495936f75",
+      "bytes": 220110
+    },
+    "sprite:Story_library_button_ver2:695x159": {
+      "kind": "sprite",
+      "name": "Story_library_button_ver2",
+      "width": 695,
+      "height": 159,
+      "file": "images/b6c9475e1e72.png",
+      "sha256": "ad382a40427e7ff0d1ae983a2f03a3c0800fd2cfe8f8177afb1123b2fc6c5f39",
+      "bytes": 227040
+    },
+    "sprite:Story_main_button_ver1:517x498": {
+      "kind": "sprite",
+      "name": "Story_main_button_ver1",
+      "width": 517,
+      "height": 498,
+      "file": "images/9171fda6f754.png",
+      "sha256": "4116faa1e1c4d88116cedee60c4a04d0e48ed0fe6dc92a15e60663526658defd",
+      "bytes": 409641
+    },
+    "sprite:Story_main_button_ver2:517x498": {
+      "kind": "sprite",
+      "name": "Story_main_button_ver2",
+      "width": 517,
+      "height": 498,
+      "file": "images/641a8ade04d8.png",
+      "sha256": "0a4abd4d0ecd2737be9b01576b299b865351e54b1064a6e30dfc9443bdafe527",
+      "bytes": 444866
+    },
+    "sprite:UI_Stamina_recovery_L:204x325": {
+      "kind": "sprite",
+      "name": "UI_Stamina_recovery_L",
+      "width": 204,
+      "height": 325,
+      "file": "images/eb85f95460c4.png",
+      "sha256": "6c20ab4a66d4950115abb8c154e7d9dbd9d876760b1592df45a0cd667138bcef",
+      "bytes": 86891
+    },
+    "sprite:UI_Stamina_recovery_M:204x325": {
+      "kind": "sprite",
+      "name": "UI_Stamina_recovery_M",
+      "width": 204,
+      "height": 325,
+      "file": "images/e045c7f7a079.png",
+      "sha256": "d8760a3724eb15238314b65f33895cef4c3f1c8ed13f0398f5b42f78315a1655",
+      "bytes": 73525
+    },
+    "sprite:UI_Stamina_recovery_S:204x325": {
+      "kind": "sprite",
+      "name": "UI_Stamina_recovery_S",
+      "width": 204,
+      "height": 325,
+      "file": "images/f81a8464aae6.png",
+      "sha256": "539e75cf14861e426ab9e286a98fb26d7379b5620c7d3ea880d838a3e3dd5137",
+      "bytes": 81322
+    },
+    "sprite:bonus:500x400": {
+      "kind": "sprite",
+      "name": "bonus",
+      "width": 500,
+      "height": 400,
+      "file": "images/08762b7ebe2d.png",
+      "sha256": "ccfe90d0eb4bd0468644c63fbad70b833a662b4544c516b809fea6a1fb41e1ef",
+      "bytes": 164847
+    },
+    "sprite:booklobby_charabutton_ver1:464x581": {
+      "kind": "sprite",
+      "name": "booklobby_charabutton_ver1",
+      "width": 464,
+      "height": 581,
+      "file": "images/3c5921864dd1.png",
+      "sha256": "c83c10b1c0e0e498d700174fd45b500da1a24c0f48703e9a415dffe4aaff61e1",
+      "bytes": 477739
+    },
+    "sprite:booklobby_charabutton_ver2:464x581": {
+      "kind": "sprite",
+      "name": "booklobby_charabutton_ver2",
+      "width": 464,
+      "height": 581,
+      "file": "images/2b11cbccd214.png",
+      "sha256": "8f8203f269a42fefe7c63c8e34eccd603c80ef836a561516ab9d245a4682e12c",
+      "bytes": 480335
+    },
+    "sprite:booklobby_rerackbutton_ver1:392x602": {
+      "kind": "sprite",
+      "name": "booklobby_rerackbutton_ver1",
+      "width": 392,
+      "height": 602,
+      "file": "images/cb7285fdde47.png",
+      "sha256": "d841d5353f3c881734bd7e8e25b18dab2a7ad4d6049689076842330abefbd018",
+      "bytes": 397443
+    },
+    "sprite:booklobby_rerackbutton_ver2:392x602": {
+      "kind": "sprite",
+      "name": "booklobby_rerackbutton_ver2",
+      "width": 392,
+      "height": 602,
+      "file": "images/0cec946ba741.png",
+      "sha256": "52a2239146cec152d2dd1233eb00ef8bba9f17e59c7ef4660c5b049e07092f38",
+      "bytes": 406958
+    },
+    "sprite:button_mission:95x95": {
+      "kind": "sprite",
+      "name": "button_mission",
+      "width": 95,
+      "height": 95,
+      "file": "images/843fb2c627a6.png",
+      "sha256": "485041d7b569df771d779dbb1506745779b3a3860a27602e7a3e8e1baf653d03",
+      "bytes": 14077
+    },
+    "sprite:chapter101_logo:303x151": {
+      "kind": "sprite",
+      "name": "chapter101_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/5ac04f2b7eed.png",
+      "sha256": "d3e5bb1aa9813ca2bd719c8ff2d50ec8359a4faf6b29ce3bfb8b62af702e2a8f",
+      "bytes": 64259
+    },
+    "sprite:chapter102_logo:303x151": {
+      "kind": "sprite",
+      "name": "chapter102_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/d883fced16e0.png",
+      "sha256": "1db89933db0ab06172e3122302c70b853f0636f25d094082b10ba84c14f48669",
+      "bytes": 65046
+    },
+    "sprite:chapter103_logo:303x151": {
+      "kind": "sprite",
+      "name": "chapter103_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/99508af234c7.png",
+      "sha256": "9402fb48722ab82f08def95dfabd6fa775da8e58fe7a79c349ca8b5bc32f2393",
+      "bytes": 67826
+    },
+    "sprite:currency3:100x100": {
+      "kind": "sprite",
+      "name": "currency3",
+      "width": 100,
+      "height": 100,
+      "file": "images/19d510264f87.png",
+      "sha256": "e5df0ccf7eaad2e1e29a1a55471099d9d94fa503da355972f63eb1cf1294384d",
+      "bytes": 13031
+    },
+    "sprite:daily:1040x459": {
+      "kind": "sprite",
+      "name": "daily",
+      "width": 1040,
+      "height": 459,
+      "file": "images/dd4a9bea349c.png",
+      "sha256": "3d1d5823ed25bce09222998b1c260489c846fe53670f476fcb92e0c51df19ac1",
+      "bytes": 262903
+    },
+    "sprite:gacha_Free_of_charge_button_pull_count:72x35": {
+      "kind": "sprite",
+      "name": "gacha_Free_of_charge_button_pull_count",
+      "width": 72,
+      "height": 35,
+      "file": "images/8e0611dd39df.png",
+      "sha256": "9d5f5eb13354fb8c8e403bc9dbf2c8b6aa6f337e134792607ced3df38635ad7f",
+      "bytes": 5311
+    },
+    "sprite:gacha_paid_button_pull_count_:72x35": {
+      "kind": "sprite",
+      "name": "gacha_paid_button_pull_count_",
+      "width": 72,
+      "height": 35,
+      "file": "images/cf61cd7c7484.png",
+      "sha256": "e552b9f55f0ff3ef02c1771ca901e74ba6ad66f088ecf91fc50236dfdc666c82",
+      "bytes": 5927
+    },
+    "sprite:gacha_speech bubble_1:192x82": {
+      "kind": "sprite",
+      "name": "gacha_speech bubble_1",
+      "width": 192,
+      "height": 82,
+      "file": "images/f2c1ff504416.png",
+      "sha256": "d8a3b612561befe24a14ca2c1e5f055b097c61e7e450eb483b26564642e582ed",
+      "bytes": 24485
+    },
+    "sprite:gacha_speech bubble_2:192x82": {
+      "kind": "sprite",
+      "name": "gacha_speech bubble_2",
+      "width": 192,
+      "height": 82,
+      "file": "images/e7785ecbc2ce.png",
+      "sha256": "ae4080c6de2ca605ac0b093f624f93693a198dbfa6bd6fd3d348232b3c7cf5a0",
+      "bytes": 24346
+    },
+    "sprite:home_eventIcon_sousenkyo1:225x151": {
+      "kind": "sprite",
+      "name": "home_eventIcon_sousenkyo1",
+      "width": 225,
+      "height": 151,
+      "file": "images/1aa8389320d1.png",
+      "sha256": "05bf52c016f9e8ba12d1e1b602dddebf1c908da246be9aeb14be8bf0537abd1b",
+      "bytes": 68170
+    },
+    "sprite:loginbonus_font_icon:208x47": {
+      "kind": "sprite",
+      "name": "loginbonus_font_icon",
+      "width": 208,
+      "height": 47,
+      "file": "images/9ae280ee3ea5.png",
+      "sha256": "dbbc2309369e141ac45fb0664127982e552f816e64548c250b8ea26cd527161b",
+      "bytes": 15430
+    },
+    "sprite:madecom_logo:700x420": {
+      "kind": "sprite",
+      "name": "madecom_logo",
+      "width": 700,
+      "height": 420,
+      "file": "images/0f8942253f2f.png",
+      "sha256": "b595f16c74115b25f7a06695b34b22a543b99a2258e1382e93c697526947ad50",
+      "bytes": 279411
+    },
+    "sprite:main_topic_ranking:163x129": {
+      "kind": "sprite",
+      "name": "main_topic_ranking",
+      "width": 163,
+      "height": 129,
+      "file": "images/49741f53cfd7.png",
+      "sha256": "ed13cca380f517c479cd1a582dfa3d68a06607744678ce5a22de5fc5ed1ae1c8",
+      "bytes": 29954
+    },
+    "sprite:menu_Arena:86x85": {
+      "kind": "sprite",
+      "name": "menu_Arena",
+      "width": 86,
+      "height": 85,
+      "file": "images/add3abc95de5.png",
+      "sha256": "baad86aad4121287a986c8f2a7355673ed45eb2389a4dda8cab647e75998a782",
+      "bytes": 15637
+    },
+    "sprite:menu_CT:86x88": {
+      "kind": "sprite",
+      "name": "menu_CT",
+      "width": 86,
+      "height": 88,
+      "file": "images/97a3daf231c0.png",
+      "sha256": "44d367ecddab4e362382043df7e7e32a661a423a96d121bf84f59362b63d2561",
+      "bytes": 14401
+    },
+    "sprite:menu_Challenge:100x93": {
+      "kind": "sprite",
+      "name": "menu_Challenge",
+      "width": 100,
+      "height": 93,
+      "file": "images/5f6dab8852f5.png",
+      "sha256": "942d457e82f6bb6e8e106d3270ad2366b1fa3894d2fe433d5a3a47923eea6a65",
+      "bytes": 17474
+    },
+    "sprite:menu_Costume:110x93": {
+      "kind": "sprite",
+      "name": "menu_Costume",
+      "width": 110,
+      "height": 93,
+      "file": "images/74b66a8651b9.png",
+      "sha256": "a57657dfc911c0fa1a98cd883c0aff7a4b6b0f3272435034f60d89715e548125",
+      "bytes": 17908
+    },
+    "sprite:menu_Daily:88x86": {
+      "kind": "sprite",
+      "name": "menu_Daily",
+      "width": 88,
+      "height": 86,
+      "file": "images/2cde35a340f9.png",
+      "sha256": "b420ea020bf14c364478eccb1eb66afb95d219832ebb00776f3fc374ff116410",
+      "bytes": 16256
+    },
+    "sprite:menu_Help:59x72": {
+      "kind": "sprite",
+      "name": "menu_Help",
+      "width": 59,
+      "height": 72,
+      "file": "images/abf3f7f2a95e.png",
+      "sha256": "1a4fc47480566bab06aebf6f57f2bd080268aab89d4de69f8ada7da5b217eea3",
+      "bytes": 9199
+    },
+    "sprite:menu_Options:69x71": {
+      "kind": "sprite",
+      "name": "menu_Options",
+      "width": 69,
+      "height": 71,
+      "file": "images/3d6126922bf5.png",
+      "sha256": "4310afaad4d66df5f7873161a390f872183ed4ab52f10a21cb101332a6193293",
+      "bytes": 9767
+    },
+    "sprite:menu_Profile:82x71": {
+      "kind": "sprite",
+      "name": "menu_Profile",
+      "width": 82,
+      "height": 71,
+      "file": "images/7f0ed00d2888.png",
+      "sha256": "699593f5e76e618aaa9e9e93ed8156073b63a8564f6009586cd15d9b6ec93c49",
+      "bytes": 10029
+    },
+    "sprite:menu_Support:59x72": {
+      "kind": "sprite",
+      "name": "menu_Support",
+      "width": 59,
+      "height": 72,
+      "file": "images/41391d18fece.png",
+      "sha256": "86de343a528b0fe00f217ae5036b992f9e7cc832fe1d285572d84d1ce3864bbb",
+      "bytes": 10067
+    },
+    "sprite:menu_Title:85x93": {
+      "kind": "sprite",
+      "name": "menu_Title",
+      "width": 85,
+      "height": 93,
+      "file": "images/7e843908f6c5.png",
+      "sha256": "01758fbcc5a7d09e5c2bb4b380e381961509a450cc41e85d6bb2d02faa99547c",
+      "bytes": 13866
+    },
+    "sprite:menu_chat:59x72": {
+      "kind": "sprite",
+      "name": "menu_chat",
+      "width": 59,
+      "height": 72,
+      "file": "images/d2d77f6a6a32.png",
+      "sha256": "88357f7294427627785c79367bb2c92ff7069f551607ac23fe3679ade5cbab85",
+      "bytes": 8731
+    },
+    "sprite:menu_event:85x87": {
+      "kind": "sprite",
+      "name": "menu_event",
+      "width": 85,
+      "height": 87,
+      "file": "images/39f96276c8b0.png",
+      "sha256": "ca349747e817ae088492276571a9b93049f3e408985aa746d4e1dd03b88ebd88",
+      "bytes": 14101
+    },
+    "sprite:menu_gacha_word:76x26": {
+      "kind": "sprite",
+      "name": "menu_gacha_word",
+      "width": 76,
+      "height": 26,
+      "file": "images/1a00351be112.png",
+      "sha256": "80107bb92bcc45b8744b52defa9ae316a3c98eb23946553070d00437f33765d4",
+      "bytes": 3140
+    },
+    "sprite:menu_garden:85x91": {
+      "kind": "sprite",
+      "name": "menu_garden",
+      "width": 85,
+      "height": 91,
+      "file": "images/0ab79047108f.png",
+      "sha256": "7c44e8dd8a7658f541c97ddf8762943ed5ed271f53d57c1199a84fb2005de530",
+      "bytes": 15927
+    },
+    "sprite:menu_koukan:88x81": {
+      "kind": "sprite",
+      "name": "menu_koukan",
+      "width": 88,
+      "height": 81,
+      "file": "images/62c54bd79703.png",
+      "sha256": "e65d0513090dea45d2afdeb25357923702956e4141641de8fbabafb09629ee5d",
+      "bytes": 16975
+    },
+    "sprite:menu_login:59x87": {
+      "kind": "sprite",
+      "name": "menu_login",
+      "width": 59,
+      "height": 87,
+      "file": "images/c077b7adbd98.png",
+      "sha256": "f1360f733c60c845c8543d5ed71fe3a091cf0f89926f1c213e9a6e68d46d9538",
+      "bytes": 11827
+    },
+    "sprite:menu_main:85x89": {
+      "kind": "sprite",
+      "name": "menu_main",
+      "width": 85,
+      "height": 89,
+      "file": "images/485fa3db638e.png",
+      "sha256": "bf7994ac297428503cac74f67350260dc1d63e52ff4c1eab2b2b32258099b041",
+      "bytes": 13819
+    },
+    "sprite:menu_mainstory2:84x84": {
+      "kind": "sprite",
+      "name": "menu_mainstory2",
+      "width": 84,
+      "height": 84,
+      "file": "images/b3e9036c3022.png",
+      "sha256": "594fef5e67c070a01c1c97e0f2d30139533752e47735838212a0c500cb4677a4",
+      "bytes": 12349
+    },
+    "sprite:menu_pod:106x88": {
+      "kind": "sprite",
+      "name": "menu_pod",
+      "width": 106,
+      "height": 88,
+      "file": "images/3a1ef4994fe1.png",
+      "sha256": "9da3beaa549bcfbf750ec50cf48f77288bb9ccbd1e5b9f8703e3c8f3210771fd",
+      "bytes": 17276
+    },
+    "sprite:menu_quest_word:103x25": {
+      "kind": "sprite",
+      "name": "menu_quest_word",
+      "width": 103,
+      "height": 25,
+      "file": "images/0015c35dbd47.png",
+      "sha256": "37f584b066ba54710bce9332b1a582c39dd7eaf9c2d129d326ccae0436a45fb9",
+      "bytes": 4110
+    },
+    "sprite:menu_reric:85x80": {
+      "kind": "sprite",
+      "name": "menu_reric",
+      "width": 85,
+      "height": 80,
+      "file": "images/09e47f880898.png",
+      "sha256": "5a54e87f0a70570cc3f3b6b78087241c1442553be4246f7b04941f196bac705e",
+      "bytes": 14639
+    },
+    "sprite:menu_ririan:89x82": {
+      "kind": "sprite",
+      "name": "menu_ririan",
+      "width": 89,
+      "height": 82,
+      "file": "images/7883367b3e33.png",
+      "sha256": "e3eadd898206b907913616714d0f750ea21bc44940c9ef0217419e11094d1666",
+      "bytes": 15542
+    },
+    "sprite:menu_ririan_word:96x25": {
+      "kind": "sprite",
+      "name": "menu_ririan_word",
+      "width": 96,
+      "height": 25,
+      "file": "images/b4f2ae9cba79.png",
+      "sha256": "a31e0d550e18f8bb9712b2233af1331bd2354827fa1e827d114125a6c3f9fbab",
+      "bytes": 4432
+    },
+    "sprite:menu_room_word:79x24": {
+      "kind": "sprite",
+      "name": "menu_room_word",
+      "width": 79,
+      "height": 24,
+      "file": "images/4cba0ee83657.png",
+      "sha256": "9d133993b53b253f47378958c786a7268b62dcb27a90640f457fc7b6466e49d7",
+      "bytes": 4414
+    },
+    "sprite:menu_shop_word:105x27": {
+      "kind": "sprite",
+      "name": "menu_shop_word",
+      "width": 105,
+      "height": 27,
+      "file": "images/290cd864b08b.png",
+      "sha256": "95a7373a88dbe84c1dcded88b87b9193b3dccd374855778046a526be5597a231",
+      "bytes": 3876
+    },
+    "sprite:menu_story_word:109x25": {
+      "kind": "sprite",
+      "name": "menu_story_word",
+      "width": 109,
+      "height": 25,
+      "file": "images/2c9c288a56df.png",
+      "sha256": "393725c33eea37c7fa87041ccff1aa7a4866e3c15a7e94e864184bc31cfa6818",
+      "bytes": 4429
+    },
+    "sprite:menu_zukan:85x84": {
+      "kind": "sprite",
+      "name": "menu_zukan",
+      "width": 85,
+      "height": 84,
+      "file": "images/39b1b4c1e835.png",
+      "sha256": "cb1987f7424a62efea5e41454893ca51e365d647b29d3a1e017ba2ddcae7c38f",
+      "bytes": 12678
+    },
+    "sprite:menu_アイテム:86x82": {
+      "kind": "sprite",
+      "name": "menu_アイテム",
+      "width": 86,
+      "height": 82,
+      "file": "images/67985ac8bbc5.png",
+      "sha256": "43f54634b2ef41f87c1621502a1f315e67d6785f3000e1cdcfb7dece4341965f",
+      "bytes": 12795
+    },
+    "sprite:menu_シリアル:60x88": {
+      "kind": "sprite",
+      "name": "menu_シリアル",
+      "width": 60,
+      "height": 88,
+      "file": "images/fb18376a821f.png",
+      "sha256": "43b8e6f8b6cdf7dfa3fa24fd35b84db1f959bd983cd9edc70a051de18934360b",
+      "bytes": 10794
+    },
+    "sprite:menu_パスポート:87x84": {
+      "kind": "sprite",
+      "name": "menu_パスポート",
+      "width": 87,
+      "height": 84,
+      "file": "images/dee4a3e29d02.png",
+      "sha256": "cd093798b0246f4fb100a4ace160f18e979f12e0bdd5da8fc2fd2e6849c6da44",
+      "bytes": 15627
+    },
+    "sprite:menu_期間限定:87x88": {
+      "kind": "sprite",
+      "name": "menu_期間限定",
+      "width": 87,
+      "height": 88,
+      "file": "images/2f33d5410b76.png",
+      "sha256": "75f6a4173734825f9b6999338d2c673f0eb95862b7a9955f71648d5badafb3d1",
+      "bytes": 13460
+    },
+    "sprite:menu_虹星石:96x86": {
+      "kind": "sprite",
+      "name": "menu_虹星石",
+      "width": 96,
+      "height": 86,
+      "file": "images/4ff32d3cca0a.png",
+      "sha256": "ee24cdc946cc4d1ac4ebfd62c4fee84cac96438b3123c1ecd356567d1b73348c",
+      "bytes": 17309
+    },
+    "sprite:panelIcon:94x79": {
+      "kind": "sprite",
+      "name": "panelIcon",
+      "width": 94,
+      "height": 79,
+      "file": "images/0df052371e3f.png",
+      "sha256": "eb771ede586a503acc4a29974865b57e53d64aecac2cc5fee8c2739d01b68aa3",
+      "bytes": 16141
+    },
+    "sprite:path240610_logo:240x100": {
+      "kind": "sprite",
+      "name": "path240610_logo",
+      "width": 240,
+      "height": 100,
+      "file": "images/fd1af99a91ed.png",
+      "sha256": "b17996c9d5e80288e72c0d0eb15438550b7bfb9195f832b800ba11a146bc0b2f",
+      "bytes": 40842
+    },
+    "sprite:questlobby_Beginner_bubble_font:173x71": {
+      "kind": "sprite",
+      "name": "questlobby_Beginner_bubble_font",
+      "width": 173,
+      "height": 71,
+      "file": "images/cff5cc9c9a04.png",
+      "sha256": "9d37559f027b015f41418627c2dd168bcaac77bccc64676ca20db274dd869e93",
+      "bytes": 26001
+    },
+    "sprite:questlobby_CT_button_ver1:358x364": {
+      "kind": "sprite",
+      "name": "questlobby_CT_button_ver1",
+      "width": 358,
+      "height": 364,
+      "file": "images/c30a1b6d6efd.png",
+      "sha256": "7abe5e7775f3eacfd76498a4fd204db5abb83f9768424a320b00915e17914bb8",
+      "bytes": 166326
+    },
+    "sprite:questlobby_CT_button_ver2:358x364": {
+      "kind": "sprite",
+      "name": "questlobby_CT_button_ver2",
+      "width": 358,
+      "height": 364,
+      "file": "images/c185aa74efb9.png",
+      "sha256": "7c1d61f8324c6a754daa07cd7c5c36b47cbd5afc55595d29a94c2856464eeaf8",
+      "bytes": 175476
+    },
+    "sprite:questlobby_event_bubble_font:116x80": {
+      "kind": "sprite",
+      "name": "questlobby_event_bubble_font",
+      "width": 116,
+      "height": 80,
+      "file": "images/4a5c7219d8ae.png",
+      "sha256": "a894f09f376189af4d4086c1e517906a6a3cb55795f94334c7e3dc96afcf54b0",
+      "bytes": 14468
+    },
+    "sprite:questlobby_event_button_ver1:361x378": {
+      "kind": "sprite",
+      "name": "questlobby_event_button_ver1",
+      "width": 361,
+      "height": 378,
+      "file": "images/b6f0622aa4cc.png",
+      "sha256": "983e9a4654878bff71767d4db354310f77d25fdf16a4580831760c8e68f26662",
+      "bytes": 147107
+    },
+    "sprite:questlobby_event_button_ver2:361x378": {
+      "kind": "sprite",
+      "name": "questlobby_event_button_ver2",
+      "width": 361,
+      "height": 378,
+      "file": "images/1a302831ea1b.png",
+      "sha256": "ffa8874aa919183070f34cf3a3374fd9cf9baf2f804a2fc615c3d57593bb90fc",
+      "bytes": 142642
+    },
+    "sprite:ranking1:63x60": {
+      "kind": "sprite",
+      "name": "ranking1",
+      "width": 63,
+      "height": 60,
+      "file": "images/f59f893bdd94.png",
+      "sha256": "6d20f6526686c0fc7dd2605bac960536dc4d7f36ad8682ff4acd7be5191383dc",
+      "bytes": 7340
+    },
+    "sprite:ranking2:63x60": {
+      "kind": "sprite",
+      "name": "ranking2",
+      "width": 63,
+      "height": 60,
+      "file": "images/e817f344a39e.png",
+      "sha256": "a9b802bf030978b2279dee17e5268222a3cdc715a540976f2cd562f6a7676a86",
+      "bytes": 7161
+    },
+    "sprite:ranking3:63x60": {
+      "kind": "sprite",
+      "name": "ranking3",
+      "width": 63,
+      "height": 60,
+      "file": "images/15bc615e28cf.png",
+      "sha256": "06749b378801b3908619138e44064d41acc07c75c1a55e935d7d764350659e1a",
+      "bytes": 7646
+    },
+    "sprite:ranking4:63x61": {
+      "kind": "sprite",
+      "name": "ranking4",
+      "width": 63,
+      "height": 61,
+      "file": "images/8cc4f3c62736.png",
+      "sha256": "857aa72aa76a7fef32e7af4b6d2b73c8f0741ccc64e8c924816457e76d58a69c",
+      "bytes": 7257
+    },
+    "sprite:ranking5:63x61": {
+      "kind": "sprite",
+      "name": "ranking5",
+      "width": 63,
+      "height": 61,
+      "file": "images/1ad2cac95954.png",
+      "sha256": "d8153c7b1d24c19b823d6e702f7384b28cf62f6c957465cfc4a3a0f00ce2a93e",
+      "bytes": 7245
+    },
+    "sprite:shoppurchase_confirm_possession_tab:327x47": {
+      "kind": "sprite",
+      "name": "shoppurchase_confirm_possession_tab",
+      "width": 327,
+      "height": 47,
+      "file": "images/f790b772bbc0.png",
+      "sha256": "193aa641ccb9e2619fd896169693f9be269bf3c992630fc12b9de542e6446f71",
+      "bytes": 16767
+    },
+    "sprite:shoppurchase_confirm_purchasitem_window:413x204": {
+      "kind": "sprite",
+      "name": "shoppurchase_confirm_purchasitem_window",
+      "width": 413,
+      "height": 204,
+      "file": "images/ddffde917506.png",
+      "sha256": "4a71e15c9badcc1e0a4628a9d34a0a90cba22a793897e388ee3146a3a0a975fa",
+      "bytes": 77558
+    },
+    "sprite:shoppurchase_confirm_window:688x501": {
+      "kind": "sprite",
+      "name": "shoppurchase_confirm_window",
+      "width": 688,
+      "height": 501,
+      "file": "images/f4dac144f57b.png",
+      "sha256": "7593ce0231760d6ad9d0f39e3b443780b022e1ac1e1fd6b92260f9a94d5aee39",
+      "bytes": 188543
+    },
+    "sprite:snowroll_help_title:419x118": {
+      "kind": "sprite",
+      "name": "snowroll_help_title",
+      "width": 419,
+      "height": 118,
+      "file": "images/d4140abe5176.png",
+      "sha256": "8283f52abaae16eea807c90510a4669e78f6c50100f5d3b1c9ba86b88ce2b7ce",
+      "bytes": 77728
+    },
+    "sprite:snowroll_logo:700x450": {
+      "kind": "sprite",
+      "name": "snowroll_logo",
+      "width": 700,
+      "height": 450,
+      "file": "images/24e25fb04b5a.png",
+      "sha256": "569bf62152d420e9c5d23abd0cf0d4c665704657372d899a9bfa40d9c3991b04",
+      "bytes": 278061
+    },
+    "sprite:special_rule_icon:149x115": {
+      "kind": "sprite",
+      "name": "special_rule_icon",
+      "width": 149,
+      "height": 115,
+      "file": "images/21ae24d90769.png",
+      "sha256": "d2b2b8d854744239143afd36713aaf75d80516c98308a80044406ba8857aef56",
+      "bytes": 31778
+    },
+    "sprite:titlelogo2ndhalf:700x450": {
+      "kind": "sprite",
+      "name": "titlelogo2ndhalf",
+      "width": 700,
+      "height": 450,
+      "file": "images/62e95978ed8c.png",
+      "sha256": "5603e2f2c12fcef92d2972b0813fb237ac28b39f007ff3cb4750d773757bc63c",
+      "bytes": 294178
+    },
+    "sprite:titlelogo:680x200": {
+      "kind": "sprite",
+      "name": "titlelogo",
+      "width": 680,
+      "height": 200,
+      "file": "images/f070583d2c46.png",
+      "sha256": "92599b23ba599cb996549667fc35e5fe24bf0ed64f92f31cc2c78fdf97d8957b",
+      "bytes": 159321
+    },
+    "sprite:total_war_button_mission:165x74": {
+      "kind": "sprite",
+      "name": "total_war_button_mission",
+      "width": 165,
+      "height": 74,
+      "file": "images/b3a1f648c300.png",
+      "sha256": "b64ebd9136b65f58ea812ac60b500debceeac3dcd23770c37c99da32749e4d8b",
+      "bytes": 17176
+    },
+    "sprite:total_war_button_mission_exchange:165x74": {
+      "kind": "sprite",
+      "name": "total_war_button_mission_exchange",
+      "width": 165,
+      "height": 74,
+      "file": "images/b006dd56face.png",
+      "sha256": "859a9b165cc23b0fdb43730d82e6d6ed523f625f49814588482a9edef0b955ea",
+      "bytes": 17940
+    },
+    "sprite:vote_select_text:170x66": {
+      "kind": "sprite",
+      "name": "vote_select_text",
+      "width": 170,
+      "height": 66,
+      "file": "images/20c4c2051794.png",
+      "sha256": "9637cd3c28832f18db84c148dbf789ff4299211eebc81fce67f8982e64cc7e9c",
+      "bytes": 9632
+    },
+    "sprite:vs_button_mission:165x74": {
+      "kind": "sprite",
+      "name": "vs_button_mission",
+      "width": 165,
+      "height": 74,
+      "file": "images/69a7d8dc8999.png",
+      "sha256": "723dfe45db7291afac111dde933a4706d7fd1a01e86c9ec931cf5e326beef6ed",
+      "bytes": 15392
+    },
+    "sprite:vs_mission_exchange:165x74": {
+      "kind": "sprite",
+      "name": "vs_mission_exchange",
+      "width": 165,
+      "height": 74,
+      "file": "images/fe60cd87f6f5.png",
+      "sha256": "d7cefae254c58773b2eafe85f5798d9a19a393f3baaf10a7445afb34a5ae118f",
+      "bytes": 14864
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_24042509": {
+      "kind": "url",
+      "name": "banner/home_bnr_24042509",
+      "width": 282,
+      "height": 139,
+      "file": "images/155d89452d0a.png",
+      "sha256": "b8c11d20e5da4983e36dbfd988d541c1048f859f6f775688ab648a2753b24e23",
+      "bytes": 81524,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_24042509"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_24062805": {
+      "kind": "url",
+      "name": "banner/home_bnr_24062805",
+      "width": 282,
+      "height": 139,
+      "file": "images/198ddc7fef48.png",
+      "sha256": "7f95653a8e84286a8dd9fd6378d26e0bfb23afa2b424dcc14f6e8e99bc68cf2c",
+      "bytes": 86259,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_24062805"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_24112902": {
+      "kind": "url",
+      "name": "banner/home_bnr_24112902",
+      "width": 282,
+      "height": 139,
+      "file": "images/7841bc7f01a1.png",
+      "sha256": "338b982a76c8806b035f18b5d135c83a0a4a0138bb6d9d7981cbc8700c6a3f64",
+      "bytes": 94933,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_24112902"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26112602": {
+      "kind": "url",
+      "name": "banner/home_bnr_26112602",
+      "width": 282,
+      "height": 139,
+      "file": "images/8248ce70ba2a.png",
+      "sha256": "2dce53601bcff9f0e2b1d1627752dfe8a81cac7ec0f4dbfc265d3e4edc90ecda",
+      "bytes": 88777,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26112602"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26112603": {
+      "kind": "url",
+      "name": "banner/home_bnr_26112603",
+      "width": 282,
+      "height": 139,
+      "file": "images/8c232073e5f2.png",
+      "sha256": "85dfb0ffb0b77a7001264e20fbfc27926382f07c84166784bc21d1023e29acd3",
+      "bytes": 92774,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26112603"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26112701": {
+      "kind": "url",
+      "name": "banner/home_bnr_26112701",
+      "width": 282,
+      "height": 139,
+      "file": "images/5a78c82c3f96.png",
+      "sha256": "5bf0663213b28cbffcd8532022f394c8bf39fe5f3eadc1d7d6dfb66910478795",
+      "bytes": 95180,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26112701"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26120101": {
+      "kind": "url",
+      "name": "banner/home_bnr_26120101",
+      "width": 282,
+      "height": 139,
+      "file": "images/709167bb1b37.png",
+      "sha256": "80715a40296a2326840aacac2d6228490f6749debff08b85295348778fb90aee",
+      "bytes": 81083,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26120101"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26120103": {
+      "kind": "url",
+      "name": "banner/home_bnr_26120103",
+      "width": 282,
+      "height": 139,
+      "file": "images/f57d91ce42aa.png",
+      "sha256": "259b77a552cb3a9fbb383e575e3abf079bd872cbabcefd4262c8cd8e1e1d6180",
+      "bytes": 88376,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_26120103"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_minigame001": {
+      "kind": "url",
+      "name": "banner/home_bnr_minigame001",
+      "width": 225,
+      "height": 151,
+      "file": "images/2ffca27821d6.png",
+      "sha256": "b503c40103e064e82f88ecead17e1699431188edb70f9b122c8a699fac130298",
+      "bytes": 58144,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/banner/home_bnr_minigame001"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter101_logo": {
+      "kind": "url",
+      "name": "chapter/chapter101_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/5ac04f2b7eed.png",
+      "sha256": "d3e5bb1aa9813ca2bd719c8ff2d50ec8359a4faf6b29ce3bfb8b62af702e2a8f",
+      "bytes": 64259,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter101_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter102_logo": {
+      "kind": "url",
+      "name": "chapter/chapter102_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/2ef993442aa5.png",
+      "sha256": "3483175dbed851f046a58fceded780957613c7cc81e7e99e394c45b20d555382",
+      "bytes": 69117,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter102_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter103_logo": {
+      "kind": "url",
+      "name": "chapter/chapter103_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/71838f9847a0.png",
+      "sha256": "f287fc43adbec7cc21c837f9ff3b06afc74993e142dc3150f5544e9c0b8690a8",
+      "bytes": 78489,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter103_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter104_logo": {
+      "kind": "url",
+      "name": "chapter/chapter104_logo",
+      "width": 303,
+      "height": 151,
+      "file": "images/f5d4edfbe517.png",
+      "sha256": "9161a20c6c0c34eb4192dec065d7a517162a90615133a7c49f2fce650ab99c7f",
+      "bytes": 59930,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter104_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter105_logo": {
+      "kind": "url",
+      "name": "chapter/chapter105_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/2aec207d4920.png",
+      "sha256": "8d45d2c55af3c87a876c35e5644a513ba0eac3fd6223965d3a40711d888d1932",
+      "bytes": 94981,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter105_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter106_logo": {
+      "kind": "url",
+      "name": "chapter/chapter106_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/128b5cf31088.png",
+      "sha256": "7d84def9a4c0094c2ee920a52ae08e0f1e7da94e852095569f190eeba6312e5f",
+      "bytes": 81387,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter106_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter107_logo": {
+      "kind": "url",
+      "name": "chapter/chapter107_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/abf3e92ce30f.png",
+      "sha256": "4b64231de18b1b2458f0062617a85f68f7e4f959ea30011844865d2f7f966acf",
+      "bytes": 101712,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter107_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter108_logo": {
+      "kind": "url",
+      "name": "chapter/chapter108_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/3bde659f98cc.png",
+      "sha256": "e7c96fadff2b1f3607aa785b8d07550758f7c40463eede6a2917dec2ba71f975",
+      "bytes": 76106,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter108_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter109_logo": {
+      "kind": "url",
+      "name": "chapter/chapter109_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/16b4f72f3363.png",
+      "sha256": "e29475dd2d91788e82590b5421c5aec4d87087eae36dbc7e975c8114070517ed",
+      "bytes": 91999,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter109_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter110_logo": {
+      "kind": "url",
+      "name": "chapter/chapter110_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/aa7550dbaeac.png",
+      "sha256": "235d9e9045e9fff94b9b85f590fda644319f649d847f45614b33aea1899f6822",
+      "bytes": 75192,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter110_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter111_logo": {
+      "kind": "url",
+      "name": "chapter/chapter111_logo",
+      "width": 303,
+      "height": 157,
+      "file": "images/7becbe3c08f3.png",
+      "sha256": "641535708f172130fd92765c27fb0ccdb4e9ab8071b15ca6a8cd903e4970b86a",
+      "bytes": 84419,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter111_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter201_logo": {
+      "kind": "url",
+      "name": "chapter/chapter201_logo",
+      "width": 700,
+      "height": 450,
+      "file": "images/0f9e423fb866.png",
+      "sha256": "a421ca44758b647b6b36ee0fc2013846c25c41d1c0a40567e77347ad01738167",
+      "bytes": 293709,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter201_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2185_mainvisual": {
+      "kind": "url",
+      "name": "chapter/chapter2185_mainvisual",
+      "width": 526,
+      "height": 433,
+      "file": "images/18d9c882ec39.png",
+      "sha256": "d8e43e07a1211eb02923fee239eb4e05ebff528076bfeca8fa37dbc13010a104",
+      "bytes": 352005,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2185_mainvisual"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2185_minilogo": {
+      "kind": "url",
+      "name": "chapter/chapter2185_minilogo",
+      "width": 150,
+      "height": 70,
+      "file": "images/faf3c6c8a0c9.png",
+      "sha256": "5b0a5eb7d9410f93ad3651f2033ebbc64ce1fb8db587dc5761fd26f800a0c6df",
+      "bytes": 18829,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2185_minilogo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2186_mainvisual": {
+      "kind": "url",
+      "name": "chapter/chapter2186_mainvisual",
+      "width": 526,
+      "height": 433,
+      "file": "images/6eef7b76c86c.png",
+      "sha256": "61100ce84697b6ac5766793f2f7f48e890a494016a3b2c06f1f74f8b23c78fae",
+      "bytes": 336208,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2186_mainvisual"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2186_minilogo": {
+      "kind": "url",
+      "name": "chapter/chapter2186_minilogo",
+      "width": 150,
+      "height": 70,
+      "file": "images/45079397d476.png",
+      "sha256": "2b05b6d8fa0833fdaa916b4bf3996dc928777e3ac92564748dd76e1ddb797def",
+      "bytes": 16256,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/chapter2186_minilogo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2001_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2001_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/313b86e1fe22.png",
+      "sha256": "83b6b7e2401034988f1d7874f44cf88e16686dfbf9885611a05a48c8dd337a39",
+      "bytes": 162461,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2001_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2002_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2002_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/c9eb7a645a95.png",
+      "sha256": "bb716887df5ccff2f7759959ddff0be8d641f47922cd4754c39f6c83884e7fc9",
+      "bytes": 144258,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2002_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2004_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2004_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/04bcb8e4cf3d.png",
+      "sha256": "03df8f5124eb058defceaa237f6dae3ae9d1cab668f03167da6b03c1489fb2bc",
+      "bytes": 172631,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2004_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2005_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2005_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/debb7f46334e.png",
+      "sha256": "687674cb1a42c5159c744c3017baf8a8f7480880fcf400792f4e031970a08a9b",
+      "bytes": 164396,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2005_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2007_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2007_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/2695a5ac52ec.png",
+      "sha256": "d0d7476274c19d91af3c0891960d825262954fcc2c80b0d5ee56669980cfe946",
+      "bytes": 162098,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2007_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2010_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2010_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/a29f97e2c38f.png",
+      "sha256": "580411cf61fa2b15e0c1f399f50c575a9321286df99c23204f8474917adbd40f",
+      "bytes": 170249,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2010_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2011_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2011_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/9e11591d0b76.png",
+      "sha256": "fd559d8a7bc49ea2fa2b682f0dca6e935abe1ce560884e776373d9ed1c5a3263",
+      "bytes": 166525,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2011_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2012_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2012_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/7467dcc115fd.png",
+      "sha256": "d1602d973d79b6a8628f0fbf1a56ac1ef11067715f204eb236ac0331929e75e4",
+      "bytes": 178138,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2012_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2017_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2017_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/3d2516f9eba6.png",
+      "sha256": "87292bd48ab196ca5aef88239fef3db85b829f9ae94b2253e82506eede58cb70",
+      "bytes": 165654,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2017_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2019_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2019_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/e244695d1f98.png",
+      "sha256": "feca3416a8293f1d37f9fed3793cefe7c6942fd3442e40364bfb54f35da71fcc",
+      "bytes": 173198,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2019_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2025_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2025_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/1c6d15c79fdf.png",
+      "sha256": "2388263e3848aae04c13c6753a719ca409fe8e8e120cedb08038d909ffc9bed3",
+      "bytes": 166343,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2025_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2032_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2032_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/ba430ae60711.png",
+      "sha256": "96d51b4a82c551c22522cb151c7b4731aa804fd85b772c468571a61f8db3501b",
+      "bytes": 177029,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2032_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2035_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2035_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/28f39910c617.png",
+      "sha256": "ad4b5ded0357a496d77c881dae881a09933e1fd8a3c150752d051af2aa487a2f",
+      "bytes": 177942,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2035_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2039_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2039_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/1ae83a18db4d.png",
+      "sha256": "fb0aef992bb31f2a0e783851fae30719dc240c74898dfd64fc08b5b0cc1daab6",
+      "bytes": 173987,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2039_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2040_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2040_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/5f289789dbc4.png",
+      "sha256": "edcf017349db8dfa60a32e23370091ffaa2156534ec93df0a3211e2efe6fc64a",
+      "bytes": 173669,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2040_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2042_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2042_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/03a8c1d3efbe.png",
+      "sha256": "825623ec05e6b404623f8c651d3c4c611ceac6eccd0d38dc6e2901732d7df2bb",
+      "bytes": 168145,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2042_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2045_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2045_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/a165061f6604.png",
+      "sha256": "1fff38fead39f754c1a093f2b11cbaaefdccd9e31cab0cd2fb57ca57abe06a0f",
+      "bytes": 169584,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2045_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2048_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2048_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/262dae7a542c.png",
+      "sha256": "48091b5fba73324989fb13b137a2ecf7478a5bf68ac796baf01c8cfe33946be3",
+      "bytes": 162538,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2048_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2049_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2049_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/ce1a2bd1a1bc.png",
+      "sha256": "cf6beed20fa757143233cb4c77872f3020f6386fe8a21024ffc37a288ae98e36",
+      "bytes": 162982,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2049_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2050_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2050_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/d292ae64334e.png",
+      "sha256": "de5a3ecb176180fa44f65ebc99def2c457577f3b8b7e6b9eede79bcea42b14ed",
+      "bytes": 122071,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2050_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2054_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2054_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/b5eda32c4fd1.png",
+      "sha256": "6953b8e421f2635716b7bade9f8d80e27bd5790c4c80d28a2a068eea6014c044",
+      "bytes": 148733,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2054_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2056_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2056_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/2e015a8a0398.png",
+      "sha256": "4fe8afff043cc1fbc31aecf2de51298903ca01c7dffb472e6ddb347645bb33fd",
+      "bytes": 166807,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2056_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2062_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2062_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/2ada4c2f3a0a.png",
+      "sha256": "b39bc15272584d2cc1b83aa86016707991d81135b6c296081ae6b39f4c00ed78",
+      "bytes": 180287,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2062_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2067_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2067_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/59b2e23c79d3.png",
+      "sha256": "73daaafe33cdc70ad61c30c37ae6d2397ee71094e86feadb59df4ada0ad711db",
+      "bytes": 160528,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2067_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2068_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2068_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/aaef7d40d908.png",
+      "sha256": "773e19af55c568478e83f0d28bdb507df11a3a509bbabf90b6de068aafc67ec5",
+      "bytes": 168144,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2068_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2074_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2074_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/201112863317.png",
+      "sha256": "ab1c8597df4040662370e58234ac316a9cfc3c23230b42d31b74994f5ccfd4de",
+      "bytes": 181533,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2074_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2075_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2075_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/374112ab2a43.png",
+      "sha256": "815e7be8a439ed7ff0f6c113f43778d1c7223cd65beb8b734c374dafb4aa94e3",
+      "bytes": 185019,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2075_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2079_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2079_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/a4b5c7df41e3.png",
+      "sha256": "ac734631e0de5009a827fd4ec9cb917edb492598796fd5892b5a9b1158221805",
+      "bytes": 156195,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2079_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2081_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2081_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/da153c83de62.png",
+      "sha256": "8fd76bc01509825919d8afd04d9092f19cea97e7e1205aa2ccdd7531b415c31d",
+      "bytes": 162982,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2081_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2086_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2086_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/ea3333c16973.png",
+      "sha256": "5dc874466e821171415e1991d21a07a11324bd934a5f026494aec0ddd9a60a39",
+      "bytes": 172984,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2086_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2091_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2091_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/45e0d7d2138d.png",
+      "sha256": "5f1fcfb061fc3acf0ececfeb04ca67a818ace6b9cc932cdb93d88981195a497b",
+      "bytes": 158630,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2091_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2099_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2099_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/852ca3626d68.png",
+      "sha256": "261412512534b44609ef4048b5f98d77cd4ef446648f9e60352f7d4341245a50",
+      "bytes": 167186,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2099_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2104_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2104_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/23cfc02e6336.png",
+      "sha256": "34ed20dc1a59fe3868bb3b6fb4df6bbb04e1bf2c002511b172c386b205c44707",
+      "bytes": 170318,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2104_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2105_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2105_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/fd2f9b4c6eaf.png",
+      "sha256": "4d4c0a4a043e96cf57f18970ad344969e68fa217850b7ea54f23213122af80f3",
+      "bytes": 164141,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2105_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2110_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2110_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/969c798ff3d7.png",
+      "sha256": "57a5fb14110a6cdd559818aeeb7c3b6801224caa160173f22e7b93d4dea14af3",
+      "bytes": 169946,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2110_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2113_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2113_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/716a6773d20f.png",
+      "sha256": "085e0185bd9cbbe66b160eef5d3d9f74a34ae305f38d7db83e5e6703181fac46",
+      "bytes": 163313,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2113_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2118_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2118_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/1b59b043c6d4.png",
+      "sha256": "297dabb7203e5949d8701c6dabf817ac3eb2af9c5377fefc2ad7ea4392379626",
+      "bytes": 172453,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2118_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2130_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2130_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/ae630d0d029e.png",
+      "sha256": "0478a656d2cbcf378657970a255ce073c230d408c43fb30cba32a33bf9d1bcbe",
+      "bytes": 143098,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2130_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2136_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2136_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/d5ab90747b97.png",
+      "sha256": "bb7b3337885f2e94246f8a5fd1777737e742b2625dbe7640f6756adc16ede702",
+      "bytes": 165349,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2136_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2146_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2146_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/cf4a61cab15d.png",
+      "sha256": "6e477910906dd47c379b5bc4c40aebdcd986924d0c0da95a0b72800e6a1f62e4",
+      "bytes": 163924,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2146_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2151_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2151_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/cfb59e014405.png",
+      "sha256": "62b126973f41e5f8a492d12ff89a3a874eb8352a73897a70896d33c137525ed8",
+      "bytes": 157474,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2151_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2159_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2159_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/231534053961.png",
+      "sha256": "0bb5f5695c70e6d4bd648656156b1200f5a1635563ea5dd80d9ad11d962006f1",
+      "bytes": 155550,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2159_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2163_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2163_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/0233dc4fb648.png",
+      "sha256": "491f17019e100aea5e778fb2f5a23b53cea99251e54123f4866add71cc4f01f5",
+      "bytes": 170565,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2163_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2166_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2166_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/da12c5a43c2a.png",
+      "sha256": "ccd82feb54ce43cd8469828d759836b925e1b3e33f70bf4450d49de79ef1a5fc",
+      "bytes": 144388,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2166_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2172_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2172_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/310b8a73dccc.png",
+      "sha256": "6bbddd93687049d4c8f8f4ded663cf7ce0bf6e9b5600d11d7a76318ea05bbbf1",
+      "bytes": 161112,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2172_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2177_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2177_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/749450c93f88.png",
+      "sha256": "6bdc8416d3a65f1708f2f36d062724070538aeb2f8a4a20d9ef536be6b3a641f",
+      "bytes": 167168,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2177_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2179_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2179_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/8ceb81f877d0.png",
+      "sha256": "90b503be70bab0605254951e34c549225aeef2506415ebedb5b8e8d556fed2f3",
+      "bytes": 180243,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2179_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2182_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2182_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/632160364e32.png",
+      "sha256": "de3e6c042ca27d80499a3e5cbd06ed55beae8de8cfc85183bd376bf3a7c0b8af",
+      "bytes": 156675,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2182_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2185_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2185_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/1cc0d30b6cf1.png",
+      "sha256": "194e457de142f5d384b815740e2aa0fe9b899f3fe85148a1c7441eea44a6b0ce",
+      "bytes": 172572,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2185_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2186_banner": {
+      "kind": "url",
+      "name": "chapter/eventchapter2186_banner",
+      "width": 595,
+      "height": 139,
+      "file": "images/f5805c2a7249.png",
+      "sha256": "9b512f0360276e27f71e79a3f4d4e13eff9cd35dd5e519cc1ccfbe73b11a694d",
+      "bytes": 164738,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/chapter/eventchapter2186_banner"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/gachaticket/gachaticket2.png": {
+      "kind": "url",
+      "name": "gachaticket/gachaticket2.png",
+      "width": 100,
+      "height": 100,
+      "file": "images/6ad911a59cad.png",
+      "sha256": "7d332c39565b6ce06dd442b2d561482edb2f528d269d804815c1bd6b08937a06",
+      "bytes": 7734,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/gachaticket/gachaticket2.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/gachaticket/gachaticket22.png": {
+      "kind": "url",
+      "name": "gachaticket/gachaticket22.png",
+      "width": 100,
+      "height": 100,
+      "file": "images/967eb67716b6.png",
+      "sha256": "78b1493b80856018b0586c720b79278061c66ce57c4058282b1b44a1417073a7",
+      "bytes": 9029,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/gachaticket/gachaticket22.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/gachaticket/gachaticket23.png": {
+      "kind": "url",
+      "name": "gachaticket/gachaticket23.png",
+      "width": 100,
+      "height": 100,
+      "file": "images/47e3d974b403.png",
+      "sha256": "090e287d69a70a1174ffdda72fd3a7383a8d6490d671e5606b719f288a725345",
+      "bytes": 8660,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/gachaticket/gachaticket23.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/album_1.png": {
+      "kind": "url",
+      "name": "help/album_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/bbbcaf47b7c7.png",
+      "sha256": "f50c426d7b9d53a2e8e796dfd6f22b0b4425679cd8b39a59f68eb94c9b81785b",
+      "bytes": 724275,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/album_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/chat_1.png": {
+      "kind": "url",
+      "name": "help/chat_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/41513a48cbe5.png",
+      "sha256": "47432db84a2b8557a0b740d8c58214801c5de3f46d95a8c54f0cbef2b0c1bf58",
+      "bytes": 721324,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/chat_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_1.png": {
+      "kind": "url",
+      "name": "help/formation_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/c2ab20f780d3.png",
+      "sha256": "a06f97aa6b40bd3fd1210a85f37e850e93bd579e02895e79f0ef431d919a8b62",
+      "bytes": 593921,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_2.png": {
+      "kind": "url",
+      "name": "help/formation_2.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/ac50443c97f4.png",
+      "sha256": "583fd8ecf321e3fb31df2ff03be27bb100844ce5db5477d38ad713b8e3de12a8",
+      "bytes": 609177,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_2.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_3.png": {
+      "kind": "url",
+      "name": "help/formation_3.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/10a73e6fb44b.png",
+      "sha256": "e77f9874f7bbaab1e0fd3c766464b369be7ef79c8a6df2da89b0ee8d96e3318d",
+      "bytes": 649566,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_3.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_4.png": {
+      "kind": "url",
+      "name": "help/formation_4.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/7e1d6cdfc848.png",
+      "sha256": "fa9ddcbc3ee5d0ca9a05987aeb2ca50dc0c72aa909b99d83b370481aab36baa5",
+      "bytes": 628669,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_4.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_5.png": {
+      "kind": "url",
+      "name": "help/formation_5.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/f9541b0d52a6.png",
+      "sha256": "2396b99d2a1b20ced9ced7daeea87554097581023c2204f273042b4d5ebcd46e",
+      "bytes": 641517,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_5.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_6.png": {
+      "kind": "url",
+      "name": "help/formation_6.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/64b1600d40d8.png",
+      "sha256": "40c8cbe0997aadd68c2d2756e0f81579821669c4749b3546ba33170517d293c6",
+      "bytes": 680877,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_6.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_7.png": {
+      "kind": "url",
+      "name": "help/formation_7.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/432886460bee.png",
+      "sha256": "12efc10f33c293bbc26a8b3b66ded2ef83b1ee944597b8a3b2eafda829452d6b",
+      "bytes": 662175,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_7.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/formation_8.png": {
+      "kind": "url",
+      "name": "help/formation_8.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/91ed0812457b.png",
+      "sha256": "1c2cf85d7e91b3964df59958e7c7a246da4fe676c56573d6ae4d446bb1774303",
+      "bytes": 699140,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/formation_8.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/meltpod_1.png": {
+      "kind": "url",
+      "name": "help/meltpod_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/5b0a263202bf.png",
+      "sha256": "0573bc9cd57c61ef7327e4881e7c42d57a574b2445c5ead6361e158e28d9b745",
+      "bytes": 707839,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/meltpod_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/plant_1.png": {
+      "kind": "url",
+      "name": "help/plant_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/8d4dbe6c3b7f.png",
+      "sha256": "404a10b5bf894196d2b6fbaa62213f2b6efe37fce294d32cd27c9100ea8dcd69",
+      "bytes": 729423,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/plant_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/profile_1.png": {
+      "kind": "url",
+      "name": "help/profile_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/66a02fb67364.png",
+      "sha256": "79cf0c041ab7f793c8edfa211fdca00ef5f9651ad4aed158102bb742accad4dc",
+      "bytes": 715781,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/profile_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/profile_2.png": {
+      "kind": "url",
+      "name": "help/profile_2.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/476cddbe0626.png",
+      "sha256": "9ed81758dda0858cc39e671a14350a4d8b05d77ade66bc855078a6e9d7acdfa7",
+      "bytes": 707910,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/profile_2.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/tower_1.png": {
+      "kind": "url",
+      "name": "help/tower_1.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/d7550086e425.png",
+      "sha256": "adb70750fc2595932d10da68f31eb06cf75a01e0ded7aeab97ae1870a08ff2b7",
+      "bytes": 676140,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/tower_1.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/tower_2.png": {
+      "kind": "url",
+      "name": "help/tower_2.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/23c323fc13fe.png",
+      "sha256": "19258281f3ae8668d2543c925b597d9b876a5c4448d753a9ad8f2a99bfe97ec9",
+      "bytes": 734817,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/tower_2.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/tower_3.png": {
+      "kind": "url",
+      "name": "help/tower_3.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/232acaa5d00a.png",
+      "sha256": "2ff481cd19adc5408e5d4b778115384d578609a17e42fe320574895efc4fe0ab",
+      "bytes": 726723,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/tower_3.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/help/tower_4.png": {
+      "kind": "url",
+      "name": "help/tower_4.png",
+      "width": 848,
+      "height": 480,
+      "file": "images/eff8b777ba04.png",
+      "sha256": "98afc68e86c80e83cb17a27ecb49ec52e8802560cc33eeeebab815d4c67dae61",
+      "bytes": 875699,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/help/tower_4.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_24042509": {
+      "kind": "url",
+      "name": "landing/popup_bnr_24042509",
+      "width": 946,
+      "height": 529,
+      "file": "images/866d2c32e7f1.png",
+      "sha256": "795479c4ec76d8828b6044f438e8f6473e87e29c8345de5ef9faec0146386604",
+      "bytes": 904157,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_24042509"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_24062805": {
+      "kind": "url",
+      "name": "landing/popup_bnr_24062805",
+      "width": 946,
+      "height": 529,
+      "file": "images/1445238fd8d4.png",
+      "sha256": "ba777a1cee8f1a90e41d2b1e5d04c4b6de044d9199151f7b1856341a299c827e",
+      "bytes": 986068,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_24062805"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_24112902": {
+      "kind": "url",
+      "name": "landing/popup_bnr_24112902",
+      "width": 946,
+      "height": 529,
+      "file": "images/7f29db04235c.png",
+      "sha256": "fec8440c8fe607e7043e6e3c23c5699d146d85b6597738d0fa367db098d3615f",
+      "bytes": 1090837,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_24112902"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26112602": {
+      "kind": "url",
+      "name": "landing/popup_bnr_26112602",
+      "width": 946,
+      "height": 529,
+      "file": "images/7933a167446a.png",
+      "sha256": "78a5e5e2f3dd84deac237db96a9bb225893a4302feef74aed4a7c2afb2731a14",
+      "bytes": 1004992,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26112602"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26112603": {
+      "kind": "url",
+      "name": "landing/popup_bnr_26112603",
+      "width": 946,
+      "height": 529,
+      "file": "images/2e820218f5e5.png",
+      "sha256": "203c12cc33609b5e4f08c08f55201052783d4af387b3e1f6b0d94f9445dabef7",
+      "bytes": 1021641,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26112603"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26112701": {
+      "kind": "url",
+      "name": "landing/popup_bnr_26112701",
+      "width": 946,
+      "height": 529,
+      "file": "images/bbd5d176d151.png",
+      "sha256": "3ed77a37c46d4f9498c76d40badfeb959429b3f0670b821b7dc7552453326254",
+      "bytes": 1027298,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26112701"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26120101": {
+      "kind": "url",
+      "name": "landing/popup_bnr_26120101",
+      "width": 946,
+      "height": 529,
+      "file": "images/e385ed0a4d69.png",
+      "sha256": "f7a2fbd0a5802ac90df2d011142afb66ade2239f0110d74593b828b7b0a61fa5",
+      "bytes": 902163,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/landing/popup_bnr_26120101"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/11": {
+      "kind": "url",
+      "name": "mexchange/11",
+      "width": 150,
+      "height": 70,
+      "file": "images/68c36d401cd2.png",
+      "sha256": "889688120134300ef42299d1b78677f82854672d64fc97fabba67bbdb2ade8c8",
+      "bytes": 16579,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/11"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/110": {
+      "kind": "url",
+      "name": "mexchange/110",
+      "width": 150,
+      "height": 70,
+      "file": "images/faf3c6c8a0c9.png",
+      "sha256": "5b0a5eb7d9410f93ad3651f2033ebbc64ce1fb8db587dc5761fd26f800a0c6df",
+      "bytes": 18829,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/110"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/112": {
+      "kind": "url",
+      "name": "mexchange/112",
+      "width": 150,
+      "height": 70,
+      "file": "images/45079397d476.png",
+      "sha256": "2b05b6d8fa0833fdaa916b4bf3996dc928777e3ac92564748dd76e1ddb797def",
+      "bytes": 16256,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/112"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/16": {
+      "kind": "url",
+      "name": "mexchange/16",
+      "width": 150,
+      "height": 70,
+      "file": "images/d4d0c684a522.png",
+      "sha256": "891a20a58dd8e32f3ad0352f57f0dbf7628f399dbcb3594748fa29222df7c705",
+      "bytes": 16618,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/16"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/2": {
+      "kind": "url",
+      "name": "mexchange/2",
+      "width": 150,
+      "height": 70,
+      "file": "images/d8f41be3f120.png",
+      "sha256": "5efcca6af036a901a85af33a7c874dc92cf1ac907bcc6b0c386478e5b5af6dd7",
+      "bytes": 15999,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/2"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/26": {
+      "kind": "url",
+      "name": "mexchange/26",
+      "width": 150,
+      "height": 70,
+      "file": "images/49ffeaa0ce21.png",
+      "sha256": "546e60ab04c423134fc614ca34c3848457f8953794d97ca82d688558040203f3",
+      "bytes": 16612,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/26"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/41": {
+      "kind": "url",
+      "name": "mexchange/41",
+      "width": 150,
+      "height": 70,
+      "file": "images/76930f32cabf.png",
+      "sha256": "773255d6e12b4c329216d614034419401a180caf5fa8bf53cd2d879bc23d70fa",
+      "bytes": 24178,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/41"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/86": {
+      "kind": "url",
+      "name": "mexchange/86",
+      "width": 240,
+      "height": 100,
+      "file": "images/53ac3dec0685.png",
+      "sha256": "d66e4c0e978a9c0cde99727fe7a6f7f270eb23b5c567c55ebe9b2e772a879a71",
+      "bytes": 41715,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/86"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mexchange/90": {
+      "kind": "url",
+      "name": "mexchange/90",
+      "width": 150,
+      "height": 70,
+      "file": "images/21ac4cbc4746.png",
+      "sha256": "b6f715f35cda94aeed770dfbf9b21b356a9071ef82c564856820933c3a287720",
+      "bytes": 16205,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/90"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/1087/gacha_img": {
+      "kind": "url",
+      "name": "mgacha/1087/gacha_img",
+      "width": 2000,
+      "height": 720,
+      "file": "images/5b4378990b0c.png",
+      "sha256": "28340f9994a025c0c4f516d499a8ebdb73bb059ac355eaf607de7abbaed65624",
+      "bytes": 1253551,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/1087/gacha_img"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/1087/logo": {
+      "kind": "url",
+      "name": "mgacha/1087/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/e65da7ee14c0.png",
+      "sha256": "549e0cfae6800126a536726bb7abd37188ddffd6e19b979255455f3e0d68e53c",
+      "bytes": 33615,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/1087/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/1088/gacha_img": {
+      "kind": "url",
+      "name": "mgacha/1088/gacha_img",
+      "width": 2000,
+      "height": 720,
+      "file": "images/d1bf569108cf.png",
+      "sha256": "1ab8d2582838b4ed91d0910369d0250111b4dbbeeabfa8a35f85cbdae05779db",
+      "bytes": 848074,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/1088/gacha_img"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/1088/logo": {
+      "kind": "url",
+      "name": "mgacha/1088/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/db91819e646d.png",
+      "sha256": "af84c9b59247b71a2a2c35bad6d5da29b308e3e26d92755eb2323313159932d1",
+      "bytes": 36898,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/1088/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/20/gacha_img": {
+      "kind": "url",
+      "name": "mgacha/20/gacha_img",
+      "width": 2000,
+      "height": 720,
+      "file": "images/da675c491994.png",
+      "sha256": "2df389d15d3db0c2ff3c62496ae8644fa2e63f25d811f5ee6e8d1007b7dc0f4f",
+      "bytes": 818603,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/20/gacha_img"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/20/logo": {
+      "kind": "url",
+      "name": "mgacha/20/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/3737a2c148c8.png",
+      "sha256": "79370afeb2b5e10ca78c6d1127d58f56645f637f2555b66fbcae1ec3837c6418",
+      "bytes": 41337,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/20/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/2011/logo": {
+      "kind": "url",
+      "name": "mgacha/2011/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/b523c8d7d3eb.png",
+      "sha256": "d241bc58fb80e93cae25b8cea5901c5cf548e02e62a8684f2958c0414ac4fa94",
+      "bytes": 25668,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/2011/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/3011/logo": {
+      "kind": "url",
+      "name": "mgacha/3011/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/b3dc386a4c85.png",
+      "sha256": "528a273e25b23914bf82f6089e21ce55891ec49f949aa08adeed97c419579eda",
+      "bytes": 30311,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/3011/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/4313/gacha_img": {
+      "kind": "url",
+      "name": "mgacha/4313/gacha_img",
+      "width": 2000,
+      "height": 720,
+      "file": "images/0d159c4fbfc0.png",
+      "sha256": "f01614f5d19c24a20607614a6b38af4c41a7e437dae4665bff4fdc1168c1b358",
+      "bytes": 1318067,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/4313/gacha_img"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/4313/logo": {
+      "kind": "url",
+      "name": "mgacha/4313/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/087fd1d8ba58.png",
+      "sha256": "b46d2ea9984dbf25a44279160b2e1b1a6f25ad95013f3d4e83f10e5cc77f21df",
+      "bytes": 32705,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/4313/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/4314/banner_logo": {
+      "kind": "url",
+      "name": "mgacha/4314/banner_logo",
+      "width": 282,
+      "height": 139,
+      "file": "images/5a78c82c3f96.png",
+      "sha256": "5bf0663213b28cbffcd8532022f394c8bf39fe5f3eadc1d7d6dfb66910478795",
+      "bytes": 95180,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/4314/banner_logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/4314/logo": {
+      "kind": "url",
+      "name": "mgacha/4314/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/aadc2f4629a7.png",
+      "sha256": "c0a6189feb75936d363c39bd80e613c49af673d5e033f3d374b7f07dea84a54e",
+      "bytes": 36668,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/4314/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/4315/logo": {
+      "kind": "url",
+      "name": "mgacha/4315/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/73b34ba49dcd.png",
+      "sha256": "358e3f176cead59797ee58518ef90c05a78cbad41e72af1d9e3e2e5aa1a1fa8f",
+      "bytes": 35009,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/4315/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/4316/logo": {
+      "kind": "url",
+      "name": "mgacha/4316/logo",
+      "width": 245,
+      "height": 96,
+      "file": "images/825050936e8d.png",
+      "sha256": "30c7981d43e847e4cb93c73b52372291b5c3f9d5f3f434dada5a2b22917d52d1",
+      "bytes": 35935,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/4316/logo"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/info_image/1045_1": {
+      "kind": "url",
+      "name": "mgacha/info_image/1045_1",
+      "width": 2000,
+      "height": 720,
+      "file": "images/681b68cf5085.png",
+      "sha256": "11865b204a9b8171707897451ea0c24c51c5b0154eef98431df9bf81bb77f934",
+      "bytes": 239978,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/info_image/1045_1"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/info_image/1068_1": {
+      "kind": "url",
+      "name": "mgacha/info_image/1068_1",
+      "width": 2000,
+      "height": 720,
+      "file": "images/0a09e06f9fc1.png",
+      "sha256": "e833d7513e85a82c641adf0f95d821b80dd851c6e2b11f7bf1a17bbbc36ec0cc",
+      "bytes": 215914,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/info_image/1068_1"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mgacha/info_image/200": {
+      "kind": "url",
+      "name": "mgacha/info_image/200",
+      "width": 2000,
+      "height": 720,
+      "file": "images/c3f3da0bf801.png",
+      "sha256": "7e51340d64e590df414405d07076ea1c670d2d6fec089dc6b4ec327c2b402c89",
+      "bytes": 119708,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mgacha/info_image/200"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mloginbonus/185": {
+      "kind": "url",
+      "name": "mloginbonus/185",
+      "width": 508,
+      "height": 196,
+      "file": "images/d448cfcbf51c.png",
+      "sha256": "0b401bfd1c0944cb805826f076f389b5de876351ac7adaeeb337f95ceae79264",
+      "bytes": 99718,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mloginbonus/185"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mloginbonus/loginbonus_title_logo.png": {
+      "kind": "url",
+      "name": "mloginbonus/loginbonus_title_logo.png",
+      "width": 508,
+      "height": 173,
+      "file": "images/91ec41543fe8.png",
+      "sha256": "d480262738c534590ee1871b60cfca8f9dff12baa686b9964a34a88e484fb72d",
+      "bytes": 80193,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mloginbonus/loginbonus_title_logo.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mloginpass/1": {
+      "kind": "url",
+      "name": "mloginpass/1",
+      "width": 240,
+      "height": 100,
+      "file": "images/e82016885372.png",
+      "sha256": "d8370ac6ee81025b11b7d7c167136cfb2abae0da9aec9f131e4962267c8c009a",
+      "bytes": 44038,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mloginpass/1"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mloginpass/18": {
+      "kind": "url",
+      "name": "mloginpass/18",
+      "width": 240,
+      "height": 100,
+      "file": "images/3b5ab25e76bd.png",
+      "sha256": "36e51cd59f1fee2b68766b0168c451076c9dc06c48eff33222e585cea1755377",
+      "bytes": 38464,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mloginpass/18"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mloginpass/2": {
+      "kind": "url",
+      "name": "mloginpass/2",
+      "width": 240,
+      "height": 100,
+      "file": "images/214c81fb83ba.png",
+      "sha256": "5458be8a0215d54d50a376381c30a2de06465384a08a80e7d886b532c64f849f",
+      "bytes": 48509,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mloginpass/2"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/button_isi.png": {
+      "kind": "url",
+      "name": "mshop/button_isi.png",
+      "width": 258,
+      "height": 98,
+      "file": "images/30f852edff98.png",
+      "sha256": "0c0dd2a2e413a9c4e337bf4b3c497dd446cca261a2f2d2cb63710cb2432c3a03",
+      "bytes": 26961,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/button_isi.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/button_passport.png": {
+      "kind": "url",
+      "name": "mshop/button_passport.png",
+      "width": 258,
+      "height": 98,
+      "file": "images/711bf2a4e705.png",
+      "sha256": "0cbf24dfd944be3465d3ff95f80a88f6eb4883d020e0b3b464ae94fc43149e23",
+      "bytes": 27392,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/button_passport.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/button_seasonlimit.png": {
+      "kind": "url",
+      "name": "mshop/button_seasonlimit.png",
+      "width": 258,
+      "height": 98,
+      "file": "images/f8fb3853061e.png",
+      "sha256": "6dfe67bd725ea2208acc6defb56c1d29130fde38d28487d4cb001603fbf75693",
+      "bytes": 40799,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/button_seasonlimit.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10211.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10211.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/3bf73701ef5b.png",
+      "sha256": "d684347603b7264be7ea102d454fd2541ce82ca83960b487123d0d1fd00b0f1f",
+      "bytes": 761868,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10211.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10211_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10211_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/5de1a0a62ea9.png",
+      "sha256": "09e9972721bc3042c58a43d3fa5e37ed5e3c3fc60aaf5d3fb3f5188721d3a7b7",
+      "bytes": 176927,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10211_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10212.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10212.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/7f5dcd9e7340.png",
+      "sha256": "e152da84b6550fc32cc27eafba5b3be43a8413cb527d64aa0853a7bcc4d2034f",
+      "bytes": 934462,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10212.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10212_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10212_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/90f1f43a1d5d.png",
+      "sha256": "93f86678be1d344c2ae39d4d16b6a25f419094428440232ee9b0ccd40805c312",
+      "bytes": 181570,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10212_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10231.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10231.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/7e44f50ef3b3.png",
+      "sha256": "cc09f5c065f626095929881dfe987d90668954ddf4d6797b2666556c0b78e2c7",
+      "bytes": 822730,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10231.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10231_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10231_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/0399bcc9663f.png",
+      "sha256": "9d72eaba6243c61696fe5f1a6604cb866208648ebfb80c75bc4a35b18cc8a3ba",
+      "bytes": 157258,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10231_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10232.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10232.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/c8272dc3dd97.png",
+      "sha256": "e92b0652f0cfed75494d377dccadb3fc034a02de52c4beaa9198e34091165665",
+      "bytes": 857855,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10232.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10232_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup10232_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/ebd02a5a9810.png",
+      "sha256": "0d3df9ad86b9f823aea37d6be9079db9f4bd2721f81595fbdd412aef2474378b",
+      "bytes": 179265,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup10232_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11011.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup11011.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/0336501abced.png",
+      "sha256": "59531ca97c58e04ef501f8d0abeb7f39b33e8266fe2c0bae9e7e01576ea65e58",
+      "bytes": 774127,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11011.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11011_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup11011_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/4357e526ecf9.png",
+      "sha256": "47d18468fb7f56434ca05e42902bb1d979fc38c1287c5f072f53a91b42b205bf",
+      "bytes": 176683,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11011_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11012.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup11012.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/a9ff8278349b.png",
+      "sha256": "b6334a70498e418b5dedba3209ea426c6e9edb4b3b7d709436b4f37ad7e9f7eb",
+      "bytes": 750362,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11012.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11012_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup11012_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/1dd18fddeaa0.png",
+      "sha256": "bc0e101b6509f851844294163b57b79bf3af3672c1e4d361ba3a57859136a505",
+      "bytes": 194451,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup11012_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup218602.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup218602.png",
+      "width": 1280,
+      "height": 720,
+      "file": "images/e95db55b9007.png",
+      "sha256": "2d36dba295b41cc440f0f73e46708763394c08477ea8a7e921841360b1e60ed9",
+      "bytes": 677663,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup218602.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup218602_list.png": {
+      "kind": "url",
+      "name": "mshop/shop_popup218602_list.png",
+      "width": 387,
+      "height": 267,
+      "file": "images/652c552667b6.png",
+      "sha256": "8d9515f5d204dab624f630925e9928256c83a8c1ca547a7ca2857f07527252c8",
+      "bytes": 184896,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shop_popup218602_list.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset10.png": {
+      "kind": "url",
+      "name": "mshop/shopset10.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/aeb4495988a7.png",
+      "sha256": "d042a8664187410fd9d4eb8dfae8dd0015d6042c5b65acdc2f1d2a6b9eeff2da",
+      "bytes": 19713,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset10.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset11.png": {
+      "kind": "url",
+      "name": "mshop/shopset11.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/2611db372e79.png",
+      "sha256": "a96b34748ad011d027565fa1d1ac6d729d401905c3a486a5cce08cb01ce7dfe4",
+      "bytes": 30171,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset11.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset12.png": {
+      "kind": "url",
+      "name": "mshop/shopset12.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/f95eb6f6a711.png",
+      "sha256": "383052158b5e9d466aa37ea00ea7cebb788acc10eb2372a0ac14004c693ff6d0",
+      "bytes": 36069,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset12.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset13.png": {
+      "kind": "url",
+      "name": "mshop/shopset13.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/a195922f790a.png",
+      "sha256": "3da2d04c7a160af12c8e205349577ef403ecc12cb893f9b2f0744c7e08df423c",
+      "bytes": 47396,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset13.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset14.png": {
+      "kind": "url",
+      "name": "mshop/shopset14.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/0578b8f57a33.png",
+      "sha256": "58eafb7cb048b07f357933185593aedc1d001f10956273a75190682fc56cf236",
+      "bytes": 42880,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset14.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset15.png": {
+      "kind": "url",
+      "name": "mshop/shopset15.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/44867b72eb28.png",
+      "sha256": "08d69365b353c716376a0b6c07dc47804b1731922c1c81bdfc801eb39d1e6f84",
+      "bytes": 47233,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset15.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset16.png": {
+      "kind": "url",
+      "name": "mshop/shopset16.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/e59bf21a0bfe.png",
+      "sha256": "1859723df57ac79540c91619a46b64c9359288f9d511189b6ca3fbf0732fb8fc",
+      "bytes": 59534,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset16.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset17.png": {
+      "kind": "url",
+      "name": "mshop/shopset17.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/420aaef28d3f.png",
+      "sha256": "0e2c7332c88ddd75058dabcf3db7f580059a5b120a5f1de62c102b23d810a1e1",
+      "bytes": 55970,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset17.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset206.png": {
+      "kind": "url",
+      "name": "mshop/shopset206.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/e6a9be1fb2f9.png",
+      "sha256": "efcdebc488e4939205bec281716c21bb5fbb4cb46f6cc72a88c9dbee471310c6",
+      "bytes": 63115,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset206.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset207.png": {
+      "kind": "url",
+      "name": "mshop/shopset207.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/a92f59515f71.png",
+      "sha256": "fc35983a4b9201719c4262807b78726d832ba5c2126e0170772802d6ce6af9bc",
+      "bytes": 68577,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset207.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset208.png": {
+      "kind": "url",
+      "name": "mshop/shopset208.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/d8b6dec4cd79.png",
+      "sha256": "df4ee1248f342677b3d71cb89f4d980c402d5d43c6de86438abe19e61cf32863",
+      "bytes": 64917,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset208.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset209.png": {
+      "kind": "url",
+      "name": "mshop/shopset209.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/da37715a7aa9.png",
+      "sha256": "1499475a7034d0654cb83a544fc2ebd64172ac4a2b84043697551809ef3c4df4",
+      "bytes": 72875,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset209.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset210.png": {
+      "kind": "url",
+      "name": "mshop/shopset210.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/7133b033f73e.png",
+      "sha256": "b6461dafb308b8ea8749e76f2a55b235adafe5a02dc30ec8c368d266760becdc",
+      "bytes": 75614,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset210.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset301.png": {
+      "kind": "url",
+      "name": "mshop/shopset301.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/e59317db5766.png",
+      "sha256": "2220ae06477250bc71a8aeef699c574fe9659bfe8fa8b7bc0fea7089f922c575",
+      "bytes": 42536,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset301.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset302.png": {
+      "kind": "url",
+      "name": "mshop/shopset302.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/5bc751247f76.png",
+      "sha256": "dd4c702f90af2883953832b65bfee3e43fd48c9cc065334fb5d81681fa83996b",
+      "bytes": 44937,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset302.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset303.png": {
+      "kind": "url",
+      "name": "mshop/shopset303.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/53babcd35aae.png",
+      "sha256": "ab9a6c424341c30ab71f69209686befd957da556c9c7620f83f14fa736ea4a05",
+      "bytes": 63717,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset303.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset304.png": {
+      "kind": "url",
+      "name": "mshop/shopset304.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/046f17395f2d.png",
+      "sha256": "d235e616fb359ddd8508faeaf898a1a0a089a437b3ae7dd15a6d0f3943173aa0",
+      "bytes": 59181,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset304.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset411.png": {
+      "kind": "url",
+      "name": "mshop/shopset411.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/9ccfb47e64ae.png",
+      "sha256": "2f282c041df98c7e4acbbd6764d216f1a0d056db8dea1065a1af233140e4e84a",
+      "bytes": 60554,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset411.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset412.png": {
+      "kind": "url",
+      "name": "mshop/shopset412.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/507de2787024.png",
+      "sha256": "635921bb373f8887fad04eac58f5072648a1a66ab692a59883e64661525f90a1",
+      "bytes": 64689,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset412.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset413.png": {
+      "kind": "url",
+      "name": "mshop/shopset413.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/2423693c9ac8.png",
+      "sha256": "27af79dab31d0ad4983f53aaa9bb47d04daa58cfad673708e237c1cdf73b8a72",
+      "bytes": 67020,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset413.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset414.png": {
+      "kind": "url",
+      "name": "mshop/shopset414.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/8c4d7893e213.png",
+      "sha256": "0304e901daafb97e6f6b70e17b774e6aa557240e4b86c12496975bfe9ccac74b",
+      "bytes": 62786,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset414.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5156.png": {
+      "kind": "url",
+      "name": "mshop/shopset5156.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/57b7953dc68f.png",
+      "sha256": "edd8d2468adb5e0c52cdce2f1d3e918046a575233743e0d2fbf64073e1edbda8",
+      "bytes": 65760,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5156.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5157.png": {
+      "kind": "url",
+      "name": "mshop/shopset5157.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/3b473148ac15.png",
+      "sha256": "18fd0a8486883d7d382e5bc94da88d553248f7d709802534ff843637e09f54e0",
+      "bytes": 74164,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5157.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5158.png": {
+      "kind": "url",
+      "name": "mshop/shopset5158.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/5e799afd560b.png",
+      "sha256": "4075ed561711c2f1b9f979db0412550eee9f66c1be15c583cd795a40a840dc1c",
+      "bytes": 71476,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5158.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5246.png": {
+      "kind": "url",
+      "name": "mshop/shopset5246.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/3001a746b165.png",
+      "sha256": "81432520c6aecba52ba0262397da4c81c3d2666242c2f9815c25d30d2c5325c9",
+      "bytes": 74262,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5246.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5247.png": {
+      "kind": "url",
+      "name": "mshop/shopset5247.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/df7cf5c0ef53.png",
+      "sha256": "398ebc1ed62f26a7c7773769a666973eb0d0519d272c5f50d040eab55cae602e",
+      "bytes": 72038,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset5247.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset601.png": {
+      "kind": "url",
+      "name": "mshop/shopset601.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/48783428055c.png",
+      "sha256": "0758e70e85c96a9c425919237c8f5ab34cdeff5549e6bf2f99309ef7927ff69b",
+      "bytes": 77661,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset601.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset602.png": {
+      "kind": "url",
+      "name": "mshop/shopset602.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/e70784396fcf.png",
+      "sha256": "86483cd1ec624730a0b4b1b370514211e9de8879ac747fd7db44fcf3d923bd49",
+      "bytes": 66124,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset602.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset603.png": {
+      "kind": "url",
+      "name": "mshop/shopset603.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/837468b45b11.png",
+      "sha256": "0f014866903b9bffbacaeed8a7520aad5822ee440c3370e28839461b28f6dd40",
+      "bytes": 59674,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset603.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset604.png": {
+      "kind": "url",
+      "name": "mshop/shopset604.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/8a5a0f248bc0.png",
+      "sha256": "8132303a9adc3588b7e8232679ba70b1fa3a2f07b49904a7f72d6dbf9dd8f391",
+      "bytes": 60261,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset604.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6047.png": {
+      "kind": "url",
+      "name": "mshop/shopset6047.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/7a72fdd770bd.png",
+      "sha256": "c7d3ca3c2525587aba622f68eca21d0a099f6afa9e02bdf0633f6f0f0207afc0",
+      "bytes": 52918,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6047.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset605.png": {
+      "kind": "url",
+      "name": "mshop/shopset605.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/253f6c8e9fb7.png",
+      "sha256": "ebf4536fb7f0a1d6142e630422743c7728e66a9e8d280a5e5e1d538c480ca302",
+      "bytes": 59673,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset605.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset606.png": {
+      "kind": "url",
+      "name": "mshop/shopset606.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/17bc7e276d33.png",
+      "sha256": "1115020c7c13305fe53511c81232543acdf5fb2eb3a1e17bb8b82ec0ee7fb31d",
+      "bytes": 56049,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset606.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6066.png": {
+      "kind": "url",
+      "name": "mshop/shopset6066.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/b89a8ca62e0c.png",
+      "sha256": "697d5f3e1d6abd27dd6650c0f6a0dc780fbf40823a13b98a102db2fc14906cd2",
+      "bytes": 67408,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6066.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6069.png": {
+      "kind": "url",
+      "name": "mshop/shopset6069.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/3a57eb9462b0.png",
+      "sha256": "c7df7404a274a777333a118587cf541f5acee0b1af30a773afe392d54b6ad688",
+      "bytes": 65874,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6069.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset607.png": {
+      "kind": "url",
+      "name": "mshop/shopset607.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/26fcb8d3b68a.png",
+      "sha256": "f8e6f6a40cf4459ad241cca3359e632334d26a448da9e523128f7595f65ec0c9",
+      "bytes": 62816,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset607.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6072.png": {
+      "kind": "url",
+      "name": "mshop/shopset6072.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/d9dc220cb2fd.png",
+      "sha256": "9c2d25bbaea5a99837a18f97ddc6bc485a61c3c189dd80a58b1fdddf8a7db6ee",
+      "bytes": 53548,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6072.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6073.png": {
+      "kind": "url",
+      "name": "mshop/shopset6073.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/2be1ec061dc4.png",
+      "sha256": "a3e4dcf4a2df1d7d63d7e9d374e7fdc675eef918e2dd39627ec4d8fce9cea486",
+      "bytes": 64150,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6073.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6074.png": {
+      "kind": "url",
+      "name": "mshop/shopset6074.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/89d82225d3b5.png",
+      "sha256": "74ce1530de3f233530214a6dee73233edd33cc3ff442ae2682575aeb47b138e5",
+      "bytes": 69965,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset6074.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset608.png": {
+      "kind": "url",
+      "name": "mshop/shopset608.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/9297fd72090e.png",
+      "sha256": "4291034e2f468ac64d4393e1f8cd3c671705cee3360035b783fda10723af2db5",
+      "bytes": 59611,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset608.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset609.png": {
+      "kind": "url",
+      "name": "mshop/shopset609.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/c3fe8e7fd00a.png",
+      "sha256": "cff81d593dfe06f71896cd9cdeef029f728b3c31119f418737d0aaa7114f6370",
+      "bytes": 60847,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset609.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset701.png": {
+      "kind": "url",
+      "name": "mshop/shopset701.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/4c2ebdc28714.png",
+      "sha256": "935138d06dadd27d287bca4dd7347820c72fbb3247c5d1b567f193d00329066d",
+      "bytes": 50555,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset701.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset702.png": {
+      "kind": "url",
+      "name": "mshop/shopset702.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/15da96b85db5.png",
+      "sha256": "bc26a69863e87d5fe88ae089b3cda60b26e0cbc687b959c7e8af3d4cebbde230",
+      "bytes": 54312,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset702.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset703.png": {
+      "kind": "url",
+      "name": "mshop/shopset703.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/ade9d57a8754.png",
+      "sha256": "7d607d9341a23b5a035b7f60eee508d1dc1120e9c3efc6b672319928e30f5a3a",
+      "bytes": 60056,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset703.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset714.png": {
+      "kind": "url",
+      "name": "mshop/shopset714.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/ab4268916e24.png",
+      "sha256": "6ee50893468b0f08b173ae6fbb40724b112a9cb42e4496036ca2001a5382389f",
+      "bytes": 43758,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset714.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset715.png": {
+      "kind": "url",
+      "name": "mshop/shopset715.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/3c97a59f2094.png",
+      "sha256": "7a30818e57871ee602db9eb2545b3441203f0982920de057bd3a985da7d0f4d9",
+      "bytes": 60176,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset715.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset716.png": {
+      "kind": "url",
+      "name": "mshop/shopset716.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/66b0018ae6d1.png",
+      "sha256": "9612ad557b2ef5133d8a5fe8d5b4c709a9406405aedf3745d22c30c6a50886bb",
+      "bytes": 58340,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset716.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset717.png": {
+      "kind": "url",
+      "name": "mshop/shopset717.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/3ff8b0440563.png",
+      "sha256": "66c182f8caca4d1abc3dd471a4934f80a692235d2bc2f0dd76f19d86e0c90592",
+      "bytes": 56659,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset717.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset718.png": {
+      "kind": "url",
+      "name": "mshop/shopset718.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/41789ae40783.png",
+      "sha256": "3d9c56b92be1f4d9b2794a98ade9a685a3d6fc3878d6f2266f0204d7bfc54035",
+      "bytes": 64323,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset718.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset8.png": {
+      "kind": "url",
+      "name": "mshop/shopset8.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/e3baa440168a.png",
+      "sha256": "96eab638e643d8f498fb494ac41634d7f97cd810e02344a424ae75bdbc161122",
+      "bytes": 19062,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset8.png"
+    },
+    "url:https://lilyange.webaccel.saikyo.biz/img/mshop/shopset9.png": {
+      "kind": "url",
+      "name": "mshop/shopset9.png",
+      "width": 180,
+      "height": 180,
+      "file": "images/755c6bb4c3fe.png",
+      "sha256": "8021ef8bdb294ca8b340e9489eea5a64853b19a66b5734be7dfc338ee1adf35a",
+      "bytes": 19123,
+      "url": "https://lilyange.webaccel.saikyo.biz/img/mshop/shopset9.png"
+    }
+  }
 }

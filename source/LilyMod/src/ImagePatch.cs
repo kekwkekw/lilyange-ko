@@ -20,11 +20,14 @@ namespace LilyMod
         public string Key;
         public string Kind;   // "sprite" or "texture"
         public string Name;
+        public string Url;    // exact public image URL for TextureAssetsManager routes
         public int Width;
         public int Height;
         public string File;   // relative to translations/ko/, e.g. "images/logo.png"
         public string Sha256;
         public int Bytes;
+        public string[] Children;
+        public float[] Bounds;
     }
 
     public static class ImagePatch
@@ -33,6 +36,9 @@ namespace LilyMod
         private static readonly Dictionary<string, Texture2D> Textures = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Sprite> Sprites = new(StringComparer.Ordinal);
         private static readonly HashSet<int> OwnObjects = new();
+        private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
+        private static string LoadedCatalogSha;
+        private static readonly Dictionary<string, ImageEntry> PhraseGroups = new(StringComparer.Ordinal);
 
         [ThreadStatic]
         private static bool _applying;
@@ -63,7 +69,8 @@ namespace LilyMod
                 if (maskableEnable != null)
                     harmony.Patch(maskableEnable, postfix: new HarmonyMethod(typeof(ImagePatch), nameof(MaskableGraphicOnEnablePostfix)));
 
-                LilytransStore.Log?.Msg("[LILY-IMG] ImagePatch hooks registered.");
+                LilytransStore.Log?.Msg("[LILY-IMG] ImagePatch 20261202: sprite, URL and phrase hooks registered.");
+                ApplyUrlHooks(harmony);
             }
             catch (Exception ex)
             {
@@ -87,6 +94,7 @@ namespace LilyMod
                     if (el.ValueKind != JsonValueKind.Object) return;
                     string kind = el.TryGetProperty("kind", out var kd) && kd.ValueKind == JsonValueKind.String ? kd.GetString() : "sprite";
                     string name = el.TryGetProperty("name", out var nm) && nm.ValueKind == JsonValueKind.String ? nm.GetString() : "";
+                    string url = el.TryGetProperty("url", out var ur) && ur.ValueKind == JsonValueKind.String ? ur.GetString() : "";
                     int w = el.TryGetProperty("width", out var wd) && wd.ValueKind == JsonValueKind.Number ? wd.GetInt32() : 0;
                     int h = el.TryGetProperty("height", out var ht) && ht.ValueKind == JsonValueKind.Number ? ht.GetInt32() : 0;
                     string file = el.TryGetProperty("file", out var fl) && fl.ValueKind == JsonValueKind.String ? fl.GetString() : "";
@@ -95,17 +103,20 @@ namespace LilyMod
                     if (string.IsNullOrEmpty(file)) return;
                     string key = !string.IsNullOrEmpty(keyHint) && keyHint.Contains(':')
                         ? keyHint
-                        : $"{kind}:{name}:{w}x{h}";
+                        : !string.IsNullOrEmpty(url) ? UrlKey(url) : $"{kind}:{name}:{w}x{h}";
                     entries.Add(new ImageEntry
                     {
                         Key = key,
                         Kind = kind,
                         Name = name,
+                        Url = url,
                         Width = w,
                         Height = h,
                         File = file.Replace('\\', '/').TrimStart('/'),
                         Sha256 = sha?.ToLowerInvariant() ?? "",
                         Bytes = bytes,
+                        Children = el.TryGetProperty("children", out var children) ? children.EnumerateArray().Select(x => x.GetString()).ToArray() : null,
+                        Bounds = el.TryGetProperty("bounds", out var bounds) ? bounds.EnumerateArray().Select(x => x.GetSingle()).ToArray() : null,
                     });
                 }
 
@@ -190,22 +201,33 @@ namespace LilyMod
 
         public static void LoadFromDisk(string koDir)
         {
-            Payloads.Clear();
             string catalogPath = Path.Combine(koDir, "images.json");
             if (!File.Exists(catalogPath)) return;
             try
             {
+                string catalogSha = LilytransStore.Sha256FileHex(catalogPath);
+                if (catalogSha == LoadedCatalogSha) return;
+                Payloads.Clear();
+                PhraseGroups.Clear();
+                // Existing UI references stay valid until refreshed; new lookups use new pixels.
+                Textures.Clear();
+                Sprites.Clear();
                 var entries = ParseCatalog(File.ReadAllText(catalogPath, Encoding.UTF8));
+                bool complete = true;
                 foreach (var entry in entries)
                 {
                     string file = Path.Combine(koDir, entry.File.Replace('/', Path.DirectorySeparatorChar));
-                    if (!File.Exists(file)) continue;
+                    if (!File.Exists(file)) { complete = false; continue; }
                     byte[] bytes = File.ReadAllBytes(file);
                     if (!string.IsNullOrEmpty(entry.Sha256) &&
                         !string.Equals(LilytransStore.Sha256BytesHex(bytes), entry.Sha256, StringComparison.OrdinalIgnoreCase))
-                        continue;
+                        { complete = false; continue; }
                     Payloads[entry.Key] = bytes;
+                    if (entry.Kind == "phrase" && entry.Children?.Length > 0 && entry.Bounds?.Length == 4)
+                        PhraseGroups[entry.Name] = entry;
+                    if (!string.IsNullOrEmpty(entry.Url)) Payloads[UrlKey(entry.Url)] = bytes;
                 }
+                LoadedCatalogSha = complete ? catalogSha : null;
                 if (Payloads.Count > 0)
                     LilytransStore.Log?.Msg($"[LILY-IMG] Ready: {Payloads.Count} verified replacement images.");
             }
@@ -249,18 +271,99 @@ namespace LilyMod
             Object.DontDestroyOnLoad(tex);
             Textures[key] = tex;
             OwnObjects.Add(tex.GetInstanceID());
+            if (AppliedKeys.Count < 30 && AppliedKeys.Add(key))
+                LilytransStore.Log?.Msg($"[LILY-IMG] Applied {key}");
             return tex;
+        }
+
+        // URL routing avoids ambiguous sprite names on server-delivered banners.
+        // Keep the query intact: it can identify a different asset revision.
+        private static string UrlKey(string url)
+        {
+            if (Uri.TryCreate(url, UriKind.Absolute, out var uri))
+                return "url:" + uri.GetComponents(UriComponents.SchemeAndServer | UriComponents.PathAndQuery, UriFormat.UriEscaped);
+            return "url:" + (url ?? "");
+        }
+
+        private static void ApplyUrlHooks(HarmonyLib.Harmony harmony)
+        {
+            var manager = AccessTools.TypeByName("Il2Cpp.TextureAssetsManager");
+            if (manager == null)
+            {
+                LilytransStore.Log?.Warning("[LILY-IMG] TextureAssetsManager unavailable; URL image hooks skipped.");
+                return;
+            }
+            int count = 0;
+            foreach (var method in AccessTools.GetDeclaredMethods(manager))
+            {
+                var args = method.GetParameters();
+                if (method.Name == "GetTexture" && args.Length == 2 && args[0].ParameterType == typeof(string))
+                {
+                    string prefix = args[1].ParameterType == typeof(Il2CppSystem.Action<Texture2D>)
+                        ? nameof(GetTexture2DUrlPrefix)
+                        : args[1].ParameterType == typeof(Il2CppSystem.Action<Texture>) ? nameof(GetTextureUrlPrefix) : null;
+                    if (prefix == null) continue;
+                    harmony.Patch(method, prefix: new HarmonyMethod(typeof(ImagePatch), prefix));
+                    count++;
+                }
+                else if (method.Name == "LoadTexture2D" && args.Length == 3 && args[1].ParameterType == typeof(string)
+                         && args[2].ParameterType == typeof(Il2CppSystem.Action<Texture2D>))
+                {
+                    harmony.Patch(method, prefix: new HarmonyMethod(typeof(ImagePatch), nameof(LoadTexture2DUrlPrefix)));
+                    count++;
+                }
+            }
+            LilytransStore.Log?.Msg($"[LILY-IMG] URL image hooks registered: {count}.");
+        }
+
+        private static Texture2D UrlReplacement(string url)
+        {
+            if (Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || string.IsNullOrEmpty(url)) return null;
+            try { return LoadTexture(UrlKey(url)); }
+            catch (Exception ex)
+            {
+                LilytransStore.Log?.Warning($"[LILY-IMG] URL replacement unavailable: {ex.Message}");
+                return null;
+            }
+        }
+
+        private static bool GetTextureUrlPrefix(string __0, Il2CppSystem.Action<Texture> __1)
+        {
+            if (__1 == null) return true;
+            var replacement = UrlReplacement(__0);
+            if (replacement == null) return true;
+            __1.Invoke(replacement);
+            return false;
+        }
+
+        private static bool GetTexture2DUrlPrefix(string __0, Il2CppSystem.Action<Texture2D> __1)
+        {
+            if (__1 == null) return true;
+            var replacement = UrlReplacement(__0);
+            if (replacement == null) return true;
+            __1.Invoke(replacement);
+            return false;
+        }
+
+        private static bool LoadTexture2DUrlPrefix(string __1, Il2CppSystem.Action<Texture2D> __2)
+        {
+            return GetTexture2DUrlPrefix(__1, __2);
         }
 
         private static Sprite TranslateSprite(Sprite original)
         {
-            if (original == null || OwnObjects.Contains(original.GetInstanceID())) return original;
+            if (original == null) return original;
             var rect = original.rect;
-            string key = $"sprite:{original.name}:{(int)rect.width}x{(int)rect.height}";
+            string sourceName = original.name ?? "";
+            if (sourceName.StartsWith("LilyMod:", StringComparison.Ordinal)) sourceName = sourceName.Substring(8);
+            string textureName = original.texture != null ? original.texture.name : "";
+            string key = textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
+                ? textureName.Substring(8) : $"sprite:{sourceName}:{(int)rect.width}x{(int)rect.height}";
             string spriteKey = $"{key}:{original.GetInstanceID()}";
             if (Sprites.TryGetValue(spriteKey, out var cached) && cached != null) return cached;
             var tex = LoadTexture(key);
             if (tex == null) return original;
+            if (original.texture == tex) return original;
             var pivot = original.pivot;
             var sprite = Sprite.Create(
                 tex,
@@ -270,7 +373,7 @@ namespace LilyMod
                 0,
                 SpriteMeshType.FullRect,
                 original.border);
-            sprite.name = "LilyMod:" + original.name;
+            sprite.name = "LilyMod:" + sourceName;
             Object.DontDestroyOnLoad(sprite);
             Sprites[spriteKey] = sprite;
             OwnObjects.Add(sprite.GetInstanceID());
@@ -279,8 +382,10 @@ namespace LilyMod
 
         private static Texture TranslateTexture(Texture original)
         {
-            if (original == null || OwnObjects.Contains(original.GetInstanceID())) return original;
-            string key = $"texture:{original.name}:{original.width}x{original.height}";
+            if (original == null) return original;
+            string name = original.name ?? "";
+            string key = name.StartsWith("LilyMod:", StringComparison.Ordinal)
+                ? name.Substring(8) : $"texture:{name}:{original.width}x{original.height}";
             return LoadTexture(key) ?? original;
         }
 
@@ -296,6 +401,7 @@ namespace LilyMod
             try
             {
                 _applying = true;
+                ApplyPhraseGroup(__instance);
                 var orig = __instance.sprite;
                 var rep = TranslateSprite(orig);
                 if (rep != orig) __instance.sprite = rep;
@@ -306,6 +412,56 @@ namespace LilyMod
             }
             catch { }
             finally { _applying = false; }
+        }
+
+        private static void ApplyPhraseGroup(Image source)
+        {
+            var parent = source.transform.parent;
+            if (parent == null || !PhraseGroups.TryGetValue(parent.name, out var entry)) return;
+            // Match the complete observed prefab letter set, never a single shared glyph.
+            var letters = new List<Image>();
+            foreach (string childName in entry.Children)
+            {
+                var child = parent.Find(childName);
+                if (child == null) return;
+                var letter = child.GetComponent<Image>();
+                if (letter == null) return;
+                letters.Add(letter);
+            }
+            var texture = LoadTexture(entry.Key);
+            if (texture == null) return;
+            string objectName = "LilyModPhrase:" + entry.Name;
+            var existing = parent.Find(objectName);
+            Image image;
+            if (existing == null)
+            {
+                var go = new GameObject(objectName);
+                var rt = go.AddComponent<RectTransform>();
+                rt.SetParent(parent, false);
+                rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0.5f);
+                rt.pivot = new Vector2(0f, 0f);
+                rt.anchoredPosition = new Vector2(entry.Bounds[0], entry.Bounds[1]);
+                rt.sizeDelta = new Vector2(entry.Bounds[2] - entry.Bounds[0], entry.Bounds[3] - entry.Bounds[1]);
+                image = go.AddComponent<Image>();
+                image.raycastTarget = false;
+                image.preserveAspect = true;
+            }
+            else image = existing.GetComponent<Image>();
+            if (image == null) return;
+            if (image.sprite == null || image.sprite.texture != texture)
+            {
+                if (!Sprites.TryGetValue(entry.Key, out var sprite) || sprite == null)
+                {
+                    sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(0.5f, 0.5f));
+                    sprite.name = "LilyMod:" + entry.Name;
+                    Sprites[entry.Key] = sprite;
+                    OwnObjects.Add(sprite.GetInstanceID());
+                }
+                image.sprite = sprite;
+            }
+            // Leave letter GameObjects, animation components and event callbacks alive.
+            // Only their original Japanese graphics are suppressed.
+            foreach (var letter in letters) letter.enabled = false;
         }
 
         private static void SetTexturePrefix(RawImage __instance, ref Texture value)
