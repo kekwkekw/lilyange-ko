@@ -42,4 +42,4 @@ A90의 퀘스트 선택 화면에서 일일 퀘스트 이미지 중앙을 눌러
 - 실기 자료: `D:/A90_ROOT/a90_lilymod_validation_20261202/185_quest_hit_regions_ui.json`, `186_daily_quest_success.png`, `188_main_quest_success.png`, `190_event_quest_success.png`, `192_tower_success.png`, `196_story_hit_regions_ui.json`, `199_base_hit_regions_ui.json`, `200_quest_fix_final_home.png`
 - 네이티브 근거: 설치 게임 추출본의 `ButtonShape.IsRaycastLocationValid`, RVA `0x1668798`. `0x16689A4`에서 영역 수를 읽고, `0x16689AC`에서 1 미만이면 false 반환 분기로 이동한다.
 
-별도 발견: 타워 선택 화면의 `火,金,日,開放` 표기가 일본어로 남아 있다. 이번 클릭 오류 수정과 분리하여 기록했으며 번역 범위를 임의 확장하지 않았다.
+별도 발견 및 후속 보완: 타워 선택 화면의 `火,金,日,開放` 표기는 클릭 오류 수정 당시 일본어로 남아 있었다. 이후 사용자 요청에 따라 정본 UI 사전에 `화·금·일 개방`을 추가했다. 이 후속 변경은 CDN 번역 데이터 갱신으로 적용되며 DLL 변경은 필요하지 않다. 빌드된 사전의 추가 항목과 기존 번역 보존을 확인했으며, 후속 번역의 실기 표시는 별도로 재확인하지 않았다.
