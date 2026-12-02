@@ -97,6 +97,10 @@ def normalize_broad_capture(capture, schema_acc=None):
                 next_ctx=context+(('character',str(node['m_character_id'])),)
             elif type(node.get('equipment_id')) is int:
                 next_ctx=context+(('equipment',str(node['equipment_id'])),)
+            elif type(node.get('achievement_id')) is int:
+                next_ctx=context+(('achievement',str(node['achievement_id'])),)
+            elif type(node.get('badge_id')) is int:
+                next_ctx=context+(('badge',str(node['badge_id'])),)
             elif type(node.get('id')) is int:
                 # Nested story/info/effect IDs are not their owner's character ID.
                 if 'info_type' in node:kind='character_info'
@@ -155,6 +159,8 @@ def normalize_broad_capture(capture, schema_acc=None):
                 if 'ability' in ids and str(ids['ability']).isdigit():row['ability_id']=int(ids['ability'])
                 if 'ability_level' in ids and str(ids['ability_level']).isdigit():row['ability_level']=int(ids['ability_level'])
                 if 'effect' in ids and str(ids['effect']).isdigit():row['effect_id']=int(ids['effect'])
+                if 'achievement' in ids:row['achievement_id']=int(ids['achievement'])
+                if 'badge' in ids:row['badge_id']=int(ids['badge'])
                 out.append(row)
     walk(capture['payload'])
     # Preserve known character/ability/equipment identities. A broad heuristic

@@ -83,6 +83,37 @@ Check("このパスは2026/12/29 04:59に削除されます。","이 패스는 2
 Check("勝手に変換しないユーザー名",null);
 // Gacha body is translated by its scoped API field before display.
 Check("獲得確率について",null);
+// Optional local sanitized captures exercise real profile structures without publishing player data.
+if (args.Length > 3) {
+ var expected=JsonSerializer.Deserialize<Dictionary<string,string>>(File.ReadAllText(args[3]))!;
+ int titleChecks=0, privacyChecks=0;
+ void Compare(JsonElement before, JsonElement after) {
+  if(before.ValueKind==JsonValueKind.Object) {
+   if(before.TryGetProperty("achievement_id",out _) && before.TryGetProperty("text",out var title)) {
+    string source=title.GetString()!;
+    bool pass=after.GetProperty("text").GetString()==(expected.TryGetValue(source,out var ko)?ko:source);
+    titleChecks++;if(!pass)failures++;
+   }
+   foreach(var p in before.EnumerateObject()) {
+    if(p.Name is "user_name" or "player_name" or "user_comment") {
+     privacyChecks++;if(p.Value.GetRawText()!=after.GetProperty(p.Name).GetRawText())failures++;
+    }
+    Compare(p.Value,after.GetProperty(p.Name));
+   }
+  } else if(before.ValueKind==JsonValueKind.Array) {
+   for(int i=0;i<before.GetArrayLength();i++)Compare(before[i],after[i]);
+  }
+ }
+ int initialFailures=failures;
+ foreach(string file in Directory.GetFiles(args[2],"*.json")) {
+  using var capture=JsonDocument.Parse(File.ReadAllText(file));var root=capture.RootElement;
+  var payload=root.GetProperty("payload");string endpoint=root.GetProperty("endpoint").GetString()!;
+  using var translated=JsonDocument.Parse(LilytransStore.TranslateApiJson(endpoint,payload.GetRawText()));
+  Compare(payload,translated.RootElement);
+ }
+ results.Add(new{profile_title_checks=titleChecks,player_field_checks=privacyChecks,pass=failures==initialFailures});
+}
+
 // A controlled fixture verifies ambiguity and withheld titles without altering project decisions.
 string fixture=Path.Combine(Path.GetTempPath(),"lily-ui-tests-"+Guid.NewGuid().ToString("N"));
 string core=Path.Combine(fixture,"translations","ko");Directory.CreateDirectory(core);
