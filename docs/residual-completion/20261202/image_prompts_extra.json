@@ -1,0 +1,13 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "id": "snowroll_my_record",
+      "prompt": "Use case: text-localization. Edit this game record-panel sprite. Original full canvas 742x159 transparent margins and shadow. Replace only Japanese caption あなたの記録 with exact Korean \"내 기록\". Keep the aqua cyan glowing capsule, diamond pattern, bevel, white vertical dividers at x=289 and x=439 relative to 742 width, and all empty runtime number slots. Place white filled bold Korean text with violet outline centered within LEFT slot only x=40..273. No numbers, no extra words, no new border. Exact original overall aspect ratio 742:159, complete capsule and transparent margins in view. Preserve two dividers at 39% and 59% width. Caption should match original visual height about42 of159."
+    },
+    {
+      "id": "currencydmm_point",
+      "prompt": "Use case: text-localization. Localize this tiny transparent game currency label. Original exact canvas 100x100. White solid bold lettering with dark muted gray-purple thick outline. Two lines only, line1 exact \"DMM\", line2 exact \"포인트\". Replace Japanese ポイント completely, preserve DMM and two-line centered arrangement, square aspect ratio. No button, no panel, no other symbol, genuine transparent background outside glyphs. Use legible rounded sans letters appropriate to a small UI cost icon."
+    }
+  ]
+}

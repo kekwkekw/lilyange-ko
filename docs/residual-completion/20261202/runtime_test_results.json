@@ -1,0 +1,530 @@
+{
+  "failures": 0,
+  "cases": [
+    {
+      "input": "魔獣ヨーウィーからの挑戦状！1",
+      "expected": "마수 요위의 도전장! 1",
+      "actual": "마수 요위의 도전장! 1",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "魔獣ヨーウィーからの挑戦状！2",
+      "expected": "마수 요위의 도전장! 2",
+      "actual": "마수 요위의 도전장! 2",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "魔獣ヨーウィーからの挑戦状！１２３",
+      "expected": "마수 요위의 도전장! 123",
+      "actual": "마수 요위의 도전장! 123",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「魔獣ヨーウィーからの挑戦状！2」を解放しますか？",
+      "expected": "「마수 요위의 도전장! 2」 개방할까요?",
+      "actual": "「마수 요위의 도전장! 2」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "自由と解放の機械1",
+      "expected": "자유와 해방의 기계 1",
+      "actual": "자유와 해방의 기계 1",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "自由と解放の機械1をクリアすると開放されます。",
+      "expected": "자유와 해방의 기계 1 클리어 시 개방됩니다.",
+      "actual": "자유와 해방의 기계 1 클리어 시 개방됩니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「自由と解放の機械1」を解放しますか？",
+      "expected": "「자유와 해방의 기계 1」 개방할까요?",
+      "actual": "「자유와 해방의 기계 1」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "自由と解放の機械99999をクリアすると開放されます。",
+      "expected": "자유와 해방의 기계 99999 클리어 시 개방됩니다.",
+      "actual": "자유와 해방의 기계 99999 클리어 시 개방됩니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "メインクエスト2部1-1をクリアすると開放されます。",
+      "expected": "메인 퀘스트 2부 1-1 클리어 시 개방됩니다.",
+      "actual": "메인 퀘스트 2부 1-1 클리어 시 개방됩니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「자유와 해방의 기계」を解放しますか？",
+      "expected": "「자유와 해방의 기계」 개방할까요?",
+      "actual": "「자유와 해방의 기계」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「루미나」を解放しますか？",
+      "expected": "「루미나」 개방할까요?",
+      "actual": "「루미나」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「시즈쿠」を解放しますか？",
+      "expected": "「시즈쿠」 개방할까요?",
+      "actual": "「시즈쿠」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「コハル」を解放しますか？",
+      "expected": "「코하루」 개방할까요?",
+      "actual": "「코하루」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "未確認の物語をクリアすると開放されます。",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "「未確認の物語」を解放しますか？",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "「「自由と解放の機械1」を解放しますか？」を解放しますか？",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "1分56秒",
+      "expected": "1분 56초",
+      "actual": "1분 56초",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "あと3日2時間42分56秒",
+      "expected": "3일 2시간 42분 56초 남음",
+      "actual": "3일 2시간 42분 56초 남음",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "植物園 Lv20",
+      "expected": "식물원 Lv20",
+      "actual": "식물원 Lv20",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "<color=#fff>ドロップ量 +30%</color>",
+      "expected": "<color=#fff>드롭 수량 +30%</color>",
+      "actual": "<color=#fff>드롭 수량 +30%</color>",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「label {0}」を解放しますか？",
+      "expected": "「label {0}」 개방할까요?",
+      "actual": "「label {0}」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "待機",
+      "expected": "대기",
+      "actual": "대기",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "待機2",
+      "expected": "대기2",
+      "actual": "대기2",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "攻撃①",
+      "expected": "공격①",
+      "actual": "공격①",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "攻撃②",
+      "expected": "공격②",
+      "actual": "공격②",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "被ダメ",
+      "expected": "피격",
+      "actual": "피격",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "ダウン",
+      "expected": "다운",
+      "actual": "다운",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "歩き",
+      "expected": "걷기",
+      "actual": "걷기",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "タッチ",
+      "expected": "터치",
+      "actual": "터치",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "あなたの記録",
+      "expected": "내 기록",
+      "actual": "내 기록",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "記録なし",
+      "expected": "기록 없음",
+      "actual": "기록 없음",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "新しいデータがあります",
+      "expected": "새 데이터가 있습니다",
+      "actual": "새 데이터가 있습니다",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "タイトルに戻ります",
+      "expected": "타이틀로 돌아갑니다",
+      "actual": "타이틀로 돌아갑니다",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "多重ログインエラー",
+      "expected": "중복 로그인 오류",
+      "actual": "중복 로그인 오류",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "ミッション、ショップ",
+      "expected": "미션, 상점",
+      "actual": "미션, 상점",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "イベント、ステージドロップ",
+      "expected": "이벤트, 스테이지 드롭",
+      "actual": "이벤트, 스테이지 드롭",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "交換所、ミッション、ショップ、ステージ報酬",
+      "expected": "교환소, 미션, 상점, 스테이지 보상",
+      "actual": "교환소, 미션, 상점, 스테이지 보상",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "ミッション、交換所、ショップ、ログインボーナス、ステージ報酬",
+      "expected": "미션, 교환소, 상점, 로그인 보너스, 스테이지 보상",
+      "actual": "미션, 교환소, 상점, 로그인 보너스, 스테이지 보상",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "必要数",
+      "expected": "필요 수",
+      "actual": "필요 수",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "DMM ポイント",
+      "expected": "DMM 포인트",
+      "actual": "DMM 포인트",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "藍沢夏癒(コハル) 夏乃うめ(ルミナ)",
+      "expected": "아이자와 나츠유(코하루) 나츠노 우메(루미나)",
+      "actual": "아이자와 나츠유(코하루) 나츠노 우메(루미나)",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "終了確認",
+      "expected": "종료 확인",
+      "actual": "종료 확인",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "ゲームを終了しますか？",
+      "expected": "게임을 종료할까요?",
+      "actual": "게임을 종료할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "お問い合わせ",
+      "expected": "문의하기",
+      "actual": "문의하기",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "お問い合わせへのご注意",
+      "expected": "문의 시 유의사항",
+      "actual": "문의 시 유의사항",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "お問い合わせへ",
+      "expected": "문의하기",
+      "actual": "문의하기",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "ご意見・ご要望へ",
+      "expected": "의견·요청 보내기",
+      "actual": "의견·요청 보내기",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "不具合の報告へ",
+      "expected": "오류 신고하기",
+      "actual": "오류 신고하기",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "特定商取引法に基づく表示",
+      "expected": "특정상거래법에 따른 표시",
+      "actual": "특정상거래법에 따른 표시",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "GAMESチャットサポート",
+      "expected": "GAMES 채팅 지원",
+      "actual": "GAMES 채팅 지원",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "よりご連絡ください。",
+      "expected": "을 통해 문의해 주세요.",
+      "actual": "을 통해 문의해 주세요.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "このゲーム「りりぃあんじぇ」に関する操作方法や不具合等のお問い合わせはこちらで承ります。",
+      "expected": "게임 「리리안제」의 조작 방법이나 오류 등에 관한 문의는 이곳에서 접수합니다.",
+      "actual": "게임 「리리안제」의 조작 방법이나 오류 등에 관한 문의는 이곳에서 접수합니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "※いただいたお問い合わせは通常ゲーム提供者より72時間以内に返信致します。",
+      "expected": "※접수된 문의에는 보통 게임 제공자가 72시간 이내에 답변합니다.",
+      "actual": "※접수된 문의에는 보통 게임 제공자가 72시간 이내에 답변합니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "※繁忙期、長期休業時期につきましてはご返信にお時間を頂く場合がございます。いただいた順にご返信致しますのでご了承いただけますと幸いです。",
+      "expected": "※문의가 많거나 장기 휴무인 경우 답변이 늦어질 수 있습니다. 접수 순서대로 답변드리니 양해 부탁드립니다.",
+      "actual": "※문의가 많거나 장기 휴무인 경우 답변이 늦어질 수 있습니다. 접수 순서대로 답변드리니 양해 부탁드립니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "コミュニティ機能やDMMポイントチャージに関するお問い合わせに関しましては、別途",
+      "expected": "커뮤니티 기능이나 DMM 포인트 충전에 관한 사항은 별도로 ",
+      "actual": "커뮤니티 기능이나 DMM 포인트 충전에 관한 사항은 별도로 ",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "残り0回",
+      "expected": "0회 남음",
+      "actual": "0회 남음",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "1回&10回(1～10回目)",
+      "expected": "1회&10회(1～10번째)",
+      "actual": "1회&10회(1～10번째)",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "5日目",
+      "expected": "5일째",
+      "actual": "5일째",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "93075票",
+      "expected": "93075표",
+      "actual": "93075표",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "0票",
+      "expected": "0표",
+      "actual": "0표",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "12位",
+      "expected": "12위",
+      "actual": "12위",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "100000個",
+      "expected": "100000개",
+      "actual": "100000개",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "到達フロア 55F",
+      "expected": "도달 층 55F",
+      "actual": "도달 층 55F",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "必要数：40個",
+      "expected": "필요 수：40개",
+      "actual": "필요 수：40개",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "2026年12月21日04時59分まで",
+      "expected": "2026년 12월 21일 04시 59분까지",
+      "actual": "2026년 12월 21일 04시 59분까지",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "結果発表：2026年12月1日4:59まで",
+      "expected": "결과 발표: 2026년 12월 1일 4:59까지",
+      "actual": "결과 발표: 2026년 12월 1일 4:59까지",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "販売期間：2026/12/01 04:59まで",
+      "expected": "판매 기간: 2026/12/01 04:59까지",
+      "actual": "판매 기간: 2026/12/01 04:59까지",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "このパスは2026/12/29 04:59に削除されます。",
+      "expected": "이 패스는 2026/12/29 04:59에 삭제됩니다.",
+      "actual": "이 패스는 2026/12/29 04:59에 삭제됩니다.",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "勝手に変換しないユーザー名",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "獲得確率について",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "「確認済の物語3」を解放しますか？",
+      "expected": "「검수한 이야기 3」 개방할까요?",
+      "actual": "「검수한 이야기 3」 개방할까요?",
+      "matched": true,
+      "pass": true
+    },
+    {
+      "input": "「確認済の物語2」を解放しますか？",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "「文脈別の物語1」を解放しますか？",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "文脈別の物語1",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    },
+    {
+      "input": "確認済の物語2",
+      "expected": null,
+      "actual": null,
+      "matched": false,
+      "pass": true
+    }
+  ]
+}

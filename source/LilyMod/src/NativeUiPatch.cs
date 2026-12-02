@@ -12,7 +12,7 @@ namespace LilyMod
     // DMM's inquiry landing page is a separate Android Activity, outside Unity UI hooks.
     internal static class NativeUiPatch
     {
-        private static AndroidJavaObject _loader, _bridgeClass;
+        private static IntPtr _bridgeClass;
         internal static void Apply(HarmonyLib.Harmony harmony)
         {
             try {
@@ -21,43 +21,70 @@ namespace LilyMod
             } catch(Exception ex) { LilytransStore.Log?.Warning("[LILY-NATIVE] Hook unavailable: "+ex.Message); }
         }
 
+        private static void Check(string operation)
+        {
+            if(AndroidJNI.ExceptionOccurred()==IntPtr.Zero)return;
+            AndroidJNI.ExceptionDescribe(); AndroidJNI.ExceptionClear();
+            throw new Exception("JNI failed: "+operation);
+        }
+        private static Il2CppStructArray<jvalue> Args(params IntPtr[] values)
+        {
+            var args=new jvalue[values.Length];
+            for(int i=0;i<values.Length;i++)args[i]=new jvalue{l=values[i]};
+            return new Il2CppStructArray<jvalue>(args);
+        }
+        private static IntPtr CallObject(IntPtr obj,string name,string sig,params IntPtr[] values)
+        {
+            IntPtr cls=AndroidJNI.GetObjectClass(obj);Check(name+" class");
+            IntPtr method=AndroidJNI.GetMethodID(cls,name,sig);Check(name+" method");
+            var value=AndroidJNI.CallObjectMethod(obj,method,Args(values));Check(name);
+            return value;
+        }
         private static void BeforeInquiry()
         {
             if (!LilytransStore.Config.EnableUiTranslation) return;
-            var handles=new List<AndroidJavaObject>();
-            T Keep<T>(T value) where T:AndroidJavaObject { handles.Add(value); return value; }
+            bool frame=false;
             try {
-                var player = Keep(new AndroidJavaClass("com.unity3d.player.UnityPlayer"));
-                var activity = Keep(player.GetStatic<AndroidJavaObject>("currentActivity"));
-                if (_bridgeClass == null) {
-                    var dir = Keep(activity.Call<AndroidJavaObject>("getCodeCacheDir"));
-                    string directory = dir.Call<string>("getAbsolutePath");
-                    using var resource = Assembly.GetExecutingAssembly().GetManifestResourceStream("LilyMod.native_ui.dex");
-                    if(resource == null) return;
-                    using var data = new MemoryStream(); resource.CopyTo(data);
+                // Raw JNI avoids AndroidJavaObject generic methods stripped from this IL2CPP build.
+                if(AndroidJNI.PushLocalFrame(48)!=0)throw new Exception("JNI local frame unavailable");
+                frame=true;
+                var player=AndroidJNI.FindClass("com/unity3d/player/UnityPlayer");Check("UnityPlayer");
+                var field=AndroidJNI.GetStaticFieldID(player,"currentActivity","Landroid/app/Activity;");Check("currentActivity field");
+                var activity=AndroidJNI.GetStaticObjectField(player,field);Check("currentActivity");
+                if(activity==IntPtr.Zero)throw new Exception("Unity Activity unavailable");
+                if(_bridgeClass==IntPtr.Zero) {
+                    var dir=CallObject(activity,"getCodeCacheDir","()Ljava/io/File;");
+                    var path=CallObject(dir,"getAbsolutePath","()Ljava/lang/String;");
+                    string directory=AndroidJNI.GetStringUTFChars(path);Check("cache path");
+                    using var resource=Assembly.GetExecutingAssembly().GetManifestResourceStream("LilyMod.native_ui.dex");
+                    if(resource==null)return;
+                    using var data=new MemoryStream();resource.CopyTo(data);
                     string hash=Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data.ToArray())).Substring(0,16);
                     string dex=Path.Combine(directory,"lily-native-ui-"+hash+".dex");
-                    if (!File.Exists(dex)) File.WriteAllBytes(dex,data.ToArray());
-                    var dexFile = Keep(new AndroidJavaObject("java.io.File", new Il2CppSystem.Object[]{(Il2CppSystem.String)dex}));
-                    dexFile.Call<bool>("setReadOnly");
-                    var parent=Keep(activity.Call<AndroidJavaObject>("getClassLoader"));
-                    _loader = new AndroidJavaObject("dalvik.system.DexClassLoader", new Il2CppSystem.Object[]{
-                        (Il2CppSystem.String)dex,(Il2CppSystem.String)directory,null,parent});
-                    _bridgeClass=_loader.Call<AndroidJavaObject>("loadClass",new Il2CppSystem.Object[]{(Il2CppSystem.String)"kr.lilymod.NativeUiBridge"});
+                    if(!File.Exists(dex))File.WriteAllBytes(dex,data.ToArray());
+                    var dexString=AndroidJNI.NewStringUTF(dex);Check("dex string");
+                    var fileClass=AndroidJNI.FindClass("java/io/File");Check("File class");
+                    var fileCtor=AndroidJNI.GetMethodID(fileClass,"<init>","(Ljava/lang/String;)V");Check("File ctor");
+                    var file=AndroidJNI.NewObject(fileClass,fileCtor,Args(dexString));Check("File instance");
+                    var ro=AndroidJNI.GetMethodID(fileClass,"setReadOnly","()Z");Check("setReadOnly method");
+                    AndroidJNI.CallBooleanMethod(file,ro,Args());Check("setReadOnly");
+                    var parent=CallObject(activity,"getClassLoader","()Ljava/lang/ClassLoader;");
+                    var loaderClass=AndroidJNI.FindClass("dalvik/system/DexClassLoader");Check("DexClassLoader");
+                    var ctor=AndroidJNI.GetMethodID(loaderClass,"<init>","(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/ClassLoader;)V");Check("loader ctor");
+                    var loader=AndroidJNI.NewObject(loaderClass,ctor,Args(dexString,path,IntPtr.Zero,parent));Check("loader instance");
+                    var name=AndroidJNI.NewStringUTF("kr.lilymod.NativeUiBridge");Check("bridge name");
+                    var cls=CallObject(loader,"loadClass","(Ljava/lang/String;)Ljava/lang/Class;",name);
+                    _bridgeClass=AndroidJNI.NewGlobalRef(cls);Check("bridge global reference");
                 }
-                var map = new Dictionary<string,string>(StringComparer.Ordinal);
+                var map=new Dictionary<string,string>(StringComparer.Ordinal);
                 foreach(string source in Sources)
                     if(LilytransStore.TryTranslateUi(source,out var ko))map[source]=ko;
-                IntPtr json=AndroidJNI.NewStringUTF(JsonSerializer.Serialize(map));
-                try {
-                    IntPtr method=AndroidJNI.GetStaticMethodID(_bridgeClass.GetRawObject(),"install","(Landroid/app/Activity;Ljava/lang/String;)V");
-                    AndroidJNI.CallStaticVoidMethod(_bridgeClass.GetRawObject(),method,
-                        new Il2CppStructArray<jvalue>(new[]{new jvalue{l=activity.GetRawObject()},new jvalue{l=json}}));
-                    if(AndroidJNI.ExceptionOccurred()!=IntPtr.Zero) { AndroidJNI.ExceptionDescribe();AndroidJNI.ExceptionClear();throw new Exception("Native inquiry initialization failed"); }
-                } finally { AndroidJNI.DeleteLocalRef(json); }
+                var json=AndroidJNI.NewStringUTF(JsonSerializer.Serialize(map));Check("translation JSON");
+                var install=AndroidJNI.GetStaticMethodID(_bridgeClass,"install","(Landroid/app/Activity;Ljava/lang/String;)V");Check("install method");
+                AndroidJNI.CallStaticVoidMethod(_bridgeClass,install,Args(activity,json));Check("install");
                 LilytransStore.Log?.Msg("[LILY-NATIVE] Inquiry landing translation armed ("+map.Count+" entries).");
             } catch(Exception ex) { LilytransStore.Log?.Warning("[LILY-NATIVE] Inquiry translation skipped: "+ex.Message); }
-            finally { foreach(var handle in handles)handle.Dispose(); }
+            finally { if(frame)AndroidJNI.PopLocalFrame(IntPtr.Zero); }
         }
 
         // Exact observed official text; translations remain in CDN authoring, not compiled here.

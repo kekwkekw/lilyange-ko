@@ -1,4 +1,4 @@
-# LilyMod Android 0.5.13
+# LilyMod Android 0.5.15
 
 Requires .NET 10 SDK, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
 
@@ -21,3 +21,13 @@ dotnet run --project ../../tools/runtime_ui_tests/RuntimeUiTests.csproj -- <repo
 ```
 
 The harness compiles the production cache source with logging/image host stubs. It does not replace an Android game smoke test.
+
+0.5.14 preserves the original quest panel `ButtonShape` hit geometry when replacing sprites. 0.5.15 adds CDN-backed translation of the DMM inquiry landing Activity and RawImage inspection. Inquiry translation uses an embedded dex bridge and raw JNI because generic AndroidJavaObject methods are unavailable in this game IL2CPP build. It only translates the observed landing page, skips input/form pages and does not send inquiries or change link actions.
+
+The prebuilt bridge is embedded automatically. To rebuild it after Java source changes:
+
+```powershell
+../../tools/build_native_ui.ps1 -JdkHome <jdk-directory> -AndroidJar <android.jar> -D8Jar <d8.jar>
+```
+
+See `docs/RESIDUAL_COMPLETION_20261202_KO.md` for the 12-group completion and remaining boundaries.

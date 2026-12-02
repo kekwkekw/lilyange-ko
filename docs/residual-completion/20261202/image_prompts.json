@@ -1,0 +1,25 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "id": "pointtext",
+      "prompt": "Use case: text-localization. Translate only this small game UI text sprite. Original 266x59 horizontal transparent canvas, two lines. Exact Korean text line 1 \"가챠 포인트로\", line 2 \"픽업 리리안 GET!\" Replace all Japanese fully. Match playful heavy rounded white-filled pink outlined letters, pink shadow/chevron backing. Keep letter fills solid and very readable at small display size. Preserve overall 266:59 aspect ratio, no extra icon, no canvas border, no padding beyond original. Genuine transparent background. This is a localized sprite, not a presentation."
+    },
+    {
+      "id": "exchange_button",
+      "prompt": "Use case: text-localization. Localize this pink oval game button sprite from Japanese to exact Korean \"교환\". Keep same bright pink and pale pink outlined oval button, original shape and proportions 74x40. Replace Japanese strokes completely. Center bold white Korean with dark pink outline. No additional text, no other icons. Transparent outside oval, entire original button fits canvas. Match original style with clean readable glyphs."
+    },
+    {
+      "id": "taime_frame",
+      "prompt": "Use case: text-localization. Edit this thin game UI date strip, original 424x21 dimensions and very wide 424:21 aspect ratio. Replace only white Japanese text in the left violet label with exact Korean \"개최 기간\". Preserve violet label at left exactly first 86 of 424 pixels, pale pink empty bar across remaining width. Keep bar geometry and rounded right end. Right side must remain empty because runtime adds a date. Plain solid white readable Korean bold font. Transparent exterior, no added decorations, no outline and no new content."
+    },
+    {
+      "id": "okiniiri_off",
+      "prompt": "Use case: text-localization. Localize this small square game favorite toggle icon, original 61x60 with transparent outside. Replace the curved Japanese caption only with exact Korean \"즐겨찾기\" curved gently above the button. Retain pale lavender rounded-square base, muted purple outlines and central five-point star; the star fill must stay muted purple-gray to preserve this toggle state. Match original compact chibi UI, solid white letters purple outline, legible small-size. Same original proportions and layout, no other additions. Transparent background."
+    },
+    {
+      "id": "okiniiri_on",
+      "prompt": "Use case: text-localization. Localize this small square game favorite toggle icon, original 61x60 with transparent outside. Replace the curved Japanese caption only with exact Korean \"즐겨찾기\" curved gently above the button. Retain pale lavender rounded-square base, muted purple outlines and central five-point star; the star fill must stay bright yellow to preserve this toggle state. Match original compact chibi UI, solid white letters purple outline, legible small-size. Same original proportions and layout, no other additions. Transparent background."
+    }
+  ]
+}
