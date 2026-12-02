@@ -1010,5 +1010,125 @@
     ],
     "source_regex": "^ゴールまで\\s+([0-9０-９]+(?:[.．][0-9０-９]+)?\\s*m)$",
     "ko_format": "골인까지 {0}"
+  },
+  {
+    "id": "ui_remaining_count_variants",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^残り([0-9０-９]+)回$",
+    "ko_format": "{0}회 남음"
+  },
+  {
+    "id": "ui_gacha_range",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]+)回&([0-9０-９]+)回\\(([0-9０-９]+)([~～〜])([0-9０-９]+)回目\\)$",
+    "ko_format": "{0}회&{1}회({2}{3}{4}번째)"
+  },
+  {
+    "id": "ui_day_ordinal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]+)日目$",
+    "ko_format": "{0}일째"
+  },
+  {
+    "id": "ui_vote_count",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９,]+)票$",
+    "ko_format": "{0}표"
+  },
+  {
+    "id": "ui_rank_number",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９,]+)位$",
+    "ko_format": "{0}위"
+  },
+  {
+    "id": "ui_quantity",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９,]+)個$",
+    "ko_format": "{0}개"
+  },
+  {
+    "id": "ui_reached_floor",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^到達フロア\\s*([0-9０-９]+F)(🔝)?$",
+    "ko_format": "도달 층 {0}{1}"
+  },
+  {
+    "id": "ui_required_quantity",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^必要数([:：]\\s*)([0-9０-９,]+)個$",
+    "ko_format": "필요 수{0}{1}개"
+  },
+  {
+    "id": "ui_jp_until",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{4})年([0-9０-９]{1,2})月([0-9０-９]{1,2})日([0-9０-９]{1,2})時([0-9０-９]{2})分まで$",
+    "ko_format": "{0}년 {1}월 {2}일 {3}시 {4}분까지"
+  },
+  {
+    "id": "ui_vote_announcement",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^結果発表[:：]\\s*([0-9０-９]{4})年([0-9０-９]{1,2})月([0-9０-９]{1,2})日([0-9０-９]{1,2}:[0-9０-９]{2})まで$",
+    "ko_format": "결과 발표: {0}년 {1}월 {2}일 {3}까지"
+  },
+  {
+    "id": "ui_pass_sale",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^販売期間[:：]\\s*([0-9０-９]{4}/[0-9０-９]{1,2}/[0-9０-９]{1,2}\\s+[0-9０-９]{1,2}:[0-9０-９]{2})まで$",
+    "ko_format": "판매 기간: {0}까지"
+  },
+  {
+    "id": "ui_pass_expiry",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^このパスは([0-9０-９]{4}/[0-9０-９]{1,2}/[0-9０-９]{1,2}\\s+[0-9０-９]{1,2}:[0-9０-９]{2})に削除されます。$",
+    "ko_format": "이 패스는 {0}에 삭제됩니다."
   }
 ]

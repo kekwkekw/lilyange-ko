@@ -42,6 +42,10 @@ namespace LilyMod
                             hitSource = ImagePatch.HitSource(image.sprite).name,
                             hitSourceShapeCount = ImagePatch.PhysicsShapeCount(ImagePatch.HitSource(image.sprite)),
                             buttonShape = image.GetComponent<Il2Cpp.ButtonShape>() != null });
+                foreach (var raw in UnityEngine.Object.FindObjectsOfType<RawImage>())
+                    if (raw != null && raw.gameObject.activeInHierarchy && raw.texture != null)
+                        rows.Add(new { kind = "RawImage", path = PathOf(raw), texture = raw.texture.name,
+                            width = raw.texture.width, height = raw.texture.height });
                 foreach (var button in UnityEngine.Object.FindObjectsOfType<Button>())
                     if (button != null && button.gameObject.activeInHierarchy)
                         rows.Add(new { kind = "Button", path = PathOf(button), interactable = button.IsInteractable() });
