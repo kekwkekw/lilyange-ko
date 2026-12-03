@@ -1,0 +1,818 @@
+{
+  "schema": 1,
+  "date_kst": "2026-12-03",
+  "authority": "Operational triage; frozen HOLD policy unchanged; only resolutions file changes publication",
+  "units": [
+    {
+      "unit_id": "88f28fbd1231dc11f468754579ba77257c2a9b2ce78cab894b702e511e9638aa",
+      "categories": [
+        "skills"
+      ],
+      "review_flags": [
+        "source_condition_ambiguity"
+      ],
+      "source_sha256s": [
+        "3ede42f1b44d6e082d95679dd9402ee68073223783de62cf45af3e1cc1d6c7cd",
+        "8010f234bbbbdcbe9f9e548e67c47cd12f091ef905e58a2aeb11a58f95bfb3e4",
+        "e80677a068a7c6e79d8df072f2b604e4a890de15560c8aba7aebe60ef80559c6",
+        "9fcbec5b47a64f0020773d4422033188ea9ea623e396cb2e5cdfce04a347c6ec",
+        "d23421f7f20c15943880892750eaefdd25ac695583a8ed8dc9ae26b4ffbc83ff",
+        "6ecff9af246abdfa8b48fd96d54fabc8488dc103399494ab1567b9c51f0af5e8",
+        "48ce66c6ac70424d73bad17301151caab5d4c995f6efc474c86f5c4b814c0277",
+        "d85d2b872d8dab267ba1da8c90147b7a9bb7abb9714d6fc11936a18e611cc849",
+        "f4e0ee875c2145477f1d72552a979b4bb331577dec025f2933350abf653e319d"
+      ],
+      "disposition": "resolved_existing_translation",
+      "reason": "Same-skill accepted translation and unchanged numeric order.",
+      "publication_changed": true
+    },
+    {
+      "unit_id": "891e15e14a0e17b5862caaab24607b0cd5cde2cff748224f1aa213d3cfb29de8",
+      "categories": [
+        "skills"
+      ],
+      "review_flags": [
+        "source_text_anomaly"
+      ],
+      "source_sha256s": [
+        "057879aedad9715ca12881d67c4b921cc27a4454303a94d375ed0c48cd6c8223"
+      ],
+      "disposition": "resolved_existing_translation",
+      "reason": "Same-skill accepted translation and unchanged numeric order.",
+      "publication_changed": true
+    },
+    {
+      "unit_id": "3b01602fb05cb94b8b27751d3cddb0338a5115578da3372b743acdeedf6307c4",
+      "categories": [
+        "skills"
+      ],
+      "review_flags": [
+        "source_text_anomaly"
+      ],
+      "source_sha256s": [
+        "92d61429f2045fa991a4ffcb1bb1d1cf7db638c2f83393901457fcdc55f22677"
+      ],
+      "disposition": "needs_formula_evidence",
+      "reason": "Operator/parenthesis or numeric order malformed in original; no invented gameplay formula.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "01bc0a8da49f7bbb4bc0c75cf2ec8948ed753cad0b096f043ab3c1dffaa6363d",
+      "categories": [
+        "skills"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "8eff82891910d387374c53f7dd860cee6efe0cc9eab6bd20a7227b6aee0a7e6a"
+      ],
+      "disposition": "needs_formula_evidence",
+      "reason": "Operator/parenthesis or numeric order malformed in original; no invented gameplay formula.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "dd3c7d273ddf6bf9e72534325dd96c253b471050f5518164e90097b72ac0d977",
+      "categories": [
+        "skills"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "f24784ea1faef90561bb211f5be5c8cde703cfeb8f65f6e6e5b14a250484aa89",
+        "802fe2ef730e7438e16fe98beebfc6a77116656b83043b8bd0182e10b7fdff54"
+      ],
+      "disposition": "resolved_existing_translation",
+      "reason": "Same-skill accepted translation and unchanged numeric order.",
+      "publication_changed": true
+    },
+    {
+      "unit_id": "1208a1a56d2dc2ccddc0bd871fdfe0ace263c25f64b099e2462a1dbd307278ae",
+      "categories": [
+        "static_ui"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "1208a1a56d2dc2ccddc0bd871fdfe0ace263c25f64b099e2462a1dbd307278ae"
+      ],
+      "disposition": "parked_placeholder",
+      "reason": "Builtin placeholder/sample/repeated test text; no observed player-facing route. Reopen if displayed in normal play; not proof of unreachability.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "52297c9fadfa246b22590108bb691baa9012d20d9e74e2dbfd90f9a7399d5f05",
+      "categories": [
+        "static_ui"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "52297c9fadfa246b22590108bb691baa9012d20d9e74e2dbfd90f9a7399d5f05"
+      ],
+      "disposition": "parked_placeholder",
+      "reason": "Builtin placeholder/sample/repeated test text; no observed player-facing route. Reopen if displayed in normal play; not proof of unreachability.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "7709f21e79f0d77d5ed5ef291e989566d60b9650ac6aa0b8f82e6c496c978240",
+      "categories": [
+        "static_ui"
+      ],
+      "review_flags": [
+        "source_text_anomaly"
+      ],
+      "source_sha256s": [
+        "7709f21e79f0d77d5ed5ef291e989566d60b9650ac6aa0b8f82e6c496c978240"
+      ],
+      "disposition": "parked_placeholder",
+      "reason": "Builtin placeholder/sample/repeated test text; no observed player-facing route. Reopen if displayed in normal play; not proof of unreachability.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "8b791882756cd275e8172c385fabaa6875a5bb13ae03b95bd72380646591ed62",
+      "categories": [
+        "static_ui"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "8b791882756cd275e8172c385fabaa6875a5bb13ae03b95bd72380646591ed62"
+      ],
+      "disposition": "parked_placeholder",
+      "reason": "Builtin placeholder/sample/repeated test text; no observed player-facing route. Reopen if displayed in normal play; not proof of unreachability.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "ad0b2cf2c8d7c0a8cad39628f720fdc8ccb89fc0906282f6749d70f75121d720",
+      "categories": [
+        "static_ui"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "ad0b2cf2c8d7c0a8cad39628f720fdc8ccb89fc0906282f6749d70f75121d720"
+      ],
+      "disposition": "parked_placeholder",
+      "reason": "Builtin placeholder/sample/repeated test text; no observed player-facing route. Reopen if displayed in normal play; not proof of unreachability.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "bdcb1bebe5bf9167bf030b6173c1495f295ec63f892ca0910842a97ab5a830c3",
+      "categories": [
+        "static_ui"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "bdcb1bebe5bf9167bf030b6173c1495f295ec63f892ca0910842a97ab5a830c3"
+      ],
+      "disposition": "parked_placeholder",
+      "reason": "Builtin placeholder/sample/repeated test text; no observed player-facing route. Reopen if displayed in normal play; not proof of unreachability.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "8835860c01b6a5be3712696f8bd3744b4cefc0a2c7aa73767e7e886714915414",
+      "categories": [
+        "scenarios"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "8835860c01b6a5be3712696f8bd3744b4cefc0a2c7aa73767e7e886714915414"
+      ],
+      "disposition": "parked_test_named_script",
+      "reason": "Sources occur in Test2/Chara_00000_test pending positions; no production route evidence; keep source guards.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "f8e01bb08f9c837fdcc1a18955a8493241c8346122d421159c1cf54ce631f832",
+      "categories": [
+        "scenarios"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "f8e01bb08f9c837fdcc1a18955a8493241c8346122d421159c1cf54ce631f832"
+      ],
+      "disposition": "parked_test_named_script",
+      "reason": "Sources occur in Test2/Chara_00000_test pending positions; no production route evidence; keep source guards.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "bd0727bb871df06dc26b63aabaa26e8af13d15f229379992d12cccf540953300",
+      "categories": [
+        "news_titles"
+      ],
+      "review_flags": [
+        "source_corruption"
+      ],
+      "source_sha256s": [
+        "bd0727bb871df06dc26b63aabaa26e8af13d15f229379992d12cccf540953300"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "0b6337d7325d3b4f653dc868d2b8816e6d2dac55b829fcec17036b65e9699e48",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_anomaly"
+      ],
+      "source_sha256s": [
+        "dbfc32b8f2ce4a3eb2afb62b64a673fdeff82aa75e883ad9530eb14d04b547c6"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "0b66fe663c605977cbd8301bf58e5edf9d3b57b3df7bbcb9847e0a615febc9a4",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "4087b6bc6ad9196ef67074e94638ea870a18ca005c41c18eade73ad880f0aae7"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "0bdf8d410e7e001b72f4b091b0e4a0afc07b1e0c5a33c0f14b1518fa9cac1477",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "d4e99bd123fdb035369eb98d7b0bbd22d02c1848fb14f27e5da2b52b9843afe6"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "0d08708c020460d676d503247f3d0ec55ba055f66b4374b2544282ce36634b19",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_format_review"
+      ],
+      "source_sha256s": [
+        "e6763a5e1f87f4ab0ae9526e31931424903ab9761e4e567352b95ffbe0699607"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "1c093f32371117549a91141297539a20857f188ff3595ac269c30ac690dc6d42",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "term_intent_review"
+      ],
+      "source_sha256s": [
+        "8a401bb15d38423bf94a598810d114610bdd9b53231bfce4f135877443ba0470"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "1cccdb22d0dae6ca18df02f384d91844578c8344af533a8088f738bec628cfcb",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_item_term_review"
+      ],
+      "source_sha256s": [
+        "1f221c82179728ce060e24f6ea5959f84e594081ac123349e2a0e347f951096a"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "270c5c2e38b07ee11d7e16d08f15b2a5543a27b89c8d9552684b316e46d95361",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "a7604e23b76dc348f00e617cb9f0f1dbb2c912ceb70ffe211ebed53eefe2d1d7"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "32c0eb94ff99ad99644106cbaa5d59d72eec2dd1052c89ba2276edbeba1d30c4",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "d4296696e05ab52233efc6aae6f7c4a90f4452befa8da3f8d42e7133f4d582a9"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "52a83be092c09fdd8eed7d5f1cc4e5f67b0daf16364b103f8e7d1c4c175c7ad4",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_corruption"
+      ],
+      "source_sha256s": [
+        "a072521c66763063afe490da7766e1e814ffdd7d34df2ebbbdac41898fc0a109"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "5324e429ba64c60057dbb35f866f14b550e74a0929c60c9c535bb9f7a1d5621f",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_typo"
+      ],
+      "source_sha256s": [
+        "ce545f6c44aec58105faee82bf81bb7718c49bf082a367b42d08b8cb45b52ac7"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "588bc45a855e4d58ea1ea5bcce426cb8ebc18ba827b51e5480f00a62457a3351",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "c438cc590903665afcb66435efebf1e96590c6342eb621975f765df8a16a8288"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "8b6302e10506e6b4950b8774367aee7759ac2438a3bb45175eb7f1be12503502",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "bd99c3c4c9f0e233e53bfe63387be4397267eac1219a42a8633c18ba6c19988b"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "9d8f7dad2e5b4df30e8acf48d553658bd4133b9e92c66f0c9edf3a8581969f05",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_fragment_review"
+      ],
+      "source_sha256s": [
+        "927daaca017755ac5912ea8d840d98fa6490e9687935b42e4224c3b5d8c360fe"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "a53b25a3aad7424295f500610bc863c3ec3074e7226d4e9c16a0c2f388f43277",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "d57259d2bd1b57c045ec01270f6d10baa58ce4ee734694e60b77a217087a2a4b"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "b72c4e497339fe2c22d1f0c96eeef6f2d9f5642583dd7518713152b6eb67ef69",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "c46edbeef749c8bd236d7414b19e2cb01e1ba8da4821524fe66108bdac97c452"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "b757565e0579a38949f18eebc3a3c5e8475e0de6df8e5c02dd1690e5fb156a97",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "17394be32ef0e52e3b54eb70ee25de9306f86448628efbd21bbf17e4c0bb06dd"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "c01ef612997b84769c672fef35dc5dc16a7010cfb8f8cd007d8e7dabcec83f2c",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_anomaly"
+      ],
+      "source_sha256s": [
+        "27e9ec7781e5f20480766e49849e326b7783b62798a776349792d3cf075aadd0"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "d657ee1d4abbab428311cd158b991674f0bbae56cd7d8b33783216dc3bd232fc",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_fragment_review"
+      ],
+      "source_sha256s": [
+        "ea2b6f13c2a3060e7248634b05f1be1bbf8d65054a1e1e553a19c44cd2031436",
+        "6c22a9e0bb171baced3a7fbd88d265f8c68c295ed54d8594d775c7f963a2131d"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "de6d8f3d103a97074392e212c729821fbea0773931dbf4779427e818b00476c6",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "927daaca017755ac5912ea8d840d98fa6490e9687935b42e4224c3b5d8c360fe"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "ef605831f983046916bbc124abaacb10e6bfd262cedde96a9e0e74d46bbf81ab",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "source_text_issue"
+      ],
+      "source_sha256s": [
+        "95bc5fd2217a7dbe4aeeded7f98dfb0239a6536241916115a579d0742a18846c"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "f2c469f744a5f7b38c053b2e300297a695bd4ea40e2de813198eb4b72a80e833",
+      "categories": [
+        "news"
+      ],
+      "review_flags": [
+        "ui_action_object_review"
+      ],
+      "source_sha256s": [
+        "f35a0c8d3439507e840d0f0fdde585a0d3ad11c00d58391c7ced8da8aa1ba350"
+      ],
+      "disposition": "reference_archive",
+      "reason": "News reference translation, not a verified API/UI display binding. Preserve review history; not part of current runtime translation queue.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "4c685a976f776cb01964d10455c0f06d6c22e0619f94ae6f8c863abe9296f80f",
+      "categories": [
+        "community_profiles"
+      ],
+      "review_flags": [
+        "source_role_inconsistency"
+      ],
+      "source_sha256s": [
+        "4c685a976f776cb01964d10455c0f06d6c22e0619f94ae6f8c863abe9296f80f"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "8e14faf25ea20e286286c2286381f67e07bb729b3e5720bb4176edcf2c1ff3f2",
+      "categories": [
+        "community_profiles"
+      ],
+      "review_flags": [
+        "source_term_discrepancy"
+      ],
+      "source_sha256s": [
+        "8e14faf25ea20e286286c2286381f67e07bb729b3e5720bb4176edcf2c1ff3f2"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "065493fa547d20870f8eea3e37b73a6cfd0b950648d7cf179f1b8494bea59c66",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "065493fa547d20870f8eea3e37b73a6cfd0b950648d7cf179f1b8494bea59c66"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "1a05300b41ea98028ad772e5c6cda15d4df8155aff7c8b7f87a3a2b3a0004e4d",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "1a05300b41ea98028ad772e5c6cda15d4df8155aff7c8b7f87a3a2b3a0004e4d"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "26ff3743c1c56a909ebde987893e60215a2ba95d1523cc9971b0a340217fe7c0",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_corruption"
+      ],
+      "source_sha256s": [
+        "26ff3743c1c56a909ebde987893e60215a2ba95d1523cc9971b0a340217fe7c0"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "51594ebf0d8afa57081ec85de44e58d7da5c7c86524d287745d134c5c1b9402c",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "term_intent_review"
+      ],
+      "source_sha256s": [
+        "51594ebf0d8afa57081ec85de44e58d7da5c7c86524d287745d134c5c1b9402c"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "743a7396494ba17c17120e7a1a46fc5c30db269b5035b4183fc200bd0dea0fe6",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_unintelligible"
+      ],
+      "source_sha256s": [
+        "743a7396494ba17c17120e7a1a46fc5c30db269b5035b4183fc200bd0dea0fe6"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "8c6f96acb719b04060e818b102a47aa15b05bed48c96e2c9811ef0fa8439b95d",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_typo"
+      ],
+      "source_sha256s": [
+        "8c6f96acb719b04060e818b102a47aa15b05bed48c96e2c9811ef0fa8439b95d"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "93e79e78d4afce7822addf260697126bf633f79086e54ecc7552da30c058cc21",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_typo"
+      ],
+      "source_sha256s": [
+        "93e79e78d4afce7822addf260697126bf633f79086e54ecc7552da30c058cc21"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "a52b6bf9a23c8afc057c26c6c96775fe039dd210fb08e773fe35be627244275f",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "a52b6bf9a23c8afc057c26c6c96775fe039dd210fb08e773fe35be627244275f"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "b43d0c23fe1a5565116abff52d285771453210235affa1b32fc5441a57263295",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_unintelligible"
+      ],
+      "source_sha256s": [
+        "b43d0c23fe1a5565116abff52d285771453210235affa1b32fc5441a57263295"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "c38790898f6e3fd85aae09d52eee85c121f30c6d7efee7eb5282468501d576e7",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_text_review"
+      ],
+      "source_sha256s": [
+        "c38790898f6e3fd85aae09d52eee85c121f30c6d7efee7eb5282468501d576e7"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "c87ad787bd8adaf384b373af1f8ac4f1a18af921e2a451ccddc09068d71ad9b7",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_unintelligible",
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "c87ad787bd8adaf384b373af1f8ac4f1a18af921e2a451ccddc09068d71ad9b7"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "d3097817daa1ce97520f9a77a7c5f49c05aa9ae414806b8b56b5feae03500698",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "d3097817daa1ce97520f9a77a7c5f49c05aa9ae414806b8b56b5feae03500698"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    },
+    {
+      "unit_id": "d5c555425879a177c950c2ff267b713e2ce081be8544fec169ef0a39957720fa",
+      "categories": [
+        "community_voice_lines"
+      ],
+      "review_flags": [
+        "source_typo_review"
+      ],
+      "source_sha256s": [
+        "d5c555425879a177c950c2ff267b713e2ce081be8544fec169ef0a39957720fa"
+      ],
+      "disposition": "community_reference",
+      "reason": "Community source, not official master. Do not replace official translations with unverified community transcription.",
+      "publication_changed": false
+    }
+  ],
+  "scenario_positions": [
+    {
+      "script": "Test2",
+      "key": "30:1",
+      "record_id": "2ebf671b7388c05598d9cd573793e8559e18dc30aadab291987aab0103e6658d",
+      "source_sha256": "8835860c01b6a5be3712696f8bd3744b4cefc0a2c7aa73767e7e886714915414",
+      "reason": "Exact script/key/source hash only; no blanket exclusion by filename.",
+      "disposition": "parked_test_named_script"
+    },
+    {
+      "script": "Test2",
+      "key": "148:0",
+      "record_id": "46b6112418e3698faad032fa89bce7accc6727ea8ad4f41d7694ebb1b9bdc8d4",
+      "source_sha256": "f8e01bb08f9c837fdcc1a18955a8493241c8346122d421159c1cf54ce631f832",
+      "reason": "Exact script/key/source hash only; no blanket exclusion by filename.",
+      "disposition": "parked_test_named_script"
+    },
+    {
+      "script": "Test",
+      "key": "2:0",
+      "record_id": "5858c1290e7bf1b842189a139636f2d7dd1ccb3c3d93ab8557abcbe26932f999",
+      "source_sha256": "a591a6d40bf420404a011733cfb7b190d62c65bf0bcda32b57b277d9ad9f146e",
+      "reason": "Exact script/key/source hash only; no blanket exclusion by filename.",
+      "disposition": "parked_test_named_script"
+    },
+    {
+      "script": "Test",
+      "key": "1:0",
+      "record_id": "6bec2479a11b5306b947b2500f4560b673778eba6e4e74a2d949ebf2d54beff8",
+      "source_sha256": "1981044c1d3160670e9c14cdc208cf82441ffa987476242625e59f7f6245311a",
+      "reason": "Exact script/key/source hash only; no blanket exclusion by filename.",
+      "disposition": "parked_test_named_script"
+    },
+    {
+      "script": "Chara_00000_test",
+      "key": "149:0",
+      "record_id": "ac2c5afe6e2ba80c8956a8eb09a92acb96e4b01d1e30fa44a8bb39bd8c42d556",
+      "source_sha256": "f8e01bb08f9c837fdcc1a18955a8493241c8346122d421159c1cf54ce631f832",
+      "reason": "Exact script/key/source hash only; no blanket exclusion by filename.",
+      "disposition": "parked_test_named_script"
+    },
+    {
+      "script": "Chara_00000_test",
+      "key": "31:1",
+      "record_id": "d4660e063518e441ca8afb91121feef8a0e9a1bc2ddacae1d6491d9fe4189d63",
+      "source_sha256": "8835860c01b6a5be3712696f8bd3744b4cefc0a2c7aa73767e7e886714915414",
+      "reason": "Exact script/key/source hash only; no blanket exclusion by filename.",
+      "disposition": "parked_test_named_script"
+    }
+  ]
+}

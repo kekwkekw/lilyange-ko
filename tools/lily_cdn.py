@@ -73,7 +73,7 @@ def domain_for(endpoint,path,records):
 
 def recover_record(r,export,cache,payloads):
     """Recover identifiers lost by the old normalized export, never by guessing names."""
-    out={k:r[k] for k in ('record_id','category','entity_id','field','source_tier','endpoint','path_pattern','source_jp','character_id','equipment_id','ability_id','ability_level','effect_id','effect_slot','info_type','input_sha256','source_sha256','raw_response_sha256') if k in r}
+    out={k:r[k] for k in ('record_id','category','entity_id','field','source_tier','endpoint','path_pattern','source_jp','character_id','equipment_id','ability_id','ability_level','effect_id','effect_slot','info_type','achievement_id','badge_id','input_sha256','source_sha256','raw_response_sha256') if k in r}
     if r.get('input_file') and r.get('input_line') and export:
         name=r['input_file'];p=safe(export,name)
         if p.is_file():

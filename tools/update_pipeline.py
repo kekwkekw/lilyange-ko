@@ -1,0 +1,128 @@
+"""Stage reuse/build changes and a unique translation queue; apply locally, never push."""
+import argparse
+from collections import Counter
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import os
+import lily_cdn as c
+
+TREES = ('authoring', 'bindings', 'catalog', 'policy', 'review', 'translations', 'fonts')
+
+def inventory(root):
+    files = [root/'manifest.json']
+    for tree in TREES:
+        files.extend(p for p in (root/tree).rglob('*') if p.is_file())
+    return {p.relative_to(root).as_posix(): c.digest(p.read_bytes()) for p in files if p.is_file()}
+
+def queue(root, delta, out):
+    """Keep all route contexts, but request translation only once per exact source."""
+    groups = {}; counts = Counter()
+    dispositions = {}; scenario_dispositions = {}
+    policy = root/'review/asset_dispositions.json'
+    if policy.exists():
+        for item in c.read(policy)['units']:
+            for sha in item['source_sha256s']: dispositions[sha] = item['disposition']
+        scenario_dispositions = {(x['script'],x['key'],x['source_sha256']):x['disposition']
+                                for x in c.read(policy).get('scenario_positions',[])}
+    path = delta/'remaining_pending.jsonl'
+    for row in c.rows(path) if path.exists() else []:
+        sha = row['source_sha256']; reason = row['reason']
+        if sha in dispositions and dispositions[sha]!='resolved_existing_translation': reason = dispositions[sha]
+        counts[reason] += 1
+        group = groups.setdefault(sha, {'source_sha256': sha, 'source_jp': row['source_jp'],
+            'requires_translation_review': False,
+            'reasons': [], 'contexts': []})
+        parked = reason in ('needs_formula_evidence', 'parked_placeholder',
+                            'parked_test_named_script', 'reference_archive',
+                            'community_reference', 'withheld_source')
+        group['requires_translation_review'] |= bool(row.get('requires_translation_review', False)) and not parked
+        if reason not in group['reasons']: group['reasons'].append(reason)
+        group['contexts'].append({k:v for k,v in row.items() if k not in ('source_jp','source_sha256')})
+    values = sorted(groups.values(), key=lambda x:x['source_sha256'])
+    c.jsonlines(out/'pending_sources.jsonl', values)
+    c.jsonlines(out/'translation_queue.jsonl', [x for x in values if x['requires_translation_review']])
+    scenario = delta/'scenario_pending.jsonl'
+    scenarios=list(c.rows(scenario)) if scenario.exists() else []
+    for row in scenarios:
+        row['disposition']=scenario_dispositions.get((row['script'],row['key'],row['source_sha256']),'needs_position_review')
+    c.jsonlines(out/'scenario_review.jsonl',scenarios)
+    return {'unique_pending_sources':len(values), 'translation_units':sum(x['requires_translation_review'] for x in values),
+            'scenario_positions':len(scenarios),
+            'scenario_dispositions':dict(Counter(x['disposition'] for x in scenarios)),
+            'pending_route_reasons':dict(counts)}
+
+def prepare(root, out, master=None, captures=None):
+    root=root.resolve();out=out.resolve()
+    if out==root or out.is_relative_to(root): raise ValueError('Run directory must be outside the checkout')
+    if out.exists(): raise ValueError('Use a new run directory')
+    out.mkdir(parents=True); baseline=inventory(root);candidate=out/'candidate';candidate.mkdir()
+    for tree in TREES:
+        if (root/tree).exists():shutil.copytree(root/tree,candidate/tree)
+    if (root/'manifest.json').exists():shutil.copyfile(root/'manifest.json',candidate/'manifest.json')
+    delta=out/'delta'
+    if master or captures:
+        command=[sys.executable,str(Path(__file__).parent/'crawler/export_authoring_delta.py'),
+                 '--root',str(candidate),'--out',str(delta),'--apply-reuse']
+        command += ['--master',str(master.resolve())] if master else ['--capture-dir',str(captures.resolve())]
+        subprocess.run(command,check=True)
+    summary=queue(candidate,delta,out)
+    build=out/'cdn';c.compile_cdn(candidate,build)
+    # Generated output wins over the candidate's old runtime files.
+    desired=inventory(candidate);paths={rel:candidate/rel for rel in desired}
+    for p in build.rglob('*'):
+        if p.is_file():
+            rel=p.relative_to(build).as_posix();desired[rel]=c.digest(p.read_bytes());paths[rel]=p
+    changes=[{'path':rel,'before':baseline.get(rel),'after':sha,
+              'artifact':paths[rel].relative_to(out).as_posix()} for rel,sha in desired.items() if baseline.get(rel)!=sha]
+    # Detect concurrent edits during the potentially long import/build.
+    if inventory(root)!=baseline:raise ValueError('Checkout changed during preparation; prepare again')
+    plan={'schema':1,'root':str(root),'baseline':baseline,'changes':changes,'summary':summary,
+          'network_actions':False,'git_push':False}
+    c.write(out/'plan.json',plan)
+    c.write(out/'report.json',{'status':'PREPARED','changed_files':len(changes),**summary})
+    return {'status':'PREPARED','changed_files':len(changes),**summary}
+
+def apply(run):
+    run=run.resolve();plan=c.read(run/'plan.json');root=Path(plan['root']).resolve()
+    if inventory(root)!=plan['baseline']:raise ValueError('Checkout changed since preparation; prepare again')
+    changes=sorted(plan['changes'],key=lambda x:(x['path']=='manifest.json',x['path']))
+    for item in changes:
+        target=c.safe(root,item['path']);source=c.safe(run,item['artifact'])
+        if item['path']!='manifest.json' and Path(item['path']).parts[0] not in TREES:
+            raise ValueError('Unsupported destination')
+        if c.digest(source.read_bytes())!=item['after']:raise ValueError('Prepared artifact changed; prepare again')
+        if plan['baseline'].get(item['path'])!=item['before']:raise ValueError('Invalid baseline')
+    backup=run/'backup'
+    if backup.exists():raise ValueError('This run was already applied or attempted')
+    backup.mkdir();written=[]
+    try:
+        for item in changes:
+            rel=item['path'];target=c.safe(root,rel);source=c.safe(run,item['artifact'])
+            if target.exists():
+                saved=backup/rel;saved.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(target,saved)
+            target.parent.mkdir(parents=True,exist_ok=True)
+            temp=target.with_name(target.name+'.update-tmp')
+            try:
+                shutil.copyfile(source,temp);os.replace(temp,target)
+            finally:
+                if temp.exists():temp.unlink()
+            written.append(rel)
+    except Exception:
+        for rel in reversed(written):
+            target=c.safe(root,rel);saved=backup/rel
+            if saved.exists():shutil.copyfile(saved,target)
+            else:target.unlink()
+        raise
+    result={'status':'APPLIED','changed_files':len(changes),'backup':str(backup),'git_push':False}
+    c.write(run/'applied.json',result);return result
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
+    p=sub.add_parser('prepare');p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);p.add_argument('--out',type=Path,required=True)
+    src=p.add_mutually_exclusive_group();src.add_argument('--master',type=Path);src.add_argument('--capture-dir',type=Path)
+    p=sub.add_parser('apply');p.add_argument('--run',type=Path,required=True)
+    a=parser.parse_args();print(prepare(a.root,a.out,a.master,a.capture_dir) if a.command=='prepare' else apply(a.run))
+
+if __name__=='__main__':main()

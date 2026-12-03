@@ -2,8 +2,8 @@
 
 리리안제(`jp.co.fanzagames.lilyange`) 안드로이드 한글 패치(`LilyMod`)용 번역 데이터 CDN 저장소입니다.
 
-## 원칙 (Zero Game Assets)
-- 게임 원본 APK, 바이너리, 텍스처, 사운드, AssetBundle 등 원본/파생 게임 에셋을 **일절 포함하지 않습니다.**
+## 배포 범위
+- 게임 원본 APK, 바이너리, 사운드, AssetBundle과 수집한 원본 응답은 배포하지 않습니다. 승인된 한국어 교체 이미지 PNG와 적용 매핑은 CDN에 포함합니다.
 - 시나리오 파일(`translations/ko/scenarios/**/*.json`)은 원문 일본어 평문(`source_jp`) 없이 `PlaybackSpot` 키(`lineIndex:inlineIndex`), `lineHash`, `source_guard_sha256`, 한국어 번역문(`t`)만 저장하며, 런타임 해시 검증 불일치 시 Fail-Closed(일본어 원문 유지)로 동작합니다.
 - 폰트(`fonts/NotoSansKR-Regular.ttf`)는 SIL Open Font License 1.1(OFL-1.1) 오픈소스 폰트만 포함합니다.
 
@@ -31,6 +31,10 @@
 `master`는 관리상 이름입니다. 리리안제에서 확인한 ID·필드·API 경로를 보존합니다. 여러 소유자가 공유하는 번역은 `entity_refs`에 관계를 기록하며, 단일 ID로 묶을 수 없는 항목은 `shared.json`에 둡니다.
 
 ## 작업 방법
+
+일상 업데이트는 [통합 업데이트 절차](docs/UPDATE_PIPELINE_KO.md)의 `update_pipeline.py prepare` → `apply`를 권장합니다. 기존 번역 재사용·경로 연결·중복 없는 번역 대기 목록·CDN 빌드를 별도 폴더에서 준비하고, 변경 파일 백업 후 저장소에 반영합니다. Git 게시와 새 번역 승인은 자동으로 실행하지 않습니다. 아래 개별 도구는 조사·부분 작업용으로 계속 사용할 수 있습니다.
+
+보류의 운영상 분류와 이번 해소 내역은 [보류 최종 정리](docs/HOLD_FINALIZATION_20261203_KO.md)에 있습니다.
 
 ```powershell
 python tools/crawler/export_authoring_delta.py --root . --master <run>/hybrid/unified-master --out <delta>

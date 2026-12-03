@@ -22,6 +22,8 @@ For this A90, connect VPN for login, disconnect after reaching home, and reconne
 
 ## Fields and future updates
 
+For routine updates, use [the staged update pipeline](../../docs/UPDATE_PIPELINE_KO.md): `tools/update_pipeline.py prepare --capture-dir ... --out ...`, then `apply --run ...`. The individual adapter remains available for investigations. Achievement and badge IDs are retained through catalog import alongside existing character/equipment/ability IDs.
+
 policy/observed_text_fields.json records 294 official display fields observed on 2026-12-01. Exact endpoint/path matches are publication candidates. New fields remain local pending observations until their role is identified. This publication list does not restrict broad collection.
 
 user_data.*, account endpoints, chat messages, and user-name fields are excluded from new authoring observations and bindings. Official quest chapter comments remain eligible. Raw responses are not copied wholesale to the CDN catalog.
