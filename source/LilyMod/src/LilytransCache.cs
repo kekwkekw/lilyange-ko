@@ -96,6 +96,8 @@ namespace LilyMod
             }
         }
 
+        private static readonly CancellationTokenSource SyncLifetime = new CancellationTokenSource();
+        private static int _syncRunning;
         private static readonly HttpClient Http = new HttpClient { Timeout = TimeSpan.FromSeconds(60) };
         private static readonly string[] CoreFiles =
         {
@@ -139,7 +141,7 @@ namespace LilyMod
                 if (!string.IsNullOrWhiteSpace(Config.CdnBaseUrl) &&
                     !string.Equals(Config.CdnBaseUrl.Trim(), "offline", StringComparison.OrdinalIgnoreCase))
                 {
-                    var syncTask = Task.Run(SyncFromCdnAsync);
+                    var syncTask = Task.Run(SyncWithRetryAsync);
                     if (!CoreReady)
                     {
                         // Give first-launch core download up to 10s without cancelling on timeout
@@ -300,7 +302,31 @@ namespace LilyMod
                 Log?.Msg($"[LilytransStore] Loaded core from '{baseDir}': ui={ui.Count}, names={names.Count}, scenarios={scIdx.Count}, apiDict={apiDict.Count}, apiTpl={apiTpl.Count}, apiCross={apiCross.Count}, wildcardRoots={wildcardRoots.Length}");
         }
 
-        private static async Task SyncFromCdnAsync()
+        public static void StopBackgroundSync() => SyncLifetime.Cancel();
+
+        private static async Task SyncWithRetryAsync()
+        {
+            if (Interlocked.Exchange(ref _syncRunning, 1) != 0) return;
+            var cancellationToken = SyncLifetime.Token;
+            try
+            {
+                // Initial attempt plus three retries, allowing VPN/network recovery after login.
+                for (int attempt = 1; attempt <= 4; attempt++)
+                {
+                    cancellationToken.ThrowIfCancellationRequested();
+                    Log?.Msg($"[LilytransStore] CDN sync attempt {attempt}/4.");
+                    if (await SyncFromCdnAsync(cancellationToken).ConfigureAwait(false)) return;
+                    if (attempt == 4) break;
+                    Log?.Warning("[LilytransStore] CDN incomplete; retrying in 30 seconds.");
+                    await Task.Delay(TimeSpan.FromSeconds(30), cancellationToken).ConfigureAwait(false);
+                }
+                Log?.Warning("[LilytransStore] CDN retries exhausted; retaining verified cache until next launch.");
+            }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { }
+            finally { Volatile.Write(ref _syncRunning, 0); }
+        }
+
+        private static async Task<bool> SyncFromCdnAsync(CancellationToken cancellationToken)
         {
             try
             {
@@ -310,17 +336,19 @@ namespace LilyMod
                 string manifestNonce = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();
                 using var manifestReq = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl}/manifest.json?v={manifestNonce}");
                 manifestReq.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
-                using var manifestResp = await Http.SendAsync(manifestReq).ConfigureAwait(false);
+                using var manifestResp = await Http.SendAsync(manifestReq, cancellationToken).ConfigureAwait(false);
                 manifestResp.EnsureSuccessStatusCode();
-                string manifestJson = await manifestResp.Content.ReadAsStringAsync().ConfigureAwait(false);
+                string manifestJson = await manifestResp.Content.ReadAsStringAsync(cancellationToken).ConfigureAwait(false);
                 var remoteFiles = ParseManifest(manifestJson);
-                if (remoteFiles.Count == 0) return;
+                if (remoteFiles.Count == 0) throw new InvalidDataException("CDN manifest contains no files.");
 
                 bool updated = false;
+                bool complete = true;
                 bool fontDownloaded = false;
                 int downloaded = 0;
                 foreach (string relPath in CoreFiles)
                 {
+                    cancellationToken.ThrowIfCancellationRequested();
                     if (!remoteFiles.TryGetValue(relPath, out string expectedSha)) continue;
                     bool isFont = relPath.EndsWith(".ttf", StringComparison.OrdinalIgnoreCase);
                     if (isFont && (updated || !CoreReady))
@@ -335,11 +363,12 @@ namespace LilyMod
                     }
 
                     byte[] bytes = await Http.GetByteArrayAsync(
-                        $"{baseUrl}/{relPath}?sha={Uri.EscapeDataString(expectedSha ?? "")}").ConfigureAwait(false);
+                        $"{baseUrl}/{relPath}?sha={Uri.EscapeDataString(expectedSha ?? "")}", cancellationToken).ConfigureAwait(false);
                     if (!string.IsNullOrEmpty(expectedSha) &&
                         !string.Equals(Sha256BytesHex(bytes), expectedSha, StringComparison.OrdinalIgnoreCase))
                     {
-                        Log?.Warning($"[LilytransStore] SHA-256 mismatch for {relPath}, skipping.");
+                        Log?.Warning($"[LilytransStore] SHA-256 mismatch for {relPath}, retry required.");
+                        complete = false;
                         continue;
                     }
 
@@ -349,28 +378,32 @@ namespace LilyMod
                     if (isFont) fontDownloaded = true;
                 }
 
-                AtomicWriteBytes(Path.Combine(CacheDir, "manifest.json"), Encoding.UTF8.GetBytes(manifestJson));
-
-                if (Config.EnableDebugLog)
-                    Log?.Msg($"[LilytransStore] CDN sync complete ({baseUrl}): downloaded={downloaded}, tracked={remoteFiles.Count}");
-
                 if (updated || !CoreReady)
                     LoadCoreFromDir(CacheDir);
                 if (fontDownloaded)
                     PendingFontReload = true;
 
-                // Background image sync (uncancelled, 0 overhead when images.json is empty)
+                // Image completion contributes to the same bounded retry cycle.
                 if (Config.EnableImageTranslation && remoteFiles.TryGetValue("translations/ko/images.json", out string imgSha) && !string.IsNullOrEmpty(imgSha))
                 {
                     bool imgReady = await ImagePatch.PrepareFromCdnAsync(
-                        Http, baseUrl, Path.Combine(CacheDir, "translations", "ko"), imgSha).ConfigureAwait(false);
+                        Http, baseUrl, Path.Combine(CacheDir, "translations", "ko"), imgSha, cancellationToken).ConfigureAwait(false);
                     if (imgReady) PendingImageReload = true;
+                    else complete = false;
                 }
+                if (complete)
+                {
+                    AtomicWriteBytes(Path.Combine(CacheDir, "manifest.json"), Encoding.UTF8.GetBytes(manifestJson));
+                    Log?.Msg($"[LilytransStore] CDN sync complete ({baseUrl}): downloaded={downloaded}, tracked={remoteFiles.Count}");
+                }
+                return complete;
             }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { throw; }
             catch (Exception ex)
             {
                 if (Config.EnableDebugLog)
                     Log?.Warning($"[LilytransStore] CDN sync failed: {ex.Message}");
+                return false;
             }
         }
 

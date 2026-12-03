@@ -143,4 +143,4 @@ Console.WriteLine(output);if(args.Length>1)File.WriteAllText(args[1],output);Env
 
 namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
 namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
-namespace LilyMod { public static class ImagePatch { public static void LoadFromDisk(string s){} public static Task<bool> PrepareFromCdnAsync(System.Net.Http.HttpClient h,string b,string c,string d)=>Task.FromResult(false); } }
+namespace LilyMod { public static class ImagePatch { public static void LoadFromDisk(string s){} public static Task<bool> PrepareFromCdnAsync(System.Net.Http.HttpClient h,string b,string c,string d,CancellationToken cancellationToken=default)=>Task.FromResult(false); } }

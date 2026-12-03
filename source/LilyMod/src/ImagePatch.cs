@@ -142,7 +142,7 @@ namespace LilyMod
             return entries;
         }
 
-        public static async Task<bool> PrepareFromCdnAsync(HttpClient client, string baseUrl, string localKoDir, string expectedCatalogSha)
+        public static async Task<bool> PrepareFromCdnAsync(HttpClient client, string baseUrl, string localKoDir, string expectedCatalogSha, CancellationToken cancellationToken = default)
         {
             if (string.IsNullOrWhiteSpace(baseUrl) || string.IsNullOrWhiteSpace(expectedCatalogSha))
                 return false;
@@ -157,9 +157,9 @@ namespace LilyMod
                         HttpMethod.Get,
                         $"{baseUrl.TrimEnd('/')}/translations/ko/images.json?sha={Uri.EscapeDataString(expectedCatalogSha)}");
                     req.Headers.CacheControl = new CacheControlHeaderValue { NoCache = true };
-                    using var resp = await client.SendAsync(req).ConfigureAwait(false);
+                    using var resp = await client.SendAsync(req, cancellationToken).ConfigureAwait(false);
                     resp.EnsureSuccessStatusCode();
-                    byte[] raw = await resp.Content.ReadAsByteArrayAsync().ConfigureAwait(false);
+                    byte[] raw = await resp.Content.ReadAsByteArrayAsync(cancellationToken).ConfigureAwait(false);
                     if (!string.Equals(LilytransStore.Sha256BytesHex(raw), expectedCatalogSha, StringComparison.OrdinalIgnoreCase))
                     {
                         LilytransStore.Log?.Warning("[LILY-IMG] images.json SHA-256 mismatch, skipping.");
@@ -170,11 +170,19 @@ namespace LilyMod
                 }
 
                 var entries = ParseCatalog(json);
-                if (entries.Count == 0) return false;
+                if (entries.Count == 0)
+                {
+                    // An explicitly empty catalog is valid; malformed/nonempty catalogs are not.
+                    using var document = JsonDocument.Parse(json);
+                    if (!document.RootElement.TryGetProperty("images", out var images)) return false;
+                    return images.ValueKind == JsonValueKind.Array ? images.GetArrayLength() == 0 :
+                        images.ValueKind == JsonValueKind.Object && !images.EnumerateObject().Any();
+                }
+                int failures = 0;
 
                 await Parallel.ForEachAsync(
                     entries.GroupBy(e => e.File),
-                    new ParallelOptions { MaxDegreeOfParallelism = 10 },
+                    new ParallelOptions { MaxDegreeOfParallelism = 10, CancellationToken = cancellationToken },
                     async (group, ct) =>
                     {
                         var entry = group.First();
@@ -194,14 +202,16 @@ namespace LilyMod
                         if (!string.IsNullOrEmpty(entry.Sha256) &&
                             !string.Equals(LilytransStore.Sha256BytesHex(bytes), entry.Sha256, StringComparison.OrdinalIgnoreCase))
                         {
-                            LilytransStore.Log?.Warning($"[LILY-IMG] SHA-256 mismatch for {entry.File}, skipping.");
+                            LilytransStore.Log?.Warning($"[LILY-IMG] SHA-256 mismatch for {entry.File}, retry required.");
+                            Interlocked.Increment(ref failures);
                             return;
                         }
                         LilytransStore.AtomicWriteBytes(dst, bytes);
                     }).ConfigureAwait(false);
 
-                return true;
+                return failures == 0;
             }
+            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { throw; }
             catch (Exception ex)
             {
                 LilytransStore.Log?.Warning($"[LILY-IMG] PrepareFromCdnAsync failed: {ex.Message}");

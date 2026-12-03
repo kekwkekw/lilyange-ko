@@ -1,4 +1,4 @@
-# LilyMod Android 0.5.15
+# LilyMod Android 0.5.16
 
 Requires .NET 10 SDK, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
 
@@ -31,3 +31,5 @@ The prebuilt bridge is embedded automatically. To rebuild it after Java source c
 ```
 
 See `docs/RESIDUAL_COMPLETION_20261202_KO.md` for the 12-group completion and remaining boundaries.
+
+0.5.16 retries an incomplete CDN startup sync up to three times at 30-second intervals. Core/image hash mismatches and image download failures prevent completion; shutdown cancels pending work. Previously verified cache remains available during network recovery.
