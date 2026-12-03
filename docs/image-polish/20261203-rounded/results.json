@@ -1,0 +1,802 @@
+[
+  {
+    "index": 1,
+    "id": "add3abc95de5",
+    "name": "menu_Arena",
+    "label": "아레나",
+    "size": [
+      86,
+      85
+    ],
+    "plan": "v1의 둥근 아레나 글자·트로피 받침·가는 금색 장식을 함께 복원. 글자 확대와 새 패널을 만들지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "트로피 받침과 가는 금색 띠가 자연스럽게 연결된다. 둥근 글자의 하단 여백 유지.",
+    "sha256": "baad86aad4121287a986c8f2a7355673ed45eb2389a4dda8cab647e75998a782",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/476543d0be61c7048b1cb2c5791ac091",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 2,
+    "id": "97a3daf231c0",
+    "name": "menu_CT",
+    "label": "코스모스 / 타워",
+    "size": [
+      86,
+      88
+    ],
+    "plan": "v1의 두 줄 코스모스/타워 배치와 탑 하단을 복원. 두 줄 사이 여백과 탑의 연속성을 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "흰 가로 패치 없이 탑이 두 줄 문구 뒤로 이어진다. 타워 받침 및 하단 프레임 확인.",
+    "sha256": "44d367ecddab4e362382043df7e7e32a661a423a96d121bf84f59362b63d2561",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/26a058662f59eec4ab0acb72f60ba54e",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 3,
+    "id": "5f6dab8852f5",
+    "name": "menu_Challenge",
+    "label": "챌린지",
+    "size": [
+      100,
+      93
+    ],
+    "plan": "v1의 둥근 챌린지와 타원형 금색 장식을 보존. 행성·화살표를 다시 생성하지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "행성·화살표와 둥근 챌린지의 형태 조화 및 아래 외곽 여백 확인.",
+    "sha256": "942d457e82f6bb6e8e106d3270ad2366b1fa3894d2fe433d5a3a47923eea6a65",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/6dfff7cac2b8c664cbee4ed5d729aa93",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 4,
+    "id": "74b66a8651b9",
+    "name": "menu_Costume",
+    "label": "코스튬",
+    "size": [
+      110,
+      93
+    ],
+    "plan": "v1의 넓고 둥근 코스튬 및 따뜻한 테두리 복원. 옷 밑단과 글자 간격을 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "옷 밑단과 코스튬 사이 간격, 따뜻한 글자 외곽선 유지. 직선적인 새 바 없음.",
+    "sha256": "a57657dfc911c0fa1a98cd883c0aff7a4b6b0f3272435034f60d89715e548125",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/d9b7fc7b96058de4cbfa118c94d80183",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 5,
+    "id": "2cde35a340f9",
+    "name": "menu_Daily",
+    "label": "일일",
+    "size": [
+      88,
+      86
+    ],
+    "plan": "v1의 둥근 일일 및 사선이 있는 금색 띠 복원. 체크리스트 그림은 보존한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "사선이 남아 있는 금색 띠와 둥근 일일 확인. 체크리스트 그림 손상 없음(v1 대비).",
+    "sha256": "b420ea020bf14c364478eccb1eb66afb95d219832ebb00776f3fc374ff116410",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/374f94299b22a7e4c84e5b60cae51bdf",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 6,
+    "id": "abf3f7f2a95e",
+    "name": "menu_Help",
+    "label": "도움말",
+    "size": [
+      59,
+      72
+    ],
+    "plan": "v1의 흰 채움·둥근 짙은 테두리 보존. 작은 크기에서 도움말의 받침을 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "작은 크기에서 도움말 세 글자가 읽히며 원형 아이콘과 글자 테두리 연결 정상.",
+    "sha256": "1a4fc47480566bab06aebf6f57f2bd080268aab89d4de69f8ada7da5b217eea3",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 103,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 7,
+    "id": "3d6126922bf5",
+    "name": "menu_Options",
+    "label": "옵션",
+    "size": [
+      69,
+      71
+    ],
+    "plan": "v1 유지. 옵션의 가독성은 정상이며 차이가 작은 항목을 다시 조판하지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "옵션 두 글자의 판독성 및 원형 아이콘 아래 배치 확인. v1 그대로 유지.",
+    "sha256": "4310afaad4d66df5f7873161a390f872183ed4ab52f10a21cb101332a6193293",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/44585001d6c57c644b217834f2788b04",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 8,
+    "id": "7f0ed00d2888",
+    "name": "menu_Profile",
+    "label": "프로필",
+    "size": [
+      82,
+      71
+    ],
+    "plan": "v1의 두툼한 흰 프로필 글자 복원. 우주복 하단과 외곽선 사이를 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "흰 프로필 글자와 짙은 외곽선이 작은 크기 및 검정 배경에서도 구분됨.",
+    "sha256": "699593f5e76e618aaa9e9e93ed8156073b63a8564f6009586cd15d9b6ec93c49",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/ac9879e4ecc41614ca3aa94aac8d56ab",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 9,
+    "id": "41391d18fece",
+    "name": "menu_Support",
+    "label": "고객지원",
+    "size": [
+      59,
+      72
+    ],
+    "plan": "v1 유지. 고객지원 네 글자 폭과 헤드셋을 보존하고 작은 크기의 판독성을 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "고객지원 네 글자 판독성 확인. 헤드셋 중앙의 옅은 투명 부분은 기존 v1에서 이어진 상태로 이번 변경 아님.",
+    "sha256": "86de343a528b0fe00f217ae5036b992f9e7cc832fe1d285572d84d1ce3864bbb",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/76e9130e446c8674e808c54f0faf56a9",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 10,
+    "id": "7e843908f6c5",
+    "name": "menu_Title",
+    "label": "칭호",
+    "size": [
+      85,
+      93
+    ],
+    "plan": "v1의 작은 칭호와 패널 안쪽 여백 복원. 트로피 받침을 가리지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "칭호가 패널 안에 들어가며 트로피 받침 및 하단 프레임과 여백이 유지됨.",
+    "sha256": "01758fbcc5a7d09e5c2bb4b380e381961509a450cc41e85d6bb2d02faa99547c",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/f483d115fa663ea4b9691136b3e164a0",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 11,
+    "id": "d2d77f6a6a32",
+    "name": "menu_chat",
+    "label": "푸니차",
+    "size": [
+      59,
+      72
+    ],
+    "plan": "v1의 둥근 푸니차 복원. 말풍선과 글자 외곽선을 보존한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "말풍선과 푸니차의 둥근 글자 조화, 검정 배경에서 흰 글자 판독성 확인.",
+    "sha256": "88357f7294427627785c79367bb2c92ff7069f551607ac23fe3679ade5cbab85",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/4e3fe8b1b0fb9b447b0f34d718580612",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 12,
+    "id": "39f96276c8b0",
+    "name": "menu_event",
+    "label": "이벤트",
+    "size": [
+      85,
+      87
+    ],
+    "plan": "v1의 흰 채움 이벤트를 유지. 원본은 짙은 글자지만 실제 한국어 v1의 가독성과 산뜻함을 우선하고 강제 반전하지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "v1의 흰 채움 이벤트 유지. 일본어 원본의 짙은 채움과 다르지만 한국어 생성본의 가독성·밝은 인상을 우선.",
+    "sha256": "ca349747e817ae088492276571a9b93049f3e408985aa746d4e1dd03b88ebd88",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/e5e5eb55dda2bee4da06fe5d1ac96e77",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 13,
+    "id": "1a00351be112",
+    "name": "menu_gacha_word",
+    "label": "가챠",
+    "size": [
+      76,
+      26
+    ],
+    "plan": "v1 가챠의 둥근 글자 마스크를 재사용. 다른 하단 메뉴와 공통 갈색·얇은 흰 외곽선을 적용. 원본 캔버스 안에서 외곽선 공간을 확보하되 v2처럼 좁히지 않는다.",
+    "method": "rounded_glyph_polish",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "v1_rounded_glyph_local_polish",
+    "review_note": "v1의 넓은 가챠 형태를 유지하면서 흰 외곽선 추가. 글자 폭 56px 유지, 외곽선 공간을 위해 높이 목표 23px/반 픽셀 중앙 정렬. 가독성과 상하 여백 비교 확인.",
+    "sha256": "e57f584d32f74e2253be3f38ad7597086cfdf79ef9c60024fd7001d68f119d63",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 111,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 14,
+    "id": "0ab79047108f",
+    "name": "menu_garden",
+    "label": "식물원",
+    "size": [
+      85,
+      91
+    ],
+    "plan": "v1의 식물원 글자·화분 하단·금색 패널 복원. v2의 흰 가로 절단을 남기지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "화분 하단과 라벨이 연속되며 v2의 흰 수평 절단 없음. 프레임 안 글자 확인.",
+    "sha256": "7c44e8dd8a7658f541c97ddf8762943ed5ed271f53d57c1199a84fb2005de530",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/4a9be35285adaf340914bc6356dc0a96",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 15,
+    "id": "62c54bd79703",
+    "name": "menu_koukan",
+    "label": "교환소",
+    "size": [
+      88,
+      81
+    ],
+    "plan": "v1의 교환소 글자·소품 하단·패널 복원. 흰 수평 패치를 사용하지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "소품 아래에 흰 사각형이 끼어들지 않음. 교환소의 둥근 획과 라벨 연결 확인.",
+    "sha256": "e65d0513090dea45d2afdeb25357923702956e4141641de8fbabafb09629ee5d",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/d4816de3635881147be5fa9f5ce850ab",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 16,
+    "id": "c077b7adbd98",
+    "name": "menu_login",
+    "label": "로그인 / 보너스",
+    "size": [
+      59,
+      87
+    ],
+    "plan": "v1의 두 줄 로그인/보너스 복원. 일정한 외곽선과 줄 사이 판독성을 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "로그인/보너스 두 줄 판독성·행간·흰 채움 보존.",
+    "sha256": "f1360f733c60c845c8543d5ed71fe3a091cf0f89926f1c213e9a6e68d46d9538",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/3a090bfb61d81ac419db9c5d57e11849",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 17,
+    "id": "485fa3db638e",
+    "name": "menu_main",
+    "label": "메인",
+    "size": [
+      85,
+      89
+    ],
+    "plan": "v1의 메인과 방패 패널 복원. 아래 프레임 안쪽 여백을 보존한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "메인 글자가 방패 아래 금색 패널 안에 들어가며 하단 프레임 여백 확인.",
+    "sha256": "bf7994ac297428503cac74f67350260dc1d63e52ff4c1eab2b2b32258099b041",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/d0a45547dcd53424583833c77562cc6a",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 18,
+    "id": "b3e9036c3022",
+    "name": "menu_mainstory2",
+    "label": "메인",
+    "size": [
+      84,
+      84
+    ],
+    "plan": "v1의 메인과 책 하단 복원. 책과 라벨 사이에 흰 직선 경계를 만들지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "책 밑단과 금색 패널 연결, 둥근 메인 글자와 아래 외곽 확인.",
+    "sha256": "594fef5e67c070a01c1c97e0f2d30139533752e47735838212a0c500cb4677a4",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/14c77a72beccb46438d9e64233b01b23",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 19,
+    "id": "3a1ef4994fe1",
+    "name": "menu_pod",
+    "label": "멜트 포드",
+    "size": [
+      106,
+      88
+    ],
+    "plan": "v1의 둥근 멜트 포드 복원. 토끼·포드 및 스티커 외곽은 보존한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "토끼·포드와 둥근 멜트 포드 조화. v1의 기존 굵은 스티커 외곽 보존.",
+    "sha256": "9da3beaa549bcfbf750ec50cf48f77288bb9ccbd1e5b9f8703e3c8f3210771fd",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/8dd1f19751d63d8418e8d9d179d88686",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 20,
+    "id": "0015c35dbd47",
+    "name": "menu_quest_word",
+    "label": "퀘스트",
+    "size": [
+      103,
+      25
+    ],
+    "plan": "v1 퀘스트의 둥근 획을 재사용하고 하단 6종의 공통 색·흰 외곽선에 맞춘다. 기존 글자 크기와 간격은 보존한다.",
+    "method": "rounded_glyph_polish",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "v1_rounded_glyph_local_polish",
+    "review_note": "퀘스트의 둥근 획·원래 폭 및 배치 보존. 일본어 원본에서 표본화한 갈색과 1.5px 흰 외곽선 확인.",
+    "sha256": "f524f628b1415ec9d99e2437b6a231d53bc9b273ffe8f81bfd2e92f69bc4a4c5",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 124,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 21,
+    "id": "09e47f880898",
+    "name": "menu_reric",
+    "label": "장비",
+    "size": [
+      85,
+      80
+    ],
+    "plan": "v1의 장비 글자 크기와 패널 안쪽 여백 복원. 무기 하단을 보존한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "무기 하단과 장비 글자, 패널의 좌우·하단 여백 확인.",
+    "sha256": "5a54e87f0a70570cc3f3b6b78087241c1442553be4246f7b04941f196bac705e",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/277863ac346a2c84b8f13af9213a090b",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 22,
+    "id": "7883367b3e33",
+    "name": "menu_ririan",
+    "label": "리리안",
+    "size": [
+      89,
+      82
+    ],
+    "plan": "v1의 둥근 리리안·하트·날개 조합 복원. 글자를 아래로 키우지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "하트·날개와 둥근 리리안 글자 조화. v2의 아래쪽으로 커진 글자 배치 제거.",
+    "sha256": "e3eadd898206b907913616714d0f750ea21bc44940c9ef0217419e11094d1666",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/0e73222b67db1a94584c481efe2e3754",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 23,
+    "id": "b4f2ae9cba79",
+    "name": "menu_ririan_word",
+    "label": "리리안",
+    "size": [
+      96,
+      25
+    ],
+    "plan": "v1 리리안 글자 마스크를 재사용하고 하단 공통 색·외곽선에 맞춘다. 둥근 리/안과 기존 자폭 보존.",
+    "method": "rounded_glyph_polish",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "v1_rounded_glyph_local_polish",
+    "review_note": "리리안의 둥근 획 및 기존 자폭 보존. 공통 색·외곽선 확인.",
+    "sha256": "317e1f10da3853f39c44ef855b650ae296ccb6ca042d14c34038e364c48f100d",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 105,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 24,
+    "id": "4cba0ee83657",
+    "name": "menu_room_word",
+    "label": "베이스",
+    "size": [
+      79,
+      24
+    ],
+    "plan": "v1 베이스의 넓은 자폭·둥근 형태를 보존하고 하단 공통 색·외곽선을 적용. v2처럼 폭을 줄이지 않는다.",
+    "method": "rounded_glyph_polish",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "v1_rounded_glyph_local_polish",
+    "review_note": "베이스의 넓은 글자 폭 보존. v2의 좁아진 인상 제거. 흰/검정 배경에서 획 판독성 확인.",
+    "sha256": "18e0c245b4ea9d516d0c02cbae8eb857fe35b06be968af92f38a2e3bf2211e83",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 133,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 25,
+    "id": "290cd864b08b",
+    "name": "menu_shop_word",
+    "label": "상점",
+    "size": [
+      105,
+      27
+    ],
+    "plan": "v1 상점의 넓고 둥근 형태 보존. 공통 색·외곽선만 맞추고 장평 압축 금지.",
+    "method": "rounded_glyph_polish",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "v1_rounded_glyph_local_polish",
+    "review_note": "상점의 넓고 둥근 상·점 보존. 공통 색과 외곽선으로 조정.",
+    "sha256": "19933d6fc56ed243c44fd8432623a83183880fd9c0b19f76c27cef0f54448d3e",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 118,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 26,
+    "id": "2c9c288a56df",
+    "name": "menu_story_word",
+    "label": "스토리",
+    "size": [
+      109,
+      25
+    ],
+    "plan": "v1 스토리의 둥근 획·자간 보존. 공통 색·외곽선만 맞추고 긴 수평획으로 대체하지 않는다.",
+    "method": "rounded_glyph_polish",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "v1_rounded_glyph_local_polish",
+    "review_note": "스토리의 둥근 획·간격 보존. v2처럼 수평획을 각지게 대체하지 않음.",
+    "sha256": "3247489b561b48a425e3d80b93299a03e2b188a6a0a41cfe5403c2aa9c52e6b6",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/sharedassets0.assets",
+      "sprite_path_id": 130,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 27,
+    "id": "39b1b4c1e835",
+    "name": "menu_zukan",
+    "label": "도감",
+    "size": [
+      85,
+      84
+    ],
+    "plan": "v1 도감·책 밑단·금색 패널 복원. 책과 패널의 경계 및 글자 밑 여백 확인.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "책 하단 곡선과 도감 라벨 연결 확인. 노란 패널이 그림을 직선으로 자르지 않음.",
+    "sha256": "cb1987f7424a62efea5e41454893ca51e365d647b29d3a1e017ba2ddcae7c38f",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/93fb753dedc25e3478e048158ea5c0a9",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 28,
+    "id": "67985ac8bbc5",
+    "name": "menu_アイテム",
+    "label": "아이템",
+    "size": [
+      86,
+      82
+    ],
+    "plan": "v1 아이템·기울어진 금색 장식 복원. 가방 아래에 흰 사각형을 만들지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "아이템의 둥근 글자와 기울어진 금색 장식 보존. 가방 하단과 글자 간격 확인.",
+    "sha256": "43f54634b2ef41f87c1621502a1f315e67d6785f3000e1cdcfb7dece4341965f",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/8f6c5e5d7e68aa94fb9b121221b6ce9e",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 29,
+    "id": "fb18376a821f",
+    "name": "menu_シリアル",
+    "label": "시리얼 / 코드",
+    "size": [
+      60,
+      88
+    ],
+    "plan": "v1 시리얼/코드의 두 줄 둥근 글자 복원. 원형 아이콘 하단과 글자 줄 사이를 확인한다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "시리얼/코드 두 줄의 판독성과 둥근 외곽선 확인. 원형 도안 보존.",
+    "sha256": "43b8e6f8b6cdf7dfa3fa24fd35b84db1f959bd983cd9edc70a051de18934360b",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/b6fd0cd3d033cf9488693de857a7cfb6",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 30,
+    "id": "dee4a3e29d02",
+    "name": "menu_パスポート",
+    "label": "패스포트",
+    "size": [
+      87,
+      84
+    ],
+    "plan": "v1 패스포트·기울어진 카드 밑단 복원. 카드 아래를 직선으로 지우지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "카드 밑단과 글자가 자연스럽게 겹침. 새 흰 가로 절단을 만들지 않음.",
+    "sha256": "cd093798b0246f4fb100a4ace160f18e979f12e0bdd5da8fc2fd2e6849c6da44",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/e8cbc94b5ac141641816e79d2b55fc3a",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 31,
+    "id": "2f33d5410b76",
+    "name": "menu_期間限定",
+    "label": "기간 한정",
+    "size": [
+      87,
+      88
+    ],
+    "plan": "v1의 둥근 기간한정 글자를 기반으로 단어 사이 간격의 국소 개선을 시도. 글자·외곽·배경 손상이 생기면 v1을 유지하고 이유를 기록한다.",
+    "method": "spacing_trial",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "간격 후보는 두 단어 사이가 인위적인 직선으로 갈라져 보여 불채택. 기존 둥근 기간한정 유지. 띄어쓰기 개선은 미적용으로 명시.",
+    "sha256": "75f6a4173734825f9b6999338d2c673f0eb95862b7a9955f71648d5badafb3d1",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/e7c10fb005fe4a04ea6b3f2aa4fae10f",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  },
+  {
+    "index": 32,
+    "id": "4ff32d3cca0a",
+    "name": "menu_虹星石",
+    "label": "무지개 별석",
+    "size": [
+      96,
+      86
+    ],
+    "plan": "v1 무지개 별석의 프레임 안 배치 복원. 좌우 돌출·잘림·보석 밑 흰 띠가 없는지 확인한다. 강제 확대하지 않는다.",
+    "method": "preserve_v1_composition",
+    "visual_review": "REVIEWED_ACCEPTED",
+    "runtime_review": "NOT_CHECKED",
+    "outcome": "preserved_v1",
+    "review_note": "무지개별석이 v1의 프레임 안에 들어가며 v2의 좌우 돌출 없음. 긴 문구의 기존 조밀한 배치는 남아 있음.",
+    "sha256": "ee24cdc946cc4d1ac4ebfd62c4fee84cac96438b3123c1ecd356567d1b73348c",
+    "source_provenance": {
+      "type": "installed_mod_apk",
+      "version": "1.6.102",
+      "apk_sha256": "8059b0985a6f82ec6f8c12d3b632a45a7b7235be84b36a2e3ef8bcd06c1a9695",
+      "asset_file": "assets/bin/Data/f3f95e58fac873e459934b8d66428ef6",
+      "sprite_path_id": 2,
+      "pristine_official_apk_verified": false
+    }
+  }
+]
