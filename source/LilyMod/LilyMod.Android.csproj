@@ -33,4 +33,9 @@
   </ItemGroup>
   <ItemGroup><EmbeddedResource Include="src\capture_policy.json" LogicalName="LilyMod.capture_policy.json" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="native\classes.dex" LogicalName="LilyMod.native_ui.dex" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="$(IntermediateOutputPath)starter.zip" LogicalName="LilyMod.starter.zip" /></ItemGroup>
+  <Target Name="BuildOfflineSeed" BeforeTargets="PrepareForBuild">
+    <Exec Command="python &quot;$(MSBuildProjectDirectory)/src/build_seed.py&quot; &quot;$(IntermediateOutputPath)starter.zip&quot;" />
+  </Target>
+  <ItemGroup><EmbeddedResource Include="src\gacha_titles.json" LogicalName="LilyMod.gacha_titles.json" /></ItemGroup>
 </Project>

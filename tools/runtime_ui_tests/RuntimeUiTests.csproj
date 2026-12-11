@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
-  <ItemGroup><Compile Include="../../source/LilyMod/src/LilytransCache.cs" Link="LilytransCache.cs" /></ItemGroup>
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+  <ItemGroup><Compile Include="../../source/LilyMod/src/LilytransCache.cs" Link="LilytransCache.cs" /><Compile Include="../../source/LilyMod/src/GenerationStore.cs" Link="GenerationStore.cs" /></ItemGroup>
 </Project>

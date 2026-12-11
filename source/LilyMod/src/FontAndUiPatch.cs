@@ -17,7 +17,8 @@ namespace LilyMod
         public static TMP_FontAsset KoreanTmpFont;
         public static bool IsInitialized;
 
-        private static bool _initAttempted;
+        private static int attempts;
+        private static DateTime nextAttempt;
 
         public static void Apply(HarmonyLib.Harmony harmony)
         {
@@ -54,14 +55,14 @@ namespace LilyMod
 
         public static void ReloadFontFromDisk()
         {
-            _initAttempted = false;
+            attempts=0;nextAttempt=DateTime.MinValue;
             IsInitialized = false;
             EnsureKoreanFontInitialized();
         }
 
         public static void EnsureKoreanFontInitialized()
         {
-            if (IsInitialized || _initAttempted)
+            if (IsInitialized || attempts>=8 || DateTime.UtcNow<nextAttempt)
                 return;
 
             try
@@ -69,7 +70,7 @@ namespace LilyMod
                 if (TMP_Settings.instance == null)
                     return;
 
-                _initAttempted = true;
+                nextAttempt=DateTime.UtcNow.AddSeconds(Math.Min(30,1<<attempts++));
                 KoreanOsFont = LoadKoreanOsFont();
                 if (KoreanOsFont == null)
                 {
@@ -349,6 +350,28 @@ namespace LilyMod
             }
         }
 
+        private static readonly Dictionary<int,(string jp,string ko)> Labels=new();
+        private static void Remember(UnityEngine.Object label,string jp,string ko)
+        {
+            if(label==null || jp.Length>512)return;
+            if(Labels.Count>=3000)Labels.Clear();
+            Labels[label.GetInstanceID()]=(jp,ko);
+        }
+        internal static void RefreshLabels()
+        {
+            void Update(UnityEngine.Object label,string value,Action<string> put) {
+                if(string.IsNullOrEmpty(value))return;
+                string jp=Labels.TryGetValue(label.GetInstanceID(),out var pair) && value==pair.ko ? pair.jp:value;
+                if(LilytransStore.TryTranslateUi(jp,out var ko) && ko!=value) {
+                    Remember(label,jp,ko);put(ko);
+                }
+            }
+            foreach(var t in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
+                if(t!=null && !IsDialoguePrinterComponent(t)) Update(t,t.text,x=>t.text=x);
+            foreach(var t in UnityEngine.Object.FindObjectsOfType<Text>())
+                if(t!=null)Update(t,t.text,x=>t.text=x);
+        }
+
         private static bool IsAlreadyPureKorean(string s)
         {
             return LilytransStore.ContainsHangul(s) && !LilytransStore.ContainsJapanese(s);
@@ -375,6 +398,7 @@ namespace LilyMod
 
                 if (LilytransStore.TryTranslateUi(value, out var ko))
                 {
+                    Remember(__instance,value,ko);
                     LogHit("TMP", value, ko);
                     value = ko;
                 }
@@ -398,6 +422,7 @@ namespace LilyMod
 
                 if (LilytransStore.TryTranslateUi(__0, out var ko))
                 {
+                    Remember(__instance,__0,ko);
                     LogHit("TMP.SetText", __0, ko);
                     __0 = ko;
                 }
@@ -423,6 +448,7 @@ namespace LilyMod
 
                 if (LilytransStore.TryTranslateUi(current, out var ko))
                 {
+                    Remember(__instance,current,ko);
                     LogHit("TMP.OnEnable", current, ko);
                     __instance.text = ko;
                 }
@@ -446,6 +472,7 @@ namespace LilyMod
 
                 if (!IsAlreadyPureKorean(current) && LilytransStore.TryTranslateUi(current, out var ko))
                 {
+                    Remember(__instance,current,ko);
                     LogHit("Legacy.OnEnable", current, ko);
                     __instance.text = ko;
                     current = ko;
@@ -492,6 +519,7 @@ namespace LilyMod
                     !IsAlreadyPureKorean(value) &&
                     LilytransStore.TryTranslateUi(value, out var ko))
                 {
+                    Remember(__instance,value,ko);
                     LogHit("LegacyUI", value, ko);
                     value = ko;
                 }
@@ -507,7 +535,8 @@ namespace LilyMod
 
         private static void LogHit(string source, string original, string translated)
         {
-            int limit = LilytransStore.Config?.MaxDebugLogs ?? 200;
+            if(!LilytransStore.Config.EnableDebugLog)return;
+            int limit = Math.Min(20,LilytransStore.Config.MaxDebugLogs);
             if (LoggedHits.Count >= limit || !LoggedHits.Add(original))
                 return;
 

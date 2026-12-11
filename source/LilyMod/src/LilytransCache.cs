@@ -19,13 +19,14 @@ namespace LilyMod
     {
         public const string DefaultCdnBaseUrl = "https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main";
         public string CdnBaseUrl { get; set; } = DefaultCdnBaseUrl;
-        public bool EnableDebugLog { get; set; } = true;
+        public bool EnableDebugLog { get; set; } = false;
         public bool EnableApiTranslation { get; set; } = true;
         public bool EnableUiTranslation { get; set; } = true;
         public bool EnableScenarioTranslation { get; set; } = true;
         public bool EnableImageTranslation { get; set; } = true;
         public bool EnableAuthCapture { get; set; } = false;
-        public string CaptureMode { get; set; } = "broad";          // "broad" (all non-auth endpoints, PII-stripped) or "strict" (7-endpoint policy)
+        public DateTime CaptureUntilUtc { get; set; }
+        public string CaptureMode { get; set; } = "strict";          // "broad" (all non-auth endpoints, PII-stripped) or "strict" (7-endpoint policy)
         public int MaxDebugLogs { get; set; } = 200;
         public int TargetFrameRate { get; set; } = 0;
 
@@ -69,7 +70,7 @@ namespace LilyMod
         public int[] TranslateCaptures = Array.Empty<int>();
     }
 
-    public static class LilytransStore
+    public static partial class LilytransStore
     {
         public static MelonLogger.Instance Log;
         public static LilyModConfig Config = new LilyModConfig();
@@ -89,10 +90,10 @@ namespace LilyMod
             get
             {
                 string local = Path.Combine(LocalCdnDir, "fonts", "NotoSansKR-Regular.ttf");
-                if (File.Exists(local)) return local;
-                string cached = Path.Combine(CacheDir, "fonts", "NotoSansKR-Regular.ttf");
+                if (CoreRoot==LocalCdnDir && File.Exists(local)) return local;
+                string cached = Path.Combine(CoreRoot ?? CacheDir, "fonts", "NotoSansKR-Regular.ttf");
                 if (File.Exists(cached)) return cached;
-                return null;
+                return Path.Combine(CacheDir,"fonts","NotoSansKR-Regular.ttf");
             }
         }
 
@@ -135,19 +136,8 @@ namespace LilyMod
                 Directory.CreateDirectory(CacheDir);
                 LoadOrCreateConfig();
 
-                string sourceDir = File.Exists(Path.Combine(LocalCdnDir, "manifest.json")) ? LocalCdnDir : CacheDir;
-                LoadCoreFromDir(sourceDir);
-
-                if (!string.IsNullOrWhiteSpace(Config.CdnBaseUrl) &&
-                    !string.Equals(Config.CdnBaseUrl.Trim(), "offline", StringComparison.OrdinalIgnoreCase))
-                {
-                    var syncTask = Task.Run(SyncWithRetryAsync);
-                    if (!CoreReady)
-                    {
-                        // Give first-launch core download up to 10s without cancelling on timeout
-                        syncTask.Wait(TimeSpan.FromSeconds(10));
-                    }
-                }
+                Restore();
+                TickSync();
             }
             catch (Exception ex)
             {
@@ -187,13 +177,14 @@ namespace LilyMod
                     Config = new LilyModConfig
                     {
                         CdnBaseUrl = cdnUrl,
-                        EnableDebugLog = GetBool(root, "EnableDebugLog", true),
+                        EnableDebugLog = GetBool(root, "EnableDebugLog", false),
                         EnableApiTranslation = GetBool(root, "EnableApiTranslation", true),
                         EnableUiTranslation = GetBool(root, "EnableUiTranslation", true),
                         EnableScenarioTranslation = GetBool(root, "EnableScenarioTranslation", true),
                         EnableImageTranslation = GetBool(root, "EnableImageTranslation", true),
-                        EnableAuthCapture = GetBool(root, "EnableAuthCapture", false),
-                        CaptureMode = GetStr(root, "CaptureMode", "broad"),
+                        EnableAuthCapture = GetBool(root, "EnableAuthCapture", false) && CaptureExpiry(root)>DateTime.UtcNow,
+                        CaptureUntilUtc = CaptureExpiry(root),
+                        CaptureMode = GetStr(root, "CaptureMode", "strict"),
                         MaxDebugLogs = GetInt(root, "MaxDebugLogs", 200),
                         TargetFrameRate = GetInt(root, "TargetFrameRate", 0),
                         EnableNetworkStabilityPatch = GetBool(root, "EnableNetworkStabilityPatch", true),
@@ -216,7 +207,8 @@ namespace LilyMod
                 }
                 catch (Exception ex)
                 {
-                    Log?.Warning($"[LilytransStore] Invalid config.json, using defaults: {ex.Message}");
+                    Log?.Warning($"[LilytransStore] Invalid config preserved ({ex.GetType().Name}); retaining settings.");
+                    return;
                 }
             }
 
@@ -277,7 +269,7 @@ namespace LilyMod
             return defVal;
         }
 
-        private static void LoadCoreFromDir(string baseDir)
+        private static Action PrepareCore(string baseDir)
         {
             var ui = LoadStringMap(Path.Combine(baseDir, "translations", "ko", "ui.json"));
             var names = LoadStringMap(Path.Combine(baseDir, "translations", "ko", "names.json"));
@@ -285,8 +277,30 @@ namespace LilyMod
             var apiDict = LoadApiDict(Path.Combine(baseDir, "translations", "ko", "api_dict.json"));
             var apiTpl = LoadApiTemplates(Path.Combine(baseDir, "translations", "ko", "api_templates.json"));
 
+            AddKnownTitles(baseDir,ui,apiDict);
             var (apiCross, wildcardRoots) = BuildApiIndexes(apiDict, apiTpl);
 
+            if(ui.Count==0 || names.Count==0 || scIdx.Count==0 || scIdx.Count!=scSha.Count || apiDict.Count==0 || apiTpl.Count==0 ||
+                scIdx.Any(x=>!SafeRel(x.Value,"translations/ko/scenarios/",".json") || !scSha.TryGetValue(x.Key,out var hash) || !ValidHash(hash)))
+                throw new InvalidDataException("incomplete core");
+            var paths=apiDict.Values.SelectMany(x=>x.Keys).Concat(apiTpl.Values.SelectMany(x=>x).SelectMany(x=>x.Paths))
+                .Distinct().ToDictionary(x=>x,x=>x.Split('.'));
+            var rootMap=new Dictionary<string,string[]>(StringComparer.OrdinalIgnoreCase);
+            foreach(var ep in apiDict.Keys.Concat(apiTpl.Keys).Distinct()) {
+                var keys=new HashSet<string>(wildcardRoots);
+                if(apiDict.TryGetValue(ep,out var dict))foreach(var path in dict.Keys)AddRootKey(keys,path);
+                if(apiTpl.TryGetValue(ep,out var list))foreach(var rule in list)foreach(var path in rule.Paths)AddRootKey(keys,path);
+                rootMap[ep]=keys.ToArray();
+            }
+            return () => {
+            lock (Gate) {
+            foreach (var name in _scenarios.Keys)
+                if(!_scenarioSha.TryGetValue(name,out var before) || !scSha.TryGetValue(name,out var after) || before!=after)
+                    _scenarios.TryRemove(name,out _);
+            _paths=paths;
+            _roots=rootMap;
+            PendingUiReload=CoreReady;
+            CoreRoot=baseDir;
             _ui = ui;
             _names = names;
             _scenarioIndex = scIdx;
@@ -296,11 +310,12 @@ namespace LilyMod
             _apiCrossFallback = apiCross;
             _wildcardRootKeys = wildcardRoots;
             CoreReady = ui.Count > 0 || names.Count > 0 || scIdx.Count > 0 || apiDict.Count > 0 || apiTpl.Count > 0;
-            ImagePatch.LoadFromDisk(Path.Combine(baseDir, "translations", "ko"));
+            }
+            };
 
-            if (Config.EnableDebugLog)
-                Log?.Msg($"[LilytransStore] Loaded core from '{baseDir}': ui={ui.Count}, names={names.Count}, scenarios={scIdx.Count}, apiDict={apiDict.Count}, apiTpl={apiTpl.Count}, apiCross={apiCross.Count}, wildcardRoots={wildcardRoots.Length}");
         }
+
+        private static void LoadCoreFromDir(string dir) => PrepareCore(dir)();
 
         public static void StopBackgroundSync() => SyncLifetime.Cancel();
 
@@ -326,88 +341,10 @@ namespace LilyMod
             finally { Volatile.Write(ref _syncRunning, 0); }
         }
 
-        private static async Task<bool> SyncFromCdnAsync(CancellationToken cancellationToken)
-        {
-            try
-            {
-                string baseUrl = Config.CdnBaseUrl.TrimEnd('/');
-                // raw.githubusercontent.com advertises a short shared-cache lifetime. A unique
-                // manifest query avoids receiving the previous deployment during that window.
-                string manifestNonce = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();
-                using var manifestReq = new HttpRequestMessage(HttpMethod.Get, $"{baseUrl}/manifest.json?v={manifestNonce}");
-                manifestReq.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
-                using var manifestResp = await Http.SendAsync(manifestReq, cancellationToken).ConfigureAwait(false);
-                manifestResp.EnsureSuccessStatusCode();
-                string manifestJson = await manifestResp.Content.ReadAsStringAsync(cancellationToken).ConfigureAwait(false);
-                var remoteFiles = ParseManifest(manifestJson);
-                if (remoteFiles.Count == 0) throw new InvalidDataException("CDN manifest contains no files.");
-
-                bool updated = false;
-                bool complete = true;
-                bool fontDownloaded = false;
-                int downloaded = 0;
-                foreach (string relPath in CoreFiles)
-                {
-                    cancellationToken.ThrowIfCancellationRequested();
-                    if (!remoteFiles.TryGetValue(relPath, out string expectedSha)) continue;
-                    bool isFont = relPath.EndsWith(".ttf", StringComparison.OrdinalIgnoreCase);
-                    if (isFont && (updated || !CoreReady))
-                    {
-                        LoadCoreFromDir(CacheDir);
-                    }
-                    string dst = Path.Combine(CacheDir, relPath.Replace('/', Path.DirectorySeparatorChar));
-                    if (File.Exists(dst) && !string.IsNullOrEmpty(expectedSha))
-                    {
-                        if (string.Equals(Sha256FileHex(dst), expectedSha, StringComparison.OrdinalIgnoreCase))
-                            continue;
-                    }
-
-                    byte[] bytes = await Http.GetByteArrayAsync(
-                        $"{baseUrl}/{relPath}?sha={Uri.EscapeDataString(expectedSha ?? "")}", cancellationToken).ConfigureAwait(false);
-                    if (!string.IsNullOrEmpty(expectedSha) &&
-                        !string.Equals(Sha256BytesHex(bytes), expectedSha, StringComparison.OrdinalIgnoreCase))
-                    {
-                        Log?.Warning($"[LilytransStore] SHA-256 mismatch for {relPath}, retry required.");
-                        complete = false;
-                        continue;
-                    }
-
-                    AtomicWriteBytes(dst, bytes);
-                    downloaded++;
-                    updated = true;
-                    if (isFont) fontDownloaded = true;
-                }
-
-                if (updated || !CoreReady)
-                    LoadCoreFromDir(CacheDir);
-                if (fontDownloaded)
-                    PendingFontReload = true;
-
-                // Image completion contributes to the same bounded retry cycle.
-                if (Config.EnableImageTranslation && remoteFiles.TryGetValue("translations/ko/images.json", out string imgSha) && !string.IsNullOrEmpty(imgSha))
-                {
-                    bool imgReady = await ImagePatch.PrepareFromCdnAsync(
-                        Http, baseUrl, Path.Combine(CacheDir, "translations", "ko"), imgSha, cancellationToken).ConfigureAwait(false);
-                    if (imgReady) PendingImageReload = true;
-                    else complete = false;
-                }
-                if (complete)
-                {
-                    AtomicWriteBytes(Path.Combine(CacheDir, "manifest.json"), Encoding.UTF8.GetBytes(manifestJson));
-                    Log?.Msg($"[LilytransStore] CDN sync complete ({baseUrl}): downloaded={downloaded}, tracked={remoteFiles.Count}");
-                }
-                return complete;
-            }
-            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { throw; }
-            catch (Exception ex)
-            {
-                if (Config.EnableDebugLog)
-                    Log?.Warning($"[LilytransStore] CDN sync failed: {ex.Message}");
-                return false;
-            }
-        }
-
         public static bool TryTranslateUi(string jp, out string ko)
+        { lock(Gate) return TryTranslateUiCurrent(jp,out ko); }
+
+        private static bool TryTranslateUiCurrent(string jp, out string ko)
         {
             ko = null;
             if (!Config.EnableUiTranslation || string.IsNullOrEmpty(jp) || IsShortAsciiOrNumber(jp))
@@ -549,7 +486,7 @@ namespace LilyMod
             @"^(?:(?<remaining>あと|残り)\s*)?(?:(?<days>\d+)日(?:と(?=\d))?\s*)?(?:(?<hours>\d+)時間(?:と(?=\d))?\s*)?(?:(?<minutes>\d+)分(?:と(?=\d))?\s*)?(?:(?<seconds>\d+(?:\.\d+)?)\s*秒)?$",
             RegexOptions.Compiled);
         private static readonly Regex RxUntilDate = new Regex(@"^(\d{1,2}/\d{1,2}\s+\d{1,2}:\d{2})\s*まで$", RegexOptions.Compiled);
-        private static readonly Regex RxRemainDays = new Regex(@"^あと(\d+)日$", RegexOptions.Compiled);
+        private static readonly Regex RxRemainDays = new Regex(@"^あと\s*(\d+)\s*日$", RegexOptions.Compiled);
         private static readonly Regex RxSuffixNum = new Regex(@"^(.+?)(\d+)$", RegexOptions.Compiled);
 
         private static bool TryTranslateUiPattern(string s, out string ko)
@@ -617,6 +554,9 @@ namespace LilyMod
         }
 
         public static bool TryTranslateName(string jp, out string ko)
+        { lock(Gate) return TryTranslateNameCurrent(jp,out ko); }
+
+        private static bool TryTranslateNameCurrent(string jp, out string ko)
         {
             ko = null;
             if (!Config.EnableUiTranslation || string.IsNullOrEmpty(jp) || IsShortAsciiOrNumber(jp))
@@ -630,49 +570,25 @@ namespace LilyMod
 
         public static void PreloadScenario(string scriptName)
         {
-            if (string.IsNullOrEmpty(scriptName)) return;
-
-            bool isOnline = !string.IsNullOrWhiteSpace(Config.CdnBaseUrl)
-                && !string.Equals(Config.CdnBaseUrl.Trim(), "offline", StringComparison.OrdinalIgnoreCase);
-
-            if (TryLoadScenarioLocal(scriptName, out var loaded, out bool hashFresh))
-            {
-                _scenarios[scriptName] = loaded;
-                if (hashFresh || !isOnline) return;
-                // Local cache exists but stale vs scenario_index.json sha256 -> refresh in background!
-                if (_scenarioFetching.TryAdd(scriptName, 1))
-                    _ = Task.Run(() => FetchScenarioFromCdnAsync(scriptName));
-                return;
-            }
-
-            if (_scenarios.ContainsKey(scriptName)) return;
-
-            if (isOnline && _scenarioFetching.TryAdd(scriptName, 1))
-            {
-                _ = Task.Run(() => FetchScenarioFromCdnAsync(scriptName));
+            lock(Gate) {
+                if(string.IsNullOrEmpty(scriptName) || !_scenarioSha.ContainsKey(scriptName) || _scenarios.ContainsKey(scriptName))return;
+                if(TryLoadScenarioLocal(scriptName,out var loaded,out _)){_scenarios[scriptName]=loaded;return;}
+                if(Online && _scenarioFetching.TryAdd(scriptName,1))
+                    _=Task.Run(()=>FetchScenarioFromCdnAsync(scriptName));
             }
         }
 
         public static bool TryTranslateScenario(string scriptName, int lineIndex, int inlineIndex, string incomingText, string playerName, out string ko)
+        { lock(Gate) return TryTranslateScenarioCurrent(scriptName,lineIndex,inlineIndex,incomingText,playerName,out ko); }
+
+        private static bool TryTranslateScenarioCurrent(string scriptName, int lineIndex, int inlineIndex, string incomingText, string playerName, out string ko)
         {
             ko = null;
             if (!Config.EnableScenarioTranslation || string.IsNullOrEmpty(scriptName) || string.IsNullOrEmpty(incomingText))
                 return false;
 
-            if (!_scenarios.TryGetValue(scriptName, out var frags))
-            {
-                if (TryLoadScenarioLocal(scriptName, out frags, out bool hashFresh))
-                {
-                    _scenarios[scriptName] = frags;
-                    if (!hashFresh) PreloadScenario(scriptName);
-                }
-                else
-                {
-                    PreloadScenario(scriptName);
-                    Interlocked.Increment(ref Misses);
-                    return false;
-                }
-            }
+            PreloadScenario(scriptName);
+            if (!_scenarios.TryGetValue(scriptName,out var frags)){Interlocked.Increment(ref Misses);return false;}
 
             string key = $"{lineIndex}:{inlineIndex}";
             if (!frags.TryGetValue(key, out var frag) || string.IsNullOrEmpty(frag.TextKo))
@@ -785,70 +701,45 @@ namespace LilyMod
             frags = null;
             hashFresh = true;
             string relPath = ResolveScenarioRelPath(scriptName).Replace('/', Path.DirectorySeparatorChar);
-            string localPath = Path.Combine(LocalCdnDir, relPath);
-            string cachePath = Path.Combine(CacheDir, relPath);
-            bool isLocalOverride = File.Exists(localPath);
-            string path = isLocalOverride ? localPath : (File.Exists(cachePath) ? cachePath : null);
-            if (path == null) return false;
-
-            try
-            {
-                if (!isLocalOverride && _scenarioSha.TryGetValue(scriptName, out string expectedSha) && !string.IsNullOrEmpty(expectedSha))
-                {
-                    hashFresh = string.Equals(Sha256FileHex(path), expectedSha, StringComparison.OrdinalIgnoreCase);
+            if(!_scenarioSha.TryGetValue(scriptName,out var expected) || !ValidHash(expected))return false;
+            try {
+                byte[] bytes=null;
+                foreach(var folder in new[]{CoreRoot,CacheDir}) {
+                    if(folder==null)continue;
+                    var path=Path.Combine(folder,relPath);
+                    if(Verified(path,expected)){bytes=File.ReadAllBytes(path);break;}
                 }
-                frags = ParseScenarioJson(File.ReadAllText(path, Encoding.UTF8));
-                return frags != null;
-            }
-            catch (Exception ex)
-            {
-                if (Config.EnableDebugLog)
-                    Log?.Warning($"[LilytransStore] Failed to parse scenario '{scriptName}': {ex.Message}");
-                return false;
-            }
+                if(bytes==null) bytes=ReadSeed(relPath.Replace('\\','/'),expected);
+                if(bytes==null)return false;
+                frags=ParseScenarioJson(Encoding.UTF8.GetString(bytes));
+                return frags!=null && frags.Count>0;
+            } catch {return false;}
         }
 
         private static async Task FetchScenarioFromCdnAsync(string scriptName)
         {
-            try
-            {
-                string relPath = ResolveScenarioRelPath(scriptName);
-                string url = $"{Config.CdnBaseUrl.TrimEnd('/')}/{relPath}";
-                using var req = new HttpRequestMessage(HttpMethod.Get, url);
-                req.Headers.CacheControl = new System.Net.Http.Headers.CacheControlHeaderValue { NoCache = true };
-                using var resp = await Http.SendAsync(req).ConfigureAwait(false);
-                resp.EnsureSuccessStatusCode();
-                byte[] bytes = await resp.Content.ReadAsByteArrayAsync().ConfigureAwait(false);
-
-                if (_scenarioSha.TryGetValue(scriptName, out string expectedSha) && !string.IsNullOrEmpty(expectedSha) &&
-                    !string.Equals(Sha256BytesHex(bytes), expectedSha, StringComparison.OrdinalIgnoreCase))
-                {
-                    Log?.Warning($"[LilytransStore] Scenario SHA-256 mismatch ({scriptName}), skipping.");
-                    return;
+            try {
+                string expected,relPath;
+                lock(Gate) {
+                    if(!_scenarioSha.TryGetValue(scriptName,out expected))return;
+                    relPath=ResolveScenarioRelPath(scriptName);
                 }
-
-                string json = Encoding.UTF8.GetString(bytes);
-                var parsed = ParseScenarioJson(json);
-                if (parsed == null) return;
-
-                _scenarios[scriptName] = parsed;
-                string dst = Path.Combine(CacheDir, relPath.Replace('/', Path.DirectorySeparatorChar));
-                AtomicWriteBytes(dst, bytes);
-                if (Config.EnableDebugLog)
-                    Log?.Msg($"[LilytransStore] Fetched scenario '{scriptName}' ({parsed.Count} fragments) from CDN");
-            }
-            catch (Exception ex)
-            {
-                if (Config.EnableDebugLog)
-                    Log?.Warning($"[LilytransStore] Scenario CDN fetch failed ({scriptName}): {ex.Message}");
-            }
-            finally
-            {
-                _scenarioFetching.TryRemove(scriptName, out _);
-            }
+                var bytes=await Download(relPath,expected,SyncLifetime.Token);
+                var parsed=ParseScenarioJson(Encoding.UTF8.GetString(bytes));
+                if(parsed==null || parsed.Count==0)return;
+                lock(Gate) {
+                    if(!_scenarioSha.TryGetValue(scriptName,out var current) || current!=expected)return;
+                    AtomicWriteBytes(Path.Combine(CacheDir,relPath),bytes);
+                    _scenarios[scriptName]=parsed;
+                }
+            } catch(Exception ex) { Log?.Warning($"[LILY] scenario deferred ({ex.GetType().Name})"); }
+            finally { _scenarioFetching.TryRemove(scriptName,out _); }
         }
 
         public static string TranslateApiJson(string endpoint, string json)
+        { lock(Gate) return TranslateApiJsonCurrent(endpoint,json); }
+
+        private static string TranslateApiJsonCurrent(string endpoint, string json)
         {
             if (!Config.EnableApiTranslation || string.IsNullOrEmpty(endpoint) || string.IsNullOrEmpty(json))
                 return json;
@@ -865,7 +756,7 @@ namespace LilyMod
                 return json;
 
             // Fast pre-check when only wildcard ("*") rules apply: skip JSON parse if no wildcard root key exists in response
-            if (!hasExact && !HasAnyRootKey(json, _wildcardRootKeys))
+            if (!json.Contains("\\u") && !HasAnyRootKey(json, _roots.GetValueOrDefault(epKey,_wildcardRootKeys)))
                 return json;
 
             try
@@ -885,7 +776,7 @@ namespace LilyMod
                         if (map == null || map.Count == 0) continue;
                         string pathKey = kv.Key;
                         bool allowCross = IsCrossFallbackPath(pathKey);
-                        string[] segs = pathKey.Split('.');
+                        string[] segs = _paths[pathKey];
                         ApplyToPath(root, segs, 0, val =>
                         {
                             if (map.TryGetValue(val, out string ko))
@@ -923,11 +814,16 @@ namespace LilyMod
                         if (rule.CompiledRegex == null || rule.Paths == null) continue;
                         foreach (string pathPattern in rule.Paths)
                         {
-                            string[] segs = pathPattern.Split('.');
+                            string[] segs = _paths[pathPattern];
                             ApplyToPath(root, segs, 0, val =>
                             {
                                 string normalized = NormalizeFullWidthDigits(val);
-                                var m = rule.CompiledRegex.Match(normalized);
+                                if(epKey=="/gacha_index" && pathPattern.EndsWith(".banner_date") && normalized.Length<=60) {
+                                    var days=RxRemainDays.Match(normalized);
+                                    if(days.Success){changed=true;return days.Groups[1].Value+"일";}
+                                }
+                                Match m;
+                                try {m=rule.CompiledRegex.Match(normalized);}catch(RegexMatchTimeoutException){return null;}
                                 if (!m.Success) return null;
                                 string ko = FormatRegexTemplate(m, rule.KoFormat);
                                 if (!string.Equals(ko, val, StringComparison.Ordinal))
@@ -1359,11 +1255,13 @@ namespace LilyMod
                 {
                     if (prop.Value.ValueKind == JsonValueKind.String)
                         dict[prop.Name] = prop.Value.GetString();
+                    else throw new InvalidDataException("dictionary value");
                 }
             }
             catch (Exception ex)
             {
                 Log?.Warning($"[LilytransStore] Failed loading {Path.GetFileName(path)}: {ex.Message}");
+                throw;
             }
             return dict;
         }
@@ -1378,16 +1276,17 @@ namespace LilyMod
                 if (doc.RootElement.ValueKind != JsonValueKind.Object) return result;
                 foreach (var ep in doc.RootElement.EnumerateObject())
                 {
-                    if (ep.Value.ValueKind != JsonValueKind.Object) continue;
+                    if (ep.Value.ValueKind != JsonValueKind.Object) throw new InvalidDataException("api endpoint");
                     var pathMap = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
                     foreach (var jpPath in ep.Value.EnumerateObject())
                     {
-                        if (jpPath.Value.ValueKind != JsonValueKind.Object) continue;
+                        if (jpPath.Value.ValueKind != JsonValueKind.Object) throw new InvalidDataException("api field");
                         var trMap = new Dictionary<string, string>(StringComparer.Ordinal);
                         foreach (var kv in jpPath.Value.EnumerateObject())
                         {
                             if (kv.Value.ValueKind == JsonValueKind.String)
                                 trMap[kv.Name] = kv.Value.GetString();
+                            else throw new InvalidDataException("api value");
                         }
                         if (trMap.Count > 0) pathMap[jpPath.Name] = trMap;
                     }
@@ -1397,6 +1296,7 @@ namespace LilyMod
             catch (Exception ex)
             {
                 Log?.Warning($"[LilytransStore] Failed loading api_dict.json: {ex.Message}");
+                throw;
             }
             return result;
         }
@@ -1426,6 +1326,7 @@ namespace LilyMod
             catch (Exception ex)
             {
                 Log?.Warning($"[LilytransStore] Failed loading scenario_index.json: {ex.Message}");
+                throw;
             }
             return (paths, shas);
         }
@@ -1440,7 +1341,7 @@ namespace LilyMod
                 if (doc.RootElement.ValueKind != JsonValueKind.Array) return map;
                 foreach (var el in doc.RootElement.EnumerateArray())
                 {
-                    if (el.ValueKind != JsonValueKind.Object) continue;
+                    if (el.ValueKind != JsonValueKind.Object) throw new InvalidDataException("template");
                     var rule = new ApiTemplateRule
                     {
                         Id = el.TryGetProperty("id", out var id) ? id.GetString() : "",
@@ -1467,11 +1368,12 @@ namespace LilyMod
                             if (value.TryGetInt32(out int index)) indexes.Add(index);
                         rule.TranslateCaptures = indexes.ToArray();
                     }
+                    if (string.IsNullOrEmpty(rule.SourceRegex) || string.IsNullOrEmpty(rule.KoFormat))throw new InvalidDataException("template rule");
                     if (!string.IsNullOrEmpty(rule.SourceRegex))
                     {
                         rule.CompiledRegex = rule.Method == "UI"
                             ? new Regex(rule.SourceRegex, RegexOptions.Compiled, TimeSpan.FromMilliseconds(100))
-                            : new Regex(rule.SourceRegex, RegexOptions.Compiled);
+                            : new Regex(rule.SourceRegex, RegexOptions.Compiled, TimeSpan.FromMilliseconds(100));
                         string epKey = NormalizeEndpoint(rule.Endpoint);
                         if (!map.TryGetValue(epKey, out var bucket))
                         {
@@ -1485,11 +1387,15 @@ namespace LilyMod
             catch (Exception ex)
             {
                 Log?.Warning($"[LilytransStore] Failed loading api_templates.json: {ex.Message}");
+                throw;
             }
             return map;
         }
 
         public static bool ShouldTranslateApi(string endpoint)
+        { lock(Gate) return ShouldTranslateApiCurrent(endpoint); }
+
+        private static bool ShouldTranslateApiCurrent(string endpoint)
         {
             if (Config == null || !Config.EnableApiTranslation || string.IsNullOrEmpty(endpoint))
                 return false;

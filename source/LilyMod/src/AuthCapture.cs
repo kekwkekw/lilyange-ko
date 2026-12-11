@@ -58,7 +58,7 @@ namespace LilyMod
 
         public static bool ShouldCapture(string endpoint)
         {
-            if (LilytransStore.Config?.EnableAuthCapture != true || string.IsNullOrEmpty(endpoint))
+            if (LilytransStore.Config?.EnableAuthCapture != true || LilytransStore.Config.CaptureUntilUtc<=DateTime.UtcNow || string.IsNullOrEmpty(endpoint))
                 return false;
             if (IsBlockedEndpoint(endpoint)) return false;
             if (IsBroadMode())
@@ -212,8 +212,12 @@ namespace LilyMod
             {
                 Directory.CreateDirectory(CaptureDir);
                 string path = Path.Combine(CaptureDir, fileName);
-                if (!File.Exists(path))
-                    LilytransStore.AtomicWriteBytes(path, Encoding.UTF8.GetBytes(doc.ToJsonString()));
+                if (!File.Exists(path)) {
+                    var data=Encoding.UTF8.GetBytes(doc.ToJsonString());
+                    if(DateTime.UtcNow>=LilytransStore.Config.CaptureUntilUtc ||
+                        new DirectoryInfo(CaptureDir).EnumerateFiles().Sum(f=>f.Length)+data.Length>128L*1024*1024)return;
+                    LilytransStore.AtomicWriteBytes(path,data);
+                }
                 byte[] bytes = File.ReadAllBytes(path);
                 string manifestPath = Path.Combine(CaptureDir, "capture_manifest.json");
                 JsonObject manifest = File.Exists(manifestPath) ? JsonNode.Parse(File.ReadAllText(manifestPath)) as JsonObject : null;

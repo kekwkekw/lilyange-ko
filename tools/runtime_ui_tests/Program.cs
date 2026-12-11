@@ -11,6 +11,8 @@ void Check(string input,string expected) {
  results.Add(new{input,expected,actual,matched,pass});if(!pass)failures++;
 }
 Load(args[0]);
+Check("あと １２ 日","12일 남음");
+Check("あと{0}日",null);
 Check("魔獣ヨーウィーからの挑戦状！1","마수 요위의 도전장! 1");
 Check("魔獣ヨーウィーからの挑戦状！2","마수 요위의 도전장! 2");
 Check("魔獣ヨーウィーからの挑戦状！１２３","마수 요위의 도전장! 123");
@@ -118,8 +120,9 @@ if (args.Length > 3) {
 string fixture=Path.Combine(Path.GetTempPath(),"lily-ui-tests-"+Guid.NewGuid().ToString("N"));
 string core=Path.Combine(fixture,"translations","ko");Directory.CreateDirectory(core);
 void Save(string name,object value)=>File.WriteAllText(Path.Combine(core,name),JsonSerializer.Serialize(value));
-Save("ui.json",new Dictionary<string,string>());Save("names.json",new Dictionary<string,string>());
-Save("api_dict.json",new Dictionary<string,object>());Save("scenario_index.json",new Dictionary<string,object>());
+Save("ui.json",new { sentinel="ok" });Save("names.json",new { sentinel="ok" });
+Save("api_dict.json",new { sentinel=new{label=new{sentinel="ok"}} });
+Save("scenario_index.json",new{sentinel=new{path="translations/ko/scenarios/test/sentinel.json",sha256=new string('0',64)}});
 var rules=new object[]{
  new{id="ui_confirm_story_unlock",endpoint="/__ui",method="UI",paths=new[]{"*"},source_regex="^「(.{1,300})」を解放しますか？$",ko_format="「{0}」 개방할까요?",translate_captures=new[]{0}},
  new{id="title_stem_test",endpoint="/story_index",paths=new[]{"titles[*]"},source_regex="^(?!確認済の物語2$)確認済の物語([0-9]+)$",ko_format="검수한 이야기 {0}"},
@@ -143,4 +146,10 @@ Console.WriteLine(output);if(args.Length>1)File.WriteAllText(args[1],output);Env
 
 namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
 namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
-namespace LilyMod { public static class ImagePatch { public static void LoadFromDisk(string s){} public static Task<bool> PrepareFromCdnAsync(System.Net.Http.HttpClient h,string b,string c,string d,CancellationToken cancellationToken=default)=>Task.FromResult(false); } }
+namespace LilyMod {
+ public class ImageEntry { public string File,Sha256; }
+ public static class ImagePatch {
+    public static bool LoadFromDisk(string s)=>false;
+    public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
+ }
+}

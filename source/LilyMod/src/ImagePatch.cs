@@ -32,11 +32,11 @@ namespace LilyMod
 
     public static class ImagePatch
     {
-        private static readonly Dictionary<string, byte[]> Payloads = new(StringComparer.Ordinal);
+        private static readonly Dictionary<string, (string path,string sha)> Payloads = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Texture2D> Textures = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Sprite> Sprites = new(StringComparer.Ordinal);
         private static readonly Dictionary<int, Sprite> HitSources = new();
-        private static readonly HashSet<int> OwnObjects = new();
+        private static bool shapeHook;
         private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
         private static readonly HashSet<string> UrlMisses = new(StringComparer.Ordinal);
         private static string LoadedCatalogSha;
@@ -57,9 +57,12 @@ namespace LilyMod
                 if (setOverride != null)
                     harmony.Patch(setOverride, prefix: new HarmonyMethod(typeof(ImagePatch), nameof(SetSpritePrefix)));
 
+                try {
                 harmony.Patch(AccessTools.Method(typeof(Il2Cpp.ButtonShape), "IsRaycastLocationValid"),
                     prefix: new HarmonyMethod(typeof(ImagePatch), nameof(ButtonShapePrefix)),
                     finalizer: new HarmonyMethod(typeof(ImagePatch), nameof(ButtonShapeFinalizer)));
+                shapeHook=true;
+                } catch { LilytransStore.Log?.Warning("[LILY-IMG] Shape hook unavailable. Keeping original sprites."); }
 
                 var imgEnable = AccessTools.Method(typeof(Image), "OnEnable");
                 if (imgEnable != null)
@@ -142,119 +145,30 @@ namespace LilyMod
             return entries;
         }
 
-        public static async Task<bool> PrepareFromCdnAsync(HttpClient client, string baseUrl, string localKoDir, string expectedCatalogSha, CancellationToken cancellationToken = default)
+        public static bool LoadFromDisk(string koDir)
         {
-            if (string.IsNullOrWhiteSpace(baseUrl) || string.IsNullOrWhiteSpace(expectedCatalogSha))
-                return false;
-
-            string catalogPath = Path.Combine(localKoDir, "images.json");
-            try
-            {
-                string json = File.Exists(catalogPath) ? File.ReadAllText(catalogPath, Encoding.UTF8) : null;
-                if (json == null || !string.Equals(LilytransStore.Sha256FileHex(catalogPath), expectedCatalogSha, StringComparison.OrdinalIgnoreCase))
-                {
-                    using var req = new HttpRequestMessage(
-                        HttpMethod.Get,
-                        $"{baseUrl.TrimEnd('/')}/translations/ko/images.json?sha={Uri.EscapeDataString(expectedCatalogSha)}");
-                    req.Headers.CacheControl = new CacheControlHeaderValue { NoCache = true };
-                    using var resp = await client.SendAsync(req, cancellationToken).ConfigureAwait(false);
-                    resp.EnsureSuccessStatusCode();
-                    byte[] raw = await resp.Content.ReadAsByteArrayAsync(cancellationToken).ConfigureAwait(false);
-                    if (!string.Equals(LilytransStore.Sha256BytesHex(raw), expectedCatalogSha, StringComparison.OrdinalIgnoreCase))
-                    {
-                        LilytransStore.Log?.Warning("[LILY-IMG] images.json SHA-256 mismatch, skipping.");
-                        return false;
-                    }
-                    LilytransStore.AtomicWriteBytes(catalogPath, raw);
-                    json = Encoding.UTF8.GetString(raw);
-                }
-
-                var entries = ParseCatalog(json);
-                if (entries.Count == 0)
-                {
-                    // An explicitly empty catalog is valid; malformed/nonempty catalogs are not.
-                    using var document = JsonDocument.Parse(json);
-                    if (!document.RootElement.TryGetProperty("images", out var images)) return false;
-                    return images.ValueKind == JsonValueKind.Array ? images.GetArrayLength() == 0 :
-                        images.ValueKind == JsonValueKind.Object && !images.EnumerateObject().Any();
-                }
-                int failures = 0;
-
-                await Parallel.ForEachAsync(
-                    entries.GroupBy(e => e.File),
-                    new ParallelOptions { MaxDegreeOfParallelism = 10, CancellationToken = cancellationToken },
-                    async (group, ct) =>
-                    {
-                        var entry = group.First();
-                        string dst = Path.Combine(localKoDir, entry.File.Replace('/', Path.DirectorySeparatorChar));
-                        if (File.Exists(dst) && !string.IsNullOrEmpty(entry.Sha256) &&
-                            string.Equals(LilytransStore.Sha256FileHex(dst), entry.Sha256, StringComparison.OrdinalIgnoreCase))
-                        {
-                            return;
-                        }
-                        using var req = new HttpRequestMessage(
-                            HttpMethod.Get,
-                            $"{baseUrl.TrimEnd('/')}/translations/ko/{entry.File}?sha={Uri.EscapeDataString(entry.Sha256 ?? "")}");
-                        req.Headers.CacheControl = new CacheControlHeaderValue { NoCache = true };
-                        using var resp = await client.SendAsync(req, ct).ConfigureAwait(false);
-                        resp.EnsureSuccessStatusCode();
-                        byte[] bytes = await resp.Content.ReadAsByteArrayAsync(ct).ConfigureAwait(false);
-                        if (!string.IsNullOrEmpty(entry.Sha256) &&
-                            !string.Equals(LilytransStore.Sha256BytesHex(bytes), entry.Sha256, StringComparison.OrdinalIgnoreCase))
-                        {
-                            LilytransStore.Log?.Warning($"[LILY-IMG] SHA-256 mismatch for {entry.File}, retry required.");
-                            Interlocked.Increment(ref failures);
-                            return;
-                        }
-                        LilytransStore.AtomicWriteBytes(dst, bytes);
-                    }).ConfigureAwait(false);
-
-                return failures == 0;
+            var catalog=Path.Combine(koDir,"images.json");
+            var hash=LilytransStore.Sha256FileHex(catalog);
+            var entries=LilytransStore.CheckedImages(File.ReadAllText(catalog));
+            var ready=new Dictionary<string,(string path,string sha)>(StringComparer.Ordinal);
+            foreach(var e in entries) {
+                var file=LilytransStore.ImageFile(koDir,e);
+                if(!File.Exists(file))return false;
+                ready[e.Key]=(file,e.Sha256);
+                if(!string.IsNullOrEmpty(e.Url))ready[UrlKey(e.Url)]=(file,e.Sha256);
             }
-            catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { throw; }
-            catch (Exception ex)
-            {
-                LilytransStore.Log?.Warning($"[LILY-IMG] PrepareFromCdnAsync failed: {ex.Message}");
-                return false;
+            if(hash!=LoadedCatalogSha) {
+                foreach(var key in Sprites.Keys.Where(x=>Sprites[x]==null).ToArray())Sprites.Remove(key);
+                foreach(var key in Textures.Keys.Where(x=>Textures[x]==null).ToArray())Textures.Remove(key);
+                foreach(var key in HitSources.Keys.Where(x=>HitSources[x]==null).ToArray())HitSources.Remove(key);
             }
-        }
-
-        public static void LoadFromDisk(string koDir)
-        {
-            string catalogPath = Path.Combine(koDir, "images.json");
-            if (!File.Exists(catalogPath)) return;
-            try
-            {
-                string catalogSha = LilytransStore.Sha256FileHex(catalogPath);
-                if (catalogSha == LoadedCatalogSha) return;
-                Payloads.Clear();
-                PhraseGroups.Clear();
-                // Existing UI references stay valid until refreshed; new lookups use new pixels.
-                Textures.Clear();
-                Sprites.Clear();
-                var entries = ParseCatalog(File.ReadAllText(catalogPath, Encoding.UTF8));
-                bool complete = true;
-                foreach (var entry in entries)
-                {
-                    string file = Path.Combine(koDir, entry.File.Replace('/', Path.DirectorySeparatorChar));
-                    if (!File.Exists(file)) { complete = false; continue; }
-                    byte[] bytes = File.ReadAllBytes(file);
-                    if (!string.IsNullOrEmpty(entry.Sha256) &&
-                        !string.Equals(LilytransStore.Sha256BytesHex(bytes), entry.Sha256, StringComparison.OrdinalIgnoreCase))
-                        { complete = false; continue; }
-                    Payloads[entry.Key] = bytes;
-                    if (entry.Kind == "phrase" && entry.Children?.Length > 0 && entry.Bounds?.Length == 4)
-                        PhraseGroups[entry.Name] = entry;
-                    if (!string.IsNullOrEmpty(entry.Url)) Payloads[UrlKey(entry.Url)] = bytes;
-                }
-                LoadedCatalogSha = complete ? catalogSha : null;
-                if (Payloads.Count > 0)
-                    LilytransStore.Log?.Msg($"[LILY-IMG] Ready: {Payloads.Count} verified replacement images.");
-            }
-            catch (Exception ex)
-            {
-                LilytransStore.Log?.Warning($"[LILY-IMG] LoadFromDisk failed: {ex.Message}");
-            }
+            Payloads.Clear();PhraseGroups.Clear();
+            foreach(var kv in ready)Payloads[kv.Key]=kv.Value;
+            foreach(var e in entries)
+                if(e.Kind=="phrase" && e.Children?.Length>0 && e.Bounds?.Length==4)PhraseGroups[e.Name]=e;
+            LoadedCatalogSha=hash;
+            LilytransStore.Log?.Msg($"[LILY-IMG] Active: {entries.Count} bindings {hash}");
+            return true;
         }
 
         public static void RefreshActiveImages()
@@ -275,8 +189,14 @@ namespace LilyMod
 
         private static Texture2D LoadTexture(string key)
         {
-            if (Textures.TryGetValue(key, out var cached) && cached != null) return cached;
-            if (!Payloads.TryGetValue(key, out var bytes)) return null;
+            if(!Payloads.TryGetValue(key,out var item))return null;
+            string identity=key+"#"+item.sha;
+            if(Textures.TryGetValue(identity,out var cached) && cached!=null)return cached;
+            byte[] bytes;
+            try {
+                bytes=File.ReadAllBytes(item.path);
+                if(LilytransStore.Sha256BytesHex(bytes)!=item.sha)return null;
+            } catch {return null;}
 
             var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
             if (!ImageConversion.LoadImage(tex, bytes, true))
@@ -289,10 +209,9 @@ namespace LilyMod
             tex.filterMode = FilterMode.Bilinear;
             tex.wrapMode = TextureWrapMode.Clamp;
             Object.DontDestroyOnLoad(tex);
-            Textures[key] = tex;
-            OwnObjects.Add(tex.GetInstanceID());
+            Textures[identity] = tex;
             if (AppliedKeys.Count < 30 && AppliedKeys.Add(key))
-                LilytransStore.Log?.Msg($"[LILY-IMG] Applied {key}");
+                LilytransStore.Log?.Msg($"[LILY-IMG] Applied {key.Split('?')[0]}");
             return tex;
         }
 
@@ -360,7 +279,7 @@ namespace LilyMod
                 }
                 if (result == null && url.IndexOf("/img/", StringComparison.OrdinalIgnoreCase) >= 0 &&
                     UrlMisses.Count < 40 && UrlMisses.Add(key))
-                    LilytransStore.Log?.Msg($"[LILY-IMG] URL miss: {url}");
+                    LilytransStore.Log?.Msg($"[LILY-IMG] URL miss: {LilytransStore.Sha256Hex(key)[..12]}");
                 return result;
             }
             catch (Exception ex)
@@ -375,7 +294,7 @@ namespace LilyMod
             if (__1 == null) return true;
             var replacement = UrlReplacement(__0);
             if (replacement == null) return true;
-            __1.Invoke(replacement);
+            try {__1.Invoke(replacement);} catch {LilytransStore.Log?.Warning("[LILY-IMG] completion callback failed");}
             return false;
         }
 
@@ -384,7 +303,7 @@ namespace LilyMod
             if (__1 == null) return true;
             var replacement = UrlReplacement(__0);
             if (replacement == null) return true;
-            __1.Invoke(replacement);
+            try {__1.Invoke(replacement);} catch {LilytransStore.Log?.Warning("[LILY-IMG] completion callback failed");}
             return false;
         }
 
@@ -411,8 +330,9 @@ namespace LilyMod
                 var image = __0.GetComponent<Image>();
                 if (image != null)
                 {
-                    var original = image.sprite;
-                    string spriteKey = replacement.name + ":full:" + (original != null ? original.GetInstanceID() : 0);
+                    var original = HitSource(image.sprite);
+                    if(!shapeHook && original!=null)return true;
+                    string spriteKey = replacement.GetInstanceID() + ":full:" + (original != null ? original.GetInstanceID() : 0);
                     if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
                     {
                         sprite = original != null ? CreateReplacementSprite(original, replacement) : Sprite.Create(
@@ -422,7 +342,6 @@ namespace LilyMod
                         sprite.name = replacement.name;
                         Object.DontDestroyOnLoad(sprite);
                         Sprites[spriteKey] = sprite;
-                        OwnObjects.Add(sprite.GetInstanceID());
                     }
                     image.sprite = sprite;
                     applied = true;
@@ -431,8 +350,8 @@ namespace LilyMod
                 var renderer = __0.GetComponent<SpriteRenderer>();
                 if (renderer != null)
                 {
-                    var original = renderer.sprite;
-                    string spriteKey = replacement.name + ":renderer:" + (original != null ? original.GetInstanceID() : 0);
+                    var original = HitSource(renderer.sprite);
+                    string spriteKey = replacement.GetInstanceID() + ":renderer:" + (original != null ? original.GetInstanceID() : 0);
                     if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
                     {
                         sprite = original != null ? CreateReplacementSprite(original, replacement) : Sprite.Create(
@@ -442,7 +361,6 @@ namespace LilyMod
                         sprite.name = replacement.name;
                         Object.DontDestroyOnLoad(sprite);
                         Sprites[spriteKey] = sprite;
-                        OwnObjects.Add(sprite.GetInstanceID());
                     }
                     renderer.sprite = sprite;
                     applied = true;
@@ -450,11 +368,11 @@ namespace LilyMod
 
                 if (!applied)
                 {
-                    LilytransStore.Log?.Warning($"[LILY-IMG] LoadTexture target has no supported renderer: {__0.name} ({__1})");
+                    LilytransStore.Log?.Warning($"[LILY-IMG] LoadTexture target has no supported renderer");
                     return true;
                 }
 
-                __2?.Invoke();
+                try { __2?.Invoke(); } catch { LilytransStore.Log?.Warning("[LILY-IMG] completion callback failed"); }
                 return false;
             }
             catch (Exception ex)
@@ -466,14 +384,15 @@ namespace LilyMod
 
         private static Sprite TranslateSprite(Sprite original)
         {
-            if (original == null) return original;
+            if (original == null || !shapeHook) return original;
             var rect = original.rect;
             string sourceName = original.name ?? "";
             if (sourceName.StartsWith("LilyMod:", StringComparison.Ordinal)) sourceName = sourceName.Substring(8);
             string textureName = original.texture != null ? original.texture.name : "";
             string key = textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
                 ? textureName.Substring(8) : $"sprite:{sourceName}:{(int)rect.width}x{(int)rect.height}";
-            string spriteKey = $"{key}:{original.GetInstanceID()}";
+            if(!Payloads.TryGetValue(key,out var asset))return original;
+            string spriteKey = $"{key}:{asset.sha}:{HitSource(original).GetInstanceID()}";
             if (Sprites.TryGetValue(spriteKey, out var cached) && cached != null) return cached;
             var tex = LoadTexture(key);
             if (tex == null) return original;
@@ -482,7 +401,6 @@ namespace LilyMod
             sprite.name = "LilyMod:" + sourceName;
             Object.DontDestroyOnLoad(sprite);
             Sprites[spriteKey] = sprite;
-            OwnObjects.Add(sprite.GetInstanceID());
             return sprite;
         }
 
@@ -614,12 +532,11 @@ namespace LilyMod
             if (image == null) return;
             if (image.sprite == null || image.sprite.texture != texture)
             {
-                if (!Sprites.TryGetValue(entry.Key, out var sprite) || sprite == null)
+                if (!Sprites.TryGetValue(entry.Key+entry.Sha256, out var sprite) || sprite == null)
                 {
                     sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(0.5f, 0.5f));
                     sprite.name = "LilyMod:" + entry.Name;
-                    Sprites[entry.Key] = sprite;
-                    OwnObjects.Add(sprite.GetInstanceID());
+                    Sprites[entry.Key+entry.Sha256] = sprite;
                 }
                 image.sprite = sprite;
             }

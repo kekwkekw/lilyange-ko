@@ -4,7 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.5.16", "LilyAndroid")]
+[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.6.1", "LilyAndroid")]
 [assembly: MelonGame]
 
 namespace LilyMod
@@ -34,7 +34,7 @@ namespace LilyMod
                     UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
                 if (LilytransStore.Config.EnableAuthCapture)
                     Log.Msg($"[LILY-CAPTURE] Sanitized auth capture ENABLED (mode={LilytransStore.Config.CaptureMode}) -> {AuthCapture.CaptureDir}");
-                Log.Msg("[LILY] Initialization complete (v0.5.16).");
+                Log.Msg("[LILY] Initialization complete (v0.6.1).");
             }
             catch (Exception ex)
             {
@@ -58,6 +58,10 @@ namespace LilyMod
 
         public override void OnUpdate()
         {
+            if(LilytransStore.PendingUiReload) {
+                LilytransStore.PendingUiReload=false;
+                try {UiTextPatch.RefreshLabels();}catch(Exception e){Log?.Warning("[LILY] refresh: "+e.GetType().Name);}
+            }
             if (LilytransStore.PendingFontReload)
             {
                 LilytransStore.PendingFontReload = false;
@@ -70,7 +74,7 @@ namespace LilyMod
                 LilytransStore.PendingImageReload = false;
                 try
                 {
-                    ImagePatch.LoadFromDisk(System.IO.Path.Combine(LilytransStore.CacheDir, "translations", "ko"));
+                    ImagePatch.LoadFromDisk(System.IO.Path.Combine(LilytransStore.ImageRoot, "translations", "ko"));
                     ImagePatch.RefreshActiveImages();
                 }
                 catch (Exception ex) { Log?.Warning($"[LILY] Hot image reload failed: {ex.Message}"); }
@@ -80,7 +84,8 @@ namespace LilyMod
             if (_configPollCounter >= 120)
             {
                 _configPollCounter = 0;
-                UiInspection.PollRequest();
+                LilytransStore.TickSync();
+                if (LilytransStore.Config.EnableDebugLog) UiInspection.PollRequest();
                 if (LilytransStore.TryReloadConfigIfChanged())
                 {
                     if (LilytransStore.Config.TargetFrameRate > 0)
@@ -104,7 +109,7 @@ namespace LilyMod
     {
         private static int _naniLogCount;
         private static string _cachedPlayerName;
-        private static DateTime _lastPlayerNameCheck = DateTime.MinValue;
+
 
         public static void Apply(HarmonyLib.Harmony harmony)
         {
@@ -134,25 +139,16 @@ namespace LilyMod
                 new[] { typeof(string), typeof(string) }, nameof(CustomVarSetPrefix), null);
         }
 
-        private static void UserDataSetNamePrefix(string value)
+        private static void UserDataSetNamePrefix(string __0)
         {
-            if (!string.IsNullOrWhiteSpace(value))
-            {
-                _cachedPlayerName = value.Trim();
-                LilyModCore.Log?.Msg($"[LILY-NANI] Captured player name from UserDataModel: '{_cachedPlayerName}'");
-            }
+            _cachedPlayerName=__0?.Trim() ?? "";
         }
 
-        private static void CustomVarSetPrefix(string name, string value)
+        private static void CustomVarSetPrefix(string __0,string __1)
         {
-            if (string.IsNullOrEmpty(name) || string.IsNullOrWhiteSpace(value)) return;
-            if (name.IndexOf("name", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                name.IndexOf("player", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                name.IndexOf("user", StringComparison.OrdinalIgnoreCase) >= 0)
-            {
-                _cachedPlayerName = value.Trim();
-                LilyModCore.Log?.Msg($"[LILY-NANI] Captured player name from CustomVar '{name}': '{_cachedPlayerName}'");
-            }
+            if(string.IsNullOrWhiteSpace(__1))return;
+            if(__0 is "G_PlayerName" or "playerName" or "player_name" or "PlayerName" or "user_name" or "userName")
+                _cachedPlayerName=__1.Trim();
         }
 
         private static void PatchSafe(HarmonyLib.Harmony harmony, string typeName, string methodName,
@@ -247,7 +243,7 @@ namespace LilyMod
                         if (_naniLogCount < LilytransStore.Config.MaxDebugLogs)
                         {
                             _naniLogCount++;
-                            LilyModCore.Log?.Msg($"[LILY-NANI] [{scriptName}:{lineIndex}:{inlineIndex}] -> {ko}");
+                            LilyModCore.Log?.Msg($"[LILY-NANI] [{scriptName}:{lineIndex}:{inlineIndex}] translated");
                         }
                     }
                 }
@@ -278,8 +274,7 @@ namespace LilyMod
                     }
                 }
 
-                if (!string.IsNullOrEmpty(actorId) && LilytransStore.TryTranslateName(actorId, out var aKo))
-                    actorId = aKo;
+
             }
             catch (Exception ex)
             {
@@ -307,18 +302,15 @@ namespace LilyMod
             catch { }
         }
 
-        private static void AddChoiceButtonPrefix(object __0)
+        private static void AddChoiceButtonPrefix(ref Il2CppNaninovel.ChoiceState __0)
         {
-            try
-            {
-                if (__0 == null) return;
-                var prop = __0.GetType().GetProperty("Summary", BindingFlags.Public | BindingFlags.Instance);
-                if (prop == null || !prop.CanRead || !prop.CanWrite) return;
-                var summary = prop.GetValue(__0) as string;
-                if (!string.IsNullOrEmpty(summary) && LilytransStore.TryTranslateUi(summary, out var ko))
-                    prop.SetValue(__0, ko);
-            }
-            catch { }
+            try {
+                var choice=__0;
+                if(LilytransStore.TryTranslateUi(choice.Summary,out var ko)) {
+                    choice.summary=ko;
+                    __0=choice;
+                }
+            } catch { }
         }
 
         private static void ReadPlaybackSpot(object command, out string scriptName, out int lineIndex, out int inlineIndex)
@@ -355,33 +347,7 @@ namespace LilyMod
 
         internal static string GetCachedPlayerName() => _cachedPlayerName ?? "";
 
-        private static string GetPlayerNameSafe()
-        {
-            if (_cachedPlayerName != null && (DateTime.UtcNow - _lastPlayerNameCheck).TotalSeconds < 5)
-                return _cachedPlayerName;
-
-            _lastPlayerNameCheck = DateTime.UtcNow;
-            try
-            {
-                var udmType = AccessTools.TypeByName("Il2Cpp.UserDataModel");
-                var instProp = udmType?.GetProperty("Instance", BindingFlags.Public | BindingFlags.Static);
-                var inst = instProp?.GetValue(null);
-                if (inst != null)
-                {
-                    var nameProp = udmType.GetProperty("PlayerName", BindingFlags.Public | BindingFlags.Instance)
-                                ?? udmType.GetProperty("UserName", BindingFlags.Public | BindingFlags.Instance);
-                    var val = nameProp?.GetValue(inst) as string;
-                    if (!string.IsNullOrEmpty(val))
-                    {
-                        _cachedPlayerName = val;
-                        return _cachedPlayerName;
-                    }
-                }
-            }
-            catch { }
-
-            return _cachedPlayerName ?? "";
-        }
+        private static string GetPlayerNameSafe() => GetCachedPlayerName();
     }
 
     public static class NetworkApiPatch
@@ -465,12 +431,12 @@ namespace LilyMod
         {
             try
             {
-                if (onSuccess == null || string.IsNullOrEmpty(url)) return;
+                if (onSuccess == null || string.IsNullOrEmpty(url) || !AuthCapture.IsGameRequest(url)) return;
                 string ep = ExtractEndpoint(url);
                 if (IsBlockedEndpoint(ep)) return;
 
                 bool shouldTranslate = !IsTranslationBlockedEndpoint(ep) && LilytransStore.ShouldTranslateApi(ep);
-                bool shouldCapture = AuthCapture.IsGameRequest(url) && AuthCapture.ShouldCapture(ep);
+                bool shouldCapture = AuthCapture.ShouldCapture(ep);
                 if (!shouldTranslate && !shouldCapture) return;
 
                 System.Collections.Generic.Dictionary<string,string> captureSelectors = null;

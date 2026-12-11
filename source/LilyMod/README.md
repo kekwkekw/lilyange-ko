@@ -1,6 +1,6 @@
-# LilyMod Android 0.5.16
+# LilyMod Android 0.6.1
 
-Requires .NET 10 SDK, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
+Requires the .NET 10 SDK, Python 3.10+ on PATH as `python`, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
 
 ```powershell
 dotnet build LilyMod.Android.csproj -c Release -p:LemonNet6=<loader-net6-directory> -p:InteropDir=<generated-interop-directory>
@@ -10,11 +10,21 @@ The result is `bin/Release/net10.0/LilyMod.dll`. Back up the installed DLL/confi
 
 For online updates, `UserData/LilyMod/config.json` should use `CdnBaseUrl=https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main`. An existing `UserData/LilyMod/cdn/` directory is an intentional local override; archive it outside that path when restoring normal CDN operation. Cached translations remain usable on a network failure.
 
+### Data and update behavior in 0.6.1
+
+Build from a full checkout. The build runs `src/build_seed.py` against the checked-out `manifest.json`, core dictionaries and scenario files. The DLL includes this verified offline snapshot. Rebuilding the same code with a newer CDN snapshot can change its hash. Preserve the original artifact when a particular binary hash is required.
+
+The mod checks for updates at startup and every 20 minutes while running. It activates core data and images independently, reuses verified cache files and keeps a previous generation for recovery. A valid local `cdn/` override disables remote sync. `translation-status.json` under `UserData/LilyMod/` records the running version and sync status. `src/gacha_titles.json` only supplements the two pre-update dictionary hashes recorded in that file. Subsequent dictionaries take precedence, including removals.
+
+The release handles `G_PlayerName` and updates the writable choice summary. Capture is off by default. Developer capture also requires a future `CaptureUntilUtc` time within eight hours of loading the configuration.
+
+### Earlier releases
+
 0.5.11 separates newly published CDN files from stale shared-cache responses by adding a run nonce to the manifest request and the expected SHA-256 to catalog and payload requests. 0.5.13 also covers the game's `LoadTexture(GameObject, url, Action, dummyPath)` image path and falls back from revision-suffixed image URLs (for example `?2606161000`) to the canonical URL catalog key. Exact revision-specific entries still take precedence. Existing endpoint/path mappings, response hash checks, and scenario source guards remain in effect.
 
 UI templates may opt in to translating captured labels with `translate_captures: [0]`, where zero refers to `{0}` / regex group 1. The unlock templates use this for known story and quest titles. The runtime resolves exact registered labels and unambiguous numeric title rules without recursively applying label templates. Unknown, withheld, or conflicting titles retain the original whole message. Older clients ignore this optional field, so the captured-title fix requires the rebuilt `LilyMod.dll` as well as the regenerated CDN templates.
 
-Run the isolated runtime regression checks with the .NET 9 SDK or later:
+Run the isolated runtime regression checks with the .NET 10 SDK:
 
 ```powershell
 dotnet run --project ../../tools/runtime_ui_tests/RuntimeUiTests.csproj -- <repository-or-generated-cdn-root> <result-json>
@@ -32,4 +42,4 @@ The prebuilt bridge is embedded automatically. To rebuild it after Java source c
 
 See `docs/RESIDUAL_COMPLETION_20261202_KO.md` for the 12-group completion and remaining boundaries.
 
-0.5.16 retries an incomplete CDN startup sync up to three times at 30-second intervals. Core/image hash mismatches and image download failures prevent completion; shutdown cancels pending work. Previously verified cache remains available during network recovery.
+0.5.16 introduced up to three retries at 30-second intervals for incomplete startup syncs. Shutdown cancels pending work.

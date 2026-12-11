@@ -61,4 +61,10 @@ class Program {
 }
 namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
 namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
-namespace LilyMod { public static class ImagePatch { public static void LoadFromDisk(string s){} public static Task<bool> PrepareFromCdnAsync(System.Net.Http.HttpClient h,string b,string c,string d)=>Task.FromResult(false); } }
+namespace LilyMod {
+ public class ImageEntry { public string File,Sha256; }
+ public static class ImagePatch {
+    public static bool LoadFromDisk(string s)=>false;
+    public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
+ }
+}
