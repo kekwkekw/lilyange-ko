@@ -18,6 +18,8 @@ def inventory(root):
 
 def queue(root, delta, out):
     """Keep all route contexts, but request translation only once per exact source."""
+    terms=c.ko_terms.Terms(root)
+    terms.export(out)
     groups = {}; counts = Counter()
     dispositions = {}; scenario_dispositions = {}
     policy = root/'review/asset_dispositions.json'
@@ -41,6 +43,9 @@ def queue(root, delta, out):
         if reason not in group['reasons']: group['reasons'].append(reason)
         group['contexts'].append({k:v for k,v in row.items() if k not in ('source_jp','source_sha256')})
     values = sorted(groups.values(), key=lambda x:x['source_sha256'])
+    for row in values:
+        if row['requires_translation_review']:
+            row['term_hints']=terms.hints(row['source_jp'])
     c.jsonlines(out/'pending_sources.jsonl', values)
     c.jsonlines(out/'translation_queue.jsonl', [x for x in values if x['requires_translation_review']])
     scenario = delta/'scenario_pending.jsonl'

@@ -16,6 +16,7 @@ def connect(root,out,apply=False,extra_observations=None):
         if o['category']!='scenarios' and o['record_id'] not in known:
             observations.append(c.recover_record(o,None,{},{}));known.add(o['record_id'])
     held=c.withheld_sources(root);by_source=defaultdict(list)
+    eligible=c.ko_terms.allowed_ids(entries,held)
     for rel,e in entries.values():
         if e['publication']=='publish' and e['review_status'] in ('accepted','project_provisional','published_baseline'):
             by_source[e['source_sha256']].append((rel,e))
@@ -34,7 +35,7 @@ def connect(root,out,apply=False,extra_observations=None):
             if sid in held:options=[];reason='withheld_source'
             else:
                 all_options=by_source[sid]
-                options=[(rel,e) for rel,e in all_options if rel.split('/')[3] in s['domains'] and e['field_role'] in s['roles']]
+                options=[(rel,e) for rel,e in all_options if e['entry_id'] in eligible and rel.split('/')[3] in s['domains'] and e['field_role'] in s['roles']]
                 reason='no_approved_translation'
                 if len({e['translation_ko'] for _,e in all_options})>1:options=[];reason='context_conflict'
             for target in rule['targets']:

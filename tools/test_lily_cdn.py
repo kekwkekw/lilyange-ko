@@ -20,6 +20,34 @@ class AuthoringTest(unittest.TestCase):
   c.write(self.root/'bindings/runtime_layout.json',{'assets':[],'base_manifest':{'core':core,'stats':{}}})
   c.write(self.root/'policy/field_roles.json',[['/character_ability_info','ult_list[*].ability_set1.name','skills'],['/character_book_index','characters_book[*].ult_group.ability_set1.name','skills']])
  def tearDown(self):self.tmp.cleanup()
+ def test_published_text_can_display_without_authorizing_reuse(self):
+  from observed_text_routes import approved_index, numeric_bases
+  for status in ('project_provisional','published_baseline'):
+   e=dict(self.entry,review_status=status,source_jp='追撃1',translation_ko='추격 1',source_sha256=c.digest('追撃1'.encode()))
+   e['protected_format']=c.protected(e['translation_ko'])
+   c.write(self.root/self.rel,{'entries':[e]})
+   c.compile_cdn(self.root,self.base/status)
+   self.assertEqual(c.read(self.base/status/'translations/ko/ui.json')['追撃1'],'추격 1')
+   index,choose,_=approved_index(self.root,{'one':(self.rel,e)})
+   self.assertIsNone(choose('追撃1'))
+   self.assertIsNone(numeric_bases(index,choose)('追撃'))
+   self.assertNotIn('追撃1',c.ko_terms.approved_pairs(self.root))
+ def test_unconfirmed_difference_vetoes_new_route(self):
+  entries={'one':(self.rel,self.entry),'two':(self.rel,dict(self.entry,review_status='project_provisional',translation_ko='연격'))}
+  self.assertFalse(c.ko_terms.allowed_ids(entries,set()))
+  entries['two'][1]['translation_ko']='추격'
+  self.assertEqual(c.ko_terms.allowed_ids(entries,set()),{'one'})
+  self.assertFalse(c.ko_terms.allowed_ids(entries,{self.entry['source_sha256']}))
+ def test_korean_terms_across_routes(self):
+  terms=c.ko_terms.Terms(Path(__file__).resolve().parents[1])
+  for jp,ko in [('シュー(星冠)','슈(별왕관)'),('新キャラ(星冠)','새 캐릭터(왕관)'),('トーリ(ひな祭り)','토리(히나마쓰리)'),('親愛度','친애도'),('ぷにチャ','푸니챠'),('ルナフォース','루나포스'),('','상한을 2150로 설정'),('','레벨을 15으로 올리기')]:
+   with self.subTest(ko=ko):self.assertTrue(terms.issues(jp,ko))
+  for jp,ko in [('シュー(星冠)','슈(성관)'),('トーリ(ひな祭り)','토리(히나마츠리)'),('好感度','호감도'),('','레벨을 15로 올리기'),('','2150으로 설정'),('','1로 설정'),('','별의 관리자')]:
+   self.assertFalse(terms.issues(jp,ko))
+  self.assertEqual(terms.hints('機械士殿','ダリア')['機械士殿'],'기계사 공')
+  self.assertNotIn('機械士殿',terms.hints('機械士殿','other'))
+  self.assertFalse(terms.issues('','루나포스',image='5aef5423ff29'))
+  self.assertTrue(terms.issues('','루나포스',image='new'))
  def test_scoped_image_groups_require_distinct_complete_paths(self):
   import base64
   from lily_images import compile_images

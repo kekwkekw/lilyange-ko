@@ -27,8 +27,9 @@ def eligible_records(root,records):
 def approved_index(root,entries):
     import lily_cdn as c
     held=c.withheld_sources(root);index=defaultdict(list)
-    for rel,e in entries.values():
-        if e['publication']=='publish' and e['review_status'] in ('accepted','project_provisional','published_baseline') and e['source_sha256'] not in held:
+    eligible=c.ko_terms.allowed_ids(entries,held)
+    for key,(rel,e) in entries.items():
+        if key in eligible:
             index[e['source_jp']].append((rel,e))
     def choose(source):
         options=index.get(source,[])

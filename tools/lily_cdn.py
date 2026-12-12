@@ -4,6 +4,7 @@ import argparse
 from collections import Counter, defaultdict
 import copy, hashlib, json, re, shutil
 from pathlib import Path
+import ko_terms
 
 def digest(value):
     if not isinstance(value,bytes):value=json.dumps(value,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
@@ -248,6 +249,9 @@ def compile_cdn(root,out):
         formats=b.get('translation_format_sha256')
         if formats and digest({k:protected(f['t']) for k,f in doc['fragments'].items()})!=formats:raise ValueError('Scenario protected translation format changed')
         scenarios[sc]=(b,doc)
+    from observed_text_routes import compile_patterns
+    patterns=compile_patterns(root,entries)
+    ko_terms.check(root,entries,scenarios,patterns)
     # Preserve intentional dictionary order: current client cross fallback has order semantics.
     out.mkdir(parents=True)
     for rel in layout['assets']:shutil.copyfile(safe(root,rel),_parent(safe(out,rel)))
@@ -258,8 +262,7 @@ def compile_cdn(root,out):
         manifest['stats']['image_bindings']=image_count
     for sc,(b,doc) in scenarios.items():
         write(out/b['path'],doc,True,b.get('trailing_newline',True));index[sc]={**file_ref(out,b['path']),'count':len(doc['fragments'])}
-    from observed_text_routes import compile_patterns
-    core={'ui':ui,'names':names,'api_dict':api,'api_templates':compile_patterns(root,entries),'scenario_index':index,'ui_scoped':{}}
+    core={'ui':ui,'names':names,'api_dict':api,'api_templates':patterns,'scenario_index':index,'ui_scoped':{}}
     for k,doc in core.items():
         rel=manifest['core'][k]['path'];write(out/rel,doc,k=='scenario_index');manifest['core'][k]=file_ref(out,rel)
     for name,ref in manifest.get('reference_texts',{}).items():
@@ -285,7 +288,9 @@ def ingest(root,master,out,apply_reuse=False):
     schema=defaultdict(set)
     for ep,p,cat in read(root/'policy/field_roles.json'):schema[(ep,norm(p))].add(cat)
     bindings=read(root/'bindings/runtime.json');present=set();lookup=defaultdict(list);withheld=withheld_sources(root)
-    for rel,e in entries.values():lookup[e['source_sha256']].append((rel,e))
+    eligible=ko_terms.allowed_ids(entries,withheld)
+    for key,(rel,e) in entries.items():
+        if key in eligible:lookup[e['source_sha256']].append((rel,e))
     for b in bindings['bindings']:
         rel,e=entries[b['entry_id']]
         if b['kind']=='api':
@@ -296,7 +301,7 @@ def ingest(root,master,out,apply_reuse=False):
         ep=r.get('endpoint','');path=norm(r.get('path_pattern',''));sid=digest(r['source_jp'].encode());key=(ep,path,sid)
         if not ep or not path or key in present or key in seen:continue
         seen.add(key);domain=domain_for(ep,path,[r]);role=field_role(path)
-        options=[(rel,e) for rel,e in lookup[sid] if sid not in withheld and e['field_role']==role and f'/{domain}/' in rel and e['publication']=='publish' and e['review_status'] in ('accepted','project_provisional','published_baseline')]
+        options=[(rel,e) for rel,e in lookup[sid] if e['field_role']==role and f'/{domain}/' in rel]
         if (ep,path) in schema and r['category'] in schema[(ep,path)] and options and len({e['translation_ko'] for _,e in options})==1:
             rel,e=sorted(options,key=lambda x:x[1]['entry_id'])[0];additions.append({'kind':'api','endpoint':ep,'path':path,'entry_id':e['entry_id'],'authoring_file':rel,'evidence_level':'observed_raw','observation_ref':r['record_id']})
         else:pending.append({'record_id':r['record_id'],'entity_id':r['entity_id'],'category':r['category'],'endpoint':ep,'path':path,'source_jp':r['source_jp'],'source_sha256':sid,'reason':'new_schema' if (ep,path) not in schema else 'translation_or_context_review'})
