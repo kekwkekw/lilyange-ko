@@ -4,7 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.6.1", "LilyAndroid")]
+[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.6.2", "LilyAndroid")]
 [assembly: MelonGame]
 
 namespace LilyMod
@@ -34,7 +34,7 @@ namespace LilyMod
                     UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
                 if (LilytransStore.Config.EnableAuthCapture)
                     Log.Msg($"[LILY-CAPTURE] Sanitized auth capture ENABLED (mode={LilytransStore.Config.CaptureMode}) -> {AuthCapture.CaptureDir}");
-                Log.Msg("[LILY] Initialization complete (v0.6.1).");
+                Log.Msg("[LILY] Initialization complete (v0.6.2).");
             }
             catch (Exception ex)
             {

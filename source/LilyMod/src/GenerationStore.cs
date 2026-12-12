@@ -256,7 +256,7 @@ public static partial class LilytransStore
             var now=DateTime.UtcNow.ToString("O");
             if(status=="current")lastGood=now;
             AtomicWriteBytes(Path.Combine(RootDir,"translation-status.json"),JsonSerializer.SerializeToUtf8Bytes(new {
-                mod="0.6.1",utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
+                mod="0.6.2",utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
             }));
         } catch { }
     }

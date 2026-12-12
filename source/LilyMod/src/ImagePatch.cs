@@ -28,6 +28,8 @@ namespace LilyMod
         public int Bytes;
         public string[] Children;
         public float[] Bounds;
+        public string PathSuffix;
+        public int GroupSize;
     }
 
     public static class ImagePatch
@@ -40,6 +42,8 @@ namespace LilyMod
         private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
         private static readonly HashSet<string> UrlMisses = new(StringComparer.Ordinal);
         private static string LoadedCatalogSha;
+        private static readonly Dictionary<string, List<ImageEntry>> Scoped = new(StringComparer.Ordinal);
+        private static readonly Dictionary<string, List<ImageEntry>> Sequences = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, ImageEntry> PhraseGroups = new(StringComparer.Ordinal);
 
         [ThreadStatic]
@@ -116,6 +120,8 @@ namespace LilyMod
                     entries.Add(new ImageEntry
                     {
                         Key = key,
+                        PathSuffix = el.TryGetProperty("path", out var path) ? path.GetString() : null,
+                        GroupSize = el.TryGetProperty("group_size", out var group) ? group.GetInt32() : 0,
                         Kind = kind,
                         Name = name,
                         Url = url,
@@ -162,7 +168,19 @@ namespace LilyMod
                 foreach(var key in Textures.Keys.Where(x=>Textures[x]==null).ToArray())Textures.Remove(key);
                 foreach(var key in HitSources.Keys.Where(x=>HitSources[x]==null).ToArray())HitSources.Remove(key);
             }
-            Payloads.Clear();PhraseGroups.Clear();
+            Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();
+            foreach (var e in entries)
+            {
+                if (e.Kind!="scoped" || string.IsNullOrEmpty(e.PathSuffix) || e.GroupSize<1 || e.GroupSize>32) continue;
+                int split=e.PathSuffix.LastIndexOf('/');
+                if (split<1 || e.PathSuffix.IndexOf('/')==split) continue;
+                if (!Scoped.TryGetValue(e.Name,out var routes)) Scoped[e.Name]=routes=new();
+                routes.Add(e);
+                if (e.GroupSize==1) continue;
+                var owner=e.PathSuffix[..split];
+                if (!Sequences.TryGetValue(owner,out var group)) Sequences[owner]=group=new();
+                group.Add(e);
+            }
             foreach(var kv in ready)Payloads[kv.Key]=kv.Value;
             foreach(var e in entries)
                 if(e.Kind=="phrase" && e.Children?.Length>0 && e.Bounds?.Length==4)PhraseGroups[e.Name]=e;
@@ -382,15 +400,74 @@ namespace LilyMod
             }
         }
 
-        private static Sprite TranslateSprite(Sprite original)
+        // Some Rects in this build store 1024 as 1023.99994. Keep non-integral crops unchanged.
+        private static int Pixel(float v) => Math.Abs(v - Math.Round(v)) < 0.001 ? (int)Math.Round(v) : (int)v;
+        private static bool MatchesSuffix(Transform node, string suffix)
+        {
+            var parts=suffix.Split('/');
+            for (int i=parts.Length-1; i>=0; i--,node=node.parent)
+            {
+                if (node==null) return false;
+                var n=node.name;
+                if (n!=parts[i] && n!=parts[i]+"(Clone)") return false;
+            }
+            return true;
+        }
+        private static bool MatchesSource(ImageEntry e, Sprite s)
+        {
+            if (s==null || s.name!=e.Name || Pixel(s.rect.width)!=e.Width || Pixel(s.rect.height)!=e.Height) return false;
+            // The blank, nine-sliced 160x52 controls share names with the printed artwork.
+            if (e.GroupSize==1 && s.border.sqrMagnitude>0.001f) return false;
+            return true;
+        }
+
+        // Only enable scoped art at the observed prefab path. Validate and load a whole letter
+        // sequence before changing any slot. Keep the original object animation and raycast source.
+        private static void ApplyScoped(Image image)
+        {
+            if (!shapeHook || Scoped.Count==0 || image.sprite==null) return;
+            var source=HitSource(image.sprite);
+            if (source==null || !Scoped.TryGetValue(source.name,out var candidates)) return;
+            foreach (var entry in candidates)
+            {
+                if (!MatchesSource(entry,source) || !MatchesSuffix(image.transform,entry.PathSuffix)) continue;
+                if (entry.GroupSize==1)
+                {
+                    var replacement=TranslateSprite(source,entry.Key);
+                    if (replacement!=source && replacement!=image.sprite) image.sprite=replacement;
+                    return;
+                }
+                var owner=entry.PathSuffix[..entry.PathSuffix.LastIndexOf('/')];
+                if (!Sequences.TryGetValue(owner,out var group) || group.Count!=entry.GroupSize) return;
+                var parent=image.transform.parent;
+                var pending=new List<(Image target,Sprite sprite)>(group.Count);
+                foreach (var other in group)
+                {
+                    if (other.GroupSize!=group.Count) return;
+                    var t=parent.Find(other.PathSuffix[(owner.Length+1)..]);
+                    if (t==null) return;
+                    var target=t.GetComponent<Image>();
+                    if (target==null || target.sprite==null) return;
+                    var orig=HitSource(target.sprite);
+                    if (!MatchesSource(other,orig)) return;
+                    var rep=TranslateSprite(orig,other.Key);
+                    if (rep==orig) return;
+                    pending.Add((target,rep));
+                }
+                foreach (var item in pending) if (item.target.sprite!=item.sprite) item.target.sprite=item.sprite;
+                return;
+            }
+        }
+
+        private static Sprite TranslateSprite(Sprite original, string scopedKey=null)
         {
             if (original == null || !shapeHook) return original;
             var rect = original.rect;
             string sourceName = original.name ?? "";
             if (sourceName.StartsWith("LilyMod:", StringComparison.Ordinal)) sourceName = sourceName.Substring(8);
             string textureName = original.texture != null ? original.texture.name : "";
-            string key = textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
-                ? textureName.Substring(8) : $"sprite:{sourceName}:{(int)rect.width}x{(int)rect.height}";
+            string key = scopedKey ?? (textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
+                ? textureName.Substring(8) : $"sprite:{sourceName}:{Pixel(rect.width)}x{Pixel(rect.height)}");
             if(!Payloads.TryGetValue(key,out var asset))return original;
             string spriteKey = $"{key}:{asset.sha}:{HitSource(original).GetInstanceID()}";
             if (Sprites.TryGetValue(spriteKey, out var cached) && cached != null) return cached;
@@ -484,6 +561,7 @@ namespace LilyMod
             {
                 _applying = true;
                 ApplyPhraseGroup(__instance);
+                ApplyScoped(__instance);
                 var orig = __instance.sprite;
                 var rep = TranslateSprite(orig);
                 if (rep != orig) __instance.sprite = rep;

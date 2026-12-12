@@ -20,6 +20,23 @@ class AuthoringTest(unittest.TestCase):
   c.write(self.root/'bindings/runtime_layout.json',{'assets':[],'base_manifest':{'core':core,'stats':{}}})
   c.write(self.root/'policy/field_roles.json',[['/character_ability_info','ult_list[*].ability_set1.name','skills'],['/character_book_index','characters_book[*].ult_group.ability_set1.name','skills']])
  def tearDown(self):self.tmp.cleanup()
+ def test_scoped_image_groups_require_distinct_complete_paths(self):
+  import base64
+  from lily_images import compile_images
+  png='authoring/ko/images/png/example.png'
+  (self.root/png).parent.mkdir(parents=True,exist_ok=True)
+  (self.root/png).write_bytes(base64.b64decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII='))
+  c.write(self.root/'authoring/ko/images/catalog.json',{'images':[dict(id='a',file=png,size=[1,1],publication='publish',review_status='accepted')]})
+  a=dict(kind='scoped',name='slot',image_id='a',size=[1,1],path='Canvas/Popup/Left',group_size=2)
+  b=dict(a,path='Canvas/Popup/Right')
+  def build(items):
+   c.write(self.root/'bindings/images.json',{'bindings':items})
+   return compile_images(self.root,self.base/'out')
+  self.assertEqual(build([a,b,dict(a,path='Canvas/Dialog/Right',group_size=1)])[2],3)
+  entries=c.read(self.base/'out/translations/ko/images.json')['images']
+  self.assertEqual(entries['scoped:'+a['path']]['group_size'],2)
+  for items in ([a],[a,a],[a,dict(b,group_size=3)],[a,dict(b,path='Canvas/Other/Right')],[dict(a,path='Left',group_size=1)]):
+   with self.subTest(items=items),self.assertRaises(ValueError):build(items)
  def test_platform_independent_mixed_case_fingerprint(self):
   upper=self.root/'HOLD.md';lower=self.root/'field.json';upper.write_bytes(b'A');lower.write_bytes(b'B')
   expected=c.digest([['HOLD.md',c.digest(b'A')],['field.json',c.digest(b'B')]])

@@ -31,6 +31,7 @@ def compile_images(root,out):
         if a['id'] in artwork:raise ValueError('Duplicate artwork ID: '+a['id'])
         artwork[a['id']]=a
     compiled={};inputs=[source,binding_file];copied=set()
+    groups={}
     for b in read(binding_file)['bindings']:
         a=artwork[b['image_id']]
         if a.get('publication')!='publish':continue
@@ -47,6 +48,13 @@ def compile_images(root,out):
         elif kind in ('sprite','texture'):
             if not name:raise ValueError('Unnamed image cannot use dimensions as identity')
             key=f'{kind}:{name}:{w}x{h}'
+        elif kind=='scoped':
+            path=b['path'];count=b['group_size']
+            if not name or type(count)!=int or not 1<=count<=32 or len(path.split('/'))<3 or any(not x or x in ('.','..') for x in path.split('/')):
+                raise ValueError('Invalid scoped sprite binding')
+            key='scoped:'+path
+            if key in compiled:raise ValueError('Duplicate scoped target: '+path)
+            if count>1:groups.setdefault(path.rsplit('/',1)[0],[]).append(count)
         elif kind=='phrase':
             if not name or not b.get('children') or len(b.get('bounds',[]))!=4:raise ValueError('Invalid assembled phrase binding')
             key='phrase:'+name
@@ -54,6 +62,7 @@ def compile_images(root,out):
         rel=f"images/{p.name}";digest=hashlib.sha256(data).hexdigest()
         e={'kind':kind,'name':name,'width':w,'height':h,'file':rel,'sha256':digest,'bytes':len(data)}
         if url:e['url']=url
+        if kind=='scoped':e.update(path=path,group_size=count)
         if kind=='phrase':
             e['children']=b['children'];e['bounds']=b['bounds']
         if key in compiled and compiled[key]!=e:raise ValueError('Conflicting image binding: '+key)
@@ -61,6 +70,8 @@ def compile_images(root,out):
         if rel not in copied:
             dest=safe(out,'translations/ko/'+rel);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data)
             inputs.append(p);copied.add(rel)
+    for group,counts in groups.items():
+        if any(n!=len(counts) for n in counts):raise ValueError('Incomplete animation group: '+group)
     target=out/'translations/ko/images.json';target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(json.dumps({'schema':1,'images':dict(sorted(compiled.items()))},ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
     return ref(out,'translations/ko/images.json'),inputs,len(compiled)
