@@ -4,8 +4,8 @@
   "generated_at": "2026-11-30T14:09:18Z",
   "registry_freeze_id": "FRIDA_REV2_20261126_FINAL88868_PLUS_R2_INCREMENTAL",
   "stats": {
-    "scenario_scripts": 1152,
-    "scenario_fragments": 100750,
+    "scenario_scripts": 1166,
+    "scenario_fragments": 101784,
     "scenario_promotion": {
       "stage50_1_base": 86192,
       "final_new_promoted": 2745,
@@ -19,27 +19,27 @@
       "r2_excluded_skipped": 238,
       "r2_player_token_normalized": 822
     },
-    "ui_entries": 12284,
+    "ui_entries": 12349,
     "ui_extra_static_merged": 740,
     "ui_r2_merged": 4,
     "ui_r2_choices_merged": 21,
     "ui_scoped_entries": 0,
-    "names_entries": 258,
-    "api_dict_endpoints": 39,
-    "api_dict_entries": 45963,
+    "names_entries": 260,
+    "api_dict_endpoints": 47,
+    "api_dict_entries": 46799,
     "api_templates_entries": 122,
     "image_bindings": 536
   },
   "core": {
     "scenario_index": {
       "path": "translations/ko/scenario_index.json",
-      "sha256": "07b716bc41e25bd882c079b25523dbffce0fb490ea298e16a925a8012f39e62b",
-      "bytes": 199866
+      "sha256": "8aefc036a0bdc1f0c9620e7072196293aec4d8d96aa51f3807aea00b92435c1d",
+      "bytes": 202296
     },
     "ui": {
       "path": "translations/ko/ui.json",
-      "sha256": "e5cb192cda31e3b2166231b8305359c81648fb002f581974d22b45ac2fb3db69",
-      "bytes": 3355248
+      "sha256": "ad621cac89bc77a42fc902c087447c8046cf6a4ae792803436f3dc5fae246efe",
+      "bytes": 3368065
     },
     "ui_scoped": {
       "path": "translations/ko/ui_scoped.json",
@@ -48,13 +48,13 @@
     },
     "names": {
       "path": "translations/ko/names.json",
-      "sha256": "7665981e3565f994dce418e2ba8703c58ebdfc40be9b3b4bda761a13631d21e4",
-      "bytes": 9782
+      "sha256": "53d52aee4e29998dd39af4b076da308feb479569dfd76a48ca357a2a44ad6dc3",
+      "bytes": 9855
     },
     "api_dict": {
       "path": "translations/ko/api_dict.json",
-      "sha256": "1bd0129579995cebcc67f4f2ba152909f96021020890c3854a52fe4d84fc42b5",
-      "bytes": 10414073
+      "sha256": "a615f678afee0e409b77dd63466e9520e251e9c5f8d053b5d6bcc690a7b4f977",
+      "bytes": 10535637
     },
     "api_templates": {
       "path": "translations/ko/api_templates.json",
@@ -131,11 +131,20 @@
     "base_manifest_sha256": "d7391f9f7d358c6293cdf64b03e459df89828a7be664903cb6f85f74ed0107d2",
     "hold_policy_sha256": "bd2a8ae7c07000ddad460c367368e21117d8075085aa8ffdf031d97fff437459"
   },
+  "stage_b_20261212": {
+    "input_result_sha256": "94395884e9f28d50adda2a8fcc76b5b2e440ebae3ba700236e53a56aa4fcddf4",
+    "base_manifest_sha256": "c0ef237bf7a1775f76fbfb5dca41ca8973901728578fd7afc74b08001b749dcd",
+    "hold_policy_sha256": "bd2a8ae7c07000ddad460c367368e21117d8075085aa8ffdf031d97fff437459",
+    "accepted": 1629,
+    "withheld_units": 47,
+    "scenario_scripts_added": 14,
+    "context_count": 2045
+  },
   "authoring": {
     "schema": 1,
-    "input_digest": "e8464c0417610f7f6d1747e2ae5c118f377be019ebef097b96b272777077b4ea",
-    "entries": 20025,
-    "bindings": 58506,
+    "input_digest": "33af44ea0904c7f19049bab264f5d70fc7b61f07f635ab4628d7b77d945c5202",
+    "entries": 20617,
+    "bindings": 59409,
     "runtime_contract": 1
   }
 }

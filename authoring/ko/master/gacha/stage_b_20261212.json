@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "7c0755ccdaed2c07626e500d06194350573b25510a771f6b961a56821039fe76",
+      "source_jp": "ガチャの種類",
+      "source_sha256": "2ea155bdf48ded666f9ab1dbac3fabe7736421d3d33cff22913c4475e63c04e3",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "가챠 종류",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "239da0bc3790e0d23eeeef47eba0dc3733cc9832e71871a3522958c25a555c47"
+      ],
+      "observation_refs": [
+        "6695c8fbe59342b77d7179d2311067f6a7e5a649e09ace8c06eecd331434a669"
+      ]
+    },
+    {
+      "entry_id": "cbdc66c9e68ad47479c2696ed086fd27b13e288d8b79382036dd99931bbff4a5",
+      "source_jp": "・本ガチャは「有償限定1回・10回引く」及び\n　「無償/有償1回・10回引く」が存在します。",
+      "source_sha256": "9ab76dbcadd9447ae96397a87cc1acd94f43a88c8f2d3bab7a631622490dc2cf",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "・이 가챠에는 「유상 한정 1회・10회 뽑기」와\n　「무상/유상 1회・10회 뽑기」가 있습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "10",
+          "1",
+          "10"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3fa0d9905da947755093291f105077d41b4993f5d8b685d73d296f82745d5867"
+      ],
+      "observation_refs": [
+        "5c85db604155f105aa7cfe4724027a8a660c9d3e72f36264d0e8fbe05906aa6d"
+      ]
+    },
+    {
+      "entry_id": "e0074109cfcad50d0246849b0f6f6ab723d20cb7388857fb63312407976ca117",
+      "source_jp": "・本ガチャは「ピックアップガチャチケット」を所持している場合、\n　優先的に消費されます。",
+      "source_sha256": "b66042e969eab7ca55aeb33a45af16152c758905c77db9de526f5346eebb8a5c",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "・「픽업 가챠 티켓」을 보유하고 있으면\n　이 가챠에서는 티켓이 먼저 소모됩니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2c1ee300a578120cd5460ef7d6d8da874d359e68c3d539dd966dd5959791b4c8"
+      ],
+      "observation_refs": [
+        "4833a0cf65a5578dc8f2feaca433a0ddef834de1677651f109112284f08be4f3"
+      ]
+    },
+    {
+      "entry_id": "d1063853a83d8df8e8cd6c58d221e1cecf2391b83d846ab04d90ebb73ca46a24",
+      "source_jp": "ガチャの特典",
+      "source_sha256": "3354017bb24aa6c838615a4f8dbb17407e9831621305c9bc684ad5cad1388141",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "가챠 특전",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2f92f378d02a1cae5b8d9e98013a645c9eb60413fa670240b8dc0a23fdfd3d8b"
+      ],
+      "observation_refs": [
+        "fc71ca6c9bb2008e55de0283e85321b51aa7adea40d519d4409e020ca7dec26d"
+      ]
+    },
+    {
+      "entry_id": "e4959c30c9747bde8ec556f1b1cbfffa6293125df674911940962a7d7c91ef22",
+      "source_jp": "・虹星石を使用した「10回引く」　SR以上のリリアンが1体以上確定",
+      "source_sha256": "06bab8e761bc27d0f3ac29fd43a6a149ea51f278c8b68e7b1c4b1ea155647499",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "・무지개 별석으로 「10회 뽑기」 시 SR 이상 리리안 1명 이상 확정",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "1"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "56742cdf14d646f58a7bc0589ef91fe473c026873faff6f18367ae598b5b61fe"
+      ],
+      "observation_refs": [
+        "977d3be462ebd8ab883fe8bbcd355e1dd27f38ef3cfeab51acfec1ff279c1d28"
+      ]
+    },
+    {
+      "entry_id": "7148a7224795ab3de58cca6dd1ce7ab21cf451a0d5ee20061c29a8c0c58af41d",
+      "source_jp": "・虹星石を使用してガチャを回すと1回ごとに\n　「1pt」のガチャポイントが獲得できます。",
+      "source_sha256": "300b98f6b0ca348db883fd8d435fd44b9ee868a8b1e08bc5c41ec4e6c3765f60",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "・무지개 별석으로 가챠를 돌리면 1회마다\n　가챠 포인트를 「1pt」씩 받을 수 있습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1",
+          "1"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c366ddf13b9c4174f3f81af75b88d060ac97dcb7915127ffa69123748fc0fd7c"
+      ],
+      "observation_refs": [
+        "6c13780b70eb1b0ca4abfb90039d33035b52f1c6420ba2532216d9b0abce75ea"
+      ]
+    },
+    {
+      "entry_id": "607a84954e5e3e5bf9f924ba3799e797a04065ac02f256f2e7859a9db3d2fe4c",
+      "source_jp": "※ 有償限定ボタンから回した場合は2倍のガチャポイントを獲得できます。",
+      "source_sha256": "1c824733f099dd60232ad6ba6456e830a371e5767e538e01c98c121751e95df4",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "※ 유상 한정 버튼으로 가챠를 돌리면 가챠 포인트를 2배로 받을 수 있습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5299f6edf0c8177a2485d9c04954aba81f23ecfbee85fd9101a4eff935855657"
+      ],
+      "observation_refs": [
+        "2ffd2a03fa9f486f7553e64933121d51f48b583d5dcb84f07154018a8b0bc09b"
+      ]
+    },
+    {
+      "entry_id": "0256cc1da5a67ce7c53ed7482f58c4e80f69f33a4b052e3fa721fc619e8695e2",
+      "source_jp": "※ ガチャチケットの場合は、ガチャポイントは獲得できません。",
+      "source_sha256": "e3417d166b2eb3b565826178123fa2924eada7cb82f261987d3d9de5d181861b",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "※ 가챠 티켓을 사용할 경우 가챠 포인트를 획득할 수 없습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f945cc5a41640072456aa5b36e0fd211a9df2979604819c2625b3803999e7ce5"
+      ],
+      "observation_refs": [
+        "88686a35a3a7dc3f98b37d50e075d3c2c9bb47152982fc596a3fdbeabf53b57c"
+      ]
+    },
+    {
+      "entry_id": "5a1adc0ae5f5736bccaa7f0398d2f15a3497c1fb8ba02aef4e42c06ad7b54fce",
+      "source_jp": "※ ガチャポイントを集めると好きなリリアンと交換可能です。\n　詳細はガチャ画面の「交換する」ボタンからご確認ください。",
+      "source_sha256": "b451cceb35deadb6b299823d1d610172e7fa6743ff775c9d215e34b12892cea7",
+      "field_role": "text",
+      "entity_refs": [
+        "/gacha_rate/info_text[*].text"
+      ],
+      "translation_ko": "※ 가챠 포인트를 모으면 원하는 리리안으로 교환할 수 있습니다.\n　자세한 내용은 가챠 화면의 「교환하기」 버튼을 눌러 확인해 주세요.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "54f05ce1b4e9832660c5e7dd67c074a3c16c0e79a118237c0ff0f2a3a7130963"
+      ],
+      "observation_refs": [
+        "f0eaedba88bc82a62d4b423be7d4f8ebe2bb8e989804d1ecf15856f562dbc3b5"
+      ]
+    }
+  ]
+}

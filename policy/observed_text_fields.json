@@ -2061,6 +2061,134 @@
       "categories": [
         "live_ui"
       ]
+    },
+    {
+      "endpoint": "/character_affinity_level_up",
+      "path": "mission_alert[*].name",
+      "categories": [
+        "character_mission"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/character_level_up",
+      "path": "mission_alert[*].name",
+      "categories": [
+        "character_mission"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/gacha_play",
+      "path": "time_product[*].description",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/gacha_play",
+      "path": "time_product[*].name",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/mission_receive",
+      "path": "recieve_list[*].name",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/party_set",
+      "path": "msg",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description",
+      "categories": [
+        "skills"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.name",
+      "categories": [
+        "skills"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description",
+      "categories": [
+        "skills"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_end",
+      "path": "time_product[*].description",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_end",
+      "path": "time_product[*].name",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.skill.ability_set2.description",
+      "categories": [
+        "skills"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.skill.ability_set3.description",
+      "categories": [
+        "skills"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/release_index",
+      "path": "show_time_product[*].description",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/release_index",
+      "path": "show_time_product[*].name",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/shop_buy",
+      "path": "msg",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "stage_b_20261212"
     }
   ]
 }

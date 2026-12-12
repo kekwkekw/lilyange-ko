@@ -1,0 +1,1759 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "8bf4f834b8898bb8844ada40426aed0117e85e9bcf849d2914b140eae213fdb1",
+      "source_jp": "ガチャメダル(26年12月) × 220",
+      "source_sha256": "dc1caa29305d693f24c73557c6da78ebdef326d01f6e2edd584cc0b01c69f4d2",
+      "field_role": "name",
+      "entity_refs": [
+        "/gacha_trade/trade_list[*].name"
+      ],
+      "translation_ko": "가챠 메달(26년12월) × 220",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "12",
+          "220"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "41343068ed1ec6f5da2f959739fca1af4b85dfc18a04da96167f6737d0118333"
+      ],
+      "observation_refs": [
+        "3bf5485db3306722ecc7d53fab212fc70ebff0be4127fe1153d9a13028936f92"
+      ]
+    },
+    {
+      "entry_id": "72fe3fb1738ceb52b1d06ccbb2c1fab1c8cf8a9ffb40b598ab39e3c7f2485397",
+      "source_jp": "集めると交換所でリリアンやアイテムを引き換えることができる特別なメダル(26年12月)\n\n※有効期限：2027年 1月1日 4:59:59まで",
+      "source_sha256": "37e069a3b82c64ff2e5ac2c49efb79c96362e1e75ad7d83598b08bd835aedb5f",
+      "field_role": "description",
+      "entity_refs": [
+        "/gacha_trade/trade_list[*].description"
+      ],
+      "translation_ko": "모으면 교환소에서 리리안이나 아이템으로 교환할 수 있는 특별한 메달(26년12월)\n\n※ 유효 기간: 2027년 1월 1일 4:59:59까지",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "26",
+          "12",
+          "2027",
+          "1",
+          "1",
+          "4",
+          "59",
+          "59"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d4a585176a24f602cddece51a84cc59974dd64894e2e78b4fc5809b679591871"
+      ],
+      "observation_refs": [
+        "2704b451e3187b58f8e76f39488ebb9994169c354c4c0265a7728d1e6ad6a62d"
+      ]
+    },
+    {
+      "entry_id": "1141170e076fe89376754a6de7c138c02b3887ad686472b2b42848288a8957ef",
+      "source_jp": "編成保存完了",
+      "source_sha256": "edf61b8f3119264b41088d38c72dd1a4d79c0b2d26da19df95fccb6e960cfec4",
+      "field_role": "msg",
+      "entity_refs": [
+        "/party_set/msg"
+      ],
+      "translation_ko": "편성 저장 완료",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f4551ae6533fa283de492c1045f5086ec7277811040972c9b0d4b12a08e84425"
+      ],
+      "observation_refs": [
+        "8a3d693095ad81300c60593930480f715394d387657c9054cbbfd022f855f5b3"
+      ]
+    },
+    {
+      "entry_id": "6a5e3c7546ac91359c3a4543eeb7b8d01a9ccc135fd358365e093a439d63ac58",
+      "source_jp": "まこ推し",
+      "source_sha256": "09bf2a9f032e3c1753f363e63a67ff32da25b7dbcb06722837eb43b9c602fd03",
+      "field_role": "text",
+      "entity_refs": [
+        "/snowroll_ranking/snowroll_ranking.ranking_list[*].name_card.achievement_secondHalf.text"
+      ],
+      "translation_ko": "마코 최애",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bcbfd80200d87c9340efa32bc781363f05ca0569c848b59fb9edbb350cd9410d"
+      ],
+      "observation_refs": [
+        "99131d690c3a132e30df1249a2f5dca742441c097df9d01d3c01c158a9ddb6e0"
+      ]
+    },
+    {
+      "entry_id": "54c39ef115ce5fb0c629fd6e1335117ff02fecc0c6db25818d11f2c9e00c85ca",
+      "source_jp": "ネームカードに設定することができる後半称号「まこ推し」",
+      "source_sha256": "d057cddead198a0cada0e68f759e40d63478ba7b52a79a7ee0d2d95ff0726bdd",
+      "field_role": "description",
+      "entity_refs": [
+        "/snowroll_ranking/snowroll_ranking.ranking_list[*].name_card.achievement_secondHalf.description"
+      ],
+      "translation_ko": "네임 카드에 설정할 수 있는 후반 칭호 「마코 최애」",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9bdfeb695c231c9e547552c26c00f3074db1fa2af6cdfaf3b7c2a8a520817bc0"
+      ],
+      "observation_refs": [
+        "dfcecb832b7f417d41fa3abdce01b9b9657d1e610d3ff454ef0f3711dd549ce7"
+      ]
+    },
+    {
+      "entry_id": "fe8076453d7a5dff4f502d5e88e290fbcdc5676dc37db6c0eae83b94841c1ec4",
+      "source_jp": "この塔は、なぜ作られたかわからない遺跡です。中には様々な資源がありますが、敵も存在します",
+      "source_sha256": "7ed49d7ce506409c07135ad11266d75638c0c5fa685aaaf4e6727c384a38d4c0",
+      "field_role": "text",
+      "entity_refs": [
+        "4098a87652bae6f44a740b070c1abd7e/1/276"
+      ],
+      "translation_ko": "이 탑은 무슨 목적으로 만들어졌는지 알 수 없는 유적입니다. 안에는 다양한 자원이 있지만, 적도 있습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "557c92c843b1e75fb1cdad6cebdbbd151a19fbbee3315ddb58aa7caee35119df"
+      ],
+      "observation_refs": [
+        "e767f34fa932e1531ddf97b6e793bb1ca777e57d4439179ad5e9ff00921d2946"
+      ]
+    },
+    {
+      "entry_id": "75eb8ead19546dfa84ed6b7e703170e13cc6fbc270d76d278dfa10d0caff67aa",
+      "source_jp": "一部のリリアンしか入れない塔もあるため、リリアンの能力で作られた塔だと思われますが……\n少し近づいてみましょう。",
+      "source_sha256": "9226d5f1de1def4dbbe94e43b7cd4da1ea0b8a861e5ee8cf94c5dd8db3efb265",
+      "field_role": "text",
+      "entity_refs": [
+        "4098a87652bae6f44a740b070c1abd7e/1/412"
+      ],
+      "translation_ko": "일부 리리안만 들어갈 수 있는 탑도 있는 걸 보면 리리안의 능력으로 만든 탑 같은데요……\n조금 더 가까이 가 보죠.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "dd7c3b6b370ab81d50e12f19b664b16d0abf96ed61cf82e8eabee2b0fdbc30d2"
+      ],
+      "observation_refs": [
+        "5cd0c9ebccbc0e23ad02a22b926cbae6f7cc551ada52b6870d3e768e2231f42d"
+      ]
+    },
+    {
+      "entry_id": "58ab7eef9cf1401f43365bb9ea54d14363c60401159be3d53c1b3b4835241765",
+      "source_jp": "塔の上……100階あたり？　から煙が出ていますね。宇宙船が衝突したのでしょうか？",
+      "source_sha256": "8bac64115926ceb3fad30d8dfc49b82dd7ca97b44aba382c6721f98a88d8443a",
+      "field_role": "text",
+      "entity_refs": [
+        "4098a87652bae6f44a740b070c1abd7e/1/1292"
+      ],
+      "translation_ko": "탑 위쪽…… 100층쯤 될까요? 저기서 연기가 나네요. 우주선이 충돌한 걸까요?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "52e8d27f7680811b10df26994bac5d5fbc258719124651636c58c46260d4bd2f"
+      ],
+      "observation_refs": [
+        "21cb75632af09d84e0d02e993d71615cb5406a69b1deabe4854d9e40ae763b79"
+      ]
+    },
+    {
+      "entry_id": "0214b3997b53ba0c3934b8ef57da53f3fbef652643f0f0e7288782b46117baa6",
+      "source_jp": "だっ、誰か助けてくださぁ～い！！",
+      "source_sha256": "8da4db9abf64b9790b51979c9952e91e11bc0d146ae887fb90d0f63ce45d26e5",
+      "field_role": "text",
+      "entity_refs": [
+        "4098a87652bae6f44a740b070c1abd7e/1/1696"
+      ],
+      "translation_ko": "누, 누가 좀 살려 주세요오~!!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "09a5f9a3e997d74086cfb0591fafa4f7b56639156c04948654973e7e28ca77b8"
+      ],
+      "observation_refs": [
+        "a0b5c797531cd6d09abb9feee1667f06aef0f7de8f8d3742391f143ca81aecc3"
+      ]
+    },
+    {
+      "entry_id": "a2d66a77b826140db211ffda64a51d10931220ed829a32e39d47eecd6264c89a",
+      "source_jp": "開催終了",
+      "source_sha256": "d11c1d0daf8f0a853d77f5af8e1c7134b5ec3411522d031018b5de0e7675e71b",
+      "field_role": "text",
+      "entity_refs": [
+        "490794b33ff252f47aebd9282d27c28c/314/144"
+      ],
+      "translation_ko": "종료",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "092c72c8cf2e63a2ac70dfa877c2d153657a4f60770ef11d4800bc9879685645"
+      ],
+      "observation_refs": [
+        "e91c519c8a5e7008b6061a0146a86b78b2086005c224e26df9d8843f0204556f"
+      ]
+    },
+    {
+      "entry_id": "dc512f4a13aa165e355d446d4ef385dfbcec1f67649ea3122ce089ff4f1c7010",
+      "source_jp": "雪玉を転がして\n新記録とランキング上位を目指そう！",
+      "source_sha256": "c180a7a5ac79bb08c97d91f4440eb8bf09ec047e8cb0b345bad1eb5182a09099",
+      "field_role": "text",
+      "entity_refs": [
+        "7a4f428627ac5da49911d5aac8e0d279/1/1404"
+      ],
+      "translation_ko": "눈덩이를 굴려서\n신기록과 랭킹 상위권에 도전하자!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "17007ec83ddb5c675fcc6be62d95dcd2ecd320da80f132426b83eb664f82ffc9"
+      ],
+      "observation_refs": [
+        "83eb5c461b010aa7e21bf218deb2e4b278f71e3f67eec1aaec5b541761b2c10f"
+      ]
+    },
+    {
+      "entry_id": "e4c9750803546f49aa503b7dcd9797fceab043d9453255489cc12ee084607c5b",
+      "source_jp": "ルール：{0}",
+      "source_sha256": "1a7701741f9dc4fa5da8e5ecdf1c0ff4f56c075ff69638a0de880a40c034bbbc",
+      "field_role": "text",
+      "entity_refs": [
+        "7a4f428627ac5da49911d5aac8e0d279/1/1512"
+      ],
+      "translation_ko": "규칙: {0}",
+      "protected_format": {
+        "variables": [
+          "{0}"
+        ],
+        "tags": [],
+        "numbers": [
+          "0"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "227dca06e346c93d695d4eedb9d324d955047f7546f6a93e50a1a15e2f759bc9"
+      ],
+      "observation_refs": [
+        "0d663f070d6d3b7a7d7815b69cd7ed3c61e666b1a0d1030f2c1baadbb4aa677a"
+      ]
+    },
+    {
+      "entry_id": "4ff4a38b116ede66aafd5b2c722b8ebb548d7d5c54349355b4d1e8e5c00e6aa5",
+      "source_jp": "こちらのメルトポッドでは、不要な装備アイテムを分解し別のアイテムに変換できます。",
+      "source_sha256": "c0f3ccafdd96fd1fe3ef1a993c395fdd83ab2e77c1499de178cdd72a9b9f5430",
+      "field_role": "text",
+      "entity_refs": [
+        "8f6d18efb5c0a9e4f9d3e1871af4c9df/1/284"
+      ],
+      "translation_ko": "이 멜트 포드에서는 필요 없는 장비 아이템을 분해해 다른 아이템으로 바꿀 수 있습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "031da14818e29e90f876e4eaee972e12971e85fb4df0089d387a23964da550ba"
+      ],
+      "observation_refs": [
+        "8369a75682a9b9a18eb7a83e859f28c0b7f825d9bb19f7e7d69bb4aa59394b0b"
+      ]
+    },
+    {
+      "entry_id": "e97e91d339158101b02b75e035f00e40eaacd18509d59c1ee8982e05328a29a0",
+      "source_jp": "生成したコインは、交換所で使用できます。１日の最初は効率良く分解出来るため、\n重要な装備の分解は１日の最初に行うようにしてください。",
+      "source_sha256": "2a1a80319f40aad022bf08f18864b6bc51ead0694a02313496c4f0fe36aef726",
+      "field_role": "text",
+      "entity_refs": [
+        "8f6d18efb5c0a9e4f9d3e1871af4c9df/1/1076"
+      ],
+      "translation_ko": "분해로 얻은 코인은 교환소에서 사용할 수 있습니다. １일 분해 보너스는 매일 처음 몇 번의 분해에 적용되니\n중요한 장비는 １일 보너스가 남아 있을 때 먼저 분해해 주세요.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "１",
+          "１"
+        ],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b320959e89230c0d2af4678a5900822f1462a64e1eafd7193eefaca276460141"
+      ],
+      "observation_refs": [
+        "986301263ce959ede808dfd98db63418d411b7d7b75d4974beb26a1c0f19099e"
+      ]
+    },
+    {
+      "entry_id": "4483438af930d8f94a12b78be4e4b7a387060d195ec04ca8b9e9a5b9d544f02c",
+      "source_jp": "また、施設をレベルアップすることでも効率が上がります。今後のために、早めの強化を推奨いたします。",
+      "source_sha256": "de5a6426857f2eb3ad8bce62f9df0715aa195e5719baa0554441daed084e7018",
+      "field_role": "text",
+      "entity_refs": [
+        "8f6d18efb5c0a9e4f9d3e1871af4c9df/1/2024"
+      ],
+      "translation_ko": "시설 레벨을 올려도 분해 효율이 높아집니다. 가급적 일찍 강화해 두시길 권합니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4046cfaa2daa805f35f5cc7ec14078587df4e3860e40a74fb4db6fdec4379e08"
+      ],
+      "observation_refs": [
+        "3c5992e99bbe84c065e2d2c8358ace2ea90636f1bb3d0c7dbeb93f9b2dbfeb45"
+      ]
+    },
+    {
+      "entry_id": "fd56523fd1f6bf947848f57c6d30d69d113f72b4b0a5dea9ba4f977a60806a33",
+      "source_jp": "\"あなた\"",
+      "source_sha256": "32b419e292fc8db5e7355487f86643f4bc3d4a200ab851295a561df64169e2d6",
+      "field_role": "text",
+      "entity_refs": [
+        "955cfc90ef61ae44c8f61a5e558192e4/1/80"
+      ],
+      "translation_ko": "\"당신\"",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "866c13857dfb24694d28e0f4ee1cd7bb961c3b7e5519c93715df8388f077199c"
+      ],
+      "observation_refs": [
+        "1afd8181329b587f534443f01007ace1136e84e4a72559e87313901922a3a844"
+      ]
+    },
+    {
+      "entry_id": "c97bc5e77f04342819cb09b0528eda11176fbe5fd465ed1e43d7f77ea2857d3a",
+      "source_jp": "画面をタップしてください",
+      "source_sha256": "2b2cb832765d7532c963d6637f02d87a7a47980b83cfef830b8da40e00492d40",
+      "field_role": "text",
+      "entity_refs": [
+        "9f9bd903330e67e498dbcb4f66cc6d68/1/116"
+      ],
+      "translation_ko": "화면을 터치해 주세요",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0943e840594d1f05c1a005465349f78e8358629acf8bd75eccaeca9cb41cac52"
+      ],
+      "observation_refs": [
+        "327901c814d4a2fca6df91a68f1999f495ba7d37436d9ce752d89b46bdeb9e86"
+      ]
+    },
+    {
+      "entry_id": "910e2801916f1423e2ab8da4f586658455b6ca0deece9273992da2557b7d13db",
+      "source_jp": "画面をタップするか自動で先へ進みます",
+      "source_sha256": "c27a2d3a077c32c271bbc4df86f8e81473a405de1754423a518106e7faa9c050",
+      "field_role": "text",
+      "entity_refs": [
+        "9f9bd903330e67e498dbcb4f66cc6d68/1/156"
+      ],
+      "translation_ko": "화면을 터치해 주세요. 잠시 기다리면 자동으로 넘어갑니다",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cbda10f744824dec7382d959cdfb10ba9e56f75fc3555a3d20440a9a699282e7"
+      ],
+      "observation_refs": [
+        "acf1175779f055233b9d48d9a1320022543276bb0e9c5c752a0441bdc2a66464"
+      ]
+    },
+    {
+      "entry_id": "e17c08f44ee0567193523d6191ceaf36da5fbb72f341fc1c151ae1106123d67d",
+      "source_jp": "2部",
+      "source_sha256": "66b8e25427faba61013bc652aa7b742839d1be3d1d9eab8ca6827328c7bc3c9d",
+      "field_role": "text",
+      "entity_refs": [
+        "a30b55873badef64c824a27507e06a5a/479/396"
+      ],
+      "translation_ko": "2부",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "2"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb8d088b704ffa4b567564657dad74f627a9c51bd5afedf62f96cecea4bdb7b5"
+      ],
+      "observation_refs": [
+        "da51233c1267f6f3287339fbf4ab7b3293d37afcaab43b0af1e277ea95bd4dd0"
+      ]
+    },
+    {
+      "entry_id": "d4cd5c09adbb14db9a514ebfbe6a4bbcab6b41ba94bb2a652312ed5271460d72",
+      "source_jp": "貴重品",
+      "source_sha256": "6e5f7c591383495e61ca56c1f661deb870e367c34a608217171ae58b907d8133",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/600"
+      ],
+      "translation_ko": "귀중품",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1a7477ade2ba4e4001eec42410f3467c757ea4923ae5b9e22e0f9c67d3cfc6ff"
+      ],
+      "observation_refs": [
+        "4964a2045a63648a4eea955ffa46a41153c8b2e5628bd7c8706ec20c3f454cc8"
+      ]
+    },
+    {
+      "entry_id": "674574474fc069d9d4612f65cac8ae70e6fbd1eea9b58b91e61bb899f89012a4",
+      "source_jp": "ランダムボックス",
+      "source_sha256": "0081c0cd2da7451ccd813efa03cf30b378d5d57fe97be09c9cbe6fc4d9ceede9",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/720"
+      ],
+      "translation_ko": "랜덤 상자",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "feaa532ea2087790dc44b81bc058a244bba9ef99651d5765c401305e2a0ec264"
+      ],
+      "observation_refs": [
+        "8bb446178861f039e61676bb4150d92620cd51c396cfa60dd1f9afdebbe0cf8a"
+      ]
+    },
+    {
+      "entry_id": "07f7f589e9ff34d6925dfaa5a26ef9273d90417de74751d435adc8977674a2c6",
+      "source_jp": "デイリーチケット",
+      "source_sha256": "378f6c41db41579b644392b2336fd311c25b2d03053d69fea92e3d308339f22f",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/932"
+      ],
+      "translation_ko": "데일리 티켓",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "20cb1814135372f87f2fca295ed3b30d057a03c97591ba5aac1fe27a9ef5ded9"
+      ],
+      "observation_refs": [
+        "795bf6fc4c286755d6b47c32342ee2f6985399818f333a7264bd935a34f96dd0"
+      ]
+    },
+    {
+      "entry_id": "b54f635818dc8422e9a4dd1742271a63b8faeaf49caf0d0f647e57676403e8a6",
+      "source_jp": "アポロベース強化",
+      "source_sha256": "15b69aaee4d4238f06b5207dc03b8efa3c6a15c21000e2d2122840dbcd3cc095",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/1004"
+      ],
+      "translation_ko": "아폴로 베이스 강화",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4b6d58335439a55fc3d19ab4d785f0f8eb6ce1849106121833a97898d552f72d"
+      ],
+      "observation_refs": [
+        "72641252ff86ee3331f60ab2446f8534b869780780528966872aa31394e6e54a"
+      ]
+    },
+    {
+      "entry_id": "96190d574f35189256efd266f3d0e04101174629e139b1b9f272f0bbdcff82ea",
+      "source_jp": "アリーナ回復",
+      "source_sha256": "6424367fce9d779795567f906f76072957bc23a684f6072c807dc181b14140db",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/1132"
+      ],
+      "translation_ko": "아레나 회복",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0f3193d1c55e0a3326ea8dea7f30c2e8fa097714b7b978097585d4655d778454"
+      ],
+      "observation_refs": [
+        "c5f883b20aa2808b5bb0ac81497953a3f7a9a487bcac7456f5a40056ad9183cc"
+      ]
+    },
+    {
+      "entry_id": "e08b44b4a8adf62894aa53b0c98a24a9c0900a1893d85eeedd39f2a2696bfce8",
+      "source_jp": "パス",
+      "source_sha256": "100e75ae4aa4efe89ade36aba0b48375e5001c8fe2836e53cb53374ee9bef5d9",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/1264"
+      ],
+      "translation_ko": "패스",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a0235a92e0dd23ba8d77e61bc3b2abf2da30bef19cdd8ba06bcaa181cf53e6ad"
+      ],
+      "observation_refs": [
+        "61866baf7dd5d8c5922df00d212e3b61c9a17aa826b7cc43c14db2c42503bc67"
+      ]
+    },
+    {
+      "entry_id": "33719ad40d44da1e14bdfce0e54d0875a9196e5a2a7cd0453b3c769944babdd4",
+      "source_jp": "10連割引クーポン",
+      "source_sha256": "619bea642745102d30efbf57a809e58112a6850d10728c5efe13bfd40862b59e",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/1376"
+      ],
+      "translation_ko": "10회 뽑기 할인 쿠폰",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "32e08714e4c0b00d1e040c49a56270df499acd6e0247d0fa54932eb8dd5f151f"
+      ],
+      "observation_refs": [
+        "9f0f765289e369a956313b440d57c05e4b61699b15d1d0a317d60490bdb8366e"
+      ]
+    },
+    {
+      "entry_id": "8333618cee55623b9c8015045cbef2b9aeda53a473fe9016c3595ab8c67de7d0",
+      "source_jp": "チョコログインパス",
+      "source_sha256": "5d5f742a0c024ccc270134c811c885757648e5c7b214cd290fcc708efd558873",
+      "field_role": "text",
+      "entity_refs": [
+        "b1b1b59ee4907a64494b4cdcba1ca419/1140/1448"
+      ],
+      "translation_ko": "초콜릿 로그인 패스",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "596b728d84793554b68060728f67fa04bc17dd8cb8c6f6fa9f2dac8612a4fcf8"
+      ],
+      "observation_refs": [
+        "a0a1c194d3e8ff203c12c2214049300ed4d01f04bf319be78c7bdbb17c2bfd1c"
+      ]
+    },
+    {
+      "entry_id": "dd469b03e29b43aaa49f0147ae95bba7f59c4564f45dbfd70ada512c96eeb2fe",
+      "source_jp": "戦闘の準備をしないとね！ リリアンの配置はドラッグアンドドロップ、 もしくは設定からクリック方式にも変更できるわよ♪",
+      "source_sha256": "feb3ed95f73169386444c15f4a3f6248c1ba9970122b3a1c53b072d5c5b306f2",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/1224"
+      ],
+      "translation_ko": "전투 준비부터 해야지! 리리안은 드래그 앤 드롭으로 배치하면 돼. 설정에서 클릭 방식으로 바꿀 수도 있어♪",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eff4de64655da57b7b01517fe2f64fad745910f8f8faa47e8d49f7c89e25124d"
+      ],
+      "observation_refs": [
+        "2a4cc4560ff00be103ecc548d37f26d43e616349767cca16b17fbebaa63d7bf9"
+      ]
+    },
+    {
+      "entry_id": "f204f701d283285238edd5bf74c87f9d97f9d5e92a35f761860b1cf94e8cbc0d",
+      "source_jp": "さあ、ドラッグアンドドロップしてリリアンを配置してみて！",
+      "source_sha256": "ed16d05046880372c65869bfffe7061bbf810bf8a6cfb6997120f4021c0a2d40",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/1400"
+      ],
+      "translation_ko": "자, 드래그 앤 드롭으로 리리안을 배치해 봐!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f70ac894548d6b168d62011913cdf2e68c7c8da1746cccff5a1d0823cc8bf02e"
+      ],
+      "observation_refs": [
+        "f5a4da6c0decd4fb42edd18e055639de62a3a822d0918a7e14e1b1b4ead4e2a3"
+      ]
+    },
+    {
+      "entry_id": "b2d27ad5b842be571756ffbf5801bf82d7f63b09b56511b3afd6184f66d88526",
+      "source_jp": "準備が出来たら、右下の『戦闘開始』ボタンを押して戦いを始めるわ！",
+      "source_sha256": "bafcb1f8d57252c0c0bc02d5e995c0b1850db5b6caf13d855855f2a42128ed2f",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/2408"
+      ],
+      "translation_ko": "준비가 됐으면 오른쪽 아래의 『전투 시작』 버튼을 눌러 봐!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "3f2a46f8661fbed618ea6345f3d66561385f7bcf5d1cb0375d8676b106a8aa77"
+      ],
+      "observation_refs": [
+        "bbee65fc4e2cfebae3f50a701043b682e5725f55681476fa49b0201246461169"
+      ]
+    },
+    {
+      "entry_id": "298fc57619a94ace66b109bc00bf28a6df473ceed18e39fb16c9719c8db600e1",
+      "source_jp": "宇宙を旅してると、色んなリリアンに出会うことがあるんだけど……  もしかしたら……旅に協力、してくれるかも…… ",
+      "source_sha256": "b96209b0a45d7fafe183a86eeef94f55ae9f4b99fd2cc80888563b4bc0bda933",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/5888"
+      ],
+      "translation_ko": "우주를 여행하다 보면 여러 리리안을 만나게 되는데…… 어쩌면…… 우리 여행을 도와줄지도 몰라……",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ef84a434f110e52b951b50d812fa8d667748224324d40f6a4328b339e3fb349f"
+      ],
+      "observation_refs": [
+        "e139def7af491650f835c7f9bf5954e93e6cf38b0169ac7db4cb782a1708d0b5"
+      ]
+    },
+    {
+      "entry_id": "b902bc200c7b2e26dc8a614daa16d35fb5dba31206174e91971d23307ca16f5a",
+      "source_jp": "『ガチャ』ボタンを押してみて……？",
+      "source_sha256": "8ac95d0d3626232d0a6dae8d9c62bfe6b27a8409e507839fbee118f11a129766",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/6056"
+      ],
+      "translation_ko": "『가챠』 버튼을 눌러 볼래……?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d4c769cfb7c261ed14b294ce1f86af44b175bd33f5c2ebfee06f881208dfeba4"
+      ],
+      "observation_refs": [
+        "eabda5063f179f9a2481ed4fd0d5c5d2a83557f225d3ef97637b39e26d328346"
+      ]
+    },
+    {
+      "entry_id": "f3d02cd34af457b41b8fc08b9c2ec9b4e51aaa6cb6cba414aed50bb630645058",
+      "source_jp": "早速ガチャを引いてみようか…… 『10回引く』ボタンをクリックしてね。",
+      "source_sha256": "691c6377cb47d6187671720ef51e811fea7c6d4dce70cee9d1b722749618fbcb",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/6816"
+      ],
+      "translation_ko": "그럼 바로 가챠를 돌려 볼까…… 『10회 뽑기』 버튼을 클릭해 줘.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4e982faf3791ddd7debd1301f71c9514b6f51214175a48bd997790019f9b0964"
+      ],
+      "observation_refs": [
+        "1d061ef82f702a0ffc7a2f498a845dbbb5df6633fe4c7ab82a3df6439928c41c"
+      ]
+    },
+    {
+      "entry_id": "181d5e51a4c008e6ed2c6926c68dfae6f6fc92b3e1f44691bcbe5d019a75b842",
+      "source_jp": "色んなリリアンに出逢えたね。 あれ……雫が呼んでるみたい……。ごめんね、先に戻ってて。",
+      "source_sha256": "99fc30a871c3ffe83df1e17af14fc2ef7721d82786e572a79dc0934b06c8a2a3",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/8596"
+      ],
+      "translation_ko": "여러 리리안을 만났네. 어라…… 시즈쿠가 부르는 것 같아…… 미안해, 먼저 돌아가 있어.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "611cc16e062886393affd69574a5cc288b1b115bbf7410eb10581029e19811dd"
+      ],
+      "observation_refs": [
+        "8fc1bd371ca656cdb154e3a1950295e603aa8df0781366114dd282fd0adf53de"
+      ]
+    },
+    {
+      "entry_id": "1444d1ddf60c76be9062d2f916e9308a8ce69c0391929dcd6d6543fc0b796f6a",
+      "source_jp": "あの子、忙しそうね……リリアンのことについて知りたいの？\nじゃあ、あたしがリリアンについて教えてあげる♪",
+      "source_sha256": "f5f4a1a5887655976d2748a9efe63e05cc539d3e70c3fb5762d73a6783833c13",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/9172"
+      ],
+      "translation_ko": "쟤도 참 바빠 보이네…… 리리안에 대해 알고 싶다고?\n그럼 내가 리리안에 대해 알려 줄게♪",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "831458484288ee5ec538a61efd36f097ac9ea24fdd154f914b390aa46a5f9ebf"
+      ],
+      "observation_refs": [
+        "e8e413ce0bc8f4e7ceba7c09968542ab3cfa9da4af60acb81af5d5be8cf83ee8"
+      ]
+    },
+    {
+      "entry_id": "60aa9367b5ad46ce796a55e9253d9697578162d7e753e033bd0509b350b69d22",
+      "source_jp": "メニューボタンの『リリアン』をクリックしてくれる？",
+      "source_sha256": "160a5fbfed0ea5b91b9eb21e052de4135a8bdef0a239d5bb2f93422f765134b8",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/9332"
+      ],
+      "translation_ko": "메뉴에서 『리리안』 버튼을 클릭해 줄래?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0d9adac4bd38cafafe09e6aa48b031381a7cfefae3e3e4ce1813cb0b294f00b1"
+      ],
+      "observation_refs": [
+        "517558a3f97e6c6633b9384ea4059a9b5eeb59d5a47a45df47e7f740c06e99db"
+      ]
+    },
+    {
+      "entry_id": "167a7be4ce1aa492ac886613b0f8cce614fb0e198ceb30c1e4effaa9f34b2a92",
+      "source_jp": "仲間になったリリアンの中から1人選んでみて！",
+      "source_sha256": "1813c5e10b698a850c00beb5c99d97c33efd546acec8178d00fbd4dea0a3be84",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/10112"
+      ],
+      "translation_ko": "동료가 된 리리안 중에서 1명을 골라 봐!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "1"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "94b979919c59de76f6bff25019903267f5ccbc2a084f81942774b812dc63e094"
+      ],
+      "observation_refs": [
+        "a733e310f2768045ca138d7288ae178aba738c6a6799c2aa7c2f139da54a92cf"
+      ]
+    },
+    {
+      "entry_id": "6364ade23aac99d75203ec7946008da77baf19c6df11d1df34ff0506c81af9a4",
+      "source_jp": "ここではリリアンの強さやスキルを確認したり、装備変更ができるわ！",
+      "source_sha256": "2e6ac540b2db8b8a2f8226c758f864b4452572f7126ca025f578d0854e6a2a56",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/10916"
+      ],
+      "translation_ko": "여기서는 리리안의 전투력과 스킬을 확인하거나 장비를 바꿀 수 있어!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d19ac3c63dd372da153e679d3085841b3bbc2da6bab1305794e3f4e9636bd06"
+      ],
+      "observation_refs": [
+        "68be9870ae2745b33b45acdc9788034792315608def2f9124f93ffe2a4ee294d"
+      ]
+    },
+    {
+      "entry_id": "82586972705f7f7d267afd35585d2fc3528c2c5d164162ebbe63a64962cf4531",
+      "source_jp": "装備も一覧から強化できるから、忘れないでね？",
+      "source_sha256": "c6324d9d03a31dffe436722663b3300aaaab58fe2187aba5dcf49745077c8da8",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/11016"
+      ],
+      "translation_ko": "목록에서 장비를 강화할 수도 있으니까 잊지 마, 알았지?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "932434d260cc25c65d815828660d21587052a3138f28aa1617daea7821608177"
+      ],
+      "observation_refs": [
+        "7e18cb4754b3ac93b2c55b772e37d0b5b90e22cdcbf98cdef9523f053e09168f"
+      ]
+    },
+    {
+      "entry_id": "080402f428e9f4c8d2e18baa7ed60c99f1f51b2e5184e10385c24eae9d76be6e",
+      "source_jp": "『レベル強化』を押してみて！",
+      "source_sha256": "bcaa6e3bfa7214191c03678ce74b4c2c3afc7f18d3b592c13e5f3644bc71a420",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/11088"
+      ],
+      "translation_ko": "『레벨 강화』를 눌러 봐!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c9a6e3a5d19911cb65213154382d3c83aeefa5c1c1c3a5f9808af129948d4ca3"
+      ],
+      "observation_refs": [
+        "49ff0616a16f80144edbf602a45eb32e2fbf986267acf355c119affd929e4a32"
+      ]
+    },
+    {
+      "entry_id": "7c7e1c30debeaeaf629bdff4e89f269641357e0aca161820efccda8eee638b3e",
+      "source_jp": "『レベル強化』ではリリアンのレベルを上げて、ステータスを強化できるわ！\n訓練するための栄養補給、クッキーが必要よ。",
+      "source_sha256": "497e1d4d3d90cb8db963ca416dcd2416951b522742193cac2d8d2220259f6feb",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/11776"
+      ],
+      "translation_ko": "『레벨 강화』에서는 리리안의 레벨을 올려 능력치를 강화할 수 있어!\n훈련하려면 영양 보충도 해야 하니까 쿠키가 필요해.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "01cdabdc19a07bf88b61a8e72ff1a214a0a1393d38061eb97ff9c117445a26fa"
+      ],
+      "observation_refs": [
+        "59240edd7197dabb34870eba457142263513d8b39b216a2e85a94d442107b773"
+      ]
+    },
+    {
+      "entry_id": "38f366e345b8ca7c7ed773d85f32dc3ec488fa9010dbb1992ab43531f34d19d2",
+      "source_jp": "次は『スキル』を押してみて！",
+      "source_sha256": "194e4cfe650092a3f97c37f9f412cc0f10de04029551083cc637d70f94d65137",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/11952"
+      ],
+      "translation_ko": "다음은 『스킬』을 눌러 봐!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5fba7ff4bde927ce5ca4d8b24862bd7418bd2f283886301c7f479ffe08c02812"
+      ],
+      "observation_refs": [
+        "a89081e17967e76b5d7519cb441971a141e2aa7575c323d8f75ecd357482316b"
+      ]
+    },
+    {
+      "entry_id": "3d8451f6b5d648f52d0e3ba8a83ccd13f15d0c9aa5738e75c1feef24cd6bf6fd",
+      "source_jp": "『スキル』では『ルナフォース』『ルナストライク』の強化が出来るの。",
+      "source_sha256": "a215f19e0e0ceea49fe29381ce6e4b7edd2a716dacc46621e21f920a8deeb181",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/12584"
+      ],
+      "translation_ko": "『스킬』에서는 『루나포스』와 『루나스트라이크』를 강화할 수 있어.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "5576431ff2413d47c85ce6cbd2eab12c59673c29b7ed5b8cca94f87aa0552057"
+      ],
+      "observation_refs": [
+        "411b1524b1078f3f902c1afd55527011b5c11db2792aa7d23c0360f88ed274f8"
+      ]
+    },
+    {
+      "entry_id": "d39e7138e417b4e9a979671b5d2bacc2cad5571053b430df00b114e7327f59f7",
+      "source_jp": "『ルナストライク』はさっき説明した、戦闘中の必殺技ね。",
+      "source_sha256": "8e3f591f32d878ab6a37066fe261e46c8e4062d8e541399d9c839f2f0e59ea9e",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/12688"
+      ],
+      "translation_ko": "『루나스트라이크』는 아까 설명한 필살기야. 전투 중에 쓰는 거지.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cf629c0128bebcaa240caabb6b6de2aa2081896ff4dce29f1bd6f20695ea39b5"
+      ],
+      "observation_refs": [
+        "51ac64f037fa700613d33da821dec501923e15412e7d23625a7d63191d38edf4"
+      ]
+    },
+    {
+      "entry_id": "bf9b084647f210d57001008069eae13bf97596a706e915c8dc99e630dffca304",
+      "source_jp": "『ルナフォース』は、そのリリアンが普通の攻撃をしたり、\n戦い始めた時に発動する効果なの。気になったスキルはチェックしてみて！",
+      "source_sha256": "6f8c86b4ab663989a95295192af65c2f46c87f57cc0ec85a7db61b92c6a53ac2",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/12776"
+      ],
+      "translation_ko": "『루나포스』는 그 리리안이 일반 공격을 하거나\n전투를 시작할 때 발동하는 효과야. 궁금한 스킬이 있으면 확인해 봐!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e5b40a6139d8a813fcc8a127bf5df602b34b9cafdbd01cc38d384c863984454c"
+      ],
+      "observation_refs": [
+        "88ca5a3c957cced449a5b709a449d38c02cd51642ec0a0c1238d3c42ab0bc49f"
+      ]
+    },
+    {
+      "entry_id": "77eb833345722c08c3013080c90d5cb2ec79767c9c2e9495b2c3cc1724ae45dc",
+      "source_jp": "さぁ、次は『上限突破』ね！",
+      "source_sha256": "c0ee7b64a4376d213032eb3f557b0eb6f9d4cf0dcf51ffc9e3311905a27b3000",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/12964"
+      ],
+      "translation_ko": "자, 다음은 『한계 돌파』야!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80a04279170d1e705ec5ae2f72329eb9e3fd2084ed12778e6151d47a64002be2"
+      ],
+      "observation_refs": [
+        "f14738cb49597849f9ab07fa68ec0b75db7927edfe44a7e88e2625032a0bba98"
+      ]
+    },
+    {
+      "entry_id": "a77a2ec9a05f4ea7e1abae892444c6d0b5f27e4ffe476c78f4e13d10160dab48",
+      "source_jp": "『上限突破』では、何度か出逢ったリリアンがくれる\n『リリアンピース』を使ってリリアンを更に強化出来るんですって。",
+      "source_sha256": "c852c0118a7d3be87b9e99f9da36d30367d05f91d5f2e9bd75604684e9eb5dea",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/13608"
+      ],
+      "translation_ko": "『한계 돌파』에서는 여러 번 만난 리리안이 주는\n『리리안 피스』로 리리안을 더 강하게 만들 수 있대.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4233b6a961efbc8abd16fd435bfafa0d009383c7d8af84a8c1a7f4093585d611"
+      ],
+      "observation_refs": [
+        "16de553fea68d6723bfd485e0b2612248c74b530a58f654a6a45f4a9cbc59540"
+      ]
+    },
+    {
+      "entry_id": "9ee515fe90b5ae6c6bb37f2b37f1d6bffa556e5b8d499aee16217c79d59120ac",
+      "source_jp": "あたしとあんたは毎朝顔を合わせてるけど……強くなったりしてるのかしら？",
+      "source_sha256": "31b6eb60dfb7ad3cf4f973ba99c90eaaa530ea8e850921af79257c554e450d1c",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/13780"
+      ],
+      "translation_ko": "너랑 난 매일 아침 얼굴 보잖아…… 그럼 우리도 좀 강해지고 있으려나?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a6b02de7508daea2fb22ac0fa05ea66cb0a38438e3c158ae03df19962777563b"
+      ],
+      "observation_refs": [
+        "6a5820167664e018faf284988d5e8e283afd33f66529c1b25a971aa49c74b847"
+      ]
+    },
+    {
+      "entry_id": "bfd1f64dafda4f26a341389249d06533f36e8182737c698b497c5e9f2f6c4e9b",
+      "source_jp": "じゃあ次は「親愛度」を見ましょう！",
+      "source_sha256": "bdd50514c436db42d41b0d89dca831995c40322453dde6ea5a1c4390000e67ac",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/13892"
+      ],
+      "translation_ko": "그럼 다음은 「친밀도」를 보자!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "bd37bc7989a8814d18f86388035a048cd0e13b62871070f3ae0c2d69a5006d18"
+      ],
+      "observation_refs": [
+        "255ba14f8723f3fff409f30986cc3770af6b7608291566889ae757a8e4f59e9a"
+      ]
+    },
+    {
+      "entry_id": "49b886cc8d53b973a400a86dc28584f05de778b2177729727ec5f1b5094ffa45",
+      "source_jp": "最後に『親愛度』だけど、プレゼントをあげて仲良くなれるんですって。",
+      "source_sha256": "438d40d03951910fb5d90a687a53ea411f718d3e727c913d188639c597a1576b",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/14532"
+      ],
+      "translation_ko": "마지막으로 『친밀도』인데, 선물을 주면 더 친해질 수 있대.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "13e5dcad2fab24e0ee42d3ee5e0111e160bbd8acdc7104dfed1ca55f0560eacf"
+      ],
+      "observation_refs": [
+        "bca9b6859c466f66c482aa597e879a50b8c89d7c13a7c40e964c5d354aa4b3a5"
+      ]
+    },
+    {
+      "entry_id": "b44892bfcb132a30fc1537ec934e02c82cf5d025ae9e2330e21d549809d748c2",
+      "source_jp": "……あんまり色んな子に手出したりするんじゃないわよ？\nあたしはプレゼントくれるなら、いつでも歓迎だけどね……！",
+      "source_sha256": "10a7c88d0c3938a5f68bd6460445c75b5e648c4e97b24e95bb84e948ac974822",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/14636"
+      ],
+      "translation_ko": "……너무 여기저기 손대고 다니진 마, 알았지?\n뭐, 나한테 선물 주는 건 언제든 환영이지만……!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4e708a96d0b2c08378d0376a058d679422775eb5faa5c337d0216c136c4b2897"
+      ],
+      "observation_refs": [
+        "97db9f1e8eef594fd0bd3a2323745b6a6a83a87a71c9abf75ac68376a372a3c4"
+      ]
+    },
+    {
+      "entry_id": "5436fe79455be69c078ab7b344b60aa4945274d613718c79601a0d8751cccf3e",
+      "source_jp": "親愛度が上がったら、良いムードになってここで色々出来ちゃったり……",
+      "source_sha256": "a598cc7f08d8426c3209f0a22dcf69aadf89b5db782c96232fe6d64112c4bfa1",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/14804"
+      ],
+      "translation_ko": "친밀도가 오르면 분위기도 무르익어서, 여기서 이것저것 할 수도 있고……",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "80641da2266b802e0f87ba1527c33856e52d9454984818667615e52f6cc578c7"
+      ],
+      "observation_refs": [
+        "a14ac4f589b694d73eca932f89f84de641253d6ddcf81830fd53ccae2ac5ae40"
+      ]
+    },
+    {
+      "entry_id": "75b2642cfaeb0efd7e322dbe8a52aace22a4a95aea9d77c3c4ac138c232573a1",
+      "source_jp": "って、何言ってるのかしら。あ、あたしちょっと雫を探してくる！",
+      "source_sha256": "50c97a240d63ad097ca53ebb4099044232251fd56f622baf3336bc2ad1597a35",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/16012"
+      ],
+      "translation_ko": "아니, 내가 무슨 소릴 하는 거람. 나, 난 잠깐 시즈쿠 좀 찾으러 갈게!",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "a5cf3df779ccdea13930b6ce61a79875599b6f37f052f8e5f54378f4c0afe581"
+      ],
+      "observation_refs": [
+        "5e868e97bcf9cb7c5705148c9f58b26f3530a2770f25b858faced6a198d5b821"
+      ]
+    },
+    {
+      "entry_id": "f3803eecf90033485ad6c1d004c3e4156d74efaa6fe6f621bed8c7950a0d57a5",
+      "source_jp": "あ、おかえりなさい……♪　この画面は、宇宙船の管理画面なんだ。\n色んなことが出来るから、説明するね……",
+      "source_sha256": "a51a6609c986a9c771a49dc369a450b1a13d13a2fe6ca59f0164a9fcf1b0022e",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/16512"
+      ],
+      "translation_ko": "아, 어서 와……♪ 여기는 우주선 관리 화면이야.\n할 수 있는 게 많으니까 하나씩 설명해 줄게……",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c22f504c6f86e6a6b119ee7980cb1a06fa1597e289b94619104e9dd97998bf6f"
+      ],
+      "observation_refs": [
+        "0fb3dc5f1c84dcfb80a644dcd119d71607c16f0baa6da7e858fc48621525263b"
+      ]
+    },
+    {
+      "entry_id": "7b20af813405b5a00462c960538e1b12808aca8c8dc78672bcaec2d1575f3286",
+      "source_jp": "左上があなたの『プレイヤーランク』。旅の経験を数値化してあるの……\n上がるとスタミナ上限が上がるから、頑張ってたくさん旅をしようね。",
+      "source_sha256": "2b97b95befe109c9c51288d94844ac36466a8de6d16aa660916ee7c43ea3cf86",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/16668"
+      ],
+      "translation_ko": "왼쪽 위에 보이는 게 네 『플레이어 랭크』야. 여행하면서 쌓은 경험을 수치로 나타낸 거야……\n랭크가 오르면 스태미나 상한도 올라가니까 열심히 여기저기 여행하자.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6f7ccf831c8bb393943d24c847aff0dc14485d67c47ffab24f3274edc5f33d80"
+      ],
+      "observation_refs": [
+        "c20a07ea949874b22a83eea639b7c0d1899ab9e379af88e4abf8345b18dc968e"
+      ]
+    },
+    {
+      "entry_id": "bff9de99aee9f81015f71e9c52fa0cdaaed291224dfc323f5ac99b444ba475ad",
+      "source_jp": "プレイヤーランクが上がると、スタミナ上限が上がるから…… たくさん一緒に旅して、経験をたくさん、積もうね。",
+      "source_sha256": "82126e7a8f0f0425928daeb92c93601adf4eca16f8a512d1b93ad2e5ef88ac9e",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/16868"
+      ],
+      "translation_ko": "플레이어 랭크가 오르면 스태미나 상한도 올라가니까…… 같이 여기저기 여행하면서 경험을 잔뜩 쌓자.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "73ab1461ba320752ada106a4e4ee11228b8620ccdecb11829fa6effc9e2e030e"
+      ],
+      "observation_refs": [
+        "ef6136df577fa64a32046475d9349607d37ca19981f1bd7f1f62dedcd763f859"
+      ]
+    },
+    {
+      "entry_id": "b33bcbc89082521d52bb907bcf85bb11421274b2a013bb8c2830471272867520",
+      "source_jp": "画面の下側にあるのが『メニューバー』。 色々なページに飛べるよ。",
+      "source_sha256": "7b5600577d90d60fbe5c1994bce9c1d485f498ceea6196590ed0aa7975e3664f",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/17032"
+      ],
+      "translation_ko": "화면 아래쪽에 있는 게 『메뉴 바』야. 여기서 여러 화면으로 이동할 수 있어.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cb4552c5c308d80ac45a4caef65fe8bcae00b385f4255afa40b2587134d80bd2"
+      ],
+      "observation_refs": [
+        "e1bf655602d9c9c41e6981363be5196f198ec0504a9e9a72b4d71ef112e512df"
+      ]
+    },
+    {
+      "entry_id": "8886ab1b10865ecbf0f4e6c18be3592381da07dba712359ccea5ab4bf81bb34d",
+      "source_jp": "『ストーリー』では皆との思い出を見返したり、図鑑を確認したり出来るの。\n……エッチな思い出も、ここから見られる、よ……ほどほどに、ね……？",
+      "source_sha256": "d4b142203ede7716f5939515fcc5fe036d097f51e6aeedffb075e6c72bde870c",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/17132"
+      ],
+      "translation_ko": "『스토리』에서는 다 함께한 추억을 되돌아보거나 도감을 확인할 수 있어.\n……야한 추억도 여기서 볼 수 있어…… 너무 많이 보진 말고, 응……?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "e9a2ac8d90999a8855460afc035cba7ff0339f40ee33b386b1282a34776cfc7d"
+      ],
+      "observation_refs": [
+        "777ae6bc4ee3fb17eb40bcb81f7adc1f6bd7ac34175dc45611af788e29f2fd92"
+      ]
+    },
+    {
+      "entry_id": "2e4b023fb8f7ef17177b3da723cd92d2a9389da34c47b8658c792185a59f55e5",
+      "source_jp": "『クエスト』はスタミナを消費して、色んな場所に冒険出来るよ。\n時々特別なクエストにも行けるんだって。わくわくするね……♪",
+      "source_sha256": "433eb00cbb83657e4493012b0cdc96c8828554cdf0c2c2c311ab81c06ad54be6",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/17344"
+      ],
+      "translation_ko": "『퀘스트』에서는 스태미나를 써서 여러 곳으로 모험을 떠날 수 있어.\n가끔 특별한 퀘스트에도 갈 수 있대. 두근거린다……♪",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "91cc6c4fe970c41e660881bb4428d547da4af11b02a31478eca3fcdb5eaf7f32"
+      ],
+      "observation_refs": [
+        "44f3e12697b997a6ec0955270f6b5f13ae899abb2bd1ba06be1f4a003ae48c28"
+      ]
+    },
+    {
+      "entry_id": "a314129f0292cf6a925326d08526b536eda1fd576a6fc136ec949432638ae82d",
+      "source_jp": "『ショップ』ではお金で色々お得なアイテムが買えて、\nお手紙のアイコンは『お知らせ』が確認出来るよ。後でチェックしなきゃ……",
+      "source_sha256": "b4263f7d13411a2d4644282ffb50555dcdb8702948ebd5dcc6e359529d6fcf41",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/17528"
+      ],
+      "translation_ko": "『상점』에서는 돈을 내고 다양한 아이템을 알뜰하게 살 수 있고,\n편지 아이콘을 누르면 『공지사항』을 볼 수 있어. 나중에 확인해야지……",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9851d4e939292ad0b26dc642447cbc7a2a00b08fc4aa78a412d1cf414fd8868f"
+      ],
+      "observation_refs": [
+        "16a0a75df7e461e64d8c7eb2205341d05b7e2eaaf47608986e0c462c9f880814"
+      ]
+    },
+    {
+      "entry_id": "8b5847c71a57d17355db40424a9a51a69996badd7c2fe5391ea813f66de6e4d8",
+      "source_jp": "メモ帳アイコンの『ミッション』では頼まれたお仕事や目標が確認出来るの。\n『プレゼント』アイコンで、届いてる贈り物が受け取れるよ。",
+      "source_sha256": "eda0536b4b577e42c7ab19140d1ddf4dec010b960bb2f5dfc2f562df86780bf5",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/17716"
+      ],
+      "translation_ko": "메모장 아이콘인 『미션』에서는 의뢰받은 일이나 목표를 확인할 수 있어.\n『선물』 아이콘을 누르면 도착한 선물을 받을 수 있고.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c54fdbcd6ccedcaab84f5eb37b1c4a42a35c54d3421136cf58c9101657f8c89e"
+      ],
+      "observation_refs": [
+        "8b3b3619c16413be1dbb1c0b39d87281f1489d5acbc8636b158582bb7ba0b527"
+      ]
+    },
+    {
+      "entry_id": "d74e4f7f636ede826812aa0975ca7c74f73718b4da7c3ecf0c25c5153224c31c",
+      "source_jp": "右上のアイコンを触ると、行きたい画面が見つけやすいから使ってみてね……♪\n説明はこれでおしまい。これからの旅が楽しみ……♪　それじゃあ、またね……",
+      "source_sha256": "fc30dd345b944c5d374b98d684ac2bcd46ed11aefdb5ada0371054f9e982b631",
+      "field_role": "text",
+      "entity_refs": [
+        "b58b828e70917364d845f46cc437917f/1/17912"
+      ],
+      "translation_ko": "오른쪽 위 아이콘을 누르면 가고 싶은 화면을 쉽게 찾을 수 있으니까 써 봐……♪\n설명은 이걸로 끝이야. 앞으로의 여행이 기대된다……♪ 그럼 또 봐……",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4aa503282df5cf74051ae16a651542777a728e084e71db847e57c04300823c4d"
+      ],
+      "observation_refs": [
+        "30f56de28a7f4a844ebab7fd8c2973595bd805b3c4a481825d1d8f88c890580a"
+      ]
+    },
+    {
+      "entry_id": "42b0ba39c4f705be22dc08234a6544f5822a22d3cf5e7a215f0a70fb4cdacd9d",
+      "source_jp": "あ、機械士くん……ここから、宇宙船の施設が使えるよ。",
+      "source_sha256": "fefc84686753d4fa12e69e2a6df29dbd5ffbf8cf39a1d458c7df0978e975592f",
+      "field_role": "text",
+      "entity_refs": [
+        "d109ffdb116689946add3b4f3b096e76/1/292"
+      ],
+      "translation_ko": "아, 기계사 군…… 여기서 우주선 시설을 이용할 수 있어.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "cab62d739bb80872cb231753880c05733cc0ed6a12b72f36b4092655d6bd5237"
+      ],
+      "observation_refs": [
+        "5d0605e97f3fb8817fcb1470ca007d9c604ea4552145ea01a7b0f01977309dbc"
+      ]
+    },
+    {
+      "entry_id": "6861341f12c272ab3eebc5b2b2bb385ceff466643b790d22dcc819005539bcf1",
+      "source_jp": "植物園とメルトポッドを見せるだけ(押せない)。タップで次へ",
+      "source_sha256": "1d81f997d311309b94d383bed14b09b249c774ea53863277aa30c8c11cabf0e4",
+      "field_role": "text",
+      "entity_refs": [
+        "d109ffdb116689946add3b4f3b096e76/1/744"
+      ],
+      "translation_ko": "식물원과 멜트 포드를 보여 주기만 함(누를 수 없음). 터치하면 다음으로",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "fee0fad42f0c83fede786ee672cc56e6b220a1003fc9175b8210d2c6dbb34843"
+      ],
+      "observation_refs": [
+        "62cb068a00b7a494ac53453ec0ceabd88784a55974bd059e7ee2b10d9994059f"
+      ]
+    },
+    {
+      "entry_id": "662e9d4693a47f873cc78dba29008c5403c14ed581f2ed5bf9d09e1185a58518",
+      "source_jp": "リリアンさんと触れ合える場所でもあるから、気になる人がいたら呼んでみてね……",
+      "source_sha256": "8041e13556f3812e4a3c03c6134a319ea0a343c187d4daad21f6685a4510dd85",
+      "field_role": "text",
+      "entity_refs": [
+        "d109ffdb116689946add3b4f3b096e76/1/1096"
+      ],
+      "translation_ko": "리리안들과 어울릴 수 있는 곳이기도 하니까, 관심 가는 사람이 있으면 불러 봐……",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ce6d3a28cf2b70a7ed59ac4c8dc9cc7a0614720775d429e304cc2d84d5ec4fa0"
+      ],
+      "observation_refs": [
+        "2b6f8db31257ff779f0b45e7b75d1f72e060275406dcbe54618575c13ff2b773"
+      ]
+    },
+    {
+      "entry_id": "fa4012721a55298de5bb60a6083f290475b837f74e92b4d03f1f26d23745f139",
+      "source_jp": "この植物園では、様々なアイテムを収穫することが出来ます。収穫してみてください。",
+      "source_sha256": "bd6a8bf1e3ae0b4363fb54e510cea7a6314d4883e8e79f35a136f138fb1587ab",
+      "field_role": "text",
+      "entity_refs": [
+        "d25eb75a8b127584886c9f2bd0435516/1/288"
+      ],
+      "translation_ko": "이 식물원에서는 다양한 아이템을 수확할 수 있습니다. 한번 수확해 보세요.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "d225d1bc8c1d69f3aaf19d0a88795b0950da3f6ab574c4016184228bc8865193"
+      ],
+      "observation_refs": [
+        "ee27b18c35ef6b1169bca84e9c9e5d21ca994419785d05b35d006c72ba8b4e7b"
+      ]
+    },
+    {
+      "entry_id": "281a3aff6f662afd9db7075fc40d8c038258771e19d0858c9b81f20f3892f270",
+      "source_jp": "生成には時間がかかりますので、定期的にご確認ください。\n",
+      "source_sha256": "826704619ede8cd986fc6f7f232363e5add8ec706f8cae3b72d038798f4f8a6d",
+      "field_role": "text",
+      "entity_refs": [
+        "d25eb75a8b127584886c9f2bd0435516/1/2356"
+      ],
+      "translation_ko": "생성에는 시간이 걸리니 주기적으로 확인해 주세요.\n",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "aff0d0955a91bd1d54a6479035558bd7e7088e7c4f07712c222080ad0ca8f39d"
+      ],
+      "observation_refs": [
+        "f84078ac028b7d38e786e2c3235a86dfdee3c5492046c825572b71a3f0079f0b"
+      ]
+    },
+    {
+      "entry_id": "ce52e2e478487768f83f3dfcd94ba457e555b187da70f872dabd3bebb65f29e8",
+      "source_jp": "施設をレベルアップすることで、アイテムの質が上がります。\n……試しにレベルアップの内容を確認してみましょう。",
+      "source_sha256": "209aff7bd172821a34eaf486fbea9a9593006641f3a60e3c4f70adb7ed5376da",
+      "field_role": "text",
+      "entity_refs": [
+        "d25eb75a8b127584886c9f2bd0435516/1/2444"
+      ],
+      "translation_ko": "시설 레벨을 올리면 아이템의 품질이 좋아집니다.\n……그럼 레벨을 올리면 무엇이 달라지는지 확인해 볼까요?",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "66f59838ec977d37a44e7ea9ed7a73ddc9ead79d80d10e3a1bb0d26796028326"
+      ],
+      "observation_refs": [
+        "8a16f5180293bff4ab28d4b5180676c55d4a5b6bb1743f6dd17dc5111240e80e"
+      ]
+    },
+    {
+      "entry_id": "13c0d2c5a9a67ff90a2f0caa912317490d05fd90db47ed0da493759c04eaab62",
+      "source_jp": "確認できましたね。\n以上で植物園の案内を終了いたします。",
+      "source_sha256": "086f76fb4daa4c6677cb8dc30a67b7b0891cde4ec915b76bf20d9109e3cadbd0",
+      "field_role": "text",
+      "entity_refs": [
+        "d25eb75a8b127584886c9f2bd0435516/1/3580"
+      ],
+      "translation_ko": "확인하셨군요.\n이상으로 식물원 안내를 마치겠습니다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "925f7a02e941535f6a838c4c82cf169eae9503fafb6d00a5e501a5ed58068c56"
+      ],
+      "observation_refs": [
+        "2faa5b02bcdf9577b1f69c8bad6204db4b39d15dc06b367a33a0388883113e27"
+      ]
+    },
+    {
+      "entry_id": "6283d8a2b5e05ba4a798cfd7fbf56cbcea186862c56e0c735cf9897fff2cbf23",
+      "source_jp": "その他の言語<size=17> Other languages</size>",
+      "source_sha256": "9c44ccc24929c2e15b52d75b9e74c45757ef7d8cf24c82274a59f7290bce87e7",
+      "field_role": "text",
+      "entity_refs": [
+        "ea6322e3baf3120439915b1214d411ee/116/428"
+      ],
+      "translation_ko": "기타 언어<size=17> Other languages</size>",
+      "protected_format": {
+        "variables": [],
+        "tags": [
+          "<size=17>",
+          "</size>"
+        ],
+        "numbers": [
+          "17"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "eee7dd8d76edb29a0e7e7510ae7d95f28ea3448c62b992c2053d364df19ba01f"
+      ],
+      "observation_refs": [
+        "bd0da9fdf46c2a897598bc36e3c0bd6819358c9da1f601acf08f94a3b8f7f7ff"
+      ]
+    }
+  ]
+}
