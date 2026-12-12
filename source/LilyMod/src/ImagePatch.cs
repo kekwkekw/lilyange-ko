@@ -205,6 +205,15 @@ namespace LilyMod
             }
         }
 
+        internal static byte[] VerifiedPayload(string key,string hash)
+        {
+            if(!Payloads.TryGetValue(key,out var item)||item.sha!=hash)return null;
+            var bytes=File.ReadAllBytes(item.path);
+            return LilytransStore.Sha256BytesHex(bytes)==hash?bytes:null;
+        }
+        internal static Texture2D MatchedTexture(string key,string hash) =>
+            Payloads.TryGetValue(key,out var p)&&p.sha==hash?LoadTexture(key):null;
+
         private static Texture2D LoadTexture(string key)
         {
             if(!Payloads.TryGetValue(key,out var item))return null;
@@ -285,6 +294,7 @@ namespace LilyMod
             if (Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || string.IsNullOrEmpty(url)) return null;
             try
             {
+                if(Display.Guarded(url))return null;
                 string key = UrlKey(url);
                 var result = LoadTexture(key);
                 if (result == null && Uri.TryCreate(url, UriKind.Absolute, out var uri) &&
@@ -560,6 +570,7 @@ namespace LilyMod
             try
             {
                 _applying = true;
+                Display.Observe(__instance);
                 ApplyPhraseGroup(__instance);
                 ApplyScoped(__instance);
                 var orig = __instance.sprite;

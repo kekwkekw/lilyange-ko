@@ -1,4 +1,4 @@
-# LilyMod Android 0.6.1
+# LilyMod Android 0.6.3
 
 Requires the .NET 10 SDK, Python 3.10+ on PATH as `python`, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
 
@@ -10,13 +10,19 @@ The result is `bin/Release/net10.0/LilyMod.dll`. Back up the installed DLL/confi
 
 For online updates, `UserData/LilyMod/config.json` should use `CdnBaseUrl=https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main`. An existing `UserData/LilyMod/cdn/` directory is an intentional local override; archive it outside that path when restoring normal CDN operation. Cached translations remain usable on a network failure.
 
-### Data and update behavior in 0.6.1
+### Data and update behavior in 0.6.3
 
 Build from a full checkout. The build runs `src/build_seed.py` against the checked-out `manifest.json`, core dictionaries and scenario files. The DLL includes this verified offline snapshot. Rebuilding the same code with a newer CDN snapshot can change its hash. Preserve the original artifact when a particular binary hash is required.
 
 The mod checks for updates at startup and every 20 minutes while running. It activates core data and images independently, reuses verified cache files and keeps a previous generation for recovery. A valid local `cdn/` override disables remote sync. `translation-status.json` under `UserData/LilyMod/` records the running version and sync status. `src/gacha_titles.json` only supplements the two pre-update dictionary hashes recorded in that file. Subsequent dictionaries take precedence, including removals.
 
 The release handles `G_PlayerName` and updates the writable choice summary. Capture is off by default. Developer capture also requires a future `CaptureUntilUtc` time within eight hours of loading the configuration.
+
+### Presentation bundles
+
+Version 0.6.3 also reads the independently hashed gacha, news and fortune files in `manifest.files`. The client stores each approved file in its own active generation. These files arrive over the CDN on first sync. The offline snapshot supplies core text and scenarios, including the download confirmation with its dynamic file size.
+
+Edit the data under `authoring/ko/display/` and rebuild the CDN. Match gacha overlays to a known artwork revision. The WebView translator targets in-game notice pages and requires a matching article. Keep the fortune bundle disabled until its specific in-game animation has been checked. No executable script is distributed through the presentation files.
 
 ### Earlier releases
 

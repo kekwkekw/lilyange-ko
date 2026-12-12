@@ -268,6 +268,8 @@ def compile_cdn(root,out):
     inputs=[root/'authoring/manifest.json',root/'bindings/runtime.json',root/'bindings/scenarios.json',root/'bindings/runtime_layout.json',root/'authoring/ko/ui/patterns.json',root/'policy/HOLD_POLICY_FROZEN.md']+[root/p for p in config['files']]+[root/b['authoring_file'] for b in read(root/'bindings/scenarios.json').values()]
     inputs.extend(root/f'authoring/ko/reference/{name}.jsonl' for name in manifest.get('reference_texts',{}))
     inputs.extend(image_inputs)
+    from lily_display import compile_display
+    inputs.extend(compile_display(root,out,manifest,held))
     inputs.extend(p for p in (root/'policy').rglob('*') if p.is_file() and p not in inputs)
     inputs.extend(root/p for p in ('authoring/ko/ui/compositions.json','catalog/observations.jsonl','review/source_decisions.jsonl','review/withheld_units.jsonl') if (root/p).exists())
     manifest['authoring']={'schema':1,'input_digest':fingerprint_inputs(root,inputs),'entries':len(entries),'bindings':len(read(root/'bindings/runtime.json')['bindings']),'runtime_contract':1}

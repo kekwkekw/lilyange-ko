@@ -38,4 +38,10 @@
     <Exec Command="python &quot;$(MSBuildProjectDirectory)/src/build_seed.py&quot; &quot;$(IntermediateOutputPath)starter.zip&quot;" />
   </Target>
   <ItemGroup><EmbeddedResource Include="src\gacha_titles.json" LogicalName="LilyMod.gacha_titles.json" /></ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine.UIModule"><HintPath>$(InteropDir)\UnityEngine.UIModule.dll</HintPath><Private>false</Private></Reference>
+    <EmbeddedResource Include="src/Notice.js" LogicalName="LilyMod.Notice.js" />
+    <Reference Include="Il2Cppspine-unity"><HintPath>$(InteropDir)\Il2Cppspine-unity.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2Cppspine-csharp"><HintPath>$(InteropDir)\Il2Cppspine-csharp.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
 </Project>

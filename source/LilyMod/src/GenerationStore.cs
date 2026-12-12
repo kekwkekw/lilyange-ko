@@ -115,6 +115,7 @@ public static partial class LilytransStore
                 Commit("core",dir);
             }
         }
+        RestoreDisplay(local);
         if(!Config.EnableImageTranslation){Status("images disabled");return;}
         foreach(var root in (local?new[]{LocalCdnDir}:new[]{Resolve("images","active"),Resolve("images","previous"),CacheDir})) {
             if(root==null)continue;
@@ -256,7 +257,7 @@ public static partial class LilytransStore
             var now=DateTime.UtcNow.ToString("O");
             if(status=="current")lastGood=now;
             AtomicWriteBytes(Path.Combine(RootDir,"translation-status.json"),JsonSerializer.SerializeToUtf8Bytes(new {
-                mod="0.6.2",utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
+                mod="0.6.3",utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
             }));
         } catch { }
     }
@@ -270,6 +271,7 @@ public static partial class LilytransStore
             var files=Manifest(Encoding.UTF8.GetString(raw));
             try {await StageCore(files,raw,token);}
             catch(Exception e){issue="core:"+e.GetType().Name;}
+            issue+=await StageDisplay(files,token);
             if(Config.EnableImageTranslation) {
                 try {await StageImages(files,token);}
                 catch(Exception e){issue+=" images:"+e.GetType().Name;}

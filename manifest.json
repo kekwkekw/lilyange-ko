@@ -19,7 +19,7 @@
       "r2_excluded_skipped": 238,
       "r2_player_token_normalized": 822
     },
-    "ui_entries": 12370,
+    "ui_entries": 12377,
     "ui_extra_static_merged": 740,
     "ui_r2_merged": 4,
     "ui_r2_choices_merged": 21,
@@ -27,8 +27,8 @@
     "names_entries": 260,
     "api_dict_endpoints": 47,
     "api_dict_entries": 46820,
-    "api_templates_entries": 122,
-    "image_bindings": 825
+    "api_templates_entries": 130,
+    "image_bindings": 835
   },
   "core": {
     "scenario_index": {
@@ -38,8 +38,8 @@
     },
     "ui": {
       "path": "translations/ko/ui.json",
-      "sha256": "eeaf6f6ac60535842349dfdd6c5d97d6a467a99fb27837ca696419b5cab5fa69",
-      "bytes": 3372873
+      "sha256": "54cf467e6f70d5760ed5d723ac7ca5d5d9d477bda55c3f5b8ad936c89c7acb70",
+      "bytes": 3374446
     },
     "ui_scoped": {
       "path": "translations/ko/ui_scoped.json",
@@ -58,14 +58,14 @@
     },
     "api_templates": {
       "path": "translations/ko/api_templates.json",
-      "sha256": "02f70842e8ed5fce4189b40bc24a21199395532435f6fbc697b9241df784cdf5",
-      "bytes": 35797
+      "sha256": "8308f7f4bb59c756d0e3f633957b6531052f1ca7787971225ade6bcb49816b5a",
+      "bytes": 38647
     }
   },
   "images": {
     "path": "translations/ko/images.json",
-    "sha256": "b9280bb22a9373a98ac244ae51903ca3b9c28ac1ab9e1e670e91fd76a430494b",
-    "bytes": 317931
+    "sha256": "3e56a393b8420330ecb995c95a2611cadbcd4e2bb3798ea24a0ca54ad6a46b1c",
+    "bytes": 322099
   },
   "font": {
     "path": "fonts/NotoSansKR-Regular.ttf",
@@ -140,11 +140,25 @@
     "scenario_scripts_added": 14,
     "context_count": 2045
   },
+  "files": {
+    "translations/ko/display/gacha.json": {
+      "sha256": "a292d8d5c9b7d0ae9a08af365f6e6f3bf8c20ac1adb94a6cf6d306662e6c609f",
+      "bytes": 1920493
+    },
+    "translations/ko/display/news.json": {
+      "sha256": "e23b37063c56bb4f99ef4a44a022f8e3ddab0e53def1dcdb405386eebfcfda34",
+      "bytes": 161421
+    },
+    "translations/ko/display/fortune.json": {
+      "sha256": "12220862e24a5c203cb97da456c6c4e3f00df63f0d3bea94b03336e463de61ad",
+      "bytes": 261631
+    }
+  },
   "authoring": {
     "schema": 1,
-    "input_digest": "fbd116a85e2f14662356a2fb8652d907af5a24507b937001f02d2c522ea12b12",
-    "entries": 20624,
-    "bindings": 59451,
+    "input_digest": "7ac88b3b6b1e785c12ea211f5b87ea4fd2418cfeff7ae40445111f1fb786fbda",
+    "entries": 20629,
+    "bindings": 59458,
     "runtime_contract": 1
   }
 }

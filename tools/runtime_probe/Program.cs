@@ -68,3 +68,11 @@ namespace LilyMod {
     public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
  }
 }
+
+// These console fixtures load only the text dictionaries, without Unity display rendering.
+namespace LilyMod {
+ public static partial class LilytransStore {
+    private static void RestoreDisplay(bool local) {}
+    private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) => Task.FromResult("");
+ }
+}

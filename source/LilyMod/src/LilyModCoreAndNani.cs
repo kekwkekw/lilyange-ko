@@ -4,7 +4,7 @@ using System.Reflection;
 using HarmonyLib;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.6.2", "LilyAndroid")]
+[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.6.3", "LilyAndroid")]
 [assembly: MelonGame]
 
 namespace LilyMod
@@ -27,6 +27,7 @@ namespace LilyMod
                 UiTextPatch.Apply(harmony);
                 NativeUiPatch.Apply(harmony);
                 ImagePatch.Apply(harmony);
+                Display.Apply(harmony);
                 DialogueVisualPatch.Apply(harmony);
                 NaninovelPatch.Apply(harmony);
                 NetworkApiPatch.Apply(harmony);
@@ -34,7 +35,7 @@ namespace LilyMod
                     UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
                 if (LilytransStore.Config.EnableAuthCapture)
                     Log.Msg($"[LILY-CAPTURE] Sanitized auth capture ENABLED (mode={LilytransStore.Config.CaptureMode}) -> {AuthCapture.CaptureDir}");
-                Log.Msg("[LILY] Initialization complete (v0.6.2).");
+                Log.Msg("[LILY] Initialization complete (v0.6.3).");
             }
             catch (Exception ex)
             {
@@ -58,6 +59,7 @@ namespace LilyMod
 
         public override void OnUpdate()
         {
+            Display.Tick();
             if(LilytransStore.PendingUiReload) {
                 LilytransStore.PendingUiReload=false;
                 try {UiTextPatch.RefreshLabels();}catch(Exception e){Log?.Warning("[LILY] refresh: "+e.GetType().Name);}
@@ -85,6 +87,7 @@ namespace LilyMod
             {
                 _configPollCounter = 0;
                 LilytransStore.TickSync();
+                try{LilytransStore.PreviewRefresh();}catch{}
                 if (LilytransStore.Config.EnableDebugLog) UiInspection.PollRequest();
                 if (LilytransStore.TryReloadConfigIfChanged())
                 {

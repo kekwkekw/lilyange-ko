@@ -11,6 +11,13 @@ void Check(string input,string expected) {
  results.Add(new{input,expected,actual,matched,pass});if(!pass)failures++;
 }
 Load(args[0]);
+Check("必要なファイルをダウンロードしますか？\n合計サイズ：11.68 MB\n\nWi-Fi環境でのダウンロードを推奨します。\n通信環境によっては時間がかかる場合があります。","필요한 파일을 다운로드할까요?\n전체 크기 11.68 MB\n\nWi-Fi 환경에서 다운로드하는 것을 권장합니다.\n통신 환경에 따라 시간이 걸릴 수 있습니다.");
+Check("必要なファイルをダウンロードしますか？\n合計サイズ：1.19 GB\n\nWi-Fi環境でのダウンロードを推奨します。\n通信環境によっては時間がかかる場合があります。","필요한 파일을 다운로드할까요?\n전체 크기 1.19 GB\n\nWi-Fi 환경에서 다운로드하는 것을 권장합니다.\n통신 환경에 따라 시간이 걸릴 수 있습니다.");
+Check("親愛度：レベル15達成【シュー】","친밀도 레벨 15 달성【슈】");
+Check("りりあん体力テスト","리리안 체력 테스트");
+Check("2026年12月21日 04時59分まで","2026년 12월 21일 04시 59분까지");
+Check("親愛度：レベル15達成【未知の人物】",null);
+Check("ルナストライク：+3達成【モル】","루나 스트라이크: +3 달성【몰】");
 Check("あと １２ 日","12일 남음");
 Check("あと{0}日",null);
 Check("魔獣ヨーウィーからの挑戦状！1","마수 요위의 도전장! 1");
@@ -151,5 +158,13 @@ namespace LilyMod {
  public static class ImagePatch {
     public static bool LoadFromDisk(string s)=>false;
     public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
+ }
+}
+
+// These console fixtures load only the text dictionaries, without Unity display rendering.
+namespace LilyMod {
+ public static partial class LilytransStore {
+    private static void RestoreDisplay(bool local) {}
+    private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) => Task.FromResult("");
  }
 }

@@ -1098,7 +1098,7 @@
     "paths": [
       "*"
     ],
-    "source_regex": "^([0-9０-９]{4})年([0-9０-９]{1,2})月([0-9０-９]{1,2})日([0-9０-９]{1,2})時([0-9０-９]{2})分まで$",
+    "source_regex": "^([0-9０-９]{4})年([0-9０-９]{1,2})月([0-9０-９]{1,2})日[ \\u3000]*([0-9０-９]{1,2})時([0-9０-９]{2})分まで$",
     "ko_format": "{0}년 {1}월 {2}일 {3}시 {4}분까지"
   },
   {
@@ -1130,5 +1130,106 @@
     ],
     "source_regex": "^このパスは([0-9０-９]{4}/[0-9０-９]{1,2}/[0-9０-９]{1,2}\\s+[0-9０-９]{1,2}:[0-9０-９]{2})に削除されます。$",
     "ko_format": "이 패스는 {0}에 삭제됩니다."
+  },
+  {
+    "id": "ui_album_affinity_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^親愛度：レベル([0-9０-９]{1,3})達成【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "친밀도 레벨 {0} 달성【{1}】",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_album_level_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^レベル：([0-9０-９]{1,3})達成【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "레벨: {0} 달성【{1}】",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_album_limit_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^上限突破：✦([0-9０-９]{1,3})達成【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "한계 돌파: ✦{0} 달성【{1}】",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_album_strike_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ルナストライク：\\+([0-9０-９]{1,3})達成【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "루나 스트라이크: +{0} 달성【{1}】",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_album_force_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ルナフォース：レベル([0-9０-９]{1,3})達成【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "루나 포스: 레벨 {0} 달성【{1}】",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_album_complete_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^すべてのミッション達成【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "모든 미션 달성【{0}】",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_album_meet_goal",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^リリアンと出逢う【([^【】\\r\\n{}]{1,60})】$",
+    "ko_format": "리리안과 만남【{0}】",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_title_download_size",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^必要なファイルをダウンロードしますか？\\n合計サイズ：[ \\u3000]*([0-9]{1,9}(?:[.,][0-9]{1,3})?[ \\u00A0]*(?:MB|GB))\\n\\nWi-Fi環境でのダウンロードを推奨します。\\n通信環境によっては時間がかかる場合があります。$",
+    "ko_format": "필요한 파일을 다운로드할까요?\n전체 크기 {0}\n\nWi-Fi 환경에서 다운로드하는 것을 권장합니다.\n통신 환경에 따라 시간이 걸릴 수 있습니다."
   }
 ]
