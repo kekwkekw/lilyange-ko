@@ -1,13 +1,11 @@
 using System;
-using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using HarmonyLib;
-using Il2CppFebucci.UI;
 using Il2CppTMPro;
 using UnityEngine;
+using Il2CppInterop.Runtime;
 using UnityEngine.TextCore.LowLevel;
-using UnityEngine.UI;
 
 namespace LilyMod
 {
@@ -18,6 +16,7 @@ namespace LilyMod
         public static bool IsInitialized;
 
         private static int attempts;
+        private static bool loading;
         private static DateTime nextAttempt;
 
         public static void Apply(HarmonyLib.Harmony harmony)
@@ -62,34 +61,36 @@ namespace LilyMod
 
         public static void EnsureKoreanFontInitialized()
         {
-            if (IsInitialized || attempts>=8 || DateTime.UtcNow<nextAttempt)
+            if (loading || IsInitialized || attempts>=8 || DateTime.UtcNow<nextAttempt)
                 return;
 
             try
             {
+                loading=true;
                 if (TMP_Settings.instance == null)
                     return;
 
                 nextAttempt=DateTime.UtcNow.AddSeconds(Math.Min(30,1<<attempts++));
-                KoreanOsFont = LoadKoreanOsFont();
-                if (KoreanOsFont == null)
-                {
-                    LilytransStore.Log.Warning("[LILY-FONT] Failed to load any Korean OS/TTF font.");
+                var font = LoadKoreanOsFont();
+                if (font == null || !font.HasCharacter('가')) return;
+                var next = CreateKoreanTmpFont(font);
+                if (next==null) {
+                    if(KoreanOsFont==null) {
+                        font.hideFlags=HideFlags.HideAndDontSave;
+                        KoreanOsFont=font;
+                        LilytransStore.PendingUiReload=true;
+                    }
                     return;
                 }
-
-                KoreanOsFont.hideFlags = HideFlags.HideAndDontSave;
-                KoreanTmpFont = CreateKoreanTmpFont(KoreanOsFont);
-                if (KoreanTmpFont == null)
-                {
-                    LilytransStore.Log.Warning("[LILY-FONT] Failed to create TMP_FontAsset.");
-                    return;
-                }
-
-                KoreanTmpFont.name = "LilyMod_Korean_SDF";
-                KoreanTmpFont.hideFlags = HideFlags.HideAndDontSave;
-
-                AttachFallbackToSettings();
+                next.name = "LilyMod_Korean_SDF";
+                var previous = KoreanTmpFont;
+                if (!Attach(next,previous)) return;
+                font.hideFlags = HideFlags.HideAndDontSave;
+                next.hideFlags = HideFlags.HideAndDontSave;
+                if (KoreanOsFont!=null && KoreanOsFont!=font) KoreanOsFont.hideFlags=HideFlags.None;
+                KoreanOsFont = font;
+                KoreanTmpFont = next;
+                LilytransStore.PendingUiReload=true;
                 EnableModernHangulLineBreaking();
 
                 IsInitialized = true;
@@ -97,8 +98,10 @@ namespace LilyMod
             }
             catch (Exception ex)
             {
-                LilytransStore.Log.Error($"[LILY-FONT] EnsureKoreanFontInitialized error: {ex}");
+                RuntimeModules.Fault("tmp-init",ex);
+                LilytransStore.Log.Error($"[LILY-FONT] EnsureKoreanFontInitialized error: {ex.GetType().Name}");
             }
+            finally { loading=false; }
         }
 
         private static Font LoadKoreanOsFont()
@@ -107,7 +110,7 @@ namespace LilyMod
             if (!string.IsNullOrEmpty(path) && File.Exists(path))
             {
                 var font = TryCreateFontFromPath(path);
-                if (font != null)
+                if (font != null && font.HasCharacter('가'))
                 {
                     LilytransStore.Log.Msg($"[LILY-FONT] Loaded bundled font: {path}");
                     return font;
@@ -125,7 +128,7 @@ namespace LilyMod
                     "Roboto"
                 };
                 var osFont = Font.CreateDynamicFontFromOSFont(candidates, 32);
-                if (osFont != null)
+                if (osFont != null && osFont.HasCharacter('가'))
                 {
                     LilytransStore.Log.Msg($"[LILY-FONT] Loaded OS font via CreateDynamicFontFromOSFont: {osFont.name}");
                     return osFont;
@@ -149,7 +152,7 @@ namespace LilyMod
                             osPath.IndexOf("CJK", StringComparison.OrdinalIgnoreCase) >= 0)
                         {
                             var font = TryCreateFontFromPath(osPath);
-                            if (font != null)
+                            if (font != null && font.HasCharacter('가'))
                             {
                                 LilytransStore.Log.Msg($"[LILY-FONT] Loaded OS font from path: {osPath}");
                                 return font;
@@ -166,12 +169,50 @@ namespace LilyMod
             return null;
         }
 
-        private static Font TryCreateFontFromPath(string path)
+        private static AssetBundle _fontBundle;
+        internal static Font TryBundledFace(string filename)
+        {
+            try {
+                if(_fontBundle==null) {
+                    var file=FontPack.Resolve(LilytransStore.RootDir);
+                    // This player strips the synchronous LoadFromFile internal call.
+                    // Use the same entry point as Addressables. Unity completes a
+                    // file request when the assetBundle property is accessed.
+                    try { _fontBundle=AssetBundle.LoadFromFileAsync(file).assetBundle; }
+                    catch(Exception e) { LilytransStore.Log?.Warning("[LILY-FONT] File request: "+e.Message); }
+                    if(_fontBundle==null) {
+                        var bytes=new Il2CppInterop.Runtime.InteropTypes.Arrays.Il2CppStructArray<byte>(File.ReadAllBytes(file));
+                        _fontBundle=AssetBundle.LoadFromMemory(bytes);
+                    }
+                    if(_fontBundle==null)throw new InvalidDataException("Cannot open font pack");
+                }
+                if(_fontBundle==null)return null;
+                var asset=_fontBundle.LoadAsset("assets/fonts/"+filename.ToLowerInvariant(),Il2CppType.Of<Font>());
+                var font=asset?.TryCast<Font>();
+                if(font==null || !font.HasCharacter('가') || !font.HasCharacter('힣'))
+                    throw new InvalidDataException("No Korean glyphs in "+filename);
+                LilytransStore.Log?.Msg("[LILY-FONT] Loaded pack font "+font.name);
+                return font;
+            }catch(Exception e){
+                RuntimeModules.Fault("font-pack",e);
+                LilytransStore.Log?.Warning("[LILY-FONT] Pack: "+e.Message);
+                return null;
+            }
+        }
+
+        internal static Font TryCreateFontFromPath(string path)
         {
             try
             {
-                var f = new Font();
-                Font.Internal_CreateFontFromPath(f, path);
+                string name=Path.GetFileName(path);
+                if(name is "ResourceHanRoundedKR-Medium.ttf" or "ResourceHanRoundedKR-Bold.ttf" or "NotoSansKR-Regular.ttf") {
+                    var asset=TryBundledFace(name);
+                    if(asset!=null)return asset;
+                }
+                // The path constructor creates one native font. Reinitialising a
+                // default Font on Android can leave the original native face.
+                var f = new Font(path);
+                LilytransStore.Log.Msg($"[LILY-FONT] File {Path.GetFileName(path)} name={f.name} ko={f.HasCharacter('가')} last={f.HasCharacter('힣')}");
                 return f;
             }
             catch (Exception ex)
@@ -213,32 +254,37 @@ namespace LilyMod
             }
         }
 
-        private static void AttachFallbackToSettings()
+        private static void AttachFallbackToSettings() => Attach(KoreanTmpFont,null);
+
+        private static bool Attach(TMP_FontAsset next,TMP_FontAsset previous)
         {
-            if (KoreanTmpFont == null || TMP_Settings.instance == null)
-                return;
-
-            try
-            {
-                var list = TMP_Settings.fallbackFontAssets;
-                if (list == null)
-                {
-                    list = new Il2CppSystem.Collections.Generic.List<TMP_FontAsset>();
-                    TMP_Settings.instance.m_fallbackFontAssets = list;
+            try {
+                if (next==null || TMP_Settings.instance==null) return false;
+                var list=TMP_Settings.fallbackFontAssets;
+                if (list==null) {
+                    list=new Il2CppSystem.Collections.Generic.List<TMP_FontAsset>();
+                    TMP_Settings.instance.m_fallbackFontAssets=list;
                 }
-
-                for (int i = 0; i < list.Count; i++)
-                {
-                    if (list[i] == KoreanTmpFont)
-                        return;
+                for (int i=0;i<list.Count;i++) {
+                    if (list[i]==next) return true;
+                    if (previous!=null && list[i]==previous) {
+                        list[i]=next;
+                        previous.hideFlags=HideFlags.None;
+                        return true;
+                    }
                 }
+                list.Add(next);
+                return true;
+            } catch(Exception e) { RuntimeModules.Fault("tmp",e); return false; }
+        }
 
-                list.Add(KoreanTmpFont);
-            }
-            catch (Exception ex)
-            {
-                LilytransStore.Log.Warning($"[LILY-FONT] AttachFallbackToSettings failed: {ex.Message}");
-            }
+        internal static void Detach()
+        {
+            try {
+                if (_fontBundle!=null) { _fontBundle.Unload(false); _fontBundle=null; }
+                if (KoreanTmpFont!=null && TMP_Settings.instance!=null)
+                    TMP_Settings.fallbackFontAssets?.Remove(KoreanTmpFont);
+            } catch(Exception e) { RuntimeModules.Fault("tmp",e); }
         }
 
         private static void EnableModernHangulLineBreaking()
@@ -259,288 +305,5 @@ namespace LilyMod
             }
         }
 
-        public static void EnsureLegacyFont(Text uiText)
-        {
-            if (KoreanOsFont == null || uiText == null)
-                return;
-
-            try
-            {
-                if (uiText.font == null || !uiText.font.HasCharacter('가'))
-                    uiText.font = KoreanOsFont;
-            }
-            catch
-            {
-                // Ignore destroyed or unsupported UI.Text instances.
-            }
-        }
-    }
-
-    public static class UiTextPatch
-    {
-        private static readonly HashSet<string> LoggedHits = new HashSet<string>(StringComparer.Ordinal);
-        private const int MaxLoggedHits = 20;
-
-        public static void Apply(HarmonyLib.Harmony harmony)
-        {
-            try
-            {
-                var tmpSetText = AccessTools.PropertySetter(typeof(TMP_Text), "text");
-                if (tmpSetText != null)
-                {
-                    harmony.Patch(tmpSetText, prefix: new HarmonyMethod(typeof(UiTextPatch), nameof(TmpSetTextPrefix)));
-                    LilytransStore.Log.Msg("[LILY-UI] Hooked TMP_Text.set_text");
-                }
-
-                // Hook TMP_Text.SetText(string) and TMP_Text.SetText(string, bool) overloads
-                int setTextHooked = 0;
-                foreach (var m in typeof(TMP_Text).GetMethods(BindingFlags.Public | BindingFlags.Instance))
-                {
-                    if (m.Name != "SetText") continue;
-                    var ps = m.GetParameters();
-                    if ((ps.Length == 1 && ps[0].ParameterType == typeof(string)) ||
-                        (ps.Length == 2 && ps[0].ParameterType == typeof(string) && ps[1].ParameterType == typeof(bool)))
-                    {
-                        try
-                        {
-                            harmony.Patch(m, prefix: new HarmonyMethod(typeof(UiTextPatch), nameof(TmpSetTextMethodPrefix)));
-                            setTextHooked++;
-                        }
-                        catch (Exception ex)
-                        {
-                            LilytransStore.Log.Warning($"[LILY-UI] Failed hooking TMP_Text.SetText({ps.Length}): {ex.Message}");
-                        }
-                    }
-                }
-                if (setTextHooked > 0)
-                    LilytransStore.Log.Msg($"[LILY-UI] Hooked TMP_Text.SetText ({setTextHooked} overloads)");
-
-                // Hook TextMeshProUGUI.OnEnable so static scene/prefab Japanese labels are translated on activation
-                var tmpUguiOnEnable = AccessTools.Method(typeof(TextMeshProUGUI), "OnEnable");
-                if (tmpUguiOnEnable != null)
-                {
-                    harmony.Patch(tmpUguiOnEnable, postfix: new HarmonyMethod(typeof(UiTextPatch), nameof(TmpOnEnablePostfix)));
-                    LilytransStore.Log.Msg("[LILY-UI] Hooked TextMeshProUGUI.OnEnable");
-                }
-
-                var animatorSetText = AccessTools.Method(typeof(TextAnimator_TMP), "SetTextToSource", new[] { typeof(string) });
-                if (animatorSetText != null)
-                {
-                    harmony.Patch(animatorSetText, prefix: new HarmonyMethod(typeof(UiTextPatch), nameof(TextAnimatorPrefix)));
-                    LilytransStore.Log.Msg("[LILY-UI] Hooked TextAnimator_TMP.SetTextToSource");
-                }
-
-                var legacySetText = AccessTools.PropertySetter(typeof(Text), "text");
-                if (legacySetText != null)
-                {
-                    harmony.Patch(legacySetText, prefix: new HarmonyMethod(typeof(UiTextPatch), nameof(LegacyTextPrefix)));
-                    LilytransStore.Log.Msg("[LILY-UI] Hooked UnityEngine.UI.Text.set_text");
-                }
-
-                var legacyOnEnable = AccessTools.Method(typeof(Text), "OnEnable");
-                if (legacyOnEnable != null)
-                {
-                    harmony.Patch(legacyOnEnable, postfix: new HarmonyMethod(typeof(UiTextPatch), nameof(LegacyOnEnablePostfix)));
-                    LilytransStore.Log.Msg("[LILY-UI] Hooked UnityEngine.UI.Text.OnEnable");
-                }
-            }
-            catch (Exception ex)
-            {
-                LilytransStore.Log.Error($"[LILY-UI] Apply failed: {ex.Message}");
-            }
-        }
-
-        private static readonly Dictionary<int,(string jp,string ko)> Labels=new();
-        private static void Remember(UnityEngine.Object label,string jp,string ko)
-        {
-            if(label==null || jp.Length>512)return;
-            if(Labels.Count>=3000)Labels.Clear();
-            Labels[label.GetInstanceID()]=(jp,ko);
-        }
-        internal static void RefreshLabels()
-        {
-            void Update(UnityEngine.Object label,string value,Action<string> put) {
-                if(string.IsNullOrEmpty(value))return;
-                string jp=Labels.TryGetValue(label.GetInstanceID(),out var pair) && value==pair.ko ? pair.jp:value;
-                if(LilytransStore.TryTranslateUi(jp,out var ko) && ko!=value) {
-                    Remember(label,jp,ko);put(ko);
-                }
-            }
-            foreach(var t in UnityEngine.Object.FindObjectsOfType<TextMeshProUGUI>())
-                if(t!=null && !IsDialoguePrinterComponent(t)) Update(t,t.text,x=>t.text=x);
-            foreach(var t in UnityEngine.Object.FindObjectsOfType<Text>())
-                if(t!=null)Update(t,t.text,x=>t.text=x);
-        }
-
-        private static bool IsAlreadyPureKorean(string s)
-        {
-            return LilytransStore.ContainsHangul(s) && !LilytransStore.ContainsJapanese(s);
-        }
-
-        private static bool IsDialoguePrinterComponent(TMP_Text instance)
-        {
-            if (instance == null) return false;
-            string typeName = instance.GetIl2CppType()?.Name;
-            return !string.IsNullOrEmpty(typeName) &&
-                (typeName.Contains("Revealable") || typeName.Contains("Backlog"));
-        }
-
-        private static void TmpSetTextPrefix(TMP_Text __instance, ref string value)
-        {
-            try
-            {
-                if (string.IsNullOrEmpty(value) || !LilytransStore.Config.EnableUiTranslation)
-                    return;
-                if (IsAlreadyPureKorean(value))
-                    return;
-                if (IsDialoguePrinterComponent(__instance))
-                    return;
-
-                if (LilytransStore.TryTranslateUi(value, out var ko))
-                {
-                    Remember(__instance,value,ko);
-                    LogHit("TMP", value, ko);
-                    value = ko;
-                }
-            }
-            catch
-            {
-                // Keep UI rendering safe.
-            }
-        }
-
-        private static void TmpSetTextMethodPrefix(TMP_Text __instance, ref string __0)
-        {
-            try
-            {
-                if (string.IsNullOrEmpty(__0) || !LilytransStore.Config.EnableUiTranslation)
-                    return;
-                if (IsAlreadyPureKorean(__0))
-                    return;
-                if (IsDialoguePrinterComponent(__instance))
-                    return;
-
-                if (LilytransStore.TryTranslateUi(__0, out var ko))
-                {
-                    Remember(__instance,__0,ko);
-                    LogHit("TMP.SetText", __0, ko);
-                    __0 = ko;
-                }
-            }
-            catch
-            {
-                // Keep UI rendering safe.
-            }
-        }
-
-        private static void TmpOnEnablePostfix(TextMeshProUGUI __instance)
-        {
-            try
-            {
-                if (__instance == null || !LilytransStore.Config.EnableUiTranslation)
-                    return;
-                if (IsDialoguePrinterComponent(__instance))
-                    return;
-
-                string current = __instance.text;
-                if (string.IsNullOrEmpty(current) || IsAlreadyPureKorean(current))
-                    return;
-
-                if (LilytransStore.TryTranslateUi(current, out var ko))
-                {
-                    Remember(__instance,current,ko);
-                    LogHit("TMP.OnEnable", current, ko);
-                    __instance.text = ko;
-                }
-            }
-            catch
-            {
-                // Keep UI rendering safe.
-            }
-        }
-
-        private static void LegacyOnEnablePostfix(Text __instance)
-        {
-            try
-            {
-                if (__instance == null || !LilytransStore.Config.EnableUiTranslation)
-                    return;
-
-                string current = __instance.text;
-                if (string.IsNullOrEmpty(current))
-                    return;
-
-                if (!IsAlreadyPureKorean(current) && LilytransStore.TryTranslateUi(current, out var ko))
-                {
-                    Remember(__instance,current,ko);
-                    LogHit("Legacy.OnEnable", current, ko);
-                    __instance.text = ko;
-                    current = ko;
-                }
-
-                if (LilytransStore.ContainsHangul(current))
-                    FontPatch.EnsureLegacyFont(__instance);
-            }
-            catch
-            {
-                // Keep UI rendering safe.
-            }
-        }
-
-        private static void TextAnimatorPrefix(ref string text)
-        {
-            try
-            {
-                if (string.IsNullOrEmpty(text) || !LilytransStore.Config.EnableUiTranslation)
-                    return;
-                if (IsAlreadyPureKorean(text))
-                    return;
-
-                if (LilytransStore.TryTranslateUi(text, out var ko))
-                {
-                    LogHit("Febucci", text, ko);
-                    text = ko;
-                }
-            }
-            catch
-            {
-                // Keep UI rendering safe.
-            }
-        }
-
-        private static void LegacyTextPrefix(Text __instance, ref string value)
-        {
-            try
-            {
-                if (string.IsNullOrEmpty(value))
-                    return;
-
-                if (LilytransStore.Config.EnableUiTranslation &&
-                    !IsAlreadyPureKorean(value) &&
-                    LilytransStore.TryTranslateUi(value, out var ko))
-                {
-                    Remember(__instance,value,ko);
-                    LogHit("LegacyUI", value, ko);
-                    value = ko;
-                }
-
-                if (LilytransStore.ContainsHangul(value))
-                    FontPatch.EnsureLegacyFont(__instance);
-            }
-            catch
-            {
-                // Keep UI rendering safe.
-            }
-        }
-
-        private static void LogHit(string source, string original, string translated)
-        {
-            if(!LilytransStore.Config.EnableDebugLog)return;
-            int limit = Math.Min(20,LilytransStore.Config.MaxDebugLogs);
-            if (LoggedHits.Count >= limit || !LoggedHits.Add(original))
-                return;
-
-            LilytransStore.Log.Msg($"[LILY-UI] ({source}) \"{original}\" -> \"{translated}\"");
-        }
     }
 }

@@ -30,7 +30,7 @@ namespace LilyMod
             public bool HadOriginalRgb;
 
             // Optional CircleOutline / Shadow / Outline original state
-            public MonoBehaviour CircleOutline;
+            public Il2Cpp.CircleOutline CircleOutline;
             public bool CircleOutlineCaptured;
             public bool CircleOutlineWasEnabled;
             public Color CircleOutlineOriginalColor;
@@ -83,12 +83,6 @@ namespace LilyMod
         private static Color _nameColor = Color.white;
         private static Color _outlineColor = new Color(0.14f, 0.14f, 0.14f, 0.92f);
 
-        private static PropertyInfo _circleColorProp;
-        private static FieldInfo _circleColorField;
-        private static PropertyInfo _circleDistProp;
-        private static FieldInfo _circleDistField;
-        private static bool _circleMembersResolved;
-
         public static void Apply(HarmonyLib.Harmony harmony)
         {
             RefreshParsedColors();
@@ -125,6 +119,7 @@ namespace LilyMod
             }
             catch (Exception ex)
             {
+                RuntimeModules.Miss(methodName,ex);
                 LilyModCore.Log?.Warning($"[LILY-VIS] Hook {type.Name}.{methodName} failed: {ex.Message}");
             }
         }
@@ -166,8 +161,6 @@ namespace LilyMod
                 var slider = __instance.GetComponent<Slider>();
                 if (slider != null)
                 {
-                    if (LilytransStore.Config.DialogueWindowAlpha >= 0f)
-                        slider.value = Clamp01(LilytransStore.Config.DialogueWindowAlpha);
                     _nativeSliderAlpha = Clamp01(slider.value);
                     ApplyAllTracked();
                 }
@@ -266,38 +259,8 @@ namespace LilyMod
         private static void CaptureLegacyEffects(LegacyTextState lts)
         {
             var go = lts.Text.gameObject;
-            var comps = go.GetComponents<MonoBehaviour>();
-            if (comps != null)
-            {
-                foreach (var mb in comps)
-                {
-                    if (mb == null) continue;
-                    string tn = mb.GetIl2CppType()?.Name ?? "";
-                    if (string.Equals(tn, "CircleOutline", StringComparison.Ordinal))
-                    {
-                        lts.CircleOutline = mb;
-                        ResolveCircleMembers(mb);
-                        break;
-                    }
-                }
-            }
+            lts.CircleOutline=go.GetComponent<Il2Cpp.CircleOutline>();
             lts.ExistingShadow = go.GetComponent<Shadow>();
-        }
-
-        private static void ResolveCircleMembers(MonoBehaviour sample)
-        {
-            if (_circleMembersResolved || sample == null) return;
-            _circleMembersResolved = true;
-            try
-            {
-                var t = sample.GetType();
-                const BindingFlags bf = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;
-                _circleColorProp = t.GetProperty("effectColor", bf) ?? t.GetProperty("m_EffectColor", bf);
-                _circleColorField = t.GetField("m_EffectColor", bf) ?? t.GetField("effectColor", bf);
-                _circleDistProp = t.GetProperty("effectDistance", bf) ?? t.GetProperty("m_EffectDistance", bf);
-                _circleDistField = t.GetField("m_EffectDistance", bf) ?? t.GetField("effectDistance", bf);
-            }
-            catch { }
         }
 
         private static void ApplyToPrinter(PrinterVisualState state)
@@ -318,7 +281,8 @@ namespace LilyMod
             }
             else
             {
-                effectiveWinAlpha = state.TextPanelBg != null ? state.TextPanelBg.color.a : state.OrigTextPanelAlpha;
+                effectiveWinAlpha = state.OrigTextPanelAlpha;
+                if (state.TextPanelBg != null) SetImageAlpha(state.TextPanelBg, effectiveWinAlpha);
             }
 
             // Apply AuthorNamePanel alpha (follows window alpha unless explicitly overridden)
@@ -326,7 +290,7 @@ namespace LilyMod
             {
                 float authorAlpha = cfg.DialogueAuthorNameAlpha >= 0f
                     ? Clamp01(cfg.DialogueAuthorNameAlpha)
-                    : (cfg.DialogueWindowAlpha >= 0f || _nativeSliderAlpha >= 0f
+                    : (cfg.DialogueWindowAlpha >= 0f
                         ? effectiveWinAlpha
                         : state.OrigAuthorPanelAlpha);
                 SetImageAlpha(state.AuthorNamePanelBg, authorAlpha);
@@ -555,62 +519,14 @@ namespace LilyMod
             return false;
         }
 
-        private static Color ReadCircleColor(MonoBehaviour mb)
+        private static Color ReadCircleColor(Il2Cpp.CircleOutline mb) => mb.m_EffectColor;
+        private static bool WriteCircleColor(Il2Cpp.CircleOutline mb,Color c)
         {
-            try
-            {
-                if (_circleColorProp != null && _circleColorProp.CanRead)
-                    return (Color)_circleColorProp.GetValue(mb);
-                if (_circleColorField != null)
-                    return (Color)_circleColorField.GetValue(mb);
-            }
-            catch { }
-            return Color.white;
+            mb.m_EffectColor=c;
+            return true;
         }
-
-        private static bool WriteCircleColor(MonoBehaviour mb, Color c)
-        {
-            try
-            {
-                if (_circleColorProp != null && _circleColorProp.CanWrite)
-                {
-                    _circleColorProp.SetValue(mb, c);
-                    return true;
-                }
-                if (_circleColorField != null)
-                {
-                    _circleColorField.SetValue(mb, c);
-                    return true;
-                }
-            }
-            catch { }
-            return false;
-        }
-
-        private static float ReadCircleDist(MonoBehaviour mb)
-        {
-            try
-            {
-                if (_circleDistProp != null && _circleDistProp.CanRead)
-                    return Convert.ToSingle(_circleDistProp.GetValue(mb));
-                if (_circleDistField != null)
-                    return Convert.ToSingle(_circleDistField.GetValue(mb));
-            }
-            catch { }
-            return 2f;
-        }
-
-        private static void WriteCircleDist(MonoBehaviour mb, float d)
-        {
-            try
-            {
-                if (_circleDistProp != null && _circleDistProp.CanWrite)
-                    _circleDistProp.SetValue(mb, d);
-                else if (_circleDistField != null)
-                    _circleDistField.SetValue(mb, d);
-            }
-            catch { }
-        }
+        private static float ReadCircleDist(Il2Cpp.CircleOutline mb) => mb.m_EffectDistance;
+        private static void WriteCircleDist(Il2Cpp.CircleOutline mb,float d) => mb.m_EffectDistance=d;
 
         private static void SetImageAlpha(Image img, float alpha)
         {

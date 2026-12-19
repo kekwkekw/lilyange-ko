@@ -1,3 +1,4 @@
+using System.Buffers.Binary;
 using System.IO.Compression;
 using System.Text;
 using System.Text.Json;
@@ -45,16 +46,19 @@ public static partial class LilytransStore
     private static string Pointer(string kind,string token="active")=>Path.Combine(Sets,kind+"."+token);
     private static string Resolve(string kind,string token) {
         var pointer=Pointer(kind,token);
-        if(!File.Exists(pointer))return null;
-        var hash=File.ReadAllText(pointer);
-        return ValidHash(hash)?Path.Combine(Sets,kind+"-"+hash):null;
+        try {
+            if(!File.Exists(pointer)||new FileInfo(pointer).Length!=64)return null;
+            var hash=File.ReadAllText(pointer);
+            return ValidHash(hash)?Path.Combine(Sets,kind+"-"+hash):null;
+        }catch(Exception e) when (e is IOException or UnauthorizedAccessException){return null;}
     }
-    private static void Commit(string kind,string dir){
+    private static void Commit(string kind,string dir,string loaded=null){
         var active=Pointer(kind);
         var hash=Path.GetFileName(dir).Substring(kind.Length+1);
         var previous=Resolve(kind,"active");
         if(dir==previous)return;
-        if(previous!=null && (kind!="core" || previous==CoreRoot))
+        // A bad active set may have been skipped at boot. Never copy it over the working fallback.
+        if(previous!=null && previous==loaded)
             AtomicWriteBytes(Pointer(kind,"previous"),File.ReadAllBytes(active));
         AtomicWriteBytes(active,Encoding.ASCII.GetBytes(hash));
     }
@@ -72,6 +76,25 @@ public static partial class LilytransStore
     private static string CoreDir(Dictionary<string,string> files)=>Path.Combine(Sets,"core-"+CoreId(files));
     private static void CheckFile(string path,string hash) {
         if(!Verified(path,hash))throw new InvalidDataException(Path.GetFileName(path));
+        if(path.EndsWith(".ttf")) {
+            using var font=File.OpenRead(path);
+            Span<byte> header=stackalloc byte[16];
+            font.ReadExactly(header[..12]);
+            int count=BinaryPrimitives.ReadUInt16BigEndian(header[4..]);
+            if(BinaryPrimitives.ReadUInt32BigEndian(header) is not (0x00010000 or 0x4f54544f)
+                || count is <1 or >256 || 12+count*16>font.Length)
+                throw new InvalidDataException("font directory");
+            bool cmap=false,head=false;
+            for(int i=0;i<count;i++) {
+                font.ReadExactly(header);
+                long offset=BinaryPrimitives.ReadUInt32BigEndian(header[8..]);
+                long length=BinaryPrimitives.ReadUInt32BigEndian(header[12..]);
+                if(offset+length>font.Length)throw new InvalidDataException("font table");
+                if(header[..4].SequenceEqual("cmap"u8)&&length>=4)cmap=true;
+                if(header[..4].SequenceEqual("head"u8)&&length>=54)head=true;
+            }
+            if(!cmap||!head)throw new InvalidDataException("font tables");
+        }
         if(path.EndsWith(".json")) {
             using var stream=File.OpenRead(path);
             using var doc=JsonDocument.Parse(stream,new JsonDocumentOptions{AllowDuplicateProperties=false});
@@ -95,7 +118,7 @@ public static partial class LilytransStore
             using var prior=JsonDocument.Parse(File.ReadAllBytes(Path.Combine(RootDir,"translation-status.json")));
             lastGood=prior.RootElement.GetProperty("lastGood").GetString();
         }catch{ }
-        var local=File.Exists(Path.Combine(LocalCdnDir,"manifest.json")) && TryRestoreCore(LocalCdnDir);
+        var local=Config.UseLocalCdn && File.Exists(Path.Combine(LocalCdnDir,"manifest.json")) && TryRestoreCore(LocalCdnDir);
         if(!local && !TryRestoreCore(Resolve("core","active")) && !TryRestoreCore(Resolve("core","previous")) && !TryRestoreCore(CacheDir)) {
             var raw=ReadSeed("manifest.json");
             var files=Manifest(Encoding.UTF8.GetString(raw));
@@ -122,13 +145,21 @@ public static partial class LilytransStore
             try {
                 var file=Path.Combine(root,Catalog);
                 if(!File.Exists(file))continue;
-                if(root!=CacheDir && root!=LocalCdnDir && !Verified(file,Path.GetFileName(root).Substring(7)))continue;
+                string sha=root==CacheDir||root==LocalCdnDir?
+                    Manifest(File.ReadAllText(Path.Combine(root,"manifest.json"))).GetValueOrDefault(Catalog):
+                    Path.GetFileName(root).Substring(7);
+                if(!Verified(file,sha))continue;
+                var entries=CheckedImages(File.ReadAllText(file),out var specs);
+                var ko=Path.GetDirectoryName(file);
+                if(entries.DistinctBy(e=>ImageFile(ko,e)).Any(e=>
+                    !VerifiedImage(ImageFile(ko,e),e.Sha256,specs[e.Sha256],out _)))continue;
                 if(ImagePatch.LoadFromDisk(Path.GetDirectoryName(file))) { ImageRoot=root;break; }
             }catch(Exception e){Log?.Warning("[LILY] skipped image set: "+e.GetType().Name);}
         }
         Status(local?"local":"started");
     }
     internal static string ImageFile(string ko,ImageEntry e) {
+        if(ko.StartsWith(Sets+Path.DirectorySeparatorChar,StringComparison.Ordinal))return Png(e.Sha256);
         string path=Path.Combine(ko,e.File);
         return File.Exists(path)?path:Png(e.Sha256);
     }
@@ -178,12 +209,13 @@ public static partial class LilytransStore
         var fontChanged=FontFilePath==null || !Verified(FontFilePath,files[CoreFiles.Last()]);
         token.ThrowIfCancellationRequested();
         AtomicWriteBytes(Path.Combine(dir,"manifest.json"),raw);
-        Commit("core",dir);
+        Commit("core",dir,old);
         activate();
         if(fontChanged)PendingFontReload=true;
         Log?.Msg("[LILY] core active "+Path.GetFileName(dir));
     }
-    internal static List<ImageEntry> CheckedImages(string json) {
+    internal static List<ImageEntry> CheckedImages(string json)=>CheckedImages(json,out _);
+    private static List<ImageEntry> CheckedImages(string json,out Dictionary<string,(int w,int h,int size)> specs) {
         using var doc=JsonDocument.Parse(json,new JsonDocumentOptions{AllowDuplicateProperties=false});
         var list=ImagePatch.ParseCatalog(json);
         var images=doc.RootElement.GetProperty("images");
@@ -191,7 +223,114 @@ public static partial class LilytransStore
         if(count==0 || count!=list.Count || list.Any(x=>!ValidHash(x.Sha256)||!SafeRel(x.File,"images/",".png"))
             || list.GroupBy(x=>x.File).Any(g=>g.Select(x=>x.Sha256).Distinct().Count()!=1))
             throw new InvalidDataException("image catalog");
+        specs=new();
+        var rows=images.ValueKind==JsonValueKind.Array?images.EnumerateArray().ToArray():
+            images.EnumerateObject().Select(x=>x.Value).ToArray();
+        for(int i=0;i<list.Count;i++) {
+            var row=rows[i];
+            int w=row.GetProperty("width").GetInt32(),h=row.GetProperty("height").GetInt32();
+            int size=row.TryGetProperty("bytes",out var b)?b.GetInt32():0;
+            string sha=list[i].Sha256;
+            if(w is <1 or >16384 || h is <1 or >16384 || size is <0 or >=33554432 ||
+               (specs.TryGetValue(sha,out var old)&&old!=(w,h,size)))
+                throw new InvalidDataException("image metadata");
+            specs[sha]=(w,h,size);
+        }
         return list;
+    }
+    internal static (int width,int height) PngSize(byte[] bytes)=>PngSize(bytes.AsSpan());
+    private static (int width,int height) PngSize(ReadOnlySpan<byte> png) {
+        if(png.Length<57 || BinaryPrimitives.ReadUInt64BigEndian(png)!=0x89504e470d0a1a0a ||
+           BinaryPrimitives.ReadUInt32BigEndian(png[8..])!=13 || !png[12..16].SequenceEqual("IHDR"u8))
+            throw new InvalidDataException("png header");
+        int w=BinaryPrimitives.ReadInt32BigEndian(png[16..]),h=BinaryPrimitives.ReadInt32BigEndian(png[20..]);
+        if(w is <1 or >16384 || h is <1 or >16384)throw new InvalidDataException("png dimensions");
+        bool data=false;
+        for(int p=33;p<=png.Length-12;) {
+            int length=BinaryPrimitives.ReadInt32BigEndian(png[p..]);
+            if(length<0 || length>png.Length-p-12)break;
+            var kind=png.Slice(p+4,4);
+            if(kind.SequenceEqual("IDAT"u8)&&length>0)data=true;
+            if(kind.SequenceEqual("IEND"u8)) {
+                if(data && length==0 && p+12==png.Length)return (w,h);
+                break;
+            }
+            p+=12+length;
+        }
+        throw new InvalidDataException("png chunks");
+    }
+    private static void CheckPng(ReadOnlySpan<byte> bytes,(int w,int h,int size) spec) {
+        if((spec.size!=0 && bytes.Length!=spec.size) || PngSize(bytes)!=(spec.w,spec.h))
+            throw new InvalidDataException("png dimensions or length");
+    }
+    private static bool VerifiedImage(string path,string hash,(int w,int h,int size) spec,out FileStamp stamp) {
+        stamp=default;
+        if(!File.Exists(path))return false;
+        // Capture identity at the start of this read, not after every other download has finished.
+        stamp=ImageStamp(path);
+        using var f=File.OpenRead(path);
+        if(f.Length is <57 or >=33554432)return false;
+        var buffer=System.Buffers.ArrayPool<byte>.Shared.Rent((int)f.Length);
+        try {
+            var bytes=buffer.AsSpan(0,(int)f.Length);
+            f.ReadExactly(bytes);
+            if(Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(bytes))!=hash)return false;
+            CheckPng(bytes,spec);
+            return true;
+        }finally{System.Buffers.ArrayPool<byte>.Shared.Return(buffer);}
+    }
+    private readonly record struct FileStamp(string Path,long Length,DateTime Time);
+    private static FileStamp ImageStamp(string path) {
+        var file=new FileInfo(path);
+        return new(path,file.Length,file.LastWriteTimeUtc);
+    }
+    // Cancellation can withdraw queued work. Once Unity owns the switch, wait for it to commit or roll back.
+    private sealed class MainSwitch(CancellationToken token) {
+        int claimed;
+        readonly TaskCompletionSource done=new(TaskCreationOptions.RunContinuationsAsynchronously);
+        internal bool TryClaim()=>Interlocked.Exchange(ref claimed,1)==0;
+        internal void Success()=>done.TrySetResult();
+        internal void Fail(Exception ex)=>done.TrySetException(ex);
+        internal async Task WaitAsync(){
+            using var registration=token.Register(()=>{if(TryClaim())done.TrySetCanceled(token);});
+            await done.Task.ConfigureAwait(false);
+        }
+    }
+    private sealed record ImageInstall(string Dir,string Hash,CancellationToken Token,FileStamp[] Objects) {
+        internal readonly MainSwitch Switch=new(Token);
+        internal bool Changed=>Objects.Any(file=>ImageStamp(file.Path)!=file);
+    }
+    private static ImageInstall imageInstall;
+    // Only the Unity thread may switch live bindings. Wait for its acknowledgement before reporting success.
+    internal static void ActivatePendingImages(Action refresh,Action clear) {
+        var request=Interlocked.Exchange(ref imageInstall,null);
+        if(request==null || !request.Switch.TryClaim())return;
+        var old=ImageRoot;
+        bool loaded=false;
+        try {
+            request.Token.ThrowIfCancellationRequested();
+            var path=Path.Combine(request.Dir,Catalog);
+            // Detect replacement between worker verification and this frame without hashing every PNG on Unity.
+            if(!Verified(path,request.Hash)||request.Changed)
+                throw new InvalidDataException("staged images changed");
+            if(!ImagePatch.LoadFromDisk(Path.GetDirectoryName(path)))
+                throw new InvalidDataException("image activation");
+            loaded=true;
+            refresh();
+            request.Token.ThrowIfCancellationRequested();
+            Commit("images",request.Dir,old);
+            ImageRoot=request.Dir;
+            request.Switch.Success();
+        }catch(Exception e){
+            if(loaded) {
+                try {
+                    if(old==null || !ImagePatch.LoadFromDisk(Path.GetDirectoryName(Path.Combine(old,Catalog))))clear();
+                    refresh();
+                }
+                catch(Exception ex){Log?.Warning("[LILY] image rollback: "+ex.GetType().Name);}
+            }
+            request.Switch.Fail(e);
+        }
     }
     private static async Task StageImages(Dictionary<string,string> files,CancellationToken token) {
         var sha=files[Catalog];
@@ -200,24 +339,36 @@ public static partial class LilytransStore
         var file=Path.Combine(dir,Catalog);
         var legacy=Path.Combine(CacheDir,Catalog);
         var data=Verified(file,sha)?File.ReadAllBytes(file):Verified(legacy,sha)?File.ReadAllBytes(legacy):await Download(Catalog,sha,token);
-        var entries=CheckedImages(Encoding.UTF8.GetString(data));
-        await Parallel.ForEachAsync(entries.DistinctBy(x=>x.Sha256),new ParallelOptions{MaxDegreeOfParallelism=4,CancellationToken=token},
-            async (e,ct)=>{
+        var entries=CheckedImages(Encoding.UTF8.GetString(data),out var specs);
+        int repaired=0;
+        var objects=entries.DistinctBy(x=>x.Sha256).ToArray();
+        var stamps=new FileStamp[objects.Length];
+        await Parallel.ForEachAsync(Enumerable.Range(0,objects.Length),new ParallelOptions{MaxDegreeOfParallelism=4,CancellationToken=token},
+            async (i,ct)=>{
+                var e=objects[i];
                 var target=Png(e.Sha256);
-                if(Verified(target,e.Sha256))return;
+                if(VerifiedImage(target,e.Sha256,specs[e.Sha256],out stamps[i]))return;
                 string rel="translations/ko/"+e.File;
                 var old=Path.Combine(CacheDir,rel);
                 var bytes=Verified(old,e.Sha256)?File.ReadAllBytes(old):await Download(rel,e.Sha256,ct);
-                if(bytes.Length<24 || bytes[0]!=137 || bytes[1]!=80 || bytes[2]!=78 || bytes[3]!=71)
-                    throw new InvalidDataException("png");
+                CheckPng(bytes,specs[e.Sha256]);
                 AtomicWriteBytes(target,bytes);
+                if(!VerifiedImage(target,e.Sha256,specs[e.Sha256],out stamps[i]))
+                    throw new InvalidDataException("staged object");
+                Interlocked.Increment(ref repaired);
             });
         token.ThrowIfCancellationRequested();
-        if(ImageRoot==dir && Verified(file,sha) && Resolve("images","active")==dir)return;
+        var request=new ImageInstall(dir,sha,token,stamps);
+        if(repaired==0 && ImageRoot==dir && Verified(file,sha) && Resolve("images","active")==dir) {
+            if(request.Changed)throw new InvalidDataException("active images changed");
+            return;
+        }
         AtomicWriteBytes(file,data);
-        Commit("images",dir);
-        ImageRoot=dir;
+        if(Interlocked.CompareExchange(ref imageInstall,request,null)!=null)
+            throw new InvalidOperationException("image activation pending");
         PendingImageReload=true;
+        try {await request.Switch.WaitAsync().ConfigureAwait(false);}
+        finally {Interlocked.CompareExchange(ref imageInstall,null,request);}
         Log?.Msg("[LILY] images ready "+entries.Count+" "+sha);
     }
     // Keep the rollback slot plus the newest complete content. Do not touch legacy files or incomplete downloads.

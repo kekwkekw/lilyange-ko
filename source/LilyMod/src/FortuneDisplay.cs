@@ -10,8 +10,9 @@ internal static partial class Display
     static SkeletonGraphic applied;
     static readonly List<(Texture key,Texture before,Texture2D after)> pages=new();
     static float deadline;
+    static SkeletonGraphic confirmed;
     static void Bonus(LoginBonusManager __instance){
-        bonus=__instance;deadline=Time.unscaledTime+90;
+        bonus=__instance;confirmed=null;deadline=Time.unscaledTime+90;
     }
     static void UndoFortune(){
         foreach(var p in pages){
@@ -29,17 +30,25 @@ internal static partial class Display
         pages.Clear();if(applied!=null)applied.SetMaterialDirty();applied=null;
     }
     static void CheckBonus(){
+        if(confirmed==null&&pages.Count==0){
+            if(Time.unscaledTime>deadline){bonus=null;return;}
+            if(!On(fortune)||!ImagePatch.Korean)return;
+        }
         var sg=bonus!=null?bonus.Omikuji_sg:null;
-        if(applied!=null&&applied==sg&&sg.isActiveAndEnabled&&LilytransStore.Config.EnableImageTranslation){
+        if(confirmed!=null&&(sg!=confirmed||!sg.isActiveAndEnabled))confirmed=null;
+        if(confirmed!=null&&applied!=null&&applied==sg&&sg.isActiveAndEnabled&&ImagePatch.Korean&&On(fortune)){
             if(pages.All(p=>sg.CustomTextureOverride.ContainsKey(p.key)&&sg.CustomTextureOverride[p.key]==p.after))return;
-            UndoFortune();bonus=null;return;
+            UndoFortune();confirmed=null;bonus=null;return;
         }
         if(pages.Count>0)UndoFortune();
-        if(!On(fortune)||!LilytransStore.Config.EnableImageTranslation||Time.unscaledTime>deadline){bonus=null;return;}
+        // Only an already matched, still visible instance can be switched after
+        // the initial wait. A language change must not extend the discovery window.
+        if(confirmed==null&&Time.unscaledTime>deadline){bonus=null;return;}
+        if(!On(fortune)||!ImagePatch.Korean)return;
         if(sg==null||!sg.isActiveAndEnabled||sg.skeletonDataAsset==null)return;
         var node=sg.transform;
         foreach(string name in fortune.GetProperty("path").GetString().Split('/').Reverse()){
-            if(node==null||node.name!=name){bonus=null;return;}
+            if(node==null||node.name!=name&&!(name=="LoginBonusWindow"&&node.name==name+"(Clone)")){bonus=null;return;}
             node=node.parent;
         }
         var assets=sg.skeletonDataAsset.atlasAssets;
@@ -71,6 +80,6 @@ internal static partial class Display
             tex.filterMode=key.filterMode;tex.wrapMode=key.wrapMode;tex.name="LilyMod:fortune"+(i+1);
         }
         foreach(var p in pages)map[p.key]=p.after;
-        sg.SetMaterialDirty();Info("fortune 3/3 applied");
+        sg.SetMaterialDirty();confirmed=sg;Info("fortune 3/3 applied");
     }
 }

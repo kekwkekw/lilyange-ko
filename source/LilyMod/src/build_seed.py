@@ -6,11 +6,15 @@ dest=Path(sys.argv[1])
 dest.parent.mkdir(parents=True,exist_ok=True)
 manifest=json.loads((root/'manifest.json').read_bytes())
 entries=list(manifest['core'].values())
+font=manifest['font']
+if font['path']!='fonts/NotoSansKR-Regular.ttf':
+    raise ValueError('offline font must match LilytransStore.CoreFiles')
+entries.append(font)
 entries.extend(json.loads((root/'translations/ko/scenario_index.json').read_bytes()).values())
 with zipfile.ZipFile(dest.with_suffix('.tmp'),'w') as z:
     for item in entries+[{'path':'manifest.json'}]:
         key=item['path']
-        if key!='manifest.json' and (not key.startswith('translations/ko/') or '..' in key or '\\' in key):
+        if key not in ('manifest.json',font['path']) and (not key.startswith('translations/ko/') or '..' in key or '\\' in key):
             raise ValueError(key)
         data=(root/key).read_bytes()
         if key!='manifest.json' and hashlib.sha256(data).hexdigest()!=item['sha256']:

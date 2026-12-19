@@ -11,10 +11,11 @@ namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
-        internal const string ModVersion="0.6.6";
+        internal const string ModVersion="0.7.0";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;
+        private int _pruneCounter;
 
         public override void OnInitializeMelon()
         {
@@ -22,16 +23,23 @@ namespace LilyMod
             try
             {
                 LilytransStore.Initialize(LoggerInstance);
-                var harmony = new HarmonyLib.Harmony("kr.lilymod.android");
-                NetworkStabilityPatch.Apply(harmony);
-                FontPatch.Apply(harmony);
-                UiTextPatch.Apply(harmony);
-                NativeUiPatch.Apply(harmony);
-                ImagePatch.Apply(harmony);
-                Display.Apply(harmony);
-                DialogueVisualPatch.Apply(harmony);
-                NaninovelPatch.Apply(harmony);
-                NetworkApiPatch.Apply(harmony);
+                RuntimeModules.Start("network",3,NetworkStabilityPatch.Apply,LilytransStore.Config.EnableNetworkStabilityPatch);
+                RuntimeModules.Start("font",2,FontPatch.Apply);
+                RuntimeModules.Start("ui",6,UiTextPatch.Apply,required:["Text.set_text","TMP_Text.set_text","Text.OnEnable","TextMeshProUGUI.OnEnable"]);
+                RuntimeModules.Start("native",1,NativeUiPatch.Apply);
+                RuntimeModules.Start("images",6,ImagePatch.Apply,required:["ButtonShape.IsRaycastLocationValid","Image.set_sprite"]);
+                RuntimeModules.Start("image-url",1,ImagePatch.ApplyUrlHooks);
+                RuntimeModules.Start("gacha",3,Display.ApplyGacha);
+                RuntimeModules.Start("news",5,Display.ApplyNews);
+                RuntimeModules.Start("fortune",1,Display.ApplyFortune);
+                RuntimeModules.Start("dialogue",8,DialogueVisualPatch.Apply);
+                RuntimeModules.Start("story",4,NaninovelPatch.Apply,required:["PrintText.PrintTextAsync"]);
+                RuntimeModules.Start("story-views",10,StoryViews.Apply,required:["RevealableTextPrinterPanel.set_PrintedText","RevealableTextPrinterPanel.SetAuthorNameText","BacklogMessage.Initialize","ChoiceHandlerButton.Initialize"]);
+                RuntimeModules.Start("dialogue-settings",5,SettingsPanel.Apply);
+                RuntimeModules.Start("tmp-days",1,UiTextPatch.ApplyDays);
+                FieldHooks.Start();
+                RuntimeModules.Start("api",1,NetworkApiPatch.Apply);
+                RuntimeModules.Save();
                 if (LilytransStore.Config.TargetFrameRate > 0)
                     UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
                 if (LilytransStore.Config.EnableAuthCapture)
@@ -46,12 +54,21 @@ namespace LilyMod
             }
         }
 
-        public override void OnDeinitializeMelon() => LilytransStore.StopBackgroundSync();
+        public override void OnDeinitializeMelon()
+        {
+            LilytransStore.StopBackgroundSync();
+            SettingsPanel.Stop();
+            ImagePatch.ReleasePins();
+            StoryViews.Clear();
+            RuntimeModules.Stop();
+        }
 
         public override void OnSceneWasLoaded(int buildIndex, string sceneName)
         {
             try
             {
+                UiTextPatch.Prune();
+                ImagePatch.PruneSources();
                 FontPatch.EnsureKoreanFontInitialized();
             }
             catch (Exception ex)
@@ -63,8 +80,10 @@ namespace LilyMod
         public override void OnUpdate()
         {
             NativeUiPatch.TickReceipt();
-            Display.Tick();
-            ImagePatch.FlushScoped();
+            try { SettingsPanel.Tick(); } catch(Exception e){ RuntimeModules.Fault("dialogue-settings",e); }
+            try { StoryViews.Tick(LilytransStore.PendingUiReload); } catch(Exception e){ RuntimeModules.Fault("story-views",e); }
+            try { Display.Tick(); } catch (Exception e) { RuntimeModules.Fault("display",e); }
+            try { ImagePatch.FlushScoped(); } catch (Exception e) { RuntimeModules.Fault("images",e); }
             if(LilytransStore.PendingUiReload) {
                 LilytransStore.PendingUiReload=false;
                 try {UiTextPatch.RefreshLabels();}catch(Exception e){Log?.Warning("[LILY] refresh: "+e.GetType().Name);}
@@ -81,23 +100,31 @@ namespace LilyMod
                 LilytransStore.PendingImageReload = false;
                 try
                 {
-                    ImagePatch.LoadFromDisk(System.IO.Path.Combine(LilytransStore.ImageRoot, "translations", "ko"));
-                    ImagePatch.RefreshActiveImages();
+                    LilytransStore.ActivatePendingImages(ImagePatch.RefreshCatalogImages, ImagePatch.DropCatalog);
                 }
                 catch (Exception ex) { Log?.Warning($"[LILY] Hot image reload failed: {ex.Message}"); }
                 return;
+            }
+            if (++_pruneCounter>=1800) {
+                _pruneCounter=0;
+                try { UiTextPatch.Prune();
+                ImagePatch.PruneSources(); StoryViews.Prune(); } catch (Exception e) { RuntimeModules.Fault("prune",e); }
             }
             _configPollCounter++;
             if (_configPollCounter >= 120)
             {
                 _configPollCounter = 0;
+                RuntimeModules.Save();
                 LilytransStore.TickSync();
                 try{LilytransStore.PreviewRefresh();}catch{}
                 if (LilytransStore.Config.EnableDebugLog) UiInspection.PollRequest();
-                if (LilytransStore.TryReloadConfigIfChanged())
+                if (!SettingsPanel.Editing && LilytransStore.TryReloadConfigIfChanged())
                 {
                     if (LilytransStore.Config.TargetFrameRate > 0)
                         UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
+                    SettingsPanel.Reloaded();
+                    LegacyTypography.ForgetMisses();
+                    LilytransStore.PendingUiReload=true;
                     DialogueVisualPatch.ApplyAllTracked();
                     Log?.Msg($"[LILY] Hot-reloaded config.json (EnableAuthCapture={LilytransStore.Config.EnableAuthCapture}) and refreshed dialogue visuals.");
                 }
@@ -115,7 +142,6 @@ namespace LilyMod
 
     public static class NaninovelPatch
     {
-        private static int _naniLogCount;
         private static string _cachedPlayerName;
 
 
@@ -126,20 +152,6 @@ namespace LilyMod
 
             PatchPrintTextAsync(harmony);
 
-            PatchSafe(harmony, "Il2CppNaninovel.UI.BacklogPanel", "AddMessage",
-                new[] {
-                    typeof(string), typeof(string), typeof(string),
-                    typeof(Il2CppSystem.Nullable<Il2CppNaninovel.PlaybackSpot>)
-                }, nameof(BacklogAddMessagePrefix), null);
-
-            PatchSafe(harmony, "Il2CppNaninovel.CharacterManager", "GetDisplayName",
-                new[] { typeof(string) }, null, nameof(GetDisplayNamePostfix));
-
-            PatchSafe(harmony, "Il2CppNaninovel.UI.RevealableTextPrinterPanel", "SetAuthorNameText",
-                new[] { typeof(string) }, nameof(SetAuthorNameTextPrefix), null);
-
-            PatchChoiceHandler(harmony);
-
             PatchSafe(harmony, "Il2Cpp.UserDataModel", "set_name",
                 new[] { typeof(string) }, nameof(UserDataSetNamePrefix), null);
 
@@ -149,14 +161,22 @@ namespace LilyMod
 
         private static void UserDataSetNamePrefix(string __0)
         {
-            _cachedPlayerName=__0?.Trim() ?? "";
+            UpdatePlayer(__0);
+        }
+
+        private static void UpdatePlayer(string name)
+        {
+            var next=name?.Trim() ?? "";
+            if(next==_cachedPlayerName)return;
+            _cachedPlayerName=next;
+            LilytransStore.PendingUiReload=true;
         }
 
         private static void CustomVarSetPrefix(string __0,string __1)
         {
             if(string.IsNullOrWhiteSpace(__1))return;
             if(__0 is "G_PlayerName" or "playerName" or "player_name" or "PlayerName" or "user_name" or "userName")
-                _cachedPlayerName=__1.Trim();
+                UpdatePlayer(__1);
         }
 
         private static void PatchSafe(HarmonyLib.Harmony harmony, string typeName, string methodName,
@@ -178,6 +198,7 @@ namespace LilyMod
             }
             catch (Exception ex)
             {
+                RuntimeModules.Miss(methodName,ex);
                 LilyModCore.Log?.Warning($"[LILY-NANI] Failed hooking {typeName}.{methodName}: {ex.Message}");
             }
         }
@@ -206,23 +227,6 @@ namespace LilyMod
             }
         }
 
-        private static void PatchChoiceHandler(HarmonyLib.Harmony harmony)
-        {
-            try
-            {
-                var type = AccessTools.TypeByName("Il2CppNaninovel.UI.ChoiceHandlerPanel");
-                var method = type?.GetMethods(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance)
-                    .FirstOrDefault(m => m.Name == "AddChoiceButton" && m.GetParameters().Length >= 1);
-                if (method == null) return;
-                harmony.Patch(method, prefix: new HarmonyMethod(typeof(NaninovelPatch), nameof(AddChoiceButtonPrefix)));
-                LilyModCore.Log?.Msg("[LILY-NANI] Hooked ChoiceHandlerPanel.AddChoiceButton");
-            }
-            catch (Exception ex)
-            {
-                LilyModCore.Log?.Warning($"[LILY-NANI] Failed hooking AddChoiceButton: {ex.Message}");
-            }
-        }
-
         private static void LoadScriptPrefix(string name)
         {
             try
@@ -237,88 +241,26 @@ namespace LilyMod
             }
         }
 
-        private static void PrintTextAsyncPrefix(Il2CppNaninovel.Commands.PrintText __instance, ref string text, ref string speaker)
+        private static void PrintTextAsyncPrefix(Il2CppNaninovel.Commands.PrintText __instance, ref string text)
         {
             try
             {
-                if (!string.IsNullOrEmpty(text))
-                {
-                    ReadPlaybackSpot(__instance, out var scriptName, out var lineIndex, out var inlineIndex);
-                    var playerName = GetPlayerNameSafe();
-                    if (LilytransStore.TryTranslateScenario(scriptName, lineIndex, inlineIndex, text, playerName, out var ko))
-                    {
-                        text = ko;
-                        if (_naniLogCount < LilytransStore.Config.MaxDebugLogs)
-                        {
-                            _naniLogCount++;
-                            LilyModCore.Log?.Msg($"[LILY-NANI] [{scriptName}:{lineIndex}:{inlineIndex}] translated");
-                        }
-                    }
+                ReadPlaybackSpot(__instance, out var script, out int line, out int inline);
+                string player=GetPlayerNameSafe(),template=null;
+                // A literal character name and a player variable can expand to
+                // the same string. Read the authored parameter only on collision.
+                if(!string.IsNullOrEmpty(player) && !string.IsNullOrEmpty(text) &&
+                    text.IndexOf(player,StringComparison.Ordinal)!=text.LastIndexOf(player,StringComparison.Ordinal)) {
+                    try {
+                        var parameter=__instance.Text;
+                        if(parameter!=null && parameter.DynamicValue)template=parameter.DynamicValueText;
+                    }catch(Exception e){RuntimeModules.Fault("story-parameter",e);}
                 }
-
-                if (!string.IsNullOrEmpty(speaker) && LilytransStore.TryTranslateName(speaker, out var speakerKo))
-                    speaker = speakerKo;
-            }
-            catch (Exception ex)
-            {
-                LilyModCore.Log?.Warning($"[LILY-NANI] PrintTextAsyncPrefix error: {ex.Message}");
-            }
-        }
-
-        private static void BacklogAddMessagePrefix(ref string messageText, ref string actorId,
-            Il2CppSystem.Nullable<Il2CppNaninovel.PlaybackSpot> rollbackSpot)
-        {
-            try
-            {
-                if (!string.IsNullOrEmpty(messageText) && !LilytransStore.ContainsHangul(messageText)
-                    && rollbackSpot != null && rollbackSpot.HasValue)
-                {
-                    var spot = rollbackSpot.Value;
-                    var playerName = GetPlayerNameSafe();
-                    if (LilytransStore.TryTranslateScenario(spot.ScriptName, spot.LineIndex, spot.InlineIndex,
-                        messageText, playerName, out var ko))
-                    {
-                        messageText = ko;
-                    }
-                }
-
-
-            }
-            catch (Exception ex)
-            {
-                LilyModCore.Log?.Warning($"[LILY-NANI] BacklogAddMessagePrefix error: {ex.Message}");
-            }
-        }
-
-        private static void GetDisplayNamePostfix(ref string __result)
-        {
-            try
-            {
-                if (!string.IsNullOrEmpty(__result) && LilytransStore.TryTranslateName(__result, out var ko))
-                    __result = ko;
-            }
-            catch { }
-        }
-
-        private static void SetAuthorNameTextPrefix(ref string text)
-        {
-            try
-            {
-                if (!string.IsNullOrEmpty(text) && LilytransStore.TryTranslateName(text, out var ko))
-                    text = ko;
-            }
-            catch { }
-        }
-
-        private static void AddChoiceButtonPrefix(ref Il2CppNaninovel.ChoiceState __0)
-        {
-            try {
-                var choice=__0;
-                if(LilytransStore.TryTranslateUi(choice.Summary,out var ko)) {
-                    choice.summary=ko;
-                    __0=choice;
-                }
-            } catch { }
+                StoryViews.Begin(new StorySpot(script,line,inline),text,template);
+                if (!StoryViews.PanelHook && !LilytransStore.OriginalUi &&
+                    LilytransStore.TryTranslateScenario(script,line,inline,text,player,template,out var ko))
+                    text=ko;
+            } catch(Exception e){RuntimeModules.Fault("story",e);}
         }
 
         private static void ReadPlaybackSpot(object command, out string scriptName, out int lineIndex, out int inlineIndex)
@@ -390,6 +332,7 @@ namespace LilyMod
                     }
                     catch (Exception ex)
                     {
+                        RuntimeModules.Miss(method.Name,ex);
                         LilyModCore.Log?.Warning($"[LILY-API] Failed hooking {method.Name}: {ex.Message}");
                     }
                 }
@@ -469,10 +412,10 @@ namespace LilyMod
                                 AuthCapture.RecordRawResponseAsync(ep, resp, captureSelectors);
                             }
 
-                            // 2. Apply API JSON translation
+                            // Index display translations without rewriting the model.
                             if (shouldTranslate)
                             {
-                                finalResp = LilytransStore.TranslateApiJson(ep, resp) ?? resp;
+                                finalResp = LilytransStore.PrepareDisplayJson(ep, resp) ?? resp;
                                 if (!ReferenceEquals(finalResp, resp) && finalResp != resp && _apiLogCount < LilytransStore.Config.MaxDebugLogs)
                                 {
                                     _apiLogCount++;

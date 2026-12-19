@@ -28,10 +28,13 @@ namespace LilyMod
                 File.Delete(request);
                 var rows = new List<object>();
                 foreach (var text in UnityEngine.Object.FindObjectsOfType<Text>())
-                    if (text != null && text.gameObject.activeInHierarchy)
-                        rows.Add(new { kind = "Text", path = PathOf(text), text = text.text });
+                    if (text != null && text.gameObject.activeInHierarchy && !UiTextPatch.Private(text,text.text))
+                        rows.Add(new { kind = "Text", path = PathOf(text), text = text.text,
+                            font=text.font?.name,size=text.fontSize,style=(int)text.fontStyle,
+                            lines=text.cachedTextGenerator?.lineCount, width=text.rectTransform.rect.width,
+                            height=text.rectTransform.rect.height, role=LabelSlots.Get(text)?.Slot.Field.ToString(), route=UiTextPatch.Lookup(text,text.text)?.Route });
                 foreach (var text in UnityEngine.Object.FindObjectsOfType<TMP_Text>())
-                    if (text != null && text.gameObject.activeInHierarchy)
+                    if (text != null && text.gameObject.activeInHierarchy && !UiTextPatch.Private(text,text.text))
                         rows.Add(new { kind = "TMP", path = PathOf(text), text = text.text });
                 foreach (var image in UnityEngine.Object.FindObjectsOfType<Image>())
                     if (image != null && image.gameObject.activeInHierarchy && image.sprite != null)

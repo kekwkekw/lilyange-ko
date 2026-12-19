@@ -15,21 +15,26 @@ internal static partial class Display
     static int offset;
     static Queue<(string url,string sha)> images=new();
     static string current;
-    static bool Allowed(string url)=>url!=null && Regex.IsMatch(url,@"\Ahttps://lilyange\.saikyo\.biz/gadget_(?:gamenews|news)(?:\?id=[0-9]{1,10})?\z");
+    const string NoticePath=@"gadget_(?:gamenews|news)(?:\?(?:id=[0-9]{1,10}|[0-9]+))?\z";
+    static bool Allowed(string url)=>url!=null && Regex.IsMatch(url,@"\Ahttps://lilyange\.saikyo\.biz/"+NoticePath);
+    // Only an originally allowed game notice can reach the WebView callbacks.
+    // Android appends its own query at load time. Never store it or send it to JS.
+    static bool LoadedNotice(string url)=>Allowed(url)||url!=null && Regex.IsMatch(url,
+        @"\Ahttps://lilyange\.saikyo\.biz/gadget_(?:gamenews|news)\?opensocial_viewer_id=[^&#\s]+&session_id=[^&#\s]+&os=[0-9]+\z");
     static void ClearPage(){browser=null;images.Clear();chunks=null;offset=0;}
     static void Opening(WebViewManager __instance,string __0){
         ClearPage();window=__instance;
-        requested=pending=Allowed(__0)||Regex.IsMatch(__0??"",@"\A/?gadget_(?:gamenews|news)(?:\?id=[0-9]{1,10})?\z");
+        requested=pending=Allowed(__0)||Regex.IsMatch(__0??"",@"\A/?"+NoticePath);
         readyAt=UnityEngine.Time.unscaledTime+1.1f;expires=readyAt+35;
         Info("web request allowed="+pending);
         Info("web open "+(__0?.Contains("gadget_gamenews")==true?"notices":"other"));
     }
     static void Closing(){requested=false;pending=false;ClearPage();window=null;}
     static void Loading(WebViewObject __instance,string __0) {
-        if(window==null||!Uri.TryCreate(__0,UriKind.Absolute,out var u))return;
+        if(window==null||(window.webViewObject!=null&&window.webViewObject!=__instance)||!Uri.TryCreate(__0,UriKind.Absolute,out var u))return;
         bool doc=u.GetLeftPart(UriPartial.Authority)=="https://lilyange.saikyo.biz" && (u.AbsolutePath=="/gadget_gamenews"||u.AbsolutePath=="/gadget_news");
-        Info("notice url match="+doc+" query="+(u.Query.Length==0?"empty":Regex.IsMatch(u.Query,@"^\?\d+$")?"revision":Allowed(__0)?"detail":"other"));
-        if(!doc||!requested){ClearPage();pending=false;return;}
+        Info("notice url match="+doc+" query="+(u.Query.Length==0?"empty":Regex.IsMatch(u.Query,@"^\?\d+$")?"revision":Allowed(__0)?"detail":LoadedNotice(__0)?"app":"other"));
+        if(!doc||!requested||!LoadedNotice(__0)){ClearPage();pending=false;return;}
         pending=true;
         readyAt=UnityEngine.Time.unscaledTime+1.35f;expires=readyAt+35;
     }
@@ -39,12 +44,13 @@ internal static partial class Display
     static void Loaded(WebViewObject __instance,string __0){
         try{
             if(window==null)return;
-            Info("web loaded owner="+(window.webViewObject==__instance)+" news="+Allowed(__0));
-            if(!requested||window.webViewObject!=__instance||!Allowed(__0))return;
+            Info("web loaded owner="+(window.webViewObject==__instance)+" news="+LoadedNotice(__0));
+            if(!requested||window.webViewObject!=__instance)return;
+            if(!LoadedNotice(__0)){ClearPage();pending=false;return;}
             ClearPage();pending=false;browser=__instance;sendNews=true;
         }catch{ClearPage();}
     }
-    const string Scope=@"window===top&&location.origin==='https://lilyange.saikyo.biz'&&/^\/gadget_(gamenews|news)$/.test(location.pathname)&&new URLSearchParams(location.search).getAll('id').every(i=>/^[0-9]{1,10}$/.test(i))";
+    const string Scope=@"window===top&&location.origin==='https://lilyange.saikyo.biz'&&/^\/gadget_(gamenews|news)$/.test(location.pathname)&&/^(?:\?(?:id=[0-9]{1,10}|[0-9]+|opensocial_viewer_id=[^&#\s]+&session_id=[^&#\s]+&os=[0-9]+))?$/.test(location.search)";
     static string Ascii(string source){
         var a=new System.Text.StringBuilder();
         foreach(var c in source)if(c>127)a.Append("\\u").Append(((int)c).ToString("X4"));else a.Append(c);
@@ -69,7 +75,7 @@ internal static partial class Display
         if(window==null||browser!=window.webViewObject){ClearPage();return;}
         if(sendNews){
             sendNews=false;chunks=null;images.Clear();offset=0;
-            if(!On(news)||!LilytransStore.Config.EnableUiTranslation){
+            if(LilytransStore.OriginalUi||!On(news)||!LilytransStore.Config.EnableUiTranslation){
                 browser.EvaluateJS("if("+Scope+"&&window.__lilyNews)window.__lilyNews.close()");return;
             }
             if(program==null){

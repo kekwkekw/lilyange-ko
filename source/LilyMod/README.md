@@ -1,4 +1,60 @@
-# LilyMod Android 0.6.6
+# LilyMod Android 0.7.0
+
+Local Phase C candidate based on 0.6.6. The patcher and public translation tree are unchanged.
+LilyMod.dll embeds the Unity Android bundle with unmodified Resource Han Rounded KR 0.990
+Medium and Bold and Noto Sans KR Regular. It materializes the verified bundle, notice and
+rounded font OFL under UserData/LilyMod/cache/fontpacks/<bundle SHA-256>/ on demand.
+Keep Noto and its OFL at the two existing KoPatcher paths. No extra ZIP entries are required.
+Loose files from earlier trials are left intact. Missing or invalid files use the Korean fallback.
+LegacyFontMode in config.json supports auto (default), medium and classic. Unknown values
+use classic. Keep the existing config and edit just this key. TMP keeps the existing SDF face.
+runtime-status.json reports registration, local dictionary generation, and font availability.
+It carries no label content. translation-status.json and the patcher receipt remain independent.
+A registered hook still needs on-device testing. The UI owns only the translations it applied.
+For a reversible display trial leave EnableApiTranslation and EnableUiTranslation on.
+Set DisplayLanguage in the existing config.json to "ja" or "ko" (default). The game polls
+the file every 120 updates. Active UI.Text and TextMeshProUGUI labels refresh on the next update.
+In both languages, the game receives the original server response and URL image
+callbacks receive the original texture. Known fields are matched at display time.
+No Korean-to-Japanese reverse lookup is used. An English, decorative or numeric
+label can look identical in either mode. A reused screen without a known context
+may use a shared Korean wording. A legacy Korean-only record without a source
+requires fresh game data. Never clear user data to change language.
+The setting also controls sprites, raw images, scoped art, letter groups, gacha
+overlays, fortune pages and the notice bridge. Open Android inquiry pages again
+after changing language. The translation settings control stays accessible in Korean.
+The patcher and translation files are independent. Rebuild the DLL for this change.
+
+## Story and settings
+
+Home settings and Naninovel text settings share a lower-right translation button.
+Save and apply is selected by default, including after reopening a preview.
+Session mode lasts until exit. Explicit previews revert on leaving the settings
+panel (including game OK). Reopen the editor to save or cancel a preview. The game slider is
+preserved. Existing unrelated config keys are carried over on save.
+Rebuild the bundled classes.dex using tools/build_native_ui.ps1 after Java changes.
+
+The printer uses the original spot, player substitution and source guard. Late
+refreshes wait for reveal completion and only update the same turn and text.
+Choice and backlog labels are presentation-only. Inspect story, story-views and
+dialogue-settings in runtime-status.json before checking real touch and playback.
+Set LILY_STORY_FIXTURES to a folder with dialogue.jsonl and choices.jsonl from the
+crawler for optional offline replay. Each row needs script, line_index, inline_index,
+text and speaker. Results are written next to the test repository in story-replay.json.
+
+To replay locally, use the repository root, the two-font directory, an output JSON file and
+one or more directories of sanitized captures for endpoints with translation rules.
+Replay uses synthetic hierarchy hints for ambiguous fields. Check the actual game
+screens separately to confirm that their hierarchy selects the intended wording.
+
+```powershell
+dotnet run --project tools/runtime_presentation_tests -c Release -- <repo> <fonts> <report.json> <captures-dir> <more-captures-dir>
+```
+
+This test compares the existing API translator and the new presentation path in memory.
+The report contains aggregate counts and source paths. Never package the capture files.
+
+## Prior 0.6.6 behavior
 
 This source build adds time-limited gacha GPU measurement. Open the gacha list once during capture. The device replays cached PNGs through the same Unity GPU readback as the live display, including entries with no published translation. The crawler verifies the original files before import. See the [capture workflow](../../tools/crawler/README_HYBRID.md). The patcher channel is separately versioned.
 
@@ -14,7 +70,9 @@ dotnet build LilyMod.Android.csproj -c Release -p:LemonNet6=<loader-net6-directo
 
 The result is `bin/Release/net10.0/LilyMod.dll`. Back up the installed DLL/config before replacing `MelonLoader/Mods/LilyMod.dll` in the modded game's external files directory while the app is stopped.
 
-For online updates, `UserData/LilyMod/config.json` should use `CdnBaseUrl=https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main`. An existing `UserData/LilyMod/cdn/` directory is an intentional local override; archive it outside that path when restoring normal CDN operation. Cached translations remain usable on a network failure.
+For online updates, set `CdnBaseUrl` in `UserData/LilyMod/config.json` to `https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main`. Cached translations remain usable on a network failure.
+
+From 0.7.0, offline preview requires `"UseLocalCdn": true` in the same config and a valid translation tree under `UserData/LilyMod/cdn/`. Restart the game to change this setting. A successful preview writes `local` to the status file and pauses CDN updates. Set `UseLocalCdn` to false or omit the option to resume online updates, even when old preview files remain. Debug logging alone never enables preview.
 
 ### Data and update behavior
 

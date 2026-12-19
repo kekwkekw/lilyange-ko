@@ -20,7 +20,10 @@ namespace LilyMod
         public const string DefaultCdnBaseUrl = "https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main";
         public string CdnBaseUrl { get; set; } = DefaultCdnBaseUrl;
         public bool EnableDebugLog { get; set; } = false;
+        public bool UseLocalCdn { get; set; } = false;
         public bool EnableApiTranslation { get; set; } = true;
+        public string DisplayLanguage { get; set; } = "ko";
+        public string LegacyFontMode { get; set; } = "auto";
         public bool EnableUiTranslation { get; set; } = true;
         public bool EnableScenarioTranslation { get; set; } = true;
         public bool EnableImageTranslation { get; set; } = true;
@@ -156,8 +159,9 @@ namespace LilyMod
             {
                 DateTime mtime = File.GetLastWriteTimeUtc(path);
                 if (mtime <= _lastConfigWriteUtc) return false;
+                var previous=Config;
                 LoadOrCreateConfig();
-                return true;
+                return !ReferenceEquals(previous,Config);
             }
             catch { return false; }
         }
@@ -169,7 +173,7 @@ namespace LilyMod
             {
                 try
                 {
-                    _lastConfigWriteUtc = File.GetLastWriteTimeUtc(path);
+                    var stamp=File.GetLastWriteTimeUtc(path);
                     using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
                     var root = doc.RootElement;
                     string cdnUrl = GetStr(root, "CdnBaseUrl", LilyModConfig.DefaultCdnBaseUrl);
@@ -179,7 +183,10 @@ namespace LilyMod
                     {
                         CdnBaseUrl = cdnUrl,
                         EnableDebugLog = GetBool(root, "EnableDebugLog", false),
+                        UseLocalCdn = GetBool(root, "UseLocalCdn", false),
                         EnableApiTranslation = GetBool(root, "EnableApiTranslation", true),
+                        DisplayLanguage = DisplayLanguage(GetStr(root,"DisplayLanguage","ko")),
+                        LegacyFontMode = PresentationRules.Mode(GetStr(root,"LegacyFontMode","auto")),
                         EnableUiTranslation = GetBool(root, "EnableUiTranslation", true),
                         EnableScenarioTranslation = GetBool(root, "EnableScenarioTranslation", true),
                         EnableImageTranslation = GetBool(root, "EnableImageTranslation", true),
@@ -205,6 +212,7 @@ namespace LilyMod
                         OutlineWidth = GetFloat(root, "OutlineWidth", 0.3f),
                         OutlineSoftness = GetFloat(root, "OutlineSoftness", 0.01f),
                     };
+                    _lastConfigWriteUtc=stamp;
                     return;
                 }
                 catch (Exception ex)
@@ -223,7 +231,10 @@ namespace LilyMod
                     w.WriteStartObject();
                     w.WriteString("CdnBaseUrl", Config.CdnBaseUrl);
                     w.WriteBoolean("EnableDebugLog", Config.EnableDebugLog);
+                    w.WriteBoolean("UseLocalCdn", Config.UseLocalCdn);
                     w.WriteBoolean("EnableApiTranslation", Config.EnableApiTranslation);
+                    w.WriteString("DisplayLanguage", Config.DisplayLanguage);
+                    w.WriteString("LegacyFontMode",Config.LegacyFontMode);
                     w.WriteBoolean("EnableUiTranslation", Config.EnableUiTranslation);
                     w.WriteBoolean("EnableScenarioTranslation", Config.EnableScenarioTranslation);
                     w.WriteBoolean("EnableImageTranslation", Config.EnableImageTranslation);
@@ -281,6 +292,7 @@ namespace LilyMod
 
             AddKnownTitles(baseDir,ui,apiDict);
             var (apiCross, wildcardRoots) = BuildApiIndexes(apiDict, apiTpl);
+            var nextDisplay = DisplayCatalog.Build(apiDict);
 
             if(ui.Count==0 || names.Count==0 || scIdx.Count==0 || scIdx.Count!=scSha.Count || apiDict.Count==0 || apiTpl.Count==0 ||
                 scIdx.Any(x=>!SafeRel(x.Value,"translations/ko/scenarios/",".json") || !scSha.TryGetValue(x.Key,out var hash) || !ValidHash(hash)))
@@ -296,9 +308,12 @@ namespace LilyMod
             }
             return () => {
             lock (Gate) {
+            RetryAfter.Clear();
             foreach (var name in _scenarios.Keys)
                 if(!_scenarioSha.TryGetValue(name,out var before) || !scSha.TryGetValue(name,out var after) || before!=after)
                     _scenarios.TryRemove(name,out _);
+            nextDisplay.Inherit(displayCatalog);
+            displayCatalog=nextDisplay;
             _paths=paths;
             _roots=rootMap;
             PendingUiReload=CoreReady;
@@ -311,6 +326,8 @@ namespace LilyMod
             _apiTemplates = apiTpl;
             _apiCrossFallback = apiCross;
             _wildcardRootKeys = wildcardRoots;
+            ReindexLabels();
+            Interlocked.Increment(ref _edition);
             CoreReady = ui.Count > 0 || names.Count > 0 || scIdx.Count > 0 || apiDict.Count > 0 || apiTpl.Count > 0;
             }
             };
@@ -343,6 +360,16 @@ namespace LilyMod
             finally { Volatile.Write(ref _syncRunning, 0); }
         }
 
+        private static long _edition;
+        internal static long UiEdition => Interlocked.Read(ref _edition);
+        internal static bool TranslateAtEdition(string source, out string ko, out long edition)
+        {
+            lock (Gate) {
+                edition=_edition;
+                return TryTranslateUiCurrent(source,out ko);
+            }
+        }
+
         public static bool TryTranslateUi(string jp, out string ko)
         { lock(Gate) return TryTranslateUiCurrent(jp,out ko); }
 
@@ -362,6 +389,7 @@ namespace LilyMod
             if (trimmed.Length > 0 && !ReferenceEquals(trimmed, norm) && !IsShortAsciiOrNumber(trimmed) && ui.TryGetValue(trimmed, out ko))
                 return true;
 
+            if (ApiLabel(norm,out ko) || (norm!=trimmed && ApiLabel(trimmed,out ko)))return true;
             if (_names.TryGetValue(jp, out ko) || (!ReferenceEquals(trimmed, jp) && _names.TryGetValue(trimmed, out ko)))
                 return true;
 
@@ -439,7 +467,12 @@ namespace LilyMod
         {
             ko = null;
             string label = source.Replace("\r\n", "\n").Trim();
-            if (_ui.TryGetValue(label, out ko) || _names.TryGetValue(label, out ko) ||
+            // The story list can be opened before /quest_index. Its chapter labels
+            // refer to the same approved titles even in a fresh Japanese session.
+            if (Config.EnableApiTranslation && _apiDict.TryGetValue("/quest_index",out var quest) &&
+                quest.TryGetValue("quest_canvas.chapter_list[*].chapter_name",out var chapters) &&
+                chapters.TryGetValue(label,out ko) && !string.IsNullOrWhiteSpace(ko))return true;
+            if (_ui.TryGetValue(label, out ko) || ApiLabel(label,out ko) || _names.TryGetValue(label, out ko) ||
                 (_apiCrossFallback != null && _apiCrossFallback.TryGetValue(label, out ko)))
                 return !ContainsJapanese(ko);
 
@@ -507,7 +540,7 @@ namespace LilyMod
             if (m.Success)
             {
                 string rest = m.Groups[3].Success ? m.Groups[3].Value.Trim() : "";
-                if (!string.IsNullOrEmpty(rest) && _ui.TryGetValue(rest, out var restKo)) rest = restKo;
+                if (!string.IsNullOrEmpty(rest) && TryTranslateUiLabel(rest, out var restKo)) rest = restKo;
                 ko = string.IsNullOrEmpty(rest)
                     ? $"{m.Groups[1].Value}부 {m.Groups[2].Value}장"
                     : $"{m.Groups[1].Value}부 {m.Groups[2].Value}장 {rest}";
@@ -564,26 +597,42 @@ namespace LilyMod
             if (!Config.EnableUiTranslation || string.IsNullOrEmpty(jp) || IsShortAsciiOrNumber(jp))
                 return false;
 
+
             if (_names.TryGetValue(jp, out ko)) return true;
             string trimmed = jp.Trim();
             if (trimmed.Length > 0 && _names.TryGetValue(trimmed, out ko)) return true;
             return _ui.TryGetValue(jp, out ko) || (trimmed.Length > 0 && _ui.TryGetValue(trimmed, out ko));
         }
 
-        public static void PreloadScenario(string scriptName)
+        static readonly Dictionary<string,long> RetryAfter=new(StringComparer.Ordinal);
+        internal static volatile int StoryRevision;
+        internal static bool CanFetchStory(string script,long now)=>!RetryAfter.TryGetValue(script,out long until) || now>=until;
+        internal static void DeferStory(string script,long now)=>RetryAfter[script]=now+15000;
+        public static void PreloadScenario(string scriptName,bool retry=false)
         {
             lock(Gate) {
                 if(string.IsNullOrEmpty(scriptName) || !_scenarioSha.ContainsKey(scriptName) || _scenarios.ContainsKey(scriptName))return;
-                if(TryLoadScenarioLocal(scriptName,out var loaded,out _)){_scenarios[scriptName]=loaded;return;}
-                if(Online && _scenarioFetching.TryAdd(scriptName,1))
+                if(_scenarioFetching.ContainsKey(scriptName) || !CanFetchStory(scriptName,Environment.TickCount64))return;
+                retry|=RetryAfter.ContainsKey(scriptName);
+                if(TryLoadScenarioLocal(scriptName,out var loaded,out _)){
+                    _scenarios[scriptName]=loaded;
+                    RetryAfter.Remove(scriptName);
+                    if(retry)StoryRevision++;
+                    return;
+                }
+                if(!Online) { DeferStory(scriptName,Environment.TickCount64);return; }
+                if(_scenarioFetching.TryAdd(scriptName,1))
                     _=Task.Run(()=>FetchScenarioFromCdnAsync(scriptName));
             }
         }
 
         public static bool TryTranslateScenario(string scriptName, int lineIndex, int inlineIndex, string incomingText, string playerName, out string ko)
-        { lock(Gate) return TryTranslateScenarioCurrent(scriptName,lineIndex,inlineIndex,incomingText,playerName,out ko); }
+            =>TryTranslateScenario(scriptName,lineIndex,inlineIndex,incomingText,playerName,null,out ko);
 
-        private static bool TryTranslateScenarioCurrent(string scriptName, int lineIndex, int inlineIndex, string incomingText, string playerName, out string ko)
+        internal static bool TryTranslateScenario(string scriptName,int lineIndex,int inlineIndex,string incomingText,string playerName,string template,out string ko)
+        { lock(Gate) return TryTranslateScenarioCurrent(scriptName,lineIndex,inlineIndex,incomingText,playerName,template,out ko); }
+
+        private static bool TryTranslateScenarioCurrent(string scriptName, int lineIndex, int inlineIndex, string incomingText, string playerName, string template, out string ko)
         {
             ko = null;
             if (!Config.EnableScenarioTranslation || string.IsNullOrEmpty(scriptName) || string.IsNullOrEmpty(incomingText))
@@ -621,8 +670,12 @@ namespace LilyMod
                     return false;
                 }
 
-                string templatedRaw = incomingText.Replace(playerName, "{PLAYER_NAME}");
-                string templatedNorm = normIncoming.Replace(playerName, "{PLAYER_NAME}");
+                // Use the script's actual token positions only if expanding
+                // them reproduces this exact line. The source guard still applies.
+                const string token="{G_PlayerName}";
+                bool authored=template?.Contains(token)==true && template.Replace(token,playerName)==incomingText;
+                string templatedRaw = authored ? template.Replace(token,"{PLAYER_NAME}") : incomingText.Replace(playerName, "{PLAYER_NAME}");
+                string templatedNorm = templatedRaw.Replace("\r\n","\n");
                 if (VerifyGuard(templatedRaw, templatedNorm, frag.GuardSha256))
                 {
                     ko = frag.TextKo.Replace("{PLAYER_NAME}", playerName);
@@ -733,15 +786,22 @@ namespace LilyMod
                     if(!_scenarioSha.TryGetValue(scriptName,out var current) || current!=expected)return;
                     AtomicWriteBytes(Path.Combine(CacheDir,relPath),bytes);
                     _scenarios[scriptName]=parsed;
+                    RetryAfter.Remove(scriptName);
+                    StoryRevision++;
                 }
             } catch(Exception ex) { Log?.Warning($"[LILY] scenario deferred ({ex.GetType().Name})"); }
-            finally { _scenarioFetching.TryRemove(scriptName,out _); }
+            finally {
+                lock(Gate) {
+                    if(!_scenarios.ContainsKey(scriptName))DeferStory(scriptName,Environment.TickCount64);
+                    _scenarioFetching.TryRemove(scriptName,out _);
+                }
+            }
         }
 
         public static string TranslateApiJson(string endpoint, string json)
         { lock(Gate) return TranslateApiJsonCurrent(endpoint,json); }
 
-        private static string TranslateApiJsonCurrent(string endpoint, string json)
+        private static string TranslateApiJsonCurrent(string endpoint, string json,Area screens=Area.None,bool observeOnly=false)
         {
             if (!Config.EnableApiTranslation || string.IsNullOrEmpty(endpoint) || string.IsNullOrEmpty(json))
                 return json;
@@ -767,7 +827,14 @@ namespace LilyMod
                 if (root == null) return json;
 
                 bool changed = false;
-                var apiCross = _apiCrossFallback;
+                string Output(string source,string ko,string path) {
+                    if(observeOnly) {
+                        ObserveLabel(epKey,path,source,ko);
+                        return null;
+                    }
+                    changed=true;
+                    return ko;
+                }
 
                 void ApplyDictMap(Dictionary<string, Dictionary<string, string>> pathMap)
                 {
@@ -777,33 +844,20 @@ namespace LilyMod
                         var map = kv.Value;
                         if (map == null || map.Count == 0) continue;
                         string pathKey = kv.Key;
+                        if (PresentationRules.PersonalPath(pathKey)) continue;
+                        var slot=screens==Area.None ? default : DisplayCatalog.Classify(epKey,pathKey);
+                        bool present=(screens & slot.Area)!=0;
                         bool allowCross = IsCrossFallbackPath(pathKey);
                         string[] segs = _paths[pathKey];
                         ApplyToPath(root, segs, 0, val =>
                         {
-                            if (map.TryGetValue(val, out string ko))
-                            {
-                                changed = true;
-                                return ko;
+                            // Pass the Japanese field to the model. The UI translates it at assignment time.
+                            if (present) {
+                                displayCatalog.Observe(val.Contains('\r') ? val.Replace("\r\n","\n") : val);
+                                return null;
                             }
-                            string norm = val.IndexOf('\r') >= 0 ? val.Replace("\r\n", "\n") : val;
-                            if (!ReferenceEquals(norm, val) && map.TryGetValue(norm, out ko))
-                            {
-                                changed = true;
-                                return ko;
-                            }
-                            if (allowCross && apiCross != null &&
-                                (apiCross.TryGetValue(val, out ko) || (!ReferenceEquals(norm, val) && apiCross.TryGetValue(norm, out ko))))
-                            {
-                                changed = true;
-                                return ko;
-                            }
-                            if (allowCross && _names != null && _names.TryGetValue(val, out ko))
-                            {
-                                changed = true;
-                                return ko;
-                            }
-                            return null;
+                            string ko=ApiValue(map,val,allowCross);
+                            return ko==null ? null : Output(val,ko,pathKey);
                         });
                     }
                 }
@@ -816,24 +870,14 @@ namespace LilyMod
                         if (rule.CompiledRegex == null || rule.Paths == null) continue;
                         foreach (string pathPattern in rule.Paths)
                         {
+                            if (PresentationRules.PersonalPath(pathPattern)) continue;
+                            if (rule.Id=="gacha_remaining_days" && (screens & Area.Gacha)!=0 &&
+                                DisplayCatalog.Classify(epKey,pathPattern).Field==Field.Banner) continue;
                             string[] segs = _paths[pathPattern];
                             ApplyToPath(root, segs, 0, val =>
                             {
-                                string normalized = NormalizeFullWidthDigits(val);
-                                if(epKey=="/gacha_index" && pathPattern.EndsWith(".banner_date") && normalized.Length<=60) {
-                                    var days=RxRemainDays.Match(normalized);
-                                    if(days.Success){changed=true;return days.Groups[1].Value+"일";}
-                                }
-                                Match m;
-                                try {m=rule.CompiledRegex.Match(normalized);}catch(RegexMatchTimeoutException){return null;}
-                                if (!m.Success) return null;
-                                string ko = FormatRegexTemplate(m, rule.KoFormat);
-                                if (!string.Equals(ko, val, StringComparison.Ordinal))
-                                {
-                                    changed = true;
-                                    return ko;
-                                }
-                                return null;
+                                string ko=ApiTemplateValue(rule,epKey,pathPattern,val);
+                                return ko==null ? null : Output(val,ko,pathPattern);
                             });
                         }
                     }
@@ -850,6 +894,33 @@ namespace LilyMod
             {
                 return json;
             }
+        }
+
+        private static string ApiValue(Dictionary<string,string> map,string val,bool allowCross)
+        {
+            if (map.TryGetValue(val,out string ko)) return ko;
+            string norm=val.Contains('\r') ? val.Replace("\r\n","\n") : val;
+            if (!ReferenceEquals(norm,val) && map.TryGetValue(norm,out ko)) return ko;
+            if (!allowCross) return null;
+            if (_apiCrossFallback.TryGetValue(val,out ko) ||
+                !ReferenceEquals(norm,val) && _apiCrossFallback.TryGetValue(norm,out ko)) return ko;
+            return _names.GetValueOrDefault(val);
+        }
+
+        private static string ApiTemplateValue(ApiTemplateRule rule,string ep,string path,string val)
+        {
+            string normalized=NormalizeFullWidthDigits(val);
+            if (ep=="/gacha_index" && path.EndsWith(".banner_date") && normalized.Length<=60) {
+                var days=RxRemainDays.Match(normalized);
+                if (days.Success) return days.Groups[1].Value+"일";
+            }
+            try {
+                var m=rule.CompiledRegex.Match(normalized);
+                if (!m.Success) return null;
+                string ko=FormatRegexTemplate(m,rule.KoFormat);
+                return ko==val ? null : ko;
+            } catch (RegexMatchTimeoutException) { return null; }
+              catch (ArgumentException) { return null; }
         }
 
         private static string FormatRegexTemplate(Match match, string format, IReadOnlyDictionary<int, string> captures = null)
@@ -913,7 +984,7 @@ namespace LilyMod
                     if (pathMap == null) return;
                     foreach (var kv in pathMap)
                     {
-                        if (!IsCrossFallbackPath(kv.Key)) continue;
+                        if (PresentationRules.PersonalPath(kv.Key) || !IsCrossFallbackPath(kv.Key)) continue;
                         foreach (var pair in kv.Value)
                         {
                             if (pair.Key.Length < 2 || string.IsNullOrEmpty(pair.Value) || ambiguous.Contains(pair.Key))
@@ -1171,8 +1242,16 @@ namespace LilyMod
             string dir = Path.GetDirectoryName(path);
             if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
             string tmp = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
-            File.WriteAllBytes(tmp, bytes);
-            File.Move(tmp, path, overwrite: true);
+            try
+            {
+                File.WriteAllBytes(tmp, bytes);
+                File.Move(tmp, path, overwrite: true);
+            }
+            catch
+            {
+                try { File.Delete(tmp); } catch { }
+                throw;
+            }
         }
 
         private static bool IsShortAsciiOrNumber(string s)

@@ -37,11 +37,16 @@ namespace LilyMod
         private static readonly Dictionary<string, (string path,string sha)> Payloads = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Texture2D> Textures = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, Sprite> Sprites = new(StringComparer.Ordinal);
-        private static readonly Dictionary<int, Sprite> HitSources = new();
+        private static readonly Dictionary<int, (Sprite replacement,Sprite source)> HitSources = new();
+        // A game-owned managed holder may replay a sprite after its widget disappeared.
+        // Never root the old wrapper just to remember its source.
+        private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<Sprite,Sprite> retired = new();
+        private static bool checkOwners;
         private static bool shapeHook;
         private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
         private static readonly HashSet<string> UrlMisses = new(StringComparer.Ordinal);
         private static string LoadedCatalogSha;
+        private static bool catalogChanged;
         private static readonly Dictionary<string, List<ImageEntry>> Scoped = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, List<ImageEntry>> Sequences = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, ImageEntry> PhraseGroups = new(StringComparer.Ordinal);
@@ -66,7 +71,7 @@ namespace LilyMod
                     prefix: new HarmonyMethod(typeof(ImagePatch), nameof(ButtonShapePrefix)),
                     finalizer: new HarmonyMethod(typeof(ImagePatch), nameof(ButtonShapeFinalizer)));
                 shapeHook=true;
-                } catch { LilytransStore.Log?.Warning("[LILY-IMG] Shape hook unavailable. Keeping original sprites."); }
+                } catch (Exception e) { RuntimeModules.Miss("ButtonShape",e); LilytransStore.Log?.Warning("[LILY-IMG] Shape hook unavailable. Keeping original sprites."); }
 
                 var imgEnable = AccessTools.Method(typeof(Image), "OnEnable");
                 if (imgEnable != null)
@@ -82,8 +87,7 @@ namespace LilyMod
                 if (maskableEnable != null)
                     harmony.Patch(maskableEnable, postfix: new HarmonyMethod(typeof(ImagePatch), nameof(MaskableGraphicOnEnablePostfix)));
 
-                LilytransStore.Log?.Msg("[LILY-IMG] Sprite, URL, phrase and scoped image hooks registered.");
-                ApplyUrlHooks(harmony);
+                LilytransStore.Log?.Msg("[LILY-IMG] Sprite, phrase and scoped image hooks registered.");
             }
             catch (Exception ex)
             {
@@ -166,11 +170,15 @@ namespace LilyMod
             if(hash!=LoadedCatalogSha) {
                 foreach(var key in Sprites.Keys.Where(x=>Sprites[x]==null).ToArray())Sprites.Remove(key);
                 foreach(var key in Textures.Keys.Where(x=>Textures[x]==null).ToArray())Textures.Remove(key);
-                foreach(var key in HitSources.Keys.Where(x=>HitSources[x]==null).ToArray())HitSources.Remove(key);
+                foreach(var key in HitSources.Keys.Where(x=>HitSources[x].replacement==null || HitSources[x].source==null).ToArray())HitSources.Remove(key);
             }
-            Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();Waiting.Clear();
+            DropCatalog();
             foreach (var e in entries)
             {
+                if(e.Width>0 && e.Height>0) {
+                    Sizes[e.Key]=(e.Width,e.Height);
+                    if(!string.IsNullOrEmpty(e.Url))Sizes[UrlKey(e.Url)]=(e.Width,e.Height);
+                }
                 if (e.Kind!="scoped" || string.IsNullOrEmpty(e.PathSuffix) || e.GroupSize<1 || e.GroupSize>32) continue;
                 int split=e.PathSuffix.LastIndexOf('/');
                 if (split<1 || e.PathSuffix.IndexOf('/')==split) continue;
@@ -189,17 +197,43 @@ namespace LilyMod
             return true;
         }
 
+        internal static void DropCatalog()
+        {
+            Sizes.Clear();Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();Waiting.Clear();
+            LoadedCatalogSha=null;
+            catalogChanged=true;
+        }
+
         public static void RefreshActiveImages()
         {
-            if (Payloads.Count == 0) return;
+            RefreshImages(false);
+        }
+
+        // Only the storage transaction has a rollback handler. Language switches
+        // keep their best-effort behavior even if a Unity scene is unloading.
+        internal static void RefreshCatalogImages() => RefreshImages(true);
+
+        private static void RefreshImages(bool activating)
+        {
             try
             {
+                PruneDeadSources();
+                bool rebind=catalogChanged;
+                if(catalogChanged) {
+                    catalogChanged=false;
+                    try{Display.ImagesChanged();}catch(Exception ex) when (!activating){RuntimeModules.Fault("image-display",ex);}
+                    // A removed phrase can still hide letters on an inactive owner.
+                    UndoPhrases();
+                } else if(!Korean) { Waiting.Clear();UndoPhrases(); }
                 foreach (var img in Object.FindObjectsOfType<Image>())
                     ImageOnEnablePostfix(img);
                 foreach (var raw in Object.FindObjectsOfType<RawImage>())
                     ApplyRawImage(raw);
+                if(urls.Count>0)
+                    foreach(var renderer in Object.FindObjectsOfType<SpriteRenderer>())Renderer(renderer);
+                if(rebind)TrimReplacements();
             }
-            catch (Exception ex)
+            catch (Exception ex) when (!activating)
             {
                 LilytransStore.Log?.Warning($"[LILY-IMG] RefreshActiveImages failed: {ex.Message}");
             }
@@ -208,8 +242,11 @@ namespace LilyMod
         internal static byte[] VerifiedPayload(string key,string hash)
         {
             if(!Payloads.TryGetValue(key,out var item)||item.sha!=hash)return null;
-            var bytes=File.ReadAllBytes(item.path);
-            return LilytransStore.Sha256BytesHex(bytes)==hash?bytes:null;
+            try {
+                var bytes=File.ReadAllBytes(item.path);
+                return LilytransStore.Sha256BytesHex(bytes)==hash?bytes:null;
+            } catch(IOException){return null;}
+              catch(UnauthorizedAccessException){return null;}
         }
         internal static Texture2D MatchedTexture(string key,string hash) =>
             Payloads.TryGetValue(key,out var p)&&p.sha==hash?LoadTexture(key):null;
@@ -235,7 +272,8 @@ namespace LilyMod
             tex.name = "LilyMod:" + key;
             tex.filterMode = FilterMode.Bilinear;
             tex.wrapMode = TextureWrapMode.Clamp;
-            Object.DontDestroyOnLoad(tex);
+            // Live Unity users own the asset. Let the engine unload it after the last reference.
+            checkOwners=true;
             Textures[identity] = tex;
             if (AppliedKeys.Count < 30 && AppliedKeys.Add(key))
                 LilytransStore.Log?.Msg($"[LILY-IMG] Applied {key.Split('?')[0]}");
@@ -251,7 +289,7 @@ namespace LilyMod
             return "url:" + (url ?? "");
         }
 
-        private static void ApplyUrlHooks(HarmonyLib.Harmony harmony)
+        internal static void ApplyUrlHooks(HarmonyLib.Harmony harmony)
         {
             var manager = AccessTools.TypeByName("Il2Cpp.TextureAssetsManager");
             if (manager == null)
@@ -289,125 +327,208 @@ namespace LilyMod
             LilytransStore.Log?.Msg($"[LILY-IMG] URL image hooks registered: {count}.");
         }
 
-        private static Texture2D UrlReplacement(string url)
+        // Let the game fetch, cache and own the actual texture even in Korean.
+        // Record only known catalog keys. Completion never receives a Korean bitmap.
+        // Managed references alone do not retain an asset across UnloadUnusedAssets.
+        // Keep a native reference to replaced static art, not to every downloaded
+        // texture. The game owns the URL cache. Release only flags we added.
+        static readonly Dictionary<int,Object> pins=new();
+        static void Retain(Object original)
         {
-            if (Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || string.IsNullOrEmpty(url)) return null;
-            try
-            {
-                if(Display.Guarded(url))return null;
-                string key = UrlKey(url);
-                var result = LoadTexture(key);
-                if (result == null && Uri.TryCreate(url, UriKind.Absolute, out var uri) &&
-                    !string.IsNullOrEmpty(uri.Query))
-                {
-                    // The game appends a build revision such as ?2606161000 to every public image.
-                    // Prefer a revision-specific catalog entry when present, then fall back to the
-                    // canonical path used by the authoring catalog.
-                    result = LoadTexture("url:" + uri.GetLeftPart(UriPartial.Path));
+            if(original==null || (original.hideFlags & HideFlags.DontUnloadUnusedAsset)!=0)return;
+            original.hideFlags|=HideFlags.DontUnloadUnusedAsset;
+            pins[original.GetInstanceID()]=original;
+            checkOwners=true;
+        }
+        internal static void ReleasePins()
+        {
+            foreach(var obj in pins.Values)if(obj!=null)obj.hideFlags &= ~HideFlags.DontUnloadUnusedAsset;
+            pins.Clear();
+        }
+        static readonly Dictionary<int,(Texture source,string key)> urls=new();
+        static readonly Dictionary<int,(RawImage label,Texture source,Texture replacement)> raws=new();
+        static readonly Dictionary<int,(Image overlay,List<Image> hidden)> phrases=new();
+        internal static bool Korean=>LilytransStore.Config.EnableImageTranslation && !LilytransStore.OriginalUi;
+        static string CatalogUrl(string url)
+        {
+            if(string.IsNullOrEmpty(url) || Display.Guarded(url))return null;
+            var key=UrlKey(url);
+            if(Payloads.ContainsKey(key))return key;
+            int at=key.IndexOf('?');
+            if(at>0 && Payloads.ContainsKey(key[..at]))return key[..at];
+            return null;
+        }
+        static void Remember(Texture tex,string key)
+        {
+            if(tex==null || key==null || (tex.name??"").StartsWith("LilyMod:",StringComparison.Ordinal))return;
+            if(Sizes.TryGetValue(key,out var dims) &&
+               (tex.width!=dims.w || tex.height!=dims.h))return;
+            urls[tex.GetInstanceID()]=(tex,key);
+        }
+        static string Route(Texture tex)=>tex!=null && urls.TryGetValue(tex.GetInstanceID(),out var item)
+            && item.source==tex ? item.key : null;
+        static readonly Dictionary<string,(int w,int h)> Sizes=new();
+        static void GetTextureUrlPrefix(string __0,ref Il2CppSystem.Action<Texture> __1)
+        {
+            try {
+                var key=CatalogUrl(__0);var next=__1;
+                if(key==null || next==null)return;
+                __1=new Action<Texture>(tex=>{
+                    try { Remember(tex,key); } catch(Exception e){RuntimeModules.Fault("texture-url",e);}
+                    next.Invoke(tex);
+                });
+            }catch(Exception e){RuntimeModules.Fault("texture-bind",e);}
+        }
+        static void GetTexture2DUrlPrefix(string __0,ref Il2CppSystem.Action<Texture2D> __1)
+        {
+            try {
+                var key=CatalogUrl(__0);var next=__1;
+                if(key==null || next==null)return;
+                __1=new Action<Texture2D>(tex=>{
+                    try { Remember(tex,key); } catch(Exception e){RuntimeModules.Fault("texture-url",e);}
+                    next.Invoke(tex);
+                });
+            }catch(Exception e){RuntimeModules.Fault("texture-bind",e);}
+        }
+        static void LoadTexture2DUrlPrefix(string __1,ref Il2CppSystem.Action<Texture2D> __2)
+            =>GetTexture2DUrlPrefix(__1,ref __2);
+        // The completion without a Texture argument sees the widget's current
+        // contents. An older request must not tag a recycled widget as its own.
+        static readonly Dictionary<int,(GameObject widget,long ticket)> pendingUrls=new();
+        static long nextTicket;
+        static void LoadTextureUrlPrefix(GameObject __0,string __1,ref Il2CppSystem.Action __2)
+        {
+            try {
+                var key=CatalogUrl(__1);var next=__2;var go=__0;
+                if(go==null)return;
+                var id=go.GetInstanceID();
+                if(key==null){pendingUrls.Remove(id);return;}
+                var ticket=++nextTicket;
+                pendingUrls[id]=(go,ticket);
+                __2=new Action(()=>{
+                    try {
+                        if(pendingUrls.TryGetValue(id,out var latest)&&latest.ticket==ticket){
+                            pendingUrls.Remove(id);
+                            if(go==null)return;
+                            var raw=go.GetComponent<RawImage>();
+                            if(raw!=null) { Remember(raw.texture,key); ApplyRawImage(raw); }
+                            var image=go.GetComponent<Image>();
+                            if(image!=null && image.sprite!=null) {
+                                Remember(HitSource(image.sprite).texture,key);
+                                ImageOnEnablePostfix(image);
+                            }
+                            var renderer=go.GetComponent<SpriteRenderer>();
+                            if(renderer!=null && renderer.sprite!=null) {
+                                Remember(HitSource(renderer.sprite).texture,key);
+                                Renderer(renderer);
+                            }
+                        }
+                    }catch(Exception e){RuntimeModules.Fault("load-url",e);}
+                    finally{next?.Invoke();}
+                });
+            }catch(Exception e){RuntimeModules.Fault("load-bind",e);}
+        }
+        static void Renderer(SpriteRenderer renderer)
+        {
+            var src=HitSource(renderer.sprite);
+            if(src==null || Route(src.texture)==null)return;
+            var target=Korean?TranslateSprite(src):src;
+            if(renderer.sprite!=target)renderer.sprite=target;
+        }
+        internal static void PruneSources()
+        {
+            PruneDeadSources();
+            if(checkOwners)TrimReplacements();
+        }
+
+        // Run only after catalog rebinding or on the existing slow prune tick.
+        // An inactive pooled image may still hold a previous override and needs
+        // both its original polygon and Japanese sprite when it is reused.
+        // No shared Unity asset is destroyed and no global unload is requested.
+        private static void TrimReplacements()
+        {
+            if(_applying)return;
+            try {
+                var held=new HashSet<int>();
+                var keepPins=new HashSet<int>();
+                void Hold(Sprite s) { if(s!=null)held.Add(s.GetInstanceID()); }
+                foreach(var image in Object.FindObjectsOfType<Image>(true)) {
+                    if(image==null)continue;
+                    Hold(image.sprite);
+                    Hold(image.m_OverrideSprite);
                 }
-                if (result == null && url.IndexOf("/img/", StringComparison.OrdinalIgnoreCase) >= 0 &&
-                    UrlMisses.Count < 40 && UrlMisses.Add(key))
-                    LilytransStore.Log?.Msg($"[LILY-IMG] URL miss: {LilytransStore.Sha256Hex(key)[..12]}");
-                return result;
-            }
-            catch (Exception ex)
-            {
-                LilytransStore.Log?.Warning($"[LILY-IMG] URL replacement unavailable: {ex.Message}");
-                return null;
+                foreach(var renderer in Object.FindObjectsOfType<SpriteRenderer>(true))
+                    if(renderer!=null)Hold(renderer.sprite);
+                foreach(var item in raws.Values)
+                    if(item.label!=null && item.source!=null && item.label.texture==item.replacement)
+                        keepPins.Add(item.source.GetInstanceID());
+
+                // Keep only the current hash in the lookup. An inactive owner
+                // continues to hold its own previous texture via its sprite.
+                var current=new HashSet<int>();
+                var expired=new List<string>();
+                foreach(var pair in Textures) {
+                    int at=pair.Key.LastIndexOf('#');
+                    if(pair.Value!=null && at>=0 && Payloads.TryGetValue(pair.Key[..at],out var binding)
+                        && binding.sha==pair.Key[(at+1)..])current.Add(pair.Value.GetInstanceID());
+                    else expired.Add(pair.Key);
+                }
+                var keepHits=new HashSet<int>();
+                var discard=new List<string>();
+                bool retry=false;
+                foreach(var pair in Sprites) {
+                    var s=pair.Value;
+                    if(s==null){discard.Add(pair.Key);continue;}
+                    int id=s.GetInstanceID();
+                    bool latest=s.texture!=null && current.Contains(s.texture.GetInstanceID());
+                    bool visible=held.Contains(id);
+                    if(HitSources.TryGetValue(id,out var hit) && hit.replacement==s && hit.source!=null) {
+                        int src=hit.source.GetInstanceID();
+                        if(visible || (latest && held.Contains(src))) {
+                            keepHits.Add(id);
+                            keepPins.Add(src);
+                            if(!latest)retry=true;
+                            continue;
+                        }
+                        retired.GetValue(s,_=>hit.source);
+                    } else if(visible && latest)continue;
+                    discard.Add(pair.Key);
+                }
+                foreach(var key in discard)Sprites.Remove(key);
+                foreach(var key in expired)Textures.Remove(key);
+                foreach(var id in HitSources.Keys.Where(id=>!keepHits.Contains(id)).ToArray())HitSources.Remove(id);
+                foreach(var item in pins.ToArray())if(!keepPins.Contains(item.Key)) {
+                    if(item.Value!=null)item.Value.hideFlags &= ~HideFlags.DontUnloadUnusedAsset;
+                    pins.Remove(item.Key);
+                }
+                checkOwners=retry;
+            }catch(Exception e) {
+                checkOwners=true;
+                RuntimeModules.Fault("image-prune",e);
             }
         }
 
-        private static bool GetTextureUrlPrefix(string __0, Il2CppSystem.Action<Texture> __1)
+        private static void PruneDeadSources()
         {
-            if (__1 == null) return true;
-            var replacement = UrlReplacement(__0);
-            if (replacement == null) return true;
-            try {__1.Invoke(replacement);} catch {LilytransStore.Log?.Warning("[LILY-IMG] completion callback failed");}
-            return false;
+            foreach(var item in pendingUrls.ToArray())if(item.Value.widget==null)pendingUrls.Remove(item.Key);
+            foreach(var item in pins.ToArray())if(item.Value==null)pins.Remove(item.Key);
+            foreach(var item in urls.ToArray())if(item.Value.source==null)urls.Remove(item.Key);
+            foreach(var item in raws.ToArray())if(item.Value.label==null || item.Value.source==null)raws.Remove(item.Key);
+            foreach(var item in phrases.ToArray())if(item.Value.overlay==null)phrases.Remove(item.Key);
         }
-
-        private static bool GetTexture2DUrlPrefix(string __0, Il2CppSystem.Action<Texture2D> __1)
+        static void UndoPhrases()
         {
-            if (__1 == null) return true;
-            var replacement = UrlReplacement(__0);
-            if (replacement == null) return true;
-            try {__1.Invoke(replacement);} catch {LilytransStore.Log?.Warning("[LILY-IMG] completion callback failed");}
-            return false;
-        }
-
-        private static bool LoadTexture2DUrlPrefix(string __1, Il2CppSystem.Action<Texture2D> __2)
-        {
-            return GetTexture2DUrlPrefix(__1, __2);
-        }
-
-        private static bool LoadTextureUrlPrefix(GameObject __0, string __1, Il2CppSystem.Action __2)
-        {
-            if (__0 == null) return true;
-            var replacement = UrlReplacement(__1);
-            if (replacement == null) return true;
-            try
-            {
-                bool applied = false;
-                var raw = __0.GetComponent<RawImage>();
-                if (raw != null)
-                {
-                    raw.texture = replacement;
-                    applied = true;
+            bool nested=_applying;
+            _applying=true;
+            try {
+                foreach(var item in phrases.Values.ToArray()) {
+                    try {
+                        if(item.overlay!=null)item.overlay.enabled=false;
+                        foreach(var letter in item.hidden)if(letter!=null)letter.enabled=true;
+                    }catch(Exception ex){RuntimeModules.Fault("phrase-restore",ex);}
                 }
-
-                var image = __0.GetComponent<Image>();
-                if (image != null)
-                {
-                    var original = HitSource(image.sprite);
-                    if(!shapeHook && original!=null)return true;
-                    string spriteKey = replacement.GetInstanceID() + ":full:" + (original != null ? original.GetInstanceID() : 0);
-                    if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
-                    {
-                        sprite = original != null ? CreateReplacementSprite(original, replacement) : Sprite.Create(
-                            replacement,
-                            new Rect(0, 0, replacement.width, replacement.height),
-                            new Vector2(0.5f, 0.5f));
-                        sprite.name = replacement.name;
-                        Object.DontDestroyOnLoad(sprite);
-                        Sprites[spriteKey] = sprite;
-                    }
-                    image.sprite = sprite;
-                    applied = true;
-                }
-
-                var renderer = __0.GetComponent<SpriteRenderer>();
-                if (renderer != null)
-                {
-                    var original = HitSource(renderer.sprite);
-                    string spriteKey = replacement.GetInstanceID() + ":renderer:" + (original != null ? original.GetInstanceID() : 0);
-                    if (!Sprites.TryGetValue(spriteKey, out var sprite) || sprite == null)
-                    {
-                        sprite = original != null ? CreateReplacementSprite(original, replacement) : Sprite.Create(
-                            replacement,
-                            new Rect(0, 0, replacement.width, replacement.height),
-                            new Vector2(0.5f, 0.5f));
-                        sprite.name = replacement.name;
-                        Object.DontDestroyOnLoad(sprite);
-                        Sprites[spriteKey] = sprite;
-                    }
-                    renderer.sprite = sprite;
-                    applied = true;
-                }
-
-                if (!applied)
-                {
-                    LilytransStore.Log?.Warning($"[LILY-IMG] LoadTexture target has no supported renderer");
-                    return true;
-                }
-
-                try { __2?.Invoke(); } catch { LilytransStore.Log?.Warning("[LILY-IMG] completion callback failed"); }
-                return false;
-            }
-            catch (Exception ex)
-            {
-                LilytransStore.Log?.Warning($"[LILY-IMG] LoadTexture replacement failed: {ex.Message}");
-                return true;
-            }
+                phrases.Clear();
+            } finally {_applying=nested;}
         }
 
         // Some Rects in this build store 1024 as 1023.99994. Keep non-integral crops unchanged.
@@ -469,7 +590,7 @@ namespace LilyMod
         internal static void FlushScoped()
         {
             if (_applying || Waiting.Count==0) return;
-            if (!LilytransStore.Config.EnableImageTranslation) {Waiting.Clear();return;}
+            if (!Korean) {Waiting.Clear();return;}
             var frame=Time.frameCount;
             Due.Clear();
             foreach (var item in Waiting)
@@ -546,7 +667,7 @@ namespace LilyMod
             string sourceName = original.name ?? "";
             if (sourceName.StartsWith("LilyMod:", StringComparison.Ordinal)) sourceName = sourceName.Substring(8);
             string textureName = original.texture != null ? original.texture.name : "";
-            string key = scopedKey ?? (textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
+            string key = scopedKey ?? Route(original.texture) ?? (textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
                 ? textureName.Substring(8) : $"sprite:{sourceName}:{Pixel(rect.width)}x{Pixel(rect.height)}");
             if(!Payloads.TryGetValue(key,out var asset))return original;
             string spriteKey = $"{key}:{asset.sha}:{HitSource(original).GetInstanceID()}";
@@ -554,9 +675,10 @@ namespace LilyMod
             var tex = LoadTexture(key);
             if (tex == null) return original;
             if (original.texture == tex) return original;
+            if(!key.StartsWith("url:",StringComparison.Ordinal))Retain(HitSource(original));
             var sprite = CreateReplacementSprite(original, tex);
             sprite.name = "LilyMod:" + sourceName;
-            Object.DontDestroyOnLoad(sprite);
+            checkOwners=true;
             Sprites[spriteKey] = sprite;
             return sprite;
         }
@@ -568,8 +690,10 @@ namespace LilyMod
 
         internal static Sprite HitSource(Sprite sprite)
         {
-            return sprite != null && HitSources.TryGetValue(sprite.GetInstanceID(), out var source) && source != null
-                ? source : sprite;
+            if(sprite==null)return sprite;
+            if(HitSources.TryGetValue(sprite.GetInstanceID(),out var hit) && hit.replacement!=null
+               && hit.replacement==sprite && hit.source!=null)return hit.source;
+            return retired.TryGetValue(sprite,out var source) && source!=null ? source : sprite;
         }
 
         private sealed class ShapeRaycastState
@@ -615,7 +739,7 @@ namespace LilyMod
                 0,
                 SpriteMeshType.FullRect,
                 original.border);
-            HitSources[sprite.GetInstanceID()] = HitSource(original);
+            HitSources[sprite.GetInstanceID()] = (sprite,HitSource(original));
             return sprite;
         }
 
@@ -623,15 +747,17 @@ namespace LilyMod
         {
             if (original == null) return original;
             string name = original.name ?? "";
-            string key = name.StartsWith("LilyMod:", StringComparison.Ordinal)
-                ? name.Substring(8) : $"texture:{name}:{original.width}x{original.height}";
+            string key = Route(original) ?? (name.StartsWith("LilyMod:", StringComparison.Ordinal)
+                ? name.Substring(8) : $"texture:{name}:{original.width}x{original.height}");
             return LoadTexture(key) ?? original;
         }
 
         private static void SetSpritePrefix(Image __instance, ref Sprite value)
         {
-            if (_applying || Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation) return;
+            if (_applying || value==null)return;
             try {
+                value=HitSource(value);
+                if(!Korean)return;
                 if (value!=null && Scoped.ContainsKey(value.name)) Schedule(__instance,value,"setter");
                 value = TranslateSprite(value);
             } catch { }
@@ -639,21 +765,30 @@ namespace LilyMod
 
         private static void ImageOnEnablePostfix(Image __instance)
         {
-            if (_applying || Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || __instance == null) return;
+            if (_applying || __instance == null) return;
             try
             {
                 _applying = true;
+                if(!Korean) {
+                    var normal=__instance.sprite;
+                    var alternate=__instance.m_OverrideSprite;
+                    if(HitSource(normal)!=normal)__instance.sprite=HitSource(normal);
+                    if(HitSource(alternate)!=alternate)__instance.overrideSprite=HitSource(alternate);
+                    return;
+                }
+                // The previous replacement may no longer have a binding. Always
+                // resolve from the game's sprite, then apply the scoped route last.
+                var orig = __instance.sprite;
+                var rep = TranslateSprite(HitSource(orig));
+                if (rep != orig) __instance.sprite = rep;
+                // Read backing m_OverrideSprite so we never create a spurious override when none existed.
+                var ov = __instance.m_OverrideSprite;
+                var repOv = TranslateSprite(HitSource(ov));
+                if (repOv != ov) __instance.overrideSprite = repOv;
                 Schedule(__instance,__instance.sprite,"enable");
                 ApplyScoped(__instance,"enable");
                 Display.Observe(__instance);
                 ApplyPhraseGroup(__instance);
-                var orig = __instance.sprite;
-                var rep = TranslateSprite(orig);
-                if (rep != orig) __instance.sprite = rep;
-                // Read backing m_OverrideSprite so we never create a spurious override when none existed.
-                var ov = __instance.m_OverrideSprite;
-                var repOv = TranslateSprite(ov);
-                if (repOv != ov) __instance.overrideSprite = repOv;
             }
             catch { }
             finally { _applying = false; }
@@ -700,24 +835,30 @@ namespace LilyMod
                     sprite = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(0.5f, 0.5f));
                     sprite.name = "LilyMod:" + entry.Name;
                     Sprites[entry.Key+entry.Sha256] = sprite;
+                    checkOwners=true;
                 }
                 image.sprite = sprite;
             }
             // Leave letter GameObjects, animation components and event callbacks alive.
             // Only their original Japanese graphics are suppressed.
-            foreach (var letter in letters) letter.enabled = false;
+            image.enabled=true;
+            if(!phrases.TryGetValue(image.GetInstanceID(),out var p) || p.overlay!=image)
+                phrases[image.GetInstanceID()]=p=(image,new List<Image>());
+            foreach (var letter in letters) if(letter.enabled) {
+                if(!p.hidden.Contains(letter))p.hidden.Add(letter);
+                letter.enabled=false;
+            }
         }
 
         private static void SetTexturePrefix(RawImage __instance, ref Texture value)
         {
-            if (_applying || Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || value == null) return;
-            if (__instance != null && __instance.uvRect != new Rect(0f, 0f, 1f, 1f)) return;
-            try { value = TranslateTexture(value); } catch { }
+            if (_applying || __instance==null)return;
+            try { value=RawTarget(__instance,value); } catch(Exception e){RuntimeModules.Fault("raw-set",e);}
         }
 
         private static void MaskableGraphicOnEnablePostfix(MaskableGraphic __instance)
         {
-            if (_applying || Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || __instance == null) return;
+            if (_applying || __instance == null) return;
             try
             {
                 var raw = __instance.TryCast<RawImage>();
@@ -727,15 +868,28 @@ namespace LilyMod
             catch { }
         }
 
+        static Texture RawTarget(RawImage raw,Texture input)
+        {
+            int id=raw.GetInstanceID();
+            if(raws.Remove(id,out var prior) && prior.label==raw && prior.source!=null && input==prior.replacement)
+                input=prior.source;
+            if(input==null || !Korean || raw.uvRect!=new Rect(0f,0f,1f,1f))return input;
+            var translated=TranslateTexture(input);
+            if(translated!=input) {
+                if(Route(input)==null)Retain(input);
+                raws[id]=(raw,input,translated);
+            }
+            return translated;
+        }
+
         private static void ApplyRawImage(RawImage raw)
         {
-            if (_applying || Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation || raw == null) return;
-            if (raw.uvRect != new Rect(0f, 0f, 1f, 1f)) return;
+            if (_applying || raw==null)return;
             try
             {
                 _applying = true;
                 var orig = raw.texture;
-                var rep = TranslateTexture(orig);
+                var rep = RawTarget(raw,orig);
                 if (rep != orig) raw.texture = rep;
             }
             catch { }

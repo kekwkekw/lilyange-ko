@@ -1,0 +1,71 @@
+"""Build a temporary .NET host. All network, filesystem fault and time inputs are local."""
+import argparse, os, subprocess, tempfile
+from pathlib import Path
+tool=Path(__file__).resolve().parent
+root=tool.parents[1]
+parser=argparse.ArgumentParser()
+parser.add_argument('output',type=Path)
+parser.add_argument('--baseline',type=Path,help='Folder with unpatched c8 sources')
+parser.add_argument('--images',type=Path,help='Optional complete CDN root to validate image catalog')
+parser.add_argument('--dotnet',default='dotnet')
+a=parser.parse_args()
+a.output=a.output.resolve()
+a.output.parent.mkdir(exist_ok=True,parents=True)
+src=root/'source/LilyMod/src'
+old=a.baseline.resolve() if a.baseline else None
+def read(name):
+    path=(old or src)/name
+    return path.read_text(encoding='utf-8-sig')
+def splice(s,left,right):return s[s.index(left):s.index(right,s.index(left))]
+def replace(s,before,after):
+    assert s.count(before)==1,before
+    return s.replace(before,after)
+with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
+    w=Path(folder)
+    def write(name,text): (w/name).write_text(text,encoding='utf8')
+    write('NuGet.Config','<configuration><packageSources><clear /></packageSources></configuration>')
+    write('Host.csproj',"""<Project Sdk="Microsoft.NET.Sdk">
+      <PropertyGroup><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings>
+       <OutputType>Exe</OutputType><NuGetAudit>false</NuGetAudit><UseSharedCompilation>false</UseSharedCompilation>
+      </PropertyGroup><ItemGroup><EmbeddedResource Include="seed.zip" LogicalName="LilyMod.starter.zip" /></ItemGroup>
+    </Project>""")
+    write('Program.cs',(tool/'Program.cs').read_text('utf8'))
+    write('PresentationRules.cs',read('PresentationRules.cs'))
+    write('DisplayCatalog.cs',read('DisplayCatalog.cs'))
+    seed=replace(read('build_seed.py'),"Path(__file__).resolve().parents[3]",'Path('+repr(str(root))+')')
+    write('seed.py',seed)
+    subprocess.run([os.sys.executable,'-B','seed.py','seed.zip'],check=True,cwd=w)
+    cache=replace(read('LilytransCache.cs'),'new HttpClient { Timeout','new HttpClient(new FakeHttp()) { Timeout')
+    cache=replace(cache,'await Task.Delay(TimeSpan.FromSeconds(30), cancellationToken)','await FakeHttp.Delay(TimeSpan.FromSeconds(30), cancellationToken)')
+    cache=replace(cache,'File.WriteAllBytes(tmp, bytes);','FakeHttp.BeforeWrite?.Invoke(path);File.WriteAllBytes(tmp, bytes);')
+    cache=replace(cache,'File.Move(tmp, path, overwrite: true);','FakeHttp.BeforeMove?.Invoke(path);File.Move(tmp, path, overwrite: true);')
+    write('LilytransCache.cs',cache)
+    g=read('GenerationStore.cs')
+    branch=next(line for line in g.splitlines() if 'if(Verified' in line and '(target,e.Sha256' in line and ')return;' in line)
+    g=replace(g,branch,branch.replace(')return;','){FakeHttp.VerifiedAsset?.Invoke(target);return;}'))
+    tick=splice(g,'internal static void TickSync()', 'private static async Task<byte[]> Download')
+    write('GenerationStore.cs',g.replace(tick,tick.replace('DateTime.UtcNow','FakeHttp.Now')))
+    display=read('Display.cs')
+    storage=splice(display,'public static partial class LilytransStore','internal static partial class Display')
+    validation=splice(display,'static bool On(JsonElement','internal static void Set(')
+    queue=next(line for line in display.splitlines() if 'ConcurrentQueue<' in line and 'Queue=new();' in line)
+    tick=splice(display,'while(Queue.TryDequeue','}catch')
+    write('Display.cs','using System.Text.Json;using System.Collections.Concurrent;namespace LilyMod;\n'+storage+
+          'internal static partial class Display {\n'+queue+'\ninternal static void Tick(){'+tick+'}\n'+validation+'}\n')
+    img=read('ImagePatch.cs')
+    image=splice(img,'public sealed class ImageEntry','[ThreadStatic]')
+    image+=splice(img,'public static List<ImageEntry> ParseCatalog','public static void RefreshActiveImages')
+    image=image.replace('private static bool shapeHook;', 'static readonly List<int> Waiting=new();')
+    if 'bool catalogChanged' in image:
+        image+='internal static void RefreshMock(){_=catalogChanged;catalogChanged=false;FakeHttp.Refresh();}'
+    image+='static void UndoPhrases(){} static readonly Dictionary<string,(int w,int h)> Sizes=new();static string UrlKey(string url)=>"url:"+url;internal static string Loaded => LoadedCatalogSha;internal static void Reset(){LoadedCatalogSha=null;} }'
+    write('ImagePatch.cs','using System.Text.Json;using Sprite=System.Object;using Texture2D=System.Object; namespace LilyMod;\n'+image)
+    main=splice(read('LilyModCoreAndNani.cs'),'if (LilytransStore.PendingImageReload)','if (++_pruneCounter')
+    main=main.replace("ImagePatch.RefreshCatalogImages","ImagePatch.RefreshActiveImages")
+    main=main.replace("ImagePatch.RefreshActiveImages","ImagePatch.RefreshMock" if 'bool catalogChanged' in image else "FakeHttp.Refresh")
+    write('Main.cs','namespace LilyMod; public static partial class LilytransStore { static void MainStep(){'+main+'} }')
+    subprocess.run([a.dotnet,'build','-c','Release','--nologo','-v:q'],cwd=w,check=True)
+    command=[a.dotnet,'bin/Release/net10.0/Host.dll',str(a.output),str(root)]
+    if a.images:command.append(str(a.images.resolve()))
+    proc=subprocess.run(command,cwd=w)
+    raise SystemExit(proc.returncode)

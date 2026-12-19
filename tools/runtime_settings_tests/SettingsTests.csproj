@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Mod Condition="'$(Mod)'==''">../../source/LilyMod</Mod>
+    <Settings Condition="'$(Settings)'==''">$(Mod)/src</Settings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(Settings)/DialogueSettings.cs;$(Settings)/SettingsPanel.cs;$(Mod)/src/FontPack.cs;$(Mod)/src/NativeUiCache.cs" />
+    <EmbeddedResource Include="$(Mod)/fontpack/lilyfonts.bundle;$(Mod)/fontpack/NOTICE.txt;$(Mod)/fontpack/ResourceHanRounded-OFL.txt" LogicalName="LilyMod.fonts.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(Mod)/native/classes.dex" LogicalName="LilyMod.native_ui.dex" />
+  </ItemGroup>
+</Project>

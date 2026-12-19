@@ -76,3 +76,8 @@ namespace LilyMod {
     private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) => Task.FromResult("");
  }
 }
+
+namespace LilyMod {
+ internal static class NativeUiPatch { internal static void SyncState(string state) {} }
+ internal static class LilyModCore { internal const string ModVersion="offline-test"; }
+}

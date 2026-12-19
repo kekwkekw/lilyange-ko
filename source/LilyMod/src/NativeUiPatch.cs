@@ -68,9 +68,22 @@ namespace LilyMod
         }
         private static void BeforeInquiry()
         {
-            if(LilytransStore.Config.EnableUiTranslation) InvokeBridge(null);
+            if(!LilytransStore.OriginalUi && LilytransStore.Config.EnableUiTranslation) InvokeBridge(null);
         }
-        private static bool InvokeBridge(string receipt)
+        internal static bool Settings(string request)=>InvokeBridge(null,request);
+        internal static string ReadSettings()
+        {
+            if(_bridgeClass==IntPtr.Zero)throw new InvalidOperationException();
+            if(AndroidJNI.PushLocalFrame(4)!=0)throw new InvalidOperationException();
+            try {
+                var method=AndroidJNI.GetStaticMethodID(_bridgeClass,"takeSettings","()Ljava/lang/String;");Check("settings getter");
+                var ret=AndroidJNI.CallStaticObjectMethod(_bridgeClass,method,Args());Check("settings result");
+                if(ret==IntPtr.Zero)return null;
+                var text=AndroidJNI.GetStringUTFChars(ret);Check("settings decode");
+                return text;
+            }finally{AndroidJNI.PopLocalFrame(IntPtr.Zero);}
+        }
+        private static bool InvokeBridge(string receipt,string settings=null)
         {
             bool frame=false;
             try {
@@ -88,9 +101,7 @@ namespace LilyMod
                     using var resource=Assembly.GetExecutingAssembly().GetManifestResourceStream("LilyMod.native_ui.dex");
                     if(resource==null)return false;
                     using var data=new MemoryStream();resource.CopyTo(data);
-                    string hash=Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data.ToArray())).Substring(0,16);
-                    string dex=Path.Combine(directory,"lily-native-ui-"+hash+".dex");
-                    if(!File.Exists(dex))File.WriteAllBytes(dex,data.ToArray());
+                    string dex=NativeUiCache.Install(directory,data.ToArray());
                     var dexString=AndroidJNI.NewStringUTF(dex);Check("dex string");
                     var fileClass=AndroidJNI.FindClass("java/io/File");Check("File class");
                     var fileCtor=AndroidJNI.GetMethodID(fileClass,"<init>","(Ljava/lang/String;)V");Check("File ctor");
@@ -105,9 +116,9 @@ namespace LilyMod
                     var cls=CallObject(loader,"loadClass","(Ljava/lang/String;)Ljava/lang/Class;",name);
                     _bridgeClass=AndroidJNI.NewGlobalRef(cls);Check("bridge global reference");
                 }
-                if(receipt!=null) {
-                    var text=AndroidJNI.NewStringUTF(receipt);Check("receipt");
-                    var fn=AndroidJNI.GetStaticMethodID(_bridgeClass,"report","(Landroid/app/Activity;Ljava/lang/String;)V");Check("report method");
+                if(receipt!=null || settings!=null) {
+                    var text=AndroidJNI.NewStringUTF(receipt ?? settings);Check("receipt");
+                    var fn=AndroidJNI.GetStaticMethodID(_bridgeClass,settings==null?"report":"settings","(Landroid/app/Activity;Ljava/lang/String;)V");Check("report method");
                     AndroidJNI.CallStaticVoidMethod(_bridgeClass,fn,Args(activity,text));Check("report");
                     return true;
                 }

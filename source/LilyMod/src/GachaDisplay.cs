@@ -13,6 +13,8 @@ internal static partial class Display
     static Image owner;
     static Sprite original,overlay,priorOverride,baseSprite;
     static int selection;
+    static int cacheMisses;
+    static float retryCacheAt;
     static CanvasGroup alpha;
     static readonly Dictionary<int,(Texture2D tex,string hash)> fingerprints=new();
     static Image observed;
@@ -24,6 +26,7 @@ internal static partial class Display
     }
     static void View(GachaCanvasManager __instance){manager=__instance;}
     static void ClearArt(){
+        cacheMisses=0;retryCacheAt=0;
         if(art!=null){art.SetActive(false);Object.Destroy(art);}
         if(overlay!=null){
             if(owner!=null&&owner.overrideSprite==overlay)owner.overrideSprite=priorOverride;
@@ -74,7 +77,17 @@ internal static partial class Display
             var rel=Path.Combine("assets","res","img","mgacha",m.Groups[1].Value,m.Groups[2].Value+"_"+revision);
             var file=Path.Combine(Application.persistentDataPath,rel);
             if(!File.Exists(file))file=Path.GetFullPath(Path.Combine(LilytransStore.RootDir,"..","..","..",rel));
-            if(!LilytransStore.Verified(file,r.GetProperty("sourcePng").GetString())){Info("unmatched cache "+id);return false;}
+            bool ready;
+            try{ready=LilytransStore.Verified(file,r.GetProperty("sourcePng").GetString());}
+            catch(IOException){ready=false;}
+            catch(UnauthorizedAccessException){ready=false;}
+            if(!ready){
+                // A texture can appear before the cache writer finishes. Retry only
+                // the exact GPU candidate, at most six times, without another blit.
+                if(cacheMisses==0)Info("unmatched cache "+id);
+                if(cacheMisses<6)retryCacheAt=Time.unscaledTime+Math.Min(8f,0.5f*(1<<cacheMisses++));
+                return false;
+            }
             result=r;return true;
         }
         return false;
@@ -109,6 +122,7 @@ internal static partial class Display
         var plate=rt.gameObject.AddComponent<Image>();plate.raycastTarget=false;plate.sprite=tile;
     }
     static void Draw(){
+        if(!ImagePatch.Korean)return;
         if(search&&observed!=null&&observed.gameObject.activeInHierarchy){
             manager=observed.GetComponentInParent<GachaCanvasManager>()??Object.FindObjectOfType<GachaCanvasManager>();
             search=false;
@@ -121,11 +135,14 @@ internal static partial class Display
         if(target==null||!target.gameObject.activeInHierarchy||(target.sprite==null&&target.overrideSprite==null)){if(owner!=null)ClearArt();return;}
         var id=manager!=null?manager.GetSelectGachaId():-1;var sprite=target.m_OverrideSprite!=null?target.m_OverrideSprite:target.sprite;
         if(sprite==overlay&&overlay!=null&&owner==target)sprite=original;
-        if(owner==target&&selection==id&&sprite==original&&baseSprite==target.sprite){
+        bool same=owner==target&&selection==id&&sprite==original&&baseSprite==target.sprite;
+        if(same&&(retryCacheAt==0||Time.unscaledTime<retryCacheAt)){
             if(alpha!=null)alpha.alpha=target.color.a*target.canvasRenderer.GetAlpha();
             return;
         }
+        int attempts=same?cacheMisses:0;
         ClearArt();
+        cacheMisses=attempts;
         priorOverride=target.m_OverrideSprite;
         baseSprite=target.sprite;
         sprite=priorOverride!=null?priorOverride:baseSprite;

@@ -1,0 +1,95 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace LilyMod;
+
+// Only borrowed fonts/styles that still belong to us may be restored.
+internal static class LegacyTypography
+{
+    sealed record Lease(Text Label, Font Original, FontStyle Style, Font Applied, FontStyle AppliedStyle);
+    static readonly Dictionary<int,Lease> Leases = new();
+    static readonly Dictionary<TextFace,Font> Fonts = new();
+    internal static readonly Dictionary<TextFace,string> Status = new();
+    internal static int Active => Leases.Count;
+    static Font Resolve(TextFace face)
+    {
+        if (face is not (TextFace.Medium or TextFace.Bold)) return null;
+        if (Fonts.TryGetValue(face, out var font)) return font;
+        string hash = face==TextFace.Medium
+            ? "4BC711AB4761DC452B67AC0002F3F0A94F96EE31B7730CC2EB713C1DE05B9B3B"
+            : "796587D75F77924294637CA3C2E0A79A5B257A1F753F99A24AA046F87DAA62EB";
+        try {
+            string path = Path.Combine(LilytransStore.RootDir,"fonts","ResourceHanRoundedKR-"+face+".ttf");
+            bool exists=File.Exists(path);
+            bool valid=exists && LilytransStore.Verified(path,hash);
+            font=valid ? FontPatch.TryCreateFontFromPath(path) : FontPatch.TryBundledFace(Path.GetFileName(path));
+            if(font==null) Status[face]=!exists?"missing":valid?"unavailable":"invalid";
+            else {
+                if (!font.HasCharacter('가') || !font.HasCharacter('힣'))
+                    throw new InvalidDataException();
+                font.hideFlags=HideFlags.HideAndDontSave;
+                Status[face]="loaded";
+            }
+        } catch (Exception ex) { Status[face]=ex.GetType().Name; font=null; }
+        Fonts[face]=font;
+        RuntimeModules.Changed();
+        return font;
+    }
+
+    internal static void ForgetMisses()
+    {
+        foreach(var face in Fonts.Keys.ToArray())
+            if (Fonts[face]==null) { Fonts.Remove(face); Status.Remove(face); }
+    }
+
+    internal static void Prune()
+    {
+        foreach (var pair in Leases.ToArray()) if (pair.Value.Label==null) Leases.Remove(pair.Key);
+    }
+
+    internal static bool Owns(int id) => Leases.ContainsKey(id);
+    internal static void Apply(Text label,string value,bool fallbackOnly=false,bool protectedHangul=false)
+    {
+        int id=label.GetInstanceID();
+        Leases.TryGetValue(id,out var old);
+        bool hangul=fallbackOnly ? protectedHangul : LilytransStore.ContainsHangul(value);
+        if (old==null && !hangul) return;
+        Font current=label.font;
+        FontStyle style=label.fontStyle;
+        if (old!=null && (old.Label==null || old.Label!=label || old.Applied!=current)) {
+            Leases.Remove(id);
+            old=null;
+        }
+        Font original=old==null ? current : old.Original;
+        FontStyle baseStyle=old!=null && old.AppliedStyle==style ? old.Style : style;
+        Font target=original;
+        FontStyle targetStyle=baseStyle;
+        // Dynamic Android fonts may report fallback glyphs as native coverage.
+        // Select approved MPLUS roles first, preserve unrelated Korean fonts.
+        if (hangul) {
+            string owner=label.name??"";
+            if (label.transform.parent!=null) owner+=" "+label.transform.parent.name;
+            var request=fallbackOnly ? TextFace.Classic : PresentationRules.Select(LilytransStore.Config.LegacyFontMode,original==null ? null : original.name,
+                owner,value,label.fontSize,baseStyle is FontStyle.Bold or FontStyle.BoldAndItalic);
+            var rounded=Resolve(request);
+            if (rounded==null && request==TextFace.Bold) rounded=Resolve(TextFace.Medium);
+            if (rounded!=null) {
+                target=rounded;
+                targetStyle=baseStyle is FontStyle.Italic or FontStyle.BoldAndItalic ? FontStyle.Italic : FontStyle.Normal;
+            } else if (FontPatch.KoreanOsFont!=null && (original==null || !original.HasCharacter('가')))
+                target=FontPatch.KoreanOsFont;
+        }
+        if (target!=current) label.font=target;
+        if (targetStyle!=style) label.fontStyle=targetStyle;
+        if (target==original) Leases.Remove(id);
+        else if (old==null || old.Applied!=target || old.Style!=baseStyle || old.AppliedStyle!=targetStyle)
+            Leases[id]=new(label,original,baseStyle,target,targetStyle);
+    }
+
+    internal static void Restore()
+    {
+        foreach (var item in Leases.Values.ToArray())
+            try { if (item.Label!=null) Apply(item.Label,""); } catch { }
+        Leases.Clear();
+    }
+}

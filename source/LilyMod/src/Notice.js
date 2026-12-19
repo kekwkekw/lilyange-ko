@@ -1,10 +1,9 @@
 function(data) {
   'use strict';
-  const here=()=>window===top&&location.origin==='https://lilyange.saikyo.biz'&&/^\/gadget_(gamenews|news)$/.test(location.pathname)&&new URLSearchParams(location.search).getAll('id').every(i=>/^[0-9]{1,10}$/.test(i));
+  const here=()=>window===top&&location.origin==='https://lilyange.saikyo.biz'&&/^\/gadget_(gamenews|news)$/.test(location.pathname)&&/^(?:\?(?:id=[0-9]{1,10}|[0-9]+|opensocial_viewer_id=[^&#\s]+&session_id=[^&#\s]+&os=[0-9]+))?$/.test(location.search);
   if (!here()) return;
   const q=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
-  const body=q('#main_data'), title=q('#main_title'), head=q('#news_head');
-  if(!body||!title||!head||!q('.menu_btn[data-news_detail]'))return;
+  let body,title,head,timeout;
   if(window.__lilyNews)window.__lilyNews.close();
   let running=true,scheduled=false;
   const edits=new Map(), badges=[], pictures=new Map(), buffers=new Map(), cache=new Map();
@@ -23,22 +22,24 @@ function(data) {
   // HTML5 reconstructs misnested font elements. Ignore only these formatting wrappers.
   for(const a of Object.values(data.articles))a.sequence=a.sequence.filter(t=>t!=='<font>');
   const menu=new Set();
-  simple(head);
-  simple(q('#confirm_window_false'));simple(q('#confirm_window_true'));
-  for(const row of all('.menu_btn[data-news_detail]')){
-    const m=/^https:\/\/lilyange\.saikyo\.biz\/gadget_news_detail\/(\d+)$/.exec(row.dataset.news_detail);
-    const a=m&&data.articles[m[1]],el=row.querySelector('.menu_btn_title');
-    if(!a||!el||el.textContent.trim()!==a.title)continue;
-    menu.add(m[1]);
-    for(const n of el.childNodes)if(n.nodeType===3&&n.data.trim()===a.title)change(n,data.translations[a.title]);
-  }
-  const colors=['#665c8b','#4682b5','#df6683','#c24560','#59709f','#de8045','#bb5550','#9a65b8','#d57149','#546981','#36998d'];
-  for(const [i,label] of data.categories.entries()){
-    for(const b of all('.menu_btn_category_'+i)){
-      const tag=document.createElement('span');
-      tag.textContent='✦ '+label+' ✦';
-      tag.style.cssText='display:block;text-align:center;pointer-events:none;color:white;line-height:22px;font-size:14px;font-weight:bold;border-radius:11px;background:linear-gradient(165deg,'+colors[i]+',#493963);';
-      badges.push([b,b.style.backgroundImage,tag]);b.style.backgroundImage='none';b.append(tag);
+  function setup(){
+    simple(head);
+    simple(q('#confirm_window_false'));simple(q('#confirm_window_true'));
+    for(const row of all('.menu_btn[data-news_detail]')){
+      const m=/^https:\/\/lilyange\.saikyo\.biz\/gadget_news_detail\/(\d+)$/.exec(row.dataset.news_detail);
+      const a=m&&data.articles[m[1]],el=row.querySelector('.menu_btn_title');
+      if(!a||!el||el.textContent.trim()!==a.title)continue;
+      menu.add(m[1]);
+      for(const n of el.childNodes)if(n.nodeType===3&&n.data.trim()===a.title)change(n,data.translations[a.title]);
+    }
+    const colors=['#665c8b','#4682b5','#df6683','#c24560','#59709f','#de8045','#bb5550','#9a65b8','#d57149','#546981','#36998d'];
+    for(const [i,label] of data.categories.entries()){
+      for(const b of all('.menu_btn_category_'+i)){
+        const tag=document.createElement('span');
+        tag.textContent='✦ '+label+' ✦';
+        tag.style.cssText='display:block;text-align:center;pointer-events:none;color:white;line-height:22px;font-size:14px;font-weight:bold;border-radius:11px;background:linear-gradient(165deg,'+colors[i]+',#493963);';
+        badges.push([b,b.style.backgroundImage,tag]);b.style.backgroundImage='none';b.append(tag);
+      }
     }
   }
   function put(img,r){
@@ -71,7 +72,7 @@ function(data) {
     try{
       for(const [n,e] of edits)if(!n.isConnected||e.current!==n.nodeValue)edits.delete(n);
       const confirm=q('#confirm_window_main'),prefix='これより先は、外部のサイトに移動します。';
-      if(confirm)for(const n of confirm.childNodes)if(n.nodeType===3&&n.data.trim().startsWith(prefix))change(n,n.data.trim().replace(prefix,data.ui[prefix]));
+      if(confirm&&data.ui[prefix])for(const n of confirm.childNodes)if(n.nodeType===3&&n.data.trim().startsWith(prefix))change(n,n.data.trim().replace(prefix,()=>data.ui[prefix]));
       const nodes=[],seq=[];
       function walk(root){
         for(const n of root.childNodes){
@@ -114,7 +115,8 @@ function(data) {
   }
   const obs=new MutationObserver(()=>{if(!scheduled){scheduled=true;queueMicrotask(render);}});
   function close(){
-    running=false;obs.disconnect();
+    if(!running)return;
+    running=false;obs.disconnect();wait.disconnect();clearTimeout(timeout);
     for(const n of edits.keys())restore(n);
     for(const [el,bg,tag] of badges){el.style.backgroundImage=bg;tag.remove();}
     revertPictures();cache.clear();buffers.clear();
@@ -128,5 +130,18 @@ function(data) {
     cache.set(url,'data:image/png;base64,'+prev+b);buffers.delete(url);
     for(const [img,r] of pictures)if(r.url===url)put(img,r);
   }
-  window.__lilyNews={close,part};window.addEventListener('pagehide',close);render();
+  // Android can finish loading the shell before the first menu is inserted.
+  // Accept the image stream now, then bind only after this document is ready.
+  function start(){
+    if(!running)return;
+    if(!here())return close();
+    body=q('#main_data');title=q('#main_title');head=q('#news_head');
+    if(!body||!title||!head||!q('.menu_btn[data-news_detail]'))return;
+    wait.disconnect();clearTimeout(timeout);
+    setup();render();
+  }
+  const wait=new MutationObserver(start);
+  window.__lilyNews={close,part};window.addEventListener('pagehide',close);
+  wait.observe(document,{subtree:true,childList:true});
+  timeout=setTimeout(close,35000);start();
 }

@@ -2,6 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>LilyMod</AssemblyName>
+    <Version>0.7.0</Version>
     <RootNamespace>LilyMod</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>disable</Nullable>
@@ -16,10 +17,12 @@
     <Reference Include="0Harmony"><HintPath>$(LemonNet6)\0Harmony.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Il2CppInterop.Runtime"><HintPath>$(LemonNet6)\Il2CppInterop.Runtime.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Il2Cppmscorlib"><HintPath>$(InteropDir)\Il2Cppmscorlib.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppFancyScrollView"><HintPath>$(InteropDir)\Il2CppFancyScrollView.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Assembly-CSharp"><HintPath>$(InteropDir)\Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Assembly-CSharp-firstpass"><HintPath>$(InteropDir)\Assembly-CSharp-firstpass.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Il2CppElringus.Naninovel.Runtime"><HintPath>$(InteropDir)\Il2CppElringus.Naninovel.Runtime.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Il2CppNaninovel.Common"><HintPath>$(InteropDir)\Il2CppNaninovel.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppFebucci.TextAnimator.Runtime"><HintPath>$(InteropDir)\Il2CppFebucci.TextAnimator.Runtime.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Il2CppFebucci.TextAnimator.TMP.Runtime"><HintPath>$(InteropDir)\Il2CppFebucci.TextAnimator.TMP.Runtime.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Unity.TextMeshPro"><HintPath>$(InteropDir)\Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityEngine.CoreModule"><HintPath>$(InteropDir)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
@@ -33,6 +36,9 @@
   </ItemGroup>
   <ItemGroup><EmbeddedResource Include="src\capture_policy.json" LogicalName="LilyMod.capture_policy.json" /></ItemGroup>
   <ItemGroup><EmbeddedResource Include="native\classes.dex" LogicalName="LilyMod.native_ui.dex" /></ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="fontpack\lilyfonts.bundle;fontpack\NOTICE.txt;fontpack\ResourceHanRounded-OFL.txt" LogicalName="LilyMod.fonts.%(Filename)%(Extension)" />
+  </ItemGroup>
   <ItemGroup><EmbeddedResource Include="$(IntermediateOutputPath)starter.zip" LogicalName="LilyMod.starter.zip" /></ItemGroup>
   <Target Name="BuildOfflineSeed" BeforeTargets="PrepareForBuild">
     <Exec Command="python &quot;$(MSBuildProjectDirectory)/src/build_seed.py&quot; &quot;$(IntermediateOutputPath)starter.zip&quot;" />
