@@ -40,9 +40,38 @@ namespace LilyMod
             var value=AndroidJNI.CallObjectMethod(obj,method,Args(values));Check(name);
             return value;
         }
+        private static volatile string _cdn="pending";
+        private static string _sent;
+        private static string _init;
+        private static int _retry, _failures;
+        internal static void SyncState(string value) => _cdn=value switch {
+            "current"=>"current","local"=>"local","images disabled"=>"disabled","started"=>"pending",_=>"deferred"
+        };
+        internal static void Initialized(bool success)
+        {
+            _init=success?"ready":"failed";
+            TickReceipt();
+        }
+        internal static void TickReceipt()
+        {
+            if(_init==null || _sent==_cdn || _failures>=3 || _retry-->0)return;
+            var current=_cdn;
+            try {
+                string module=typeof(LilyModCore).Module.ModuleVersionId.ToString("D");
+                if(InvokeBridge(LilyModCore.ModVersion+"|"+module+"|"+_init+"|"+current)) {
+                    _sent=current;
+                    return;
+                }
+            } catch { }
+            _failures++;
+            _retry=180;
+        }
         private static void BeforeInquiry()
         {
-            if (!LilytransStore.Config.EnableUiTranslation) return;
+            if(LilytransStore.Config.EnableUiTranslation) InvokeBridge(null);
+        }
+        private static bool InvokeBridge(string receipt)
+        {
             bool frame=false;
             try {
                 // Raw JNI avoids AndroidJavaObject generic methods stripped from this IL2CPP build.
@@ -57,7 +86,7 @@ namespace LilyMod
                     var path=CallObject(dir,"getAbsolutePath","()Ljava/lang/String;");
                     string directory=AndroidJNI.GetStringUTFChars(path);Check("cache path");
                     using var resource=Assembly.GetExecutingAssembly().GetManifestResourceStream("LilyMod.native_ui.dex");
-                    if(resource==null)return;
+                    if(resource==null)return false;
                     using var data=new MemoryStream();resource.CopyTo(data);
                     string hash=Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data.ToArray())).Substring(0,16);
                     string dex=Path.Combine(directory,"lily-native-ui-"+hash+".dex");
@@ -76,6 +105,12 @@ namespace LilyMod
                     var cls=CallObject(loader,"loadClass","(Ljava/lang/String;)Ljava/lang/Class;",name);
                     _bridgeClass=AndroidJNI.NewGlobalRef(cls);Check("bridge global reference");
                 }
+                if(receipt!=null) {
+                    var text=AndroidJNI.NewStringUTF(receipt);Check("receipt");
+                    var fn=AndroidJNI.GetStaticMethodID(_bridgeClass,"report","(Landroid/app/Activity;Ljava/lang/String;)V");Check("report method");
+                    AndroidJNI.CallStaticVoidMethod(_bridgeClass,fn,Args(activity,text));Check("report");
+                    return true;
+                }
                 var map=new Dictionary<string,string>(StringComparer.Ordinal);
                 foreach(string source in Sources)
                     if(LilytransStore.TryTranslateUi(source,out var ko))map[source]=ko;
@@ -83,7 +118,8 @@ namespace LilyMod
                 var install=AndroidJNI.GetStaticMethodID(_bridgeClass,"install","(Landroid/app/Activity;Ljava/lang/String;)V");Check("install method");
                 AndroidJNI.CallStaticVoidMethod(_bridgeClass,install,Args(activity,json));Check("install");
                 LilytransStore.Log?.Msg("[LILY-NATIVE] Inquiry landing translation armed ("+map.Count+" entries).");
-            } catch(Exception ex) { LilytransStore.Log?.Warning("[LILY-NATIVE] Inquiry translation skipped: "+ex.Message); }
+                return true;
+            } catch(Exception ex) { LilytransStore.Log?.Warning("[LILY-NATIVE] Bridge unavailable: "+ex.Message); return false; }
             finally { if(frame)AndroidJNI.PopLocalFrame(IntPtr.Zero); }
         }
 

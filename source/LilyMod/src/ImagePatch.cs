@@ -82,7 +82,7 @@ namespace LilyMod
                 if (maskableEnable != null)
                     harmony.Patch(maskableEnable, postfix: new HarmonyMethod(typeof(ImagePatch), nameof(MaskableGraphicOnEnablePostfix)));
 
-                LilytransStore.Log?.Msg("[LILY-IMG] ImagePatch 20261202: sprite, URL and phrase hooks registered.");
+                LilytransStore.Log?.Msg("[LILY-IMG] Sprite, URL, phrase and scoped image hooks registered.");
                 ApplyUrlHooks(harmony);
             }
             catch (Exception ex)
@@ -168,7 +168,7 @@ namespace LilyMod
                 foreach(var key in Textures.Keys.Where(x=>Textures[x]==null).ToArray())Textures.Remove(key);
                 foreach(var key in HitSources.Keys.Where(x=>HitSources[x]==null).ToArray())HitSources.Remove(key);
             }
-            Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();
+            Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();Waiting.Clear();
             foreach (var e in entries)
             {
                 if (e.Kind!="scoped" || string.IsNullOrEmpty(e.PathSuffix) || e.GroupSize<1 || e.GroupSize>32) continue;
@@ -419,7 +419,11 @@ namespace LilyMod
             {
                 if (node==null) return false;
                 var n=node.name;
-                if (n!=parts[i] && n!=parts[i]+"(Clone)") return false;
+                if (n==parts[i] || n==parts[i]+"(Clone)") continue;
+                // Naninovel parks this panel under UI and reparents it to ModalUI
+                // only while visible, without enabling the Image a second time.
+                return i==0 && n=="UI" && suffix.StartsWith("ModalUI/BacklogUI/",StringComparison.Ordinal)
+                    && node.parent!=null && node.parent.name=="Naninovel<Runtime>";
             }
             return true;
         }
@@ -431,9 +435,62 @@ namespace LilyMod
             return true;
         }
 
+        // A prefab can be enabled before it is attached to the final canvas. Keep only
+        // candidate images, never a snapshot of their old path or assigned sprite.
+        private static readonly Dictionary<int,(Image image,int start,int attempt)> Waiting = new();
+        private static readonly List<int> Due = new();
+        private static readonly int[] Delays = { 1, 5, 20, 60 };
+        private static readonly HashSet<string> RouteLog = new(StringComparer.Ordinal);
+        private static void TraceRoute(Image image, Sprite source, string reason)
+        {
+            if (!LilytransStore.Config.EnableDebugLog || RouteLog.Count>=48) return;
+            if (source.name!="button_clause" && !reason.StartsWith("applied ")) return;
+            var parts=new List<string>();
+            for(var node=image.transform;node!=null && parts.Count<6;node=node.parent)parts.Add(node.name);
+            parts.Reverse();
+            var text=$"{reason} {string.Join(" > ",parts)} {source.name} border={source.border.sqrMagnitude} frame={Time.frameCount}";
+            if (RouteLog.Add(text)) LilytransStore.Log?.Msg("[LILY-ROUTE] "+text);
+        }
+
+        private static void Schedule(Image image, Sprite sprite, string reason)
+        {
+            if (image==null || sprite==null || Scoped.Count==0) return;
+            var source=HitSource(sprite);
+            if (source==null || !Scoped.TryGetValue(source.name,out var entries)) return;
+            bool candidate=false;
+            foreach (var e in entries)
+                if (MatchesSource(e,source)) { candidate=true; break; }
+            if (!candidate) return;
+            var id=image.GetInstanceID();
+            if (!Waiting.ContainsKey(id)) Waiting[id]=(image,Time.frameCount,0);
+            TraceRoute(image,source,reason);
+        }
+
+        internal static void FlushScoped()
+        {
+            if (_applying || Waiting.Count==0) return;
+            if (!LilytransStore.Config.EnableImageTranslation) {Waiting.Clear();return;}
+            var frame=Time.frameCount;
+            Due.Clear();
+            foreach (var item in Waiting)
+                if (frame-item.Value.start>=Delays[item.Value.attempt]) Due.Add(item.Key);
+            foreach (var id in Due) {
+                if (!Waiting.Remove(id,out var job) || job.image==null) continue;
+                try {
+                    _applying=true;
+                    var img=job.image;
+                    ApplyScoped(img,"deferred");
+                    if (job.attempt+1<Delays.Length && img.sprite!=null && HitSource(img.sprite)==img.sprite
+                        && Scoped.ContainsKey(img.sprite.name))
+                        Waiting[id]=(img,job.start,job.attempt+1);
+                } catch (Exception e) { LilytransStore.Log?.Warning("[LILY-ROUTE] Retry: "+e.GetType().Name); }
+                finally { _applying=false; }
+            }
+        }
+
         // Only enable scoped art at the observed prefab path. Validate and load a whole letter
         // sequence before changing any slot. Keep the original object animation and raycast source.
-        private static void ApplyScoped(Image image)
+        private static void ApplyScoped(Image image, string phase)
         {
             if (!shapeHook || Scoped.Count==0 || image.sprite==null) return;
             var source=HitSource(image.sprite);
@@ -444,7 +501,15 @@ namespace LilyMod
                 if (entry.GroupSize==1)
                 {
                     var replacement=TranslateSprite(source,entry.Key);
-                    if (replacement!=source && replacement!=image.sprite) image.sprite=replacement;
+                    if (replacement!=source) {
+                        var ov=image.m_OverrideSprite;
+                        if (replacement!=image.sprite) {
+                            image.sprite=replacement;
+                            TraceRoute(image,source,"applied "+phase);
+                        }
+                        // Keep an independent pressed/disabled sprite intact.
+                        if (ov!=null && HitSource(ov)==source && ov!=replacement) image.overrideSprite=replacement;
+                    }
                     return;
                 }
                 var owner=entry.PathSuffix[..entry.PathSuffix.LastIndexOf('/')];
@@ -464,7 +529,12 @@ namespace LilyMod
                     if (rep==orig) return;
                     pending.Add((target,rep));
                 }
-                foreach (var item in pending) if (item.target.sprite!=item.sprite) item.target.sprite=item.sprite;
+                foreach (var item in pending) {
+                    var ov=item.target.m_OverrideSprite;
+                    if (item.target.sprite!=item.sprite) item.target.sprite=item.sprite;
+                    if (ov!=null && ov!=item.sprite && HitSource(ov)==HitSource(item.sprite))
+                        item.target.overrideSprite=item.sprite;
+                }
                 return;
             }
         }
@@ -558,10 +628,13 @@ namespace LilyMod
             return LoadTexture(key) ?? original;
         }
 
-        private static void SetSpritePrefix(ref Sprite value)
+        private static void SetSpritePrefix(Image __instance, ref Sprite value)
         {
             if (_applying || Payloads.Count == 0 || !LilytransStore.Config.EnableImageTranslation) return;
-            try { value = TranslateSprite(value); } catch { }
+            try {
+                if (value!=null && Scoped.ContainsKey(value.name)) Schedule(__instance,value,"setter");
+                value = TranslateSprite(value);
+            } catch { }
         }
 
         private static void ImageOnEnablePostfix(Image __instance)
@@ -570,9 +643,10 @@ namespace LilyMod
             try
             {
                 _applying = true;
+                Schedule(__instance,__instance.sprite,"enable");
+                ApplyScoped(__instance,"enable");
                 Display.Observe(__instance);
                 ApplyPhraseGroup(__instance);
-                ApplyScoped(__instance);
                 var orig = __instance.sprite;
                 var rep = TranslateSprite(orig);
                 if (rep != orig) __instance.sprite = rep;

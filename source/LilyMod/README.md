@@ -1,4 +1,8 @@
-# LilyMod Android 0.6.3
+# LilyMod Android 0.6.5
+
+For a regular installation use [KoPatcher 2.1.1](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.1) with the single arm64 APK of LilyAnge 1.6.131 (204). The [signed stable channel](https://github.com/kekwkekw/kopatcher/blob/main/channels/stable/lilyange-r18.json) selects the mod bundle. After starting the game, return to the patcher to see the last initialization and sync status. The local receipt contains the build job, runtime module ID, version, initialization result and sync state. Version 0.6.5 includes the 0.6.4 scoped image and backlog fixes.
+
+### Developer build
 
 Requires the .NET 10 SDK, Python 3.10+ on PATH as `python`, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
 
@@ -10,7 +14,7 @@ The result is `bin/Release/net10.0/LilyMod.dll`. Back up the installed DLL/confi
 
 For online updates, `UserData/LilyMod/config.json` should use `CdnBaseUrl=https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main`. An existing `UserData/LilyMod/cdn/` directory is an intentional local override; archive it outside that path when restoring normal CDN operation. Cached translations remain usable on a network failure.
 
-### Data and update behavior in 0.6.3
+### Data and update behavior
 
 Build from a full checkout. The build runs `src/build_seed.py` against the checked-out `manifest.json`, core dictionaries and scenario files. The DLL includes this verified offline snapshot. Rebuilding the same code with a newer CDN snapshot can change its hash. Preserve the original artifact when a particular binary hash is required.
 

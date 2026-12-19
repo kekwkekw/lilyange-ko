@@ -4,13 +4,14 @@ using System.Reflection;
 using HarmonyLib;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", "0.6.3", "LilyAndroid")]
+[assembly: MelonInfo(typeof(LilyMod.LilyModCore), "LilyMod", LilyMod.LilyModCore.ModVersion, "LilyAndroid")]
 [assembly: MelonGame]
 
 namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
+        internal const string ModVersion="0.6.5";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;
@@ -35,10 +36,12 @@ namespace LilyMod
                     UnityEngine.Application.targetFrameRate = LilytransStore.Config.TargetFrameRate;
                 if (LilytransStore.Config.EnableAuthCapture)
                     Log.Msg($"[LILY-CAPTURE] Sanitized auth capture ENABLED (mode={LilytransStore.Config.CaptureMode}) -> {AuthCapture.CaptureDir}");
-                Log.Msg("[LILY] Initialization complete (v0.6.3).");
+                Log.Msg($"[LILY] Initialization complete (v{ModVersion}).");
+                NativeUiPatch.Initialized(true);
             }
             catch (Exception ex)
             {
+                NativeUiPatch.Initialized(false);
                 Log.Error($"[LILY] OnInitializeMelon failed: {ex}");
             }
         }
@@ -59,7 +62,9 @@ namespace LilyMod
 
         public override void OnUpdate()
         {
+            NativeUiPatch.TickReceipt();
             Display.Tick();
+            ImagePatch.FlushScoped();
             if(LilytransStore.PendingUiReload) {
                 LilytransStore.PendingUiReload=false;
                 try {UiTextPatch.RefreshLabels();}catch(Exception e){Log?.Warning("[LILY] refresh: "+e.GetType().Name);}

@@ -2,6 +2,12 @@
 
 리리안제(`jp.co.fanzagames.lilyange`) 안드로이드 한글 패치(`LilyMod`)용 번역 데이터 CDN 저장소입니다.
 
+## Android 설치
+
+[KoPatcher 2.1.1](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.1)을 기존 설치기 위에 설치한 후 리리안제 카드에서 모드 업데이트를 선택하세요. 2.1.0 사용자는 패치기 APK를 한 번 직접 받아야 합니다. 기존 설치기와 한글판을 삭제하지 마세요.
+
+[LilyMod 0.6.5](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.6.5)는 원본 1.6.131(204)용입니다. 한글판 설치 후 게임을 한 번 실행하고 패치기로 돌아오면 실제 초기화한 버전과 번역 상태가 표시됩니다. 모드 ZIP은 패치기가 내려받습니다. 번역 데이터는 기존 CDN을 통해 갱신됩니다.
+
 ## 배포 범위
 - 게임 원본 APK, 바이너리, 사운드, AssetBundle과 수집한 원본 응답은 배포하지 않습니다. 승인된 한국어 교체 이미지 PNG와 적용 매핑은 CDN에 포함합니다.
 - 시나리오 파일(`translations/ko/scenarios/**/*.json`)은 원문 일본어 평문(`source_jp`) 없이 `PlaybackSpot` 키(`lineIndex:inlineIndex`), `lineHash`, `source_guard_sha256`, 한국어 번역문(`t`)만 저장하며, 런타임 해시 검증 불일치 시 Fail-Closed(일본어 원문 유지)로 동작합니다.

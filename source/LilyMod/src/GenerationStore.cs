@@ -253,11 +253,12 @@ public static partial class LilytransStore
 
     private static string lastGood="";
     private static void Status(string status) {
+        NativeUiPatch.SyncState(status);
         try {
             var now=DateTime.UtcNow.ToString("O");
             if(status=="current")lastGood=now;
             AtomicWriteBytes(Path.Combine(RootDir,"translation-status.json"),JsonSerializer.SerializeToUtf8Bytes(new {
-                mod="0.6.3",utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
+                mod=LilyModCore.ModVersion,utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
             }));
         } catch { }
     }

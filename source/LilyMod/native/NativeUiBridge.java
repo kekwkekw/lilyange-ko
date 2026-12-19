@@ -14,6 +14,38 @@ import org.json.JSONObject;
 /** Local display translation for the DMM inquiry landing screen only. */
 public final class NativeUiBridge implements Application.ActivityLifecycleCallbacks {
     private static NativeUiBridge instance;
+    private static final String PATCHER="kr.kopatcher.app";
+    private static final String CERT="cd90ac8ff1ed0173defe6b8033e2edc6ba2acc17729cd19a126c73846d414e69";
+    private static final java.util.concurrent.ExecutorService receipts=
+        java.util.concurrent.Executors.newSingleThreadExecutor();
+    public static void report(Activity activity, String status) {
+        android.content.Context ctx=activity.getApplicationContext();
+        receipts.execute(() -> {
+            try {
+                android.content.pm.PackageManager pm=ctx.getPackageManager();
+                android.content.pm.ProviderInfo p=pm.resolveContentProvider(PATCHER+".runtime",0);
+                if(p==null || !PATCHER.equals(p.packageName))return;
+                android.content.pm.Signature[] sigs;
+                if(android.os.Build.VERSION.SDK_INT>=28) {
+                    sigs=pm.getPackageInfo(PATCHER,0x08000000).signingInfo.getApkContentsSigners();
+                } else {
+                    sigs=pm.getPackageInfo(PATCHER,64).signatures;
+                }
+                if(sigs==null || sigs.length!=1)return;
+                byte[] sha=java.security.MessageDigest.getInstance("SHA-256").digest(sigs[0].toByteArray());
+                StringBuilder hex=new StringBuilder();
+                for(byte b:sha) hex.append(String.format(java.util.Locale.ROOT,"%02x",b & 255));
+                if(!CERT.equals(hex.toString()))return;
+                String job;
+                try(java.io.BufferedReader reader=new java.io.BufferedReader(new java.io.InputStreamReader(
+                        ctx.getAssets().open("kopatcher/build.json"),"UTF-8"))) {
+                    job=new JSONObject(reader.readLine()).getString("job");
+                }
+                android.net.Uri uri=android.net.Uri.parse("content://"+PATCHER+".runtime");
+                ctx.getContentResolver().call(uri,"report-v1",job+"|"+status,null);
+            } catch(Exception ignored) { /* Optional local status must never block startup. */ }
+        });
+    }
     private final Handler handler = new Handler(Looper.getMainLooper());
     private JSONObject translations = new JSONObject();
     private long armedUntil;
