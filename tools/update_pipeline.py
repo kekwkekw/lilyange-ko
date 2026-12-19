@@ -20,6 +20,9 @@ def queue(root, delta, out):
     """Keep all route contexts, but request translation only once per exact source."""
     terms=c.ko_terms.Terms(root)
     terms.export(out)
+    frozen=root/'policy/HOLD_POLICY_FROZEN.md'
+    if frozen.is_file():
+        shutil.copyfile(frozen,out/frozen.name)
     groups = {}; counts = Counter()
     dispositions = {}; scenario_dispositions = {}
     policy = root/'review/asset_dispositions.json'

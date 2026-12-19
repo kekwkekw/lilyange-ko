@@ -1,5 +1,7 @@
 # Authenticated collection → authoring reuse
 
+번역 작업에는 [공통 작업 지침과 제외 기록 양식](../../docs/UPDATE_PIPELINE_KO.md#원본-보존과-제외-사유-기록)을 적용합니다. 신규 인계에는 최신 `REVIEW_KO.md`와 동결 `HOLD_POLICY_FROZEN.md`를 함께 전달합니다. 과거 승인본 중 이번 배포에만 허용한 구도 변경본은 참조 자료에서 제외합니다.
+
 Public collection remains anonymous. Android response collection requires a normally logged-in app and does not prove anonymous access or full-game coverage. No BaiNiaoGKD dependency or paid model API is used.
 
 ## A90 가챠 자동 연결 (LilyMod 0.6.6 이상)
