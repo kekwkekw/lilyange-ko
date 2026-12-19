@@ -6,7 +6,7 @@
 
 [KoPatcher 2.1.1](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.1)을 기존 설치기 위에 설치한 후 리리안제 카드에서 모드 업데이트를 선택하세요. 2.1.0 사용자는 패치기 APK를 한 번 직접 받아야 합니다. 기존 설치기와 한글판을 삭제하지 마세요.
 
-[LilyMod 0.6.5](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.6.5)는 원본 1.6.131(204)용입니다. 한글판 설치 후 게임을 한 번 실행하고 패치기로 돌아오면 실제 초기화한 버전과 번역 상태가 표시됩니다. 모드 ZIP은 패치기가 내려받습니다. 번역 데이터는 기존 CDN을 통해 갱신됩니다.
+[LilyMod 0.7.0](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.0)는 원본 1.6.131(204)용입니다. 한글판 설치 후 게임을 한 번 실행하고 패치기로 돌아오면 실제 초기화한 버전과 번역 상태가 표시됩니다. 모드 ZIP은 패치기가 내려받습니다. 번역 데이터는 기존 CDN을 통해 갱신됩니다.
 
 ## 배포 범위
 - 게임 원본 APK, 바이너리, 사운드, AssetBundle과 수집한 원본 응답은 배포하지 않습니다. 승인된 한국어 교체 이미지 PNG와 적용 매핑은 CDN에 포함합니다.

@@ -1,6 +1,8 @@
 # LilyMod Android 0.7.0
 
-Local Phase C candidate based on 0.6.6. The patcher and public translation tree are unchanged.
+Use [LilyMod 0.7.0](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.0) with KoPatcher 2.1.1 and LilyAnge 1.6.131 (204) on arm64.
+The home and story settings share the translation controls. The CDN adds two image bindings for the skip dialog.
+
 LilyMod.dll embeds the Unity Android bundle with unmodified Resource Han Rounded KR 0.990
 Medium and Bold and Noto Sans KR Regular. It materializes the verified bundle, notice and
 rounded font OFL under UserData/LilyMod/cache/fontpacks/<bundle SHA-256>/ on demand.
@@ -23,7 +25,7 @@ requires fresh game data. Never clear user data to change language.
 The setting also controls sprites, raw images, scoped art, letter groups, gacha
 overlays, fortune pages and the notice bridge. Open Android inquiry pages again
 after changing language. The translation settings control stays accessible in Korean.
-The patcher and translation files are independent. Rebuild the DLL for this change.
+Install the mod through KoPatcher. The game checks the translation CDN separately.
 
 ## Story and settings
 
