@@ -78,6 +78,10 @@ namespace LilyMod {
         else { _scenarioFetching.TryRemove(key,out _); PreloadScenario(key,true); }
     }
     internal static void TestLoad(string root)=>LoadCoreFromDir(root);
+    internal static void TestFragment(StorySpot spot,string raw,string translated) {
+        var parts=_scenarios.GetOrAdd(spot.Script,_=>new());
+        parts[$"{spot.Line}:{spot.Inline}"]=new(){TextKo=translated,GuardSha256=Sha256Hex(raw)};
+    }
     internal static string TestPublicUi(string key)=>_ui.GetValueOrDefault(key.Replace("\r\n","\n"));
     internal static void SetTestTranslation(string key,string label) {if(label==null)_ui.Remove(key);else _ui[key]=label;_edition++;}
  }

@@ -11,10 +11,19 @@ internal static class LegacyTypography
     static readonly Dictionary<TextFace,Font> Fonts = new();
     internal static readonly Dictionary<TextFace,string> Status = new();
     internal static int Active => Leases.Count;
+    internal static Font SettingsFont => Resolve(TextFace.Bold) ?? Resolve(TextFace.Medium) ?? FontPatch.KoreanOsFont;
     static Font Resolve(TextFace face)
     {
-        if (face is not (TextFace.Medium or TextFace.Bold)) return null;
+        if (face is not (TextFace.Medium or TextFace.Bold or TextFace.Regular)) return null;
         if (Fonts.TryGetValue(face, out var font)) return font;
+        if (face==TextFace.Regular) {
+            font=FontPatch.TryBundledFace("NotoSansKR-Regular.ttf") ?? FontPatch.KoreanOsFont;
+            if(font!=null)font.hideFlags=HideFlags.HideAndDontSave;
+            Fonts[face]=font;
+            Status[face]=font==null?"unavailable":"loaded";
+            RuntimeModules.Changed();
+            return font;
+        }
         string hash = face==TextFace.Medium
             ? "4BC711AB4761DC452B67AC0002F3F0A94F96EE31B7730CC2EB713C1DE05B9B3B"
             : "796587D75F77924294637CA3C2E0A79A5B257A1F753F99A24AA046F87DAA62EB";
@@ -81,7 +90,7 @@ internal static class LegacyTypography
         }
         if (target!=current) label.font=target;
         if (targetStyle!=style) label.fontStyle=targetStyle;
-        if (target==original) Leases.Remove(id);
+        if (target==original && targetStyle==baseStyle) Leases.Remove(id);
         else if (old==null || old.Applied!=target || old.Style!=baseStyle || old.AppliedStyle!=targetStyle)
             Leases[id]=new(label,original,baseStyle,target,targetStyle);
     }

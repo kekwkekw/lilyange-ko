@@ -119,6 +119,7 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
 // The home settings and Naninovel text settings share this editor.
     // Unity consumes one result after focus returns. No Unity calls on Android's UI thread.
     private static android.app.AlertDialog editor;
+    private static final String[] FONT_MODES={"auto","bold","medium","regular","classic"};
     private static volatile String ticket="";
     private static String result;
     private static boolean openRequested;
@@ -147,7 +148,7 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
         heading.setPadding(0,16,0,0);
         root.addView(heading);
         android.widget.RadioGroup group=new android.widget.RadioGroup(c);
-        group.setOrientation(c.getResources().getConfiguration().screenWidthDp<420 ||
+        group.setOrientation(labels.length>4 || c.getResources().getConfiguration().screenWidthDp<420 ||
             c.getResources().getConfiguration().fontScale>1.1f ?
             android.widget.LinearLayout.VERTICAL:android.widget.LinearLayout.HORIZONTAL);
         for(int i=0;i<labels.length;i++) {
@@ -250,7 +251,11 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
                 previewNote.setVisibility(View.GONE);
                 root.addView(previewNote);
                 android.widget.RadioGroup language=pick(root,"표시 언어",new String[]{"한국어","일본어"},data.getString("DisplayLanguage").equals("ja")?1:0);
-                android.widget.RadioGroup face=pick(root,"일반 UI 글꼴",new String[]{"자동","중간 굵기","기존"},font.equals("classic")?2:font.equals("medium")?1:0);
+                // Preserve the old game's font choice only for users who already selected it.
+                String[] faceLabels={"자동","굵게","중간","얇게","원본"};
+                int fontIndex=java.util.Arrays.asList(FONT_MODES).indexOf(font);
+                if(!font.equals("classic"))faceLabels=java.util.Arrays.copyOf(faceLabels,4);
+                android.widget.RadioGroup face=pick(root,"일반 UI 글꼴",faceLabels,Math.max(0,fontIndex));
                 android.widget.RadioGroup outline=pick(root,"대사 가독성 보정",new String[]{"자동","항상","끄기"},readIndex);
                 android.widget.SeekBar bg=opacity(root,"대화창 불투명도",window);
                 android.widget.SeekBar author=opacity(root,"이름창 불투명도",name);
@@ -262,7 +267,7 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
                         if(!id.equals(ticket))return;
                         try {
                             data.put("DisplayLanguage",selected(language)==1?"ja":"ko");
-                            data.put("LegacyFontMode",new String[]{"auto","medium","classic"}[selected(face)]);
+                            data.put("LegacyFontMode",FONT_MODES[selected(face)]);
                             int mode=selected(outline);
                             data.put("EnableTextReadability",mode!=2);
                             if(mode!=readIndex && mode!=2)data.put("ReadabilityAlphaThreshold",mode==1?1:0.85);

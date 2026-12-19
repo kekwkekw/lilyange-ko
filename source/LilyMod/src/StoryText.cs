@@ -40,6 +40,50 @@ internal sealed record StoryText(long Turn,StoryPart[] Parts)
         }
         return string.IsNullOrWhiteSpace(prefix) ? new(turn,[new(prefix),part]) : null;
     }
+    // AppendLineBreak writes the entire *source* again, with just a newline
+    // appended, before the next PrintText command. Keep its exact whitespace.
+    internal StoryText Reprint(string shown,string incoming)
+    {
+        foreach(var prefix in new[]{Source,shown}) {
+            if(string.IsNullOrEmpty(prefix) || !incoming.StartsWith(prefix,StringComparison.Ordinal))continue;
+            if(incoming.Length==prefix.Length)return this;
+            var tail=incoming[prefix.Length..];
+            if(Parts.Length<256 && string.IsNullOrWhiteSpace(tail))
+                return new(Turn,[..Parts,new(tail)]);
+        }
+        return null;
+    }
+
+    // A coalesced write can skip an intermediate setter (or clear the panel).
+    // Account for every character using only commands seen on this script line.
+    // Leave unknown prefixes, wrappers, and partial source text to the game.
+    internal static StoryText Rebuild(long turn,List<StoryPart> commands,string incoming)
+    {
+        if(commands.Count<2 || string.IsNullOrEmpty(incoming))return null;
+        var parts=new List<StoryPart>();
+        int pos=0;
+        foreach(var part in commands) {
+            if(string.IsNullOrEmpty(part.Source))continue;
+            int start=pos;
+            var raw=part.Source;
+            string translated=null;
+            while(!incoming.AsSpan(pos).StartsWith(raw,StringComparison.Ordinal)) {
+                translated??=part.Render();
+                if(!string.IsNullOrEmpty(translated) && incoming.AsSpan(pos).StartsWith(translated,StringComparison.Ordinal)) {
+                    raw=translated;
+                    break;
+                }
+                if(pos==incoming.Length || !char.IsWhiteSpace(incoming[pos]))return null;
+                pos++;
+            }
+            if(pos>start)parts.Add(new(incoming[start..pos]));
+            parts.Add(part);
+            pos+=raw.Length;
+        }
+        if(parts.Count==0 || !incoming.AsSpan(pos).IsWhiteSpace())return null;
+        if(pos<incoming.Length)parts.Add(new(incoming[pos..]));
+        return new(turn,parts.ToArray());
+    }
     // The game's backlog puts selection markers and colour tags around choices.
     // Keep those literals and accept only complete known labels outside tags.
     internal static StoryText Choices(string source,IEnumerable<string> choices,string player)

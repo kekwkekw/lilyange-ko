@@ -1,11 +1,11 @@
 namespace LilyMod;
 
-internal enum TextFace { Original, Classic, Medium, Bold }
+internal enum TextFace { Original, Classic, Medium, Bold, Regular }
 
 internal static class PresentationRules
 {
     internal static string Mode(string value) => value?.Trim().ToLowerInvariant() switch {
-        "classic" => "classic", "medium" => "medium", "auto" => "auto", _ => "classic"
+        "bold" => "bold", "regular" => "regular", "medium" => "medium", "auto" => "auto", _ => "classic"
     };
 
     internal static bool NameField(string name)
@@ -52,6 +52,8 @@ internal static class PresentationRules
             Has(owner,"damage","symbol","counter","number","particle") || (!button && Has(owner,"icon")) ||
             Has(text,"<sprite","<quad","<font","<b>") || text.Any(c=>c is >= '\uE000' and <= '\uF8FF'))
             return TextFace.Classic;
+        if (mode=="regular") return TextFace.Regular;
+        if (mode=="bold") return TextFace.Bold;
         if (mode=="medium" || size<15 || text.Length>18 || text.IndexOfAny(['\r','\n','<'])>=0)
             return TextFace.Medium;
         if (button || Has(owner,"PopupWindowBase") && owner.StartsWith("CommonOutline",StringComparison.OrdinalIgnoreCase))

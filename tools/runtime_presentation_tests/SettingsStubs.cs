@@ -46,6 +46,7 @@ namespace Il2Cpp
     public class SettingWindowContent {
         public bool isActiveAndEnabled=true;
         public UnityEngine.GameObject root=new();
+        public UnityEngine.Transform transform=new();
         public void show(){}
         public void ButtonClose(){}
         public void HideMenu(){}

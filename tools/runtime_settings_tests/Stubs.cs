@@ -5,8 +5,18 @@ namespace HarmonyLib {
 }
 namespace Il2CppInterop.Runtime {}
 namespace UnityEngine.UI {}
-namespace UnityEngine {static class Application {public static bool isFocused=true;}}
-namespace Il2Cpp {class SettingWindowContent {public bool isActiveAndEnabled=true; public SettingWindowContent root=>this;public bool activeInHierarchy=>true;}}
+namespace UnityEngine {
+    static class Application {public static bool isFocused=true;}
+    public class Transform {}
+}
+namespace Il2Cpp {
+    class SettingWindowContent {
+        public bool isActiveAndEnabled=true;
+        public SettingWindowContent root=>this;
+        public bool activeInHierarchy=>true;
+        public UnityEngine.Transform transform=new();
+    }
+}
 namespace Il2CppNaninovel {
     class GameSettingsPreviewPrinter {
         public GameSettingsPreviewPrinter RevealableText=>this; public GameSettingsPreviewPrinter revealableText=>this;
@@ -15,6 +25,10 @@ namespace Il2CppNaninovel {
     }
 }
 namespace LilyMod {
+    static class LilyModCore {
+        public class Logger { public void Warning(string message){} }
+        public static readonly Logger Log=new();
+    }
     class LilyModConfig {
         public string DisplayLanguage="ko",LegacyFontMode="auto";
         public float DialogueWindowAlpha=-1,DialogueAuthorNameAlpha=-1,ReadabilityAlphaThreshold=.85f;

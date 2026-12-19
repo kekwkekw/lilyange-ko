@@ -15,6 +15,8 @@ internal static class StoryViews
     static readonly Dictionary<int,Label> labels=new();
     static readonly Dictionary<int,(BacklogMessage Cell,StoryText Text)> messages=new();
     static StoryPart current;
+    static readonly List<StoryPart> inline=new();
+    static RevealableTextPrinterPanel inlinePanel;
     static long turn;
     static int retry,refresh,revision;
     static bool bound;
@@ -47,7 +49,13 @@ internal static class StoryViews
     internal static void Begin(StorySpot spot,string raw,string template=null)
     {
         turn++;
+        if(current==null || !spot.Valid || !current.Spot.Valid || spot.Script!=current.Spot.Script ||
+            spot.Line!=current.Spot.Line || spot.Inline<=current.Spot.Inline || inline.Count>=32) {
+            inline.Clear();
+            inlinePanel=null;
+        }
         current=new(raw,spot,Player,"line",template);
+        inline.Add(current);
         retry=0;
         bound=false;
         if(spot.Valid && LilytransStore.Config.EnableScenarioTranslation)LilytransStore.PreloadScenario(spot.Script);
@@ -60,8 +68,16 @@ internal static class StoryViews
             printers.Remove(id,out var prev);
             if(current==null || string.IsNullOrEmpty(__0))return;
             if(prev?.Panel!=__instance)prev=null;
+            if(prev!=null && prev.Text.Parts.LastOrDefault(p=>p.Kind=="line")?.Spot.Script!=current.Spot.Script)prev=null;
             var text=StoryText.Join(turn,prev?.Text,prev?.Shown,__0,current);
+            bool samePanel=ReferenceEquals(inlinePanel,null) || inlinePanel==__instance;
+            if(text==null && samePanel) {
+                if(prev!=null && (prev.Text.Turn==turn || inline.Count>1 && prev.Text.Turn==turn-1))
+                    text=prev.Text.Reprint(prev.Shown,__0);
+                text??=StoryText.Rebuild(turn,inline,__0);
+            }
             if(text==null)return;
+            if(samePanel)inlinePanel=__instance;
             string next=text.Render();
             __state=text;
             __0=next;
@@ -230,6 +246,7 @@ internal static class StoryViews
     internal static void Clear()
     {
         UiTextPatch.StoryOwns=null;
+        inline.Clear();inlinePanel=null;
         turn++;current=null;bound=false;printers.Clear();labels.Clear();messages.Clear();
     }
 }

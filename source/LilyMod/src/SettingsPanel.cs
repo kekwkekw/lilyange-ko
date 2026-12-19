@@ -2,14 +2,18 @@ using System.Text.Json;
 using HarmonyLib;
 using Il2CppInterop.Runtime;
 using Il2CppNaninovel;
+using Il2CppNaninovel.UI;
 using UnityEngine;
 using UnityEngine.UI;
 
 namespace LilyMod;
 
-internal static class SettingsPanel
+internal static partial class SettingsPanel
 {
     static GameSettingsPreviewPrinter sample;
+    static GameSettingsMenu story;
+    static TabView tab;
+    static bool android;
     static string source,applied;
     static bool visible;
     static Il2Cpp.SettingWindowContent home;
@@ -21,6 +25,10 @@ internal static class SettingsPanel
     internal static void Apply(HarmonyLib.Harmony h)
     {
         saved=DialogueOptions.From(LilytransStore.Config);
+        try {
+            h.Patch(AccessTools.DeclaredMethod(typeof(GameSettingsReturnButton),"Awake"),
+                postfix:new HarmonyMethod(typeof(SettingsPanel),nameof(BindStory)));
+        }catch(Exception e){RuntimeModules.Miss("settings-menu",e);}
         foreach(string name in new[]{"Show","StartPrinting"})
             try {
                 h.Patch(AccessTools.Method(typeof(GameSettingsPreviewPrinter),name),
@@ -32,6 +40,13 @@ internal static class SettingsPanel
                     postfix:new HarmonyMethod(typeof(SettingsPanel),name=="show"?nameof(HomeOpened):nameof(HomeClosed)));
             }catch(Exception e){RuntimeModules.Miss(name,e);}
     }
+    static void BindStory(GameSettingsReturnButton __instance)
+    {
+        try {
+            var candidate=__instance.GetComponentInParent<GameSettingsMenu>();
+            if(candidate!=null && candidate.transform.Find("NavigationPanel")!=null)story=candidate;
+        }catch(Exception e){ RuntimeModules.Fault("settings-menu",e); }
+    }
     static void HomeOpened(Il2Cpp.SettingWindowContent __instance)=>home=__instance;
     static void HomeClosed(Il2Cpp.SettingWindowContent __instance)
     {
@@ -41,6 +56,7 @@ internal static class SettingsPanel
     {
         try {
             sample=__instance;
+            if(story==null)story=sample.GetComponentInParent<GameSettingsMenu>();
             RefreshSample();
         } catch(Exception e){ RuntimeModules.Fault("settings-button",e); }
     }
@@ -60,19 +76,35 @@ internal static class SettingsPanel
         }
         applied=target;
     }
-    static void Visible(bool next)
+    static void CloseView()
     {
-        if(visible==next)return;
-        if(!next)Cancel();
-        visible=next;
-        NativeUiPatch.Settings(next?"button-show":"button-hide");
+        var old=tab;
+        tab=null;
+        visible=false;
+        try {old?.Dispose();}
+        finally {
+            if(android)NativeUiPatch.Settings("button-hide");
+            android=false;
+            Cancel();
+        }
+    }
+    static void Fallback(Exception e)
+    {
+        CloseView();
+        LilyModCore.Log?.Warning("[LILY-SETTINGS] Android fallback "+e);
+        visible=android=true;
+        NativeUiPatch.Settings("button-show");
+    }
+    static DialogueEdit BeginEdit()
+    {
+        if(!Editing && LilytransStore.TryReloadConfigIfChanged())Reloaded();
+        return edit??=new DialogueEdit(Path.Combine(LilytransStore.RootDir,"config.json"),LilytransStore.Config);
     }
     static void Open()
     {
         if(request!=null || !visible)return;
         try {
-            if(!Editing && LilytransStore.TryReloadConfigIfChanged())Reloaded();
-            edit??=new DialogueEdit(Path.Combine(LilytransStore.RootDir,"config.json"),LilytransStore.Config);
+            BeginEdit();
             request=Guid.NewGuid().ToString("N");
             if(!NativeUiPatch.Settings(request+"|"+JsonSerializer.Serialize(edit.Draft)))Cancel();
         }catch(Exception e){Failed(e);}
@@ -107,19 +139,33 @@ internal static class SettingsPanel
     }
     internal static void Tick()
     {
-        if(++ticks%6!=0 || sample==null && home==null && !visible)return;
+        if(++ticks%3!=0 || story==null && sample==null && home==null && !visible)return;
         try {
-            var view=sample==null?null:sample.revealableText;
-            bool shown=home!=null && home.isActiveAndEnabled && (home.root==null || home.root.activeInHierarchy)
-                || view!=null && view.isActiveAndEnabled && view.canvasRenderer.GetInheritedAlpha()>0.001f;
+            bool inHome=home!=null && home.isActiveAndEnabled && (home.root==null || home.root.activeInHierarchy);
+            bool inStory=!inHome && story!=null && story.isActiveAndEnabled && story.Visible && story.Opacity>0.001f;
+            var view=story==null && sample!=null ? sample.revealableText : null;
+            bool shown=inHome || inStory || (view!=null && view.isActiveAndEnabled && view.canvasRenderer.GetInheritedAlpha()>0.001f);
             // A rapid OK can hide the game panel before Unity polls a confirmed Android result.
             if(!shown && request!=null) {
                 try { Handle(NativeUiPatch.ReadSettings()); }
-                finally { Visible(false); }
+                finally { CloseView(); }
                 return;
             }
-            Visible(shown);
-            if(!visible)return;
+            if(!shown) {if(visible)CloseView();return;}
+            var owner=inHome?home.transform:inStory?story.transform:null;
+            if(tab!=null && !tab.BelongsTo(owner))CloseView();
+            if(!visible) {
+                try {
+                    tab=new TabView();
+                    tab.Mount(owner,inStory);
+                    visible=true;
+                } catch(Exception e) { Fallback(e); }
+            }
+            if(tab!=null) {
+                try {tab.Poll();}
+                catch(Exception e){Fallback(e);}
+                return;
+            }
             if(request==null && Editing && !Application.isFocused) {Cancel();return;}
             Handle(NativeUiPatch.ReadSettings());
         }catch(Exception e){Failed(e);}
@@ -135,23 +181,31 @@ internal static class SettingsPanel
             if(fields.Length!=3 || fields[1] is not ("0" or "1" or "2")) {Cancel();return;}
             var options=JsonSerializer.Deserialize<DialogueOptions>(fields[2],new JsonSerializerOptions {
                 RespectRequiredConstructorParameters=true });
-            edit.Preview(options,LilytransStore.Config);
+            ApplyOptions(options,fields[1][0]-'0');
             if(fields[1]=="0") {
                 NativeUiPatch.Settings("!미리보기 중 · 설정을 닫으면 원래대로 돌아갑니다.");
             } else {
                 bool persist=fields[1]=="2";
-                edit.Accept(LilytransStore.Config,persist,saved);
-                if(persist)saved=options;
-                session=persist?null:options;
-                edit=null;
                 NativeUiPatch.Settings(persist?"!번역 설정을 저장했습니다.":"!이번 실행에만 적용했습니다.");
             }
-            Refresh();
+    }
+    static void ApplyOptions(DialogueOptions options,int scope)
+    {
+        var item=BeginEdit();
+        item.Preview(options,LilytransStore.Config);
+        if(scope!=0) {
+            bool persist=scope==2;
+            item.Accept(LilytransStore.Config,persist,saved);
+            if(persist)saved=options;
+            session=persist?null:options;
+            edit=null;
+        }
+        Refresh();
     }
     internal static void Stop()
     {
-        Cancel();
-        Visible(false);
+        CloseView();
+        story=null;
         home=null;
         sample=null;
         source=applied=null;

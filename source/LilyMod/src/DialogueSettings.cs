@@ -17,7 +17,7 @@ internal sealed record DialogueOptions(string DisplayLanguage,string LegacyFontM
         c.EnableTextReadability=EnableTextReadability;
         c.ReadabilityAlphaThreshold=ReadabilityAlphaThreshold;
     }
-    internal bool Valid => DisplayLanguage is "ja" or "ko" && LegacyFontMode is "classic" or "medium" or "auto" &&
+    internal bool Valid => DisplayLanguage is "ja" or "ko" && LegacyFontMode is "classic" or "medium" or "auto" or "bold" or "regular" &&
         Alpha(DialogueWindowAlpha) && Alpha(DialogueAuthorNameAlpha) && ReadabilityAlphaThreshold is >=0 and <=1;
     static bool Alpha(float f)=> f==-1 || f is >=0 and <=1;
     internal JsonObject Fields()=>JsonSerializer.SerializeToNode(this).AsObject();

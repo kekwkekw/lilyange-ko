@@ -121,12 +121,48 @@ static class PhaseCTests
         var live=view.RevealableText;
         void Print(StorySpot spot,string incoming,string raw,string template=null) {
             StoryViews.Begin(spot,raw,template);
+            Write(incoming);
+        }
+        void Write(string incoming) {
             object[] args=[view,incoming,null];
             Call("Printing",args);
             live.Text=(string)args[1];
             Call("Printed",args);
         }
         c.DisplayLanguage="ko";
+        // Observed on Android: PrintText, raw text plus LF, next PrintText
+        // with both original fragments. A second write need not start a turn.
+        const string x="最初の行",y="次の行",kx="첫 번째 줄",ky="다음 줄";
+        var one=new StorySpot("inline-fixture",28,0);
+        var two=one with{Inline=2};
+        LilytransStore.TestFragment(one,x,kx);
+        LilytransStore.TestFragment(two,y,ky);
+        Print(one,x,x);
+        Write(x+"\n");
+        check(live.Text==kx+"\n","standalone raw line break");
+        Print(two,x+"\n"+y,y);
+        check(live.Text==kx+"\n"+ky,"append after a standalone line break");
+        Write(x+"\n"+y);
+        check(live.Text==kx+"\n"+ky,"same turn full raw rewrite");
+        c.DisplayLanguage="ja";StoryViews.Tick(true);
+        check(live.Text==x+"\n"+y,"raw fragment sequence restored");
+        c.DisplayLanguage="ko";StoryViews.Tick(true);
+        check(live.Text==kx+"\n"+ky,"fragment sequence translated again");
+        Print(one,x,x);
+        StoryViews.Begin(two,y);
+        Write(x);
+        check(live.Text==kx,"late prefix during next inline command");
+        Write("");Write(x+"\r\n"+y);
+        check(live.Text==kx+"\r\n"+ky,"recover coalesced inline writes after clear");
+        Write("unrelated "+x+"\n"+y);
+        check(live.Text=="unrelated "+x+"\n"+y,"unknown inline prefix left intact");
+        StoryViews.Begin(one,x);StoryViews.Begin(two,y);
+        Write(x+"\n"+y);
+        check(live.Text==kx+"\n"+ky,"no first setter");
+        Write("");
+        StoryViews.Begin(b,second);
+        Write(x+"\n"+second);
+        check(live.Text==x+"\n"+second,"never reconstruct across scripts");
         check(new StoryPart(jp,b,"","line").Render()==jp && new StoryPart(jp+"!",a,"","line").Render()==jp+"!","spot and raw hash both mandatory");
         LilytransStore.DeferStory("mock",100);
         check(!LilytransStore.CanFetchStory("mock",15099) && LilytransStore.CanFetchStory("mock",15100),"bounded retry interval");

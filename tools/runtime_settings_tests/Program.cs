@@ -32,6 +32,76 @@ string Open() {
     return value[0];
 }
 string Save(string id)=>id+"|2|"+JsonSerializer.Serialize(ja);
+void TabChecks() {
+    void Bind(string method, object target) =>
+        typeof(SettingsPanel).GetMethod(method,BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,[target]);
+    TabProbe.Available=true;
+    Reset();
+    Tick();
+    Check("one home tab and no Android launcher",TabProbe.Owner==home.transform && !TabProbe.IsStory &&
+        TabProbe.Mounted==1 && NativeUiPatch.Last!="button-show");
+    var preview=ja with {LegacyFontMode="medium",DialogueWindowAlpha=0,DialogueAuthorNameAlpha=1};
+    TabProbe.Apply(preview,0);
+    Check("preview applies without persistence",SettingsPanel.Editing && DialogueOptions.From(c)==preview &&
+        File.ReadAllText(file)=="{\"other\":1}");
+    Bind("HomeClosed",home);
+    Tick();
+    Check("home close cancels draft",!SettingsPanel.Editing && TabProbe.Owner==null &&
+        DialogueOptions.From(c)==ko && TabProbe.Disposed==1);
+
+    var menu=new Il2CppNaninovel.UI.GameSettingsMenu();
+    Bind("BindStory",new Il2CppNaninovel.UI.GameSettingsReturnButton { Menu=menu });
+    Tick();
+    Check("story sound tab without preview printer",TabProbe.Owner==menu.transform && TabProbe.IsStory);
+    TabProbe.Apply(preview,1);
+    menu.Opacity=0;
+    Tick();
+    ko.Apply(c);
+    SettingsPanel.Reloaded();
+    Check("session survives hidden story and config reload",TabProbe.Owner==null &&
+        DialogueOptions.From(c)==preview && File.ReadAllText(file)=="{\"other\":1}");
+    menu.Opacity=1;
+    Tick();
+    TabProbe.Apply(ko,0);
+    Bind("HomeOpened",home);
+    Tick();
+    Check("switching hosts cancels preview back to session",TabProbe.Owner==home.transform &&
+        DialogueOptions.From(c)==preview && !SettingsPanel.Editing);
+    var persisted=ja with { LegacyFontMode="classic", DialogueAuthorNameAlpha=0 };
+    TabProbe.Apply(persisted,2);
+    menu.Visible=false;
+    Bind("HomeClosed",home);
+    Tick();
+    SettingsPanel.Stop();
+    var saved=JsonDocument.Parse(File.ReadAllText(file)).RootElement;
+    Check("save and immediate close preserve literal 0 and default -1",DialogueOptions.From(c)==persisted &&
+        saved.GetProperty("DialogueAuthorNameAlpha").GetSingle()==0 &&
+        !saved.TryGetProperty("DialogueWindowAlpha",out _) && saved.GetProperty("other").GetInt32()==1);
+
+    Reset();
+    TabProbe.Apply(preview,0);
+    TabProbe.FailPoll=true;
+    Tick();
+    TabProbe.FailPoll=false;
+    int attempts=TabProbe.Attempts;
+    Tick();
+    Check("failed tab restores state and stays on Android fallback",TabProbe.Owner==null &&
+        TabProbe.Attempts==attempts && !SettingsPanel.Editing && DialogueOptions.From(c)==ko &&
+        NativeUiPatch.Last=="button-show");
+    var token=Open();
+    Tick(Save(token));
+    Check("fallback still saves after tab failure",DialogueOptions.From(c)==ja &&
+        JsonDocument.Parse(File.ReadAllText(file)).RootElement.GetProperty("DisplayLanguage").GetString()=="ja");
+    Reset();
+    Check("fresh host retries the tab",TabProbe.Owner==home.transform && NativeUiPatch.Last=="button-hide");
+    SettingsPanel.Stop();
+    Bind("Attach",new Il2CppNaninovel.GameSettingsPreviewPrinter());
+    Tick();
+    Check("missing parent uses Android fallback",TabProbe.Owner==null && NativeUiPatch.Last=="button-show");
+    SettingsPanel.Stop();
+    TabProbe.Available=false;
+    Check("no remaining test tabs",TabProbe.Mounted==TabProbe.Disposed);
+}
 try {
     Reset();
     var id=Open();
@@ -104,6 +174,7 @@ try {
     bool failed=false;
     try { NativeUiCache.Install(root,bytes); } catch(IOException){failed=true;}
     Check("no broken dex on write failure",failed);
+    TabChecks();
 } finally {Directory.Delete(root,true);}
 Console.WriteLine(JsonSerializer.Serialize(results,new JsonSerializerOptions{WriteIndented=true}));
 return results.ContainsValue(false)?1:0;

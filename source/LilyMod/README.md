@@ -1,15 +1,18 @@
-# LilyMod Android 0.7.0
+# LilyMod Android 0.7.1
 
-Use [LilyMod 0.7.0](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.0) with KoPatcher 2.1.1 and LilyAnge 1.6.131 (204) on arm64.
-The home and story settings share the translation controls. The CDN adds two image bindings for the skip dialog.
+Use [LilyMod 0.7.1](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.1) with KoPatcher 2.1.1 and LilyAnge 1.6.131 (204) on arm64.
+Home and story settings now include a translation tab. The printer preserves
+translated fragments when the game rewrites a line to append a line break.
 
 LilyMod.dll embeds the Unity Android bundle with unmodified Resource Han Rounded KR 0.990
 Medium and Bold and Noto Sans KR Regular. It materializes the verified bundle, notice and
 rounded font OFL under UserData/LilyMod/cache/fontpacks/<bundle SHA-256>/ on demand.
 Keep Noto and its OFL at the two existing KoPatcher paths. No extra ZIP entries are required.
 Loose files from earlier trials are left intact. Missing or invalid files use the Korean fallback.
-LegacyFontMode in config.json supports auto (default), medium and classic. Unknown values
-use classic. Keep the existing config and edit just this key. TMP keeps the existing SDF face.
+LegacyFontMode supports auto (default, by role), bold (700), medium (500) and regular
+(Noto Sans KR 400). The lightest option is labelled 얇게. Existing classic configs
+retain the original fallback. Unknown values use classic. Only eligible Korean
+MPLUS Rounded UI labels change. TMP keeps the existing SDF face.
 runtime-status.json reports registration, local dictionary generation, and font availability.
 It carries no label content. translation-status.json and the patcher receipt remain independent.
 A registered hook still needs on-device testing. The UI owns only the translations it applied.
@@ -29,11 +32,14 @@ Install the mod through KoPatcher. The game checks the translation CDN separatel
 
 ## Story and settings
 
-Home settings and Naninovel text settings share a lower-right translation button.
-Save and apply is selected by default, including after reopening a preview.
-Session mode lasts until exit. Explicit previews revert on leaving the settings
-panel (including game OK). Reopen the editor to save or cancel a preview. The game slider is
-preserved. Existing unrelated config keys are carried over on save.
+Choose 번역 in either Home settings or the
+Naninovel sound/text menu. 표시 and 대화창 share one draft. Use the pink
+action inside the tab to preview, apply for the current session or save.
+The game OK button closes the original menu and discards unconfirmed changes.
+Leaving the tab cancels previews. 기본 restores game-controlled opacity.
+The game slider and unrelated config keys are preserved.
+The original Android launcher and dialog remain available as a fallback if
+the game layout cannot be mounted. No additional loose assets are required.
 Rebuild the bundled classes.dex using tools/build_native_ui.ps1 after Java changes.
 
 The printer uses the original spot, player substitution and source guard. Late

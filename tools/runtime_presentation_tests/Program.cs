@@ -80,6 +80,14 @@ try {
  Check(UiTextPatch.Lookup(t,t.text)==null,"same output from game discards stale translation");
  Put(t,"설명입니다. 아주 길게 두 줄로 표시하는 설명입니다.");
  Check(t.font.name.EndsWith("-Medium"),"body medium");
+ foreach(var (mode,suffix) in new[]{("bold","-Bold"),("regular","Noto"),("medium","-Medium")}) {
+    LilytransStore.Config.LegacyFontMode=PresentationRules.Mode(mode);
+    Put(t,"한국어 본문입니다.");
+    Check(t.font.name.EndsWith(suffix) && t.fontStyle==FontStyle.Italic,"explicit weight "+mode);
+    Check(PresentationRules.Select(mode,"MPLUSRounded1c-Bold","damage","표시",20,true)==TextFace.Classic,
+          "preserve special face in "+mode);
+ }
+ LilytransStore.Config.LegacyFontMode="auto";
  Put(t,"123");Check(t.font==original && t.fontStyle==FontStyle.BoldAndItalic,"number reuse restores original");
  t.transform.name="NameTitle";Put(t,"한국어");
  var other=new Font("other",true);t.font=other;
