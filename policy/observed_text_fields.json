@@ -2189,6 +2189,30 @@
         "live_ui"
       ],
       "evidence": "stage_b_20261212"
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "step_list[*].bonus.character_list[*].name",
+      "categories": [
+        "character_names"
+      ],
+      "evidence": "review_20261219"
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "step_list[*].bonus.msg",
+      "categories": [
+        "legacy"
+      ],
+      "evidence": "review_20261219"
+    },
+    {
+      "endpoint": "/gacha_rate",
+      "path": "step_list[*].normal.character_list[*].name",
+      "categories": [
+        "character_names"
+      ],
+      "evidence": "review_20261219"
     }
   ]
 }

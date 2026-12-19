@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "414b68897ba5138ddad9de90e55e63bbdaa57dfb4622e9782c837aeab959bacd",
+      "source_jp": "ゴールドレインディア",
+      "source_sha256": "4f15987832cbafc6bc9b86963aa7c767cd7ae9c6952fea197f038da02274eea0",
+      "field_role": "name",
+      "entity_refs": [
+        "/equipment_book_index/equipment_book[*].name",
+        "/exchange_index/exchange_canvas.exchange_list[*].exchange_item[*].equipment.name",
+        "/exchange_index/exchange_canvas.exchange_list[*].exchange_item[*].name"
+      ],
+      "translation_ko": "골드 레인디어",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "56459d7e3fffdafc82adc85a373bdb1d484784341312bb3c5899121c52871a72",
+        "5797264a7b91d7a5314846898bb77a5d6199c5c11f017d3dcd3ac386b6c48f90"
+      ],
+      "observation_refs": [
+        "574c4f597e4fbf8be7bf7b1ad26418771c6efdb68db7cc7a1367ad6a20b67faa",
+        "66de68778c9bb0512d45d478665b1c178bf4c7f540b62b239ef275aeb6529a93",
+        "a3dbc104cd75a6d5d9b1c356c1de3d5892f05158eb5f3149dd499b7b04c6694a"
+      ]
+    },
+    {
+      "entry_id": "fd120b465fc52bb1df716e57ca69b2783d14f9bba75fc7ba85ed0b60e940eb31",
+      "source_jp": "これを被るとギャンブル大勝ち間違いなし……！　というキャッチコピーをフェルトはつけようとしたが、却下された。",
+      "source_sha256": "7e21971807106d9fb46c5adc48030dbb18af25da81c6816f20be92840a2cd451",
+      "field_role": "description",
+      "entity_refs": [
+        "/equipment_book_index/equipment_book[*].description",
+        "/exchange_index/exchange_canvas.exchange_list[*].exchange_item[*].description"
+      ],
+      "translation_ko": "「이걸 쓰면 도박에서 대박은 따 놓은 당상……!」 펠트가 제안한 광고 문구지만 기각됐다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b0e121a0b546670629ac8d17ba76839ed8e2dfa1f8d9e5b89aa41e35ebeea51a",
+        "d13bcb81c26eb74c2bef9e4c20ed38d3ee3dcc52415f238f6c99e2c35b461e78"
+      ],
+      "observation_refs": [
+        "bc8aaf1d10ce4be9993062c7f75228fd05f4cebd668611b1018cbafb5a5fd98f",
+        "d93468c54838e98937fcc12bfcdc759d6fe88597ba483368db6dd57be50baad1"
+      ]
+    },
+    {
+      "entry_id": "48b5c481bbcbb226db33f437a46f9498bab22b201ab137606e10340a28cdd639",
+      "source_jp": "これを被るとギャンブル大勝ち間違いなし……！　というキャッチコピーをフェルトはつけようとしたが、却下された。\n\n(※最大強化時のステータスです)",
+      "source_sha256": "bcf23c22e138bd3fc83fe1ef418bb63cfcf7c96f6e4f737b43a0050b7a5a0c0e",
+      "field_role": "description",
+      "entity_refs": [
+        "/exchange_index/exchange_canvas.exchange_list[*].exchange_item[*].equipment.description"
+      ],
+      "translation_ko": "「이걸 쓰면 도박에서 대박은 따 놓은 당상……!」 펠트가 제안한 광고 문구지만 기각됐다.\n\n(※최대 강화 시 능력치입니다)",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9d4b9334b29323d6361318fa51ad84b2eee09d14c39db64f43b949aef0825914"
+      ],
+      "observation_refs": [
+        "c8e064e7d1f99ea98ea81230dd8dddd88806ce415b4179abc9d07f3eaf3d3f79"
+      ]
+    }
+  ]
+}
