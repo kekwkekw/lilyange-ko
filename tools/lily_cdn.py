@@ -327,12 +327,37 @@ def ingest(root,master,out,apply_reuse=False):
         config['binding_count']=len(bindings['bindings']);write(root/'authoring/manifest.json',config)
     report={'reusable_bindings':len(additions),'pending_sources':len(pending),'scenario_pending':len(scenario_pending),'excluded_private_rows':private_count,'applied':apply_reuse,'master_manifest_sha256':digest((Path(master)/'manifest.json').read_bytes())};write(out/'report.json',report);return report
 
+def build_with_gacha(root,out,captures):
+    """Resolve matching A90 receipts once and keep the reviewed tree independently rebuildable."""
+    from lily_display import bind_gacha
+    path=Path(root)/'authoring/ko/display/gacha.json'
+    original=path.read_bytes()
+    data=json.loads(original)
+    n=bind_gacha(data,captures)
+    if not n:
+        return {**compile_cdn(root,out),'gpu_bound':0}
+    temp=path.with_suffix('.gpu.tmp')
+    write(temp,data)
+    prepared=temp.read_bytes()
+    if original!=path.read_bytes():raise ValueError('Gacha authoring changed during import')
+    temp.replace(path)
+    try:
+        return {**compile_cdn(root,out),'gpu_bound':n}
+    except BaseException:
+        if path.read_bytes()==prepared:
+            temp.write_bytes(original)
+            temp.replace(path)
+        raise
+
 def main():
     p=argparse.ArgumentParser(description=__doc__);sub=p.add_subparsers(dest='command',required=True)
     m=sub.add_parser('migrate');m.add_argument('--root',type=Path,required=True);m.add_argument('--master',type=Path,required=True);m.add_argument('--export',type=Path);m.add_argument('--adoption',type=Path,required=True);m.add_argument('--names-audit',type=Path,required=True)
     b=sub.add_parser('build');b.add_argument('--root',type=Path,required=True);b.add_argument('--out',type=Path,required=True)
+    b.add_argument('--gacha-captures',type=Path,action='append',help='Auto-bind measured GPU fingerprints from capture or ready/Images directory and persist matches in authoring')
     i=sub.add_parser('ingest');i.add_argument('--root',type=Path,required=True);i.add_argument('--master',type=Path,required=True);i.add_argument('--out',type=Path,required=True);i.add_argument('--apply-reuse',action='store_true')
     args=p.parse_args()
     if args.command=='migrate':migrate(args)
+    elif args.command=='build' and args.gacha_captures:
+        print(json.dumps(build_with_gacha(args.root,args.out,args.gacha_captures),indent=2))
     else:print(json.dumps(compile_cdn(args.root,args.out) if args.command=='build' else ingest(args.root,args.master,args.out,args.apply_reuse),ensure_ascii=False,indent=2))
 if __name__=='__main__':main()

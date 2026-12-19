@@ -58,7 +58,7 @@ def queue(root, delta, out):
             'scenario_dispositions':dict(Counter(x['disposition'] for x in scenarios)),
             'pending_route_reasons':dict(counts)}
 
-def prepare(root, out, master=None, captures=None):
+def prepare(root, out, master=None, captures=None, gacha_captures=None):
     root=root.resolve();out=out.resolve()
     if out==root or out.is_relative_to(root): raise ValueError('Run directory must be outside the checkout')
     if out.exists(): raise ValueError('Use a new run directory')
@@ -73,7 +73,14 @@ def prepare(root, out, master=None, captures=None):
         command += ['--master',str(master.resolve())] if master else ['--capture-dir',str(captures.resolve())]
         subprocess.run(command,check=True)
     summary=queue(candidate,delta,out)
-    build=out/'cdn';c.compile_cdn(candidate,build)
+    build=out/'cdn'
+    gpu_dirs=list(gacha_captures or [])
+    if captures and (captures/'gacha_gpu.json').is_file():
+        gpu_dirs.append(captures)
+    if gpu_dirs:
+        summary['gpu_bound']=c.build_with_gacha(candidate,build,gpu_dirs)['gpu_bound']
+    else:
+        c.compile_cdn(candidate,build)
     # Generated output wins over the candidate's old runtime files.
     desired=inventory(candidate);paths={rel:candidate/rel for rel in desired}
     for p in build.rglob('*'):
@@ -127,7 +134,8 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__);sub=parser.add_subparsers(dest='command',required=True)
     p=sub.add_parser('prepare');p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);p.add_argument('--out',type=Path,required=True)
     src=p.add_mutually_exclusive_group();src.add_argument('--master',type=Path);src.add_argument('--capture-dir',type=Path)
+    p.add_argument('--gacha-captures',type=Path,action='append',help='Additional GPU-only capture or ready/Images directory')
     p=sub.add_parser('apply');p.add_argument('--run',type=Path,required=True)
-    a=parser.parse_args();print(prepare(a.root,a.out,a.master,a.capture_dir) if a.command=='prepare' else apply(a.run))
+    a=parser.parse_args();print(prepare(a.root,a.out,a.master,a.capture_dir,a.gacha_captures) if a.command=='prepare' else apply(a.run))
 
 if __name__=='__main__':main()

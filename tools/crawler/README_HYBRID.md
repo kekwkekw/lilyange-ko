@@ -2,15 +2,34 @@
 
 Public collection remains anonymous. Android response collection requires a normally logged-in app and does not prove anonymous access or full-game coverage. No BaiNiaoGKD dependency or paid model API is used.
 
-## Collect
+## A90 가챠 자동 연결 (LilyMod 0.6.6 이상)
 
-The installed LilyMod v0.5.4 supports CaptureMode=broad. It passively records successful game responses; the PC tool does not issue game actions or visit menus. The seven-endpoint field policy applies to **strict mode**, not broad mode. Broad mode already captures quest preparation, equipment preparation, harvest, snowroll, guide, gacha trade and other routes. Authentication and integrity endpoints remain excluded.
+아래 일반 수집에서 기간을 지정해 broad 모드를 켜면 가챠 측정도 함께 켜집니다. 설정 적용 후 가챠 목록을 한 번 열고 원본 캐시 측정을 기다립니다. 이번 19개 기준 약 8초 이상입니다. 일반 `--pull`은 같은 폴더에 `gacha_gpu.json`도 저장합니다. `tools/update_pipeline.py prepare --capture-dir ... --out ...`이 이 파일을 자동으로 읽어 후보 정본에 연결하고 `gpu_bound`를 보고합니다. 로컬 전체 crawler의 `refresh_translation.py`는 이미지 인계 폴더 `ready/Images`에도 측정 파일을 전달합니다.
+
+API 본문을 추가로 수집하지 않고 가챠만 측정할 때는 다음 절차를 사용합니다. 기존에 별도로 켠 API 수집 설정은 그대로 유지됩니다.
 
 ```powershell
-python tools/crawler/pull_auth_capture.py --serial DEVICE --enable
+python tools/crawler/pull_auth_capture.py --serial DEVICE --gpu-only --enable --minutes 30
+# 앱을 시작한 뒤 가챠 목록을 엽니다. 뽑기나 탭별 순회는 필요하지 않습니다.
+python tools/crawler/pull_auth_capture.py --serial DEVICE --gpu-only --pull --out-dir D:/crawler_work/gpu-run
+python tools/crawler/pull_auth_capture.py --serial DEVICE --gpu-only --disable
+python tools/update_pipeline.py prepare --root . --out D:/crawler_work/new-run --gacha-captures D:/crawler_work/gpu-run
+```
+
+직접 빌드할 때는 `python tools/lily_cdn.py build --root . --out D:/crawler_work/new-build --gacha-captures D:/crawler_work/gpu-run`을 사용합니다. 이 옵션은 성공 시 현재 작업 트리의 정본에도 일치한 값을 기록합니다. 두 명령 모두 `--gacha-captures`에 `ready/Images`를 지정할 수 있습니다. 원본 ID·URL·메인/교대·리비전·PNG 해시가 모두 같은 경로만 연결합니다. 기존 번역 및 이미지 작업은 그대로 유지합니다.
+
+`measured`는 원본 캐시의 GPU 측정 수이고 `confirmed_on_screen`은 실제 화면에서도 관측된 수입니다. `pending`이 남으면 캐시 다운로드가 끝난 뒤 목록을 다시 열어 수집합니다. 누락·충돌한 신규 경로는 빌드가 중단됩니다. 구형 모드에서 이미 등록된 값의 재생은 가능합니다.
+
+## Collect
+
+LilyMod supports CaptureMode=broad. It passively records successful game responses; the PC tool does not issue game actions or visit menus. The seven-endpoint field policy applies to **strict mode**, not broad mode. Broad mode already captures quest preparation, equipment preparation, harvest, snowroll, guide, gacha trade and other routes. Authentication and integrity endpoints remain excluded.
+
+```powershell
+python tools/crawler/pull_auth_capture.py --serial DEVICE --enable --minutes 30
 # --enable selects broad unless --capture-mode strict is explicitly supplied.
 # Open intended menus in the app, then:
 python tools/crawler/pull_auth_capture.py --serial DEVICE --pull --out-dir D:/crawler_work/captures
+python tools/crawler/pull_auth_capture.py --serial DEVICE --disable
 python tools/crawler/export_authoring_delta.py --root . --capture-dir D:/crawler_work/captures --out D:/crawler_work/update-001 --apply-reuse
 ```
 

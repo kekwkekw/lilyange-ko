@@ -118,6 +118,7 @@ internal static partial class Display
     internal static void Tick(){
         try{while(Queue.TryDequeue(out var pair))Set(pair.Item1,pair.Item2);}catch(Exception e){Fail("switch",e);}
         try{if(manager!=null||observed!=null||art!=null)Draw();}catch(Exception e){Fail("art",e);ClearArt();manager=null;observed=null;}
+        try{if(CaptureGpu)ProbeCache();}catch(Exception e){Fail("GPU capture",e);}
         try{if(window!=null)Pump();}catch(Exception e){Fail("notice",e);Closing();}
         try{if(bonus!=null||applied!=null)CheckBonus();}catch(Exception e){Fail("fortune",e);UndoFortune();bonus=null;}
     }

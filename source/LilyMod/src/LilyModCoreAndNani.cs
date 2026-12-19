@@ -11,7 +11,7 @@ namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
-        internal const string ModVersion="0.6.5";
+        internal const string ModVersion="0.6.6";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;
@@ -445,7 +445,8 @@ namespace LilyMod
 
                 bool shouldTranslate = !IsTranslationBlockedEndpoint(ep) && LilytransStore.ShouldTranslateApi(ep);
                 bool shouldCapture = AuthCapture.ShouldCapture(ep);
-                if (!shouldTranslate && !shouldCapture) return;
+                bool observeGacha = ep == "/gacha_index" && Display.CaptureGpu;
+                if (!shouldTranslate && !shouldCapture && !observeGacha) return;
 
                 System.Collections.Generic.Dictionary<string,string> captureSelectors = null;
                 if (shouldCapture)
@@ -461,6 +462,7 @@ namespace LilyMod
                     {
                         if (!string.IsNullOrEmpty(resp))
                         {
+                            if (observeGacha) Display.ReadGachaSlots(resp);
                             // 1. Capture raw server JSON BEFORE translation (read-only, sanitized async)
                             if (shouldCapture)
                             {

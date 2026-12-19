@@ -22,8 +22,8 @@ public static partial class LilytransStore
     internal static bool SafeRel(string p,string prefix,string suffix)=>p!=null && p.StartsWith(prefix,StringComparison.Ordinal)
         && p.EndsWith(suffix,StringComparison.Ordinal) && !p.Contains("..") && !p.Contains("//")
         && Regex.IsMatch(p,@"\A[A-Za-z0-9_./-]+\z");
-    private static DateTime CaptureExpiry(JsonElement root) =>
-        DateTimeOffset.TryParse(GetStr(root,"CaptureUntilUtc",""),out var dt) && dt.UtcDateTime<=DateTime.UtcNow.AddHours(8)
+    private static DateTime CaptureExpiry(JsonElement root,string field="CaptureUntilUtc") =>
+        DateTimeOffset.TryParse(GetStr(root,field,""),out var dt) && dt.UtcDateTime<=DateTime.UtcNow.AddHours(8)
             ? dt.UtcDateTime : DateTime.MinValue;
     internal static bool Verified(string file,string hash) => ValidHash(hash) && File.Exists(file) &&
         new FileInfo(file).Length is >0 and <33554432 && Sha256FileHex(file).Equals(hash,StringComparison.OrdinalIgnoreCase);

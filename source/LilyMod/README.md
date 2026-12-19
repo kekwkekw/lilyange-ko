@@ -1,4 +1,6 @@
-# LilyMod Android 0.6.5
+# LilyMod Android 0.6.6
+
+This source build adds time-limited gacha GPU measurement. Open the gacha list once during capture. The device replays cached PNGs through the same Unity GPU readback as the live display, including entries with no published translation. The crawler verifies the original files before import. See the [capture workflow](../../tools/crawler/README_HYBRID.md). The patcher channel is separately versioned.
 
 For a regular installation use [KoPatcher 2.1.1](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.1) with the single arm64 APK of LilyAnge 1.6.131 (204). The [signed stable channel](https://github.com/kekwkekw/kopatcher/blob/main/channels/stable/lilyange-r18.json) selects the mod bundle. After starting the game, return to the patcher to see the last initialization and sync status. The local receipt contains the build job, runtime module ID, version, initialization result and sync state. Version 0.6.5 includes the 0.6.4 scoped image and backlog fixes.
 

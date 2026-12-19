@@ -34,7 +34,17 @@ internal static partial class Display
     static string Fingerprint(Texture2D tex){
         var id=tex.GetInstanceID();
         if(fingerprints.TryGetValue(id,out var row)&&row.tex==tex)return row.hash;
+        if(fingerprints.Count>=24)fingerprints.Clear();
         if(!tex.isReadable){
+            var gpu=GpuDigest(tex);
+            fingerprints[id]=(tex,gpu);
+            return gpu;
+        }
+        var hash=LilytransStore.Sha256BytesHex(MemoryMarshal.AsBytes(tex.GetPixels32().AsSpan()).ToArray());
+        fingerprints[id]=(tex,hash);
+        return hash;
+    }
+    static string GpuDigest(Texture2D tex){
             var rt=RenderTexture.GetTemporary(tex.width,tex.height,0,RenderTextureFormat.ARGB32);
             var previous=RenderTexture.active;
             Texture2D copy=null;
@@ -44,16 +54,8 @@ internal static partial class Display
                 copy=new Texture2D(tex.width,tex.height,TextureFormat.RGBA32,false);
                 copy.ReadPixels(new Rect(0,0,tex.width,tex.height),0,0);
                 var digest=LilytransStore.Sha256BytesHex(MemoryMarshal.AsBytes(copy.GetPixels32().AsSpan()).ToArray());
-                fingerprints[id]=(tex,digest);
                 return digest;
             }finally{RenderTexture.active=previous;RenderTexture.ReleaseTemporary(rt);if(copy!=null)Object.Destroy(copy);}
-        }
-        // Unity yields bottom-up RGBA. Never identify a picture by size or selection alone.
-        var pixels=tex.GetPixels32();
-        var hash=LilytransStore.Sha256BytesHex(MemoryMarshal.AsBytes(pixels.AsSpan()).ToArray());
-        if(fingerprints.Count>=24)fingerprints.Clear();
-        fingerprints[id]=(tex,hash);
-        return hash;
     }
     // A90 uses GPU-only textures. The GPU digest only selects a candidate.
     // Require the full verified cache file too. An old sprite can outlive its tab.
@@ -133,8 +135,11 @@ internal static partial class Display
         var tex=sprite.texture;
 
         if(tex==null||tex.width!=2000||tex.height!=720)return;
-        if(!gacha.GetProperty("routes").EnumerateObject().Any(v=>v.Value.GetProperty("id").GetInt32()==id))return;
+        bool known=gacha.GetProperty("routes").EnumerateObject().Any(v=>v.Value.GetProperty("id").GetInt32()==id);
+        if(!known&&!CaptureGpu)return;
         var key=Fingerprint(tex);
+        if(CaptureGpu&&!tex.isReadable)RecordVisible(id,key);
+        if(!known)return;
         if(LilytransStore.Config.EnableDebugLog)Info($"gacha {id} {key} readable={tex.isReadable}");
         if(!Match(key,id,out var r))return;
         if(r.TryGetProperty("replacement",out var rep)){

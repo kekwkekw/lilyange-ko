@@ -26,6 +26,7 @@ namespace LilyMod
         public bool EnableImageTranslation { get; set; } = true;
         public bool EnableAuthCapture { get; set; } = false;
         public DateTime CaptureUntilUtc { get; set; }
+        public DateTime GachaCaptureUntilUtc { get; set; }
         public string CaptureMode { get; set; } = "strict";          // "broad" (all non-auth endpoints, PII-stripped) or "strict" (7-endpoint policy)
         public int MaxDebugLogs { get; set; } = 200;
         public int TargetFrameRate { get; set; } = 0;
@@ -184,6 +185,7 @@ namespace LilyMod
                         EnableImageTranslation = GetBool(root, "EnableImageTranslation", true),
                         EnableAuthCapture = GetBool(root, "EnableAuthCapture", false) && CaptureExpiry(root)>DateTime.UtcNow,
                         CaptureUntilUtc = CaptureExpiry(root),
+                        GachaCaptureUntilUtc = CaptureExpiry(root,"GachaCaptureUntilUtc"),
                         CaptureMode = GetStr(root, "CaptureMode", "strict"),
                         MaxDebugLogs = GetInt(root, "MaxDebugLogs", 200),
                         TargetFrameRate = GetInt(root, "TargetFrameRate", 0),
