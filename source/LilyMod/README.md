@@ -1,6 +1,10 @@
-# LilyMod Android 0.7.2
+# LilyMod Android 0.7.3
 
-The [published 0.7.2 release](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.2) supports KoPatcher 2.1.1 or later and LilyAnge 1.6.131 (204) on arm64.
+The [published 0.7.3 release](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.3) supports KoPatcher 2.1.1 or later and LilyAnge 1.6.131 (204) on arm64.
+Version 0.7.3 reloads released Korean fonts, retries translation tab creation,
+and skips retired character portrait requests. With a populated story model
+the list can open while the last background image is still loading.
+
 Home and story settings now include a translation tab. The printer preserves
 translated fragments when the game rewrites a line to append a line break.
 
@@ -70,7 +74,7 @@ The report contains aggregate counts and source paths. Never package the capture
 
 This source build adds time-limited gacha GPU measurement. Open the gacha list once during capture. The device replays cached PNGs through the same Unity GPU readback as the live display, including entries with no published translation. The crawler verifies the original files before import. See the [capture workflow](../../tools/crawler/README_HYBRID.md). The patcher channel is separately versioned.
 
-For a regular installation use [KoPatcher 2.1.3](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.3) with the single arm64 APK of LilyAnge 1.6.131 (204). The [signed stable channel](https://github.com/kekwkekw/kopatcher/blob/main/channels/stable/lilyange-r18.json) selects the mod bundle. After starting the game, return to the patcher to see the last initialization and sync status. The local receipt contains the build job, runtime module ID, version, initialization result and sync state. Version 0.6.5 includes the 0.6.4 scoped image and backlog fixes.
+For a regular installation use [KoPatcher 2.1.4](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.4) with the single arm64 APK of LilyAnge 1.6.131 (204). The [signed stable channel](https://github.com/kekwkekw/kopatcher/blob/main/channels/stable/lilyange-r18.json) selects the mod bundle. After starting the game, return to the patcher to see the last initialization and sync status. The local receipt contains the build job, runtime module ID, version, initialization result and sync state. Version 0.6.5 includes the 0.6.4 scoped image and backlog fixes.
 
 ### Developer build
 

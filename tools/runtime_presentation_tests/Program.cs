@@ -55,6 +55,16 @@ try {
  Check(outside.text==indexed,"no indexed gacha extrapolation outside gacha");
  if(args.Length>=5) Replay.Run(args[0],args[2],args[3..],(text,value)=>Put(text,value),text=>Call("LegacyEnabled",text));
  PhaseBTests.Run(Check,(c,v)=>Put(c,v),c=>Call(c is Text?"LegacyEnabled":"TmpEnabled",c),Begin,End,Call);
+ PortraitTests.Run(Check);
+ Check(AssetReadiness.Portrait("res/img/character/chara1001_icon") &&
+       AssetReadiness.Portrait("https://assets.test/path/chara2358_list.png?rev=77"),"portrait and icon route");
+ Check(!new[]{"story.png","chara12_icon2","chara_icon","chara123_normalEF","inv?chara123_icon",
+       "notchara12_icon","chara3_list/other","chara123_icon.jpg",null}.Any(AssetReadiness.Portrait),
+       "exclude backgrounds and unrelated routes");
+ Check(AssetReadiness.BackgroundOnly(6000,1,true,true),"allow delayed decoration after validated data");
+ Check(!AssetReadiness.BackgroundOnly(5999,1,true,true) && !AssetReadiness.BackgroundOnly(6000,1,false,true) &&
+       !AssetReadiness.BackgroundOnly(6000,1,true,false) && !AssetReadiness.BackgroundOnly(9999,2,true,true) &&
+       !AssetReadiness.BackgroundOnly(9999,0,true,true),"no early, stale, empty or ambiguous background skip");
  AdversarialTests.Run(args[0],Check,Put,c=>Call(c is Text?"LegacyEnabled":"TmpEnabled",c));
  var t=new Text{fontStyle=FontStyle.BoldAndItalic};
  var original=t.font;
@@ -68,6 +78,21 @@ try {
  foreach(var file in Directory.GetFiles(args[1],"*.ttf")) File.Copy(file,Path.Combine(dir,Path.GetFileName(file)),true);
  LegacyTypography.ForgetMisses();Call("LegacyEnabled",t);
  Check(t.font.name.EndsWith("-Bold") && t.fontStyle==FontStyle.Italic,"bold avoids doubling and retains italic");
+ var expired=t.font;
+ expired.Destroyed=true;
+ LilytransStore.PendingUiReload=false;
+ Check(LegacyTypography.SettingsFont!=null && LegacyTypography.SettingsFont!=expired &&
+       LilytransStore.PendingUiReload,"settings discards dead Unity object and schedules siblings");
+ Call("LegacyEnabled",t);
+ Check(t.font==LegacyTypography.SettingsFont && t.fontStyle==FontStyle.Italic,"rebind existing caption");
+ t.font.Destroyed=true;
+ LilytransStore.PendingUiReload=false;
+ LegacyTypography.CheckFonts();
+ Check(LilytransStore.PendingUiReload,"idle UI notices destroyed font without opening settings");
+ Call("LegacyEnabled",t);
+ LilytransStore.PendingUiReload=false;
+ LegacyTypography.CheckFonts();
+ Check(!LilytransStore.PendingUiReload && t.font!=null,"no refresh loop after repair");
  var before=UiTextPatch.Lookup(t,t.text);
  LilytransStore.SetTestTranslation(jp,"취소하기");Call("LegacyEnabled",t);
  Check(t.text=="취소하기" && UiTextPatch.Lookup(t,t.text).Edition>before.Edition,"refresh after edition change");

@@ -2,6 +2,10 @@ namespace UnityEngine
 {
     public class GameObject
     {
+        public int Id;
+        public int GetInstanceID()=>Id;
+        public UI.Graphic View;
+        public T GetComponent<T>() where T:class=>View as T;
         public bool activeInHierarchy=true;
         public UI.Button Added;
         public UI.Button AddComponent(Type t)=>Added=new();
@@ -21,6 +25,8 @@ namespace UnityEngine.UI
 {
     public class Graphic:Component
     {
+        public object Parent;
+        public T GetComponentInParent<T>(bool includeInactive) where T:class=>Parent as T;
         public GameObject gameObject=new();
         public bool raycastTarget;
         public bool isActiveAndEnabled=true;

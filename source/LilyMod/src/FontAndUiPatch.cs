@@ -46,7 +46,7 @@ namespace LilyMod
 
         private static void EnsureFallbackPostfix()
         {
-            if (!IsInitialized)
+            if (!IsInitialized || KoreanOsFont==null || KoreanTmpFont==null)
                 EnsureKoreanFontInitialized();
             else
                 AttachFallbackToSettings();
@@ -61,8 +61,15 @@ namespace LilyMod
 
         public static void EnsureKoreanFontInitialized()
         {
-            if (loading || IsInitialized || attempts>=8 || DateTime.UtcNow<nextAttempt)
-                return;
+            if (loading) return;
+            if (IsInitialized) {
+                if (KoreanOsFont!=null && KoreanTmpFont!=null) return;
+                IsInitialized=false;
+                attempts=0;
+                nextAttempt=DateTime.MinValue;
+                LilytransStore.PendingUiReload=true;
+            }
+            if (DateTime.UtcNow<nextAttempt)return;
 
             try
             {
@@ -70,7 +77,8 @@ namespace LilyMod
                 if (TMP_Settings.instance == null)
                     return;
 
-                nextAttempt=DateTime.UtcNow.AddSeconds(Math.Min(30,1<<attempts++));
+                nextAttempt=DateTime.UtcNow.AddSeconds(Math.Min(30,1<<attempts));
+                attempts=Math.Min(5,attempts+1);
                 var font = LoadKoreanOsFont();
                 if (font == null || !font.HasCharacter('가')) return;
                 var next = CreateKoreanTmpFont(font);
@@ -266,10 +274,12 @@ namespace LilyMod
                     TMP_Settings.instance.m_fallbackFontAssets=list;
                 }
                 for (int i=0;i<list.Count;i++) {
-                    if (list[i]==next) return true;
-                    if (previous!=null && list[i]==previous) {
+                    var slot=list[i];
+                    if (slot==next) return true;
+                    if (!ReferenceEquals(previous,null) && !ReferenceEquals(slot,null) &&
+                        (slot.Pointer==previous.Pointer || previous!=null && slot==previous)) {
                         list[i]=next;
-                        previous.hideFlags=HideFlags.None;
+                        if(previous!=null)previous.hideFlags=HideFlags.None;
                         return true;
                     }
                 }

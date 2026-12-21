@@ -11,18 +11,58 @@ internal static class LegacyTypography
     static readonly Dictionary<TextFace,Font> Fonts = new();
     internal static readonly Dictionary<TextFace,string> Status = new();
     internal static int Active => Leases.Count;
-    internal static Font SettingsFont => Resolve(TextFace.Bold) ?? Resolve(TextFace.Medium) ?? FontPatch.KoreanOsFont;
+    static readonly Dictionary<TextFace,long> RetryAt = new();
+    internal static Font SettingsFont {
+        get {
+            // Unity destroys the native font without nulling its managed wrapper.
+            var font=Resolve(TextFace.Bold);
+            if(font==null)font=Resolve(TextFace.Medium);
+            if(font==null)font=FontPatch.KoreanOsFont;
+            return font!=null ? font : null;
+        }
+    }
+    internal static void CheckFonts()
+    {
+        // Check only the small face cache. Do not walk the UI on healthy frames.
+        bool stale=false;
+        foreach(var pair in Fonts)
+            if (pair.Value==null && (!ReferenceEquals(pair.Value,null) ||
+                RetryAt.TryGetValue(pair.Key,out long due) && Environment.TickCount64>=due)) {
+                stale=true;
+                break;
+            }
+        if(!stale)return;
+        foreach(var face in Fonts.Keys.ToArray()) {
+            var old=Fonts[face];
+            if(old!=null)continue;
+            if(Resolve(face)!=null || !ReferenceEquals(old,null))LilytransStore.PendingUiReload=true;
+        }
+    }
+    static Font Cache(TextFace face,Font font)
+    {
+        if(font==null) {
+            font=null;
+            RetryAt[face]=Environment.TickCount64+30000;
+        } else RetryAt.Remove(face);
+        Fonts[face]=font;
+        RuntimeModules.Changed();
+        return font;
+    }
     static Font Resolve(TextFace face)
     {
         if (face is not (TextFace.Medium or TextFace.Bold or TextFace.Regular)) return null;
-        if (Fonts.TryGetValue(face, out var font)) return font;
+        if (Fonts.TryGetValue(face, out var font)) {
+            if(font!=null)return font;
+            if(ReferenceEquals(font,null) && RetryAt.TryGetValue(face,out long due) && Environment.TickCount64<due)return null;
+            // One setter may notice the loss before already-visible sibling labels do.
+            LilytransStore.PendingUiReload=true;
+        }
         if (face==TextFace.Regular) {
-            font=FontPatch.TryBundledFace("NotoSansKR-Regular.ttf") ?? FontPatch.KoreanOsFont;
+            font=FontPatch.TryBundledFace("NotoSansKR-Regular.ttf");
+            if(font==null)font=FontPatch.KoreanOsFont;
             if(font!=null)font.hideFlags=HideFlags.HideAndDontSave;
-            Fonts[face]=font;
             Status[face]=font==null?"unavailable":"loaded";
-            RuntimeModules.Changed();
-            return font;
+            return Cache(face,font);
         }
         string hash = face==TextFace.Medium
             ? "4BC711AB4761DC452B67AC0002F3F0A94F96EE31B7730CC2EB713C1DE05B9B3B"
@@ -40,15 +80,13 @@ internal static class LegacyTypography
                 Status[face]="loaded";
             }
         } catch (Exception ex) { Status[face]=ex.GetType().Name; font=null; }
-        Fonts[face]=font;
-        RuntimeModules.Changed();
-        return font;
+        return Cache(face,font);
     }
 
     internal static void ForgetMisses()
     {
         foreach(var face in Fonts.Keys.ToArray())
-            if (Fonts[face]==null) { Fonts.Remove(face); Status.Remove(face); }
+            if (Fonts[face]==null) { Fonts.Remove(face); Status.Remove(face); RetryAt.Remove(face); }
     }
 
     internal static void Prune()

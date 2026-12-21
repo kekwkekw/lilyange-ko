@@ -160,6 +160,13 @@ internal static partial class SettingsPanel
         }
         internal void Poll()
         {
+            if(face==null) {
+                face=LegacyTypography.SettingsFont;
+                if(face!=null) {
+                    foreach(var t in captions)if(t!=null && t.font==null)t.font=face;
+                    syncTitles?.Invoke();
+                }
+            }
             if(interrupted || !Application.isFocused){interrupted=false;Leave();return;}
             if(!opened)return;
             if(titleDelay>0 && --titleDelay==0)syncTitles();

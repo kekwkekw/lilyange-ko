@@ -11,7 +11,7 @@ namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
-        internal const string ModVersion="0.7.2";
+        internal const string ModVersion="0.7.3";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;
@@ -24,6 +24,8 @@ namespace LilyMod
             {
                 LilytransStore.Initialize(LoggerInstance);
                 RuntimeModules.Start("network",3,NetworkStabilityPatch.Apply,LilytransStore.Config.EnableNetworkStabilityPatch);
+                RuntimeModules.Start("story-background",12,StoryBackground.Apply,LilytransStore.Config.EnableNetworkStabilityPatch);
+                RuntimeModules.Start("portraits",2,PortraitRequests.Apply,LilytransStore.Config.EnableNetworkStabilityPatch);
                 RuntimeModules.Start("font",2,FontPatch.Apply);
                 RuntimeModules.Start("ui",6,UiTextPatch.Apply,required:["Text.set_text","TMP_Text.set_text","Text.OnEnable","TextMeshProUGUI.OnEnable"]);
                 RuntimeModules.Start("native",1,NativeUiPatch.Apply);
@@ -38,6 +40,7 @@ namespace LilyMod
                 RuntimeModules.Start("story-views",10,StoryViews.Apply,required:["RevealableTextPrinterPanel.set_PrintedText","RevealableTextPrinterPanel.SetAuthorNameText","BacklogMessage.Initialize","ChoiceHandlerButton.Initialize"]);
                 RuntimeModules.Start("dialogue-settings",6,SettingsPanel.Apply);
                 RuntimeModules.Start("settings-focus",1,SettingsPanel.WatchFocus);
+                RuntimeModules.Start("settings-return",1,SettingsPanel.GuardHomeReturn);
                 RuntimeModules.Start("tmp-days",1,UiTextPatch.ApplyDays);
                 FieldHooks.Start();
                 RuntimeModules.Start("api",1,NetworkApiPatch.Apply);
@@ -60,6 +63,8 @@ namespace LilyMod
         {
             LilytransStore.StopBackgroundSync();
             SettingsPanel.Stop();
+            PortraitRequests.Clear();
+            StoryBackground.Clear();
             ImagePatch.ReleasePins();
             StoryViews.Clear();
             RuntimeModules.Stop();
@@ -81,6 +86,7 @@ namespace LilyMod
 
         public override void OnUpdate()
         {
+            try { PortraitRequests.Tick(); } catch(Exception e){ RuntimeModules.Fault("portraits",e); }
             NativeUiPatch.TickReceipt();
             try { SettingsPanel.Tick(); } catch(Exception e){ RuntimeModules.Fault("dialogue-settings",e); }
             try { StoryViews.Tick(LilytransStore.PendingUiReload); } catch(Exception e){ RuntimeModules.Fault("story-views",e); }
@@ -131,13 +137,14 @@ namespace LilyMod
                     Log?.Msg($"[LILY] Hot-reloaded config.json (EnableAuthCapture={LilytransStore.Config.EnableAuthCapture}) and refreshed dialogue visuals.");
                 }
             }
-            if (FontPatch.IsInitialized) return;
             _frameCounter++;
             if (_frameCounter >= 60)
             {
                 _frameCounter = 0;
-                try { FontPatch.EnsureKoreanFontInitialized(); }
-                catch { }
+                try {
+                    FontPatch.EnsureKoreanFontInitialized();
+                    LegacyTypography.CheckFonts();
+                } catch (Exception ex) { RuntimeModules.Fault("font-health",ex); }
             }
         }
     }

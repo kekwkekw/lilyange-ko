@@ -9,6 +9,20 @@ namespace LilyMod;
 
 internal static partial class SettingsPanel
 {
+    internal static void GuardHomeReturn(HarmonyLib.Harmony h)
+    {
+        var method=AccessTools.DeclaredMethod(typeof(Il2CppNaninovel.UI.GameSettingsReturnButton),"OnButtonClick");
+        h.Patch(method,prefix:new HarmonyMethod(typeof(SettingsPanel),nameof(AllowStoryReturn)));
+    }
+    static bool AllowStoryReturn(Il2CppNaninovel.UI.GameSettingsReturnButton __instance)
+    {
+        // The home prefab also has a novel listener with no Naninovel services.
+        // Its own SettingWindowContent.ButtonClose is independent and must still run.
+        try {
+            return __instance.settingsMenu!=null || __instance.settingsManager!=null ||
+                __instance.GetComponentInParent<Il2Cpp.SettingWindowContent>()==null;
+        } catch {return true;}
+    }
     internal static void WatchFocus(HarmonyLib.Harmony h)
     {
         var method=AccessTools.DeclaredMethod(typeof(Application),"InvokeFocusChanged",[typeof(bool)]);
@@ -33,6 +47,7 @@ internal static partial class SettingsPanel
         GameSettingsPreviewPrinter borrowedPreview;
         Action syncTitles;
         Font face;
+        readonly List<Text> captions=new();
         readonly List<(CanvasGroup group,bool added,float alpha,bool hit,bool interact)> hidden=new();
         readonly List<(Button button,UnityAction callback)> listeners=new();
         readonly List<Action> redraw=new();
@@ -85,6 +100,7 @@ internal static partial class SettingsPanel
             var r=Make(parent,"Label",align==TextAnchor.MiddleLeft?x+w*.5f:x,y,w,size+12);
             var t=r.gameObject.AddComponent<Text>();
             t.raycastTarget=false;
+            captions.Add(t);
             t.font=face;
             t.fontSize=size;
             t.fontStyle=FontStyle.Normal;
@@ -157,7 +173,9 @@ internal static partial class SettingsPanel
             selectedTab=on.sprite;
             normalTab=off.sprite;
             sampleLabel=Need(At(first,novel?"NavigationSoundLabel":"ButtonLabel").GetComponent<Text>(),"tab label");
-            face=Need(LegacyTypography.SettingsFont??sampleLabel.font,"UI font");
+            face=LegacyTypography.SettingsFont;
+            if(face==null && sampleLabel.font!=null && sampleLabel.font.HasCharacter('한'))face=sampleLabel.font;
+            if(face==null)throw new FontPending();
             ok=Skin(host,"ReturnPanel/ReturnButton");
             var slider=At(host,(novel?"Content/SoundPanel/":"Sliders/")+"MasterVolumePanel/MasterVolumeSlider");
             track=Skin(slider,"Background");

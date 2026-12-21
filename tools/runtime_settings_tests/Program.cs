@@ -61,7 +61,9 @@ void TabChecks() {
     void Bind(string method, object target) =>
         typeof(SettingsPanel).GetMethod(method,BindingFlags.Static|BindingFlags.NonPublic).Invoke(null,[target]);
     TabProbe.Available=true;
+    TabProbe.PendingFonts=2;
     Reset();
+    Check("no separate launcher during transient font loss",TabProbe.Mounted==0 && NativeUiPatch.Last!="button-show");
     Tick();
     Check("one home tab and no Android launcher",TabProbe.Owner==home.transform && !TabProbe.IsStory &&
         TabProbe.Mounted==1 && NativeUiPatch.Last!="button-show");

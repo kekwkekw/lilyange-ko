@@ -21,6 +21,8 @@ internal static partial class SettingsPanel
     static DialogueOptions saved,session;
     static string request;
     static int ticks;
+    sealed class FontPending : InvalidOperationException { public FontPending():base("Missing UI font"){} }
+    static int fontWait;
     internal static bool Editing=>edit!=null;
     internal static void Apply(HarmonyLib.Harmony h)
     {
@@ -78,6 +80,7 @@ internal static partial class SettingsPanel
     }
     static void CloseView()
     {
+        fontWait=0;
         var old=tab;
         tab=null;
         visible=false;
@@ -151,14 +154,21 @@ internal static partial class SettingsPanel
                 finally { CloseView(); }
                 return;
             }
-            if(!shown) {if(visible)CloseView();return;}
+            if(!shown) {fontWait=0;if(visible)CloseView();return;}
             var owner=inHome?home.transform:inStory?story.transform:null;
             if(tab!=null && !tab.BelongsTo(owner))CloseView();
             if(!visible) {
                 try {
                     tab=new TabView();
                     tab.Mount(owner,inStory);
+                    fontWait=0;
                     visible=true;
+                } catch(FontPending) when (++fontWait<=12) {
+                    // The window can precede the first usable face. Mount has created no controls yet.
+                    tab.Dispose();
+                    tab=null;
+                    if(fontWait==1 || fontWait==10)LegacyTypography.ForgetMisses();
+                    return;
                 } catch(Exception e) { Fallback(e); }
             }
             if(tab!=null) {

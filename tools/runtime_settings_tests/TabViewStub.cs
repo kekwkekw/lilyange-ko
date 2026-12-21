@@ -33,6 +33,7 @@ namespace LilyMod
         internal static int Mounted {get;set;}
         internal static int Disposed {get;set;}
         internal static int Attempts {get;set;}
+        internal static int PendingFonts {get;set;}
         internal static void Apply(DialogueOptions options,int scope)=>SettingsPanel.TestChoice(options,scope);
     }
 
@@ -49,6 +50,7 @@ namespace LilyMod
             public void Mount(Transform owner,bool inStory)
             {
                 TabProbe.Attempts++;
+                if(TabProbe.PendingFonts>0){TabProbe.PendingFonts--;throw new FontPending();}
                 if (owner==null || !TabProbe.Available) throw new InvalidOperationException("Test host unavailable");
                 if (TabProbe.Owner!=null) throw new InvalidOperationException("Duplicate tab");
                 TabProbe.Owner=root=owner;

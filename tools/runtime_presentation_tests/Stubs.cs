@@ -11,6 +11,7 @@ namespace HarmonyLib {
  public class HarmonyMethod { public HarmonyMethod(Type t,string name){} }
  public class AccessTools {
     public static MethodInfo DeclaredMethod(Type t,string name)=>t.GetMethod(name);
+    public static MethodInfo DeclaredMethod(Type t,string name,Type[] args)=>t.GetMethod(name,args);
     public static MethodInfo PropertySetter(Type t,string name)=>t.GetProperty(name)?.SetMethod;
     public static MethodInfo Method(Type t,string name,Type[] args=null)=>t.GetMethod(name,args??[]);
  }
@@ -39,6 +40,12 @@ namespace UnityEngine {
  public enum FontStyle { Normal,Bold,Italic,BoldAndItalic }
  public enum HideFlags { HideAndDontSave }
  public class Font(string family,bool hangul) {
+    public bool Destroyed;
+    public static bool operator ==(Font a,Font b) => ReferenceEquals(a,b) ||
+        ReferenceEquals(a,null) && b.Destroyed || ReferenceEquals(b,null) && a.Destroyed;
+    public static bool operator !=(Font a,Font b)=>!(a==b);
+    public override bool Equals(object obj)=>ReferenceEquals(this,obj);
+    public override int GetHashCode()=>base.GetHashCode();
     public string name=family;
     public HideFlags hideFlags;
     public bool HasCharacter(char c)=>hangul;
