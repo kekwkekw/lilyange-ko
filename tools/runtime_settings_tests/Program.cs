@@ -11,6 +11,31 @@ var ja=ko with {DisplayLanguage="ja"};
 var home=new Il2Cpp.SettingWindowContent();
 var results=new Dictionary<string,bool>();
 void Check(string key,bool ok)=>results.Add(key,ok);
+void DialogueStyleChecks()
+{
+    var cfg=new LilyModConfig{EnableTextReadability=true,ReadabilityAlphaThreshold=.85f,
+        DialogueWindowAlpha=1,DialogueAuthorNameAlpha=-1};
+    DialogueStyle Current()=>DialogueStyle.Resolve(cfg,0f,1f);
+    Check("full window survives native zero",Current()==new DialogueStyle(1,1,false,false));
+    cfg.DialogueWindowAlpha=0;
+    Check("transparent window and name",Current()==new DialogueStyle(0,0,true,true));
+    cfg.DialogueAuthorNameAlpha=1;
+    cfg.DialogueWindowAlpha=.85f;
+    Check("85% inclusive, opaque name independent",Current()==new DialogueStyle(.85f,1,true,false));
+    cfg.DialogueWindowAlpha=.86f;
+    cfg.DialogueAuthorNameAlpha=0;
+    Check("86% native body, readable name",Current()==new DialogueStyle(.86f,0,false,true));
+    cfg.DialogueWindowAlpha=1;
+    cfg.ReadabilityAlphaThreshold=1;
+    Check("always includes 100%",Current()==new DialogueStyle(1,0,true,true));
+    cfg.EnableTextReadability=false;
+    Check("off preserves styles on both panels",Current()==new DialogueStyle(1,0,false,false));
+    cfg.EnableTextReadability=true;
+    cfg.ReadabilityAlphaThreshold=.85f;
+    cfg.DialogueWindowAlpha=cfg.DialogueAuthorNameAlpha=-1;
+    Check("default restores separate game alphas",Current()==new DialogueStyle(0,1,true,false));
+}
+DialogueStyleChecks();
 void Tick(string value=null) {
     NativeUiPatch.Response=value;
     for(int i=0;i<6;i++)SettingsPanel.Tick();

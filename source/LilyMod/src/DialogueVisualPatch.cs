@@ -27,7 +27,7 @@ namespace LilyMod
             public bool IsName;
             public bool Applied;
             public Color OriginalRgb;
-            public bool HadOriginalRgb;
+            public Color LastStyledRgb;
 
             // Optional CircleOutline / Shadow / Outline original state
             public Il2Cpp.CircleOutline CircleOutline;
@@ -50,7 +50,7 @@ namespace LilyMod
             public bool IsName;
             public bool Applied;
             public Color OriginalRgb;
-            public bool HadOriginalRgb;
+            public Color LastStyledRgb;
             public Material Material;
             public bool HasOrigFaceDilate;
             public float OrigFaceDilate;
@@ -71,7 +71,10 @@ namespace LilyMod
             public Image AuthorNamePanelBg;
             public float OrigTextPanelAlpha = 1f;
             public float OrigAuthorPanelAlpha = 1f;
-            public bool CapturedOrigAlpha;
+            // Captured after the native setter. Never substitute an overridden
+            // Image.color for the game's own opacity when the user selects Default.
+            public float NativeWindowAlpha = -1f;
+            public bool WaitingForStart;
             public readonly List<LegacyTextState> LegacyTexts = new();
             public readonly List<TmpTextState> TmpTexts = new();
         }
@@ -88,7 +91,10 @@ namespace LilyMod
             RefreshParsedColors();
             try
             {
+                PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "Start", null, nameof(PrinterStartedPostfix));
                 PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "OnEnable", null, nameof(PrinterChangedPostfix));
+                PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "OnAuthorChanged", null, nameof(PrinterChangedPostfix));
+                PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "SetWindowAlpha", Type.EmptyTypes, nameof(WindowAlphaPostfix));
                 PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "HandleVisibilityChanged", new[] { typeof(bool) }, nameof(PrinterChangedPostfix));
                 PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "SetActiveAppearance", null, nameof(PrinterChangedPostfix));
                 PatchMethod(harmony, typeof(RevealableTextPrinterPanel), "SetAuthorNameText", new[] { typeof(string) }, nameof(PrinterChangedPostfix));
@@ -114,7 +120,7 @@ namespace LilyMod
                 var method = paramTypes != null
                     ? AccessTools.Method(type, methodName, paramTypes)
                     : AccessTools.Method(type, methodName);
-                if (method == null) return;
+                if (method == null) throw new MissingMethodException(type.Name,methodName);
                 harmony.Patch(method, postfix: new HarmonyMethod(typeof(DialogueVisualPatch), postfixName));
             }
             catch (Exception ex)
@@ -141,16 +147,50 @@ namespace LilyMod
             return fallback;
         }
 
+        // OnEnable can run before Naninovel records its default text colors.
+        // Styling that early makes the printer remember our white face as its original.
+        private static void PrinterStartedPostfix(RevealableTextPrinterPanel __instance)
+        {
+            if (__instance == null) return;
+            try
+            {
+                var state = Track(__instance);
+                state.WaitingForStart = false;
+                ApplyToPrinter(state);
+            }
+            catch (Exception ex) { RuntimeModules.Fault("dialogue-start", ex); }
+        }
+
+        // The game may set alpha again after the settings panel closes and on
+        // subsequent lines. Correct only the background on the hot path.
+        private static void WindowAlphaPostfix(RevealableTextPrinterPanel __instance)
+        {
+            if (__instance == null) return;
+            try
+            {
+                var state = Track(__instance);
+                if (state.TextPanelBg == null) return;
+                var native = Clamp01(__instance.windowColor.a);
+                bool changed = Math.Abs(native - state.NativeWindowAlpha) > 0.0001f;
+                state.NativeWindowAlpha = native;
+                if (state.WaitingForStart) return;
+                float alpha = LilytransStore.Config.DialogueWindowAlpha;
+                if (alpha >= 0f) SetImageAlpha(state.TextPanelBg, Clamp01(alpha));
+                else if (changed) ApplyToPrinter(state);
+            }
+            catch (Exception ex) { RuntimeModules.Fault("dialogue-alpha", ex); }
+        }
+
         private static void PrinterChangedPostfix(RevealableTextPrinterPanel __instance)
         {
             if (__instance == null) return;
-            try { BindAndApply(__instance); } catch { }
+            try { ApplyToPrinter(Track(__instance)); } catch (Exception ex) { RuntimeModules.Fault("dialogue-style", ex); }
         }
 
         private static void PreviewPrinterPostfix(GameSettingsPreviewPrinter __instance)
         {
             if (__instance == null) return;
-            try { BindAndApply(__instance); } catch { }
+            try { ApplyToPrinter(Track(__instance)); } catch (Exception ex) { RuntimeModules.Fault("dialogue-style", ex); }
         }
 
         private static void AlphaSliderStartPostfix(GameSettingsWindowAlphaSlider __instance)
@@ -189,21 +229,20 @@ namespace LilyMod
                     expired.Add(kv.Key);
                     continue;
                 }
-                try { ApplyToPrinter(kv.Value); } catch { }
+                try { ApplyToPrinter(kv.Value); } catch (Exception ex) { RuntimeModules.Fault("dialogue-refresh", ex); }
             }
             foreach (int id in expired) Printers.Remove(id);
         }
 
-        private static void BindAndApply(Component owner)
+        private static PrinterVisualState Track(Component owner)
         {
-            if (owner == null) return;
             int id = owner.GetInstanceID();
             if (!Printers.TryGetValue(id, out var state) || state.Owner == null)
             {
                 state = DiscoverPrinterVisuals(owner);
                 Printers[id] = state;
             }
-            ApplyToPrinter(state);
+            return state;
         }
 
         private static PrinterVisualState DiscoverPrinterVisuals(Component owner)
@@ -225,7 +264,7 @@ namespace LilyMod
 
             if (state.TextPanelBg != null) state.OrigTextPanelAlpha = state.TextPanelBg.color.a;
             if (state.AuthorNamePanelBg != null) state.OrigAuthorPanelAlpha = state.AuthorNamePanelBg.color.a;
-            state.CapturedOrigAlpha = true;
+            state.WaitingForStart = owner is RevealableTextPrinterPanel;
 
             foreach (var t in root.GetComponentsInChildren<Text>(true))
             {
@@ -265,52 +304,25 @@ namespace LilyMod
 
         private static void ApplyToPrinter(PrinterVisualState state)
         {
+            if (state.WaitingForStart) return;
             var cfg = LilytransStore.Config;
-
-            // Determine effective window alpha
-            float effectiveWinAlpha;
-            if (cfg.DialogueWindowAlpha >= 0f)
-            {
-                effectiveWinAlpha = Clamp01(cfg.DialogueWindowAlpha);
-                if (state.TextPanelBg != null) SetImageAlpha(state.TextPanelBg, effectiveWinAlpha);
-            }
-            else if (_nativeSliderAlpha >= 0f)
-            {
-                effectiveWinAlpha = _nativeSliderAlpha;
-                if (state.TextPanelBg != null) SetImageAlpha(state.TextPanelBg, effectiveWinAlpha);
-            }
-            else
-            {
-                effectiveWinAlpha = state.OrigTextPanelAlpha;
-                if (state.TextPanelBg != null) SetImageAlpha(state.TextPanelBg, effectiveWinAlpha);
-            }
-
-            // Apply AuthorNamePanel alpha (follows window alpha unless explicitly overridden)
-            if (state.AuthorNamePanelBg != null)
-            {
-                float authorAlpha = cfg.DialogueAuthorNameAlpha >= 0f
-                    ? Clamp01(cfg.DialogueAuthorNameAlpha)
-                    : (cfg.DialogueWindowAlpha >= 0f
-                        ? effectiveWinAlpha
-                        : state.OrigAuthorPanelAlpha);
-                SetImageAlpha(state.AuthorNamePanelBg, authorAlpha);
-            }
-
-            // Determine whether text readability enhancement should be active
-            float threshold = Clamp01(cfg.ReadabilityAlphaThreshold);
-            bool wantReadability = cfg.EnableTextReadability && (threshold >= 0.999f || effectiveWinAlpha <= threshold);
+            float native = state.NativeWindowAlpha >= 0 ? state.NativeWindowAlpha :
+                _nativeSliderAlpha >= 0 ? _nativeSliderAlpha : state.OrigTextPanelAlpha;
+            var style = DialogueStyle.Resolve(cfg, native, state.OrigAuthorPanelAlpha);
+            SetImageAlpha(state.TextPanelBg, style.Window);
+            SetImageAlpha(state.AuthorNamePanelBg, style.Name);
 
             foreach (var lts in state.LegacyTexts)
             {
                 if (lts.Text == null) continue;
-                if (wantReadability) ApplyLegacyReadability(lts);
+                if (lts.IsName ? style.StyleName : style.StyleBody) ApplyLegacyReadability(lts);
                 else RestoreLegacyReadability(lts);
             }
 
             foreach (var tts in state.TmpTexts)
             {
                 if (tts.Text == null) continue;
-                if (wantReadability) ApplyTmpReadability(tts);
+                if (tts.IsName ? style.StyleName : style.StyleBody) ApplyTmpReadability(tts);
                 else RestoreTmpReadability(tts);
             }
         }
@@ -320,13 +332,14 @@ namespace LilyMod
             var text = lts.Text;
             var cfg = LilytransStore.Config;
 
-            if (!lts.HadOriginalRgb)
-            {
-                lts.OriginalRgb = Rgb(text.color);
-                lts.HadOriginalRgb = true;
-            }
+            // OnAuthorChanged writes the native face after the author label.
+            // Retain that face for restoration without capturing our own tint.
+            var incoming = Rgb(text.color);
+            if (!lts.Applied || incoming != lts.LastStyledRgb)
+                lts.OriginalRgb = incoming;
 
             var targetRgb = lts.IsName ? _nameColor : _messageColor;
+            lts.LastStyledRgb = Rgb(targetRgb);
             var cur = text.color;
             text.color = new Color(targetRgb.r, targetRgb.g, targetRgb.b, cur.a);
 
@@ -347,10 +360,10 @@ namespace LilyMod
                     WriteCircleDist(lts.CircleOutline, cfg.OutlineDistance);
             }
 
-            if (!styledOutline)
+            if (!styledOutline && lts.ExistingShadow is not Outline)
             {
                 if (lts.AddedOutline == null)
-                    lts.AddedOutline = text.gameObject.GetComponent<Outline>() ?? text.gameObject.AddComponent<Outline>();
+                    lts.AddedOutline = text.gameObject.AddComponent<Outline>();
                 if (lts.AddedOutline != null)
                 {
                     lts.AddedOutline.enabled = true;
@@ -371,8 +384,10 @@ namespace LilyMod
                     lts.ShadowCaptured = true;
                 }
                 lts.ExistingShadow.enabled = true;
-                lts.ExistingShadow.effectColor = new Color(0f, 0f, 0f, 0.85f);
-                lts.ExistingShadow.effectDistance = new Vector2(1.5f, -1.5f);
+                bool outline = lts.ExistingShadow is Outline;
+                lts.ExistingShadow.effectColor = outline ? _outlineColor : new Color(0f, 0f, 0f, 0.85f);
+                float d = outline && cfg.OutlineDistance > 0f ? cfg.OutlineDistance : 1.5f;
+                lts.ExistingShadow.effectDistance = new Vector2(d, -d);
             }
 
             text.SetVerticesDirty();
@@ -383,7 +398,7 @@ namespace LilyMod
         {
             if (!lts.Applied) return;
             var text = lts.Text;
-            if (lts.HadOriginalRgb)
+            if (Rgb(text.color) == lts.LastStyledRgb)
             {
                 var cur = text.color;
                 text.color = new Color(lts.OriginalRgb.r, lts.OriginalRgb.g, lts.OriginalRgb.b, cur.a);
@@ -448,12 +463,13 @@ namespace LilyMod
                 if (tts.HasOrigOutlineColor) tts.Material.SetColor("_OutlineColor", _outlineColor);
             }
 
-            if (!tts.HadOriginalRgb)
-            {
-                tts.OriginalRgb = Rgb(text.color);
-                tts.HadOriginalRgb = true;
-            }
+            // OnAuthorChanged writes the native face after the author label.
+            // Retain that face for restoration without capturing our own tint.
+            var incoming = Rgb(text.color);
+            if (!tts.Applied || incoming != tts.LastStyledRgb)
+                tts.OriginalRgb = incoming;
             var targetRgb = tts.IsName ? _nameColor : _messageColor;
+            tts.LastStyledRgb = Rgb(targetRgb);
             var cur = text.color;
             text.color = new Color(targetRgb.r, targetRgb.g, targetRgb.b, cur.a);
             RefreshTmpMesh(text);
@@ -464,10 +480,11 @@ namespace LilyMod
         {
             if (!tts.Applied) return;
             RestoreTmpMaterial(tts);
-            if (tts.Text != null && tts.HadOriginalRgb)
+            if (tts.Text != null)
             {
                 var cur = tts.Text.color;
-                tts.Text.color = new Color(tts.OriginalRgb.r, tts.OriginalRgb.g, tts.OriginalRgb.b, cur.a);
+                if (Rgb(cur) == tts.LastStyledRgb)
+                    tts.Text.color = new Color(tts.OriginalRgb.r, tts.OriginalRgb.g, tts.OriginalRgb.b, cur.a);
                 RefreshTmpMesh(tts.Text);
             }
             tts.Applied = false;

@@ -11,7 +11,7 @@ namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
-        internal const string ModVersion="0.7.1";
+        internal const string ModVersion="0.7.2";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;
@@ -32,7 +32,8 @@ namespace LilyMod
                 RuntimeModules.Start("gacha",3,Display.ApplyGacha);
                 RuntimeModules.Start("news",5,Display.ApplyNews);
                 RuntimeModules.Start("fortune",1,Display.ApplyFortune);
-                RuntimeModules.Start("dialogue",8,DialogueVisualPatch.Apply);
+                RuntimeModules.Start("dialogue",11,DialogueVisualPatch.Apply,
+                    required:["RevealableTextPrinterPanel.Start","RevealableTextPrinterPanel.SetWindowAlpha","RevealableTextPrinterPanel.OnAuthorChanged"]);
                 RuntimeModules.Start("story",4,NaninovelPatch.Apply,required:["PrintText.PrintTextAsync"]);
                 RuntimeModules.Start("story-views",10,StoryViews.Apply,required:["RevealableTextPrinterPanel.set_PrintedText","RevealableTextPrinterPanel.SetAuthorNameText","BacklogMessage.Initialize","ChoiceHandlerButton.Initialize"]);
                 RuntimeModules.Start("dialogue-settings",6,SettingsPanel.Apply);

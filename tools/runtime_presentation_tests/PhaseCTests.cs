@@ -54,6 +54,16 @@ static class PhaseCTests
         old.Apply(c);
         File.Delete(file);
 
+        // These prologue labels are independent of the already-translated lines.
+        foreach(var (prologueLabelJp,translation) in new[]{("子供","아이"),("おばちゃん","아주머니"),("村人の悲鳴","마을 사람의 비명")}) {
+            var part=new StoryPart(prologueLabelJp,Kind:"name");
+            c.DisplayLanguage="ko";
+            check(part.Render()==translation,"prologue speaker "+prologueLabelJp);
+            c.DisplayLanguage="ja";
+            check(part.Render()==prologueLabelJp,"original speaker "+prologueLabelJp);
+        }
+        old.Apply(c);
+
 // Exercise the same click handler, session and command parser as Android.
         var printer=new GameSettingsPreviewPrinter();
         var graphic=printer.revealableText;

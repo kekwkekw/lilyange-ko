@@ -3,6 +3,20 @@ using System.Text.Json.Nodes;
 
 namespace LilyMod;
 
+// The background and text style must agree even when just one panel is transparent.
+internal readonly record struct DialogueStyle(float Window,float Name,bool StyleBody,bool StyleName)
+{
+    internal static DialogueStyle Resolve(LilyModConfig cfg,float nativeWindow,float nativeName)
+    {
+        float window=Math.Clamp(cfg.DialogueWindowAlpha>=0 ? cfg.DialogueWindowAlpha : nativeWindow,0f,1f);
+        float name=Math.Clamp(cfg.DialogueAuthorNameAlpha>=0 ? cfg.DialogueAuthorNameAlpha :
+            cfg.DialogueWindowAlpha>=0 ? window : nativeName,0f,1f);
+        float threshold=Math.Clamp(cfg.ReadabilityAlphaThreshold,0f,1f);
+        bool Style(float alpha)=>cfg.EnableTextReadability && (threshold>=.999f || alpha<=threshold);
+        return new(window,name,Style(window),Style(name));
+    }
+}
+
 internal sealed record DialogueOptions(string DisplayLanguage,string LegacyFontMode,float DialogueWindowAlpha,
     float DialogueAuthorNameAlpha,bool EnableTextReadability,float ReadabilityAlphaThreshold)
 {
