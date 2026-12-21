@@ -9,7 +9,7 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from lily_cdn import ingest,verified_master,write,read,rows,jsonlines,load_authoring,binding_source,norm,withheld_sources
+from lily_cdn import ingest,verified_master,write,read,rows,jsonlines,load_authoring,binding_source,norm,ReviewIndex
 from connect_existing_translations import connect
 from observed_text_routes import expand,eligible_records
 
@@ -43,14 +43,15 @@ def main():
         _,entries=load_authoring(a.root)
         connected={(b['endpoint'],norm(b['path']),binding_source(a.root,b,entries[b['entry_id']][1]))
                    for b in read(a.root/'bindings/runtime.json')['bindings'] if b['kind']=='api'}
-        patterns=compile_patterns(a.root,entries);remaining=[];held=withheld_sources(a.root)
+        patterns=compile_patterns(a.root,entries);remaining=[];review=ReviewIndex(a.root)
         for row in rows(a.out/'pending.jsonl'):
             if (row['endpoint'],norm(row['path']),row['source_jp']) in connected:continue
             value=row['source_jp'].translate(str.maketrans('０１２３４５６７８９','0123456789'))
             if any(t['endpoint'] in (row['endpoint'],'*') and norm(row['path']) in [norm(p) for p in t['paths']]
                    and re.fullmatch(t['source_regex'],value) for t in patterns):continue
-            row['requires_translation_review']=row['source_sha256'] not in held and bool(JP.search(row['source_jp']))
-            if row['source_sha256'] in held:row['reason']='withheld_source'
+            reason=review.reason(row['source_sha256'])
+            row['requires_translation_review']=not reason and bool(JP.search(row['source_jp']))
+            if reason:row['reason']=reason
             elif not JP.search(row['source_jp']):row['reason']='no_japanese_text'
             remaining.append(row)
         jsonlines(a.out/'remaining_pending.jsonl',remaining)

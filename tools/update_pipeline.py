@@ -18,6 +18,7 @@ def inventory(root):
 
 def queue(root, delta, out):
     """Keep all route contexts, but request translation only once per exact source."""
+    registry=c.ReviewIndex(root)
     terms=c.ko_terms.Terms(root)
     terms.export(out)
     frozen=root/'policy/HOLD_POLICY_FROZEN.md'
@@ -34,14 +35,18 @@ def queue(root, delta, out):
     path = delta/'remaining_pending.jsonl'
     for row in c.rows(path) if path.exists() else []:
         sha = row['source_sha256']; reason = row['reason']
-        if sha in dispositions and dispositions[sha]!='resolved_existing_translation': reason = dispositions[sha]
+        exclusion = registry.reason(sha)
+        if exclusion:
+            reason = exclusion
+        elif sha in dispositions and dispositions[sha]!='resolved_existing_translation':
+            reason = dispositions[sha]
         counts[reason] += 1
         group = groups.setdefault(sha, {'source_sha256': sha, 'source_jp': row['source_jp'],
             'requires_translation_review': False,
             'reasons': [], 'contexts': []})
         parked = reason in ('needs_formula_evidence', 'parked_placeholder',
                             'parked_test_named_script', 'reference_archive',
-                            'community_reference', 'withheld_source')
+                            'community_reference', 'withheld_source', 'reference_only')
         group['requires_translation_review'] |= bool(row.get('requires_translation_review', False)) and not parked
         if reason not in group['reasons']: group['reasons'].append(reason)
         group['contexts'].append({k:v for k,v in row.items() if k not in ('source_jp','source_sha256')})
@@ -56,7 +61,7 @@ def queue(root, delta, out):
     for row in scenarios:
         row['disposition']=scenario_dispositions.get((row['script'],row['key'],row['source_sha256']),'needs_position_review')
     c.jsonlines(out/'scenario_review.jsonl',scenarios)
-    return {'unique_pending_sources':len(values), 'translation_units':sum(x['requires_translation_review'] for x in values),
+    return {'review':registry.counts, 'unique_pending_sources':len(values), 'translation_units':sum(x['requires_translation_review'] for x in values),
             'scenario_positions':len(scenarios),
             'scenario_dispositions':dict(Counter(x['disposition'] for x in scenarios)),
             'pending_route_reasons':dict(counts)}

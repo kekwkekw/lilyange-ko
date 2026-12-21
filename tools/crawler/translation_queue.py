@@ -97,7 +97,7 @@ def run(root, local, official, dest):
     memory = defaultdict(set)
     displayed = defaultdict(set)
     story = defaultdict(set)
-    held = cdn.withheld_sources(root)
+    registry = cdn.ReviewIndex(root)
     trusted = ko_terms.approved_pairs(root)
     terms = ko_terms.Terms(root)
     hold = {
@@ -132,6 +132,7 @@ def run(root, local, official, dest):
     queue = defaultdict(dict)
     routing = []
     review = []
+    references = []
     unseen = []
     sourceaudit = []
     allowed = {
@@ -168,7 +169,12 @@ def run(root, local, official, dest):
             stats[status] += 1
             sourceaudit.append([origin, cat, ep, path, h, status])
 
-        if h in held or (h in hold and hold[h] != "resolved_existing_translation"):
+        if h in registry.references:
+            # The handoff needs the identity and reason, not the capture payload.
+            references.append(dict(source_sha256=h, category=cat, origin_type=origin,
+                                   reason=hold.get(h, "reference_only")))
+            return record("reference_only")
+        if h in registry.withheld or (h in hold and hold[h] != "resolved_existing_translation"):
             review.append(dict(row, origin_type=origin, reason=hold.get(h, "withheld")))
             return record("held")
         if is_story:
@@ -447,10 +453,12 @@ def run(root, local, official, dest):
             ],
         )
     emit(dest / "review.jsonl", review)
+    emit(dest / "reference_only.jsonl", references)
     emit(dest / "reuse_path.jsonl", routing)
     emit(dest / "field_review.jsonl", unseen)
     emit(dest / "coverage.jsonl", sourceaudit)
     report = dict(
+        review=registry.counts,
         counts=stats,
         new_fields=[[*k, v] for k, v in fields.most_common()],
         queue={k: Counter(x["category"] for x in v.values()) for k, v in queue.items()},

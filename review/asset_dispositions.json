@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date_kst": "2026-12-03",
+  "date_kst": "2026-12-22",
   "authority": "Operational triage; frozen HOLD policy unchanged; only resolutions file changes publication",
   "units": [
     {
@@ -52,9 +52,15 @@
       "source_sha256s": [
         "92d61429f2045fa991a4ffcb1bb1d1cf7db638c2f83393901457fcdc55f22677"
       ],
-      "disposition": "needs_formula_evidence",
-      "reason": "Operator/parenthesis or numeric order malformed in original; no invented gameplay formula.",
-      "publication_changed": false
+      "disposition": "resolved_existing_translation",
+      "reason": "Approved neighboring levels agree with the observed effect coefficients.",
+      "publication_changed": true,
+      "previous_disposition": {
+        "disposition": "needs_formula_evidence",
+        "reason": "Operator/parenthesis or numeric order malformed in original; no invented gameplay formula.",
+        "publication_changed": false
+      },
+      "resolution_id": "hold-finalization-20261222"
     },
     {
       "unit_id": "01bc0a8da49f7bbb4bc0c75cf2ec8948ed753cad0b096f043ab3c1dffaa6363d",
@@ -67,9 +73,15 @@
       "source_sha256s": [
         "8eff82891910d387374c53f7dd860cee6efe0cc9eab6bd20a7227b6aee0a7e6a"
       ],
-      "disposition": "needs_formula_evidence",
-      "reason": "Operator/parenthesis or numeric order malformed in original; no invented gameplay formula.",
-      "publication_changed": false
+      "disposition": "resolved_existing_translation",
+      "reason": "Approved neighboring levels agree with the observed effect coefficients.",
+      "publication_changed": true,
+      "previous_disposition": {
+        "disposition": "needs_formula_evidence",
+        "reason": "Operator/parenthesis or numeric order malformed in original; no invented gameplay formula.",
+        "publication_changed": false
+      },
+      "resolution_id": "hold-finalization-20261222"
     },
     {
       "unit_id": "dd3c7d273ddf6bf9e72534325dd96c253b471050f5518164e90097b72ac0d977",

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "115181f659c1f3262ac8da669f042cf5f25cd16aaef26327a1f5d99f5e53f686",
+      "source_jp": "ルナストライク前、自身の攻撃+35％、対象の防御-20％。\nどちらも2ターン継続。\n敵に自身の攻撃170％分のダメージ。\n自身の攻撃×攻撃耐性×160％の直接追加ダメージ×2回。\n自身の攻撃×会心率160)％の直接追加ダメージ×2回。\n※直接ダメージ：対象の攻撃耐性を無視して攻撃する。\n[クールタイム：30ターン]",
+      "source_sha256": "92d61429f2045fa991a4ffcb1bb1d1cf7db638c2f83393901457fcdc55f22677",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:14021/level:3/effect_description"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신의 공격+35％, 대상의 방어-20％.\n모두 2턴 지속.\n적에게 자신의 공격 170％만큼의 피해.\n자신의 공격×공격 내성×160％만큼의 직접 추가 피해×2회.\n자신의 공격×치명률×160％만큼의 직접 추가 피해×2회.\n※직접 피해: 대상의 공격 내성을 무시하고 공격한다.\n[쿨타임: 30턴]",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "hold-finalization-20261222"
+      ],
+      "observation_refs": [
+        "918026153aa70647a6ace3192dfa893fdc810703586d8a19b343d58dad631414"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "35",
+          "20",
+          "2",
+          "170",
+          "160",
+          "2",
+          "160",
+          "2",
+          "30"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      }
+    },
+    {
+      "entry_id": "106911c394f27015cf42b93278c2e6946a3526f6fa68c86ec094cc1646f3a793",
+      "source_jp": "被ダメージ前、自身の防御+9%。7ターン継続。重複可。\n自身の攻撃×5.2防御%の反撃。\n味方の生存人数が6人以上の場合、自身の防御7%分、自身の体力を回復。",
+      "source_sha256": "8eff82891910d387374c53f7dd860cee6efe0cc9eab6bd20a7227b6aee0a7e6a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ability:16042/level:8/effect_description"
+      ],
+      "translation_ko": "피해를 받기 전, 자신의 방어력 +9%. 7턴 지속. 중첩 가능.\n자신의 공격력×방어력×5.2%의 반격.\n생존한 아군이 6명 이상일 경우, 자신의 방어력 7%만큼 자신의 체력을 회복.",
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "hold-finalization-20261222"
+      ],
+      "observation_refs": [
+        "2575a1880c173b33d64d8d2c6b46bb31818f1cfda8860d92aaf12a055cb59115"
+      ],
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "9",
+          "7",
+          "5.2",
+          "6",
+          "7"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      }
+    }
+  ]
+}

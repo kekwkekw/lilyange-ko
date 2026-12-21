@@ -34,7 +34,7 @@ def run(root, text, results, out, field):
     if not terms.rules:
         raise ValueError('Missing Korean terminology policy')
     units={}
-    held=c.withheld_sources(root)
+    held=c.ReviewIndex(root).excluded
     for path in sorted((text/'01_translate').glob('*.jsonl')):
         for row in c.rows(path):
             uid=row['unit_id']

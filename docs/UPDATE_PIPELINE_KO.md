@@ -23,7 +23,20 @@ python tools/update_pipeline.py prepare --root . --master D:/runs/latest/hybrid/
 | `scenario_review.jsonl` | 정확한 스크립트·위치·원문 해시의 확인 대기 |
 | `delta/` | 기존 importer의 상세 재사용·경로 연결 결과 |
 
-큐가 비어도 입력에 없는 자산까지 번역 완료라는 뜻은 아니다. 수식 근거 대기와 테스트/참고 자료는 별도 분류로 남는다. `review/asset_dispositions.json`은 운영상 분류이며 동결 HOLD 정책이나 게시 결정을 대신하지 않는다.
+## 보류와 참고 자료 집계
+
+현행 검수 단위 수는 배포 `manifest.json`, 업데이트 `report.json`, 크롤러의 `report.json`과 텍스트 인계 `SUMMARY.json`의 `review`에서 확인한다.
+
+| 필드 | 정본 | 집계 대상 |
+|---|---|---|
+| `review.withheld_units` | `review/withheld_units.jsonl` | 현재 보류 중인 검수 단위 |
+| `review.reference_units` | `review/reference_units.jsonl` | 참고용으로 보관한 검수 단위 |
+
+두 목록은 단위 ID 기준으로 분리한다. 검수 당시의 `review_required`와 과거 `stage_b*`의 수치는 이력으로 보존한다. 보류와 참고 자료를 더하거나 관측 횟수, 대기 경로 수, 시나리오 위치 수와 합산하지 않는다. 큐가 비어도 입력 밖의 자산까지 번역을 확인한 것은 아니다.
+
+두 목록 모두 `review/source_decisions.jsonl`의 연결을 따라 자동 재사용과 번역 대기열에서 제외한다. 한 원문에 두 종류의 단위가 함께 있으면 관측 사유는 현재 보류를 우선한다. 참고 자료를 다시 관측하면 `reference_only`로 집계하고 크롤러는 `reference_only.jsonl`에 원문 해시와 분류를 기록한다. 일반 화면 노출이나 새 공식 근거가 확인되면 원문과 해당 경로를 다시 대조한다.
+
+검수 결정을 바꿀 때는 기존 단위와 판정 근거를 보존하고 연결된 원문 상태, `review/asset_dispositions.json` 분류 및 `authoring/manifest.json`의 두 집계 필드를 함께 갱신한다. 빌드는 목록과 집계가 일치하는지 확인한다. [12월 22일 분류와 스킬 해제 근거](REVIEW_20261222_KO.md)를 참고한다.
 
 새 번역은 [공통 번역 기준](../policy/terminology_ko.json)을 적용해 `authoring/ko/` 및 필요한 bindings에 반영한다. 원문 키·수치·태그를 보존한다. candidate를 직접 편집했다면 생성 계획을 재사용하지 말고 정본에 승인 변경을 반영한 뒤 새 출력 폴더로 prepare한다. 입력 없이 실행하면 현재 정본만 빌드할 수 있다.
 

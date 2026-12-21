@@ -86,6 +86,21 @@ class AuthoringTest(unittest.TestCase):
   c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'held-unit'}]);c.jsonlines(self.root/'review/source_decisions.jsonl',[{'source_sha256':self.entry['source_sha256'],'unit_ids':['held-unit']}])
   result=connect(self.root,self.base/'routes',True)
   self.assertEqual(result['new_bindings'],0);self.assertEqual(result['pending_reasons'],{'withheld_source':1})
+ def test_reference_is_not_an_active_hold_or_a_reuse_source(self):
+  self.prepare_display_route()
+  c.jsonlines(self.root/'review/reference_units.jsonl',[{'id':'ref'}])
+  c.jsonlines(self.root/'review/source_decisions.jsonl',[
+      {'source_sha256':self.entry['source_sha256'],'unit_ids':['ref'],'status':'reference_only'}])
+  result=connect(self.root,self.base/'routes',True)
+  self.assertEqual(result['pending_reasons'],{'reference_only':1})
+  self.assertEqual(result['new_bindings'],0)
+  self.assertNotIn(self.entry['source_jp'],c.ko_terms.approved_pairs(self.root))
+  c.compile_cdn(self.root,self.base/'out')
+  self.assertEqual(c.read(self.base/'out/manifest.json')['review'],{'withheld_units':0,'reference_units':1})
+  c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'ref'}])
+  with self.assertRaisesRegex(ValueError,'both withheld and reference'):
+   c.ReviewIndex(self.root)
+
  def test_conflicting_display_translations_are_not_selected_by_order(self):
   self.prepare_display_route();e=copy.deepcopy(self.entry);e.update(entry_id='two',translation_ko='다른 의미')
   c.write(self.root/self.rel,{'entries':[self.entry,e]});result=connect(self.root,self.base/'routes')

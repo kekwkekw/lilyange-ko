@@ -24,7 +24,7 @@ def approved_pairs(root):
     """Use the same authority for crawler hints, names and sample selection."""
     import lily_cdn
     _,entries=lily_cdn.load_authoring(root)
-    held=lily_cdn.withheld_sources(root)
+    held=lily_cdn.ReviewIndex(root).excluded
     ids=allowed_ids(entries,held)
     terms=Terms(root)
     trusted={}

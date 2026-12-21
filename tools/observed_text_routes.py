@@ -26,8 +26,8 @@ def eligible_records(root,records):
 
 def approved_index(root,entries):
     import lily_cdn as c
-    held=c.withheld_sources(root);index=defaultdict(list)
-    eligible=c.ko_terms.allowed_ids(entries,held)
+    review=c.ReviewIndex(root);index=defaultdict(list)
+    eligible=c.ko_terms.allowed_ids(entries,review.excluded)
     for key,(rel,e) in entries.items():
         if key in eligible:
             index[e['source_jp']].append((rel,e))
@@ -35,7 +35,7 @@ def approved_index(root,entries):
         options=index.get(source,[])
         if not options or len({e['translation_ko'] for _,e in options})!=1:return None
         return min(options,key=lambda x:(x[0],x[1]['entry_id']))
-    return index,choose,held
+    return index,choose,review
 
 def numeric_bases(index,choose):
     """Learn a title stem from an approved stem or agreeing numbered translations."""
@@ -59,7 +59,7 @@ def numeric_bases(index,choose):
 
 def expand(root,out,records,apply=False):
     import lily_cdn as c
-    config,entries=c.load_authoring(root);index,choose,held=approved_index(root,entries)
+    config,entries=c.load_authoring(root);index,choose,review=approved_index(root,entries)
     all_records=records;records=eligible_records(root,records)
     policy_path=root/'policy/observed_text_fields.json'
     if not policy_path.exists():return {'new_bindings':0,'new_patterns':0}
@@ -72,7 +72,7 @@ def expand(root,out,records,apply=False):
         if b.get('composition'):
             spec=b['composition'];jp+=spec['separator']+compositions[spec['rule']]['source_suffix']
         present.add((b['endpoint'],c.norm(b['path']),jp))
-    additions=[];seen=set();pending=[];counts=Counter()
+    additions=[];seen=set();pending=[];references=[];counts=Counter()
     patterns=c.read(root/'authoring/ko/ui/patterns.json');pids={p['id'] for p in patterns}
     new_patterns=[];find_base=numeric_bases(index,choose)
     generic=c.read(root/'policy/common_text_patterns.json')['patterns']
@@ -80,7 +80,11 @@ def expand(root,out,records,apply=False):
         ep=r.get('endpoint','');path=c.norm(r.get('path_pattern',''));jp=r['source_jp'];key=(ep,path,jp)
         if (ep,path) not in observed or key in seen:continue
         seen.add(key)
-        if c.digest(jp.encode()) in held:pending.append({'record_id':r['record_id'],'reason':'withheld_source'});continue
+        reason=review.reason(c.digest(jp.encode()))
+        if reason:
+            target=references if reason=='reference_only' else pending
+            target.append({'record_id':r['record_id'],'reason':reason})
+            continue
         # Exact reuse requires agreement across all publishable authoring contexts.
         option=choose(jp);composition=None;mode='exact_reuse'
         if not option and path.endswith('.description') and 'equipment' in path:
@@ -117,13 +121,15 @@ def expand(root,out,records,apply=False):
         c.write(root/'authoring/ko/ui/patterns.json',patterns+new_patterns)
     c.write(out/'observed_bindings.json',additions);c.write(out/'common_patterns.json',new_patterns)
     c.jsonlines(out/'withheld_observations.jsonl',pending)
+    c.jsonlines(out/'reference_observations.jsonl',references)
     report={'applied':apply,'new_bindings':len(additions),'binding_kinds':dict(counts),'new_patterns':len(new_patterns),
-        'excluded_observation_rows':len(all_records)-len(records),'withheld_observations':len(pending)}
+        'excluded_observation_rows':len(all_records)-len(records),'withheld_observations':len(pending),
+        'reference_observations':len(references)}
     c.write(out/'observed_report.json',report);return report
 
 def compile_patterns(root,entries):
     import lily_cdn as c
-    held=c.withheld_sources(root)
+    held=c.ReviewIndex(root).excluded
     blocked={e['source_jp'] for _,e in entries.values() if e['source_sha256'] in held}
     catalog=root/'catalog/observations.jsonl'
     if catalog.exists():blocked.update(r['source_jp'] for r in c.rows(catalog) if c.digest(r['source_jp'].encode()) in held)

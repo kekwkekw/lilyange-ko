@@ -202,12 +202,45 @@ def load_authoring(root):
             entries[e['entry_id']]=(rel,e)
     return config,entries
 
+class ReviewIndex:
+    """Count review units once. A reconstructed source can contain several units."""
+    def __init__(self,root):
+        directory=Path(root)/'review'
+        def unit_ids(name):
+            path=directory/name
+            ids=[r['id'] for r in rows(path)] if path.exists() else []
+            if len(ids)!=len(set(ids)):raise ValueError('Duplicate unit in '+name)
+            return set(ids)
+        held=unit_ids('withheld_units.jsonl')
+        refs=unit_ids('reference_units.jsonl')
+        if held & refs:raise ValueError('A unit cannot be both withheld and reference-only')
+        self.counts={'withheld_units':len(held),'reference_units':len(refs)}
+        self.withheld=set()
+        self.references=set()
+        decisions=directory/'source_decisions.jsonl'
+        linked=set()
+        for row in rows(decisions) if decisions.exists() else ():
+            units=set(row.get('unit_ids',[]))
+            sid=row['source_sha256']
+            if units & held:self.withheld.add(sid)
+            if units & refs:self.references.add(sid)
+            linked.update(units & held)
+            linked.update(units & refs)
+            if row.get('status')=='reference_only' and not (units & refs):
+                raise ValueError('Reference decision missing its review unit')
+        if (held | refs) - linked:raise ValueError('Review unit missing its source decision')
+        # An active hold has priority when a source also contains a reference unit.
+        self.references.difference_update(self.withheld)
+        self.excluded=self.withheld | self.references
+
+    def reason(self,sid):
+        if sid in self.withheld:return 'withheld_source'
+        if sid in self.references:return 'reference_only'
+        return None
+
 def withheld_sources(root):
-    """Do not expand previously withheld review units onto additional paths."""
-    units=Path(root)/'review/withheld_units.jsonl';decisions=Path(root)/'review/source_decisions.jsonl'
-    if not units.exists() or not decisions.exists():return set()
-    ids={r['id'] for r in rows(units)}
-    return {r['source_sha256'] for r in rows(decisions) if ids.intersection(r.get('unit_ids',[]))}
+    """Active holds only. For publication and reuse use ReviewIndex(root).excluded."""
+    return ReviewIndex(root).withheld
 
 def binding_source(root,b,e):
     source=e['source_jp']
@@ -220,7 +253,11 @@ def compile_cdn(root,out):
     root=Path(root).resolve();out=Path(out).resolve()
     if out.exists():raise ValueError('Output must be a new directory')
     config,entries=load_authoring(root);layout=read(root/'bindings/runtime_layout.json');manifest=copy.deepcopy(layout['base_manifest'])
-    ui={};names={};api={};used=set();held=withheld_sources(root)
+    review=ReviewIndex(root)
+    for field,count in review.counts.items():
+        if config.get(field,count)!=count:raise ValueError('Stale authoring count: '+field)
+    manifest['review']=review.counts
+    ui={};names={};api={};used=set();held=review.excluded
     def insert(mapping,jp,ko):
         if jp in mapping and mapping[jp]!=ko:raise ValueError('Unrepresentable context collision: '+jp[:70])
         mapping[jp]=ko
@@ -274,10 +311,10 @@ def compile_cdn(root,out):
     from lily_display import compile_display
     inputs.extend(compile_display(root,out,manifest,held))
     inputs.extend(p for p in (root/'policy').rglob('*') if p.is_file() and p not in inputs)
-    inputs.extend(root/p for p in ('authoring/ko/ui/compositions.json','catalog/observations.jsonl','review/source_decisions.jsonl','review/withheld_units.jsonl') if (root/p).exists())
+    inputs.extend(root/p for p in ('authoring/ko/ui/compositions.json','catalog/observations.jsonl','review/source_decisions.jsonl','review/withheld_units.jsonl','review/reference_units.jsonl') if (root/p).exists())
     manifest['authoring']={'schema':1,'input_digest':fingerprint_inputs(root,inputs),'entries':len(entries),'bindings':len(read(root/'bindings/runtime.json')['bindings']),'runtime_contract':1}
     write(out/'manifest.json',manifest)
-    return {'ok':True,'entries':len(entries),'used_entries':len(used),'scenario_scripts':len(index),'manifest_sha256':digest((out/'manifest.json').read_bytes())}
+    return {'ok':True,'entries':len(entries),'used_entries':len(used),'scenario_scripts':len(index),'review':review.counts,'manifest_sha256':digest((out/'manifest.json').read_bytes())}
 
 def ingest(root,master,out,apply_reuse=False):
     """Crawler adapter. Stage new/revised sources; attach exact reuse only to known schemas."""
@@ -287,8 +324,8 @@ def ingest(root,master,out,apply_reuse=False):
     records=[r for r in records if not private_record(r)]
     schema=defaultdict(set)
     for ep,p,cat in read(root/'policy/field_roles.json'):schema[(ep,norm(p))].add(cat)
-    bindings=read(root/'bindings/runtime.json');present=set();lookup=defaultdict(list);withheld=withheld_sources(root)
-    eligible=ko_terms.allowed_ids(entries,withheld)
+    bindings=read(root/'bindings/runtime.json');present=set();lookup=defaultdict(list);review=ReviewIndex(root)
+    eligible=ko_terms.allowed_ids(entries,review.excluded)
     for key,(rel,e) in entries.items():
         if key in eligible:lookup[e['source_sha256']].append((rel,e))
     for b in bindings['bindings']:
@@ -304,7 +341,7 @@ def ingest(root,master,out,apply_reuse=False):
         options=[(rel,e) for rel,e in lookup[sid] if e['field_role']==role and f'/{domain}/' in rel]
         if (ep,path) in schema and r['category'] in schema[(ep,path)] and options and len({e['translation_ko'] for _,e in options})==1:
             rel,e=sorted(options,key=lambda x:x[1]['entry_id'])[0];additions.append({'kind':'api','endpoint':ep,'path':path,'entry_id':e['entry_id'],'authoring_file':rel,'evidence_level':'observed_raw','observation_ref':r['record_id']})
-        else:pending.append({'record_id':r['record_id'],'entity_id':r['entity_id'],'category':r['category'],'endpoint':ep,'path':path,'source_jp':r['source_jp'],'source_sha256':sid,'reason':'new_schema' if (ep,path) not in schema else 'translation_or_context_review'})
+        else:pending.append({'record_id':r['record_id'],'entity_id':r['entity_id'],'category':r['category'],'endpoint':ep,'path':path,'source_jp':r['source_jp'],'source_sha256':sid,'reason':review.reason(sid) or ('new_schema' if (ep,path) not in schema else 'translation_or_context_review')})
     out.mkdir(parents=True,exist_ok=True);jsonlines(out/'pending.jsonl',pending);write(out/'reusable_bindings.json',additions)
     # Scenarios require raw command/guard identity. Never substitute by source string.
     scenario_layout=read(root/'bindings/scenarios.json');scenario_pending=[];docs={}
@@ -325,7 +362,7 @@ def ingest(root,master,out,apply_reuse=False):
         jsonlines(catalog,observations)
         bindings['bindings'].extend(additions);write(root/'bindings/runtime.json',bindings)
         config['binding_count']=len(bindings['bindings']);write(root/'authoring/manifest.json',config)
-    report={'reusable_bindings':len(additions),'pending_sources':len(pending),'scenario_pending':len(scenario_pending),'excluded_private_rows':private_count,'applied':apply_reuse,'master_manifest_sha256':digest((Path(master)/'manifest.json').read_bytes())};write(out/'report.json',report);return report
+    report={'review':review.counts,'reusable_bindings':len(additions),'pending_sources':len(pending),'scenario_pending':len(scenario_pending),'excluded_private_rows':private_count,'applied':apply_reuse,'master_manifest_sha256':digest((Path(master)/'manifest.json').read_bytes())};write(out/'report.json',report);return report
 
 def build_with_gacha(root,out,captures):
     """Resolve matching A90 receipts once and keep the reviewed tree independently rebuildable."""

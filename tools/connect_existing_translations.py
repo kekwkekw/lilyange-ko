@@ -15,8 +15,8 @@ def connect(root,out,apply=False,extra_observations=None):
     for o in extra_observations or []:
         if o['category']!='scenarios' and o['record_id'] not in known:
             observations.append(c.recover_record(o,None,{},{}));known.add(o['record_id'])
-    held=c.withheld_sources(root);by_source=defaultdict(list)
-    eligible=c.ko_terms.allowed_ids(entries,held)
+    review=c.ReviewIndex(root);by_source=defaultdict(list)
+    eligible=c.ko_terms.allowed_ids(entries,review.excluded)
     for rel,e in entries.values():
         if e['publication']=='publish' and e['review_status'] in ('accepted','project_provisional','published_baseline'):
             by_source[e['source_sha256']].append((rel,e))
@@ -32,7 +32,7 @@ def connect(root,out,apply=False,extra_observations=None):
             if 'path' in s and c.norm(o.get('path_pattern',''))!=s['path']:continue
             if 'info_types' in s and o.get('info_type') not in s['info_types']:continue
             jp=o['source_jp'];sid=c.digest(jp.encode())
-            if sid in held:options=[];reason='withheld_source'
+            if sid in review.excluded:options=[];reason=review.reason(sid)
             else:
                 all_options=by_source[sid]
                 options=[(rel,e) for rel,e in all_options if e['entry_id'] in eligible and rel.split('/')[3] in s['domains'] and e['field_role'] in s['roles']]

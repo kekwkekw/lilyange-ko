@@ -57,6 +57,22 @@ class UpdateTest(unittest.TestCase):
         u.queue(self.root,delta,self.run)
         self.assertEqual([x['source_sha256'] for x in c.rows(self.run/'translation_queue.jsonl')],['a'])
 
+    def test_reference_units_and_active_holds_are_not_observation_counts(self):
+        delta=self.run/'delta'
+        c.jsonlines(self.root/'review/reference_units.jsonl',[{'id':'ref'}])
+        c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'live'}])
+        c.jsonlines(self.root/'review/source_decisions.jsonl',[
+            {'source_sha256':'a','unit_ids':['ref'],'status':'reference_only'},
+            {'source_sha256':'b','unit_ids':['ref','live']}])
+        c.jsonlines(delta/'remaining_pending.jsonl',[
+            {'source_sha256':s,'source_jp':s,'reason':'review','requires_translation_review':True}
+            for s in ('a','a','b','c')])
+        report=u.queue(self.root,delta,self.run)
+        self.assertEqual(report['review'],{'withheld_units':1,'reference_units':1})
+        self.assertEqual(report['pending_route_reasons'],{'reference_only':2,'withheld_source':1,'review':1})
+        self.assertEqual(c.withheld_sources(self.root),{'b'})
+        self.assertEqual([x['source_sha256'] for x in c.rows(self.run/'translation_queue.jsonl')],['c'])
+
     def test_crawler_identity_survives_catalog_import(self):
         row={'record_id':'test','achievement_id':101,'badge_id':202,'source_jp':'称号'}
         result=c.recover_record(row,None,{}, {})

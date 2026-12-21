@@ -26,7 +26,8 @@ def run(root, loc, official, draft, out):
     policy = ko_terms.Terms(root)
     policy.export(memory)
     trusted = ko_terms.approved_pairs(root)
-    held = cdn.withheld_sources(root)
+    registry = cdn.ReviewIndex(root)
+    held = registry.excluded
     names = {jp:ko for jp,ko in read(core / "names.json").items()
              if cdn.digest(jp.encode()) not in held and policy.names.get(jp,trusted.get(jp))==ko}
     boost = defaultdict(set)
@@ -188,6 +189,8 @@ def run(root, loc, official, draft, out):
     emit(review / "path_reuse.jsonl", routes)
     for name in ["field_review.jsonl", "review.jsonl", "report.json"]:
         shutil.copy2(draft / name, review / name)
+    if (draft / "reference_only.jsonl").exists():
+        shutil.copy2(draft / "reference_only.jsonl", memory / "reference_only.jsonl")
     ordered = defaultdict(list)
     scene_ids = {sn for sn, _ in sources}
     for x in iterrows(loc / "scenarios/positions.jsonl"):
@@ -248,6 +251,7 @@ def run(root, loc, official, draft, out):
             )
     emit(memory / "official_news_reference.jsonl", sorted(news, key=lambda a: a["id"]))
     report = dict(
+        review=registry.counts,
         units=len(ids),
         unique_sources=len(set(x["source_jp"] for x in allunits)),
         groups={k: len(v) for k, v in sorted(groups.items())},
