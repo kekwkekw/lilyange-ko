@@ -618,7 +618,14 @@ namespace LilyMod
             if (source==null || !Scoped.TryGetValue(source.name,out var candidates)) return;
             foreach (var entry in candidates)
             {
-                if (!MatchesSource(entry,source) || !MatchesSuffix(image.transform,entry.PathSuffix)) continue;
+                if (!MatchesSource(entry,source)) continue;
+                if (!MatchesSuffix(image.transform,entry.PathSuffix)) {
+                    // The same four-letter prefab is also instantiated outside Arena.
+                    // Only permit this exact local hierarchy. The group check below
+                    // still requires every sibling, original sprite name and size.
+                    if (!PresentationRules.SharedBattleStart(entry.PathSuffix,entry.Name,entry.GroupSize)
+                        || !MatchesSuffix(image.transform,"Battle_Start_UI/"+entry.Name)) continue;
+                }
                 if (entry.GroupSize==1)
                 {
                     var replacement=TranslateSprite(source,entry.Key);

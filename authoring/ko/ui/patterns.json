@@ -1357,5 +1357,292 @@
     "source_regex": "^必要なファイルをダウンロードしますか？\\n合計サイズ：[ \\u3000]*([0-9]{1,9}(?:[.,][0-9]{1,3})?[ \\u00A0]*(?:MB|GB))\\n\\nWi-Fi環境でのダウンロードを推奨します。\\n通信環境によっては時間がかかる場合があります。$",
     "ko_format": "필요한 파일을 다운로드할까요?\n전체 크기 {0}\n\nWi-Fi 환경에서 다운로드하는 것을 권장합니다.\n통신 환경에 따라 시간이 걸릴 수 있습니다.",
     "evidence": "A90 1.6.121 title confirmation 11.68 MB; APK size formats MB/GB. Preserve the displayed amount and unit."
+  },
+  {
+    "id": "ui_a90_skip",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})回スキップします$",
+    "ko_format": "{0}회 스킵합니다",
+    "evidence": "Published UI format {0}回スキップします"
+  },
+  {
+    "id": "ui_a90_skip_cost",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^スタミナを消費して([0-9０-９]{1,9})回スキップします$",
+    "ko_format": "스태미나를 소비해 {0}회 스킵합니다",
+    "evidence": "Published UI format スタミナを消費して{0}回スキップします"
+  },
+  {
+    "id": "ui_a90_stamina",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})個使用でスタミナを([0-9０-９]{1,9})回復$",
+    "ko_format": "{0}개 사용 시 스태미나 {1} 회복",
+    "evidence": "Published UI format {0}個使用でスタミナを{1}回復"
+  },
+  {
+    "id": "ui_a90_tries",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})個使用で挑戦回数を([0-9０-９]{1,9})回復$",
+    "ko_format": "{0}개 사용 시 도전 횟수 {1} 회복",
+    "evidence": "Published UI format {0}個使用で挑戦回数を{1}回復"
+  },
+  {
+    "id": "ui_a90_count",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^挑戦回数[ 　]*([0-9０-９]{1,9})/([0-9０-９]{1,9})$",
+    "ko_format": "도전 횟수 {0}/{1}",
+    "evidence": "Published UI format 挑戦回数 {0}/{1}"
+  },
+  {
+    "id": "ui_a90_left",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^残り回数[ 　]*([0-9０-９]{1,9})/([0-9０-９]{1,9})$",
+    "ko_format": "남은 횟수 {0}/{1}",
+    "evidence": "Published UI format 残り回数 {0}/{1}"
+  },
+  {
+    "id": "ui_a90_draw",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})回引く$",
+    "ko_format": "{0}회 뽑기",
+    "evidence": "Published UI format {0}回引く"
+  },
+  {
+    "id": "ui_a90_select_equipment",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})個の装備を選択してください$",
+    "ko_format": "장비 {0}개를 선택해 주세요",
+    "evidence": "Published UI format {0}個の装備を選択してください"
+  },
+  {
+    "id": "ui_a90_select_item",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})個の装備またはアイテムを選択してください$",
+    "ko_format": "장비 또는 아이템을 {0}개 선택해 주세요",
+    "evidence": "Published UI format {0}個の装備またはアイテムを選択してください"
+  },
+  {
+    "id": "ui_a90_wish",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ウィッシュリストを決定するには([0-9０-９]{1,9})人選択してください。$",
+    "ko_format": "위시리스트를 확정하려면 {0}명을 선택해 주세요.",
+    "evidence": "Published UI format ウィッシュリストを決定するには{0}人選択してください。"
+  },
+  {
+    "id": "ui_a90_wish_left",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ウィッシュリストを決定するにはあと([0-9０-９]{1,9})人選択してください。$",
+    "ko_format": "위시리스트를 확정하려면 {0}명을 더 선택해 주세요.",
+    "evidence": "Published UI format ウィッシュリストを決定するにはあと{0}人選択してください。"
+  },
+  {
+    "id": "ui_a90_box",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})個消費してボックスガチャを([0-9０-９]{1,9})回まわします$",
+    "ko_format": "{0}개를 소비하여 BOX 가챠를 {1}회 진행합니다",
+    "evidence": "Published UI format {0}個消費してボックスガチャを{1}回まわします"
+  },
+  {
+    "id": "ui_a90_damage",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9})回のバトルで合計([0-9０-９]{1,3}(?:[,，][0-9０-９]{3}){1,4}|[0-9０-９]{1,15})ダメージ(?:を)?与える[。.]?$",
+    "ko_format": "전투 {0}회에서 총 {1} 피해를 준다.",
+    "evidence": "A90 screenshots, 2026-12-13 to 17"
+  },
+  {
+    "id": "ui_a90_badge",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^バッジ[ 　]*【([^【】<>{}\\r\\n+＋]{1,80})([+＋]?)】$",
+    "ko_format": "배지【{0}{1}】",
+    "evidence": "A90 screenshots, 2026-12-13 to 17",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_a90_base",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ベース[ 　]*【([^【】<>{}\\r\\n+＋]{1,80})([+＋]?)】$",
+    "ko_format": "베이스【{0}{1}】",
+    "evidence": "A90 screenshots, 2026-12-13 to 17",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_a90_event_level",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:【(?:HARD|NORMAL|EX)】)?)イベントステージ[ 　]*[Ll][Vv]\\.?[ 　]*([0-9０-９]{1,9})$",
+    "ko_format": "{0}이벤트 스테이지 Lv{1}",
+    "evidence": "A90 screenshots, 2026-12-13 to 17"
+  },
+  {
+    "id": "ui_a90_gift_item",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^×<>{}\\r\\n]{1,100}?)[ 　]*×[ 　]*([0-9０-９]{1,3}(?:[,，][0-9０-９]{3}){1,4}|[0-9０-９]{1,15})$",
+    "ko_format": "{0} × {1}",
+    "evidence": "A90 screenshots, 2026-12-13 to 17",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_a90_gift_maint",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2})[ 　]*メンテナンスご協力のお礼$",
+    "ko_format": "{0} 점검 협조 감사 보상",
+    "evidence": "A90 screenshots, 2026-12-13 to 17"
+  },
+  {
+    "id": "ui_a90_gift_rank",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^(?:りりあん)?体力テスト[ 　]*上位([0-9０-９]{1,3}[%％])の報酬です[。.]?$",
+    "ko_format": "체력 테스트 상위 {0} 보상입니다.",
+    "evidence": "A90 screenshots, 2026-12-13 to 17"
+  },
+  {
+    "id": "ui_a90_gift_date",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2}[ 　]+[0-9０-９]{1,2}:[0-9０-９]{2}(?::[0-9０-９]{2})?)[ 　]*に受け取りました[。.]?$",
+    "ko_format": "{0}에 수령했습니다",
+    "evidence": "A90 0.7.3 present history"
+  },
+  {
+    "id": "ui_a90_urgent",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2})[ 　]*緊急メンテナンスご協力のお礼$",
+    "ko_format": "{0} 긴급 점검 협조 감사 보상",
+    "evidence": "A90 0.7.3 present history"
+  },
+  {
+    "id": "ui_a90_short",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2})[ 　]*ショートメンテナンスご協力のお礼$",
+    "ko_format": "{0} 단기 점검 협조 감사 보상",
+    "evidence": "A90 0.7.3 present history"
+  },
+  {
+    "id": "ui_a90_rank",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^((?:[0-9０-９]{4}/)?[0-9０-９]{1,2}/[0-9０-９]{1,2})[ 　]*FANZAGAMES人気ランキング[ 　]*([0-9０-９]{1,9})位受賞のお礼$",
+    "ko_format": "{0} FANZAGAMES 인기 순위 {1}위 달성 감사 보상",
+    "evidence": "A90 0.7.3 present history"
+  },
+  {
+    "id": "ui_a90_total",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^「([^「」<>{}\\r\\n]{1,80})」全体合計ダメージ報酬\\(([0-9０-９]{1,3}(?:[,，][0-9０-９]{3}){1,4}|[0-9０-９]{1,15})ダメージ達成\\)$",
+    "ko_format": "「{0}」 전체 누적 피해 보상({1} 피해 달성)",
+    "evidence": "A90 0.7.3 present history",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_a90_expires",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^※有効期限[：:] *([0-9]{4})年 *([0-9]{1,2})月 *([0-9]{1,2})日 *([0-9]{1,2}:[0-9]{2}:[0-9]{2})まで$",
+    "ko_format": "※유효 기한: {0}년 {1}월 {2}일 {3}까지",
+    "evidence": "A90 0.7.3 present history"
   }
 ]

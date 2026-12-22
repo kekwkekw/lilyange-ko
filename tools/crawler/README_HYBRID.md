@@ -8,6 +8,14 @@ Public collection remains anonymous. Android response collection requires a norm
 
 아래 일반 수집에서 기간을 지정해 broad 모드를 켜면 가챠 측정도 함께 켜집니다. 설정 적용 후 가챠 목록을 한 번 열고 원본 캐시 측정을 기다립니다. 이번 19개 기준 약 8초 이상입니다. 일반 `--pull`은 같은 폴더에 `gacha_gpu.json`도 저장합니다. `tools/update_pipeline.py prepare --capture-dir ... --out ...`이 이 파일을 자동으로 읽어 후보 정본에 연결하고 `gpu_bound`를 보고합니다. 로컬 전체 crawler의 `refresh_translation.py`는 이미지 인계 폴더 `ready/Images`에도 측정 파일을 전달합니다.
 
+가챠 그림은 일반 이미지 목록과 [전용 표시 레이어](../../docs/UPDATE_PIPELINE_KO.md#가챠-표시-레이어-인계)를 함께 대조합니다. 다음 명령은 저장한 자료만 읽으며, 출력 폴더에 `gacha_layers.json`을 만듭니다. `--capture-dir`은 여러 번 지정할 수 있습니다. `--inventory`에는 원본 이미지 수집기의 index.json 또는 inventory/all.json을 지정합니다. OCR 없이도 메인과 모든 번호의 교대 경로가 집계됩니다.
+
+```powershell
+python tools/crawler/gacha_layers.py --root . --capture-dir D:/runs/current/captures --inventory D:/runs/current/local/images/index.json --out D:/runs/current/layer-review
+```
+
+`review_layer`는 라벨 검토, `check_direct_png`는 일반 교체 사전 대조, `measurement_required`는 기기 측정 확인, `source_conflict`와 `changed_source`는 원본 대조가 필요합니다. `gpu_unbound`와 `empty_layer`는 기존 경로를 확인합니다. `registered`도 실기 검증 완료를 의미하지 않습니다. `--gpu-only`를 쓰면 API 경로 중 아예 측정되지 않은 URL은 알 수 없으니 일반 수집 목록도 함께 사용합니다.
+
 API 본문을 추가로 수집하지 않고 가챠만 측정할 때는 다음 절차를 사용합니다. 기존에 별도로 켠 API 수집 설정은 그대로 유지됩니다.
 
 ```powershell

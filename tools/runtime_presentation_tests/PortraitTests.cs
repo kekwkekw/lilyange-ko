@@ -25,6 +25,12 @@ static class PortraitTests
 {
     internal static void Run(Action<bool,string> check)
     {
+        const string path="ArenaCanvas/parent/Battle_Start_UI/Battle_Start_Text_Sen";
+        check(PresentationRules.SharedBattleStart(path,"Battle_Start_Text_Sen",4)
+            && !PresentationRules.SharedBattleStart(path,"Battle_Start_Text_Sen",1)
+            && !PresentationRules.SharedBattleStart(path,"Battle_Start_Text_Kai",4)
+            && !PresentationRules.SharedBattleStart("Other/"+path,"Battle_Start_Text_Sen",4),
+            "shared battle sequence restricted to canonical four-piece bindings");
         var loader=new Il2Cpp.TextureAssetsManager();
         var bind=typeof(PortraitRequests).GetMethod("Bind",BindingFlags.NonPublic|BindingFlags.Static);
         int callbacks=0;
@@ -51,6 +57,49 @@ static class PortraitTests
             Time.frameCount++;
             PortraitRequests.Tick();
             check(loader.Loaded.Count==7,"no old dispatch after screen release");
+            check(!RunNative(card,"chara1001_list"),"old binding queued before live disable");
+            LilytransStore.Config.EnableNetworkStabilityPatch=false;
+            check(RunNative(card,"chara1002_list"),"new native binding bypasses disabled patch");
+            Time.frameCount++;
+            PortraitRequests.Tick();
+            check(loader.Loaded.Count==7 && callbacks==7,"disabled native rebind retires old request and callback");
+            LilytransStore.Config.EnableNetworkStabilityPatch=true;
+            RunNative(card,"chara1003_list");
+            Time.frameCount++;
+            PortraitRequests.Drain(0);
+            LilytransStore.Config.EnableNetworkStabilityPatch=false;
+            PortraitRequests.Drain(8000);
+            check(loader.Loaded.Count==8 && callbacks==8,"disabled retry cannot reload a blank portrait");
+            LilytransStore.Config.EnableNetworkStabilityPatch=true;
+            RunNative(card,"chara1004_list");
+            Time.frameCount++;
+            LilytransStore.Config.EnableNetworkStabilityPatch=false;
+            PortraitRequests.Drain(9000);
+            LilytransStore.Config.EnableNetworkStabilityPatch=true;
+            PortraitRequests.Drain(17000);
+            check(loader.Loaded.Count==9 && callbacks==9,"deliver pending native call once without arming retry");
+            RunNative(card,"chara1005_list");
+            Time.frameCount++;
+            PortraitRequests.Drain(18000);
+            check(RunNative(card,"other_asset"),"nonportrait rebind stays native");
+            PortraitRequests.Drain(26000);
+            check(loader.Loaded.Count==10 && callbacks==10,"nonportrait rebind retires pending retry");
+            RunNative(card,"chara1006_list");
+            Time.frameCount++;
+            PortraitRequests.Drain(27000);
+            PortraitRequests.Drain(34999);
+            check(loader.Loaded.Count==11 && callbacks==11,"no early retry");
+            PortraitRequests.Drain(35000);
+            PortraitRequests.Drain(43000);
+            check(loader.Loaded.Count==12 && callbacks==11,"retry exactly once without repeating callback");
+            RunNative(card,"chara1007_list");
+            Time.frameCount++;
+            PortraitRequests.Drain(44000);
+            LilytransStore.Config.EnableNetworkStabilityPatch=false;
+            PortraitRequests.Drain(44001);
+            LilytransStore.Config.EnableNetworkStabilityPatch=true;
+            PortraitRequests.Drain(52000);
+            check(loader.Loaded.Count==13 && callbacks==12,"short disable cancels future retry");
         } finally {
             LilytransStore.Config.EnableNetworkStabilityPatch=enabled;
             PortraitRequests.Clear();

@@ -1,6 +1,7 @@
-# LilyMod Android 0.7.3
+# LilyMod Android 0.7.4
 
-The [published 0.7.3 release](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.3) supports KoPatcher 2.1.1 or later and LilyAnge 1.6.131 (204) on arm64.
+The [published 0.7.4 release](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.4) supports KoPatcher 2.1.1 or later and LilyAnge 1.6.131 (204) on arm64.
+Version 0.7.4 guards reused portrait cells and improves contextual UI and image translation.
 Version 0.7.3 reloads released Korean fonts, retries translation tab creation,
 and skips retired character portrait requests. With a populated story model
 the list can open while the last background image is still loading.

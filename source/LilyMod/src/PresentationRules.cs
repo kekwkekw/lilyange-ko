@@ -4,6 +4,11 @@ internal enum TextFace { Original, Classic, Medium, Bold, Regular }
 
 internal static class PresentationRules
 {
+    internal static bool SharedBattleStart(string path,string name,int count) =>
+        count==4 && name is ("Battle_Start_Text_Sen" or "Battle_Start_Text_Tou" or
+            "Battle_Start_Text_Kai" or "Battle_Start_Text_Shi") &&
+        path=="ArenaCanvas/parent/Battle_Start_UI/"+name;
+
     internal static string Mode(string value) => value?.Trim().ToLowerInvariant() switch {
         "bold" => "bold", "regular" => "regular", "medium" => "medium", "auto" => "auto", _ => "classic"
     };

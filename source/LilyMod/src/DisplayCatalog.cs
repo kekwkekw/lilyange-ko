@@ -126,6 +126,9 @@ public static partial class LilytransStore
     // attempt to reconstruct a Japanese original from a Korean string.
     static readonly Dictionary<string,string> apiLabels=new(StringComparer.Ordinal);
     static readonly Dictionary<(string ep,string key),string> scopedApi=new();
+    // A cached gift history may render before the next /present_index. Keep
+    // these exact strings local to that window, never in the global fallback.
+    static readonly Dictionary<string,string> presentLabels=new(StringComparer.Ordinal);
     // Retain the matching route alongside each observed display key, never the response
     // or the previous Korean output. A new generation must approve the same path again.
     static readonly HashSet<(string ep,string path,string source)> observedLabels=new();
@@ -135,6 +138,11 @@ public static partial class LilytransStore
         if(OriginalUi || !Config.EnableApiTranslation)return false;
         string key=source.Replace("\r\n","\n");
         lock(Gate) {
+            if(presentLabels.TryGetValue(key,out var gift) && !string.IsNullOrEmpty(gift) &&
+               !scopedApi.ContainsKey(("/present_index",key)) && owner(component)=="/present_index") {
+                ko=gift;
+                return true;
+            }
             if(!apiLabels.TryGetValue(key,out var value) ||
                 (!string.IsNullOrEmpty(value) && (!_ui.TryGetValue(key,out var ui) || ui==value)))return false;
             var route=owner(component);
@@ -154,6 +162,20 @@ public static partial class LilytransStore
     {
         apiLabels.Clear();
         scopedApi.Clear();
+        presentLabels.Clear();
+        if(_apiDict.TryGetValue("/present_index",out var present)) {
+            foreach(var (field,map) in present) {
+                if(field is not ("present_list[*].name" or "present_list[*].description" or
+                                 "present_list[*].msg" or "present_list[*].date")) continue;
+                foreach(var (key,ko) in map) {
+                    // The approved English title Poison・Sweet・Festival retains
+                    // its separators. Do not reject it as untranslated katakana.
+                    if(string.IsNullOrWhiteSpace(ko) || !ContainsJapanese(key) ||
+                       ContainsJapanese(ko.Replace("・",""))) continue;
+                    presentLabels[key]=presentLabels.TryGetValue(key,out var prior) && prior!=ko ? null : ko;
+                }
+            }
+        }
         foreach(var (ep,path,source) in observedLabels) {
             bool approved=false;
             void Candidate(string ko) {

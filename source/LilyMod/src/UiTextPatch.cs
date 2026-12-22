@@ -55,14 +55,35 @@ public static class UiTextPatch
         Hook(()=>AccessTools.Method(typeof(TextAnimator_TMP),"SetTextToSource",[typeof(string)]),nameof(Animator));
     }
 
-    // Numeric TMP overloads consume format strings. Only a complete, known day
-    // template with exactly one non-negative whole number can be materialized.
+    // Only materialize known integer formats. Preserve the actual Japanese
+    // values for language switches, never an unexpanded TMP placeholder.
     internal static void ApplyDays(HarmonyLib.Harmony h)
     {
         var method=AccessTools.Method(typeof(TMP_Text),"SetText",[typeof(string),typeof(float)]);
         if (method==null) throw new MissingMethodException();
         h.Patch(method,prefix:new HarmonyMethod(typeof(UiTextPatch),nameof(Days)),
             finalizer:new HarmonyMethod(typeof(UiTextPatch),nameof(Finish)));
+        var pair=AccessTools.Method(typeof(TMP_Text),"SetText",[typeof(string),typeof(float),typeof(float)]);
+        if(pair!=null) h.Patch(pair,prefix:new HarmonyMethod(typeof(UiTextPatch),nameof(Recovery)),
+            finalizer:new HarmonyMethod(typeof(UiTextPatch),nameof(Finish)));
+    }
+
+    static bool Whole(float n)=>float.IsFinite(n) && n>=0 && n<=99999 && MathF.Truncate(n)==n;
+    static void Recovery(TMP_Text __instance,ref string __0,float __1,float __2,out Write __state)
+    {
+        __state=null;
+        try {
+            if (__instance==null) return;
+            if (__0 is not ("{0}個使用でスタミナを{1}回復" or "{0}個使用で挑戦回数を{1}回復") ||
+                !Whole(__1) || !Whole(__2)) {
+                if(Labels.ContainsKey(__instance.GetInstanceID()) || writing!=null)
+                    __state=Push(__instance,null,null);
+                return;
+            }
+            var value=string.Format(System.Globalization.CultureInfo.InvariantCulture,__0,(int)__1,(int)__2);
+            Begin(__instance,ref value,"tmp-recovery",null,out __state);
+            if (__state?.Next!=null) __0=value;
+        } catch(Exception e) { RuntimeModules.Fault("tmp-recovery",e); }
     }
 
     static void Days(TMP_Text __instance,ref string __0,float __1,out Write __state)
@@ -70,8 +91,9 @@ public static class UiTextPatch
         __state=null;
         try {
             if (__instance==null) return;
-            if (__0 is not ("あと{0}日" or "あと {0} 日" or "残り{0}日" or "{0}日") ||
-                !float.IsFinite(__1) || __1<0 || __1>99999 || MathF.Truncate(__1)!=__1) {
+            if (__0 is not ("あと{0}日" or "あと {0} 日" or "残り{0}日" or "{0}日" or
+                "{0}回スキップします" or "スタミナを消費して{0}回スキップします" or
+                "1個使用でスタミナを{0}回復" or "1個使用で挑戦回数を{0}回復") || !Whole(__1)) {
                 // The game owns this fresh write even when no rule matches it.
                 if (Labels.ContainsKey(__instance.GetInstanceID()) || writing!=null)
                     __state=Push(__instance,null,null);

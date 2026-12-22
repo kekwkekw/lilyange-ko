@@ -87,7 +87,9 @@ internal static class StoryBackground
         try {
             var type=__instance.GetType();
             if(!PendingByType.TryGetValue(type,out var p) || p.Request.Pointer!=__instance.Pointer)return;
-            if(__result){PendingByType.Remove(type);return;}
+            // Cancel an uncommitted shortcut. A wait already handed to Finish
+            // must still be paired with the original coroutine.
+            if(__result || !LilytransStore.Config.EnableNetworkStabilityPatch){PendingByType.Remove(type);return;}
             long elapsed=Environment.TickCount64-p.Since;
             if(elapsed<AssetReadiness.BackgroundGraceMs)return;
             PendingByType.Remove(type);

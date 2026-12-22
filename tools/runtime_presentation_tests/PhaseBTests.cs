@@ -58,6 +58,18 @@ internal static class PhaseBTests
         ScreenReplay.Bind("Expiry",expiry);put(expiry.item_delete_date,"2027/01/01 04:59 まで");
         check(expiry.item_delete_date.text=="2027/01/01 04:59까지","expiry punctuation preserved");
         var tmp=new TextMeshProUGUI{Id=++n};
+        {
+            object[] skip=[tmp,"スタミナを消費して{0}回スキップします",6f,null];
+            call("Days",skip);end([tmp,skip[1],skip[3]],null);
+            check(tmp.text=="스태미나를 소비해 6회 스킵합니다","numeric skip count");
+            object[] rec=[tmp,"{0}個使用でスタミナを{1}回復",30f,110f,null];
+            call("Recovery",rec);end([tmp,rec[1],rec[4]],null);
+            check(tmp.text=="30개 사용 시 스태미나 110 회복","TMP recovery pair");
+            cfg.DisplayLanguage="ja";refresh(tmp);
+            check(tmp.text=="30個使用でスタミナを110回復","restore recovery pair without tokens");
+            cfg.DisplayLanguage="ko";refresh(tmp);
+            check(tmp.text=="30개 사용 시 스태미나 110 회복","retranslate recovery pair");
+        }
         foreach(int days in new[]{0,1,12,120}) {
             object[] p=[tmp,"あと{0}日",(float)days,null];
             call("Days",p);end([tmp,p[1],p[3]],null);

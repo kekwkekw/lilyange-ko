@@ -89,6 +89,9 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None):
         summary['gpu_bound']=c.build_with_gacha(candidate,build,gpu_dirs)['gpu_bound']
     else:
         c.compile_cdn(candidate,build)
+    from crawler.gacha_layers import audit
+    dirs = list(dict.fromkeys(gpu_dirs + ([captures] if captures else [])))
+    summary['gacha_layers'] = audit(candidate, out, dirs)
     # Generated output wins over the candidate's old runtime files.
     desired=inventory(candidate);paths={rel:candidate/rel for rel in desired}
     for p in build.rglob('*'):

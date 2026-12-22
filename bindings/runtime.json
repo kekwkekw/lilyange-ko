@@ -456045,6 +456045,495 @@
       "path": "passive_list[*].ability_set3.description",
       "evidence_level": "observed_raw",
       "observation_ref": "2575a1880c173b33d64d8d2c6b46bb31818f1cfda8860d92aaf12a055cb59115"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dbd6cfe900a430c86a60812102f5c9e579d9b8553d4009c82fb07bcc3e766d9c",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e85acf3f0878588a9a0e3719bb1ef0b2b52bdf7c7d3031f59a65cd3eaef63af7",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "360da6350f0c15554d007d7477b725331c348cab25e5a04768e0cac465b205ed",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0e5b405a110d18836ee4e5d824a91e16d71d16b9b4671480d3c199d34b0069bf",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "354d6bfefa93fed529e8f11e7770f403c11a02675ca32f20e4a1351314f1a881",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "354d6bfefa93fed529e8f11e7770f403c11a02675ca32f20e4a1351314f1a881",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "873ab7cd754e431f21c0370febf3e3d6332690036d050aef81f930b811df1ae8",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].m_gacha_ticket.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "873ab7cd754e431f21c0370febf3e3d6332690036d050aef81f930b811df1ae8",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ae4221d9677889abefad33a6c6c1c3977f847c8df8e9ac58b4a9f7362cad6e0f",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ae4221d9677889abefad33a6c6c1c3977f847c8df8e9ac58b4a9f7362cad6e0f",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_rate",
+      "path": "m_gacha.name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "ae4221d9677889abefad33a6c6c1c3977f847c8df8e9ac58b4a9f7362cad6e0f",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "091879077745dcef922157f5a6f303dffe3de8a3fa26cfc8627104aba3f3e90f",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "091879077745dcef922157f5a6f303dffe3de8a3fa26cfc8627104aba3f3e90f",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_rate",
+      "path": "m_gacha.name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "091879077745dcef922157f5a6f303dffe3de8a3fa26cfc8627104aba3f3e90f",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8ba4b0fc1923eb12aac189e790136c3cca1a3b4f39ecfe68040d6b3dea5e9567",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "45d89210fc9d7c849acaec62752e157ca5ed64f81f3ca0727d6754a8b095af82",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3bd2323f88e7e54a1cd160a56c09633a8db6c64da69ca38f64e601ad6ff07470",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ffd32103f626847ab14bedffa0e166160207cacaaae4a0f02941e67d8a905317",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0abbe0fc6940b85d9dc2783f1f8ccfcf2f7fb51bace3f76d066d6eff61a599a5",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "595132f4abe4ca1253a5e0e0b8365cbcf63e966523873cb23bd0e9d7adb6dade",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d24ff91b00a3acf0bb2ee77b692b3c7eed9f3d2b8853147aa863afdd2d260e56",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0c4bd2d496981e7be698d11355f8b645e5b2def10531e28f43a0b9d1a0bf9651",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "189b14a91e1fa348c0b959b467778e9c7a1c29b9bdcaaa40ff2741e3c2d5507c",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f23061a902735e6fe01f0e443876b19b55c77571fe179a8b616a18c9e5eda5d2",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fd916f23b3878a870c6711a127e7890135edaf62f126a9b24c48258e95d9a956",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fa51b0df1d3da773ba7bea542642ed04b9a94c4d0196cf87e7c119cbdc6ceaef",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json",
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "fa51b0df1d3da773ba7bea542642ed04b9a94c4d0196cf87e7c119cbdc6ceaef",
+      "authoring_file": "authoring/ko/master/gacha/update_20261222.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2a1bdbbc737b4a0d5c1ecfabbb99c7127e45bff17272c34a41f9e2ef396186cd",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "db5de1753a10034de52d1e6c54fa80d7ea8c2a25e44f652ad92a0c21d3e75e44",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b876e4d4e34a614ba5e7e1481d75a689287bb5c5cc4e1c23a03e5d59e69e5e14",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d6dbfd210fca36575ab928544853b0ba14b3d8799cbfdfdb404d04c286859fe0",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6d863a1f0cbd7528a1e8356688cd82e2da6cb858668203b54bb0031e6f69a843",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "090718bf5db82aa22b389a4677f372849d05dd93a1096e9124edb1821d9d6552",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "34187b2660e4670b09a202b9d92d579889a0d724607248642b7cdfcaec178567",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "86f6c0d8433a1cbae974ef93438364f7c501c563c4d01d46a013850b2cee495f",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0e9a41f69c95264b90646a3814f5156ee5e49e3423f8576d20f81172045e0d3e",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0362fa328633934950d7f1a99dd3ee12b4879c1ec06e39e6ae2e84d78f6baf1a",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2b32e9ff2c5927baf09aa844661cf62339142be422e0ce5dcf88551c016b83e8",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "56e93242c005b711be537467072427823ddca850b2d3f5528cb9252177cbc4fd",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "80c74f380d4e2aa5ba93e27aef0db8133c8a81a7141295645a4bf7a81f1ffa13",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b557a02ca7020138c01bc298d5922c5320ec8e180613db724056e5c8d62912fb",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "661217f2adf8ff30a22977db31652b950cc59c24fa8fb1ec1d4b00258dc05168",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "42bbd4138d19386afbb042a0a9f738dfa1af4c81e4be8dd3caa0b37a2bfb6934",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "46b5c44aca11d20733ca8546ca972ab37e617233c2222bc157e9343110763801",
+      "authoring_file": "authoring/ko/master/missions/update_20261222.json",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].chara_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json",
+      "endpoint": "/event_quest_special",
+      "path": "SpecialCharacterList[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json",
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.normal.character_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json",
+      "endpoint": "/gacha_rate",
+      "path": "gacha_rate.bonus.character_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json",
+      "endpoint": "/gacha_rate",
+      "path": "step_list[*].normal.character_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json",
+      "endpoint": "/gacha_rate",
+      "path": "step_list[*].bonus.character_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "name",
+      "entry_id": "9c16156d861924f9567603bad7f2c9a300680b3d5e172d9a00de3b1649b59567",
+      "authoring_file": "authoring/ko/master/characters/update_20261222.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "972dad99037d75d90d2e55436a15045b46694a94a22ce7e85895d43667bd0aeb",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "26fba1beefcdbe4b028e431ddac963ab2b48acaf852a250aeec468f695c149e4",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f22d93886663dfaf598d601174b1b8b673b3f2612674ab54aa8d5aeacf85ba2c",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "34939ab0e8b0f2a96fcd79bc8e06767ccdea680a775a12887be6e9ec3b6dc26f",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ee22205d0da09c5ba40d30286d04c7e365a4fcb5f4717608e7eaef5de02681dd",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "24c9b10ee76042d8e673107323744620d6eeff8e745148c57575efa33aace022",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "41ec3e9545426cfd33958b04a9d6a52bccb4f8f82faad268aac2f8989faef860",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0657d38479d5487d61ce13ca749e2fbeb49e937707efdbaa656ce4f9dbe5f656",
+      "authoring_file": "authoring/ko/master/shop/update_20261222.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d2a44ae5ec32a1e24f50dc74c3b94a14d5da7c8744cdd086b2401e63ab21da5c",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "endpoint": "/character_book_index",
+      "path": "characters_book[*].character_info[*].text",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7cdc9a391585c4e5ccfc73eacf5ed5e95a3915e6a09ed21a033efd38b6272f0c",
+      "authoring_file": "authoring/ko/master/quests/update_20261222.json",
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].stage_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7cdc9a391585c4e5ccfc73eacf5ed5e95a3915e6a09ed21a033efd38b6272f0c",
+      "authoring_file": "authoring/ko/master/quests/update_20261222.json",
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].conditions_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "21b1462dfd808d72ebcb54a17a4d611909f836ddeb4b9349daacbedd2ad2c893",
+      "authoring_file": "authoring/ko/master/quests/update_20261222.json",
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].stage_name",
+      "evidence_level": "observed"
     }
   ]
 }
