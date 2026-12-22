@@ -2,6 +2,9 @@
 import json
 import re
 import tempfile
+from collections import defaultdict
+from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 
 URL = re.compile(r"https://lilyange\.webaccel\.saikyo\.biz/img/mgacha/[0-9]{1,10}/gacha_img(_[0-9]{1,3})?")
@@ -67,35 +70,83 @@ def store(out,slots):
             "pending":[s["url"] for s in slots if s["state"]!="measured"]}
 
 
+@dataclass
+class CaptureIndex:
+    when: datetime | None
+    stamp: str
+    filename: str
+    rows: list
+
+    def rank(self):
+        return self.when is not None, self.when, self.stamp, self.filename
+
+
+def latest_index(folder):
+    """Only a co-located index can date a capture. Never use copy time or directory order."""
+    latest = None
+    for file in Path(folder).glob("gacha_index*.sanitized.json"):
+        data = json.loads(file.read_bytes())
+        if data.get("endpoint") != "/gacha_index":
+            continue
+        rows = data["payload"]["gacha_canvas"]["gacha_list"]
+        if not isinstance(rows, list):
+            raise ValueError("Invalid gacha list")
+        stamp = str(data.get("captured_at_utc") or "")
+        try:
+            when = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+            when = when.replace(tzinfo=timezone.utc) if when.tzinfo is None else when.astimezone(timezone.utc)
+        except ValueError:
+            when = None
+        candidate = CaptureIndex(when, stamp, file.name, rows)
+        if latest is None or candidate.rank() > latest.rank():
+            latest = candidate
+    return latest
+
+
+def _resolve(rows):
+    """Return one schema-1 receipt, including unresolved slots, independent of input order."""
+    first = rows[0]
+    revisions = {r["revision"] for r in rows}
+    measured = [r for r in rows if r["state"] == "measured"]
+    if len(measured) == len(rows) and len({source(r) for r in measured}) == 1:
+        if len({r["probeGpu"] for r in measured}) != 1:
+            raise ValueError("Conflicting GPU measurements for " + first["url"])
+        return dict(first, visible=any(r["visible"] for r in rows))
+    if all(r == first for r in rows):
+        return first
+    # No trustworthy ordering. A failed observation must also survive handoff/replay.
+    return dict(first, state="ambiguous", visible=False, sourcePng=None, probeGpu=None,
+                revision=first["revision"] if len(revisions) == 1 else "")
+
+
 def collect(dirs):
-    result={}
+    """Use the newest dated snapshot and merge undated GPU-only inputs conservatively."""
+    batches = []
     for d in dirs:
-        path=Path(d)/NAME
-        for r in parse(path):
-            # Keep distinct image revisions separate, never use the last record to break a tie.
-            key=source(r) if r["state"]=="measured" else identity(r)
-            prev=result.get(key)
-            if prev and r["probeGpu"]!=prev["probeGpu"]:
-                raise ValueError("Conflicting GPU measurements for "+r["url"])
-            if not prev or r["visible"]:
-                result[key]=r
+        path = Path(d)/NAME
+        index = latest_index(d)
+        stamp = index.when if index else None
+        rows = parse(path) if path.is_file() else []
+        batches.append((stamp, rows))
+    newest = max((stamp for stamp, _ in batches if stamp is not None), default=None)
+    groups = defaultdict(list)
+    for stamp, rows in batches:
+        if stamp is None or stamp == newest:
+            for row in rows:
+                groups[identity(row)].append(row)
+    result = {}
+    for key in sorted(groups):
+        row = _resolve(groups[key])
+        result[source(row) if row["state"] == "measured" else key] = row
     return result
 
 
 def handoff(dirs,out):
     """Carry measurements with image work, never auth payloads or a stale last-run file."""
-    dirs=[Path(d) for d in dirs if (Path(d)/NAME).is_file()]
-    if not dirs:return None
-    merged=collect(dirs)
-    unique={}
-    for r in merged.values():
-        k=identity(r)
-        if k in unique and unique[k]['state']=='measured':
-            if r['state']=='measured':
-                raise ValueError("Multiple cached revisions for "+r['url']+"; select the current capture")
-            continue
-        unique[k]=r
-    return store(out,list(unique.values()))
+    dirs = [Path(d) for d in dirs]
+    if not any((d/NAME).is_file() for d in dirs):
+        return None
+    return store(out, list(collect(dirs).values()))
 
 
 def pull(run,adb,serial,package,out):

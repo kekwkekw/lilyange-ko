@@ -94,3 +94,19 @@ class GachaGpuTests(unittest.TestCase):
         self.assertEqual(report['gpu_bound'],1)
         self.assertEqual(lily_cdn.read(checkout/rel),self.obj)
         self.assertEqual(lily_cdn.read(run/'candidate'/rel)['routes']['e'*64]['observedGpu'],'b'*64)
+
+    def test_prepare_does_not_bind_old_measurement_when_new_snapshot_is_empty(self):
+        new = self.root/'new'
+        for folder,day in ((self.root,21),(new,22)):
+            lily_cdn.write(folder/'gacha_index.sanitized.json', dict(
+                endpoint='/gacha_index',captured_at_utc=f'2026-12-{day}T12:00:00Z',
+                payload=dict(gacha_canvas=dict(gacha_list=[dict(id=9001,gacha_image_url=self.row['url'])]))))
+        checkout = self.root/'checkout'
+        rel = 'authoring/ko/display/gacha.json'
+        lily_cdn.write(checkout/rel,self.obj)
+        run = self.root/'run'
+        with patch.object(update_pipeline.subprocess,'run'), patch.object(update_pipeline,'queue',return_value={}), patch.object(lily_cdn,'compile_cdn',return_value={}):
+            with self.assertRaisesRegex(ValueError,"Missing observedGpu"):
+                update_pipeline.prepare(checkout,run,captures=new,gacha_captures=[self.root])
+        self.assertEqual(lily_cdn.read(run/'candidate'/rel),self.obj)
+        self.assertEqual(lily_cdn.read(checkout/rel),self.obj)

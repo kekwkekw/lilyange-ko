@@ -29,10 +29,11 @@ python tools/update_pipeline.py prepare --root . --master D:/runs/latest/hybrid/
 
 가챠 원본을 받을 때는 일반 교체 PNG와 모드의 독립된 한국어 표시 라벨을 따로 판정한다. `logo`, `banner_logo`, `info_image`는 일반 이미지 목록에서 확인한다. `mgacha/<번호>/gacha_img`와 `gacha_img_<숫자>`는 새 이미지 여부, OCR 점수, 교체 가능 여부, 픽셀 중복 판정보다 먼저 전용 목록에 올린다. 일반 PNG 제외 또는 재사용만으로 해당 경로를 완료하지 않는다.
 
-1. `/gacha_index`의 실제 선택 ID와 메인·교대 URL을 수집한다. URL의 숫자 폴더는 선택 ID와 다를 수 있다. [수집 안내](../tools/crawler/README_HYBRID.md)에 따라 같은 회차의 GPU 측정 파일을 인계한다.
+1. `/gacha_index`의 실제 선택 ID와 메인·교대 URL을 수집한다. 교대 URL은 단일 문자열과 배열을 모두 지원한다. URL의 숫자 폴더는 선택 ID와 다를 수 있다. [수집 안내](../tools/crawler/README_HYBRID.md)에 따라 회차별 폴더에 목록과 GPU 측정 파일을 함께 보관한다.
 2. `prepare`의 `gacha_layers.json` 또는 전체 crawler의 `ready/Images/gacha_layers.json`을 확인한다. `not_observed`는 관측 자료가 없다는 뜻이다. 누락이 없다는 뜻으로 해석하지 않는다. 측정과 실제 화면 표시를 구분한다.
 3. `authoring/ko/display/gacha.json`의 기존 이름·한정·특효·기간·효과·스킨 라벨을 문맥과 위치별로 대조한다. 동일한 글자라도 각 출현 위치를 남긴다. 원화 편집 제외 여부와 분리하고 원화를 새로 만들거나 합성본을 저장하지 않는다. 승인한 라벨은 글자만 검수한다. 기존 HOLD와 사용자 제외 결정은 유지한다.
 4. 측정값은 일치하는 경로에만 바인딩된다. 새 번역 레이어가 저절로 생기지 않는다. 빌드 후 같은 입력으로 다시 대조한다. `registered`는 사전 연결 상태다. 기존 일반 PNG, 무문자, 측정 누락, 원본 변경, 판정 대기를 따로 보고한다. 회차별로 신규·기존을 구분하고 미판정이 남은 경로를 전체 완료로 집계하지 않는다.
+5. 복수 회차를 합칠 때는 같은 폴더의 목록 수집 시각을 기준으로 가장 최근 회차를 사용한다. 시각이 같거나 불분명한 측정 성공·실패가 겹치면 해당 경로를 `measurement_required`로 남긴다. 기존 번역과 무문자 검토 기록은 유지하고 최신 회차의 측정 파일을 다시 받아 확인한다. `revision_conflict` 또는 `source_conflict`라면 원본 버전과 파일 해시부터 대조한다.
 
 ## 보류와 참고 자료 집계
 

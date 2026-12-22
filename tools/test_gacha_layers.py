@@ -26,6 +26,59 @@ class LayerQueueTests(unittest.TestCase):
     def test_no_data_does_not_assert_success(self):
         self.assertEqual(self.run_check()["summary"]["scope"], "not_observed")
 
+    def write_index(self, folder, stamp, sub=None):
+        row = dict(id=self.slot["id"], gacha_image_url=self.url, gacha_image_sub_url=sub)
+        layers.write(folder/"gacha_index_1.sanitized.json",
+                     dict(endpoint="/gacha_index", captured_at_utc=stamp,
+                          payload=dict(gacha_canvas=dict(gacha_list=[row]))))
+
+    def test_alternate_scalar_keeps_revision_and_validation(self):
+        url = self.url + "_12?2612221000"
+        for sub in (url, [url]):
+            self.write_index(self.root, "", sub)
+            self.assertEqual(layers.project([self.root]), [
+                dict(id=494, url=self.url, sub=False),
+                dict(id=494, url=self.url+"_12", sub=True, revision="2612221000")])
+        for sub in (self.url, self.url+"_2?token=x", {}, False, ["bad"]):
+            self.write_index(self.root, "", sub)
+            with self.assertRaises(ValueError):
+                layers.project([self.root])
+
+    def test_conflicting_undated_receipts_survive_handoff_and_replay(self):
+        old, new, ready = (self.root/name for name in ("old", "new", "ready"))
+        route = dict(self.route, sub=True, url=self.url+"_1")
+        layers.write(self.route_path, dict(routes={"a":self.route, "b":route}, plates={"d"*64:"plate"}))
+        gpu.store(old, [self.slot, dict(self.slot, sub=True, url=self.url+"_1")])
+        for state in ("changed", "ambiguous", "missing", "pending", "error"):
+            gpu.store(new, [dict(self.slot, state=state, revision="2612222359" if state=="changed" else "",
+                                 sourcePng=None, probeGpu=None)])
+            for dirs in ([old,new], [new,old]):
+                summary = layers.audit(self.root, self.root, dirs)
+                self.assertEqual(summary["states"], {"measurement_required":1, "registered":1})
+                gpu.handoff(dirs,ready)
+                pending = gpu.parse(ready/gpu.NAME)[0]
+                self.assertEqual(pending["state"], "ambiguous")
+                self.assertIsNone(pending["probeGpu"])
+                self.assertEqual(layers.audit(self.root,ready,[ready]),summary)
+
+    def test_dated_failure_then_recovery_and_tied_captures(self):
+        a, b = self.root/"a", self.root/"b"
+        bad = dict(self.slot, state="missing", revision="", sourcePng=None, probeGpu=None)
+        gpu.store(a,[self.slot])
+        gpu.store(b,[bad])
+        self.write_index(a,"2026-12-21T12:00:00Z")
+        self.write_index(b,"2026-12-22T12:00:00Z")
+        reviewed = {k:self.slot[k] for k in ("id","url","sub","revision","sourcePng")}
+        layers.write(self.root/"review/gacha_no_text.json",dict(schema=1,slots=[reviewed]))
+        for dirs in ([a,b], [b,a]):
+            self.assertEqual(layers.audit(self.root,self.root,dirs)["states"], {"measurement_required":1})
+            gpu.handoff(dirs,self.root)
+            self.assertEqual(gpu.parse(self.root/gpu.NAME),[bad])
+        self.write_index(a,"2026-12-22T12:00:00Z")
+        self.assertEqual(layers.audit(self.root,self.root,[a,b])["pending"],1)
+        self.write_index(a,"2026-12-22T12:05:00Z")
+        self.assertEqual(layers.audit(self.root,self.root,[a,b])["states"], {"no_text":1})
+
     def test_no_ocr_freshest_index_and_public_fields_only(self):
         for i in [0, 1]:
             item = dict(id=494+i, gacha_image_url=self.url+"?2606161000",

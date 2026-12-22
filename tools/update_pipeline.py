@@ -82,15 +82,16 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None):
         subprocess.run(command,check=True)
     summary=queue(candidate,delta,out)
     build=out/'cdn'
-    gpu_dirs=list(gacha_captures or [])
-    if captures and (captures/'gacha_gpu.json').is_file():
-        gpu_dirs.append(captures)
-    if gpu_dirs:
-        summary['gpu_bound']=c.build_with_gacha(candidate,build,gpu_dirs)['gpu_bound']
+    dirs = list(dict.fromkeys(list(gacha_captures or []) + ([captures] if captures else [])))
+    for folder in gacha_captures or []:
+        if not (folder/'gacha_gpu.json').is_file():
+            raise FileNotFoundError(folder/'gacha_gpu.json')
+    if any((d/'gacha_gpu.json').is_file() for d in dirs):
+        # The newest index may have no receipt yet. Binding and review need the same inputs.
+        summary['gpu_bound']=c.build_with_gacha(candidate,build,dirs)['gpu_bound']
     else:
         c.compile_cdn(candidate,build)
     from crawler.gacha_layers import audit
-    dirs = list(dict.fromkeys(gpu_dirs + ([captures] if captures else [])))
     summary['gacha_layers'] = audit(candidate, out, dirs)
     # Generated output wins over the candidate's old runtime files.
     desired=inventory(candidate);paths={rel:candidate/rel for rel in desired}

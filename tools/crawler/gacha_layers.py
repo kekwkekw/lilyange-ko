@@ -22,32 +22,26 @@ def write(path, data):
 def normalized(value):
     if not isinstance(value, str):
         return None
-    url, _, revision = value.partition("?")
-    return url if gpu.URL.fullmatch(url) and (not revision or gpu.REV.fullmatch(revision)) else None
+    url, query, revision = value.partition("?")
+    return url if gpu.URL.fullmatch(url) and (not query or gpu.REV.fullmatch(revision)) else None
 
 
 def project(dirs):
     """Only the newest complete gacha index is active. Never copy its payload."""
-    latest = None
-    for folder in dirs:
-        for file in Path(folder).glob("gacha_index*.sanitized.json"):
-            data = read(file)
-            if data.get("endpoint") != "/gacha_index":
-                continue
-            rows = data["payload"]["gacha_canvas"]["gacha_list"]
-            if not isinstance(rows, list):
-                raise ValueError("Invalid gacha list")
-            current = (str(data.get("captured_at_utc", "")), file.name)
-            if latest is None or current > latest[0]:
-                latest = current, rows
+    indexes = (gpu.latest_index(folder) for folder in dirs)
+    latest = max((item for item in indexes if item), key=gpu.CaptureIndex.rank, default=None)
     result = []
     if latest:
-        for row in latest[1]:
-            sub = row.get("gacha_image_sub_url") or []
-            if not isinstance(sub, list):
+        for row in latest.rows:
+            sub = row.get("gacha_image_sub_url")
+            if sub is None:
+                sub = []
+            elif isinstance(sub, str):
+                sub = [sub]
+            elif not isinstance(sub, list):
                 raise ValueError("Unexpected alternate image list")
             for index, raw in enumerate([row.get("gacha_image_url"), *sub]):
-                if not raw:
+                if raw is None or raw == "":
                     continue
                 url = normalized(raw)
                 if not url:
@@ -89,12 +83,8 @@ def audit(root, out, dirs=(), inventory=(), slots=None):
             revisions[k].add(r["revision"])
         targets[k[1]].add(k)
     measurements = {}
-    for row in gpu.collect([d for d in dirs if (d / gpu.NAME).is_file()]).values():
+    for row in gpu.collect(dirs).values():
         key = gpu.identity(row)
-        if key in measurements and measurements[key]["state"] == "measured":
-            if row["state"] == "measured":
-                raise ValueError("Conflicting revisions for " + row["url"])
-            continue
         measurements[key] = row
         targets[row["url"]].add(key)
     hashes = defaultdict(set)

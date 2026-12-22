@@ -6,9 +6,13 @@ Public collection remains anonymous. Android response collection requires a norm
 
 ## A90 가챠 자동 연결 (LilyMod 0.6.6 이상)
 
-아래 일반 수집에서 기간을 지정해 broad 모드를 켜면 가챠 측정도 함께 켜집니다. 설정 적용 후 가챠 목록을 한 번 열고 원본 캐시 측정을 기다립니다. 이번 19개 기준 약 8초 이상입니다. 일반 `--pull`은 같은 폴더에 `gacha_gpu.json`도 저장합니다. `tools/update_pipeline.py prepare --capture-dir ... --out ...`이 이 파일을 자동으로 읽어 후보 정본에 연결하고 `gpu_bound`를 보고합니다. 로컬 전체 crawler의 `refresh_translation.py`는 이미지 인계 폴더 `ready/Images`에도 측정 파일을 전달합니다.
+아래 일반 수집에서 기간을 지정해 broad 모드를 켜면 가챠 측정도 함께 켜집니다. 설정이 적용되면 가챠 목록을 열고 원본 캐시 측정을 기다립니다. 경로당 약 0.4초 간격이라 24개 경로라면 첫 순회에 약 9~10초가 걸리고, 원본 로딩이나 재시도가 있으면 더 걸립니다. 완료 여부는 현재 목록의 메인·교대 경로 수와 측정 상태로 확인합니다.
 
-가챠 그림은 일반 이미지 목록과 [전용 표시 레이어](../../docs/UPDATE_PIPELINE_KO.md#가챠-표시-레이어-인계)를 함께 대조합니다. 다음 명령은 저장한 자료만 읽으며, 출력 폴더에 `gacha_layers.json`을 만듭니다. `--capture-dir`은 여러 번 지정할 수 있습니다. `--inventory`에는 원본 이미지 수집기의 index.json 또는 inventory/all.json을 지정합니다. OCR 없이도 메인과 모든 번호의 교대 경로가 집계됩니다.
+일반 `--pull`은 같은 폴더에 `gacha_gpu.json`도 저장합니다. **회차마다 새 폴더를 사용하고 목록과 측정 파일을 함께 보관하세요.** `tools/update_pipeline.py prepare --capture-dir ... --out ...`은 후보 정본에 새로 연결한 수를 `gpu_bound`로 보고합니다. 로컬 전체 수집기의 `refresh_translation.py`는 이미지 인계 폴더 `ready/Images`에도 측정 파일을 전달합니다.
+
+여러 폴더를 합칠 때는 각 폴더의 최신 `/gacha_index`에 있는 `captured_at_utc`로 회차를 구분합니다. 최신 목록에서 측정이 끝나지 않았으면 과거 회차의 성공으로 채우지 않습니다. 입력 순서나 파일 수정 시각은 사용하지 않습니다. GPU 단독 파일처럼 시점을 확인할 수 없거나 시각이 같은 기록끼리 충돌하면 해당 경로가 `ambiguous`로 인계됩니다. 현재 회차에서 다시 측정한 자료만으로 재검토하세요.
+
+가챠 그림은 일반 이미지 목록과 [전용 표시 레이어](../../docs/UPDATE_PIPELINE_KO.md#가챠-표시-레이어-인계)를 함께 대조합니다. 다음 명령은 저장한 자료만 읽으며, 출력 폴더에 `gacha_layers.json`을 만듭니다. `--capture-dir`은 여러 번 지정할 수 있습니다. `--inventory`에는 원본 이미지 수집기의 index.json 또는 inventory/all.json을 지정합니다. 교대 URL은 단일 문자열과 배열을 모두 읽으며 각 URL의 번호와 리비전을 유지합니다.
 
 ```powershell
 python tools/crawler/gacha_layers.py --root . --capture-dir D:/runs/current/captures --inventory D:/runs/current/local/images/index.json --out D:/runs/current/layer-review
