@@ -58,6 +58,25 @@ class LayerQueueTests(unittest.TestCase):
             gpu.store(self.root,[dict(self.slot, **change)])
             self.assertEqual(self.run_check()["slots"][0]["status"], "review_layer")
 
+    def test_fresh_revision_blocks_stale_measurement_for_no_text_and_plate(self):
+        gpu.store(self.root, [self.slot])
+        record = {k:self.slot[k] for k in ("id","url","sub","revision","sourcePng")}
+        layers.write(self.root/"review/gacha_no_text.json", dict(schema=1, slots=[record]))
+        def index(rev):
+            item = dict(id=494, gacha_image_url=self.url+"?"+rev)
+            layers.write(self.root/"gacha_index_1.sanitized.json",
+                         dict(endpoint="/gacha_index",payload=dict(gacha_canvas=dict(gacha_list=[item]))))
+        index("2612221000")
+        pinned = layers.project([self.root])
+        self.assertEqual(pinned[0]["revision"], "2612221000")
+        self.assertEqual(self.run_check()["summary"]["states"], {"revision_conflict":1})
+        layers.write(self.route_path,dict(routes={"c"*64:self.route},plates={"d"*64:"plate"}))
+        self.assertEqual(self.run_check()["summary"]["pending"], 1)
+        self.assertEqual(layers.audit(self.root,self.root,[self.root],slots=pinned)["pending"], 1)
+        index(self.slot["revision"])
+        self.assertEqual(self.run_check()["summary"]["states"], {"registered":1})
+        self.assertEqual(self.run_check([dict(url=self.url+"?2612221000")])["summary"]["pending"], 1)
+
     def test_measurement_is_not_translation(self):
         gpu.store(self.root,[self.slot])
         self.assertEqual(self.run_check()["slots"][0]["status"], "review_layer")
