@@ -19,6 +19,7 @@ namespace LilyMod
     {
         public const string DefaultCdnBaseUrl = "https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main";
         public string CdnBaseUrl { get; set; } = DefaultCdnBaseUrl;
+        public bool AllowCustomCdnUrl { get; set; } = false;
         public bool EnableDebugLog { get; set; } = false;
         public bool UseLocalCdn { get; set; } = false;
         public bool EnableApiTranslation { get; set; } = true;
@@ -151,6 +152,22 @@ namespace LilyMod
 
         private static DateTime _lastConfigWriteUtc = DateTime.MinValue;
 
+        internal static void MarkConfigSaved(string path)
+        {
+            try { _lastConfigWriteUtc = File.GetLastWriteTimeUtc(path); } catch { }
+        }
+
+        internal static bool IsAllowedCdnUrl(string url, bool allowCustom)
+        {
+            if (!Uri.TryCreate(url, UriKind.Absolute, out var u) || u.Scheme != "https" ||
+                !u.IsDefaultPort || u.UserInfo.Length != 0 || u.AbsolutePath.Contains("..")) return false;
+            if (allowCustom) return true;
+            const string repo = "/kekwkekw/lilyange-ko";
+            return string.Equals(u.Host, "raw.githubusercontent.com", StringComparison.OrdinalIgnoreCase) &&
+                (u.AbsolutePath.Equals(repo, StringComparison.OrdinalIgnoreCase) ||
+                 u.AbsolutePath.StartsWith(repo + "/", StringComparison.OrdinalIgnoreCase));
+        }
+
         public static bool TryReloadConfigIfChanged()
         {
             string path = Path.Combine(RootDir, "config.json");
@@ -182,6 +199,7 @@ namespace LilyMod
                     Config = new LilyModConfig
                     {
                         CdnBaseUrl = cdnUrl,
+                        AllowCustomCdnUrl = GetBool(root, "AllowCustomCdnUrl", false),
                         EnableDebugLog = GetBool(root, "EnableDebugLog", false),
                         UseLocalCdn = GetBool(root, "UseLocalCdn", false),
                         EnableApiTranslation = GetBool(root, "EnableApiTranslation", true),
@@ -230,6 +248,7 @@ namespace LilyMod
                 {
                     w.WriteStartObject();
                     w.WriteString("CdnBaseUrl", Config.CdnBaseUrl);
+                    w.WriteBoolean("AllowCustomCdnUrl", Config.AllowCustomCdnUrl);
                     w.WriteBoolean("EnableDebugLog", Config.EnableDebugLog);
                     w.WriteBoolean("UseLocalCdn", Config.UseLocalCdn);
                     w.WriteBoolean("EnableApiTranslation", Config.EnableApiTranslation);
@@ -282,15 +301,21 @@ namespace LilyMod
             return defVal;
         }
 
-        private static Action PrepareCore(string baseDir)
+        private static Action PrepareCore(string baseDir, Dictionary<string,string> files = null)
         {
-            var ui = LoadStringMap(Path.Combine(baseDir, "translations", "ko", "ui.json"));
-            var names = LoadStringMap(Path.Combine(baseDir, "translations", "ko", "names.json"));
-            var (scIdx, scSha) = LoadScenarioIndexWithSha(Path.Combine(baseDir, "translations", "ko", "scenario_index.json"));
-            var apiDict = LoadApiDict(Path.Combine(baseDir, "translations", "ko", "api_dict.json"));
-            var apiTpl = LoadApiTemplates(Path.Combine(baseDir, "translations", "ko", "api_templates.json"));
+            JsonDocument Read(string name)
+            {
+                string rel = "translations/ko/" + name + ".json";
+                return CheckFile(Path.Combine(baseDir,rel), files?[rel]);
+            }
+            var ui = LoadStringMap(Read("ui"), "ui.json");
+            var names = LoadStringMap(Read("names"), "names.json");
+            var (scIdx, scSha) = LoadScenarioIndexWithSha(Read("scenario_index"));
+            var apiDict = LoadApiDict(Read("api_dict"));
+            var apiTpl = LoadApiTemplates(Read("api_templates"));
+            if (files != null) CheckFile(Path.Combine(baseDir,CoreFiles.Last()),files[CoreFiles.Last()]);
 
-            AddKnownTitles(baseDir,ui,apiDict);
+            AddKnownTitles(baseDir,files,ui,apiDict);
             var (apiCross, wildcardRoots) = BuildApiIndexes(apiDict, apiTpl);
             var nextDisplay = DisplayCatalog.Build(apiDict);
 
@@ -1224,11 +1249,8 @@ namespace LilyMod
             return Sha256BytesHex(Encoding.UTF8.GetBytes(s ?? ""));
         }
 
-        public static string Sha256BytesHex(byte[] bytes)
-        {
-            using var sha = SHA256.Create();
-            return Convert.ToHexString(sha.ComputeHash(bytes)).ToLowerInvariant();
-        }
+        internal static string Sha256SpanHex(ReadOnlySpan<byte> data) => Convert.ToHexStringLower(SHA256.HashData(data));
+        public static string Sha256BytesHex(byte[] bytes) => Sha256SpanHex(bytes);
 
         public static string Sha256FileHex(string path)
         {
@@ -1324,14 +1346,12 @@ namespace LilyMod
             return result;
         }
 
-        private static Dictionary<string, string> LoadStringMap(string path)
+        private static Dictionary<string, string> LoadStringMap(JsonDocument document, string path)
         {
             var dict = new Dictionary<string, string>(StringComparer.Ordinal);
-            if (!File.Exists(path)) return dict;
+            using var doc=document;
             try
             {
-                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
-                if (doc.RootElement.ValueKind != JsonValueKind.Object) return dict;
                 foreach (var prop in doc.RootElement.EnumerateObject())
                 {
                     if (prop.Value.ValueKind == JsonValueKind.String)
@@ -1347,14 +1367,12 @@ namespace LilyMod
             return dict;
         }
 
-        private static Dictionary<string, Dictionary<string, Dictionary<string, string>>> LoadApiDict(string path)
+        private static Dictionary<string, Dictionary<string, Dictionary<string, string>>> LoadApiDict(JsonDocument document)
         {
             var result = new Dictionary<string, Dictionary<string, Dictionary<string, string>>>(StringComparer.OrdinalIgnoreCase);
-            if (!File.Exists(path)) return result;
+            using var doc=document;
             try
             {
-                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
-                if (doc.RootElement.ValueKind != JsonValueKind.Object) return result;
                 foreach (var ep in doc.RootElement.EnumerateObject())
                 {
                     if (ep.Value.ValueKind != JsonValueKind.Object) throw new InvalidDataException("api endpoint");
@@ -1382,15 +1400,13 @@ namespace LilyMod
             return result;
         }
 
-        private static (Dictionary<string, string> Paths, Dictionary<string, string> Shas) LoadScenarioIndexWithSha(string path)
+        private static (Dictionary<string, string> Paths, Dictionary<string, string> Shas) LoadScenarioIndexWithSha(JsonDocument document)
         {
             var paths = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             var shas = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-            if (!File.Exists(path)) return (paths, shas);
+            using var doc=document;
             try
             {
-                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
-                if (doc.RootElement.ValueKind != JsonValueKind.Object) return (paths, shas);
                 foreach (var prop in doc.RootElement.EnumerateObject())
                 {
                     if (prop.Value.ValueKind == JsonValueKind.String)
@@ -1412,14 +1428,12 @@ namespace LilyMod
             return (paths, shas);
         }
 
-        private static Dictionary<string, List<ApiTemplateRule>> LoadApiTemplates(string path)
+        private static Dictionary<string, List<ApiTemplateRule>> LoadApiTemplates(JsonDocument document)
         {
             var map = new Dictionary<string, List<ApiTemplateRule>>(StringComparer.OrdinalIgnoreCase);
-            if (!File.Exists(path)) return map;
+            using var doc=document;
             try
             {
-                using var doc = JsonDocument.Parse(File.ReadAllText(path, Encoding.UTF8));
-                if (doc.RootElement.ValueKind != JsonValueKind.Array) return map;
                 foreach (var el in doc.RootElement.EnumerateArray())
                 {
                     if (el.ValueKind != JsonValueKind.Object) throw new InvalidDataException("template");

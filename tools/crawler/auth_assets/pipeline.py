@@ -105,7 +105,7 @@ def normalize_broad_capture(capture, schema_acc=None):
                 # Nested story/info/effect IDs are not their owner's character ID.
                 if 'info_type' in node:kind='character_info'
                 elif re.fullmatch(r'ability_set[123]',key):kind='effect'
-                elif 'ability_level' in node:kind='ability'
+                elif 'ability_level' in node or (key in ('skill','ultimate') and 'ability_name' in node):kind='ability'
                 elif 'chara_name' in node or key in ('characters_book','character_list'):kind='character'
                 elif 'equipment' in key.lower():kind='equipment'
                 else:kind=key or 'item'
@@ -154,6 +154,10 @@ def normalize_broad_capture(capture, schema_acc=None):
                      'endpoint':endpoint,'json_path':path,'path_pattern':pat_clean,'selectors':selector,
                      'input_sha256':capture['input_sha256'],'capture_mode':'broad'}
                 if charid and str(charid).isdigit():row['character_id']=int(charid)
+                if endpoint in ('/total_war_detail','/total_war_index','/event_quest_special'):
+                    for field in ('quest_stage_id','quest_id'):
+                        v=selector.get(field)
+                        if re.fullmatch('[0-9]{1,12}',str(v)):row[field]=int(v)
                 if info is not None:row['info_type']=info
                 if 'equipment' in ids and str(ids['equipment']).isdigit():row['equipment_id']=int(ids['equipment'])
                 if 'ability' in ids and str(ids['ability']).isdigit():row['ability_id']=int(ids['ability'])
@@ -253,9 +257,11 @@ def read_har(path, broad=True):
         try:
             parsed_body=c.loads(body)
         except (ValueError, UnicodeDecodeError):
-            if not broad or 'json' in mime or len(body)>c.MAX_BYTES:
-                skipped['unreadable_response']+=1;continue
-            parsed_body=body.decode('utf-8',errors='replace') if isinstance(body,bytes) else body
+            # A successful login/region/error HTML page is not a data response.
+            skipped['unreadable_response' if 'json' in mime else 'non_json_response']+=1
+            continue
+        if not isinstance(parsed_body,(dict,list)):
+            skipped['non_structured_response']+=1;continue
         post=req.get('postData',{});form=[]
         if post.get('params'):form=[(x.get('name',''),x.get('value','')) for x in post['params']]
         elif post.get('text'):
@@ -335,7 +341,7 @@ def public_records(directory):
         if not path.exists():continue
         sha=c.digest(path.read_bytes())
         for n,r in enumerate(rows(path),1):
-            text=r.get('text')
+            text=r.get('source_jp',r.get('text',r.get('source')))
             if not isinstance(text,str) or not text.strip():continue
             pointer=r.get('json_pointer','')
             parts=[p for p in pointer.split('/') if p]

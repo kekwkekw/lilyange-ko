@@ -45,7 +45,6 @@ internal static partial class SettingsPanel
             dirty=false;
             Draw();
             if(scope==2)info.text="기본값 저장 완료";
-            if(scope!=0)BeginEdit();
             LilyModCore.Log?.Msg($"[LILY-SETTINGS] applied scope={scope} language={draft.DisplayLanguage} font={draft.LegacyFontMode} bg={draft.DialogueWindowAlpha} name={draft.DialogueAuthorNameAlpha}");
         }
         void Choice(Transform parent,string title,float y,string[] choices,Func<int> get,Action<int> set)

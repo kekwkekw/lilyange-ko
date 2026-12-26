@@ -10,6 +10,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterator
 
+if __package__:
+    from . import downloader as dl, extractor as ext
+else:
+    import downloader as dl
+    import extractor as ext
+
 _JAPANESE_RE = re.compile(r"[\u3040-\u309F\u30A0-\u30FF\u4E00-\u9FFF\u3400-\u4DBF\uFF66-\uFF9F]")
 
 _UI_CLASS_PREFIXES = (
@@ -127,24 +133,124 @@ def _detect_origin(file_path: Path) -> str:
     return "remote_bundle"
 
 
-def _discover_extracted_roots(work_dir: Path, platform: str) -> list[Path]:
-    extracted_base = work_dir / "extracted"
+def _resolve_coverage_roots(
+    work_dir: Path,
+    platform: str,
+    extractor_version: str,
+    snapshot_dir: Path | None = None,
+    builtin_extraction_dirs: list[Path] | None = None,
+) -> tuple[list[Path], dict[str, Any]]:
+    """Use current catalog -> matching state -> exact raw SHA -> one extractor version.
+
+    Historical hashes, other platforms and other extractor versions never enter a
+    coverage denominator merely because their files happen to be on disk.
+    """
     roots: list[Path] = []
-    if not extracted_base.is_dir():
-        return roots
+    seen_roots: set[Path] = set()
+    selected: list[dict[str, Any]] = []
+    missing: list[dict[str, Any]] = []
+    status_counts: Counter[str] = Counter()
+    if snapshot_dir is None:
+        base = work_dir / "snapshots" / platform
+        candidates = [p for p in base.iterdir() if p.is_dir() and (p / "all_remote_bundles.json").is_file()] if base.is_dir() else []
+        if candidates:
+            snapshot_dir = max(candidates, key=lambda p: p.stat().st_mtime)
+    summary = _read_json_safe(snapshot_dir / "catalog_graph_summary.json") if snapshot_dir else None
+    inventory = _read_json_safe(snapshot_dir / "all_remote_bundles.json") if snapshot_dir else None
+    if isinstance(inventory, dict):
+        inventory = inventory.get("bundles")
+    if not isinstance(inventory, list) or not isinstance(summary, dict):
+        missing.append({"reason": "no_resolved_catalog_snapshot"})
+        inventory = []
+        summary = {}
+    elif summary.get("platform", platform) != platform:
+        missing.append({"reason": "snapshot_platform_mismatch"})
+        inventory = []
+    if summary.get("unresolved_count", 0):
+        missing.append({"reason": "catalog_graph_unresolved", "count": summary["unresolved_count"]})
 
-    platform_dir = extracted_base / platform
-    if platform_dir.is_dir():
-        roots.append(platform_dir)
-    else:
-        roots.append(extracted_base)
+    def add_extraction(root: Path, source: dict[str, Any]) -> None:
+        meta = _read_json_safe(root / "meta.json")
+        if not isinstance(meta, dict) or meta.get("extractor_version") != extractor_version:
+            missing.append({**source, "reason": "missing_requested_extractor_version", "path": str(root)})
+            return
+        raw_sha = source.get("raw_sha256")
+        provenance_sha = (meta.get("bundle_provenance") or {}).get("raw_sha256")
+        if raw_sha and provenance_sha != raw_sha:
+            missing.append({**source, "reason": "extraction_raw_sha_mismatch"})
+            return
+        object_count = (meta.get("counts") or {}).get("objects") if isinstance(meta.get("counts"), dict) else None
+        if not isinstance(object_count, int) or object_count <= 0:
+            missing.append({**source, "reason": "no_decoded_unity_objects", "path": str(root)})
+            return
+        # Validate the report files once before consumers that tolerate malformed
+        # lines read them. Missing/invalid outputs cannot claim complete coverage.
+        expected_fields = {"objects.jsonl": "objects", "naninovel.jsonl": "naninovel_records", "strings.jsonl": "string_records", "failures.jsonl": "failures"}
+        for filename, field in expected_fields.items():
+            path = root / filename
+            try:
+                count = 0
+                with path.open("r", encoding="utf-8") as fh:
+                    for line in fh:
+                        if line.strip():
+                            if not isinstance(json.loads(line), dict):
+                                raise ValueError("non-object record")
+                            count += 1
+                expected = (meta.get("counts") or {}).get(field)
+                if expected is not None and count != expected:
+                    raise ValueError(f"count mismatch: expected {expected}, got {count}")
+            except (ValueError, OSError) as exc:
+                missing.append({**source, "reason": "invalid_extraction_output", "file": str(path), "error": str(exc)})
+                return
+        status = str(meta.get("status", "UNKNOWN"))
+        resolved_root = root.resolve()
+        if resolved_root not in seen_roots:
+            seen_roots.add(resolved_root)
+            roots.append(root)
+            status_counts[status] += 1
+        selected.append({**source, "path": str(root), "extraction_status": status})
 
-    apk_builtin_top = extracted_base / "android_apk_builtin"
-    if apk_builtin_top.is_dir() and apk_builtin_top not in roots:
-        if not any(apk_builtin_top.is_relative_to(r) for r in roots):
-            roots.append(apk_builtin_top)
-
-    return roots
+    seen_ids: set[str] = set()
+    for bundle in inventory:
+        if not isinstance(bundle, dict):
+            missing.append({"reason": "malformed_inventory_entry"})
+            continue
+        target = dl._normalize_bundle_entry(bundle)
+        key = target["internal_id"] or target["url"]
+        if key in seen_ids:
+            continue
+        seen_ids.add(key)
+        state_path = dl._asset_state_path(work_dir, platform, _sha256_text(key))
+        state = _read_json_safe(state_path)
+        if not isinstance(state, dict):
+            missing.append({"internal_id": key, "reason": "missing_acquisition_state"})
+            continue
+        reusable, _ = dl._can_reuse_existing(work_dir, state, target["unity_hash"], target["url"], integrity=False)
+        if not reusable:
+            missing.append({"internal_id": key, "reason": "stale_or_missing_raw_input"})
+            continue
+        raw_sha = state["raw_sha256"]
+        root = work_dir / "extracted" / raw_sha[:2] / raw_sha / extractor_version
+        add_extraction(root, {"internal_id": key, "raw_sha256": raw_sha, "source": "current_catalog"})
+    for root in builtin_extraction_dirs or []:
+        add_extraction(root, {"source": "explicit_builtin_directory"})
+    complete = bool(inventory) and not missing and all(k == "EXTRACTED" for k in status_counts)
+    scope = {
+        "status": "COMPLETE_FOR_SELECTED_INPUTS" if complete else ("PARTIAL" if roots else "UNKNOWN"),
+        "snapshot_dir": str(snapshot_dir) if snapshot_dir else None,
+        "catalog_sha256": summary.get("catalog_sha256"),
+        "platform": platform,
+        "extractor_version": extractor_version,
+        "expected_catalog_bundles": len(seen_ids),
+        "selected_unique_raw_inputs": len(roots),
+        "extraction_status_counts": dict(status_counts),
+        "selected_inputs": selected,
+        "missing_or_unresolved_inputs": missing,
+        "builtin_scope": "explicitly supplied extraction directories only",
+        "full_game_coverage_proven": False,
+        "raw_integrity_check": "existing state hash and file size; use crawl --integrity for content rehash",
+    }
+    return roots, scope
 
 
 def _collect_jsonl_files(roots: list[Path], filename: str) -> list[Path]:
@@ -153,7 +259,7 @@ def _collect_jsonl_files(roots: list[Path], filename: str) -> list[Path]:
     for root in roots:
         if not root.is_dir():
             continue
-        for p in sorted(root.rglob(filename)):
+        for p in [root / filename]:
             resolved = p.resolve()
             if resolved not in seen and p.is_file():
                 seen.add(resolved)
@@ -760,6 +866,8 @@ def _run_master_discovery(
     entries = sorted(class_summary.values(), key=lambda x: (-x["count"], x["origin"], x["script_class"]))
     master_report: dict[str, Any] = {
         "generated_at": _utc_now_iso(),
+        "detection_method": "class_and_asset_name_heuristic_only",
+        "master_table_absence_proven": False,
         "master_data_tables_detected_remote": master_like_remote > 0,
         "master_data_tables_detected_apk_builtin": master_like_apk > 0,
         "master_like_object_count_remote": master_like_remote,
@@ -776,6 +884,9 @@ def run_coverage_diff(
     platform: str,
     lilytrans_dir: str | Path,
     registry_zip: str | Path | None = None,
+    extractor_version: str = ext.EXTRACTOR_VERSION,
+    snapshot_dir: str | Path | None = None,
+    builtin_extraction_dirs: list[str | Path] | None = None,
 ) -> dict[str, Any]:
     work_path = Path(work_dir)
     lilytrans_path = Path(lilytrans_dir)
@@ -783,7 +894,12 @@ def run_coverage_diff(
     reports_dir = work_path / "reports" / platform
     reports_dir.mkdir(parents=True, exist_ok=True)
 
-    extracted_roots = _discover_extracted_roots(work_path, platform)
+    extracted_roots, coverage_scope = _resolve_coverage_roots(
+        work_path, platform, extractor_version,
+        Path(snapshot_dir) if snapshot_dir else None,
+        [Path(p) for p in (builtin_extraction_dirs or [])],
+    )
+    _atomic_write_json(reports_dir / "coverage_scope.json", coverage_scope)
     naninovel_files = _collect_jsonl_files(extracted_roots, "naninovel.jsonl")
     string_files = _collect_jsonl_files(extracted_roots, "strings.jsonl")
     object_files = _collect_jsonl_files(extracted_roots, "objects.jsonl")
@@ -818,6 +934,8 @@ def run_coverage_diff(
     summary: dict[str, Any] = {
         "generated_at": _utc_now_iso(),
         "platform": platform,
+        "coverage_scope": {k: v for k, v in coverage_scope.items() if k not in ("selected_inputs", "missing_or_unresolved_inputs")},
+        "unresolved_scope_count": len(coverage_scope["missing_or_unresolved_inputs"]),
         "work_dir": str(work_path),
         "acquisition_status": {
             "extracted_remote_bundle_dirs": len(bundle_dirs_remote),
@@ -856,6 +974,8 @@ def run_coverage_diff(
             "missing_candidates_count": ui_diff["missing_candidates_count"],
         },
         "master_discovery": {
+            "detection_method": master_discovery["detection_method"],
+            "master_table_absence_proven": False,
             "master_data_tables_detected_remote": master_discovery["master_data_tables_detected_remote"],
             "master_data_tables_detected_apk_builtin": master_discovery["master_data_tables_detected_apk_builtin"],
             "master_like_object_count_remote": master_discovery["master_like_object_count_remote"],

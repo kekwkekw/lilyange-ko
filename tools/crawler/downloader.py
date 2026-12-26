@@ -216,7 +216,7 @@ def _can_reuse_existing(
 
     raw_sha256 = existing_state.get("raw_sha256")
     actual_bytes = existing_state.get("actual_bytes")
-    if not isinstance(raw_sha256, str) or len(raw_sha256) < 4:
+    if not isinstance(raw_sha256, str) or len(raw_sha256)!=64 or any(x not in "0123456789abcdef" for x in raw_sha256):
         return False, None
     if not isinstance(actual_bytes, int) or actual_bytes <= 0:
         return False, None
@@ -520,7 +520,7 @@ def _download_single_bundle(
 
                 raw_path = _raw_bundle_path(work_dir, raw_sha256)
                 raw_path.parent.mkdir(parents=True, exist_ok=True)
-                if raw_path.exists() and raw_path.stat().st_size == bytes_written:
+                if raw_path.is_file() and raw_path.stat().st_size == bytes_written and _sha256_file(raw_path) == raw_sha256:
                     try:
                         tmp_path.unlink()
                     except OSError:

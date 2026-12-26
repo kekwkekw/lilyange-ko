@@ -2213,6 +2213,214 @@
         "character_names"
       ],
       "evidence": "review_20261219"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].name",
+      "categories": [
+        "quests"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].name",
+      "categories": [
+        "quests"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set3.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set3.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set2.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set2.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_set1.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_set1.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set1.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set1.description",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_set1.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_set1.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set1.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set1.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set2.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set2.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set3.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set3.name",
+      "categories": [
+        "abilities"
+      ],
+      "evidence": "a90_20261223"
+    },
+    {
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "categories": [
+        "live_ui"
+      ],
+      "evidence": "a90_replay_20261223"
+    },
+    {
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.mainstory_list[*].story_name",
+      "categories": [
+        "story_title"
+      ],
+      "evidence": "a90_replay_20261223"
+    },
+    {
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "categories": [
+        "story_title"
+      ],
+      "evidence": "a90_replay_20261223"
+    },
+    {
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].story_list[*].story_name",
+      "categories": [
+        "story_title"
+      ],
+      "evidence": "a90_replay_20261223"
     }
   ]
 }

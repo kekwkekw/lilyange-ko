@@ -170,22 +170,29 @@ Console.WriteLine(output);if(args.Length>1)File.WriteAllText(args[1],output);Env
 namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
 namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
 namespace LilyMod {
- public class ImageEntry { public string File,Sha256; }
+ public class ImageEntry { public string File,Sha256; public int Width,Height,Bytes; }
  public static class ImagePatch {
     public static bool LoadFromDisk(string s)=>false;
-    public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
+    public static bool LoadFromDisk(string dir,string hash,List<ImageEntry> entries)=>false;
+    public static ImageEntry ParseEntry(string key,JsonElement row)=>throw new NotSupportedException();
  }
 }
 
 // These console fixtures load only the text dictionaries, without Unity display rendering.
 namespace LilyMod {
  public static partial class LilytransStore {
+    private static readonly Dictionary<string,(string dir,JsonElement data)> DisplayRoots=new();
+    private static string Rel(string name)=>"translations/ko/display/"+name+".json";
+    private static bool EnabledDisplay(JsonElement data)=>false;
     private static void RestoreDisplay(bool local) {}
     private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) => Task.FromResult("");
  }
 }
 
 namespace LilyMod {
+ internal static class Display {
+    internal static JsonElement Read(string name,byte[] bytes)=>throw new NotSupportedException();
+ }
  internal static class NativeUiPatch { internal static void SyncState(string state) {} }
  internal static class LilyModCore { internal const string ModVersion="offline-test"; }
 }

@@ -175,7 +175,12 @@ namespace LilyMod
                 state.NativeWindowAlpha = native;
                 if (state.WaitingForStart) return;
                 float alpha = LilytransStore.Config.DialogueWindowAlpha;
-                if (alpha >= 0f) SetImageAlpha(state.TextPanelBg, Clamp01(alpha));
+                if (alpha >= 0f)
+                {
+                    var style = DialogueStyle.Resolve(LilytransStore.Config, native, state.OrigAuthorPanelAlpha);
+                    SetImageAlpha(state.TextPanelBg, style.Window);
+                    SetImageAlpha(state.AuthorNamePanelBg, style.Name);
+                }
                 else if (changed) ApplyToPrinter(state);
             }
             catch (Exception ex) { RuntimeModules.Fault("dialogue-alpha", ex); }
@@ -232,6 +237,12 @@ namespace LilyMod
                 try { ApplyToPrinter(kv.Value); } catch (Exception ex) { RuntimeModules.Fault("dialogue-refresh", ex); }
             }
             foreach (int id in expired) Printers.Remove(id);
+        }
+
+        internal static void Prune()
+        {
+            foreach (var kv in Printers.ToArray())
+                if (kv.Value.Owner == null) Printers.Remove(kv.Key);
         }
 
         private static PrinterVisualState Track(Component owner)

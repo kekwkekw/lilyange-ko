@@ -43,7 +43,7 @@ internal static partial class Display
             fingerprints[id]=(tex,gpu);
             return gpu;
         }
-        var hash=LilytransStore.Sha256BytesHex(MemoryMarshal.AsBytes(tex.GetPixels32().AsSpan()).ToArray());
+        var hash=LilytransStore.Sha256SpanHex(MemoryMarshal.AsBytes(tex.GetPixels32().AsSpan()));
         fingerprints[id]=(tex,hash);
         return hash;
     }
@@ -56,7 +56,7 @@ internal static partial class Display
                 RenderTexture.active=rt;
                 copy=new Texture2D(tex.width,tex.height,TextureFormat.RGBA32,false);
                 copy.ReadPixels(new Rect(0,0,tex.width,tex.height),0,0);
-                var digest=LilytransStore.Sha256BytesHex(MemoryMarshal.AsBytes(copy.GetPixels32().AsSpan()).ToArray());
+                var digest=LilytransStore.Sha256SpanHex(MemoryMarshal.AsBytes(copy.GetPixels32().AsSpan()));
                 return digest;
             }finally{RenderTexture.active=previous;RenderTexture.ReleaseTemporary(rt);if(copy!=null)Object.Destroy(copy);}
     }
@@ -105,14 +105,26 @@ internal static partial class Display
         }
         tiles.Clear();
     }
+    static byte[] ReadPlate(string key,int expectedBytes,int width,int height) {
+        try {
+            var bytes=File.ReadAllBytes(LilytransStore.GachaPlateFile(key));
+            if(bytes.Length!=expectedBytes || LilytransStore.Sha256BytesHex(bytes)!=key ||
+                LilytransStore.PngSize(bytes)!=(width,height))throw new InvalidDataException("gacha plate");
+            return bytes;
+        } catch {
+            LilytransStore.FlagAssetCorrupted();
+            throw;
+        }
+    }
     static void Label(Transform parent,JsonElement l){
         float x=l[0].GetSingle(),y=l[1].GetSingle(),w=l[2].GetSingle(),h=l[3].GetSingle();
         var key=l[7].GetString();
         if(!tiles.TryGetValue(key,out var tile)||tile==null||tile.texture==null){
-            var bytes=gacha.GetProperty("plates").GetProperty(key).GetBytesFromBase64();
+            int expectedBytes=gacha.GetProperty("plates").GetProperty(key).GetProperty("bytes").GetInt32();
+            var bytes=ReadPlate(key,expectedBytes,(int)w*2,(int)h*2);
             var tex=new Texture2D(2,2,TextureFormat.RGBA32,false);
             if(!ImageConversion.LoadImage(tex,bytes,true)||tex.width!=w*2||tex.height!=h*2){
-                Object.Destroy(tex);throw new InvalidDataException("label size");
+                Object.Destroy(tex);LilytransStore.FlagAssetCorrupted();throw new InvalidDataException("label size");
             }
             tex.wrapMode=TextureWrapMode.Clamp;tex.filterMode=FilterMode.Bilinear;
             tile=Sprite.Create(tex,new Rect(0,0,tex.width,tex.height),new Vector2(.5f,.5f));
@@ -122,17 +134,18 @@ internal static partial class Display
         var plate=rt.gameObject.AddComponent<Image>();plate.raycastTarget=false;plate.sprite=tile;
     }
     static void Draw(){
-        if(!ImagePatch.Korean)return;
+        if(!ImagePatch.Korean){fingerprints.Clear();return;}
         if(search&&observed!=null&&observed.gameObject.activeInHierarchy){
             manager=observed.GetComponentInParent<GachaCanvasManager>()??Object.FindObjectOfType<GachaCanvasManager>();
             search=false;
         }
         if((manager==null&&observed==null)||!On(gacha)||!LilytransStore.Config.EnableImageTranslation){
-            ClearArt();manager=null;fingerprints.Clear();return;
+            ClearArt();DropTiles();manager=null;fingerprints.Clear();return;
         }
         var target=observed!=null?observed:manager.Image_GachaImage;
-        if(target!=null&&!target.gameObject.activeInHierarchy){ClearArt();DropTiles();manager=null;observed=null;fingerprints.Clear();return;}
-        if(target==null||!target.gameObject.activeInHierarchy||(target.sprite==null&&target.overrideSprite==null)){if(owner!=null)ClearArt();return;}
+        if(target==null){ClearArt();DropTiles();fingerprints.Clear();return;}
+        if(!target.gameObject.activeInHierarchy){ClearArt();DropTiles();manager=null;observed=null;fingerprints.Clear();return;}
+        if(target.sprite==null&&target.overrideSprite==null){if(owner!=null)ClearArt();return;}
         var id=manager!=null?manager.GetSelectGachaId():-1;var sprite=target.m_OverrideSprite!=null?target.m_OverrideSprite:target.sprite;
         if(sprite==overlay&&overlay!=null&&owner==target)sprite=original;
         bool same=owner==target&&selection==id&&sprite==original&&baseSprite==target.sprite;

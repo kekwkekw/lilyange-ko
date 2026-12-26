@@ -24,7 +24,7 @@ namespace LilyMod {
   internal static string Last;
   internal static void SyncState(string state)=>Last=state;
  }
- internal static class LilyModCore { internal const string ModVersion="mock"; }
+ internal static class LilyModCore { internal const string ModVersion="mock"; internal static MelonLoader.MelonLogger.Instance Log=>LilytransStore.Log; }
  internal static partial class Display {
   internal static readonly Dictionary<string,JsonElement> Visible=new();
   internal static string Fault;
@@ -42,7 +42,7 @@ namespace LilyMod {
  internal class FakeHttp : HttpMessageHandler {
   internal static DateTime Now=DateTime.UtcNow;
   internal static ConcurrentDictionary<string,byte[]> Source=new();
-  internal static int Requests,Delays;
+  internal static int Requests,Delays,PngChecks;
   internal static Action<string> BeforeWrite,BeforeMove;
   internal static TaskCompletionSource Pause;
   internal static Action DuringRefresh;
@@ -73,11 +73,12 @@ namespace LilyMod {
   static string NewPath(string label)=>Path.GetFullPath("tmp/"+label);
   static void Start(string label){
    UserDataDirectory=NewPath(label);Directory.CreateDirectory(CacheDir);
-   Config=new(){CdnBaseUrl="https://mock.invalid"};
+   Config=new(){CdnBaseUrl="https://mock.invalid",AllowCustomCdnUrl=true};
    BeforeWrite=BeforeMove=null;Source.Clear();Pause=null;
    ColdState();
   }
   static void ColdState(){
+   ImageCorrupted=false;plateStamps.Clear();DisplayRoots.Clear();
    ImageRoot=null;CoreRoot=null;CoreReady=false;PendingImageReload=false;lastGood="";
    Display.Queue.Clear();Display.Visible.Clear();ImagePatch.Reset();NativeUiPatch.Last="";
   }
@@ -102,7 +103,7 @@ namespace LilyMod {
    Source[CoreFiles[4]]=JsonSerializer.SerializeToUtf8Bytes(new{TEST=new{path="translations/ko/scenarios/foo.json",sha256=new string('a',64)}});
    Source[FontRel]=ReadSeed(FontRel)??new byte[]{0,1,0,0,0,0,0,0};
    foreach(var f in Features)
-    Source[Rel(f)]=JsonSerializer.SerializeToUtf8Bytes(new{schema=1,test=rev,enabled=false});
+    Source[Rel(f)]=JsonSerializer.SerializeToUtf8Bytes(new{schema=f=="gacha"?2:1,test=rev,enabled=false});
    Source[ImageRel]=png??Png1;
    Source[Catalog]=JsonSerializer.SerializeToUtf8Bytes(new{schema=1,images=new[]{new{kind="sprite",name=rev,width,height=1,file="images/test.png",sha256=Sha(Source[ImageRel]),bytes=Source[ImageRel].Length}}});
    Source["manifest.json"]=JsonSerializer.SerializeToUtf8Bytes(new{schema=1,game="lilyange",files=Source.ToDictionary(e=>e.Key,e=>Sha(e.Value))});
@@ -150,7 +151,7 @@ namespace LilyMod {
    Start("local");Host("LOCAL");
    foreach(var p in Source)AtomicWriteBytes(Path.Combine(LocalCdnDir,p.Key),p.Value);
    void Preview(bool use){
-    File.WriteAllBytes(Path.Combine(RootDir,"config.json"),JsonSerializer.SerializeToUtf8Bytes(new{UseLocalCdn=use,CdnBaseUrl="https://mock.invalid",EnableDebugLog=true,EnableAuthCapture=true,CaptureUntilUtc="2000-01-01T00:00:00Z"}));
+    File.WriteAllBytes(Path.Combine(RootDir,"config.json"),JsonSerializer.SerializeToUtf8Bytes(new{UseLocalCdn=use,CdnBaseUrl="https://mock.invalid",AllowCustomCdnUrl=true,EnableDebugLog=true,EnableAuthCapture=true,CaptureUntilUtc="2000-01-01T00:00:00Z"}));
     LoadOrCreateConfig();
    }
    Preview(false);Restore();
@@ -240,7 +241,8 @@ namespace LilyMod {
    Check("retry-after-cancel",await Sync()&&ImagePatch.Loaded==Sha(Source[Catalog]));
    var bytes=(byte[])Png1.Clone();bytes[43]^=8;
    File.WriteAllBytes(Png(Sha(Png1)),bytes);ColdState();Restore();
-   Check("same-size-corruption",ImageRoot==null);
+   Check("same-size-boot-metadata",ImageRoot!=null && !ImageCorrupted);
+   Check("same-size-corruption",ImagePatch.VerifiedPayload("sprite:F:1x1",Sha(Png1))==null && ImageCorrupted);
    Check("same-size-retry",await Sync()&&ImageRoot!=null&&Verified(Png(Sha(Png1)),Sha(Png1)));
    string obj=Png(Sha(Png1)),previous=ImageRoot;Host("G");
    bool pngFault=false;
@@ -296,9 +298,16 @@ namespace LilyMod {
     var feature=JsonNode.Parse(bytes);feature["enabled"]=true;
     Modify(Rel(name),Encoding.UTF8.GetBytes(feature.ToJsonString()));
    }
+   void SupplyPlates(){
+    foreach(var p in JsonNode.Parse(Source[Rel("gacha")])["plates"].AsObject()){
+     string path="translations/ko/"+p.Value["file"].GetValue<string>();
+     Source[path]=File.ReadAllBytes(Path.Combine(root,path));
+    }
+   }
+   SupplyPlates();
    Check("enabled-features",await Sync()&&State(true));
    var enabled=Features.ToDictionary(k=>k,k=>Source[Rel(k)]);
-   void Approve(){Host("A");foreach(var k in Features)Modify(Rel(k),enabled[k]);}
+   void Approve(){Host("A");foreach(var k in Features)Modify(Rel(k),enabled[k]);SupplyPlates();}
    bool Off(string k)=>!Display.Visible.TryGetValue(k,out var entry)||
        entry.ValueKind!=JsonValueKind.Object||!entry.GetProperty("enabled").GetBoolean();
    Host("B");var m=JsonNode.Parse(Source["manifest.json"]);
@@ -362,6 +371,99 @@ namespace LilyMod {
    Approve();
    Check("reauthorize-after-migration",await Sync()&&State(true));
   }
+  static void PrivacyAndConfig(){
+   Start("privacy");
+   Config.AllowCustomCdnUrl=false;
+   Check("mock-host-pinned",!Online);
+   Config.CdnBaseUrl="https://raw.githubusercontent.com/kekwkekw/lilyange-ko/main";
+   Check("official-host",Online);
+   Check("reject-host-and-path-lookalikes",!IsAllowedCdnUrl("https://raw.githubusercontent.com.example/kekwkekw/lilyange-ko",false)
+    && !IsAllowedCdnUrl("https://raw.githubusercontent.com/kekwkekw/lilyange-ko-other",false));
+   Check("custom-host-limits",IsAllowedCdnUrl("https://mock.invalid",true) &&
+    new[]{"http://mock.invalid","https://mock.invalid:8443","https://user@mock.invalid","relative"}.All(u=>!IsAllowedCdnUrl(u,true)));
+   LoadOrCreateConfig();
+   var file=Path.Combine(RootDir,"config.json");
+   Check("pin-default-persisted",!JsonNode.Parse(File.ReadAllBytes(file))["AllowCustomCdnUrl"].GetValue<bool>());
+   var saved=DialogueOptions.From(Config);
+   var edit=new DialogueEdit(file,Config);
+   edit.Preview(saved with {DisplayLanguage="ja"},Config);
+   _lastConfigWriteUtc=DateTime.MinValue;
+   edit.Accept(Config,true,saved);
+   Check("save-no-reload",edit.Closed && _lastConfigWriteUtc==File.GetLastWriteTimeUtc(file) && !TryReloadConfigIfChanged());
+   foreach(var mode in new[]{"borad","",null,"strict"}){
+    Config.CaptureMode=mode;
+    Check("fail-closed-"+(mode??"null"),!AuthCapture.IsBroadMode());
+   }
+   Config.CaptureMode="BROAD";
+   Config.CaptureUntilUtc=DateTime.UtcNow.AddMinutes(5);
+   Check("explicit-broad",AuthCapture.IsBroadMode());
+   JsonNode Capture(string ep,string raw){
+    AuthCapture.ProcessAndWrite("/"+ep,raw,new(),true);
+    return JsonNode.Parse(File.ReadAllBytes(Directory.GetFiles(AuthCapture.CaptureDir,ep+"__*.sanitized.json").Single()))["payload"];
+   }
+   var clean=Capture("sample","""{"dmm_user_id":1,"friend_user_id":2,"user_data":{"name":"x","id":3},"rows":[{"nickname":"x","profile_message":"x","user_data":[{"name":"x"}],"name":"keep"}]}""");
+   Check("strip-personal-fields",JsonNode.DeepEquals(clean,JsonNode.Parse("""{"user_data":{"id":3},"rows":[{"user_data":[{}],"name":"keep"}]}""")));
+   var rawText=Capture("html","<p>?opensocial_viewer_id=private1&session_id=private2 access_token: 'private3' \"auth_token\":\"private4\"</p>");
+   Check("scrub-raw-tokens",!rawText.GetValue<string>().Contains("private"));
+  }
+  static async Task PlateAndObjectChecks(string root){
+   Start("objects");
+   var plates=Directory.GetFiles(Path.Combine(root,"translations/ko/display/gacha/plates"),"*.png")
+    .OrderBy(p=>p).Take(3).Select(File.ReadAllBytes).ToArray();
+   var png2=Convert.FromBase64String("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+ip1sAAAAASUVORK5CYII=");
+   string PlateRel(string sha)=>"display/gacha/plates/"+sha+".png";
+   void Offer(string rev,byte[] image,byte[] plate){
+    Host(rev,image);
+    var key=Sha(plate);
+    var (width,height)=PngSize(plate);
+    var meta=new{file=PlateRel(key),width,height,bytes=plate.Length};
+    var route=new{id=1,sub=false,size=new[]{2000,720},url="https://lilyange.webaccel.saikyo.biz/img/mgacha/1/gacha_img",
+     labels=new[]{new object[]{0,0,width/2,height/2,0,0,0,key}}};
+    Modify(Rel("gacha"),JsonSerializer.SerializeToUtf8Bytes(new{schema=2,test=rev,enabled=true,
+     plates=new Dictionary<string,object>{{key,meta}},routes=new Dictionary<string,object>{{new string('a',64),route}}}));
+    Source["translations/ko/"+meta.file]=plate;
+   }
+   Offer("A",Png1,plates[0]);
+   var key=Sha(plates[0]);var path=Png(key);
+   Check("external-plate-download",await Sync()&&Verified(path,key));
+   var first=kinds.Select(k=>Resolve(k,"active")).ToArray();
+   PngChecks=0;ColdState();Restore();
+   Check("plate-metadata-restore",StatusName("gacha")=="A" && ImageRoot!=null && PngChecks==0);
+   var bad=(byte[])plates[0].Clone();bad[42]^=1;
+   File.WriteAllBytes(path,bad);
+   var size=PngSize(plates[0]);
+   bool rejected=false;
+   try {Display.ReadPlate(key,bad.Length,size.width,size.height);}catch(InvalidDataException){rejected=true;}
+   Check("tampered-plate",rejected&&ImageCorrupted);
+   Check("plate-repair",await Sync()&&Verified(path,key)&&!ImageCorrupted);
+   File.WriteAllBytes(path,bad[..30]);ColdState();Restore();
+   Check("short-plate-rejected",StatusName("gacha")==null);
+   Check("short-plate-repair",await Sync()&&Verified(path,key));
+   PngChecks=0;Now=Now.AddMinutes(20);
+   Check("unchanged-20-minute-zero-png-hashes",await Sync()&&PngChecks==0,"checks="+PngChecks);
+   var broken=(byte[])Png1.Clone();broken[43]^=1;
+   File.WriteAllBytes(Png(Sha(Png1)),broken);
+   FlagAssetCorrupted();
+   Check("flag-forces-repair",await Sync()&&PngChecks>0&&!ImageCorrupted&&Verified(Png(Sha(Png1)),Sha(Png1)));
+   Offer("B",Png1,plates[1]);Check("objects-B",await Sync());
+   Offer("C",png2,plates[2]);Check("objects-C",await Sync());
+   Check("empty-sets-deleted",first.All(dir=>!Directory.Exists(dir)));
+   var retained=new[]{Png1,png2,plates[1],plates[2]}.Select(b=>Png(Sha(b))).ToArray();
+   var orphan=Png(Sha("orphan"u8.ToArray()));
+   var fresh=Png(Sha("fresh"u8.ToArray()));
+   File.WriteAllBytes(orphan,Png1);File.WriteAllBytes(fresh,Png1);
+   foreach(var p in retained.Append(path).Append(orphan))File.SetLastWriteTimeUtc(p,DateTime.UtcNow.AddHours(-1));
+   foreach(var k in new[]{"images","gacha"}){
+    var file=Path.Combine(Resolve(k,"previous"),k=="images"?Catalog:Rel(k));
+    var prior=File.ReadAllBytes(file);
+    File.WriteAllText(file,"{}");TrimCompletedSets();
+    Check("gc-abort-"+k,File.Exists(orphan));
+    File.WriteAllBytes(file,prior);
+   }
+   TrimCompletedSets();
+   Check("gc-keeps-active-and-previous",retained.All(File.Exists));
+   Check("gc-removes-only-old-orphans",!File.Exists(path)&&!File.Exists(orphan)&&File.Exists(fresh));
+  }
   static async Task Retry(){
    Start("clock");Requests=Delays=0;
    Pause=new(TaskCreationOptions.RunContinuationsAsynchronously);
@@ -376,6 +478,7 @@ namespace LilyMod {
   }
   public static async Task<int> Main(string[] args){
    try {
+    PrivacyAndConfig();await PlateAndObjectChecks(args[1]);
     await Startup();await Generations();await Damage();await Interruptions();await Retry();
     await Boundaries();await Withdraw(args[1]);
     if(args.Length>2) {

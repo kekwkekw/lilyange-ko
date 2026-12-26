@@ -27,10 +27,14 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     write('Host.csproj',"""<Project Sdk="Microsoft.NET.Sdk">
       <PropertyGroup><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings>
        <OutputType>Exe</OutputType><NuGetAudit>false</NuGetAudit><UseSharedCompilation>false</UseSharedCompilation>
-      </PropertyGroup><ItemGroup><EmbeddedResource Include="seed.zip" LogicalName="LilyMod.starter.zip" /></ItemGroup>
+      </PropertyGroup><ItemGroup><EmbeddedResource Include="seed.zip" LogicalName="LilyMod.starter.zip" />
+        <EmbeddedResource Include="capture_policy.json" LogicalName="LilyMod.capture_policy.json" /></ItemGroup>
     </Project>""")
     write('Program.cs',(tool/'Program.cs').read_text('utf8'))
-    write('PresentationRules.cs',read('PresentationRules.cs'))
+    for name in ('PresentationRules.cs','DialogueSettings.cs','CaptureContract.cs','capture_policy.json'):
+        write(name,read(name))
+    auth=replace(read('AuthCapture.cs'),'Il2CppSystem.Collections.Generic.Dictionary','System.Collections.Generic.Dictionary')
+    write('AuthCapture.cs',replace(auth,'private static void ProcessAndWrite','internal static void ProcessAndWrite'))
     write('DisplayCatalog.cs',read('DisplayCatalog.cs'))
     seed=replace(read('build_seed.py'),"Path(__file__).resolve().parents[3]",'Path('+repr(str(root))+')')
     write('seed.py',seed)
@@ -41,6 +45,7 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     cache=replace(cache,'File.Move(tmp, path, overwrite: true);','FakeHttp.BeforeMove?.Invoke(path);File.Move(tmp, path, overwrite: true);')
     write('LilytransCache.cs',cache)
     g=read('GenerationStore.cs')
+    g=replace(g,'stamp=ImageStamp(path);','Interlocked.Increment(ref FakeHttp.PngChecks);stamp=ImageStamp(path);')
     branch=next(line for line in g.splitlines() if 'if(Verified' in line and '(target,e.Sha256' in line and ')return;' in line)
     g=replace(g,branch,branch.replace(')return;','){FakeHttp.VerifiedAsset?.Invoke(target);return;}'))
     tick=splice(g,'internal static void TickSync()', 'private static async Task<byte[]> Download')
@@ -48,6 +53,7 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     display=read('Display.cs')
     storage=splice(display,'public static partial class LilytransStore','internal static partial class Display')
     validation=splice(display,'static bool On(JsonElement','internal static void Set(')
+    validation+=splice(read('GachaDisplay.cs'),'static byte[] ReadPlate','static void Label(').replace('static byte[] ReadPlate','internal static byte[] ReadPlate')
     queue=next(line for line in display.splitlines() if 'ConcurrentQueue<' in line and 'Queue=new();' in line)
     tick=splice(display,'while(Queue.TryDequeue','}catch')
     write('Display.cs','using System.Text.Json;using System.Collections.Concurrent;namespace LilyMod;\n'+storage+
@@ -55,11 +61,12 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     img=read('ImagePatch.cs')
     image=splice(img,'public sealed class ImageEntry','[ThreadStatic]')
     image+=splice(img,'public static List<ImageEntry> ParseCatalog','public static void RefreshActiveImages')
+    image+=splice(img,'internal static byte[] VerifiedPayload','internal static Texture2D MatchedTexture')
     image=image.replace('private static bool shapeHook;', 'static readonly List<int> Waiting=new();')
     if 'bool catalogChanged' in image:
         image+='internal static void RefreshMock(){_=catalogChanged;catalogChanged=false;FakeHttp.Refresh();}'
     image+='static void UndoPhrases(){} static readonly Dictionary<string,(int w,int h)> Sizes=new();static string UrlKey(string url)=>"url:"+url;internal static string Loaded => LoadedCatalogSha;internal static void Reset(){LoadedCatalogSha=null;} }'
-    write('ImagePatch.cs','using System.Text.Json;using Sprite=System.Object;using Texture2D=System.Object; namespace LilyMod;\n'+image)
+    write('ImagePatch.cs','using System.Text;using System.Text.Json;using Sprite=System.Object;using Texture2D=System.Object; namespace LilyMod;\n'+image)
     main=splice(read('LilyModCoreAndNani.cs'),'if (LilytransStore.PendingImageReload)','if (++_pruneCounter')
     main=main.replace("ImagePatch.RefreshCatalogImages","ImagePatch.RefreshActiveImages")
     main=main.replace("ImagePatch.RefreshActiveImages","ImagePatch.RefreshMock" if 'bool catalogChanged' in image else "FakeHttp.Refresh")

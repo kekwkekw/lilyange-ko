@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>LilyMod</AssemblyName>
-    <Version>0.7.4</Version>
+    <Version>0.7.5</Version>
     <PathMap>$(MSBuildProjectDirectory)=/src/LilyMod</PathMap>
     <RootNamespace>LilyMod</RootNamespace>
     <ImplicitUsings>enable</ImplicitUsings>
@@ -10,8 +10,8 @@
     <LangVersion>latest</LangVersion>
   </PropertyGroup>
   <PropertyGroup>
-    <LemonNet6 Condition="'$(LemonNet6)' == ''">D:\GC_Android\tools\LemonLoader-v0.7.4-android.4\assets\LemonLoader\runtime\loader\net6</LemonNet6>
-    <InteropDir Condition="'$(InteropDir)' == ''">D:\lily_workspace\android_research\smoke\interop</InteropDir>
+    <LemonNet6 Condition="'$(LemonNet6)' == ''">$(MSBuildProjectDirectory)\..\..\..\..\..\_shared\tools\LemonLoader-v0.7.4-android.4\assets\LemonLoader\runtime\loader\net6</LemonNet6>
+    <InteropDir Condition="'$(InteropDir)' == ''">$(MSBuildProjectDirectory)\..\..\..\..\assets\interop</InteropDir>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="MelonLoader"><HintPath>$(LemonNet6)\MelonLoader.dll</HintPath><Private>false</Private></Reference>

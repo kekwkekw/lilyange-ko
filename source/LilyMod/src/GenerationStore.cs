@@ -14,11 +14,20 @@ public static partial class LilytransStore
     internal static volatile bool PendingUiReload;
     private static volatile string CoreRoot;
     internal static volatile string ImageRoot;
+    internal static volatile bool ImageCorrupted;
+    internal static void FlagAssetCorrupted()=>ImageCorrupted=true;
+    internal static string GachaPlateFile(string sha) {
+        if(CoreRoot==LocalCdnDir) {
+            var path=Path.Combine(LocalCdnDir,"translations","ko","display","gacha","plates",sha+".png");
+            if(File.Exists(path))return path;
+        }
+        return Png(sha);
+    }
     private static string Sets=>Path.Combine(CacheDir,"sets");
     private static string Png(string hash)=>Path.Combine(CacheDir,"objects",hash+".png");
     private static ZipArchive _seed;
     private static DateTime nextSync;
-    private static bool Online=>CoreRoot!=LocalCdnDir && Uri.TryCreate(Config.CdnBaseUrl,UriKind.Absolute,out var u) && u.Scheme=="https";
+    private static bool Online=>CoreRoot!=LocalCdnDir && IsAllowedCdnUrl(Config.CdnBaseUrl,Config.AllowCustomCdnUrl);
     private static bool ValidHash(string h)=>h!=null && h.Length==64 && h.All(Uri.IsHexDigit);
     internal static bool SafeRel(string p,string prefix,string suffix)=>p!=null && p.StartsWith(prefix,StringComparison.Ordinal)
         && p.EndsWith(suffix,StringComparison.Ordinal) && !p.Contains("..") && !p.Contains("//")
@@ -74,9 +83,14 @@ public static partial class LilytransStore
         return Sha256Hex(string.Join("|",CoreFiles.Select(p=>files[p])));
     }
     private static string CoreDir(Dictionary<string,string> files)=>Path.Combine(Sets,"core-"+CoreId(files));
-    private static void CheckFile(string path,string hash) {
-        if(!Verified(path,hash))throw new InvalidDataException(Path.GetFileName(path));
+    private static byte[] ReadVerified(string path,string hash) {
+        if(!ValidHash(hash) || !File.Exists(path) || new FileInfo(path).Length is <=0 or >=33554432)return null;
+        var bytes=File.ReadAllBytes(path);
+        return Sha256BytesHex(bytes).Equals(hash,StringComparison.OrdinalIgnoreCase)?bytes:null;
+    }
+    private static JsonDocument CheckFile(string path,string hash) {
         if(path.EndsWith(".ttf")) {
+            if(!Verified(path,hash))throw new InvalidDataException(Path.GetFileName(path));
             using var font=File.OpenRead(path);
             Span<byte> header=stackalloc byte[16];
             font.ReadExactly(header[..12]);
@@ -94,21 +108,23 @@ public static partial class LilytransStore
                 if(header[..4].SequenceEqual("head"u8)&&length>=54)head=true;
             }
             if(!cmap||!head)throw new InvalidDataException("font tables");
+            return null;
         }
-        if(path.EndsWith(".json")) {
-            using var stream=File.OpenRead(path);
-            using var doc=JsonDocument.Parse(stream,new JsonDocumentOptions{AllowDuplicateProperties=false});
-            if(doc.RootElement.ValueKind!=(path.EndsWith("api_templates.json")?JsonValueKind.Array:JsonValueKind.Object))
-                throw new InvalidDataException("shape");
+        var bytes=hash==null?File.ReadAllBytes(path):ReadVerified(path,hash);
+        if(bytes==null)throw new InvalidDataException(Path.GetFileName(path));
+        var doc=JsonDocument.Parse(bytes,new JsonDocumentOptions{AllowDuplicateProperties=false});
+        if(doc.RootElement.ValueKind!=(path.EndsWith("api_templates.json")?JsonValueKind.Array:JsonValueKind.Object)) {
+            doc.Dispose();
+            throw new InvalidDataException("shape");
         }
+        return doc;
     }
     private static bool TryRestoreCore(string dir) {
         if(dir==null)return false;
         try {
             var files=Manifest(File.ReadAllText(Path.Combine(dir,"manifest.json")));
             if(dir!=LocalCdnDir && dir!=CacheDir && CoreDir(files)!=dir)return false;
-            foreach(string rel in CoreFiles)CheckFile(Path.Combine(dir,rel),files[rel]);
-            LoadCoreFromDir(dir);
+            PrepareCore(dir,files)();
             return true;
         }catch(Exception e){Log?.Warning("[LILY] skipped core: "+e.GetType().Name);return false;}
     }
@@ -148,12 +164,13 @@ public static partial class LilytransStore
                 string sha=root==CacheDir||root==LocalCdnDir?
                     Manifest(File.ReadAllText(Path.Combine(root,"manifest.json"))).GetValueOrDefault(Catalog):
                     Path.GetFileName(root).Substring(7);
-                if(!Verified(file,sha))continue;
-                var entries=CheckedImages(File.ReadAllText(file),out var specs);
+                var data=ReadVerified(file,sha);
+                if(data==null)continue;
+                var entries=CheckedImages(Encoding.UTF8.GetString(data),out var specs);
                 var ko=Path.GetDirectoryName(file);
                 if(entries.DistinctBy(e=>ImageFile(ko,e)).Any(e=>
-                    !VerifiedImage(ImageFile(ko,e),e.Sha256,specs[e.Sha256],out _)))continue;
-                if(ImagePatch.LoadFromDisk(Path.GetDirectoryName(file))) { ImageRoot=root;break; }
+                    !HasValidObjectMeta(ImageFile(ko,e),specs[e.Sha256])))continue;
+                if(ImagePatch.LoadFromDisk(ko,sha,entries)) { ImageRoot=root;break; }
             }catch(Exception e){Log?.Warning("[LILY] skipped image set: "+e.GetType().Name);}
         }
         Status(local?"local":"started");
@@ -204,8 +221,7 @@ public static partial class LilytransStore
             if(!Verified(stored,Sha256BytesHex(raw)))AtomicWriteBytes(stored,raw);
             return;
         }
-        foreach(var rel in CoreFiles)CheckFile(Path.Combine(dir,rel),files[rel]);
-        var activate=PrepareCore(dir);
+        var activate=PrepareCore(dir,files);
         var fontChanged=FontFilePath==null || !Verified(FontFilePath,files[CoreFiles.Last()]);
         token.ThrowIfCancellationRequested();
         AtomicWriteBytes(Path.Combine(dir,"manifest.json"),raw);
@@ -217,25 +233,28 @@ public static partial class LilytransStore
     internal static List<ImageEntry> CheckedImages(string json)=>CheckedImages(json,out _);
     private static List<ImageEntry> CheckedImages(string json,out Dictionary<string,(int w,int h,int size)> specs) {
         using var doc=JsonDocument.Parse(json,new JsonDocumentOptions{AllowDuplicateProperties=false});
-        var list=ImagePatch.ParseCatalog(json);
-        var images=doc.RootElement.GetProperty("images");
-        var count=images.ValueKind==JsonValueKind.Array?images.GetArrayLength():images.EnumerateObject().Count();
-        if(count==0 || count!=list.Count || list.Any(x=>!ValidHash(x.Sha256)||!SafeRel(x.File,"images/",".png"))
-            || list.GroupBy(x=>x.File).Any(g=>g.Select(x=>x.Sha256).Distinct().Count()!=1))
-            throw new InvalidDataException("image catalog");
-        specs=new();
-        var rows=images.ValueKind==JsonValueKind.Array?images.EnumerateArray().ToArray():
-            images.EnumerateObject().Select(x=>x.Value).ToArray();
-        for(int i=0;i<list.Count;i++) {
-            var row=rows[i];
-            int w=row.GetProperty("width").GetInt32(),h=row.GetProperty("height").GetInt32();
-            int size=row.TryGetProperty("bytes",out var b)?b.GetInt32():0;
-            string sha=list[i].Sha256;
-            if(w is <1 or >16384 || h is <1 or >16384 || size is <0 or >=33554432 ||
-               (specs.TryGetValue(sha,out var old)&&old!=(w,h,size)))
+        var list=new List<ImageEntry>();
+        var metadata=new Dictionary<string,(int w,int h,int size)>();
+        var paths=new Dictionary<string,string>(StringComparer.Ordinal);
+        void Add(string key,JsonElement row) {
+            var e=ImagePatch.ParseEntry(key,row);
+            if(e==null || !ValidHash(e.Sha256) || !SafeRel(e.File,"images/",".png") ||
+                (paths.TryGetValue(e.File,out var prior) && prior!=e.Sha256))
+                throw new InvalidDataException("image catalog");
+            var spec=(e.Width,e.Height,e.Bytes);
+            if(e.Width is <1 or >16384 || e.Height is <1 or >16384 || e.Bytes is <0 or >=33554432 ||
+                (row.TryGetProperty("bytes",out var b) && b.ValueKind!=JsonValueKind.Number) ||
+                (metadata.TryGetValue(e.Sha256,out var old) && old!=spec))
                 throw new InvalidDataException("image metadata");
-            specs[sha]=(w,h,size);
+            paths[e.File]=e.Sha256;
+            metadata[e.Sha256]=spec;
+            list.Add(e);
         }
+        var images=doc.RootElement.GetProperty("images");
+        if(images.ValueKind==JsonValueKind.Array)foreach(var row in images.EnumerateArray())Add(null,row);
+        else foreach(var row in images.EnumerateObject())Add(row.Name,row.Value);
+        if(list.Count==0)throw new InvalidDataException("image catalog");
+        specs=metadata;
         return list;
     }
     internal static (int width,int height) PngSize(byte[] bytes)=>PngSize(bytes.AsSpan());
@@ -263,6 +282,11 @@ public static partial class LilytransStore
         if((spec.size!=0 && bytes.Length!=spec.size) || PngSize(bytes)!=(spec.w,spec.h))
             throw new InvalidDataException("png dimensions or length");
     }
+    private static bool HasValidObjectMeta(string path,(int w,int h,int size) spec) {
+        if(!File.Exists(path))return false;
+        var len=new FileInfo(path).Length;
+        return spec.size>0 ? len==spec.size : len is >=57 and <33554432;
+    }
     private static bool VerifiedImage(string path,string hash,(int w,int h,int size) spec,out FileStamp stamp) {
         stamp=default;
         if(!File.Exists(path))return false;
@@ -274,7 +298,7 @@ public static partial class LilytransStore
         try {
             var bytes=buffer.AsSpan(0,(int)f.Length);
             f.ReadExactly(bytes);
-            if(Convert.ToHexStringLower(System.Security.Cryptography.SHA256.HashData(bytes))!=hash)return false;
+            if(Sha256SpanHex(bytes)!=hash)return false;
             CheckPng(bytes,spec);
             return true;
         }finally{System.Buffers.ArrayPool<byte>.Shared.Return(buffer);}
@@ -296,7 +320,7 @@ public static partial class LilytransStore
             await done.Task.ConfigureAwait(false);
         }
     }
-    private sealed record ImageInstall(string Dir,string Hash,CancellationToken Token,FileStamp[] Objects) {
+    private sealed record ImageInstall(string Dir,string Hash,CancellationToken Token,FileStamp[] Objects,List<ImageEntry> Entries) {
         internal readonly MainSwitch Switch=new(Token);
         internal bool Changed=>Objects.Any(file=>ImageStamp(file.Path)!=file);
     }
@@ -313,7 +337,7 @@ public static partial class LilytransStore
             // Detect replacement between worker verification and this frame without hashing every PNG on Unity.
             if(!Verified(path,request.Hash)||request.Changed)
                 throw new InvalidDataException("staged images changed");
-            if(!ImagePatch.LoadFromDisk(Path.GetDirectoryName(path)))
+            if(!ImagePatch.LoadFromDisk(Path.GetDirectoryName(path),request.Hash,request.Entries))
                 throw new InvalidDataException("image activation");
             loaded=true;
             refresh();
@@ -338,10 +362,14 @@ public static partial class LilytransStore
         var dir=Path.Combine(Sets,"images-"+sha);
         var file=Path.Combine(dir,Catalog);
         var legacy=Path.Combine(CacheDir,Catalog);
-        var data=Verified(file,sha)?File.ReadAllBytes(file):Verified(legacy,sha)?File.ReadAllBytes(legacy):await Download(Catalog,sha,token);
+        var cached=ReadVerified(file,sha);
+        var data=cached??ReadVerified(legacy,sha)??await Download(Catalog,sha,token);
         var entries=CheckedImages(Encoding.UTF8.GetString(data),out var specs);
         int repaired=0;
         var objects=entries.DistinctBy(x=>x.Sha256).ToArray();
+        token.ThrowIfCancellationRequested();
+        if(!ImageCorrupted && ImageRoot==dir && Resolve("images","active")==dir && cached!=null &&
+            objects.All(e=>HasValidObjectMeta(Png(e.Sha256),specs[e.Sha256])))return;
         var stamps=new FileStamp[objects.Length];
         await Parallel.ForEachAsync(Enumerable.Range(0,objects.Length),new ParallelOptions{MaxDegreeOfParallelism=4,CancellationToken=token},
             async (i,ct)=>{
@@ -358,9 +386,10 @@ public static partial class LilytransStore
                 Interlocked.Increment(ref repaired);
             });
         token.ThrowIfCancellationRequested();
-        var request=new ImageInstall(dir,sha,token,stamps);
+        var request=new ImageInstall(dir,sha,token,stamps,entries);
         if(repaired==0 && ImageRoot==dir && Verified(file,sha) && Resolve("images","active")==dir) {
             if(request.Changed)throw new InvalidDataException("active images changed");
+            ImageCorrupted=false;
             return;
         }
         AtomicWriteBytes(file,data);
@@ -369,33 +398,100 @@ public static partial class LilytransStore
         PendingImageReload=true;
         try {await request.Switch.WaitAsync().ConfigureAwait(false);}
         finally {Interlocked.CompareExchange(ref imageInstall,null,request);}
+        ImageCorrupted=false;
         Log?.Msg("[LILY] images ready "+entries.Count+" "+sha);
     }
-    // Keep the rollback slot plus the newest complete content. Do not touch legacy files or incomplete downloads.
+    private static bool IsLink(string path)=>(File.GetAttributes(path)&FileAttributes.ReparsePoint)!=0;
+    private static bool ManagedPath(string root,string rel) {
+        if(IsLink(root))return false;
+        var path=root;
+        foreach(var part in rel.Split('/')) {
+            path=Path.Combine(path,part);
+            try {if(IsLink(path))return false;}
+            catch(FileNotFoundException){break;}
+            catch(DirectoryNotFoundException){break;}
+        }
+        return true;
+    }
     private static void TrimCompletedSets() {
-        foreach(string kind in new[]{"core","images"}) {
+        if(IsLink(CacheDir) || IsLink(Sets))return;
+        var live=DisplayRoots.Values.Select(v=>v.dir).Append(CoreRoot).Append(ImageRoot)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+        foreach(string kind in new[]{"core","images","gacha","news","fortune"}) {
             var active=Resolve(kind,"active");
             var previous=Resolve(kind,"previous");
-            if(active==null || previous==null || active==previous)continue;
+            if(active==null || previous==null)continue;
+            live.Add(active);
+            live.Add(previous);
+            var marker=kind=="core"?"manifest.json":kind=="images"?Catalog:Rel(kind);
+            var files=kind=="core"?CoreFiles.Append(marker).ToArray():new[]{marker};
             foreach(string folder in Directory.EnumerateDirectories(Sets,kind+"-*")) {
-                if(folder==active || folder==previous || folder==ImageRoot || folder==CoreRoot)continue;
-                if(!ValidHash(Path.GetFileName(folder).Substring(kind.Length+1)))continue;
-                if(!File.Exists(Path.Combine(folder,kind=="core"?"manifest.json":Catalog)))continue;
-                if((File.GetAttributes(folder)&FileAttributes.ReparsePoint)!=0)continue;
-                foreach(var rel in kind=="core"?CoreFiles.Append("manifest.json"):new[]{Catalog})
-                    File.Delete(Path.Combine(folder,rel));
+                if(live.Contains(folder) || !ValidHash(Path.GetFileName(folder)[(kind.Length+1)..]))continue;
+                if(files.Any(rel=>!ManagedPath(folder,rel)) || !File.Exists(Path.Combine(folder,marker)))continue;
+                foreach(var rel in files)File.Delete(Path.Combine(folder,rel));
+                foreach(var rel in new[]{"translations/ko/display","translations/ko","translations","fonts",""}) {
+                    try {
+                        var path=Path.Combine(folder,rel);
+                        if(Directory.Exists(path) && ManagedPath(folder,rel))Directory.Delete(path,false);
+                    } catch(Exception e) when(e is IOException or UnauthorizedAccessException) { }
+                }
             }
+        }
+        if(ImageRoot!=null || !Config.EnableImageTranslation)PruneUnusedObjects();
+    }
+    private static void PruneUnusedObjects() {
+        var objects=Path.Combine(CacheDir,"objects");
+        if(!Directory.Exists(objects) || IsLink(objects))return;
+        var keepShas=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        // Finish validating every retained catalog before considering any deletion.
+        try {
+            foreach(var kind in new[]{"images","gacha"}) {
+                var roots=new HashSet<string>();
+                var loaded=kind=="images"?ImageRoot:DisplayRoots.GetValueOrDefault("gacha").dir;
+                if(loaded!=null)roots.Add(loaded);
+                foreach(var slot in new[]{"active","previous"}) {
+                    try {if(IsLink(Pointer(kind,slot)))return;}
+                    catch(FileNotFoundException){continue;}
+                    var dir=Resolve(kind,slot);
+                    if(dir==null)return;
+                    roots.Add(dir);
+                }
+                var rel=kind=="images"?Catalog:Rel(kind);
+                foreach(var dir in roots) {
+                    if(!ManagedPath(dir,rel))return;
+                    var hash=dir==CacheDir || dir==LocalCdnDir?
+                        Manifest(File.ReadAllText(Path.Combine(dir,"manifest.json")))[rel]:
+                        Path.GetFileName(dir)[(kind.Length+1)..];
+                    var bytes=ReadVerified(Path.Combine(dir,rel),hash);
+                    if(bytes==null)return;
+                    if(kind=="images") {
+                        foreach(var entry in CheckedImages(Encoding.UTF8.GetString(bytes)))keepShas.Add(entry.Sha256);
+                    } else {
+                        var data=Display.Read("gacha",bytes);
+                        if(EnabledDisplay(data))
+                            foreach(var plate in data.GetProperty("plates").EnumerateObject())keepShas.Add(plate.Name);
+                    }
+                }
+            }
+        } catch {return;}
+        var cutoff=DateTime.UtcNow.AddMinutes(-10);
+        foreach(var path in Directory.EnumerateFiles(objects,"*.png")) {
+            var sha=Path.GetFileNameWithoutExtension(path);
+            if(ValidHash(sha) && !keepShas.Contains(sha) && !IsLink(path) && File.GetLastWriteTimeUtc(path)<cutoff)
+                File.Delete(path);
         }
     }
     // Temporary exact-source additions only for the two verified pre-update dictionaries.
     // New dictionaries always supersede the supplement, including removals and review decisions.
-    private static void AddKnownTitles(string root,Dictionary<string,string> ui,Dictionary<string,Dictionary<string,Dictionary<string,string>>> api) {
+    private static void AddKnownTitles(string root,Dictionary<string,string> files,Dictionary<string,string> ui,Dictionary<string,Dictionary<string,Dictionary<string,string>>> api) {
         using var stream=typeof(LilytransStore).Assembly.GetManifestResourceStream("LilyMod.gacha_titles.json");
         if(stream==null)return;
         using var doc=JsonDocument.Parse(stream);
         void Add(string key,Dictionary<string,string> map) {
             var node=doc.RootElement.GetProperty(key);
-            if(!Verified(Path.Combine(root,"translations","ko",key+".json"),node.GetProperty("base").GetString()))return;
+            var rel="translations/ko/"+key+".json";
+            var expected=node.GetProperty("base").GetString();
+            if(files!=null ? files[rel]!=expected : !Verified(Path.Combine(root,rel),expected))return;
             foreach(var pair in node.GetProperty("entries").EnumerateObject())map.TryAdd(pair.Name,pair.Value.GetString());
         }
         Add("ui",ui);

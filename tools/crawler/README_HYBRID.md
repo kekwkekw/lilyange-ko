@@ -1,8 +1,39 @@
 # Authenticated collection → authoring reuse
 
+## 홈 광고는 매 갱신 때 따로 확인
+
+홈에 정상 접속한 뒤 새 `/home_index` 수집 시각을 확인한다. 단말에서 같은 응답 본문은 이전 파일을 재사용할 수 있다. 기기 파일을 오늘 복사해도 새 응답을 확보했다고 볼 수 없다. 홈 방문이나 공개 카탈로그만으로는 최신 광고를 보장하지 않는다.
+
+- 작은 배너는 `home_canvas.banner_url`, 큰 팝업은 `landing_all`과 `landing`에서 읽는다. 자동 팝업을 이미 닫았으면 `landing`이 비어 있을 수 있다. 광고 번호만 보고 URL을 만들지 않는다.
+- PC 수집기는 `ready/Images/home_ads.json`, `home_ads_urls.jsonl`과 `ready/COVERAGE.json`을 생성한다. 저장소의 `update_pipeline.py prepare`도 동일한 홈 목록을 내보낸다. prepare는 다운로드하지 않으므로 `bound_unverified`는 경로만 연결된 상태다.
+- `no_home_index`, `renew_home_index`(24시간 경과 또는 시계 오차), `incomplete_home_input`이 있으면 현재 시점의 누락 0건으로 보고하지 않는다. 24시간은 재수집을 권하는 운영 기준이다. 당일 새 광고가 보이면 이보다 짧아도 새로 수집한다. 과거 회차 재생은 그 당시 자료만 평가한다.
+- `collect`·`refetch`는 원본 확보, `review`·`source_changed`는 원본 대조 대상이다. `unpaired`는 한쪽만 관측된 광고 번호다. 정상 단독 광고인지 확인하고 미관측 URL을 추측하지 않는다. `excluded`는 기존 원본 해시 기반 제외다. HOLD나 신규 번역으로 합산하지 않는다.
+
+홈만 비교하려면 새 작업 폴더에서 아래 순서로 진행한다. 두 번째 줄은 PC 전체 수집기 전용이다. 공개 이미지 경로만 전달하고 캡처 원문은 비공개로 유지한다.
+
+```powershell
+python tools/crawler/home_ads.py --root $cdn --capture-dir $captures --out $out
+python tools/crawler/observed_images.py "$out/images" "$out/home_ads_urls.jsonl" --online --workers 2
+python tools/crawler/home_ads.py --root $cdn --capture-dir $captures --out $out --inventory "$out/images/index.json"
+```
+
 번역 작업에는 [공통 작업 지침과 제외 기록 양식](../../docs/UPDATE_PIPELINE_KO.md#원본-보존과-제외-사유-기록)을 적용합니다. 신규 인계에는 최신 `REVIEW_KO.md`와 동결 `HOLD_POLICY_FROZEN.md`를 함께 전달합니다. 과거 승인본 중 이번 배포에만 허용한 구도 변경본은 참조 자료에서 제외합니다.
 
 Public collection remains anonymous. Android response collection requires a normally logged-in app and does not prove anonymous access or full-game coverage. No BaiNiaoGKD dependency or paid model API is used.
+
+## PC와 저장소의 역할
+
+저장소는 공통 수집·정규화·분류·검사 모듈의 비교 기준이다. 전체 실행 명령 `refresh_translation.py`, APK·원격 이미지 수집과 OCR 조립기는 로컬 PC에서 관리한다. 개인 캡처, 스냅샷, 작업 중인 초벌 파일은 저장소 밖에 보관한다. `compare_sources.py --pc <PC 프로젝트 루트> --checkout <저장소 루트>`는 공통 소스와 정책 파일·테스트의 줄바꿈을 통일해 해시를 비교한다. PC 전용 파일은 비교 대상에 넣지 않는다.
+
+수집기 출력에서 가장 먼저 `ready/Text/INTAKE.json`과 `ready/event_coverage.md`를 확인한다. `field_review`에 경로가 남아 있어도 번역할 수 있다. 현행 CDN 적용 여부를 결정할 때는 경로와 스킬 효과 ID를 별도로 점검한다. 번역 재사용, 표시 거절, 본문 유형 확인, 이미지 제외를 서로 다른 항목으로 관리한다.
+
+이미 정규화한 자료로 인계 파일을 다시 만들 때는 아래 순서를 쓴다. 새 작업 폴더에서 시작하고 `$Local`에는 같은 기준본의 관측 자료와 APK 추출문, 시나리오 재생 위치, [표시 검사](runtime_probe/README_KO.md)로 만든 UI 조회 결과와 슬롯 검사가 필요하다. 공지 자료가 별도면 마지막 명령의 `--official`만 해당 자료로 바꾸고 이전 공식 자료를 `--prior`로 전달할 수 있다.
+
+```powershell
+python tools/crawler/translation_queue.py $Cdn $Local $Official "$Out/draft"
+python tools/crawler/assemble_text.py $Cdn $Local $Official "$Out/draft" "$Out/ready/Text"
+python tools/crawler/review_intake.py --ready "$Out/ready" --cdn $Cdn --official $Official --slots "$Local/slot-audit.json"
+```
 
 ## A90 가챠 자동 연결 (LilyMod 0.6.6 이상)
 

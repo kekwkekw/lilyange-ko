@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ModSource Condition="'$(ModSource)' == '' and Exists('../../../source/LilyMod/src/DisplayCatalog.cs')">../../../source/LilyMod/src</ModSource>
+    <ModSource Condition="'$(ModSource)' == ''">../../../../repo/source/LilyMod/src</ModSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(ModSource)/LilytransCache.cs" Link="LilytransCache.cs" />
+    <Compile Include="$(ModSource)/GenerationStore.cs" Link="GenerationStore.cs" />
+    <Compile Include="$(ModSource)/DisplayCatalog.cs" Link="DisplayCatalog.cs" />
+    <Compile Include="$(ModSource)/PresentationRules.cs" Link="PresentationRules.cs" />
+  </ItemGroup>
+</Project>

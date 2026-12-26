@@ -73,6 +73,22 @@ class UpdateTest(unittest.TestCase):
         self.assertEqual(c.withheld_sources(self.root),{'b'})
         self.assertEqual([x['source_sha256'] for x in c.rows(self.run/'translation_queue.jsonl')],['c'])
 
+    def test_unapproved_route_does_not_block_text(self):
+        delta=self.run/'delta'
+        c.jsonlines(delta/'remaining_pending.jsonl',[
+            dict(source_sha256=c.digest(text.encode()),source_jp=text,reason='new_schema',
+                 endpoint='/example_detail',path=path,requires_translation_review=True)
+            for path,text in [('enemy.name','名称'),('other.name','名称'),('player.name','秘密'),('other.key','判定')]])
+        report=u.queue(self.root,delta,self.run)
+        units=list(c.rows(self.run/'translation_queue.jsonl'))
+        self.assertEqual([x['source_jp'] for x in units],['名称'])
+        self.assertEqual(len(units[0]['contexts']),2)
+        self.assertTrue(units[0]['requires_route_review'])
+        self.assertFalse(units[0]['auto_publish'])
+        self.assertEqual(report['unapproved_paths'],3)
+        self.assertNotIn('秘密',(self.run/'pending_sources.jsonl').read_text(encoding='utf8'))
+        self.assertNotIn('判定',(self.run/'pending_routes.jsonl').read_text(encoding='utf8'))
+
     def test_crawler_identity_survives_catalog_import(self):
         row={'record_id':'test','achievement_id':101,'badge_id':202,'source_jp':'称号'}
         result=c.recover_record(row,None,{}, {})

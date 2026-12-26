@@ -160,6 +160,9 @@ def run(root, loc, official, draft, out):
             "suggestion_ko",
             "term_jp",
             "term_ko",
+            "requires_route_review",
+            "notice_match",
+            "notice_reference_ko",
             "endpoint",
             "field",
         ],
@@ -179,6 +182,8 @@ def run(root, loc, official, draft, out):
     )
     routes = list(iterrows(draft / "reuse_path.jsonl"))
     for row in routes:
+        if row.get("context",{}).get("route_review")=="unapproved":
+            row.update(requires_route_review=True,auto_publish=False)
         jp=row["source_jp"]
         ko=row.get("translation_ko_suggestion")
         if ko and (policy.issues(jp,ko) or trusted.get(jp)!=ko):
@@ -191,6 +196,10 @@ def run(root, loc, official, draft, out):
         shutil.copy2(draft / name, review / name)
     if (draft / "reference_only.jsonl").exists():
         shutil.copy2(draft / "reference_only.jsonl", memory / "reference_only.jsonl")
+    for f in ["prior_speakers.jsonl","field_summary.csv","field_sources.csv","field_summary.json"]:
+        if (draft/f).is_file():
+            shutil.copy2(draft/f,review/f)
+    field_stats=read(draft/"field_summary.json") if (draft/"field_summary.json").exists() else {}
     ordered = defaultdict(list)
     scene_ids = {sn for sn, _ in sources}
     for x in iterrows(loc / "scenarios/positions.jsonl"):
@@ -252,6 +261,7 @@ def run(root, loc, official, draft, out):
     emit(memory / "official_news_reference.jsonl", sorted(news, key=lambda a: a["id"]))
     report = dict(
         review=registry.counts,
+        field_review=field_stats,
         units=len(ids),
         unique_sources=len(set(x["source_jp"] for x in allunits)),
         groups={k: len(v) for k, v in sorted(groups.items())},

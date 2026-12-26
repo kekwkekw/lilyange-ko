@@ -1,0 +1,38 @@
+using System.Reflection;
+using System.Text.Json;
+using LilyMod;
+
+if (args.Length is < 3 or > 5)
+    throw new ArgumentException("Check <cdn> <ui-in.json> <ui-matches.json> [slot-audit.json [obs/texts.jsonl]]");
+if (args.Length >= 4 && args.Select(Path.GetFullPath).Distinct(StringComparer.OrdinalIgnoreCase).Count() != args.Length)
+    throw new ArgumentException("Probe inputs and outputs must be separate paths.");
+var load=typeof(LilytransStore).GetMethod("LoadCoreFromDir",BindingFlags.NonPublic|BindingFlags.Static)!;
+void Load(string root)=>load.Invoke(null,new object[]{root});
+
+Load(args[0]);
+var seen=new Dictionary<string,string>();
+foreach(var jp in JsonSerializer.Deserialize<string[]>(File.ReadAllBytes(args[1]))!) {
+ if (LilytransStore.TryTranslateUi(jp,out var ko))seen[jp]=ko;
+}
+File.WriteAllText(args[2],JsonSerializer.Serialize(seen));
+Console.WriteLine(seen.Count);
+// Keep the cold UI baseline unchanged. Slot diagnostics below simulate API observations.
+if(args.Length >= 4)
+    LilytransStore.AuditSlots(args[3], args.Length == 5 ? args[4] : null);
+namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
+namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
+namespace LilyMod {
+ // The offline probe calls LoadCoreFromDir only. Fail closed if a future
+ // version starts restoring Unity display assets or staging downloads here.
+ public static partial class LilytransStore {
+    static void RestoreDisplay(bool local)=>throw new NotSupportedException("Core probe only");
+    static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token)=>throw new NotSupportedException("Core probe only");
+ }
+ public class ImageEntry { public string File,Sha256; }
+ public static class NativeUiPatch { public static void SyncState(string status)=>throw new NotSupportedException("No device sync"); }
+ public static class LilyModCore { public const string ModVersion="offline-core-probe"; }
+ public static class ImagePatch {
+    public static bool LoadFromDisk(string s)=>false;
+    public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
+ }
+}

@@ -1,7 +1,10 @@
 """Regression tests for editable authoring, collisions, and crawler reuse."""
 import copy,json,tempfile,unittest
+from io import BytesIO
 from pathlib import Path
 from unittest.mock import patch
+from PIL import Image
+from lily_display import compile_display
 import lily_cdn as c
 from connect_existing_translations import connect
 
@@ -20,6 +23,95 @@ class AuthoringTest(unittest.TestCase):
   c.write(self.root/'bindings/runtime_layout.json',{'assets':[],'base_manifest':{'core':core,'stats':{}}})
   c.write(self.root/'policy/field_roles.json',[['/character_ability_info','ult_list[*].ability_set1.name','skills'],['/character_book_index','characters_book[*].ult_group.ability_set1.name','skills']])
  def tearDown(self):self.tmp.cleanup()
+ def gacha_fixture(self):
+  stream=BytesIO()
+  Image.new('RGBA',(4,2)).save(stream,format='PNG')
+  data=stream.getvalue()
+  sha=c.digest(data)
+  meta=dict(file=f'display/gacha/plates/{sha}.png',width=4,height=2,bytes=len(data))
+  path=self.root/'authoring/ko'/meta['file']
+  path.parent.mkdir(parents=True)
+  path.write_bytes(data)
+  route=dict(id=1,sub=False,url='https://lilyange.webaccel.saikyo.biz/img/mgacha/1/gacha_img',
+             sourcePng='a'*64,revision='2606161000',rgba='b'*64,observedGpu='c'*64,
+             size=[2000,720],labels=[[1998,719,2,1,1,'한정',1,sha]])
+  obj=dict(schema=2,enabled=True,routes={'d'*64:route},plates={sha:meta})
+  source=self.root/'authoring/ko/display/gacha.json'
+  c.write(source,obj)
+  return source,obj,path,sha
+
+ def test_external_gacha_plates_deterministic_and_fingerprinted(self):
+  source,obj,path,sha=self.gacha_fixture()
+  first,second=self.base/'first',self.base/'second'
+  with patch.object(c,'fingerprint_inputs',wraps=c.fingerprint_inputs) as fingerprint:
+   c.compile_cdn(self.root,first)
+  root,inputs=fingerprint.call_args.args
+  self.assertEqual(inputs.count(path.resolve()),1)
+  manifest=c.read(first/'manifest.json')
+  self.assertEqual(manifest['authoring']['input_digest'],c.fingerprint_inputs(root,inputs))
+  self.assertNotEqual(manifest['authoring']['input_digest'],c.fingerprint_inputs(root,[p for p in inputs if p!=path.resolve()]))
+  c.compile_cdn(self.root,second)
+  plate='translations/ko/'+obj['plates'][sha]['file']
+  for rel in ['manifest.json','translations/ko/display/gacha.json',plate]:
+   self.assertEqual((first/rel).read_bytes(),(second/rel).read_bytes())
+  self.assertEqual(c.read(first/'translations/ko/display/gacha.json'),obj)
+  self.assertEqual((first/plate).read_bytes(),path.read_bytes())
+
+ def test_external_gacha_plate_validation(self):
+  source,obj,path,sha=self.gacha_fixture()
+  data=path.read_bytes()
+  def reject():
+   with self.assertRaises(ValueError):
+    compile_display(self.root,self.base/'out',{},set())
+  path.unlink()
+  reject()
+  path.write_bytes(data[:-1]+bytes([data[-1]^1]))
+  reject()
+  path.write_bytes(data)
+  meta=obj['plates'][sha]
+  for changes in [dict(file='../other.png'),dict(width=2),dict(height=True),dict(width=16385),
+                  dict(bytes=len(data)+1),dict(bytes=33554432),dict(bytes=0)]:
+   with self.subTest(changes=changes):
+    c.write(source,dict(obj,plates={sha:dict(meta,**changes)}))
+    reject()
+  extra='e'*64
+  for plates in [{},None,{sha:meta,extra:dict(meta,file=f'display/gacha/plates/{extra}.png')}]:
+   c.write(source,dict(obj,plates=plates))
+   reject()
+  label=obj['routes']['d'*64]['labels'][0]
+  for coords in [[1999,719,2,1],[0,720,2,1],[-1,0,2,1]]:
+   label[:4]=coords
+   c.write(source,obj)
+   reject()
+  label[:4]=[0,0,1,1]
+  c.write(source,dict(obj,plates={sha:dict(meta,width=2)}))
+  reject()
+  label[:4]=[0,0,2,1]
+  bad=b'X'+data[1:]
+  label[7]=c.digest(bad)
+  name=f'display/gacha/plates/{label[7]}.png'
+  (self.root/'authoring/ko'/name).write_bytes(bad)
+  c.write(source,dict(obj,plates={label[7]:dict(meta,file=name)}))
+  reject()
+
+ def test_display_schema_versions(self):
+  for name,version in [('gacha',1),('gacha',3),('news',2),('fortune',2)]:
+   source=self.root/f'authoring/ko/display/{name}.json'
+   c.write(source,dict(schema=version))
+   with self.subTest(name=name,version=version),self.assertRaisesRegex(ValueError,'schema'):
+    compile_display(self.root,self.base/'out',{},set())
+   source.unlink()
+
+ def test_news_digit_width_and_residual_japanese(self):
+  source=self.root/'authoring/ko/display/news.json'
+  def build(ko):
+   c.write(source,dict(schema=1,articles={},translations={'１２月3日':ko}))
+   compile_display(self.root,self.base/'out',{},set())
+  build('12월 ３일')
+  for ko in ['12월 4일','12월 3日','12월 3일゛']:
+   with self.subTest(ko=ko),self.assertRaises(ValueError):
+    build(ko)
+
  def test_published_text_can_display_without_authorizing_reuse(self):
   from observed_text_routes import approved_index, numeric_bases
   for status in ('project_provisional','published_baseline'):

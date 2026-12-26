@@ -7,6 +7,8 @@ from collections import Counter, defaultdict
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import lily_cdn as cdn
 import ko_terms
+from crawler.field_policy import classify, quarantine, needs_source_check
+from crawler.field_review import project_fields, verify_split
 
 
 def read(p):
@@ -43,7 +45,7 @@ def sheet(p, items, fields):
             w.writerow([safe(item.get(k, "")) for k in fields])
 
 
-jp = re.compile("[ぁ-ゖァ-ヺー一-鿿]")
+jp = re.compile("[ぁ-ゖァ-ヺー一-鿿㐀-䶿ｦ-ﾟ]")
 
 
 def mask(text):
@@ -55,6 +57,15 @@ def mask(text):
 
 def normalize(tag):
     return tag.removeprefix("$.").replace("[]", "[*]")
+
+def notice_match(src, news, excluded):
+    # Only a structural variation of the same numbered objective. No fuzzy match.
+    bare = re.sub(r'^「([^「」\n]+)」(?=を[0-9０-９]+回)', r'\1', src)
+    for key in dict.fromkeys((src, bare)):
+        if news.get(key) and sha(key) not in excluded:
+            return dict(notice_reference_ko=news[key], notice_source_jp=key,
+                        notice_match="exact" if key == src else "objective_quotes")
+    return {}
 
 
 def pubrow(x, category):
@@ -120,9 +131,19 @@ def run(root, local, official, dest):
     )
     positions = local / "scenarios/positions.jsonl"
     pending = []
+    speaker_locations = defaultdict(list)
+    current_speakers = set()
     stats = Counter()
     fields = Counter()
     for row in iterrows(positions):
+        speaker = (row.get("speaker") or "").strip()
+        sn = row["script"]
+        if (speaker and jp.search(speaker) and sn != "999999" and "test" not in sn.lower()
+                and not (names.get(speaker) or ui.get(speaker))):
+            speaker_locations[speaker].append(dict(scene_id=sn, position=row["position"],
+                source="scenario_speaker", line_sha256=row.get("source_sha256"), status=row["status"]))
+            if row["status"] == "missing":
+                current_speakers.add(speaker)
         if row["status"] == "covered":
             if not terms.issues("",row["translation_ko"]):
                 story[row["source_jp"]].add(row["translation_ko"])
@@ -134,6 +155,15 @@ def run(root, local, official, dest):
     review = []
     references = []
     unseen = []
+    evidence = defaultdict(list)
+    extra = local / "obs/occurrences.jsonl"
+    if extra.exists():
+        for hit in iterrows(extra):
+            evidence[hit["endpoint"],hit["path"],hit["source_sha256"]].append({
+                key:hit[key] for key in ("json_path","quest_stage_id","quest_id","ability_id","effect_id") if hit.get(key)})
+    news_memory = core / "display/news.json"
+    news = read(news_memory).get("translations",{}) if news_memory.exists() else {}
+    isolated = Counter()
     sourceaudit = []
     allowed = {
         (x["endpoint"], normalize(x["path"]))
@@ -161,11 +191,32 @@ def run(root, local, official, dest):
         ep = row.get("endpoint", "")
         path = normalize(row.get("path_pattern", ""))
         h = sha(src)
-        is_story = "script" in row
+        is_story = origin == "public_catalog" and "script" in row
+        if origin == "capture" and h in registry.references:
+            references.append(dict(source_sha256=h, category=cat, origin_type=origin,
+                                   reason=hold.get(h, "reference_only")))
+            stats["reference_only"] += 1
+            return
+        if origin=="capture":
+            reason=quarantine(ep,path,src)
+            if reason:
+                isolated[reason]+=1
+                return
+            # Only allow public identity and source evidence into an exported context.
+            row={k:row[k] for k in ("category","endpoint","source_jp","path_pattern","character_id",
+                "equipment_id","ability_id","effect_id","ability_level","info_type","json_path",
+                "achievement_id","badge_id","first_seen","last_seen","input_sha256","observations") if k in row}
+            row["path_pattern"]=path
         if not src.strip():
             return
 
+        route = None
         def record(status):
+            if route is not None:
+                route["text_status"]=status
+                if status in ("translation","story_reuse"):
+                    route["unit_id"]=uid
+                    queue[status][uid].update(requires_route_review=True,auto_publish=False)
             stats[status] += 1
             sourceaudit.append([origin, cat, ep, path, h, status])
 
@@ -210,13 +261,19 @@ def run(root, local, official, dest):
             if cat == "static_ui" and h in snow:
                 return record("builtin_dialogue_guard_only")
             if origin == "capture" and (ep, path) in additional:
-                if "skill." in path:
+                if ep == "/gacha_rate":
+                    cat = "gacha_rules"
+                elif path.endswith((".equipment.name", ".equipment.description")):
+                    cat = "equipment"
+                elif "skill." in path:
                     cat = "skills"
                 elif path.startswith("story_canvas."):
                     cat = "story_title"
                 else:
                     cat = "live_ui"
-                row["route_review"] = "new_observed_field"
+                row["route_review"] = "previously_observed"
+            if origin == "capture":
+                cat = classify(ep, path, cat)
             if (
                 origin == "capture"
                 and ep == "/gacha_play"
@@ -273,17 +330,26 @@ def run(root, local, official, dest):
             and not api.get(ep, {}).get(path)
             and origin == "capture"
         ):
-            fields[ep, path] += 1
-            unseen.append(
-                dict(
-                    endpoint=ep,
-                    path=path,
-                    source_sha256=h,
-                    category=cat,
-                    in_memory=src in memory,
-                )
-            )
-            return record("field_review")
+            # Routing and translation are independent. This is not an allowlist.
+            fields[ep,path] += 1
+            route = dict(endpoint=ep,path=path,source_sha256=h,category=cat,
+                         in_memory=src in memory,ui_runtime_hit=bool(matches.get(src)),
+                         route_status="unapproved",auto_publish=False)
+            unseen.append(route)
+            if needs_source_check(path):
+                return record("source_type_review")
+            route["source_jp"]=src
+            loc["route_review"]="unapproved"
+            loc["auto_publish"]=False
+        if origin == "capture" and evidence.get((ep,path,h)):
+            hits = evidence[ep,path,h]
+            if row.get("ability_id"):
+                hits = [x for x in hits if x.get("ability_id")==row["ability_id"]]
+            if row.get("effect_id"):
+                hits = [x for x in hits if x.get("effect_id")==row["effect_id"]]
+            loc["occurrences"]=hits
+            if route is not None:
+                route["occurrences"]=hits
         if (
             not is_story
             and cat == "static_ui"
@@ -403,6 +469,9 @@ def run(root, local, official, dest):
                 protected=mask(src),
                 contexts=[],
             )
+        if not is_story and h not in registry.excluded:
+            # Notices are context, never authorization to publish a game translation.
+            queue[lane][uid].update(notice_match(src,news,registry.excluded))
         queue[lane][uid]["contexts"].append(loc)
         record(lane)
 
@@ -413,6 +482,27 @@ def run(root, local, official, dest):
     }
     for row in pending:
         process(row, "public_catalog")
+    # Names use a separate lookup. Never suggest dialogue translations for speakers.
+    previous_speakers = []
+    for src, contexts in sorted(speaker_locations.items()):
+        h = sha(src)
+        if h in registry.references:
+            references.append(dict(source_sha256=h,category="speaker",origin_type="scenario_speaker",reason="reference_only"))
+            stats["reference_only"] += 1
+            continue
+        if h in registry.withheld or (h in hold and hold[h] != "resolved_existing_translation"):
+            review.append(dict(source_jp=src, category="speaker", reason=hold.get(h,"withheld"), contexts=contexts))
+            stats["held"] += 1
+            continue
+        uid = sha("speaker|" + src)
+        if src not in current_speakers:
+            previous_speakers.append(dict(source_jp=src, source_sha256=h, contexts=contexts))
+            continue
+        queue["translation"][uid] = dict(unit_id=uid, category="speaker", source_jp=src,
+            source_sha256=h, translation_ko="", suggestion_ko="", protected=mask(src), contexts=contexts)
+        stats["translation"] += len(contexts)
+        sourceaudit.extend(["scenario_speaker","speaker",v["scene_id"],v["position"],h,"translation"] for v in contexts)
+    emit(dest / "prior_speakers.jsonl", previous_speakers)
     for cat, sub in [
         ("skills", "skills/snapshots/known-ids"),
         ("items", "boxes/snapshots/known-boxes"),
@@ -455,11 +545,14 @@ def run(root, local, official, dest):
     emit(dest / "review.jsonl", review)
     emit(dest / "reference_only.jsonl", references)
     emit(dest / "reuse_path.jsonl", routing)
+    field_stats=project_fields(dest,unseen,isolated)
+    verify_split(unseen,queue["translation"].values(),registry.excluded)
     emit(dest / "field_review.jsonl", unseen)
     emit(dest / "coverage.jsonl", sourceaudit)
     report = dict(
         review=registry.counts,
         counts=stats,
+        field_review=field_stats,
         new_fields=[[*k, v] for k, v in fields.most_common()],
         queue={k: Counter(x["category"] for x in v.values()) for k, v in queue.items()},
         sources=sum(stats.values()),

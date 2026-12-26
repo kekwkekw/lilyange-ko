@@ -1644,5 +1644,33 @@
     "source_regex": "^※有効期限[：:] *([0-9]{4})年 *([0-9]{1,2})月 *([0-9]{1,2})日 *([0-9]{1,2}:[0-9]{2}:[0-9]{2})まで$",
     "ko_format": "※유효 기한: {0}년 {1}월 {2}일 {3}까지",
     "evidence": "A90 0.7.3 present history"
+  },
+  {
+    "id": "ui_event_stat_bonus",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^(攻撃|体力)([ \\t\\u00a0\\u3000]{0,4}[+＋][ \\t\\u00a0\\u3000]{0,4}(?:(?:[0-9０-９]{1,4}(?:[.．][0-9０-９]{1,2})?|<color=#[a-fA-F0-9]{6}(?:[a-fA-F0-9]{2})?>[0-9０-９]{1,4}(?:[.．][0-9０-９]{1,2})?</color>)[ \\t\\u00a0\\u3000]{0,4}[%％]|<color=#[a-fA-F0-9]{6}(?:[a-fA-F0-9]{2})?>[0-9０-９]{1,4}(?:[.．][0-9０-９]{1,2})?[ \\t\\u00a0\\u3000]{0,4}[%％]</color>))$",
+    "ko_format": "{0}{1}",
+    "translate_captures": [
+      0
+    ],
+    "evidence": "Galaxy Total War 2190 · A90 2026-12-23 · /event_quest_special · bonus_type 3 and 2 · +150%"
+  },
+  {
+    "id": "ui_event_prebattle_counter",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^(戦闘開始前)([ \\t\\u00a0\\u3000]{0,4}[+＋][ \\t\\u00a0\\u3000]{0,4}(?:[0-9０-９]{1,2}|<color=#[a-fA-F0-9]{6}(?:[a-fA-F0-9]{2})?>[0-9０-９]{1,2}</color>))$",
+    "ko_format": "{0}{1}",
+    "translate_captures": [
+      0
+    ],
+    "evidence": "Galaxy Total War 2190 · A90 2026-12-23 · /total_war_detail · skill activation badge +1"
   }
 ]

@@ -20,12 +20,12 @@ import sys
 import tempfile
 
 DEFAULT_ADB_CANDIDATES = (
+    os.environ.get("ADB_PATH"),
     shutil.which("adb"),
-    str(Path.home() / "Desktop/lily/platform-tools/adb.exe"),
     r"C:\Android\platform-tools\adb.exe",
 )
 DEFAULT_PACKAGE = "jp.co.fanzagames.lilyange.mod"
-DEFAULT_OUT_DIR = Path(r"D:\lily_workspace\crawler_work\auth_capture")
+DEFAULT_OUT_DIR = Path(os.environ.get("LILY_CAPTURE_DIR") or (Path.home() / "lilyange_auth_capture"))
 
 FORBIDDEN_KEYS = {
     "user_id",

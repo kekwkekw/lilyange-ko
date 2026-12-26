@@ -18,6 +18,7 @@ def inventory(root):
 
 def queue(root, delta, out):
     """Keep all route contexts, but request translation only once per exact source."""
+    from crawler.field_policy import quarantine, needs_source_check
     registry=c.ReviewIndex(root)
     terms=c.ko_terms.Terms(root)
     terms.export(out)
@@ -25,6 +26,9 @@ def queue(root, delta, out):
     if frozen.is_file():
         shutil.copyfile(frozen,out/frozen.name)
     groups = {}; counts = Counter()
+    unapproved = []
+    observed = root/'policy/observed_text_fields.json'
+    recognized = {(x['endpoint'],c.norm(x['path'])) for x in c.read(observed)['fields']} if observed.exists() else set()
     dispositions = {}; scenario_dispositions = {}
     policy = root/'review/asset_dispositions.json'
     if policy.exists():
@@ -40,6 +44,21 @@ def queue(root, delta, out):
             reason = exclusion
         elif sha in dispositions and dispositions[sha]!='resolved_existing_translation':
             reason = dispositions[sha]
+        if reason=='new_schema' and row.get('endpoint'):
+            ep=row['endpoint']; field=c.norm(row.get('path',''))
+            issue=quarantine(ep,field,row['source_jp'])
+            if issue:
+                counts[issue]+=1
+                continue
+            if (ep,field) not in recognized:
+                typed=not needs_source_check(field)
+                row=dict(row,requires_route_review=True,auto_publish=False)
+                unapproved.append(dict(endpoint=ep,path=field,source_sha256=sha,
+                    route_status='unapproved',auto_publish=False,
+                    requires_source_type_review=not typed))
+                if not typed:
+                    counts['source_type_review']+=1
+                    continue
         counts[reason] += 1
         group = groups.setdefault(sha, {'source_sha256': sha, 'source_jp': row['source_jp'],
             'requires_translation_review': False,
@@ -48,6 +67,8 @@ def queue(root, delta, out):
                             'parked_test_named_script', 'reference_archive',
                             'community_reference', 'withheld_source', 'reference_only')
         group['requires_translation_review'] |= bool(row.get('requires_translation_review', False)) and not parked
+        if row.get('requires_route_review'):
+            group.update(requires_route_review=True,auto_publish=False)
         if reason not in group['reasons']: group['reasons'].append(reason)
         group['contexts'].append({k:v for k,v in row.items() if k not in ('source_jp','source_sha256')})
     values = sorted(groups.values(), key=lambda x:x['source_sha256'])
@@ -55,6 +76,7 @@ def queue(root, delta, out):
         if row['requires_translation_review']:
             row['term_hints']=terms.hints(row['source_jp'])
     c.jsonlines(out/'pending_sources.jsonl', values)
+    c.jsonlines(out/'pending_routes.jsonl', unapproved)
     c.jsonlines(out/'translation_queue.jsonl', [x for x in values if x['requires_translation_review']])
     scenario = delta/'scenario_pending.jsonl'
     scenarios=list(c.rows(scenario)) if scenario.exists() else []
@@ -62,6 +84,7 @@ def queue(root, delta, out):
         row['disposition']=scenario_dispositions.get((row['script'],row['key'],row['source_sha256']),'needs_position_review')
     c.jsonlines(out/'scenario_review.jsonl',scenarios)
     return {'review':registry.counts, 'unique_pending_sources':len(values), 'translation_units':sum(x['requires_translation_review'] for x in values),
+            'unapproved_paths':len({(x['endpoint'],x['path']) for x in unapproved}),
             'scenario_positions':len(scenarios),
             'scenario_dispositions':dict(Counter(x['disposition'] for x in scenarios)),
             'pending_route_reasons':dict(counts)}
@@ -93,6 +116,8 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None):
         c.compile_cdn(candidate,build)
     from crawler.gacha_layers import audit
     summary['gacha_layers'] = audit(candidate, out, dirs)
+    from crawler import home_ads
+    summary['home_ads'] = home_ads.audit(candidate, out, home_ads.project(dirs))
     # Generated output wins over the candidate's old runtime files.
     desired=inventory(candidate);paths={rel:candidate/rel for rel in desired}
     for p in build.rglob('*'):

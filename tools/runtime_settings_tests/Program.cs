@@ -96,10 +96,13 @@ void TabChecks() {
         DialogueOptions.From(c)==preview && !SettingsPanel.Editing);
     var persisted=ja with { LegacyFontMode="classic", DialogueAuthorNameAlpha=0 };
     TabProbe.Apply(persisted,2);
+    Check("save ends editing and skips config reload",!SettingsPanel.Editing && !LilytransStore.TryReloadConfigIfChanged());
+    int afterSave=DialogueVisualPatch.Refreshes;
     menu.Visible=false;
     Bind("HomeClosed",home);
     Tick();
     SettingsPanel.Stop();
+    Check("close after save does not refresh again",DialogueVisualPatch.Refreshes==afterSave);
     var saved=JsonDocument.Parse(File.ReadAllText(file)).RootElement;
     Check("save and immediate close preserve literal 0 and default -1",DialogueOptions.From(c)==persisted &&
         saved.GetProperty("DialogueAuthorNameAlpha").GetSingle()==0 &&

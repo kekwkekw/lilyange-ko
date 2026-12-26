@@ -39,10 +39,22 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
                 String job;
                 try(java.io.BufferedReader reader=new java.io.BufferedReader(new java.io.InputStreamReader(
                         ctx.getAssets().open("kopatcher/build.json"),"UTF-8"))) {
-                    job=new JSONObject(reader.readLine()).getString("job");
+                    StringBuilder json=new StringBuilder();
+                    String line;
+                    while((line=reader.readLine())!=null)json.append(line).append('\n');
+                    job=new JSONObject(json.toString()).getString("job");
                 }
                 android.net.Uri uri=android.net.Uri.parse("content://"+PATCHER+".runtime");
-                ctx.getContentResolver().call(uri,"report-v1",job+"|"+status,null);
+                for(int delay:new int[]{0,2000,5000}) {
+                    if(delay!=0) {
+                        try { Thread.sleep(delay); }
+                        catch(InterruptedException e) { Thread.currentThread().interrupt(); return; }
+                    }
+                    try {
+                        Bundle res=ctx.getContentResolver().call(uri,"report-v1",job+"|"+status,null);
+                        if(res!=null)return;
+                    } catch(Exception ignored) { /* Retry on the receipts executor. */ }
+                }
             } catch(Exception ignored) { /* Optional local status must never block startup. */ }
         });
     }
@@ -80,6 +92,15 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
     private void visit(View v) {
         if (v instanceof WebView) {
             WebView w = (WebView)v;
+            String url = w.getUrl();
+            if (url == null) return;
+            android.net.Uri uri = android.net.Uri.parse(url);
+            String host = uri.getHost();
+            if (!"https".equalsIgnoreCase(uri.getScheme()) || host == null) return;
+            host = host.toLowerCase(java.util.Locale.ROOT);
+            if (!(host.equals("dmm.co.jp") || host.endsWith(".dmm.co.jp") ||
+                  host.equals("dmm.com") || host.endsWith(".dmm.com") ||
+                  host.equals("lilyange.saikyo.biz") || host.endsWith(".lilyange.saikyo.biz"))) return;
             // The DOM guard also runs on every injection. Input/form pages are excluded.
             String js = "(function(){'use strict';var b=document.body;if(!b||b.querySelector('input:not([type=hidden]),textarea,select,[contenteditable=true]'))return;" +
                 "var s=b.innerText;if(s.indexOf('お問い合わせへのご注意')<0&&s.indexOf('문의 시 유의사항')<0)return;" +
@@ -105,7 +126,10 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
         }
     }
     public void onActivityPaused(Activity a) {
-        if(supportActivity==a)supportActivity=null;
+        if(supportActivity==a) {
+            supportActivity=null;
+            handler.removeCallbacksAndMessages(null);
+        }
         if(editor!=null && editor.getOwnerActivity()==a)editor.dismiss();
     }
     public void onActivityCreated(Activity a,Bundle b) {}
@@ -113,7 +137,10 @@ public final class NativeUiBridge implements Application.ActivityLifecycleCallba
     public void onActivityStopped(Activity a) {}
     public void onActivitySaveInstanceState(Activity a,Bundle b) {}
     public void onActivityDestroyed(Activity a) {
-        if(supportActivity==a)supportActivity=null;
+        if(supportActivity==a) {
+            supportActivity=null;
+            handler.removeCallbacksAndMessages(null);
+        }
         if(launcher!=null && launcher.getContext()==a)removeLauncher();
     }
 // The home settings and Naninovel text settings share this editor.

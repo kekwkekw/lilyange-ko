@@ -62,6 +62,13 @@
     "54fa01956d01074c553764b701132406fa9d7db060a2a1cbb693d80c0b0ee56c": "non_display_or_developer_note"
   },
   "observed_display": [
+    ["/gacha_rate", "step_list[*].normal.character_list[*].name"],
+    ["/gacha_rate", "step_list[*].bonus.character_list[*].name"],
+    ["/gacha_rate", "step_list[*].normal.name"],
+    ["/gacha_rate", "step_list[*].bonus.name"],
+    ["/gacha_rate", "step_list[*].bonus.msg"],
+    ["/event_quest_main_index", "event_quest_canvas.quest_list[*].prize_list[*].equipment.name"],
+    ["/event_quest_main_index", "event_quest_canvas.quest_list[*].prize_list[*].equipment.description"],
     [
       "/story_unlock",
       "story_canvas.eventchapter_list[*].story_list[*].story_name"

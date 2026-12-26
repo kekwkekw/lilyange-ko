@@ -1,0 +1,606 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "b9f4f74da09b5c20627894ac1d785675ae1b0fb2a81108da2e9caca54e86dc07",
+      "source_jp": "コズミックレイ",
+      "source_sha256": "dc34d14b02ce0e2affc933a5166fe7e667937702732f840336ba62ca0842351a",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800120/ability_level:6",
+        "quest_stage_id:21902001/ability_id:20800120/ability_level:6",
+        "quest_stage_id:21903001/ability_id:20800120/ability_level:6",
+        "quest_stage_id:21903001/ability_id:20800420/ability_level:6",
+        "quest_stage_id:21904001/ability_id:20800120/ability_level:6",
+        "quest_stage_id:21904001/ability_id:20800420/ability_level:6"
+      ],
+      "translation_ko": "코즈믹 레이",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2170aa64bcc9496b254ff43fdb20d017b46672831b32c8117af8406af1aadef0"
+      ],
+      "observation_refs": [
+        "032869617fc751052b921363f1ca473feb9065ef398ee66031bbf252303ac679",
+        "05d8859996a10a5ff7d7a3137c7d43371356608d2ac64c713a1e8314d0bd9ed7",
+        "2af8330b557ebdacfc753816440e8d6ef244842547c741bc3cc1de1d5a28633a",
+        "2cf6804f9f1c1da053966fd19f33d79891cd25c280d5995c24f33df7b52e949e",
+        "4254d15474686d7187b6329b3fd590455a9069a5c93f6207953c4959df885016",
+        "61a5fc333f4cfa917024d03e34252c43bcce67f5c69514c170c9a9d5ec69e1e1",
+        "96dd6160508b410795bc0f704e2520b661b7c3676208d32aa9c5ab85c88b6c87",
+        "a297d00ce74f38aa444308713b57a96042ceee3eb1845171f52aacebe52139f3",
+        "a8f32111b26aa97e7805e742b5bf0f1c550231ce484c01c66eff55d293652fa3",
+        "bfcf51513d6c22adfa8741e063305fc2765a6437724a6ad203204c6f6aff11a0",
+        "cb22e8d32792be8514b0468797274aeca5cba4479fbbefe52aa6aad4bf914891",
+        "fd4be8187f9aa28b0de2226ccef3abdf473a6b754e369b6258f3582e84e74cb2"
+      ]
+    },
+    {
+      "entry_id": "0dd22cd5f0e0f0c0fbf4a011f4d7cfb18ed08bc594ac190ae4faf721dfb62b3f",
+      "source_jp": "ラウンド開始時、以下の効果を発動する。\n・敵アシスターが3人以上の場合、自身の攻撃+10%。40ターン継続。重複可。\n・自身が攻撃強化状態の場合、敵全体の会心率-100%。8ターン継続。",
+      "source_sha256": "1f31c07ebd281195977a640644f856afe25188d060e08e67ed20b87fe2bcbaa0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21903001/ability_id:20800410/effect_id:208004103/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800410/effect_id:208004103/ability_level:1"
+      ],
+      "translation_ko": "라운드 시작 시, 다음 효과를 발동한다.\n・적 어시스터가 3명 이상이면 자신의 공격력 +10%. 40턴 지속. 중첩 가능.\n・자신이 공격 강화 상태라면 적 전체의 치명률 -100%. 8턴 지속.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "3",
+          "10",
+          "40",
+          "100",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "74ec4e8976eaf17cae17ed9cd08f9225491c087d099472d1b6c014f36b62c65f"
+      ],
+      "observation_refs": [
+        "69c25d702280517aee40b3e876e94ca6c8823367995d886d1cd163008e042841",
+        "7a65974c25537eee06dd606f036fc12655e53884815494cb4c86ce0380882659",
+        "9ddbe9c03356d51da27453f4b2f768cc71ab5aa8eb5ed8a6cc46a18d4d6619ee",
+        "b546146925b6d8f7768281cc3b31586207a84607d07deec3ba10b4f7fbd36b0e"
+      ]
+    },
+    {
+      "entry_id": "83ed0eb529925a5ae7765044e1218215670b5ef90f8e931692fcfa7163c6a123",
+      "source_jp": "ラウンド開始時、以下の効果を発動する。\n・敵アシスターに挑発を付与。8ターン継続\n・自身の被ダメージ上限を50,000に固定。4ターン継続",
+      "source_sha256": "5c5917163f48f15382481d8ed60bbe925559da4e2e26256c8ff5f994d27f267f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/effect_id:208001102/ability_level:1",
+        "quest_stage_id:21902001/ability_id:20800110/effect_id:208001102/ability_level:1",
+        "quest_stage_id:21903001/ability_id:20800110/effect_id:208001102/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800110/effect_id:208001102/ability_level:1"
+      ],
+      "translation_ko": "라운드 시작 시, 다음 효과를 발동한다.\n・적 어시스터에게 도발 부여. 8턴 지속\n・자신이 받는 피해 상한을 50,000으로 고정. 4턴 지속",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "8",
+          "50,000",
+          "4"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "b8d8d611b2bb5487af335df154161c28696b515d762788d7537273890f54bf7c"
+      ],
+      "observation_refs": [
+        "07c9d3de8c312b5b1723ba28546ee11c0fa01529eed777993fb7fe300b707897",
+        "2fcb47307c9311294113843e81dab53a5d5e604c29a1c682919f14e267e4be9e",
+        "336a6c3224eebdcd5debf31c4d886a2f3ccad424724e83912c4b1b67fc93576d",
+        "475241c021358f3d6ee73231041532f17f45ad54f92815fdfe8a069763bba1a4",
+        "507d8587fe7be8351a2e621ce358deff08996ec5b24675c5c84860444ff98d87",
+        "583dafc27e7d6149faedbcc798474e8f4f8b9eebd11e1d92256f2c411ba368d8",
+        "e8c76e003a8ffa544ac77ca2bef1bc7a6638747a1a7afadb9674e5395f45868e",
+        "ee1ea8d29f6f6a6cf64edbcb8c96199f20bb2896947929a2e9713e261a25c984"
+      ]
+    },
+    {
+      "entry_id": "07ee7fd837b9f2d4d8bd0d47d51edb48ccf509ab4240e7838c070f177112b9e5",
+      "source_jp": "ラウンド開始時、以下の効果を発動する。\n・自身に自身の防御×100%分のバリアを付与。8ターン継続。\n・自身の攻撃を5%×敵ディフェンダーの数分上昇。8ターン継続。",
+      "source_sha256": "7f099367b57293446be16b831dfc6fe0c5cf7dbd695e441c3e32f80902f44f5a",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21903001/ability_id:20800410/effect_id:208004102/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800410/effect_id:208004102/ability_level:1"
+      ],
+      "translation_ko": "라운드 시작 시, 다음 효과를 발동한다.\n・자신에게 방어력×100%만큼의 보호막 부여. 8턴 지속.\n・자신의 공격력이 5%×적 디펜더 수만큼 증가. 8턴 지속.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "100",
+          "8",
+          "5",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "85de4f1d7c8a53835a5968d62577d055f3060da8ea3210a32f9bff31a0f2346a"
+      ],
+      "observation_refs": [
+        "1b6c9c18fb5712f491325bd305e5957b058694238276c0d24d4d07519c686df6",
+        "60fa251cf84f3d7bbdb2b1471747773be62202ae86599c3092c9ef41cfb696a5",
+        "c2b2cf41a92c35960b0a2810636a24c40181810f7ae79df9ebc6562671e9899b",
+        "cb429e95283b91266f7405ee60ac84aad4d32c491af06cb7f20a548d509d8fc0"
+      ]
+    },
+    {
+      "entry_id": "7947483bfe90c6cf7ca8e032d00f35f25f3cc329b5d1613302b1aff33f1242a6",
+      "source_jp": "ルナストライク前、自身の被ダメージ上限を10,000に固定。1ターン継続。\n敵に自身の攻撃200%分のダメージ。\nルナストライク後、会心発生時、\n敵全体に攻撃150％の追加ダメージ×6。\n[クールタイム：16ターン]",
+      "source_sha256": "59db0be21a08682e53f720abb917bfaf548b78f7234817c48cfe0f0ffb169105",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800120/effect_id:208001201/ability_level:6",
+        "quest_stage_id:21902001/ability_id:20800120/effect_id:208001201/ability_level:6",
+        "quest_stage_id:21903001/ability_id:20800120/effect_id:208001201/ability_level:6",
+        "quest_stage_id:21904001/ability_id:20800120/effect_id:208001201/ability_level:6"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신이 받는 피해 상한을 10,000으로 고정. 1턴 지속.\n적에게 자신의 공격력 200%만큼의 피해.\n루나 스트라이크 후, 치명타가 발생한 경우\n적 전체에게 공격력 150％만큼의 추가 피해×6.\n[쿨타임: 16턴]",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10,000",
+          "1",
+          "200",
+          "150",
+          "6",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "acc9f63d8edc89af77174c63854094cdb80fdba5ebf643f9b25b169adea9bb10"
+      ],
+      "observation_refs": [
+        "012c0aa0301363193cd5a3f0ed41d7ea268cf7d1d058365156dbe06fc06c2100",
+        "14cd67f237ed4c437ecd0f14a79b0894bb3281222629c89f0d8b4757f8dede9b",
+        "544e3f70df3764c5f17e06f88580c2b9c062943bcfb81cc53846e94f206ea123",
+        "73d2ea696ec7670953074986a44594788b21511d38ffc46173ebd800c252726f",
+        "cacafcbdfc4ab9b8a32e85c459b4489e43efd9b471101b67ff1057795b68a53c",
+        "cb07a393bc40d58c02f59fc157349f96625a0c2db9855c8afb329b7e1900d42b",
+        "cdee6b0938f87eb0259b71bee0d2d5e1def31a0e885c9c1ebb4e4ebf13616bf5",
+        "f6812fdc3b8a1d5b9eb8398f2a35e6ae0987b07f030af6d239ea522e89c9804a"
+      ]
+    },
+    {
+      "entry_id": "8300bf1669959203bdf252d793b261d7eff1604dab303630ecfc7bdda7be68b3",
+      "source_jp": "ルナストライク前、自身の被ダメージ上限を40,000に固定。1ターン継続。\n敵に自身の攻撃200%分のダメージ。\nルナストライク後、自身の回避+85%。8ターン継続。\n[クールタイム：8ターン]",
+      "source_sha256": "4915e5d02c5ce90605a3e87b4b3a67d28ca08e8bb6e45507814d167c59f5d1e9",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21903001/ability_id:20800420/effect_id:208004201/ability_level:6",
+        "quest_stage_id:21904001/ability_id:20800420/effect_id:208004201/ability_level:6"
+      ],
+      "translation_ko": "루나 스트라이크 전, 자신이 받는 피해 상한을 40,000으로 고정. 1턴 지속.\n적에게 자신의 공격력 200%만큼의 피해.\n루나 스트라이크 후, 자신의 회피 +85%. 8턴 지속.\n[쿨타임: 8턴]",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "40,000",
+          "1",
+          "200",
+          "85",
+          "8",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "be1afd0c4f9720411524ce4a1df472d1bc8e74795d09cd6e71890ec65d130d08"
+      ],
+      "observation_refs": [
+        "47515b44ba17423480060b5c4a57fdb2e0dce275f1855029e7446f6d03e84a54",
+        "ab19cc8bb639b7462f82726816035bd8654aeffd3a0e5851ee94af4a0e217217",
+        "ae84b3bf4a8f8d9da00afc60b7355628bf59639ca54b4871d7601d8f08f96fd4",
+        "b3e2c8cb05eee54c376795e6eb8c1dc333709b32bd0e39b59695e3ebbf0fe0cc"
+      ]
+    },
+    {
+      "entry_id": "c19d15a61a81e8725f6957f104e555595af1355df5c053c1117a2e9992547a63",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に体力参照軽減、行動妨害耐性、5連撃を付与。永続\n・敵が会心ダメージを参照するときの上限を200%に固定\n・敵全体の防御-55%。\n・敵全体へ暗闇を付与。16ターン継続。解除不可。",
+      "source_sha256": "9e7e39ed5b24fe9d260ab7c687b783372e0430bb9f7ae575a6add3b67a0c87e8",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/effect_id:208001101/ability_level:1",
+        "quest_stage_id:21902001/ability_id:20800110/effect_id:208001101/ability_level:1",
+        "quest_stage_id:21903001/ability_id:20800110/effect_id:208001101/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800110/effect_id:208001101/ability_level:1"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 체력 기반 피해 경감, 행동 방해 내성, 5연격 부여. 영구 지속\n・적의 치명타 피해 계산 시 적용되는 상한을 200%로 고정\n・적 전체의 방어력 -55%.\n・적 전체에게 암흑 부여. 16턴 지속. 해제 불가.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "5",
+          "200",
+          "55",
+          "16"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "6b4b78db8136d3992000f683cc7083a9d23cd8376d80a643b094f9b53ec0d258"
+      ],
+      "observation_refs": [
+        "282549cb213e3742787b10399fe29e07ac6216c5be5b589c7bdc8548f520f777",
+        "6a03547acce2636d232f9ed66fbbf10718ebd2a5237c8414f97dbdbffffc0d53",
+        "6c7ac9e7429f9a3daf3026451b6e13e558ab7e660f2b13c424253d4d0fdf4f50",
+        "9f3410297c169df32f74a0098904a2bbcb2994c819923bc0dd8f744d0ae9da79",
+        "a6fff3b72f4179f839a0f537a7303a2b736e50119d74eac6ec35eb0310f4676d",
+        "c5332505bbb1a3d7a8bb94a4e32cadfa18e8ceadfe18bf38abce73b8de58ce81",
+        "c96821634ce7b2edaf429284845486ef15e9df6c5db713b25c979f079c27f77b",
+        "d58192570e3a1b9ffa0a28bfcbc52cd466a42cd720d4108517cece2c84fbe49f"
+      ]
+    },
+    {
+      "entry_id": "51f53c00e864b1bd5049f9d96bc9e80bd0bbc205e47b3cc492bc7042a37e3bbb",
+      "source_jp": "戦闘開始前、以下の効果を発動する。\n・自身に体力参照軽減、行動妨害耐性を付与。永続\n・敵が会心ダメージを参照するときの上限を200%に固定\n・自身の防御を15%×敵のストライカーの数分上昇。永続",
+      "source_sha256": "c5efe649b7866353e238906fd88f962e255c59a7f4a35d425cb0ce5f355edd69",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21903001/ability_id:20800410/effect_id:208004101/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800410/effect_id:208004101/ability_level:1"
+      ],
+      "translation_ko": "전투 시작 전, 다음 효과를 발동한다.\n・자신에게 체력 기반 피해 경감, 행동 방해 내성 부여. 영구 지속\n・적의 치명타 피해 계산 시 적용되는 상한을 200%로 고정\n・자신의 방어력이 15%×적 스트라이커 수만큼 증가. 영구 지속",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "200",
+          "15"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ab8108a91c4d9b74af1b312dc1f45c7d9d76283ab5618a9f73d00a5ffb0f4b97"
+      ],
+      "observation_refs": [
+        "0ce565073e9863bc93fab08a17a6414a7b71df80741d10ab3b193e0bedbd5242",
+        "4fb339682a42eda1568f2f3f6a105b40e3cb656c4cb7c388d4e4eef4634c9d6b",
+        "6b149f4aed35c8b2fd72ca90d35f63fe88922c0af8e022f3d918aa87946845dc",
+        "f3c54d56c6751a932241c0d7a34dcb4982b3a38db0b7fa4f979f5390f8cf7d8a"
+      ]
+    },
+    {
+      "entry_id": "c3894f22c50c8c9830c481441b1796adc30af117eba8345ddfae5f62750ebb80",
+      "source_jp": "通常行動後、以下の効果を発動する。\n・敵全体の攻撃-30%。8ターン継続\n・敵アシスターが4人以上の場合、自身の会心率+100%。16ターン継続\n・攻撃対象に気絶を付与。8ターン継続",
+      "source_sha256": "d37de77f5d161ebfc4956acb27fd8e05d9cef6e7cc6299e85c605f7cd95ead8f",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/effect_id:208001103/ability_level:1",
+        "quest_stage_id:21902001/ability_id:20800110/effect_id:208001103/ability_level:1",
+        "quest_stage_id:21903001/ability_id:20800110/effect_id:208001103/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800110/effect_id:208001103/ability_level:1"
+      ],
+      "translation_ko": "일반 행동 후, 다음 효과를 발동한다.\n・적 전체의 공격력 -30%. 8턴 지속\n・적 어시스터가 4명 이상이면 자신의 치명률 +100%. 16턴 지속\n・공격 대상에게 기절 부여. 8턴 지속",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "8",
+          "4",
+          "100",
+          "16",
+          "8"
+        ],
+        "newlines": [
+          "\n",
+          "\n",
+          "\n"
+        ]
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "9f20b04b065bffb9c05b0020675493071b5c4bc892056444814f07ca13f7c793"
+      ],
+      "observation_refs": [
+        "06c84868eb93eef93f10423afe05e2b060da6d10510625ccb903277ab2b7257f",
+        "1e4fec989ec7e909845b4b8b1f3d2111bb12caeea1fd5b4930a847588fe7278f",
+        "1f51a6b75b6260211d6e357dfadcc23552629d5986da9199c1413c043e96853c",
+        "26217d496b4aacb7a3901fbae292190f31f64e392ea1f435e2cf78c020c7d88d",
+        "89f7e1b101d119796e1ad448c92480bee03dc8b0bfe6c8b36bc386be41f6d373",
+        "8aaac7c7afffdc7a6054ffd31a8c72cd8b5c2f3da2d7e55dd06fedd2ea8567b1",
+        "ce275aa92c52ff5c6fad18c12cd503b824cbd5f62f49e263a76f770b28a2a2ac",
+        "ff11f80279394b5e40ddd244774ec2021b69e0ce8b54ecea46a18e816a317672"
+      ]
+    },
+    {
+      "entry_id": "c82b67ccab779321cc42cd640fd08d453012a40ed1e99ddcd5b27c5227e9d294",
+      "source_jp": "銀河鱗",
+      "source_sha256": "b36bb2fb7b6cc6669e847e918efa779abb5a492452ef382c61ccbf9139844bbb",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/ability_level:1",
+        "quest_stage_id:21902001/ability_id:20800110/ability_level:1",
+        "quest_stage_id:21903001/ability_id:20800110/ability_level:1",
+        "quest_stage_id:21903001/ability_id:20800410/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800110/ability_level:1",
+        "quest_stage_id:21904001/ability_id:20800410/ability_level:1"
+      ],
+      "translation_ko": "은하 비늘",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0d71eff4834713a4f279fb1bd45b0faeb3bd837930ec9eded1c25d86aded1c15"
+      ],
+      "observation_refs": [
+        "0159a3837a0985210125d638e4996204981db11a66ba72cf96c6782795aee42d",
+        "070404212cf8ce6272389529f0da196c662db2a3ab3ecfeeb8b6eee8e9f51dce",
+        "0ec403b763cec15958c95021088f98f8b1cee1f8747e61db12ca96fabbf3d916",
+        "4d37af3ab21f2a9bad11b5330f843a683e34be52795c41491df4eb1a84d6b35a",
+        "73106349d4c3dedbcbe086b4f6b1edbcdb7826ee9487f24ec5a3f72b6ab4affd",
+        "83c7f9b0f16fcfd8af579f22a2cba3954046f7c0a2cf0fc69a17b4ebdae0185f",
+        "934aa665b59bc2fda2d90db1e8ad8ec0cd2b399df6bbbe6a3ca94cda4f8d7a89",
+        "c347d6d6030c095e6f929d7ce3a9ba9104117105f83ced5aab834916c59c7a97",
+        "eaff69b9e0c87d9029a973e4bc2eebe9037ed102bb90233c299ff529260d4a46",
+        "f1b93ea8e4a41bcf268bfa08d2d1b027d4eb122415f0ff47e08a45459d3da035",
+        "f4c0ac7c99a9d138cf9952ef157c43d0233496a6d40881c134702c61df6c7d9c",
+        "f8dc983df9f299a52f544ff87a85dfb457510c1ab6e56fa442ab5d3a2fa1b77c"
+      ]
+    },
+    {
+      "entry_id": "ef6d1bb15643c9069828f806881d2f85074e526d97a24628b71af9a1871e7c26",
+      "source_jp": "被ダメージ上限",
+      "source_sha256": "d16174d994fd5fad96e6f5fa137316140d56b21f9470e7ceb18e76277db4ac98",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800120/effect_id:208001201",
+        "quest_stage_id:21902001/ability_id:20800120/effect_id:208001201",
+        "quest_stage_id:21903001/ability_id:20800120/effect_id:208001201",
+        "quest_stage_id:21903001/ability_id:20800420/effect_id:208004201",
+        "quest_stage_id:21904001/ability_id:20800120/effect_id:208001201",
+        "quest_stage_id:21904001/ability_id:20800420/effect_id:208004201"
+      ],
+      "translation_ko": "받는 피해 상한",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "f20db0406b59c95d8b69f6f2942b2b926df28d1ce41a9f4dcb28a8a832cdec93"
+      ],
+      "observation_refs": [
+        "11c063ae5b696f9918cab39e711b835ccea34f1394a26f227c5545bb5ac268ad",
+        "603572387499a709d81517dd5a881f8adb7db2bb02814afb52db498bede6c15b",
+        "719c57019b978cee9a4e71f53fc25b935f7a321dc593cf6c4234c027bd0c81b1",
+        "77eefc7adf1bf1ffeec0441f87972ab5d7b1e63ad3bf859d4bc214aa9845fc46",
+        "780897e097ae1e6b2b45c7e11671e9480f28b64e1716445558abf1d0d85860b9",
+        "81ca1b7929749ee43568f0f678130388bad55708945daa95ee7234c150fdce97",
+        "b135e320165e4664e4c540b014fa59d52e43ccc02d9bd573958359607b3bfb4f",
+        "b319cb0434d9b6416ab59a25e3d2de1aaf986cfa02a55f3e44de70b7060499b0",
+        "cfe76d4a7ee7191024b40ca6dd4102012c394df8e4da0b72a8e07027bd9813da",
+        "d5b4464246e07a482ebc76db2f95f9a489168b1145a7e1223dc4300677aecb11",
+        "dcb2a2bbcf442343170bdab001634a7ce746cc9a4f4b952252a1d87edc63af6d",
+        "f05d00c531837582a10124e123a2f5f4360b39591c1ddd18285aacb58fa26389"
+      ]
+    },
+    {
+      "entry_id": "b43610b85629318b341271dc31802ea44f50c92b81c5a5aa0c2f4469e5b97848",
+      "source_jp": "防御弱化+",
+      "source_sha256": "4d5eb230529cf9ad8852e3934d900d60716bf49a5b608459eef20c5ad6c741e2",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/effect_id:208001101",
+        "quest_stage_id:21902001/ability_id:20800110/effect_id:208001101",
+        "quest_stage_id:21903001/ability_id:20800110/effect_id:208001101",
+        "quest_stage_id:21904001/ability_id:20800110/effect_id:208001101"
+      ],
+      "translation_ko": "방어 약화+",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "514b5602d3e8333e5d4740f7adc086d8803282d3baab36ff2ae239f757bfbb68"
+      ],
+      "observation_refs": [
+        "1ce32cb838682896825ea0f4ea6f08dfea6c6a3e8efe059744bb9cb4687de53c",
+        "217ba54b5237ef712e0a30d427e6eb40d8291906d11fb11825dceb05b5104079",
+        "5539693579bf59448aca07fe38a5b16acbd06d7a736ed0c00c28cf97ad3d25fa",
+        "b351d9984d8ee4d3c4d85dff61c161d894dba05b55cc9b1b49bccf28bacf5802",
+        "bdc312d39d3827f71979be5499ead2659d49d1a317799f0141378082801d76ff",
+        "cd2090bda0facafc5409ebe8bee51fef38672ced892f99714247f1b6cd02a522",
+        "d3739ea2741858992d8a9d929c39005500910984ca14844c1f775a77ead7866a",
+        "ec0fe91a2a3894d203ada39b4fea5611abe02ca82e3cb23f1444fefbfe77d27e"
+      ]
+    },
+    {
+      "entry_id": "e333c9bd8a8cdbfce19dabe156096b3391945aabdf04b70682d6b7cf429285b3",
+      "source_jp": "挑発",
+      "source_sha256": "ac0b7c317fe38879b541caff54e27fc17be57a5214205ad139a47de19a47a6ce",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/effect_id:208001102",
+        "quest_stage_id:21902001/ability_id:20800110/effect_id:208001102",
+        "quest_stage_id:21903001/ability_id:20800110/effect_id:208001102",
+        "quest_stage_id:21904001/ability_id:20800110/effect_id:208001102"
+      ],
+      "translation_ko": "도발",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "2886d4726085220db79bc1a0205d800508b8a22b691ec92208357fd0422a75d9"
+      ],
+      "observation_refs": [
+        "03eb2af2cb89405fcb8e0a7d58ad224b723d1e2974958a7b4d6da86de7729551",
+        "066e10085d7b172af46949c9b576fab153120578ed3aea0d7e89e1444216f69a",
+        "0f738c3d1ecefa145e91fdb7fd26738cabda21f1310006c51c4ad067e042d1be",
+        "458a203d02f4853cbd7053e297c59d0d7ef96a2670eff341b71bd033eb40bdb7",
+        "7ad1e6401899a3867a7a56be4ec9e5c98572f832c36fd536543efa5900adc212",
+        "81c31e79b7e61bb456a2568baf15d41d8e9af303965f5f7ac1bf78e9930d6c7b",
+        "9c2bf5f535ee09687d63c6eca8e76b1e4bdb013623368f427d976a8e9b4387d6",
+        "f80e713bf86160fb4e7efe9449fd0ff38a4c85066cc0cab712d19d58388efff2"
+      ]
+    },
+    {
+      "entry_id": "8e4ce67162f6a9a0a255f68288353557f5118f02a6d26be56245376479dcad1e",
+      "source_jp": "攻撃弱化+",
+      "source_sha256": "d50a09f6335a57c5ee82ab8fe247c9e3f3c4aaecf731e04abf88880fea2d0fb7",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "quest_stage_id:21901001/ability_id:20800110/effect_id:208001103",
+        "quest_stage_id:21902001/ability_id:20800110/effect_id:208001103",
+        "quest_stage_id:21903001/ability_id:20800110/effect_id:208001103",
+        "quest_stage_id:21904001/ability_id:20800110/effect_id:208001103"
+      ],
+      "translation_ko": "공격 약화+",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "476c4306b51b352a1c453b07de9e3c55db8b37f5abde4588e13beea09b644d12"
+      ],
+      "observation_refs": [
+        "1059007a024317d883207087c1c6a3318ed07d6e1e5c6927ddb3c6f61150997f",
+        "10a4d3f62da871048daab2b050200a3cb795239dcf8c7466812426d22857517b",
+        "2fb32e88aa8e35df7b27eb2cc9cb7e28fd0046ec705fa1be3536afcdaab3f871",
+        "4dcbb6f42c78cf133a574a6d394e2000cf3504ad04ed9a7e10a3d9e4450c8eab",
+        "539cdf8ca67581c6f07989a1e5042d2e90e8e7d5e4c07c25a63872d3a3f2598f",
+        "596b54e7ae64a18bf3e680a58b3790ee13d4de07e92453307cc66ee44a801b66",
+        "596bbac845e205f29112d9beb9411d0aa1a4c680ae86370d4f40730752783057",
+        "ede151ac03a668b4314d28acec87e72c06751e7a8ec0fb85ccbb7e1005df4f90"
+      ]
+    },
+    {
+      "entry_id": "cbd4410c2ee81c826e7f6f588fd764537152ef8896adf58a5bcdc679c320d6d5",
+      "source_jp": "防御強化+",
+      "source_sha256": "57338a586715209c047aad0c168a29cc56b24d57b9a8c545930b3577496b007f",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "quest_stage_id:21903001/ability_id:20800410/effect_id:208004101",
+        "quest_stage_id:21904001/ability_id:20800410/effect_id:208004101"
+      ],
+      "translation_ko": "방어 강화+",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "094f822a1c3227f9ffb37e9abb2f8a5a0d259d371d2b4b2da94ba63a66f9f164"
+      ],
+      "observation_refs": [
+        "8420152449a2cebdda12244622cb0cc574bf7f31396a16a96d7cd0637571fd24",
+        "badd99a836f21f2c265d3b35b3c80a740e4033f9fc7b002fb635ef1bab0b8e02",
+        "c7587bed8d89a344837fc919894dd551ccb4005f29fcc067b5cefb306453b93d",
+        "f6c80afa69aa2d777d74160fc6a80a81a4e91b3cc5eb01d807070f7508ea9622"
+      ]
+    },
+    {
+      "entry_id": "059a171a7226a6587d8f738b38ad35b95f8b33b7e56386377f6f0c82b7fdc2de",
+      "source_jp": "攻撃強化+",
+      "source_sha256": "294f00c2f8b6c7e2fdbd1eb7eca2b580d98b6d9c9e107d8ba956182c0dec54f5",
+      "field_role": "effect_name",
+      "entity_refs": [
+        "quest_stage_id:21903001/ability_id:20800410/effect_id:208004103",
+        "quest_stage_id:21904001/ability_id:20800410/effect_id:208004103"
+      ],
+      "translation_ko": "공격 강화+",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0514a8647f1864fa5806bd5f4d036914143fee13037b4191f0d8d9ad3b07a6c4"
+      ],
+      "observation_refs": [
+        "3efaf2d9d7cfc19c3d416f6751040e83f5837ffca1d48f52e9f1a889feb6d4ef",
+        "684a7c2f665493e9dd2c1e9360031ed324f88a879a24617081573444e5b34619",
+        "a0a92d9d4094fb3a22dd34b0bd108bc724fe9c63aa1cd6e5057e7feeb6972048",
+        "dc5be2f590eaf9c558b7e71cb089db9ccce49c76370f4d3bb9e7430a6972e92a"
+      ]
+    }
+  ]
+}

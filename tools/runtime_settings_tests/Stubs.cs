@@ -39,7 +39,14 @@ namespace LilyMod {
         public static string RootDir=Path.Combine(Path.GetTempPath(),"lily-"+Guid.NewGuid().ToString("N"));
         public static bool OriginalUi=>Config.DisplayLanguage=="ja";
         public static bool TryTranslateUi(string s,out string ko){ko=s;return false;}
-        public static bool TryReloadConfigIfChanged()=>false;
+        static DateTime lastWriteUtc;
+        public static void MarkConfigSaved(string path)=>lastWriteUtc=File.GetLastWriteTimeUtc(path);
+        public static bool TryReloadConfigIfChanged(){
+            var stamp=File.GetLastWriteTimeUtc(Path.Combine(RootDir,"config.json"));
+            if(stamp<=lastWriteUtc)return false;
+            lastWriteUtc=stamp;
+            return true;
+        }
         public static bool RejectWrites,PendingUiReload;
         public static void AtomicWriteBytes(string file,byte[] data){
             if(RejectWrites)throw new IOException("simulated full disk");
@@ -54,5 +61,5 @@ namespace LilyMod {
     }
     static class RuntimeModules {public static void Fault(string m,Exception e){} public static void Miss(string m,Exception e){}}
     static class LegacyTypography {public static void ForgetMisses(){}}
-    static class DialogueVisualPatch {public static void ApplyAllTracked(){}}
+    static class DialogueVisualPatch {public static int Refreshes;public static void ApplyAllTracked()=>Refreshes++;}
 }

@@ -48,8 +48,11 @@ public static partial class LilytransStore
                 var hash=local?Manifest(File.ReadAllText(Path.Combine(dir,"manifest.json"))).GetValueOrDefault(Rel(name)):
                     Path.GetFileName(dir)[(name.Length+1)..];
                 var path=Path.Combine(dir,Rel(name));
-                if(!Verified(path,hash))continue;
-                var data=Display.Read(name,File.ReadAllBytes(path));
+                var bytes=ReadVerified(path,hash);
+                if(bytes==null)continue;
+                var data=Display.Read(name,bytes);
+                if(name=="gacha" && EnabledDisplay(data) && data.GetProperty("plates").EnumerateObject()
+                    .Any(p=>!HasValidObjectMeta(GachaPlateFile(p.Name),Display.PlateSpec(p))))continue;
                 if(!local) {
                     var blocked=Withdrawn(name);
                     if(blocked && EnabledDisplay(data))continue;
@@ -75,6 +78,33 @@ public static partial class LilytransStore
         if(previewHash!=null&&previewHash!=next)RestoreDisplay(true);
         previewHash=next;
     }
+    private static Dictionary<string,FileStamp> plateStamps=new();
+    static async Task<bool> StagePlates(JsonElement data,bool active,CancellationToken token) {
+        bool repaired=false;
+        var verified=new Dictionary<string,FileStamp>();
+        foreach(var plate in data.GetProperty("plates").EnumerateObject()) {
+            token.ThrowIfCancellationRequested();
+            var sha=plate.Name;
+            var spec=Display.PlateSpec(plate);
+            var target=Png(sha);
+            if(active && !ImageCorrupted && plateStamps.TryGetValue(sha,out var stamp) &&
+                File.Exists(target) && ImageStamp(target)==stamp) {
+                verified.Add(sha,stamp);
+                continue;
+            }
+            if(!VerifiedImage(target,sha,spec,out stamp)) {
+                var bytes=await Download("translations/ko/display/gacha/plates/"+sha+".png",sha,token);
+                CheckPng(bytes,spec);
+                token.ThrowIfCancellationRequested();
+                AtomicWriteBytes(target,bytes);
+                if(!VerifiedImage(target,sha,spec,out stamp))throw new InvalidDataException("staged plate");
+                repaired=true;
+            }
+            verified.Add(sha,stamp);
+        }
+        plateStamps=verified;
+        return repaired;
+    }
     static async Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) {
         var issue="";
         foreach(var name in Features) {
@@ -84,13 +114,15 @@ public static partial class LilytransStore
                 var dir=Path.Combine(Sets,name+"-"+hash);
                 var path=Path.Combine(dir,Rel(name));
                 var loaded=DisplayRoots.GetValueOrDefault(name);
-                var cached=Verified(path,hash);
-                if(loaded.dir==dir && Resolve(name,"active")==dir && cached &&
-                    Withdrawn(name)!=EnabledDisplay(loaded.data))continue;
-                var bytes=cached?File.ReadAllBytes(path):await Download(Rel(name),hash,token);
-                var data=Display.Read(name,bytes);
+                var cached=ReadVerified(path,hash);
+                bool active=loaded.dir==dir && Resolve(name,"active")==dir && cached!=null &&
+                    Withdrawn(name)!=EnabledDisplay(loaded.data);
+                var bytes=cached??await Download(Rel(name),hash,token);
+                var data=active?loaded.data:Display.Read(name,bytes);
+                bool repaired=name=="gacha" && EnabledDisplay(data) && await StagePlates(data,active,token);
                 token.ThrowIfCancellationRequested();
-                if(!cached)AtomicWriteBytes(path,bytes);
+                if(active && !repaired)continue;
+                if(cached==null)AtomicWriteBytes(path,bytes);
                 var change=new MainSwitch(token);
                 Display.Queue.Enqueue(()=>{
                     if(!change.TryClaim())return;
@@ -133,10 +165,19 @@ internal static partial class Display
         var s=r.GetProperty("size");
         return s.GetArrayLength()==2&&s[0].GetInt32()==w&&s[1].GetInt32()==h;
     }
+    internal static (int w,int h,int size) PlateSpec(JsonProperty plate) {
+        var value=plate.Value;
+        int w=value.GetProperty("width").GetInt32(),h=value.GetProperty("height").GetInt32();
+        int size=value.GetProperty("bytes").GetInt32();
+        if(!Digest(plate.Name) || value.GetProperty("file").GetString()!="display/gacha/plates/"+plate.Name+".png" ||
+            w is <1 or >16384 || h is <1 or >16384 || size is <57 or >=33554432)
+            throw new InvalidDataException("gacha plate metadata");
+        return (w,h,size);
+    }
     internal static JsonElement Read(string name,byte[] bytes) {
         using var doc=JsonDocument.Parse(bytes,new JsonDocumentOptions{AllowDuplicateProperties=false});
         var d=doc.RootElement;
-        if(d.GetProperty("schema").GetInt32()!=1)throw new InvalidDataException();
+        if(d.GetProperty("schema").GetInt32()!=(name=="gacha"?2:1))throw new InvalidDataException();
         if(On(d))switch(name){
             case "fortune":
                 var meta=d.GetProperty("pages");
@@ -155,8 +196,10 @@ internal static partial class Display
             case "gacha":
                 var plates=new Dictionary<string,(int,int)>();
                 foreach(var t in d.GetProperty("plates").EnumerateObject()){
-                    plates.Add(t.Name,Picture(t.Value,t.Name));
+                    var spec=PlateSpec(t);
+                    plates.Add(t.Name,(spec.w,spec.h));
                 }
+                var referenced=new HashSet<string>();
                 foreach(var p in d.GetProperty("routes").EnumerateObject()) {
                     var r=p.Value;
                     if(!Digest(p.Name)||!System.Text.RegularExpressions.Regex.IsMatch(r.GetProperty("url").GetString(),
@@ -172,8 +215,10 @@ internal static partial class Display
                         if(x<0||y<0||w<=0||h<=0||x>2000-w||y>720-h||
                            !plates.TryGetValue(label[7].GetString(),out var size)||size!=(2*w,2*h))
                             throw new InvalidDataException("gacha plate placement");
+                        referenced.Add(label[7].GetString());
                     }
                 }
+                if(referenced.Count!=plates.Count)throw new InvalidDataException("orphan gacha plate");
                 break;
             case "news":
                 foreach(string field in new[]{"ui","translations"})
@@ -251,7 +296,7 @@ internal static partial class Display
             }
         }
         try{while(Queue.TryDequeue(out var apply))apply();}catch(Exception e){Fail("switch",e);}
-        try{if(manager!=null||observed!=null||art!=null)Draw();}catch(Exception e){Fail("art",e);ClearArt();manager=null;observed=null;}
+        try{if(manager!=null||observed!=null||art!=null||tiles.Count!=0||fingerprints.Count!=0)Draw();}catch(Exception e){Fail("art",e);ClearArt();manager=null;observed=null;}
         try{if(CaptureGpu)ProbeCache();}catch(Exception e){Fail("GPU capture",e);}
         try{if(window!=null)Pump();}catch(Exception e){Fail("notice",e);Closing();}
         try{if(bonus!=null||applied!=null)CheckBonus();}catch(Exception e){Fail("fortune",e);UndoFortune();bonus=null;}

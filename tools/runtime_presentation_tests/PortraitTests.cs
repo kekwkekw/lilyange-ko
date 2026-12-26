@@ -100,6 +100,30 @@ static class PortraitTests
             LilytransStore.Config.EnableNetworkStabilityPatch=true;
             PortraitRequests.Drain(52000);
             check(loader.Loaded.Count==13 && callbacks==12,"short disable cancels future retry");
+
+            PortraitRequests.Clear();
+            loader.Loaded.Clear();
+            var cells=Enumerable.Range(3,5).Select(id=>new GameObject {
+                Id=id,View=new RawImage{Parent=new Il2Cpp.StoryCharaScrollNode()}
+            }).ToArray();
+            for(int n=0;n<10;n++)RunNative(card,$"chara{1100+n}_list");
+            RunNative(card,"chara1110_list");
+            foreach(var cell in cells)RunNative(cell,$"chara{1200+cell.Id}_icon");
+            Time.frameCount++;
+            PortraitRequests.Drain(53000);
+            check(loader.Loaded.SequenceEqual(["chara1110_list","chara1203_icon","chara1204_icon",
+                "chara1205_icon","chara1206_icon","chara1207_icon"]),
+                "ten stale bindings leave all six live dispatches available in one frame");
+
+            PortraitRequests.Clear();
+            loader.Loaded.Clear();
+            for(int frame=0;frame<53;frame++) {
+                foreach(var cell in cells)RunNative(cell,$"chara{2000+frame*5+cell.Id}_icon");
+                Time.frameCount++;
+                PortraitRequests.Drain(54000+frame*16);
+            }
+            check(loader.Loaded.Count==265 && !RunNative(card,"chara3000_list"),
+                "superseded checks on five recycled cells do not trip the 256 binding cap");
         } finally {
             LilytransStore.Config.EnableNetworkStabilityPatch=enabled;
             PortraitRequests.Clear();

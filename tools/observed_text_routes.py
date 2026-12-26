@@ -10,10 +10,9 @@ NUM = re.compile(r'^(.*?)([0-9０-９]+)$')
 TITLE_LEAVES = {'story_name','stage_name','conditions_name','chapter_name'}
 
 def private_record(r):
-    ep=r.get('endpoint','');path=r.get('path_pattern','').removeprefix('$.')
-    return (ep in {'/UserData','/user_chars','/user_stone','/user_character_count','/chat_index'}
-        or path.startswith('user_data.')
-        or path.rsplit('.',1)[-1] in {'user_name','player_name','pf_nickname','user_comment'})
+    from crawler.field_policy import private_path, SENSITIVE
+    return private_path(r.get("endpoint",""),r.get("path_pattern","")) or bool(
+        r.get("endpoint") and SENSITIVE.search(r.get("source_jp","")))
 
 def eligible_records(root,records):
     import lily_cdn as c

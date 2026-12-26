@@ -456534,6 +456534,1196 @@
       "endpoint": "/event_quest_main_index",
       "path": "event_quest_canvas.quest_list[*].stage_name",
       "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].name",
+      "entry_id": "74f65e70b7ab568ed9fe465272ed5251a5af7ced3354b2ffe063a875bfcb6e54",
+      "authoring_file": "authoring/ko/master/quests/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "58b9421e957716293491e668033fec76e94ce9a1ea65193b0f831db91198a613"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].name",
+      "entry_id": "74f65e70b7ab568ed9fe465272ed5251a5af7ced3354b2ffe063a875bfcb6e54",
+      "authoring_file": "authoring/ko/master/quests/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "456b2804df8fc494d76355a723be0ab14f71067f0f86b67a480f6d164db1332f"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "e67647d5e727812c76797bf2ce21f4f20b8a2ce738af672a7f99c4a056381e3f",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "42b3cd73ce5f588b3c51e5062671d1c9e5e43c1849ea19a33f2d626de61745b4"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "3aa1b14ddf9bca779e90c7131b6acf3e79cce7c74d81bcedabf95f5ca159b653",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "cb43926d00866bf24825a74a8f7ef3307fd17b8af0ca0118cc66c804415ec904"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "6dd6c5674fcf6e54b8d18a96a8448a3a3999763652934564db94ced389e230e0",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "048c6446838853e99b5dae51a2880d676c53082a75610ab665c226e961f027cf"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "1eb0ccd3dd56177d99e2f7033c8c73a6f7a66b8cbca178e209e4ccb4e8d52fce",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "c874e770c41354a3fd24b0744ef723c487589a2f5935ae8ce46ed73205e0840e"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "b5985612b1a037750b52c22e3de7908a9a0e7f3e38aa6400aff7ccadb6763071",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "3af7d8106be0539b1d4a8cee94bc0076aa6922f05e69804a69598f9a90b3415c"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "caf4fb3fd54399b1375b5a535e06a86db7be9add701ec61d17bbb222fc17b532",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "d98030f4bfa21fc98927709435433bfd12d1a10b38bfa6a97ee43f07db9886b8"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].name",
+      "entry_id": "0fe8d9337b91b4548c9c96bb933d7f8baa432142cfdb1483794dfa03ab6c073a",
+      "authoring_file": "authoring/ko/master/missions/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "8701ce6546bcd0a41699184252546eb5551a25dbd501fcb3cf32fe0e1ef822f2"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/event_quest_lobby_index",
+      "path": "event_quest_lobby_canvas.chapter_list[*].chapter_name",
+      "entry_id": "ee1cf6c5d065db513f2089a23583d9560bf3b9356fb36116dfe1dedc60c8ea7e",
+      "authoring_file": "authoring/ko/master/quests/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "ef2e8a39d6fd278eb1f611fdada7ae4a3ae5a997447499b3626c78a00b10a551"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_name",
+      "entry_id": "b9f4f74da09b5c20627894ac1d785675ae1b0fb2a81108da2e9caca54e86dc07",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "2cf6804f9f1c1da053966fd19f33d79891cd25c280d5995c24f33df7b52e949e"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_name",
+      "entry_id": "b9f4f74da09b5c20627894ac1d785675ae1b0fb2a81108da2e9caca54e86dc07",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "032869617fc751052b921363f1ca473feb9065ef398ee66031bbf252303ac679"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set3.description",
+      "entry_id": "0dd22cd5f0e0f0c0fbf4a011f4d7cfb18ed08bc594ac190ae4faf721dfb62b3f",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "69c25d702280517aee40b3e876e94ca6c8823367995d886d1cd163008e042841"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set3.description",
+      "entry_id": "0dd22cd5f0e0f0c0fbf4a011f4d7cfb18ed08bc594ac190ae4faf721dfb62b3f",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "7a65974c25537eee06dd606f036fc12655e53884815494cb4c86ce0380882659"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set2.description",
+      "entry_id": "83ed0eb529925a5ae7765044e1218215670b5ef90f8e931692fcfa7163c6a123",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "2fcb47307c9311294113843e81dab53a5d5e604c29a1c682919f14e267e4be9e"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set2.description",
+      "entry_id": "83ed0eb529925a5ae7765044e1218215670b5ef90f8e931692fcfa7163c6a123",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "07c9d3de8c312b5b1723ba28546ee11c0fa01529eed777993fb7fe300b707897"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set2.description",
+      "entry_id": "07ee7fd837b9f2d4d8bd0d47d51edb48ccf509ab4240e7838c070f177112b9e5",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "60fa251cf84f3d7bbdb2b1471747773be62202ae86599c3092c9ef41cfb696a5"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set2.description",
+      "entry_id": "07ee7fd837b9f2d4d8bd0d47d51edb48ccf509ab4240e7838c070f177112b9e5",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "1b6c9c18fb5712f491325bd305e5957b058694238276c0d24d4d07519c686df6"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_set1.description",
+      "entry_id": "7947483bfe90c6cf7ca8e032d00f35f25f3cc329b5d1613302b1aff33f1242a6",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "14cd67f237ed4c437ecd0f14a79b0894bb3281222629c89f0d8b4757f8dede9b"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_set1.description",
+      "entry_id": "7947483bfe90c6cf7ca8e032d00f35f25f3cc329b5d1613302b1aff33f1242a6",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "012c0aa0301363193cd5a3f0ed41d7ea268cf7d1d058365156dbe06fc06c2100"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_set1.description",
+      "entry_id": "8300bf1669959203bdf252d793b261d7eff1604dab303630ecfc7bdda7be68b3",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "47515b44ba17423480060b5c4a57fdb2e0dce275f1855029e7446f6d03e84a54"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_set1.description",
+      "entry_id": "8300bf1669959203bdf252d793b261d7eff1604dab303630ecfc7bdda7be68b3",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "ae84b3bf4a8f8d9da00afc60b7355628bf59639ca54b4871d7601d8f08f96fd4"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set1.description",
+      "entry_id": "c19d15a61a81e8725f6957f104e555595af1355df5c053c1117a2e9992547a63",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "282549cb213e3742787b10399fe29e07ac6216c5be5b589c7bdc8548f520f777"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set1.description",
+      "entry_id": "c19d15a61a81e8725f6957f104e555595af1355df5c053c1117a2e9992547a63",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "6a03547acce2636d232f9ed66fbbf10718ebd2a5237c8414f97dbdbffffc0d53"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set1.description",
+      "entry_id": "51f53c00e864b1bd5049f9d96bc9e80bd0bbc205e47b3cc492bc7042a37e3bbb",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "0ce565073e9863bc93fab08a17a6414a7b71df80741d10ab3b193e0bedbd5242"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set1.description",
+      "entry_id": "51f53c00e864b1bd5049f9d96bc9e80bd0bbc205e47b3cc492bc7042a37e3bbb",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "4fb339682a42eda1568f2f3f6a105b40e3cb656c4cb7c388d4e4eef4634c9d6b"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set3.description",
+      "entry_id": "c3894f22c50c8c9830c481441b1796adc30af117eba8345ddfae5f62750ebb80",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "06c84868eb93eef93f10423afe05e2b060da6d10510625ccb903277ab2b7257f"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set3.description",
+      "entry_id": "c3894f22c50c8c9830c481441b1796adc30af117eba8345ddfae5f62750ebb80",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "1f51a6b75b6260211d6e357dfadcc23552629d5986da9199c1413c043e96853c"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_name",
+      "entry_id": "c82b67ccab779321cc42cd640fd08d453012a40ed1e99ddcd5b27c5227e9d294",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "0ec403b763cec15958c95021088f98f8b1cee1f8747e61db12ca96fabbf3d916"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_name",
+      "entry_id": "c82b67ccab779321cc42cd640fd08d453012a40ed1e99ddcd5b27c5227e9d294",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "0159a3837a0985210125d638e4996204981db11a66ba72cf96c6782795aee42d"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].ultimate.ability_set1.name",
+      "entry_id": "ef6d1bb15643c9069828f806881d2f85074e526d97a24628b71af9a1871e7c26",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "11c063ae5b696f9918cab39e711b835ccea34f1394a26f227c5545bb5ac268ad"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].ultimate.ability_set1.name",
+      "entry_id": "ef6d1bb15643c9069828f806881d2f85074e526d97a24628b71af9a1871e7c26",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "603572387499a709d81517dd5a881f8adb7db2bb02814afb52db498bede6c15b"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set1.name",
+      "entry_id": "b43610b85629318b341271dc31802ea44f50c92b81c5a5aa0c2f4469e5b97848",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "5539693579bf59448aca07fe38a5b16acbd06d7a736ed0c00c28cf97ad3d25fa"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set1.name",
+      "entry_id": "b43610b85629318b341271dc31802ea44f50c92b81c5a5aa0c2f4469e5b97848",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "1ce32cb838682896825ea0f4ea6f08dfea6c6a3e8efe059744bb9cb4687de53c"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set2.name",
+      "entry_id": "e333c9bd8a8cdbfce19dabe156096b3391945aabdf04b70682d6b7cf429285b3",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "0f738c3d1ecefa145e91fdb7fd26738cabda21f1310006c51c4ad067e042d1be"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set2.name",
+      "entry_id": "e333c9bd8a8cdbfce19dabe156096b3391945aabdf04b70682d6b7cf429285b3",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "03eb2af2cb89405fcb8e0a7d58ad224b723d1e2974958a7b4d6da86de7729551"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set3.name",
+      "entry_id": "8e4ce67162f6a9a0a255f68288353557f5118f02a6d26be56245376479dcad1e",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "10a4d3f62da871048daab2b050200a3cb795239dcf8c7466812426d22857517b"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set3.name",
+      "entry_id": "8e4ce67162f6a9a0a255f68288353557f5118f02a6d26be56245376479dcad1e",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "1059007a024317d883207087c1c6a3318ed07d6e1e5c6927ddb3c6f61150997f"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set1.name",
+      "entry_id": "cbd4410c2ee81c826e7f6f588fd764537152ef8896adf58a5bcdc679c320d6d5",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "8420152449a2cebdda12244622cb0cc574bf7f31396a16a96d7cd0637571fd24"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set1.name",
+      "entry_id": "cbd4410c2ee81c826e7f6f588fd764537152ef8896adf58a5bcdc679c320d6d5",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "badd99a836f21f2c265d3b35b3c80a740e4033f9fc7b002fb635ef1bab0b8e02"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set2.name",
+      "entry_id": "342eb89ed234414e75e1cd2d5a5cdcbe3f6cb917e30596e4a1be0241a08dc40f",
+      "authoring_file": "authoring/ko/master/abilities/shared.json",
+      "evidence_level": "observed",
+      "observation_ref": "1158c0385ec4b3b4d47533fe9c8f4336d5232d36416ab18eb397c9c130c9d6af"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set2.name",
+      "entry_id": "342eb89ed234414e75e1cd2d5a5cdcbe3f6cb917e30596e4a1be0241a08dc40f",
+      "authoring_file": "authoring/ko/master/abilities/shared.json",
+      "evidence_level": "observed",
+      "observation_ref": "42e0391c21691c9d6d082419bfc1b65acc6a67ca2867b68fc676c046b1195017"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.enemy_list[*].skill.ability_set3.name",
+      "entry_id": "059a171a7226a6587d8f738b38ad35b95f8b33b7e56386377f6f0c82b7fdc2de",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "684a7c2f665493e9dd2c1e9360031ed324f88a879a24617081573444e5b34619"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.now_wave_boss[*].skill.ability_set3.name",
+      "entry_id": "059a171a7226a6587d8f738b38ad35b95f8b33b7e56386377f6f0c82b7fdc2de",
+      "authoring_file": "authoring/ko/master/abilities/galaxy_2190.json",
+      "evidence_level": "observed",
+      "observation_ref": "3efaf2d9d7cfc19c3d416f6751040e83f5837ffca1d48f52e9f1a889feb6d4ef"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/event_quest_special",
+      "path": "SpecialCharacterList[*].name",
+      "entry_id": "6d1c5f5462d3cfb541e69ba15b4691b4b0a2dec6a74a023753e7d693764a3931",
+      "authoring_file": "authoring/ko/master/characters/1414.json",
+      "evidence_level": "observed",
+      "observation_ref": "59068b90fa81e6d9b9c2e8b1c62b2b79747c6c7e61d398cd6316530fedb0ade0"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "1059304c40cb403b86b2a5b59ebe6775722a2df0dfb5d5d29584b99882168188",
+      "authoring_file": "authoring/ko/master/character_info/1014.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "e65915c9a1f73fa77b6d7965defca9660b5da42fe19ff171c02a3a1e8d260ec4",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "1357b4ac53a750079893699d66185065e5621383b506d4e4e4d6c68896f64f68",
+      "authoring_file": "authoring/ko/master/character_info/1003.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "03ea18103f5c5d6801e867dcb4b59f0b8eb7651a58c86213d3253dce56298739",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "5950a516eb3ed1182c201156f70de2de39539f38e41037e9dda3ba09b2cdd10d",
+      "authoring_file": "authoring/ko/master/character_info/1005.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "f007dbf19fb1f540534031ab52ec94249f2bb5777c942284860753fe184fc20d",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "293ae62832075bdfe8f4b04efa9f1361049c35c53fc7b59ce999566c074fe13f",
+      "authoring_file": "authoring/ko/master/character_info/1004.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "c97b7df9c6418b4be02789b234475f95a3b2b952494e0e51978cd2b227cdd20e",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "476bfe33433619a0b2a813eda9f98db5baec953e627a163f541a8754f1a8ae58",
+      "authoring_file": "authoring/ko/master/character_info/1011.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "3c8e6eaecf7819bfc88d4bf54badc93a418ab1eff32638ee648c18af65611ef0",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "7134b7a4739702f781e918631e661278f3ecf665981876f608897ddf62613e20",
+      "authoring_file": "authoring/ko/master/character_info/1002.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "b246c473dbb1f6b0c8c7bbfb473a23c5e58a904cf471744c53d6de2684ef8ce7",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "e0b613c586bea771c07fb7b7c87aa3035a09f240d7a9608936d5eb5358d1f722",
+      "authoring_file": "authoring/ko/master/character_info/1009.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "d8b02f28ce7e7c84af3579297a0886848c5a68d8935722837e8a7e76a3e4c1f8",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "a1cec000d60a903a362dd8e11ab292e417ccffcf41aaab4753f35e0555b1895f",
+      "authoring_file": "authoring/ko/master/character_info/1010.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "efb8a38e719a60ba62c1f1380ac30a8a381c30a7e23f2c60718b955e2111758b",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "23caa35602fed6cc67f4c8cbbbd06fda0d1c07cac2c1d973d5e28238b494a4ec",
+      "authoring_file": "authoring/ko/master/character_info/1006.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "79f5a08ff30fd5eb60bd3236dcb392355decb346ac5f58c4383e6908ec488435",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "62ba4792b7163f3b90052fb0302a91addeaf2e5ef4878f8d6fc928a6ed52884c",
+      "authoring_file": "authoring/ko/master/character_info/1007.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "0a80fc9baef2e1cf15c170fce672e7a08ef1a9968e9cfb7fe3694562a149406e",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "e745eb4feaa571eb21c34f2a1aa56c8d998f31335fb4b851e0bc65add8f47bdb",
+      "authoring_file": "authoring/ko/master/character_info/1020.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "3e736d3de2ec7f890bff213a8c658b6064ab67800728d57e297056088c0079c6",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "42ef8c5bf6c5cdc9c8e67947ddda3c57b141a986ab469dc5a4ac25f92d22ecf5",
+      "authoring_file": "authoring/ko/master/character_info/1001.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "42071e51ff078b3acfdf859dc510ef25440e485546589f89a4d741424b39379d",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "ed6ebcf1018398444a1f4a9e79eadc9f51371ba2db14ff0c733c4f87a677e31f",
+      "authoring_file": "authoring/ko/master/character_info/1008.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "70890bc0e3edf69ac3fd14cc456a81bbd74aed2ff76b58204c7f1376c8fb2f73",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "95d6df3cea6224a3dcb841c1e8db913c948628e6779c654c3f38d213d19b2f6b",
+      "authoring_file": "authoring/ko/master/character_info/1017.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "e7e2ceb72fd3a864899bc29e05515d0e0207514bd65617aebbd1857653eb5b8a",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "f80b18935ce2300ab3ae39962eef748095cefadcd0bb33bf2d30b09084748f44",
+      "authoring_file": "authoring/ko/master/character_info/1019.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "c6774001172766bcbb923a970d37961fb8dc60c2bc8a83fce6c1834f6ccb3fc3",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "54d608ce5b16e2c33cf304038fdcb0bed65f01e0afe605d1a415bdc8236d5c72",
+      "authoring_file": "authoring/ko/master/character_info/1016.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "4b820c8d01d1cf7c2dd16bda9693731d827c777cf90e581f4783493239326964",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "8c0b84e90f7587ec69920f42aeea4845e725829692c359e22f302fd90c0f5426",
+      "authoring_file": "authoring/ko/master/character_info/1018.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "38a19819c99eb352fcd0a61d95a51670648df9f793517da748739bbcc88bbad5",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/gacha_play",
+      "path": "result[*].word",
+      "entry_id": "5d296413fe5e19b7ac7d4c233eb3144b97c54dd3cc172fdd24ca8c40c283c363",
+      "authoring_file": "authoring/ko/master/character_info/1012.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "ea8fa70718a4c3b0a13f13b04923423fbc97c5426fb12acd034d5185aa09a446",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_name",
+      "entry_id": "da59b106d2f3779558b480abd8514192a80618ea6d6049ab8c86e418a3782514",
+      "authoring_file": "authoring/ko/master/home/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "248e52bd9d3b30ff27f916683cad23e38aafc09b85e32173c8bfd0ab6b5d45a0",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_description",
+      "entry_id": "50840a313e2365993a355821b0fef7655287ad0f2fe95afb4794082f06fd0f68",
+      "authoring_file": "authoring/ko/master/home/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "c91edbb2e639bd2194220bc3e8c89da8280ec08d77c9611d08ea2cbd72f45af2",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_name",
+      "entry_id": "bb908af865b8c0178017b4f9b434e008fade178980384b70b5c894da71b8c3b9",
+      "authoring_file": "authoring/ko/master/home/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "25f23542eee4accdea57c79b51cd2e4858fba9ff8913babf113060e77f929c4f",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_description",
+      "entry_id": "6a6bc983f6d55448febcf795062e17a3eb29695beb871de3dd19264c7a939bad",
+      "authoring_file": "authoring/ko/master/home/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "7e785e1a243dadb1b3f439d4bb8ee67058849f468e12586a884e76fea5afb004",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].item_name",
+      "entry_id": "bb908af865b8c0178017b4f9b434e008fade178980384b70b5c894da71b8c3b9",
+      "authoring_file": "authoring/ko/master/home/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "574142779fd0655a6a437c3fa9569673d0353c2bd0d393a861b532f3e8324096",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].item_description",
+      "entry_id": "6a6bc983f6d55448febcf795062e17a3eb29695beb871de3dd19264c7a939bad",
+      "authoring_file": "authoring/ko/master/home/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "a9b0f37e2a1824311a7f81a217ab038fc588f1184fbe0ab6d8446b577454c9d4",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name",
+      "entry_id": "be53d7326743c7bf529d351e384d6a1b8c99f5475d485c9f0aaf65af968fdcaa",
+      "authoring_file": "authoring/ko/master/quests/observed_enemy_20261223.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "345c3297b85b66aa2d431f806b17f02d085efd5db0af62760fdd6bceb1799728",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.enemy_group_set[*].enemy_group[*].enemy.name",
+      "entry_id": "be53d7326743c7bf529d351e384d6a1b8c99f5475d485c9f0aaf65af968fdcaa",
+      "authoring_file": "authoring/ko/master/quests/observed_enemy_20261223.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "fbed9de68ab3626349eaacbb3e75747fa2daa67096cc6b7b03a596d78b15a3a6",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.mainstory_list[*].story_name",
+      "entry_id": "2f7bd4d0dc2586a7c878bfb4cce2bd95024cde19934facff56d3faf9e08e0f19",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "2a0143f6c3abf165dea9198777cf031f2666fc710922cd2e737d58b25bb38a31",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "4f8572ca6ef8aed18592c6f4b2b4e3d10ffb277dd6127c46374dd21d61e45bd4",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "5e0074c14917ab156bd87a1a96c6648ac500785781a39ff90c727542e3ab1349",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "9944e8e8d1498225b69c1919756c6a7f72bbe4608ee3d7ca63ee44a28d356282",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "e6aad10008e4b3258edbc17e20c36a02fb0287b5388e5c6fd3cefa847d64d15c",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "778cc7d17d93350fa5589c0c5c18f5cb8436029ed81bc03117715bbfba267b93",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "0967827461664750feea76fbdd874de3cab62b0504f74b33822becfc5008e6b9",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "503874b882fa4b85dfdfe05a9ea5876ce71db6461eefba870c506b46193dd44b",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "ccd87bd7b0786487b1d90c90c3cc544170a6c48a8e8e2a5753073c17a40b4aeb",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "2206027b9789035b69056ffb8cf53badd1a51f20b6f38787d264e60892382711",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "4c8678f8b004f083144a05960ec0d067b0f0a90b5b7460293b9f2e2e590ff0c8",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "aef219dca20ed993928834f8d1fc35b5141ebf7afcd7ee06d48bdf477712bdfc",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "0adfb2a93925d57f3f6635970efaf5a86be71afc8a58db8ccce78a3bfe1776e7",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "5d381bec04c0b2e784f884e15325251329caf49e9444c67939ba81aecf425b7a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "df1a214a96b2e6cc44fab959eda52ddc9d2640405ee1dc56032ac44de3d7c094",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "251c1ee3cd7b516a113248daecad4ab3dc1aa01ff07e8cb03295004a2f3e6bf1",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "8e56e9000985dfc1b34160f1bdb7a17b8ddb435e213b328cb547b65771666194",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "9d7999d9e9e8803d0d1dea31753cc2ed1027b6f60881ff0061a5a0e1856726b5",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "4860ee5abdf2053b3ddfd5acd4c0e7d5e003c05176060cb0a6f4ac640d3cf7a6",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "c3160ce906a1c0ddefeb7dc21f4d8f1a0b27b522ffd672cc72ce136816ba2732",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "6918737b94f0b3cbac83419f1c4a41526b9d124ad7e87dc22c47e004db9c88c1",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "404fc545d185a216ee54b3947e0c02b05d5b8e615707a55f7e0aa2396bd4d572",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "97aa7639c546c6b6e5035b5878ba2072a7f25f5d935484bb878b62fd4211727d",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "f29d38c3c7ea077069ae2b2458898ba6fd615cd5161d54c58ae6430a0e7d7291",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "f3768ec2c3e04f2b3ffdd94712e9d706f500c50064e95497e748130af66f379b",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "24ee6212fa9d3b3b5c22d19b6e84bb72e4587b07e8364b4315e27760a6bd3db8",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "12775312b83d0f3102064b52cdb39f8ce54bf20abf1f7a3874dfad05566d1d25",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "2539e5eec8ec891b68d48bf423de2f0de0959b38d23c3c5e8ce241619cdeec5a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "e94ddeda990d181466f19ddd3a2bb6bc9fe2c38c639cbd50bd97bad6cad7bb5a",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "4e124912c961a7f00e0b03420f09a87e821f40f02d634402cf034d606dcee749",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "ee676ed25099ac792a15932c371ba3f7d8bab1c7c98e59863af53cf1875933e8",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "dfbef7ff537dc7b26aea4bc369ab0dd484032c458c0c7e19d61ac92da4ca8a68",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "d0c9cf00c017230645688ec34714c924a22910d03387e9c5880b68c48d8305ba",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "d74d330216b080f1a40b2e1d510bb2282a1017279af569d7a5624e54e9d9836a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "d3fcf601dca301d1bdbaaa6f625ceb34e547ed4bef06557262c8be38595e233b",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "e0f57f4ebc882cdd69779aa7da37b033e05f8217247659d9a4e22dfd86c8f1d7",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "a12c263ab893e53e8b905b6cc7a2aade4839f30b2578a056ac9271f84622d1c8",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "ae4ab59ed9edf8ce800141cb719364a8db9cdcc314ca6be3a2db378ea10b8cbd",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "4e5880cc34ad29fb511ee0d12d8302c0677e1523e9bf5cace90afa8c1a5cab89",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "cd125097b68cb09cdd829fa8e4585e6745f96c207ecffa53c2332e2276e7a1b1",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "049e03ee2dc61fd07c5c86f9a234f7ed517d771ce798e4093b0a3ff0e909a4df",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "2230998cb96af11c51241a9152e0b8f8d893d64a43ff6ac9c4975ec1d73111e4",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "16aa6d68825859b27c52070cf2f76a82f268fa2158b45e7deb2ad8ccf6725d11",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "9d3b4fc6807fff9068a78d0c1a653d71d4fba0c1ebd21b07b9c5a5b3157041cb",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "b69c87a2b0f71bc2406f803bbe21150f3cfb9885501e405e92da7377442380d7",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "5b1c95efe7df05c0c2e9424a9ffe86d71db2d92b0b33184eb24ba7168b888e75",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "bc3b03232ff09cf419ee6ae2f7a77cea0b5325b450e1b86ef37e009bdc354b99",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "8188da92721cb530f29d256e50cb35a0ce9d5a7926aea3e07757e8fbf0d7674f",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "583991e3eb98c2e72e4c2e44e12b24abbe38de8484cec9467da6dbd9e7ce3d5c",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "a73f68788a5edd4abd3e86bc78821ed285823af331202f387cfbf5f29c8c2afa",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "4d7c289f14e4f45442182ac37a36540c5e7d9c2f6b44b84f3ef074341ece4798",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "64139c26c136be26cd7c1b0d0372abea95e43ab66402ed9c23b2313d2c8e6387",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "c85a8e772f01a0a5466823e2a2b742339b5a9e45b0f067915bf3e26c15dd37a1",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "c25f6c334c5405a9d4ddda4247e458159a58e7fe7a90a8cf4f0a1509538d35d2",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "af7022ba8310bb07d1a08c65b7f90421c9a0a3ba1fde35798b7e1c22790d9b85",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "2e653b438dcb44e8744ed2c80efc6e33d1503278cbd02451201d3387f4a1d93a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "c964bfde98145e951cf9ccab42046cb20c82d1537bcaf5fa51fc1e5797e8e9e4",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "371ad2b4f90756a6937c10f531678a297e73540acaa49d09f09d2d6812d82f90",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "55274ed0012b6fc1c2cfa45eceeb41c91bfc32a0b772a2d413d9623562360046",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "d8d4d0cb3e0a054f82f829d7587c736361ec03dfa3c0b94b144d9797a1a94894",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "e5a186618e4fbf88f5c5f67d602bce196fa8e5b9e585733b92c0092aa07f9f2e",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "1da5f7743b69d0fa7bf2cfa8166284c361dfd901200e342ba9d2372029688b50",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "5df392b6b0643234262fad31976801a47b67454bbf44e0e8ab7be0816f5c6dcd",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "25539eac88aecf11c57fb5b5433e8fae8178d2f7af271837afee027ee2c5d62a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "66b06efdd6ad1d34bd93c8ac74ba4e73c747789714a01480e15a5ddd083b4ddb",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "a3bb4e409481c2ae1b325e4004620d9df039cf7c20a6d31372fa2d87d5046630",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "06ab90bbb81ac4fa25e9e0f1388f523dc97c04ff11a25e6ab94cf78905eca131",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "3d8dc52072d205dacfe02e04dc5df8c16163dbb33ebf5b611c0883494f372890",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "1c7536838afb69d025a4a44ce6bbcad225495f2e93f6a7f59ab7cffa3305a1af",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "694d10e51f61af50be63acdf719398052d5e94455adcfd93d25fc2ea00eeafc9",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "051dfe7976f2d64707a03bb6c138f66e0951f8ee8e48e07f09490c3c879a9462",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "d6ad48420c84ead0bf0280ff679ba139d6fbb5d590e7c9dbb04cd3d52bbfa4c0",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "3dcd63cb49e400e64ffee30ee98ee070ba8cdceb1bed34ed06e4523e57a20e5f",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "9c8c22fdb74161d985d3821c0899e44073564046075117e5194a2df5b180ea3a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "0dadc350a62ba74ac84548c8d01527e1a500641d66eb63fef2c4bdedcfc1f235",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].story_list[*].story_name",
+      "entry_id": "3783381301275a57e8598e2e73c48d6c7d7f61ee40c4bcfcc043b90a3d1ac83a",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "ea9a1e35836c45a91cc60278a80caa2ca9c5c3b88f03d27fd0e489bd3aa4980b",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "41882ecb4c1bc90561a6dc391e1ea08a041b0c30e78cb7677c228dfce8e60aa4",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "4c3cb723b43e490d8d6bb7acd76614608d20cc5d9dfdff61fcc1c035078ad886",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "8b9cd0f33ebc9cee5410e4fcf3757350be4adbf613de740870b0a49406faaf45",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "51745fdbe2eba5a59df27ff329081a56f0dcb788e1b5043d8d93af120504332e",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "dbe9854109e2a1cc3cb2741157f222db140bcddfafdff9cf2bea679fa175e2b0",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "da5a7e4b112ad93d78dd2f4c2fcb01a337f15bfa31e704ce95040fdc926a3b83",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "d9bd77e3c2addcdc22f639b017168d3dd9b621313703187200668eaf14eb9b4c",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "a2e31f78aea7aea4a7482e8c0fff842eaffba2881d0c27279e8ca97260f12821",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "aa3dc9ec951af3f257edc351a16daa026726df37577699764424349c63f75c46",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "ea08b562a1c2b201f0607330f7e249821fb51168ca360ef3277b861e9c4e5a13",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "748b888b1a486f222797a599e9be6e3b6c6b6910a577c64e97c1062ac3af0cfc",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "a8f317c260ea61a4bb17d72183d1c3b374d09c73b5f1e3b0861b0ab2a976bef8",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "79e7e9b6cf4f64752aa47b186cf5b0a3c38c52bb7166d735b1333ec667b1512f",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "3746501ea740c758a8df762d9c1bd817696f13db31a272f7114ad960844961d9",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "07963e58e45b8908b9b0bdd728f038831e82c4c8c0738ec7ee8a388544415390",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "2b173bac6b8def7bb19967ce2162ce56ae4059f7646f81b8b939a07ab17b5592",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "4da33651df41b99fa5cf2dfa94083540c442f5e5338adc9ecbd41298e939941e",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "2196465d97815c690756bee57d5039d3a6e2d97488e5bca5d07e6b2629260c18",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "44a22bfa55016aeec91266be1fe26e52520f65515daf4aa30644fe53b0f6b179",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "31a2d83ec3246664686a2e3e8cb51f8af6bbc97546ae75a866df107e7542b652",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/story_unlock",
+      "path": "story_canvas.eventchapter_list[*].chapter_name",
+      "entry_id": "1f8df498399f090f58beec776b13156fe1138a775a4aa6d33da7a1ddab59ea4c",
+      "authoring_file": "authoring/ko/compatibility/legacy/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "015b45472da1b6bfec3f1a60bebbab2ed85b404731fba7122f3768c146d61f72",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.chapter_name",
+      "entry_id": "beae1217b57e8e47599179982e63edc1a68d6b2cab90227b764f1863ac2ca56c",
+      "authoring_file": "authoring/ko/master/quests/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "a932084319981d68b127a4b77417ea6064518cb1139d2b1294dd35bd16bde217",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "api",
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.prize_list[*].description",
+      "entry_id": "a3ac51254c81bfab09980045fa090ed10d66388f3c425cbe4f9d303e8478afb6",
+      "authoring_file": "authoring/ko/master/quests/collected_20261201.json",
+      "evidence_level": "observed_raw",
+      "observation_ref": "40ba7e7667147fcc58f55247a365ffa4b76dafb4933e9e3fb59652bbe225b8a3",
+      "reuse_rule": "context_review_20261223"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "06e6f46ccd9c0011898fbdeadc77790c8e5892bc123fc94cbd9994f175a5746a",
+      "authoring_file": "authoring/ko/ui/static_ui/shared.json"
     }
   ]
 }

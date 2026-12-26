@@ -5,6 +5,7 @@ Subcommands:
   catalog         Fetch & parse official Addressables catalog (WebGL or Android) and save snapshot/inventory.
   crawl           Download & extract remote bundles (--mode full|scenarios|ui|samples|pattern).
   extract-apk     Extract built-in Unity assets from an Android base.apk (non-remote UI/config supply channel).
+  extract-builtin Preserve and extract a downloaded Unity file, such as WebGL data.unity3d.
   coverage        Compare extracted Naninovel/UI/structured assets against lilyange-ko CDN dictionaries.
   verify-samples  Verify exact reproduction of the 2026-11-26 handoff sample bundles.
 
@@ -27,13 +28,18 @@ import catalog_parser as cp
 import coverage as cov
 import downloader as dl
 import extractor as ext
+import acquisition_quality as aq
 
 
-DEFAULT_WORK_DIR = Path("D:/lily_workspace/crawler_work")
-DEFAULT_LILYTRANS_DIR = Path("D:/lily_workspace/lilytrans")
-DEFAULT_HANDOFF_REF = Path(
-    "D:/lily_workspace/handoff_20261126/LilyAnge_AG_Handoff_20261126/metadata/catalog_graph_summary.json"
-)
+PROJECT_DIR = HERE.parents[1]
+# A standalone checkout uses its own dictionaries and a sibling work directory.
+# The split PC workspace keeps the historic cache outside both source trees.
+DEFAULT_LILYTRANS_DIR = PROJECT_DIR
+if PROJECT_DIR.name == "legacy_lilytrans" and (PROJECT_DIR.parent / "repo/translations/ko").is_dir():
+    DEFAULT_LILYTRANS_DIR = PROJECT_DIR.parent / "repo"
+DEFAULT_WORK_DIR = PROJECT_DIR.parent / "research/crawler/work"
+if not (DEFAULT_WORK_DIR / "snapshots").is_dir():
+    DEFAULT_WORK_DIR = PROJECT_DIR.parent / "crawler_work"
 
 
 def _find_latest_snapshot_dir(work_dir: Path, platform: str) -> Path:
@@ -91,6 +97,34 @@ def _select_bundles(bundles: list[dict[str, Any]], mode: str, patterns: list[str
     return selected
 
 
+def _load_current_states(
+    work_dir: Path, platform: str, selected: list[dict[str, Any]], integrity: bool = False,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Match cached bytes to this snapshot's URL and Unity content hash."""
+    wanted = {str(b.get("internal_id") or ""): dl._normalize_bundle_entry(b) for b in selected}
+    matched: dict[str, dict[str, Any]] = {}
+    state_dir = work_dir / "state" / platform / "assets"
+    if state_dir.exists():
+        for path in state_dir.rglob("*.json"):
+            if "history" in path.relative_to(state_dir).parts:
+                continue
+            try:
+                state = json.loads(path.read_text(encoding="utf-8"))
+                internal_id = str(state.get("internal_id") or "")
+                target = wanted.get(internal_id)
+                if target is None:
+                    continue
+                reusable, raw_path = dl._can_reuse_existing(
+                    work_dir, state, target["unity_hash"], target["url"], integrity,
+                )
+                if reusable and raw_path is not None:
+                    matched[internal_id] = {**state, "raw_path": str(raw_path)}
+            except (ValueError, OSError, TypeError, KeyError):
+                continue
+    missing = [{"internal_id": key, "reason": "no_current_verified_raw_input"} for key in wanted if key not in matched]
+    return [matched[key] for key in wanted if key in matched], missing
+
+
 def cmd_catalog(args: argparse.Namespace) -> int:
     work_dir = Path(args.work_dir)
     snap = cp.fetch_snapshot(
@@ -114,7 +148,7 @@ def cmd_catalog(args: argparse.Namespace) -> int:
     if args.reference_summary and Path(args.reference_summary).exists():
         result["reference_diff"] = cp.compare_with_reference(parsed["summary"], Path(args.reference_summary))
     print(json.dumps(result, ensure_ascii=False, indent=2))
-    return 0
+    return 0 if parsed["summary"].get("catalog_graph_valid", False) else 2
 
 
 def cmd_crawl(args: argparse.Namespace) -> int:
@@ -129,6 +163,8 @@ def cmd_crawl(args: argparse.Namespace) -> int:
 
     bundles, summary = _load_bundles_from_snapshot(snap_dir)
     selected = _select_bundles(bundles, args.mode, args.pattern)
+    if args.max_items > 0:
+        selected = selected[:args.max_items]
     declared_total = sum(int((b.get("metadata") or {}).get("m_BundleSize") or 0) for b in selected)
 
     print(
@@ -142,6 +178,9 @@ def cmd_crawl(args: argparse.Namespace) -> int:
                 "selected_bundles": len(selected),
                 "selected_declared_bytes": declared_total,
                 "full_catalog_scope": (args.mode == "full" and not args.pattern and args.max_items == 0),
+                "full_game_coverage_proven": False,
+                "scope": "remote bundle locations in this catalog snapshot",
+                "catalog_unresolved_count": summary.get("unresolved_count", 0),
             },
             ensure_ascii=False,
         ),
@@ -155,18 +194,7 @@ def cmd_crawl(args: argparse.Namespace) -> int:
     state_items: list[dict[str, Any]] = []
 
     if args.extract_only:
-        state_dir = work_dir / "state" / args.platform / "assets"
-        selected_ids = {str(b.get("internal_id") or "") for b in selected}
-        if state_dir.exists():
-            for p in state_dir.rglob("*.json"):
-                if p.parent.name == "history":
-                    continue
-                try:
-                    st = json.loads(p.read_text(encoding="utf-8"))
-                    if st.get("internal_id") in selected_ids and st.get("status") == "ACQUIRED":
-                        state_items.append(st)
-                except Exception:
-                    continue
+        state_items, missing_inputs = _load_current_states(work_dir, args.platform, selected, args.integrity)
     else:
         dl_report = dl.download_inventory(
             work_dir=work_dir,
@@ -193,22 +221,16 @@ def cmd_crawl(args: argparse.Namespace) -> int:
             ),
             flush=True,
         )
-        # Load acquired state items for selected bundles
-        state_dir = work_dir / "state" / args.platform / "assets"
-        selected_ids = {str(b.get("internal_id") or "") for b in selected}
-        if state_dir.exists():
-            for p in state_dir.rglob("*.json"):
-                if p.parent.name == "history":
-                    continue
-                try:
-                    st = json.loads(p.read_text(encoding="utf-8"))
-                    if st.get("internal_id") in selected_ids and st.get("status") == "ACQUIRED":
-                        state_items.append(st)
-                except Exception:
-                    continue
+        state_items, missing_inputs = _load_current_states(work_dir, args.platform, selected, args.integrity)
+
+    quality_issues = aq.bundle_issues(state_items, selected)
+    acquisition_complete = bool(selected) and not missing_inputs and not quality_issues and not summary.get("unresolved_count", 0)
+    if dl_report is not None and dl_report.get("status") != "COMPLETED":
+        acquisition_complete = False
 
     if args.no_extract:
-        return 0 if (dl_report is None or dl_report.get("status") == "COMPLETED") else 2
+        print(json.dumps({"phase": "completion", "acquisition_complete": acquisition_complete, "missing_inputs": missing_inputs, "quality_issues": quality_issues, "full_game_coverage_proven": False}, ensure_ascii=False))
+        return 0 if acquisition_complete else 2
 
     ext_report = ext.extract_all(
         work_dir=work_dir,
@@ -218,12 +240,18 @@ def cmd_crawl(args: argparse.Namespace) -> int:
         force=args.force_extract,
         retry_failures=args.retry_extraction_failures,
         cancel_file=args.cancel_file,
+        dummy_dll_dir=args.dummy_dll_dir,
+        unity_version=args.unity_version,
+        reference_script_bundles=args.reference_script_bundle,
     )
     print(
         json.dumps(
             {
                 "phase": "extract",
                 "selected_acquired": len(state_items),
+                "missing_inputs": missing_inputs,
+                "quality_issues": quality_issues,
+                "selected_scope_complete": acquisition_complete and ext_report.get("complete", False),
                 "report": {k: v for k, v in ext_report.items() if k != "items"},
             },
             ensure_ascii=False,
@@ -231,21 +259,38 @@ def cmd_crawl(args: argparse.Namespace) -> int:
         ),
         flush=True,
     )
-    return 0
+    return 0 if acquisition_complete and ext_report.get("complete", False) else 2
 
 
 def cmd_extract_apk(args: argparse.Namespace) -> int:
-    rep = ext.extract_apk_builtin(args.apk, args.work_dir)
+    rep = ext.extract_apk_builtin(args.apk, args.work_dir, args.dummy_dll_dir, args.unity_version,
+                                 reference_script_bundles=args.reference_script_bundle)
     print(json.dumps(rep, ensure_ascii=False, indent=2))
-    return 0
+    return 0 if rep.get("status") == "EXTRACTED" else 2
+
+
+def cmd_extract_builtin(args: argparse.Namespace) -> int:
+    rep = ext.extract_builtin_file(
+        args.input, args.work_dir, args.dummy_dll_dir, args.unity_version,
+        force=args.force_extract, platform=args.platform,
+        reference_script_bundles=args.reference_script_bundle,
+    )
+    print(json.dumps(rep, ensure_ascii=False, indent=2))
+    return 0 if rep.get("status") == "EXTRACTED" else 2
 
 
 def cmd_coverage(args: argparse.Namespace) -> int:
+    profile = args.extractor_version or ext.extraction_configuration(
+        args.dummy_dll_dir, args.unity_version, args.reference_script_bundle
+    )["profile"]
     rep = cov.run_coverage_diff(
         work_dir=args.work_dir,
         platform=args.platform,
         lilytrans_dir=args.lilytrans_dir,
         registry_zip=args.registry_zip,
+        extractor_version=profile,
+        snapshot_dir=args.snapshot_dir,
+        builtin_extraction_dirs=args.builtin_extraction_dir,
     )
     print(json.dumps(rep, ensure_ascii=False, indent=2))
     return 0
@@ -264,15 +309,8 @@ def cmd_verify_samples(args: argparse.Namespace) -> int:
         workers=4,
         integrity=True,
     )
-    state_dir = work_dir / "state" / args.platform / "assets"
-    selected_ids = {str(b.get("internal_id") or "") for b in selected}
-    state_items = []
-    for p in state_dir.rglob("*.json"):
-        if p.parent.name == "history":
-            continue
-        st = json.loads(p.read_text(encoding="utf-8"))
-        if st.get("internal_id") in selected_ids and st.get("status") == "ACQUIRED":
-            state_items.append(st)
+    state_items, missing_inputs = _load_current_states(work_dir, args.platform, selected, integrity=True)
+    quality_issues = aq.bundle_issues(state_items, selected)
 
     ext_rep = ext.extract_all(
         work_dir=work_dir,
@@ -280,11 +318,14 @@ def cmd_verify_samples(args: argparse.Namespace) -> int:
         state_items=state_items,
         workers=2,
         force=args.force_extract,
+        dummy_dll_dir=args.dummy_dll_dir,
+        unity_version=args.unity_version,
+        reference_script_bundles=args.reference_script_bundle,
     )
     details = []
     for st in sorted(state_items, key=lambda x: x["internal_id"]):
         sha = st["raw_sha256"]
-        edir = work_dir / "extracted" / sha[:2] / sha / ext.EXTRACTOR_VERSION
+        edir = work_dir / "extracted" / sha[:2] / sha / ext_rep["extractor_version"]
         meta = json.loads((edir / "meta.json").read_text(encoding="utf-8")) if (edir / "meta.json").exists() else {}
         nani_lines = (
             [json.loads(line) for line in (edir / "naninovel.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -324,11 +365,19 @@ def cmd_verify_samples(args: argparse.Namespace) -> int:
                 "strings_total": len(str_lines),
                 "ui_candidates": sum(1 for s in str_lines if s.get("classification") == "ui_candidate" and not s.get("is_empty", False)),
                 "ui_candidates_jp": sum(1 for s in str_lines if s.get("classification") == "ui_candidate" and s.get("has_japanese")),
-                "failures": meta.get("failure_count", 0),
+                "failures": (meta.get("counts") or {}).get("failures", 0),
             }
         )
-    print(json.dumps({"download": dl_rep["summary"], "samples": details}, ensure_ascii=False, indent=2))
-    return 0
+    complete = (
+        bool(selected)
+        and not missing_inputs
+        and not quality_issues
+        and not summary.get("unresolved_count", 0)
+        and dl_rep.get("status") == "COMPLETED"
+        and ext_rep.get("complete", False)
+    )
+    print(json.dumps({"download": dl_rep["summary"], "samples": details, "missing_inputs": missing_inputs, "quality_issues": quality_issues, "selected_scope_complete": complete}, ensure_ascii=False, indent=2))
+    return 0 if complete else 2
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -340,7 +389,7 @@ def build_parser() -> argparse.ArgumentParser:
     pc.add_argument("--platform", choices=["WebGL", "Android"], default="WebGL")
     pc.add_argument("--catalog-file", default=None, help="Offline catalog JSON path for replay")
     pc.add_argument("--cdn-base", default="https://dok6uc0hyhl8f.cloudfront.net")
-    pc.add_argument("--reference-summary", default=str(DEFAULT_HANDOFF_REF))
+    pc.add_argument("--reference-summary", default=None, help="Optional local reference catalog summary JSON")
     pc.set_defaults(func=cmd_catalog)
 
     pcr = sub.add_parser("crawl", help="Download and extract remote bundles")
@@ -367,16 +416,31 @@ def build_parser() -> argparse.ArgumentParser:
     pa.add_argument("--apk", required=True)
     pa.set_defaults(func=cmd_extract_apk)
 
+    pb = sub.add_parser("extract-builtin", help="Preserve and extract a Unity builtin file, including WebGL data.unity3d")
+    pb.add_argument("--input", required=True)
+    pb.add_argument("--platform", choices=["WebGL", "Android"], default="WebGL")
+    pb.add_argument("--force-extract", action="store_true")
+    pb.set_defaults(func=cmd_extract_builtin)
+
     pv = sub.add_parser("coverage", help="Compare extracted assets against lilyange-ko CDN")
     pv.add_argument("--platform", choices=["WebGL", "Android"], default="WebGL")
     pv.add_argument("--lilytrans-dir", default=str(DEFAULT_LILYTRANS_DIR))
     pv.add_argument("--registry-zip", default=None)
+    pv.add_argument("--snapshot-dir", default=None, help="Exact parsed catalog snapshot; default is latest for the platform")
+    pv.add_argument("--extractor-version", default=None, help="Read only this exact extraction profile; default is derived from layout options")
+    pv.add_argument("--builtin-extraction-dir", action="append", default=[], help="Explicit APK/WebGL extraction directory containing meta.json; may repeat")
     pv.set_defaults(func=cmd_coverage)
 
     ps = sub.add_parser("verify-samples", help="Verify exact reproduction of handoff samples")
     ps.add_argument("--platform", choices=["WebGL", "Android"], default="WebGL")
     ps.add_argument("--force-extract", action="store_true")
     ps.set_defaults(func=cmd_verify_samples)
+
+    for command in (pcr, pa, pb, pv, ps):
+        command.add_argument("--dummy-dll-dir", default=None, help="Optional restored managed assemblies from the same game build; changes extraction cache profile")
+        command.add_argument("--unity-version", default=None, help="Assert the observed Unity version (never override it), e.g. 2021.3.43f1")
+        command.add_argument("--reference-script-bundle", action="append", default=[],
+                             help="Optional local donor of named managed-reference layouts; requires same-build DLLs, fingerprints donor bytes, and may repeat")
 
     return p
 

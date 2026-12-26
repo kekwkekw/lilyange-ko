@@ -16,6 +16,8 @@ class LayerQueueTests(unittest.TestCase):
                          probeGpu="b"*64, sourcePng="a"*64, revision="2606161000")
         self.route = dict(self.slot, observedGpu="b"*64, labels=[[0,0,1,1,1,"한정!!",1,"d"*64]])
         self.route_path = self.root/"authoring/ko/display/gacha.json"
+        sha = "d"*64
+        self.plates = {sha: dict(file=f"display/gacha/plates/{sha}.png", width=2, height=2, bytes=68)}
 
     def run_check(self, images=()):
         result = layers.audit(self.root, self.root, [self.root], images)
@@ -47,7 +49,7 @@ class LayerQueueTests(unittest.TestCase):
     def test_conflicting_undated_receipts_survive_handoff_and_replay(self):
         old, new, ready = (self.root/name for name in ("old", "new", "ready"))
         route = dict(self.route, sub=True, url=self.url+"_1")
-        layers.write(self.route_path, dict(routes={"a":self.route, "b":route}, plates={"d"*64:"plate"}))
+        layers.write(self.route_path, dict(schema=2, routes={"a":self.route, "b":route}, plates=self.plates))
         gpu.store(old, [self.slot, dict(self.slot, sub=True, url=self.url+"_1")])
         for state in ("changed", "ambiguous", "missing", "pending", "error"):
             gpu.store(new, [dict(self.slot, state=state, revision="2612222359" if state=="changed" else "",
@@ -123,7 +125,7 @@ class LayerQueueTests(unittest.TestCase):
         pinned = layers.project([self.root])
         self.assertEqual(pinned[0]["revision"], "2612221000")
         self.assertEqual(self.run_check()["summary"]["states"], {"revision_conflict":1})
-        layers.write(self.route_path,dict(routes={"c"*64:self.route},plates={"d"*64:"plate"}))
+        layers.write(self.route_path,dict(schema=2,routes={"c"*64:self.route},plates=self.plates))
         self.assertEqual(self.run_check()["summary"]["pending"], 1)
         self.assertEqual(layers.audit(self.root,self.root,[self.root],slots=pinned)["pending"], 1)
         index(self.slot["revision"])
@@ -133,14 +135,14 @@ class LayerQueueTests(unittest.TestCase):
     def test_measurement_is_not_translation(self):
         gpu.store(self.root,[self.slot])
         self.assertEqual(self.run_check()["slots"][0]["status"], "review_layer")
-        layers.write(self.route_path,dict(routes={"c"*64:self.route}))
+        layers.write(self.route_path,dict(schema=2,routes={"c"*64:self.route},plates={}))
         self.assertEqual(self.run_check()["slots"][0]["status"], "missing_plate")
-        layers.write(self.route_path,dict(routes={"c"*64:self.route},plates={"d"*64:"plate"}))
+        layers.write(self.route_path,dict(schema=2,routes={"c"*64:self.route},plates=self.plates))
         row = self.run_check()["slots"][0]
         self.assertEqual(row["status"], "registered")
         self.assertFalse(row["observed_on_screen"])
         self.assertEqual(self.run_check([dict(url=self.url, original_sha256="f"*64)])["slots"][0]["status"], "source_conflict")
         for change, expected in [(dict(revision="2606162000"), "changed_source"),
                                  (dict(observedGpu="f"*64), "gpu_unbound"), (dict(labels=[]), "empty_layer")]:
-            layers.write(self.route_path,dict(routes={"c"*64:dict(self.route,**change)}))
+            layers.write(self.route_path,dict(schema=2,routes={"c"*64:dict(self.route,**change)},plates={}))
             self.assertEqual(self.run_check()["slots"][0]["status"], expected)

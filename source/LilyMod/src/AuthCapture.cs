@@ -12,7 +12,7 @@ namespace LilyMod
 {
     /// <summary>
     /// In-app sanitized API capture supporting both:
-    /// - "broad" (default): captures ALL non-auth endpoints on lilyange.saikyo.biz, stripping PII/session/token keys
+    /// - "broad": captures ALL non-auth endpoints on lilyange.saikyo.biz, stripping PII/session/token keys
     ///   while preserving complete response schemas, Japanese text, IDs, and static asset URLs (schema v3-broad).
     /// - "strict": captures only the 7 policy-reviewed endpoints projected through CaptureContract (schema v2).
     /// </summary>
@@ -40,7 +40,9 @@ namespace LilyMod
         private static readonly string[] ForbiddenKeySubstrings =
         {
             "token", "session", "password", "secret", "cookie", "viewer_id", "dmm_id",
-            "device_id", "friend_code", "transfer_code", "receipt", "email", "auth_key"
+            "device_id", "friend_code", "transfer_code", "receipt", "email", "auth_key",
+            "user_id", "player_id", "account_id", "member_id", "owner_id", "uuid", "ip_address",
+            "signature", "nickname", "user_name", "player_name", "profile_message", "user_comment"
         };
 
         private static readonly HashSet<string> ForbiddenSelectorKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
@@ -52,8 +54,7 @@ namespace LilyMod
 
         public static bool IsBroadMode()
         {
-            string mode = LilytransStore.Config?.CaptureMode;
-            return !string.Equals(mode, "strict", StringComparison.OrdinalIgnoreCase);
+            return string.Equals(LilytransStore.Config?.CaptureMode, "broad", StringComparison.OrdinalIgnoreCase);
         }
 
         public static bool ShouldCapture(string endpoint)
@@ -251,7 +252,7 @@ namespace LilyMod
             return false;
         }
 
-        private static JsonNode SanitizeBroadNode(JsonNode node, ref int strippedKeys)
+        private static JsonNode SanitizeBroadNode(JsonNode node, ref int strippedKeys, string path = "")
         {
             if (node == null) return null;
             if (node is JsonObject obj)
@@ -259,12 +260,13 @@ namespace LilyMod
                 var clean = new JsonObject();
                 foreach (var kv in obj)
                 {
-                    if (IsForbiddenKey(kv.Key))
+                    string childPath = path.Length == 0 ? kv.Key : path + "." + kv.Key;
+                    if (IsForbiddenKey(kv.Key) || PresentationRules.PersonalPath(childPath))
                     {
                         strippedKeys++;
                         continue;
                     }
-                    clean[kv.Key] = SanitizeBroadNode(kv.Value, ref strippedKeys);
+                    clean[kv.Key] = SanitizeBroadNode(kv.Value, ref strippedKeys, childPath);
                 }
                 return clean;
             }
@@ -272,13 +274,16 @@ namespace LilyMod
             {
                 var cleanArr = new JsonArray();
                 for (int i = 0; i < arr.Count; i++)
-                    cleanArr.Add(SanitizeBroadNode(arr[i], ref strippedKeys));
+                    cleanArr.Add(SanitizeBroadNode(arr[i], ref strippedKeys, path + "[*]"));
                 return cleanArr;
             }
             if (node is JsonValue jv)
             {
                 if (jv.TryGetValue(out string s) && !string.IsNullOrEmpty(s))
                 {
+                    s = Regex.Replace(s,
+                        @"\b(?:opensocial_viewer_id|session_id|access_token|auth_token)[""']?\s*[:=]\s*(?:""[^""]*""|'[^']*'|[^\s&<>""',;]+)",
+                        "[redacted]", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
                     // Include embedded HTML/CSS URLs; strip fragments as well as queries.
                     return JsonValue.Create(Regex.Replace(s, @"(?:https?://|(?<![\w/])/?img/)[^\s<>""']+", match =>
                     {

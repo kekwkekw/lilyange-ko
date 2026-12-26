@@ -18,7 +18,7 @@ class GachaGpuTests(unittest.TestCase):
                       sourcePng="a"*64, revision="2606161000")
         self.slot=dict(self.row,state="measured",probeGpu="b"*64,visible=False)
         self.image=dict(self.row,size=[2000,720],rgba="d"*64,labels=[])
-        self.obj={"routes":{"e"*64:self.image}}
+        self.obj={"schema":2,"enabled":True,"routes":{"e"*64:self.image},"plates":{}}
         gpu.store(self.root,[self.slot])
 
     def test_unregistered_id_and_repeat(self):

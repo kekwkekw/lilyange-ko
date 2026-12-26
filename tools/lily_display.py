@@ -1,6 +1,12 @@
 """Optional independently hashed Android presentation bundles. No script on CDN."""
 import base64, hashlib, json, re, struct
 from crawler.gacha_gpu import HASH, source, collect
+from ko_terms import JP_RESIDUAL
+
+FULLWIDTH_DIGITS = str.maketrans('０１２３４５６７８９', '0123456789')
+
+def _digits(s):
+    return re.findall(r'\d+', s.translate(FULLWIDTH_DIGITS))
 
 # These three historical PC variants have separate, verified A90 counterparts
 # at the same URL. Never allow an exception by ID or folder alone.
@@ -53,6 +59,50 @@ def bind_gacha(obj,dirs):
     validate_gacha(obj)
     return added
 
+def _compile_plates(obj, folder, out):
+    plates = obj.get('plates')
+    if not isinstance(plates, dict):
+        raise ValueError('Invalid gacha plates')
+    for sha, meta in plates.items():
+        if (not HASH.fullmatch(sha) or not isinstance(meta, dict)
+                or meta.get('file') != f'display/gacha/plates/{sha}.png'
+                or any(type(meta.get(k)) is not int or not 0 < meta[k] <= 16384
+                       for k in ('width', 'height'))
+                or type(meta.get('bytes')) is not int or not 0 < meta['bytes'] < 33554432):
+            raise ValueError('Invalid gacha plate metadata: ' + sha)
+
+    used = set()
+    for route in obj['routes'].values():
+        for x, y, w, h, size, label, style, sha in route['labels']:
+            if not isinstance(sha, str) or sha not in plates:
+                raise ValueError('Missing gacha plate')
+            if (any(type(n) is not int for n in (x, y, w, h))
+                    or not (0 <= x < x+w <= 2000 and 0 <= y < y+h <= 720)):
+                raise ValueError('Label out of bounds')
+            if (plates[sha]['width'], plates[sha]['height']) != (2*w, 2*h):
+                raise ValueError('Invalid lettering')
+            used.add(sha)
+    if used != plates.keys():
+        raise ValueError('Unreferenced gacha plate')
+
+    sources = []
+    for sha, meta in plates.items():
+        path = folder/'gacha/plates'/f'{sha}.png'
+        try:
+            data = path.read_bytes()
+        except OSError as exc:
+            raise ValueError(f'Cannot read gacha plate: {path}') from exc
+        if (len(data) != meta['bytes'] or len(data) < 33
+                or data[:16] != b'\x89PNG\r\n\x1a\n\0\0\0\rIHDR'
+                or hashlib.sha256(data).hexdigest() != sha
+                or struct.unpack('>II', data[16:24]) != (meta['width'], meta['height'])):
+            raise ValueError('Invalid gacha plate PNG: ' + sha)
+        target = out/'translations/ko'/meta['file']
+        target.parent.mkdir(exist_ok=True, parents=True)
+        target.write_bytes(data)
+        sources.append(path)
+    return sources
+
 def compile_display(root,out,manifest,held):
     sources=[]
     folder=root/'authoring/ko/display'
@@ -60,7 +110,8 @@ def compile_display(root,out,manifest,held):
         source=folder/(name+'.json')
         if not source.exists():continue
         obj=json.loads(source.read_bytes())
-        if obj['schema']!=1:raise ValueError(name)
+        if type(obj.get('schema')) is not int or obj['schema'] != (2 if name=='gacha' else 1):
+            raise ValueError('Invalid display schema: '+name)
         sources.append(source)
         if name=='fortune':
             for i,p in enumerate(obj['pages'][1:],2):
@@ -73,15 +124,12 @@ def compile_display(root,out,manifest,held):
                 sources.append(path)
         if name=='gacha':
             validate_gacha(obj)
-            for route in obj['routes'].values():
-                for x,y,w,h,size,label,style,sha in route['labels']:
-                    b=base64.b64decode(obj['plates'][sha],validate=True)
-                    if hashlib.sha256(b).hexdigest()!=sha or struct.unpack('>II',b[16:24])!=(2*w,2*h):
-                        raise ValueError('Invalid lettering')
-                    if not (0<=x<x+w<=2000 and 0<=y<y+h<=720):raise ValueError('Label out of bounds')
+            sources.extend(_compile_plates(obj,folder,out))
         if name=='news':
             for jp,ko in obj['translations'].items():
-                if hashlib.sha256(jp.encode()).hexdigest() in held or not ko or re.findall(r'\d+',jp)!=re.findall(r'\d+',ko):
+                if not ko or JP_RESIDUAL.search(ko):
+                    raise ValueError('Empty or untranslated notice node')
+                if hashlib.sha256(jp.encode()).hexdigest() in held or _digits(jp)!=_digits(ko):
                     raise ValueError('Held or mismatched notice node')
             for article in obj['articles'].values():
                 for t in [article['title'],*article['sequence']]:

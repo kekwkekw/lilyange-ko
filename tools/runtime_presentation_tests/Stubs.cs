@@ -72,12 +72,20 @@ namespace LilyMod {
     public static string ReadSettings()=>Response;
      internal static void SyncState(string state) {} }
  internal static class LilyModCore { internal const string ModVersion="offline"; public static MelonLoader.MelonLogger.Instance Log=new(); }
- public class ImageEntry { public string File,Sha256; }
+ public class ImageEntry { public string File,Sha256; public int Width, Height, Bytes; }
  public static class ImagePatch {
     public static bool LoadFromDisk(string s)=>false;
+    internal static ImageEntry ParseEntry(string keyHint, System.Text.Json.JsonElement el) => throw new NotSupportedException();
+    internal static bool LoadFromDisk(string koDir, string catalogHash, List<ImageEntry> preloaded) => false;
     public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
  }
+ internal static class Display {
+    internal static System.Text.Json.JsonElement Read(string name, byte[] bytes) => default;
+ }
  public static partial class LilytransStore {
+    private static readonly Dictionary<string, (string dir, System.Text.Json.JsonElement data)> DisplayRoots = new();
+    private static string Rel(string name) => "translations/ko/display/" + name + ".json";
+    private static bool EnabledDisplay(System.Text.Json.JsonElement data) => false;
     private static void RestoreDisplay(bool local) {}
     private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token)=>Task.FromResult("");
     internal static void TestSetPending(string key,bool pending) {

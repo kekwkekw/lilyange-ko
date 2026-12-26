@@ -50,6 +50,7 @@ namespace LilyMod
         private static readonly Dictionary<string, List<ImageEntry>> Scoped = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, List<ImageEntry>> Sequences = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, ImageEntry> PhraseGroups = new(StringComparer.Ordinal);
+        private static readonly HashSet<string> GeometrySources = new(StringComparer.Ordinal);
 
         [ThreadStatic]
         private static bool _applying;
@@ -108,35 +109,8 @@ namespace LilyMod
 
                 void ParseOne(string keyHint, JsonElement el)
                 {
-                    if (el.ValueKind != JsonValueKind.Object) return;
-                    string kind = el.TryGetProperty("kind", out var kd) && kd.ValueKind == JsonValueKind.String ? kd.GetString() : "sprite";
-                    string name = el.TryGetProperty("name", out var nm) && nm.ValueKind == JsonValueKind.String ? nm.GetString() : "";
-                    string url = el.TryGetProperty("url", out var ur) && ur.ValueKind == JsonValueKind.String ? ur.GetString() : "";
-                    int w = el.TryGetProperty("width", out var wd) && wd.ValueKind == JsonValueKind.Number ? wd.GetInt32() : 0;
-                    int h = el.TryGetProperty("height", out var ht) && ht.ValueKind == JsonValueKind.Number ? ht.GetInt32() : 0;
-                    string file = el.TryGetProperty("file", out var fl) && fl.ValueKind == JsonValueKind.String ? fl.GetString() : "";
-                    string sha = el.TryGetProperty("sha256", out var sh) && sh.ValueKind == JsonValueKind.String ? sh.GetString() : "";
-                    int bytes = el.TryGetProperty("bytes", out var bt) && bt.ValueKind == JsonValueKind.Number ? bt.GetInt32() : 0;
-                    if (string.IsNullOrEmpty(file)) return;
-                    string key = !string.IsNullOrEmpty(keyHint) && keyHint.Contains(':')
-                        ? keyHint
-                        : !string.IsNullOrEmpty(url) ? UrlKey(url) : $"{kind}:{name}:{w}x{h}";
-                    entries.Add(new ImageEntry
-                    {
-                        Key = key,
-                        PathSuffix = el.TryGetProperty("path", out var path) ? path.GetString() : null,
-                        GroupSize = el.TryGetProperty("group_size", out var group) ? group.GetInt32() : 0,
-                        Kind = kind,
-                        Name = name,
-                        Url = url,
-                        Width = w,
-                        Height = h,
-                        File = file.Replace('\\', '/').TrimStart('/'),
-                        Sha256 = sha?.ToLowerInvariant() ?? "",
-                        Bytes = bytes,
-                        Children = el.TryGetProperty("children", out var children) ? children.EnumerateArray().Select(x => x.GetString()).ToArray() : null,
-                        Bounds = el.TryGetProperty("bounds", out var bounds) ? bounds.EnumerateArray().Select(x => x.GetSingle()).ToArray() : null,
-                    });
+                    var entry=ParseEntry(keyHint,el);
+                    if(entry!=null)entries.Add(entry);
                 }
 
                 if (imgs.ValueKind == JsonValueKind.Array)
@@ -155,11 +129,50 @@ namespace LilyMod
             return entries;
         }
 
+        internal static ImageEntry ParseEntry(string keyHint, JsonElement el)
+        {
+            if (el.ValueKind != JsonValueKind.Object) return null;
+            string kind = el.TryGetProperty("kind", out var kd) && kd.ValueKind == JsonValueKind.String ? kd.GetString() : "sprite";
+            string name = el.TryGetProperty("name", out var nm) && nm.ValueKind == JsonValueKind.String ? nm.GetString() : "";
+            string url = el.TryGetProperty("url", out var ur) && ur.ValueKind == JsonValueKind.String ? ur.GetString() : "";
+            int w = el.TryGetProperty("width", out var wd) && wd.ValueKind == JsonValueKind.Number ? wd.GetInt32() : 0;
+            int h = el.TryGetProperty("height", out var ht) && ht.ValueKind == JsonValueKind.Number ? ht.GetInt32() : 0;
+            string file = el.TryGetProperty("file", out var fl) && fl.ValueKind == JsonValueKind.String ? fl.GetString() : "";
+            string sha = el.TryGetProperty("sha256", out var sh) && sh.ValueKind == JsonValueKind.String ? sh.GetString() : "";
+            int bytes = el.TryGetProperty("bytes", out var bt) && bt.ValueKind == JsonValueKind.Number ? bt.GetInt32() : 0;
+            if (string.IsNullOrEmpty(file)) return null;
+            string key = !string.IsNullOrEmpty(keyHint) && keyHint.Contains(':')
+                ? keyHint
+                : !string.IsNullOrEmpty(url) ? UrlKey(url) : $"{kind}:{name}:{w}x{h}";
+            return new ImageEntry
+            {
+                Key = key,
+                PathSuffix = el.TryGetProperty("path", out var path) ? path.GetString() : null,
+                GroupSize = el.TryGetProperty("group_size", out var group) ? group.GetInt32() : 0,
+                Kind = kind,
+                Name = name,
+                Url = url,
+                Width = w,
+                Height = h,
+                File = file.Replace('\\', '/').TrimStart('/'),
+                Sha256 = sha?.ToLowerInvariant() ?? "",
+                Bytes = bytes,
+                Children = el.TryGetProperty("children", out var children) ? children.EnumerateArray().Select(x => x.GetString()).ToArray() : null,
+                Bounds = el.TryGetProperty("bounds", out var bounds) ? bounds.EnumerateArray().Select(x => x.GetSingle()).ToArray() : null,
+            };
+        }
+
         public static bool LoadFromDisk(string koDir)
         {
             var catalog=Path.Combine(koDir,"images.json");
-            var hash=LilytransStore.Sha256FileHex(catalog);
-            var entries=LilytransStore.CheckedImages(File.ReadAllText(catalog));
+            var data=File.ReadAllBytes(catalog);
+            return LoadFromDisk(koDir,LilytransStore.Sha256BytesHex(data),LilytransStore.CheckedImages(Encoding.UTF8.GetString(data)));
+        }
+
+        internal static bool LoadFromDisk(string koDir,string catalogHash,List<ImageEntry> preloaded)
+        {
+            var entries=preloaded;
+            var hash=catalogHash;
             var ready=new Dictionary<string,(string path,string sha)>(StringComparer.Ordinal);
             foreach(var e in entries) {
                 var file=LilytransStore.ImageFile(koDir,e);
@@ -179,6 +192,8 @@ namespace LilyMod
                     Sizes[e.Key]=(e.Width,e.Height);
                     if(!string.IsNullOrEmpty(e.Url))Sizes[UrlKey(e.Url)]=(e.Width,e.Height);
                 }
+                if (e.Kind=="sprite_geometry")
+                    GeometrySources.Add($"sprite:{e.Name}:{e.Width}x{e.Height}");
                 if (e.Kind!="scoped" || string.IsNullOrEmpty(e.PathSuffix) || e.GroupSize<1 || e.GroupSize>32) continue;
                 int split=e.PathSuffix.LastIndexOf('/');
                 if (split<1 || e.PathSuffix.IndexOf('/')==split) continue;
@@ -200,6 +215,7 @@ namespace LilyMod
         internal static void DropCatalog()
         {
             Sizes.Clear();Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();Waiting.Clear();
+            GeometrySources.Clear();
             LoadedCatalogSha=null;
             catalogChanged=true;
         }
@@ -244,9 +260,11 @@ namespace LilyMod
             if(!Payloads.TryGetValue(key,out var item)||item.sha!=hash)return null;
             try {
                 var bytes=File.ReadAllBytes(item.path);
-                return LilytransStore.Sha256BytesHex(bytes)==hash?bytes:null;
-            } catch(IOException){return null;}
-              catch(UnauthorizedAccessException){return null;}
+                if(LilytransStore.Sha256BytesHex(bytes)==hash && Sizes.TryGetValue(key,out var size) &&
+                    LilytransStore.PngSize(bytes)==size)return bytes;
+            } catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or InvalidDataException) { }
+            LilytransStore.FlagAssetCorrupted();
+            return null;
         }
         internal static Texture2D MatchedTexture(string key,string hash) =>
             Payloads.TryGetValue(key,out var p)&&p.sha==hash?LoadTexture(key):null;
@@ -256,16 +274,14 @@ namespace LilyMod
             if(!Payloads.TryGetValue(key,out var item))return null;
             string identity=key+"#"+item.sha;
             if(Textures.TryGetValue(identity,out var cached) && cached!=null)return cached;
-            byte[] bytes;
-            try {
-                bytes=File.ReadAllBytes(item.path);
-                if(LilytransStore.Sha256BytesHex(bytes)!=item.sha)return null;
-            } catch {return null;}
+            var bytes=VerifiedPayload(key,item.sha);
+            if(bytes==null)return null;
 
             var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
             if (!ImageConversion.LoadImage(tex, bytes, true))
             {
                 Object.Destroy(tex);
+                LilytransStore.FlagAssetCorrupted();
                 Payloads.Remove(key);
                 return null;
             }
@@ -496,12 +512,19 @@ namespace LilyMod
                 }
                 foreach(var key in discard)Sprites.Remove(key);
                 foreach(var key in expired)Textures.Remove(key);
+                var usedTextures=new HashSet<int>();
+                foreach(var sprite in Sprites.Values)
+                    if(sprite!=null && sprite.texture!=null)usedTextures.Add(sprite.texture.GetInstanceID());
+                foreach(var item in raws.Values)
+                    if(item.label!=null && item.replacement!=null)usedTextures.Add(item.replacement.GetInstanceID());
+                foreach(var pair in Textures.ToArray())
+                    if(pair.Value==null || !usedTextures.Contains(pair.Value.GetInstanceID()))Textures.Remove(pair.Key);
                 foreach(var id in HitSources.Keys.Where(id=>!keepHits.Contains(id)).ToArray())HitSources.Remove(id);
                 foreach(var item in pins.ToArray())if(!keepPins.Contains(item.Key)) {
                     if(item.Value!=null)item.Value.hideFlags &= ~HideFlags.DontUnloadUnusedAsset;
                     pins.Remove(item.Key);
                 }
-                checkOwners=retry;
+                checkOwners=retry || Sprites.Count>0 || Textures.Count>0 || pins.Count>0;
             }catch(Exception e) {
                 checkOwners=true;
                 RuntimeModules.Fault("image-prune",e);
@@ -667,6 +690,21 @@ namespace LilyMod
             }
         }
 
+        // The mission panel swaps two "Base" sprites with identical rects in the
+        // same Image. Only the ambiguous keys in this catalog require these reads.
+        private static string GeometryKey(string sourceKey, Sprite source)
+        {
+            if (!GeometrySources.Contains(sourceKey)) return sourceKey;
+            try
+            {
+                source=HitSource(source);
+                if (source==null || source.GetPhysicsShapeCount()!=1) return null;
+                var trim=source.GetTextureRect();
+                return $"sprite_geometry:{sourceKey[7..]}:{Pixel(trim.width)}x{Pixel(trim.height)}:{source.GetPhysicsShapePointCount(0)}";
+            }
+            catch (Exception) { return null; } // Never guess the other skin.
+        }
+
         private static Sprite TranslateSprite(Sprite original, string scopedKey=null)
         {
             if (original == null || !shapeHook) return original;
@@ -676,7 +714,8 @@ namespace LilyMod
             string textureName = original.texture != null ? original.texture.name : "";
             string key = scopedKey ?? Route(original.texture) ?? (textureName != null && textureName.StartsWith("LilyMod:url:", StringComparison.Ordinal)
                 ? textureName.Substring(8) : $"sprite:{sourceName}:{Pixel(rect.width)}x{Pixel(rect.height)}");
-            if(!Payloads.TryGetValue(key,out var asset))return original;
+            key=GeometryKey(key,original);
+            if(key==null || !Payloads.TryGetValue(key,out var asset))return original;
             string spriteKey = $"{key}:{asset.sha}:{HitSource(original).GetInstanceID()}";
             if (Sprites.TryGetValue(spriteKey, out var cached) && cached != null) return cached;
             var tex = LoadTexture(key);

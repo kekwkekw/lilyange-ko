@@ -32,6 +32,7 @@ def compile_images(root,out):
         artwork[a['id']]=a
     compiled={};inputs=[source,binding_file];copied=set()
     groups={}
+    geometry=set()
     for b in read(binding_file)['bindings']:
         a=artwork[b['image_id']]
         if a.get('publication')!='publish':continue
@@ -45,6 +46,16 @@ def compile_images(root,out):
             u=urlsplit(url)
             if u.scheme!='https' or not u.hostname or u.fragment:raise ValueError('Invalid image URL')
             key='url:'+url
+        elif kind=='sprite_geometry':
+            trim=b.get('texture_rect_size')
+            count=b.get('contour_points')
+            if (not name or not isinstance(trim,list) or len(trim)!=2 or
+                any(type(n)!=int or not 1<=n<=limit for n,limit in zip(trim,(w,h))) or
+                type(count)!=int or count<3):
+                raise ValueError('Invalid sprite geometry: '+a['id'])
+            geometry.add((name,w,h))
+            key=f'{kind}:{name}:{w}x{h}:{trim[0]}x{trim[1]}:{count}'
+            if key in compiled: raise ValueError('Duplicate sprite geometry: '+key)
         elif kind in ('sprite','texture'):
             if not name:raise ValueError('Unnamed image cannot use dimensions as identity')
             key=f'{kind}:{name}:{w}x{h}'
@@ -70,6 +81,9 @@ def compile_images(root,out):
         if rel not in copied:
             dest=safe(out,'translations/ko/'+rel);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(data)
             inputs.append(p);copied.add(rel)
+    for name,w,h in geometry:
+        if any(f'{kind}:{name}:{w}x{h}' in compiled for kind in ('sprite','texture')):
+            raise ValueError('Ambiguous global binding: '+name)
     for group,counts in groups.items():
         if any(n!=len(counts) for n in counts):raise ValueError('Incomplete animation group: '+group)
     target=out/'translations/ko/images.json';target.parent.mkdir(parents=True,exist_ok=True)

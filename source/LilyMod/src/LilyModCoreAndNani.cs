@@ -11,7 +11,7 @@ namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
-        internal const string ModVersion="0.7.4";
+        internal const string ModVersion="0.7.5";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;
@@ -75,6 +75,7 @@ namespace LilyMod
             try
             {
                 UiTextPatch.Prune();
+                DialogueVisualPatch.Prune();
                 ImagePatch.PruneSources();
                 FontPatch.EnsureKoreanFontInitialized();
             }
@@ -89,11 +90,12 @@ namespace LilyMod
             try { PortraitRequests.Tick(); } catch(Exception e){ RuntimeModules.Fault("portraits",e); }
             NativeUiPatch.TickReceipt();
             try { SettingsPanel.Tick(); } catch(Exception e){ RuntimeModules.Fault("dialogue-settings",e); }
-            try { StoryViews.Tick(LilytransStore.PendingUiReload); } catch(Exception e){ RuntimeModules.Fault("story-views",e); }
+            bool uiReload=LilytransStore.PendingUiReload;
+            if(uiReload)LilytransStore.PendingUiReload=false;
+            try { StoryViews.Tick(uiReload); } catch(Exception e){ RuntimeModules.Fault("story-views",e); }
             try { Display.Tick(); } catch (Exception e) { RuntimeModules.Fault("display",e); }
             try { ImagePatch.FlushScoped(); } catch (Exception e) { RuntimeModules.Fault("images",e); }
-            if(LilytransStore.PendingUiReload) {
-                LilytransStore.PendingUiReload=false;
+            if(uiReload) {
                 try {UiTextPatch.RefreshLabels();}catch(Exception e){Log?.Warning("[LILY] refresh: "+e.GetType().Name);}
             }
             if (LilytransStore.PendingFontReload)
@@ -116,6 +118,7 @@ namespace LilyMod
             if (++_pruneCounter>=1800) {
                 _pruneCounter=0;
                 try { UiTextPatch.Prune();
+                DialogueVisualPatch.Prune();
                 ImagePatch.PruneSources(); StoryViews.Prune(); } catch (Exception e) { RuntimeModules.Fault("prune",e); }
             }
             _configPollCounter++;

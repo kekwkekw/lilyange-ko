@@ -81,8 +81,10 @@ internal sealed class DialogueEdit
                     !JsonNode.DeepEquals(current[pair.Key],pair.Value)) throw new IOException("Concurrent setting change");
                 current[pair.Key]=pair.Value.DeepClone();
             }
-            if (changes.Length>0)
+            if (changes.Length>0) {
                 LilytransStore.AtomicWriteBytes(path,JsonSerializer.SerializeToUtf8Bytes(current,new JsonSerializerOptions{WriteIndented=true}));
+                LilytransStore.MarkConfigSaved(path);
+            }
         }
         Draft.Apply(config);
         Closed=true;

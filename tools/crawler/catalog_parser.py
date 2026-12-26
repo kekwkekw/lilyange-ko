@@ -11,6 +11,7 @@ import re
 import struct
 from typing import Any
 import urllib.error
+import urllib.parse
 import urllib.request
 
 
@@ -256,16 +257,29 @@ def _expand_internal_id(raw_id: str, prefixes: list[str]) -> str:
     suffix = match.group(2)
     if 0 <= idx < len(prefixes):
         return f"{prefixes[idx]}{suffix}"
-    return raw_id
+    raise CatalogParseError(f"Invalid internal-ID prefix index {idx} in {raw_id!r}")
 
 
-def _resolve_bundle_url(internal_id: str, cdn_base: str) -> str:
+def _resolve_bundle_url(internal_id: str, cdn_base: str) -> str | None:
+    """Resolve only known HTTP locations; never turn local paths into CDN URLs."""
     base = cdn_base.rstrip("/")
-    if "DefineResourcesURLAddressable" in internal_id:
-        return internal_id.replace("DefineResourcesURLAddressable", base)
+    if internal_id.startswith("DefineResourcesURLAddressable/"):
+        return base + internal_id[len("DefineResourcesURLAddressable"):]
     if internal_id.startswith("http://") or internal_id.startswith("https://"):
         return internal_id
-    return f"{base}/{internal_id.lstrip('/')}"
+    return None
+
+
+def _is_bundle_location(loc: dict[str, Any]) -> bool:
+    extra = loc.get("extra") or {}
+    if not isinstance(extra, dict):
+        extra = {}
+    return (
+        "AssetBundleProvider" in loc["provider"]
+        or "IAssetBundleResource" in loc["type"]
+        or "AssetBundleRequestOptions" in str(extra.get("class", ""))
+        or urllib.parse.urlsplit(loc["internal_id"]).path.endswith(".bundle")
+    )
 
 
 def _guess_bundle_group(internal_id: str) -> str:
@@ -363,10 +377,10 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
     resource_types = cat["m_resourceTypes"]
 
     try:
-        bdata = base64.b64decode(cat["m_BucketDataString"])
-        kdata = base64.b64decode(cat["m_KeyDataString"])
-        edata = base64.b64decode(cat["m_EntryDataString"])
-        xdata = base64.b64decode(cat["m_ExtraDataString"])
+        bdata = base64.b64decode(cat["m_BucketDataString"], validate=True)
+        kdata = base64.b64decode(cat["m_KeyDataString"], validate=True)
+        edata = base64.b64decode(cat["m_EntryDataString"], validate=True)
+        xdata = base64.b64decode(cat["m_ExtraDataString"], validate=True)
     except Exception as exc:
         raise CatalogParseError(f"Failed to base64-decode catalog binary tables: {exc}") from exc
 
@@ -409,6 +423,10 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
 
     locations: list[dict[str, Any]] = []
     unresolved_locations: list[dict[str, Any]] = []
+    for bucket_index, entries in enumerate(buckets):
+        invalid = [entry for entry in entries if entry < 0 or entry >= entry_count]
+        if invalid:
+            unresolved_locations.append({"bucket": bucket_index, "issues": [f"invalid_bucket_entry:{entry}" for entry in invalid]})
 
     for n in range(entry_count):
         iid, pid, dep, dh, extra, pk, typ = struct.unpack_from("<7i", edata, 4 + n * 28)
@@ -437,6 +455,9 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
         else:
             dependency_key = None
             dependencies = []
+        for dep_entry in dependencies:
+            if dep_entry < 0 or dep_entry >= entry_count:
+                issues.append(f"invalid_dependency_entry:{dep_entry}")
 
         if 0 <= pk < len(keys):
             primary_key = keys[pk]
@@ -482,19 +503,35 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
     remote_bundles_by_id: dict[str, dict[str, Any]] = {}
     group_counter: collections.Counter[str] = collections.Counter()
     group_bytes: collections.Counter[str] = collections.Counter()
+    local_bundles: list[dict[str, Any]] = []
+    other_remote_locations: list[dict[str, Any]] = []
+    seen_local_bundles: set[str] = set()
 
     for loc in locations:
         iid_str = loc["internal_id"]
-        if not iid_str.endswith(".bundle"):
+        resolved_url = _resolve_bundle_url(iid_str, cdn_base)
+        if not _is_bundle_location(loc):
+            if resolved_url is not None:
+                other_remote_locations.append({**loc, "resolved_url": resolved_url})
+            continue
+        if resolved_url is None:
+            if iid_str not in seen_local_bundles:
+                seen_local_bundles.add(iid_str)
+                local_bundles.append({**loc, "resolved_url": None})
+            if not (iid_str.startswith(("file:", "jar:", "{UnityEngine."))):
+                unresolved_locations.append({"entry": loc["entry"], "internal_id": iid_str, "issues": ["bundle_location_needs_explicit_resolution"]})
             continue
         if iid_str in remote_bundles_by_id:
+            previous = remote_bundles_by_id[iid_str]
+            if previous.get("metadata") != _extract_bundle_metadata(loc["extra"]):
+                unresolved_locations.append({"entry": loc["entry"], "internal_id": iid_str, "issues": ["conflicting_metadata_for_same_bundle_location"]})
             continue
         metadata = _extract_bundle_metadata(loc["extra"])
         group_guess = _guess_bundle_group(iid_str)
         bundle_record = {
             "entry": loc["entry"],
             "internal_id": iid_str,
-            "resolved_url": _resolve_bundle_url(iid_str, cdn_base),
+            "resolved_url": resolved_url,
             "group_guess": group_guess,
             "provider": loc["provider"],
             "primary_key": loc["primary_key"],
@@ -526,7 +563,7 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
         for dep_idx in sorted(all_deps):
             dep_loc = locations[dep_idx]
             dep_iid = dep_loc["internal_id"]
-            if not dep_iid.endswith(".bundle"):
+            if dep_iid not in remote_bundles_by_id:
                 continue
             bundle_entry = remote_bundles_by_id.get(dep_iid)
             if bundle_entry is None:
@@ -572,9 +609,7 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
         if "SceneInstance" not in loc["type"] and not loc["internal_id"].endswith(".unity"):
             continue
         all_deps = _collect_transitive_deps(loc["dependencies"], locations)
-        has_remote_bundle = any(
-            locations[i]["internal_id"].endswith(".bundle") for i in all_deps
-        )
+        has_remote_bundle = any(locations[i]["internal_id"] in remote_bundles_by_id for i in all_deps)
         if not has_remote_bundle and loc["internal_id"] not in seen_scenes:
             seen_scenes.add(loc["internal_id"])
             builtin_scenes.append(
@@ -604,12 +639,16 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
 
     summary: dict[str, Any] = {
         "platform": platform,
+        "inventory_scope": "single supplied catalog snapshot; known HTTP bundle locations",
+        "full_game_coverage_proven": False,
         "catalog_sha256": hashlib.sha256(raw).hexdigest(),
         "catalog_bytes": len(raw),
         "internal_ids": len(internal_ids),
         "keys": len(keys),
         "locations": len(locations),
         "unique_remote_bundles": len(remote_bundles),
+        "local_or_unresolved_bundle_locations": len(local_bundles),
+        "other_remote_locations": len(other_remote_locations),
         "remote_bundle_declared_bytes": remote_bundle_declared_bytes,
         "group_breakdown": group_breakdown,
         "script_paths": len(scenarios),
@@ -620,6 +659,7 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
         "legacy_unique_paths": len(legacy_resources),
         "builtin_scene_count": len(builtin_scenes),
         "unresolved_count": len(unresolved_locations),
+        "catalog_graph_valid": not unresolved_locations,
         "addressables_layout": addressables_layout,
     }
 
@@ -630,6 +670,9 @@ def parse_catalog_bytes(raw: bytes, cdn_base: str, platform: str) -> dict[str, A
         "legacy_resources": legacy_resources,
         "builtin_scenes": builtin_scenes,
         "unresolved_locations": unresolved_locations,
+        "local_bundles": local_bundles,
+        "other_remote_locations": other_remote_locations,
+        "locations": locations,
     }
 
 
@@ -690,6 +733,7 @@ def write_inventory_outputs(
     bundles_path = out_dir / "all_remote_bundles.json"
     scenarios_path = out_dir / "scenario_bundle_index.json"
     inventory_path = out_dir / "inventory.json"
+    locations_path = out_dir / "catalog_locations.json"
 
     inventory_payload = {
         "meta": meta,
@@ -697,16 +741,20 @@ def write_inventory_outputs(
         "legacy_resources": parsed["legacy_resources"],
         "builtin_scenes": parsed["builtin_scenes"],
         "unresolved_locations": parsed["unresolved_locations"],
+        "local_bundles": parsed.get("local_bundles", []),
+        "other_remote_locations": parsed.get("other_remote_locations", []),
     }
 
     atomic_write_json(summary_path, parsed["summary"], indent=2)
     atomic_write_json(bundles_path, parsed["remote_bundles"], indent=2)
     atomic_write_json(scenarios_path, parsed["scenarios"], indent=2)
     atomic_write_json(inventory_path, inventory_payload, indent=2)
+    atomic_write_json(locations_path, parsed.get("locations", []), indent=None)
 
     return {
         "inventory": inventory_path,
         "catalog_graph_summary": summary_path,
         "all_remote_bundles": bundles_path,
         "scenario_bundle_index": scenarios_path,
+        "catalog_locations": locations_path,
     }

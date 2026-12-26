@@ -5,7 +5,8 @@ from collections import defaultdict
 from pathlib import Path
 
 POLICY = 'policy/terminology_ko.json'
-NUMBER = re.compile(r'(?<![0-9A-Za-z.,])([1-9][0-9]{0,3}|0)(으로|로)(?=\s|[.!?,]|$)')
+NUMBER = re.compile(r'(?<![0-9A-Za-z.,])([1-9][0-9]{0,2}(?:,[0-9]{3})+|[1-9][0-9]*|0)(으로|로)(?=\s|[.!?,(]|$)')
+JP_RESIDUAL = re.compile(r'[ぁ-んァ-ヶ一-龥゛゜]')
 
 def read(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
@@ -54,10 +55,14 @@ class Terms:
         return hints
 
     def issues(self, jp, ko, *, image=None):
-        if not self.rules or not ko:
+        if not ko:
             return []
-        compact = image in self.rules['compact_image_ids']
         errors = []
+        if JP_RESIDUAL.search(ko) and ko not in self.rules.get('jp_allowlist', []):
+            errors.append('Residual Japanese in Korean translation')
+        if not self.rules:
+            return errors
+        compact = image in self.rules['compact_image_ids']
         for old in self.old.findall(ko):
             if compact and old in ('루나포스','루나스트라이크'):
                 continue
@@ -73,7 +78,7 @@ class Terms:
                     errors.append(f'{s} → {self.terms[s]}')
         for n, particle in NUMBER.findall(ko):
             # Sino-Korean integer reading. 일·칠·팔 have ㄹ. 십, 백, 천 take 으로.
-            expected = '으로' if n[-1] in '036' else '로'
+            expected = '으로' if n.replace(',', '')[-1] in '036' else '로'
             if expected != particle:
                 errors.append(f'{n}{particle} → {n}{expected}')
         return list(dict.fromkeys(errors))
@@ -118,7 +123,7 @@ def check(root, entries, scenarios, patterns):
         news=read(base/'display/news.json')
         for k in ('translations','ui'):
             for jp,ko in news[k].items():
-                inspect('news/'+jp[:24],ko)
+                inspect('news/'+jp[:24],ko,jp)
         for k,im in news['images'].items():
             inspect(k,im['caption'])
         for text in news['categories']:
