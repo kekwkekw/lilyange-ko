@@ -29,7 +29,7 @@ namespace LilyMod {
     static string Rel(string name)=>throw new NotSupportedException("No display storage");
     static bool EnabledDisplay(JsonElement data)=>throw new NotSupportedException("No display storage");
     static void RestoreDisplay(bool local)=>throw new NotSupportedException("Core probe only");
-    static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token)=>throw new NotSupportedException("Core probe only");
+    static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token,Action<Exception> recordFailure)=>throw new NotSupportedException("Core probe only");
  }
  internal static class Display {
     internal static JsonElement Read(string name,byte[] bytes)=>throw new NotSupportedException("No display storage");

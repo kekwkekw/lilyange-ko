@@ -13,11 +13,13 @@ internal static partial class SettingsPanel
         int titleDelay;
         RectTransform general,detail;
         Slider bg,name;
-        string Status=>dirty?"적용 전 · OK로 취소":preview?"미리보기 중 · OK로 종료":session!=null?"이번 실행에만 적용":"";
+        string shownSync;
+        string Status=>dirty?"적용 전 · OK로 취소":preview?"미리보기 중 · OK로 종료":session!=null?"이번 실행에만 적용":LilytransStore.SyncCaption;
         float Width=>sheet.rect.width;
         void Draw()
         {
             foreach(var update in redraw)update();
+            shownSync=LilytransStore.SyncCaption;
             info.text=Status;
         }
         void Change(DialogueOptions next)
@@ -168,6 +170,10 @@ internal static partial class SettingsPanel
             }
             if(interrupted || !Application.isFocused){interrupted=false;Leave();return;}
             if(!opened)return;
+            if(!dirty && !preview && session==null && shownSync!=LilytransStore.SyncCaption) {
+                if(info.text==shownSync)info.text=LilytransStore.SyncCaption;
+                shownSync=LilytransStore.SyncCaption;
+            }
             if(titleDelay>0 && --titleDelay==0)syncTitles();
             ReadSliders();
         }

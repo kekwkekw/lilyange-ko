@@ -87,7 +87,7 @@ namespace LilyMod {
     private static string Rel(string name) => "translations/ko/display/" + name + ".json";
     private static bool EnabledDisplay(System.Text.Json.JsonElement data) => false;
     private static void RestoreDisplay(bool local) {}
-    private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token)=>Task.FromResult("");
+    private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token,Action<Exception> recordFailure)=>Task.FromResult("");
     internal static void TestSetPending(string key,bool pending) {
         if(pending) { _scenarios.TryRemove(key,out _); _scenarioFetching.TryAdd(key,1); }
         else { _scenarioFetching.TryRemove(key,out _); PreloadScenario(key,true); }

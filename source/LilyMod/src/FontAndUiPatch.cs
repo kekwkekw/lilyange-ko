@@ -17,7 +17,7 @@ namespace LilyMod
 
         private static int attempts;
         private static bool loading;
-        private static DateTime nextAttempt;
+        private static long nextAttempt=long.MinValue;
 
         public static void Apply(HarmonyLib.Harmony harmony)
         {
@@ -54,7 +54,7 @@ namespace LilyMod
 
         public static void ReloadFontFromDisk()
         {
-            attempts=0;nextAttempt=DateTime.MinValue;
+            attempts=0;nextAttempt=long.MinValue;
             IsInitialized = false;
             EnsureKoreanFontInitialized();
         }
@@ -66,10 +66,11 @@ namespace LilyMod
                 if (KoreanOsFont!=null && KoreanTmpFont!=null) return;
                 IsInitialized=false;
                 attempts=0;
-                nextAttempt=DateTime.MinValue;
+                nextAttempt=long.MinValue;
                 LilytransStore.PendingUiReload=true;
             }
-            if (DateTime.UtcNow<nextAttempt)return;
+            long now=Environment.TickCount64;
+            if (now<nextAttempt)return;
 
             try
             {
@@ -77,7 +78,7 @@ namespace LilyMod
                 if (TMP_Settings.instance == null)
                     return;
 
-                nextAttempt=DateTime.UtcNow.AddSeconds(Math.Min(30,1<<attempts));
+                nextAttempt=now+1000L*Math.Min(30,1<<attempts);
                 attempts=Math.Min(5,attempts+1);
                 var font = LoadKoreanOsFont();
                 if (font == null || !font.HasCharacter('가')) return;

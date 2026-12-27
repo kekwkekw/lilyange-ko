@@ -369,17 +369,24 @@ namespace LilyMod
             var cancellationToken = SyncLifetime.Token;
             try
             {
+                var cycle=new SyncCycle();
+                SetCaption(CoreReady?"checking":"started");
                 // Initial attempt plus three retries, allowing VPN/network recovery after login.
                 for (int attempt = 1; attempt <= 4; attempt++)
                 {
                     cancellationToken.ThrowIfCancellationRequested();
                     Log?.Msg($"[LilytransStore] CDN sync attempt {attempt}/4.");
-                    if (await SyncFromCdnAsync(cancellationToken).ConfigureAwait(false)) return;
+                    if (await SyncFromCdnAsync(cancellationToken,cycle).ConfigureAwait(false)) return;
+                    cancellationToken.ThrowIfCancellationRequested();
+                    if (cycle.Reason=="schema") {
+                        Log?.Warning("[LilytransStore] Unsupported CDN schema. Keeping cache until next periodic check.");
+                        return;
+                    }
                     if (attempt == 4) break;
                     Log?.Warning("[LilytransStore] CDN incomplete; retrying in 30 seconds.");
                     await Task.Delay(TimeSpan.FromSeconds(30), cancellationToken).ConfigureAwait(false);
                 }
-                Log?.Warning("[LilytransStore] CDN retries exhausted; retaining verified cache until next launch.");
+                Log?.Warning("[LilytransStore] CDN retries exhausted; retaining verified cache until next periodic check.");
             }
             catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested) { }
             finally { Volatile.Write(ref _syncRunning, 0); }
@@ -787,7 +794,8 @@ namespace LilyMod
                 foreach(var folder in new[]{CoreRoot,CacheDir}) {
                     if(folder==null)continue;
                     var path=Path.Combine(folder,relPath);
-                    if(Verified(path,expected)){bytes=File.ReadAllBytes(path);break;}
+                    bytes=ReadVerified(path,expected);
+                    if(bytes!=null)break;
                 }
                 if(bytes==null) bytes=ReadSeed(relPath.Replace('\\','/'),expected);
                 if(bytes==null)return false;
@@ -805,6 +813,7 @@ namespace LilyMod
                     relPath=ResolveScenarioRelPath(scriptName);
                 }
                 var bytes=await Download(relPath,expected,SyncLifetime.Token);
+                SyncLifetime.Token.ThrowIfCancellationRequested();
                 var parsed=ParseScenarioJson(Encoding.UTF8.GetString(bytes));
                 if(parsed==null || parsed.Count==0)return;
                 lock(Gate) {
@@ -814,7 +823,8 @@ namespace LilyMod
                     RetryAfter.Remove(scriptName);
                     StoryRevision++;
                 }
-            } catch(Exception ex) { Log?.Warning($"[LILY] scenario deferred ({ex.GetType().Name})"); }
+            } catch(OperationCanceledException) when(SyncLifetime.IsCancellationRequested) { }
+            catch(Exception ex) { Log?.Warning($"[LILY] scenario deferred ({ex.GetType().Name})"); }
             finally {
                 lock(Gate) {
                     if(!_scenarios.ContainsKey(scriptName))DeferStory(scriptName,Environment.TickCount64);
@@ -1262,16 +1272,23 @@ namespace LilyMod
         public static void AtomicWriteBytes(string path, byte[] bytes)
         {
             string dir = Path.GetDirectoryName(path);
-            if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
             string tmp = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
             try
             {
+                if (!string.IsNullOrEmpty(dir)) Directory.CreateDirectory(dir);
                 File.WriteAllBytes(tmp, bytes);
                 File.Move(tmp, path, overwrite: true);
             }
-            catch
+            catch (Exception error)
             {
                 try { File.Delete(tmp); } catch { }
+                if (error is IOException or UnauthorizedAccessException)
+                {
+                    // ENOSPC on Android, ERROR_DISK_FULL and ERROR_HANDLE_DISK_FULL on Windows.
+                    bool full = error is IOException && (error.HResult is unchecked((int)0x80070070) or unchecked((int)0x80070027)
+                        || (!OperatingSystem.IsWindows() && error.HResult == 28));
+                    error.Data["LilyMod.Write"] = full ? "space" : "write";
+                }
                 throw;
             }
         }

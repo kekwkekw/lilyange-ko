@@ -26,7 +26,7 @@ public static partial class LilytransStore
     private static string Sets=>Path.Combine(CacheDir,"sets");
     private static string Png(string hash)=>Path.Combine(CacheDir,"objects",hash+".png");
     private static ZipArchive _seed;
-    private static DateTime nextSync;
+    private static long nextSync=long.MinValue;
     private static bool Online=>CoreRoot!=LocalCdnDir && IsAllowedCdnUrl(Config.CdnBaseUrl,Config.AllowCustomCdnUrl);
     private static bool ValidHash(string h)=>h!=null && h.Length==64 && h.All(Uri.IsHexDigit);
     internal static bool SafeRel(string p,string prefix,string suffix)=>p!=null && p.StartsWith(prefix,StringComparison.Ordinal)
@@ -71,11 +71,17 @@ public static partial class LilytransStore
             AtomicWriteBytes(Pointer(kind,"previous"),File.ReadAllBytes(active));
         AtomicWriteBytes(active,Encoding.ASCII.GetBytes(hash));
     }
+    private sealed class NewSchemaException : Exception { }
+    internal static void RequireSchema(JsonElement data,int supported) {
+        int schema=data.GetProperty("schema").GetInt32();
+        if(schema>supported)throw new NewSchemaException();
+        if(schema!=supported)throw new InvalidDataException("schema");
+    }
     private static Dictionary<string,string> Manifest(string json) {
         using var doc=JsonDocument.Parse(json,new JsonDocumentOptions{AllowDuplicateProperties=false});
         var root=doc.RootElement;
-        if(root.GetProperty("schema").GetInt32()!=1 || root.GetProperty("game").GetString()!="lilyange")
-            throw new InvalidDataException("manifest");
+        if(root.GetProperty("game").GetString()!="lilyange")throw new InvalidDataException("manifest");
+        RequireSchema(root,1);
         return ParseManifest(json);
     }
     private static string CoreId(Dictionary<string,string> files) {
@@ -144,7 +150,7 @@ public static partial class LilytransStore
                 var target=Path.Combine(dir,rel);
                 if(Verified(target,files[rel]))continue;
                 var cache=Path.Combine(CacheDir,rel);
-                var bytes=Verified(cache,files[rel])?File.ReadAllBytes(cache):ReadSeed(rel,files[rel]);
+                var bytes=ReadVerified(cache,files[rel])??ReadSeed(rel,files[rel]);
                 if(bytes==null){complete=false;continue;}
                 AtomicWriteBytes(target,bytes);
             }
@@ -155,7 +161,7 @@ public static partial class LilytransStore
             }
         }
         RestoreDisplay(local);
-        if(!Config.EnableImageTranslation){Status("images disabled");return;}
+        if(!Config.EnableImageTranslation){SetCaption("images disabled");NativeUiPatch.SyncState("images disabled");return;}
         foreach(var root in (local?new[]{LocalCdnDir}:new[]{Resolve("images","active"),Resolve("images","previous"),CacheDir})) {
             if(root==null)continue;
             try {
@@ -173,7 +179,8 @@ public static partial class LilytransStore
                 if(ImagePatch.LoadFromDisk(ko,sha,entries)) { ImageRoot=root;break; }
             }catch(Exception e){Log?.Warning("[LILY] skipped image set: "+e.GetType().Name);}
         }
-        Status(local?"local":"started");
+        if(local)Status("local","local");
+        else {SetCaption("started");NativeUiPatch.SyncState("started");}
     }
     internal static string ImageFile(string ko,ImageEntry e) {
         if(ko.StartsWith(Sets+Path.DirectorySeparatorChar,StringComparison.Ordinal))return Png(e.Sha256);
@@ -181,48 +188,155 @@ public static partial class LilytransStore
         return File.Exists(path)?path:Png(e.Sha256);
     }
     internal static void TickSync() {
-        if(!Online || SyncLifetime.IsCancellationRequested || DateTime.UtcNow<nextSync)return;
-        nextSync=DateTime.UtcNow.AddMinutes(20);
+        long now=Environment.TickCount64;
+        if(!Online || SyncLifetime.IsCancellationRequested || now<nextSync)return;
+        nextSync=now+20*60_000L;
         _=Task.Run(SyncWithRetryAsync);
     }
-    private static async Task<byte[]> Download(string path,string hash,CancellationToken token) {
-        var query=hash??DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();
-        using var req=new HttpRequestMessage(HttpMethod.Get,Config.CdnBaseUrl.TrimEnd('/')+"/"+path+"?v="+query);
-        req.Headers.CacheControl=new System.Net.Http.Headers.CacheControlHeaderValue{NoCache=true};
-        using var res=await Http.SendAsync(req,HttpCompletionOption.ResponseHeadersRead,token).ConfigureAwait(false);
-        res.EnsureSuccessStatusCode();
-        using var stream=await res.Content.ReadAsStreamAsync(token).ConfigureAwait(false);
-        using var ms=new MemoryStream();
-        var buffer=new byte[65536];
-        int n;
-        while((n=await stream.ReadAsync(buffer,token).ConfigureAwait(false))>0) {
-            if(ms.Length+n>(hash==null?2:32)*1024*1024)throw new InvalidDataException("size");
-            ms.Write(buffer,0,n);
+    // Story loads are interactive. Bulk image retries must never consume their slots.
+    private static readonly SemaphoreSlim ImageRetries=new(2,2), StoryRetries=new(2,2);
+    private static readonly TimeSpan BodyIdle=TimeSpan.FromSeconds(30);
+    private static readonly TimeSpan FileBackoff=TimeSpan.FromMilliseconds(1500);
+    private static bool Transient(Exception error) {
+        bool socket=false;
+        for(Exception cause=error;cause!=null;cause=cause.InnerException) {
+            if(cause is System.Security.Authentication.AuthenticationException)return false;
+            socket|=cause is System.Net.Sockets.SocketException;
         }
-        var data=ms.ToArray();
-        if(hash!=null && !Sha256BytesHex(data).Equals(hash,StringComparison.OrdinalIgnoreCase))throw new InvalidDataException("digest");
-        return data;
+        return error switch {
+            HttpRequestException {StatusCode: { } code} => (int)code is 408 or 502 or 503 or 504,
+            HttpRequestException {HttpRequestError:HttpRequestError.SecureConnectionError} tls =>
+                tls.InnerException is IOException || socket,
+            HttpRequestException http => http.HttpRequestError is HttpRequestError.ConnectionError
+                or HttpRequestError.NameResolutionError or HttpRequestError.ResponseEnded
+                or HttpRequestError.HttpProtocolError || http.InnerException is System.Net.Sockets.SocketException,
+            IOException or TimeoutException or OperationCanceledException => true,
+            _ => false
+        };
+    }
+    private static int InitialCapacity(long? size,int maximum) =>
+        size is >0 and <=16777216 && size<=maximum ? (int)size.Value : 0;
+    private static byte[] ExactBytes(MemoryStream stream) =>
+        stream.TryGetBuffer(out var part) && part.Offset==0 && part.Count==stream.Length &&
+        part.Array.Length==part.Count ? part.Array : stream.ToArray();
+    private static string AssetLabel(string path) {
+        if (path=="manifest.json" || CoreFiles.Contains(path) || path==Catalog ||
+            path is "translations/ko/display/news.json" or "translations/ko/display/gacha.json"
+            or "translations/ko/display/fortune.json")return path;
+        if(path.StartsWith("translations/ko/scenarios/",StringComparison.Ordinal))return "scenario/"+Sha256Hex(path)[..12];
+        return "asset/"+Sha256Hex(path)[..12];
+    }
+    private static void TraceFailure(string path,string stage,int attempt,long start,long bytes,
+                                     Exception error,bool retry,int http=0) {
+        var cause=error.GetBaseException();
+        string detail=cause is System.Net.Sockets.SocketException socket?socket.SocketErrorCode.ToString()
+            :error is HttpRequestException request?request.HttpRequestError.ToString():cause.GetType().Name;
+        Log?.Warning($"[LILY-CDN] file={AssetLabel(path)} stage={stage} try={attempt} elapsed_ms={Environment.TickCount64-start} bytes={bytes} http={http} error={error.GetType().Name} cause={detail} retry={retry}");
+    }
+    private static async Task<byte[]> Download(string path,string hash,CancellationToken token) {
+        var slots=path.StartsWith("translations/ko/scenarios/",StringComparison.Ordinal)?StoryRetries:
+            path.EndsWith(".png",StringComparison.OrdinalIgnoreCase)?ImageRetries:null;
+        for(int attempt=1; ;attempt++) {
+            token.ThrowIfCancellationRequested();
+            if(attempt>1 && slots!=null)await slots.WaitAsync(token).ConfigureAwait(false);
+            long start=Environment.TickCount64,received=0;
+            int http=0;
+            string stage="headers";
+            try {
+                var query=hash??DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();
+                using var req=new HttpRequestMessage(HttpMethod.Get,Config.CdnBaseUrl.TrimEnd('/')+"/"+path+"?v="+query);
+                req.Headers.CacheControl=new System.Net.Http.Headers.CacheControlHeaderValue{NoCache=true};
+                using var res=await Http.SendAsync(req,HttpCompletionOption.ResponseHeadersRead,token).ConfigureAwait(false);
+                http=(int)res.StatusCode;
+                res.EnsureSuccessStatusCode();
+                stage="body";
+                int maximum=(hash==null?2:32)*1024*1024;
+                if(res.Content.Headers.ContentLength>maximum)throw new InvalidDataException("size");
+                if(Config.EnableDebugLog && CoreFiles.Contains(path))
+                    Log?.Msg($"[LILY-CDN] file={AssetLabel(path)} body start try={attempt}");
+                using var idle=CancellationTokenSource.CreateLinkedTokenSource(token);
+                using var ms=new MemoryStream(InitialCapacity(res.Content.Headers.ContentLength,maximum));
+                var buffer=new byte[65536];
+                try {
+                    idle.CancelAfter(BodyIdle);
+                    using var stream=await res.Content.ReadAsStreamAsync(idle.Token).ConfigureAwait(false);
+                    while(true) {
+                        var n=await stream.ReadAsync(buffer,idle.Token).ConfigureAwait(false);
+                        idle.Token.ThrowIfCancellationRequested();
+                        if(n==0)break;
+                        idle.CancelAfter(BodyIdle);
+                        received+=n;
+                        if(received>maximum)throw new InvalidDataException("size");
+                        ms.Write(buffer,0,n);
+                    }
+                } catch(Exception ex) when(idle.IsCancellationRequested && !token.IsCancellationRequested
+                                          && ex is OperationCanceledException or IOException) {
+                    throw new TimeoutException("body idle",ex);
+                }
+                token.ThrowIfCancellationRequested();
+                stage="digest";
+                var data=ExactBytes(ms);
+                if(hash!=null && !Sha256BytesHex(data).Equals(hash,StringComparison.OrdinalIgnoreCase))
+                    throw new InvalidDataException("digest");
+                if(attempt>1)Log?.Msg($"[LILY-CDN] recovered file={AssetLabel(path)} bytes={received} try={attempt}");
+                return data;
+            } catch(Exception ex) {
+                token.ThrowIfCancellationRequested();
+                bool retry=attempt==1 && stage!="digest" && Transient(ex);
+                TraceFailure(path,stage,attempt,start,received,ex,retry,http);
+                if(!retry)throw;
+            } finally {
+                if(attempt>1)slots?.Release();
+            }
+            await Task.Delay(FileBackoff,token).ConfigureAwait(false);
+        }
     }
     private static async Task StageCore(Dictionary<string,string> files,byte[] raw,CancellationToken token) {
+        token.ThrowIfCancellationRequested();
         var dir=CoreDir(files);
         var old=CoreRoot;
+        var oldFont=FontFilePath;
+        bool? sameFont=null;
         var changed=false;
         foreach(var rel in CoreFiles) {
+            token.ThrowIfCancellationRequested();
             var dst=Path.Combine(dir,rel);
             var hash=files[rel];
-            if(Verified(dst,hash))continue;
-            changed=true;
-            var prior=new[]{old,CacheDir}.Where(x=>x!=null).Select(x=>Path.Combine(x,rel)).FirstOrDefault(x=>Verified(x,hash));
-            var bytes=prior!=null?File.ReadAllBytes(prior):await Download(rel,hash,token);
-            AtomicWriteBytes(dst,bytes);
+            long start=Environment.TickCount64;
+            string phase="cache-read";
+            byte[] bytes=null;
+            try {
+                if(Verified(dst,hash))continue;
+                changed=true;
+                foreach(var root in new[]{old,CacheDir}) {
+                    if(root==null)continue;
+                    var prior=Path.Combine(root,rel);
+                    bytes=prior==dst?null:ReadVerified(prior,hash);
+                    if(prior==oldFont)sameFont=bytes!=null;
+                    if(bytes!=null)break;
+                }
+                if(bytes==null) {
+                    phase="transfer";
+                    bytes=await Download(rel,hash,token);
+                }
+                token.ThrowIfCancellationRequested();
+                phase="cache-write";
+                AtomicWriteBytes(dst,bytes);
+            }catch(Exception ex) when(phase!="transfer" && !token.IsCancellationRequested){
+                TraceFailure(rel,phase,1,start,bytes?.Length??0,ex,false);
+                throw;
+            }
         }
+        token.ThrowIfCancellationRequested();
         if(!changed && old==dir && Resolve("core","active")==dir) {
             var stored=Path.Combine(dir,"manifest.json");
             if(!Verified(stored,Sha256BytesHex(raw)))AtomicWriteBytes(stored,raw);
             return;
         }
         var activate=PrepareCore(dir,files);
-        var fontChanged=FontFilePath==null || !Verified(FontFilePath,files[CoreFiles.Last()]);
+        // PrepareCore has verified the staged font. Reuse the old font comparison if made above.
+        var fontChanged=!(sameFont ?? (oldFont==Path.Combine(dir,CoreFiles.Last()) ||
+            Verified(oldFont,files[CoreFiles.Last()])));
         token.ThrowIfCancellationRequested();
         AtomicWriteBytes(Path.Combine(dir,"manifest.json"),raw);
         Commit("core",dir,old);
@@ -357,6 +471,7 @@ public static partial class LilytransStore
         }
     }
     private static async Task StageImages(Dictionary<string,string> files,CancellationToken token) {
+        token.ThrowIfCancellationRequested();
         var sha=files[Catalog];
         if(!ValidHash(sha))throw new InvalidDataException("catalog id");
         var dir=Path.Combine(Sets,"images-"+sha);
@@ -378,7 +493,7 @@ public static partial class LilytransStore
                 if(VerifiedImage(target,e.Sha256,specs[e.Sha256],out stamps[i]))return;
                 string rel="translations/ko/"+e.File;
                 var old=Path.Combine(CacheDir,rel);
-                var bytes=Verified(old,e.Sha256)?File.ReadAllBytes(old):await Download(rel,e.Sha256,ct);
+                var bytes=ReadVerified(old,e.Sha256)??await Download(rel,e.Sha256,ct);
                 CheckPng(bytes,specs[e.Sha256]);
                 AtomicWriteBytes(target,bytes);
                 if(!VerifiedImage(target,e.Sha256,specs[e.Sha256],out stamps[i]))
@@ -413,6 +528,20 @@ public static partial class LilytransStore
         }
         return true;
     }
+    // Called only after a successful sync with no outstanding core writer.
+    // Incomplete core sets are reusable. Leave fresh files (including interrupted moves) alone.
+    private static bool StaleCore(string folder) {
+        var cutoff=DateTime.UtcNow.AddDays(-1);
+        if(Directory.GetLastWriteTimeUtc(folder)>=cutoff)return false;
+        bool found=false;
+        foreach(var rel in CoreFiles) {
+            var path=Path.Combine(folder,rel);
+            if(!File.Exists(path))continue;
+            if(File.GetLastWriteTimeUtc(path)>=cutoff)return false;
+            found=true;
+        }
+        return found;
+    }
     private static void TrimCompletedSets() {
         if(IsLink(CacheDir) || IsLink(Sets))return;
         var live=DisplayRoots.Values.Select(v=>v.dir).Append(CoreRoot).Append(ImageRoot)
@@ -420,15 +549,24 @@ public static partial class LilytransStore
         foreach(string kind in new[]{"core","images","gacha","news","fortune"}) {
             var active=Resolve(kind,"active");
             var previous=Resolve(kind,"previous");
-            if(active==null || previous==null)continue;
+            if(active==null)continue;
             live.Add(active);
-            live.Add(previous);
+            if(previous!=null)live.Add(previous);
+            // A missing or unreadable previous pointer is not proof that a completed
+            // set is disposable. Only stale, uncommitted core files can be pruned.
+            else if(kind!="core")continue;
             var marker=kind=="core"?"manifest.json":kind=="images"?Catalog:Rel(kind);
             var files=kind=="core"?CoreFiles.Append(marker).ToArray():new[]{marker};
             foreach(string folder in Directory.EnumerateDirectories(Sets,kind+"-*")) {
                 if(live.Contains(folder) || !ValidHash(Path.GetFileName(folder)[(kind.Length+1)..]))continue;
-                if(files.Any(rel=>!ManagedPath(folder,rel)) || !File.Exists(Path.Combine(folder,marker)))continue;
-                foreach(var rel in files)File.Delete(Path.Combine(folder,rel));
+                if(files.Any(rel=>!ManagedPath(folder,rel)))continue;
+                if(File.Exists(Path.Combine(folder,marker))) {
+                    if(previous==null)continue;
+                } else if(kind!="core" || !StaleCore(folder))continue;
+                foreach(var rel in files) {
+                    var file=Path.Combine(folder,rel);
+                    if(File.Exists(file))File.Delete(file);
+                }
                 foreach(var rel in new[]{"translations/ko/display","translations/ko","translations","fonts",""}) {
                     try {
                         var path=Path.Combine(folder,rel);
@@ -499,38 +637,103 @@ public static partial class LilytransStore
     }
 
     private static string lastGood="";
-    private static void Status(string status) {
-        NativeUiPatch.SyncState(status);
+    private static bool confirmedThisRun;
+    internal static volatile string SyncCaption="";
+    private static void SetCaption(string phase) {
+        SyncCaption=phase switch {
+            "started"=>"번역 갱신 중", "checking"=>"번역 업데이트 확인 중",
+            "cached"=>"기존 번역 사용 중", "partial"=>"번역 일부 갱신", "current"=>"번역 최신 상태",
+            "local"=>"로컬 번역 사용", "images disabled"=>"이미지 번역 꺼짐", _=>"번역 갱신 대기"
+        };
+    }
+    // The receipt describes this launch. A failed periodic check alone does not undo a
+    // confirmed sync, but a known update that fails must supersede the old receipt.
+    private static void Status(string status,string phase,bool preserveReceipt=false,string reason=null) {
+        bool images=Config.EnableImageTranslation;
+        SetCaption(!images && phase=="current"?"images disabled":phase);
+        if(reason!=null)SyncCaption=reason switch {
+            "schema"=>"모드 업데이트 필요",
+            "authentication"=>"시간·인증서 확인",
+            "space"=>"저장 공간 확보 필요",
+            "write"=>"번역 저장 실패",
+            "invalid"=>"번역 자료 확인 필요",
+            "network" when phase=="deferred"=>"네트워크 연결 대기",
+            _=>SyncCaption
+        };
+        if(!preserveReceipt)
+            NativeUiPatch.SyncState(!images && phase=="current"?"images disabled":status);
         try {
             var now=DateTime.UtcNow.ToString("O");
             if(status=="current")lastGood=now;
             AtomicWriteBytes(Path.Combine(RootDir,"translation-status.json"),JsonSerializer.SerializeToUtf8Bytes(new {
-                mod=LilyModCore.ModVersion,utc=now,lastGood,status,core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
+                mod=LilyModCore.ModVersion,utc=now,lastGood,status,phase,reason,imagesEnabled=images,
+                core=Path.GetFileName(CoreRoot),images=Path.GetFileName(ImageRoot)
             }));
         } catch { }
     }
-    private static async Task<bool> SyncFromCdnAsync(CancellationToken cancellationToken) {
+    private sealed class SyncCycle {
+        public bool Applied;
+        public bool KnownFailure;
+        public string Reason;
+        public void Observe(Exception e) {
+            if(Reason=="schema")return;
+            for(var cause=e;cause!=null;cause=cause.InnerException) {
+                if(cause is NewSchemaException){Reason="schema";return;}
+                if(cause is System.Security.Authentication.AuthenticationException){Reason="authentication";return;}
+                if(cause.Data["LilyMod.Write"] is string write){Reason=write;return;}
+            }
+            if(Reason is "authentication" or "write" or "space")return;
+            if(e is InvalidDataException or JsonException || e is HttpRequestException {StatusCode:not null} && !Transient(e))
+                Reason="invalid";
+            else if(Reason!="invalid")Reason=Transient(e)?"network":"apply";
+        }
+    }
+    private static async Task<bool> SyncFromCdnAsync(CancellationToken cancellationToken,SyncCycle cycle=null) {
+        cycle??=new();
         using var limit=CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
         limit.CancelAfter(TimeSpan.FromMinutes(8));
         var token=limit.Token;
         string issue="";
+        bool gotManifest=false,parsed=false;
+        var core=CoreRoot;
+        var images=ImageRoot;
+        var display=DisplayRoots.ToDictionary(e=>e.Key,e=>e.Value.dir);
         try {
             var raw=await Download("manifest.json",null,token);
+            gotManifest=true;
             var files=Manifest(Encoding.UTF8.GetString(raw));
+            parsed=true;
             try {await StageCore(files,raw,token);}
-            catch(Exception e){issue="core:"+e.GetType().Name;}
-            issue+=await StageDisplay(files,token);
+            catch(Exception e) when(!token.IsCancellationRequested){cycle.Observe(e);issue="core:"+e.GetType().Name;}
+            token.ThrowIfCancellationRequested();
+            issue+=await StageDisplay(files,token,cycle.Observe);
+            token.ThrowIfCancellationRequested();
             if(Config.EnableImageTranslation) {
                 try {await StageImages(files,token);}
-                catch(Exception e){issue+=" images:"+e.GetType().Name;}
+                catch(Exception e) when(!token.IsCancellationRequested){cycle.Observe(e);issue+=" images:"+e.GetType().Name;}
             }
-        } catch(Exception ex){issue="manifest:"+ex.GetType().Name;}
-        if(issue.Length!=0)Log?.Warning("[LILY] deferred "+issue);
-        else {
-            Log?.Msg("[LILY] CDN current");
-            try {TrimCompletedSets();}catch{Log?.Warning("[LILY] cache cleanup postponed");}
+            token.ThrowIfCancellationRequested();
+        } catch(Exception ex) {
+            if(cancellationToken.IsCancellationRequested)return false;
+            cycle.Observe(ex);
+            if(gotManifest && !parsed && cycle.Reason!="schema")cycle.Reason="invalid";
+            issue+=limit.IsCancellationRequested?" timeout":(parsed?" stage:":"manifest:")+ex.GetType().Name;
         }
-        Status(issue==""?"current":issue);
-        return issue=="";
+        if(cancellationToken.IsCancellationRequested)return false;
+        cycle.Applied|=core!=CoreRoot || images!=ImageRoot ||
+            DisplayRoots.Any(e=>display.GetValueOrDefault(e.Key)!=e.Value.dir);
+        if(issue.Length!=0) {
+            Log?.Warning("[LILY] deferred "+issue);
+            cycle.KnownFailure|=gotManifest || cycle.Reason!="network";
+            if(cycle.KnownFailure)confirmedThisRun=false;
+            Status(issue,cycle.Applied?"partial":CoreReady?"cached":"deferred",confirmedThisRun,cycle.Reason);
+            return false;
+        }
+        Log?.Msg("[LILY] CDN current");
+        try {TrimCompletedSets();}catch{Log?.Warning("[LILY] cache cleanup postponed");}
+        if(cancellationToken.IsCancellationRequested)return false;
+        confirmedThisRun=true;
+        Status("current","current");
+        return true;
     }
 }

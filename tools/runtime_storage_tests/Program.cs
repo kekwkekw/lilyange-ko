@@ -39,8 +39,20 @@ namespace LilyMod {
   static void UndoFortune(){}
  }
 
+ internal class BodyFault(byte[] data,string mode):MemoryStream(data) {
+  public override async ValueTask<int> ReadAsync(Memory<byte> buffer,CancellationToken token=default){
+   if(Position>0 && Position<Length) {
+    if(mode=="disconnect"){throw new IOException("test reset");}
+    if(mode=="idle")await Task.Delay(Timeout.Infinite,token);
+    if(mode=="slow")await Task.Delay(55,token);
+   }
+   return await base.ReadAsync(buffer[..Math.Min(4,buffer.Length)],token);
+  }
+ }
  internal class FakeHttp : HttpMessageHandler {
-  internal static DateTime Now=DateTime.UtcNow;
+  internal static Func<string,byte[],HttpResponseMessage> Override;
+  internal static TimeSpan Limit=TimeSpan.FromMinutes(8);
+  internal static long Now=0;
   internal static ConcurrentDictionary<string,byte[]> Source=new();
   internal static int Requests,Delays,PngChecks;
   internal static Action<string> BeforeWrite,BeforeMove;
@@ -60,6 +72,7 @@ namespace LilyMod {
    var p=Pause;if(p!=null)await p.Task.WaitAsync(token);
    if(Response!=null)await Response(key);
    if(!Source.TryGetValue(key,out byte[] bytes))return new(HttpStatusCode.NotFound);
+   if(Override?.Invoke(key,bytes) is {} response)return response;
    return new(HttpStatusCode.OK){Content=new ByteArrayContent(bytes)};
   }
  }
@@ -79,7 +92,7 @@ namespace LilyMod {
   }
   static void ColdState(){
    ImageCorrupted=false;plateStamps.Clear();DisplayRoots.Clear();
-   ImageRoot=null;CoreRoot=null;CoreReady=false;PendingImageReload=false;lastGood="";
+   ImageRoot=null;CoreRoot=null;CoreReady=false;PendingImageReload=false;lastGood="";confirmedThisRun=false;
    Display.Queue.Clear();Display.Visible.Clear();ImagePatch.Reset();NativeUiPatch.Last="";
   }
   static string StatusName(string name)=>name=="core"?CoreRoot:name=="images"?ImageRoot:Display.Visible.GetValueOrDefault(name).ValueKind==JsonValueKind.Object?Display.Visible[name].GetProperty("test").GetString():null;
@@ -439,7 +452,7 @@ namespace LilyMod {
    File.WriteAllBytes(path,bad[..30]);ColdState();Restore();
    Check("short-plate-rejected",StatusName("gacha")==null);
    Check("short-plate-repair",await Sync()&&Verified(path,key));
-   PngChecks=0;Now=Now.AddMinutes(20);
+   PngChecks=0;Now=Now+1200000L;
    Check("unchanged-20-minute-zero-png-hashes",await Sync()&&PngChecks==0,"checks="+PngChecks);
    var broken=(byte[])Png1.Clone();broken[43]^=1;
    File.WriteAllBytes(Png(Sha(Png1)),broken);
@@ -464,23 +477,242 @@ namespace LilyMod {
    Check("gc-keeps-active-and-previous",retained.All(File.Exists));
    Check("gc-removes-only-old-orphans",!File.Exists(path)&&!File.Exists(orphan)&&File.Exists(fresh));
   }
+  static bool PhaseIs(string value)=>JsonNode.Parse(File.ReadAllBytes(Path.Combine(RootDir,"translation-status.json")))["phase"].ToString()==value;
+  static async Task Transfers(){
+   foreach(string mode in new[]{"disconnect","idle","slow","503","404","digest","move","repeated"}){
+    Start("transfer-"+mode);Host("A");await Sync();
+    string old=CoreRoot;
+    Host("B");
+    Modify(CoreFiles[1],"{\"name\":\"B\"}"u8.ToArray());
+    Modify(CoreFiles[2],"{\"/a\":{\"x\":{\"y\":\"b\"}}}"u8.ToArray());
+    int calls=0,ui=0;
+    Override=(k,b)=>{
+     if(k==CoreFiles[0])ui++;
+     if(k!=CoreFiles[2])return null;
+     if(++calls>1 && mode!="repeated")return null;
+     if(mode=="move")return null;
+     if(mode=="503")return new(HttpStatusCode.ServiceUnavailable);
+     if(mode=="404")return new(HttpStatusCode.NotFound);
+     if(mode=="digest")return new(HttpStatusCode.OK){Content=new ByteArrayContent("bad"u8.ToArray())};
+     return new(HttpStatusCode.OK){Content=new StreamContent(new BodyFault(b,mode=="repeated"?"disconnect":mode))};
+    };
+    if(mode=="move")BeforeMove=path=>{if(path.EndsWith("api_dict.json"))throw new IOException("test storage");};
+    bool ok=await Sync();
+    bool immediate=mode is "disconnect" or "idle" or "slow" or "503";
+    int expected=mode is "disconnect" or "idle" or "503" or "repeated"?2:1;
+    Check("transfer-"+mode,calls==expected && ui==1 && ok==immediate &&
+      (ok?CoreRoot!=old && NativeUiPatch.Last=="current":
+          CoreRoot==old && StatusName("news")=="B" && PhaseIs("partial") &&
+          SyncCaption==(mode=="move"?"번역 저장 실패":mode=="repeated"?"번역 일부 갱신":"번역 자료 확인 필요")),
+      $"calls={calls} ui={ui} status={NativeUiPatch.Last}");
+    BeforeMove=null;Override=null;
+    if(!ok){
+     Response=k=>{if(k==CoreFiles[0]||k==CoreFiles[1])throw new Exception("duplicate fetch");return Task.CompletedTask;};
+     Check("resume-"+mode,await Sync() && CoreRoot!=old && SyncCaption=="번역 최신 상태");
+     Response=null;
+    }
+   }
+   string path="translations/ko/scenarios/test.json";
+   var data=Source[path]="{\"story\":\"reading\"}"u8.ToArray();
+   int tries=0;
+   Override=(k,b)=>++tries==1?new(HttpStatusCode.OK){Content=new StreamContent(new BodyFault(data,"idle"))}:null;
+   Check("scenario-stalled-body",(await Download(path,Sha(data),CancellationToken.None)).SequenceEqual(data)&&tries==2);
+   tries=0;
+   using(var cancel=new CancellationTokenSource(45)){
+    try{await Download(path,Sha(data),cancel.Token);Check("cancel-without-retry",false);}
+    catch(OperationCanceledException){Check("cancel-without-retry",tries==1);}
+   }
+   Override=null;
+   var counters=new ConcurrentDictionary<string,int>();
+   int running=0,peak=0;
+   Response=async k=>{
+    if(counters.AddOrUpdate(k,1,(_,n)=>n+1)==1)throw new IOException();
+    int count=Interlocked.Increment(ref running);
+    lock(counters)peak=Math.Max(peak,count);
+    await Task.Delay(45);Interlocked.Decrement(ref running);
+   };
+   await Task.WhenAll(Enumerable.Range(1,6).Select(i=>{
+    string k="translations/ko/images/batch"+i+".png";Source[k]=Png1;
+    return Download(k,Sha(Png1),CancellationToken.None);
+   }));
+   Response=null;
+   Check("transfer-bounded-retries",peak<=2 && counters.Values.All(n=>n==2) && ImageRetries.CurrentCount==2,"peak="+peak);
+  }
   static async Task Retry(){
    Start("clock");Requests=Delays=0;
    Pause=new(TaskCreationOptions.RunContinuationsAsynchronously);
    var pending=SyncWithRetryAsync();
    await SyncWithRetryAsync();Check("no-duplicate-sync",Requests==1);
    Pause.SetResult();await pending;Check("retry-count",Requests==4&&Delays==3);
-   Requests=Delays=0;nextSync=Now.AddMinutes(20);Now=Now.AddMinutes(19);
+   Requests=Delays=0;nextSync=Now+1200000L;Now=Now+1140000L;
    TickSync();await Task.Delay(40);Check("no-early-sync",Requests==0);
-   Now=Now.AddMinutes(1);TickSync();
+   Now=Now+60000L;TickSync();
    for(int i=0;i<100 && (Requests<4||_syncRunning!=0);i++)await Task.Delay(10);
-   Check("periodic-20-min",Requests==4&&Delays==3&&nextSync==Now.AddMinutes(20));
+   Check("periodic-20-min",Requests==4&&Delays==3&&nextSync==Now+1200000L);
+  }
+  static async Task ReleaseChecks(){
+   Start("final-sync");Host("A");await Sync();
+   string Reason()=>JsonNode.Parse(File.ReadAllBytes(Path.Combine(RootDir,"translation-status.json")))["reason"]?.ToString();
+   async Task Period(){
+    TickSync();
+    for(int i=0;i<1500&&(Requests==0||_syncRunning!=0);i++){MainStep();Display.Tick();await Task.Delay(2);}
+   }
+   var a=CoreRoot;
+   foreach(string state in new[]{"missing","corrupt"}){
+    var ptr=Pointer("core","previous");
+    if(state=="corrupt")File.WriteAllText(ptr,"");
+    var orphan=Path.Combine(Sets,"core-"+new string('d',64));
+    var done=Path.Combine(Sets,"core-"+new string('e',64));
+    var stale=Path.Combine(orphan,UiRel);
+    var safe=Path.Combine(done,UiRel);
+    AtomicWriteBytes(stale,Source[UiRel]);AtomicWriteBytes(safe,Source[UiRel]);
+    AtomicWriteBytes(Path.Combine(done,"manifest.json"),Source["manifest.json"]);
+    var past=DateTime.UtcNow.AddDays(-3);
+    foreach(var p in new[]{stale,safe})File.SetLastWriteTimeUtc(p,past);
+    foreach(var p in new[]{orphan,done})Directory.SetLastWriteTimeUtc(p,past);
+    TrimCompletedSets();
+    Check("gc-"+state+"-previous",!File.Exists(stale)&&File.Exists(safe)&&File.Exists(Path.Combine(a,UiRel))&&Resolve("core","active")==a);
+   }
+   Now=0;nextSync=long.MinValue;Requests=Delays=0;
+   var m=JsonNode.Parse(Source["manifest.json"]);m["schema"]=2;
+   Source["manifest.json"]=Encoding.UTF8.GetBytes(m.ToJsonString());
+   await Period();
+   Check("new-schema-first-tick",Requests==1&&Delays==0&&nextSync==1200000L&&NativeUiPatch.Last!="current"&&Reason()=="schema"&&SyncCaption=="모드 업데이트 필요"&&CoreRoot==a);
+   Host("A");Requests=0;Now=1199999;TickSync();await Task.Delay(10);
+   Check("schema-no-early-retry",Requests==0);
+   Now++;await Period();
+   Check("rollback-periodic-recovery",Requests==1&&NativeUiPatch.Last=="current"&&Reason()==null);
+   Modify(Rel("gacha"),"{\"schema\":3,\"enabled\":false}"u8.ToArray());
+   Requests=Delays=0;await SyncWithRetryAsync();
+   Check("display-new-schema",Requests==1&&Delays==0&&Reason()=="schema"&&NativeUiPatch.Last!="current"&&StatusName("gacha")=="A");
+   Host("A");await Sync();Requests=Delays=0;
+   Source["manifest.json"]="{"u8.ToArray();await SyncWithRetryAsync();
+   Check("malformed-200-receipt",Requests==4&&Delays==3&&Reason()=="invalid"&&NativeUiPatch.Last!="current"&&CoreRoot==a);
+   Host("A");await Sync();
+   Response=k=>throw new HttpRequestException(HttpRequestError.SecureConnectionError,"test",new IOException("nested",new System.Security.Authentication.AuthenticationException()));
+   Check("authentication-receipt",!await Sync()&&Reason()=="authentication"&&NativeUiPatch.Last!="current"&&SyncCaption=="시간·인증서 확인");
+   Response=null;
+   foreach(var reason in new[]{"space","write"}){
+    Host("A");await Sync();
+    Modify(UiRel,"{\"key\":\"changed\"}"u8.ToArray());
+    BeforeMove=p=>{if(p.EndsWith("ui.json"))throw new IOException("test",reason=="space"?unchecked((int)0x80070070):0);};
+    Check("receipt-"+reason,!await Sync()&&Reason()==reason&&NativeUiPatch.Last!="current"&&CoreRoot==a&&PhaseIs("cached"));
+    BeforeMove=null;
+   }
+   PendingFontReload=false;Host("B");
+   Check("same-font-unchanged",await Sync()&&!PendingFontReload);
+   Modify(FontRel,Source[FontRel].Append((byte)0).ToArray());
+   Check("changed-font-refresh",await Sync()&&PendingFontReload);
+  }
+  static async Task Stability() {
+   Start("receipt");Host("A");await Sync();
+   string file=Path.Combine(RootDir,"translation-status.json");
+   string Phase()=>JsonNode.Parse(File.ReadAllText(Path.Combine(RootDir,"translation-status.json")))["phase"].ToString();
+   var prior=File.ReadAllText(file);
+   Response=k=>throw new HttpRequestException(HttpRequestError.NameResolutionError,"offline");
+   Pause=new(TaskCreationOptions.RunContinuationsAsynchronously);
+   var check=SyncWithRetryAsync();
+   Check("receipt-while-rechecking",NativeUiPatch.Last=="current"&&SyncCaption=="번역 업데이트 확인 중"&&File.ReadAllText(file)==prior);
+   Pause.SetResult();await check;Pause=null;Response=null;
+   Check("offline-after-success",NativeUiPatch.Last=="current"&&Phase()=="cached"&&SyncCaption=="기존 번역 사용 중");
+   var core=CoreRoot;var images=ImageRoot;
+   Host("A");Modify(UiRel,"{\"key\":\"B\"}"u8.ToArray());
+   Override=(k,b)=>k==UiRel?new(HttpStatusCode.NotFound):null;
+   Check("unchanged-is-not-partial",!await Sync()&&core==CoreRoot&&images==ImageRoot&&Phase()=="cached"&&NativeUiPatch.Last!="current");
+   Host("B");var cycle=new SyncCycle();
+   async Task<bool> Next() {
+    var t=SyncFromCdnAsync(CancellationToken.None,cycle);
+    for(int n=0;n<1000&&!t.IsCompleted;n++){MainStep();Display.Tick();await Task.Delay(2);}
+    return await t.WaitAsync(TimeSpan.FromSeconds(1));
+   }
+   Check("switched-is-partial",!await Next()&&StatusName("news")=="B"&&core==CoreRoot&&Phase()=="partial");
+   Source.TryRemove("manifest.json",out _);
+   Check("keep-partial-through-manifest-error",!await Next()&&Phase()=="partial"&&NativeUiPatch.Last!="current");
+   Override=null;Host("B");
+   Check("partial-to-current",await Next()&&NativeUiPatch.Last=="current"&&Phase()=="current");
+   Config.EnableImageTranslation=false;
+   Check("disabled-survives-sync",await Sync()&&NativeUiPatch.Last=="images disabled"&&SyncCaption=="이미지 번역 꺼짐");
+   Config.EnableImageTranslation=true;
+   Check("enabled-again",await Sync()&&NativeUiPatch.Last=="current");
+   prior=File.ReadAllText(file);
+   Host("C");var requests=new List<string>();
+   Response=k=>{requests.Add(k);if(k==UiRel)InFlight.Cancel();return Task.CompletedTask;};
+   Check("shutdown-no-status-write",!await Sync()&&File.ReadAllText(file)==prior&&NativeUiPatch.Last=="current"
+    &&requests.SequenceEqual(new[]{"manifest.json",UiRel}));
+   Response=null;Host("B");
+   Pause=new(TaskCreationOptions.RunContinuationsAsynchronously);
+   Limit=TimeSpan.FromMilliseconds(60);Requests=Delays=0;
+   await SyncWithRetryAsync();
+   Check("internal-deadline-keeps-outer-loop",Requests==4&&Delays==3&&Phase()=="cached"&&NativeUiPatch.Last=="current");
+   Limit=TimeSpan.FromMinutes(8);Pause=null;
+   Start("empty-offline");Response=k=>throw new HttpRequestException(HttpRequestError.NameResolutionError,"offline");await SyncWithRetryAsync();Response=null;
+   Check("first-offline-no-cache",Phase()=="deferred"&&SyncCaption=="네트워크 연결 대기"&&NativeUiPatch.Last!="current");
+
+   Start("stale-core");Host("A");await Sync();var first=CoreRoot;
+   Host("B");Modify(CoreFiles[2],"{\"/a\":{\"x\":{\"y\":\"b\"}}}"u8.ToArray());
+   var incomplete=CoreDir(Manifest(Encoding.UTF8.GetString(Source["manifest.json"])));
+   Override=(k,b)=>k==CoreFiles[2]?new(HttpStatusCode.NotFound):null;
+   await Sync();Override=null;
+   string saved=Path.Combine(incomplete,UiRel);
+   Host("C");await Sync();
+   Check("keep-recent-incomplete",File.Exists(saved)&&!File.Exists(Path.Combine(incomplete,"manifest.json")));
+   var old=DateTime.UtcNow.AddDays(-3);
+   Directory.SetLastWriteTimeUtc(incomplete,old);TrimCompletedSets();
+   Check("keep-recent-content",File.Exists(saved));
+   var unknown=Path.Combine(incomplete,"other");
+   File.WriteAllText(unknown,"keep");
+   foreach(var path in Directory.EnumerateFiles(incomplete,"*",SearchOption.AllDirectories))File.SetLastWriteTimeUtc(path,old);
+   Directory.SetLastWriteTimeUtc(incomplete,old);
+   TrimCompletedSets();
+   Check("remove-stale-core-only",!File.Exists(saved)&&File.Exists(unknown)&&File.Exists(Path.Combine(first,UiRel))&&File.Exists(Path.Combine(CoreRoot,UiRel)));
+   var socket=new System.Net.Sockets.SocketException((int)System.Net.Sockets.SocketError.ConnectionReset);
+   HttpRequestException Tls(Exception e)=>new(HttpRequestError.SecureConnectionError,"test",e);
+   var auth=new System.Security.Authentication.AuthenticationException("test",socket);
+   Check("tls-io-and-reset",Transient(Tls(new IOException()))&&Transient(Tls(socket))&&Transient(Tls(new IOException("nested",socket))));
+   Check("no-retry-authentication",!Transient(Tls(auth))&&!Transient(Tls(new IOException("nested",auth)))&&!Transient(new IOException("outer",auth))&&!Transient(Tls(null)));
+   int tries=0;
+   Response=k=>{if(++tries==1)throw Tls(new IOException());return Task.CompletedTask;};
+   Check("tls-io-recovery",(await Download(UiRel,Sha(Source[UiRel]),default)).SequenceEqual(Source[UiRel])&&tries==2);
+   tries=0;Response=k=>{tries++;throw Tls(new IOException("nested",auth));};
+   try{await Download(UiRel,Sha(Source[UiRel]),default);Check("tls-refuse-auth",false);}
+   catch(HttpRequestException){Check("tls-refuse-auth",tries==1);}
+   Response=null;
+   Check("bounded-capacity",InitialCapacity(10649821,32<<20)==10649821&&InitialCapacity(20<<20,32<<20)==0&&
+     InitialCapacity(null,32<<20)==0&&InitialCapacity(3000000,2<<20)==0&&InitialCapacity(-1,2<<20)==0);
+   using(var ms=new MemoryStream(4)){
+    ms.Write(new byte[]{1,2,3});Check("no-padding",ExactBytes(ms).SequenceEqual(new byte[]{1,2,3}));
+    ms.WriteByte(4);Check("exact-array-reused",ReferenceEquals(ms.GetBuffer(),ExactBytes(ms)));
+   }
+   using(var ms=new MemoryStream(new byte[]{1,2,3},1,2,false,true))
+    Check("offset-copy",ExactBytes(ms).SequenceEqual(new byte[]{2,3}));
+   Start("interactive");var hits=new ConcurrentDictionary<string,int>();
+   var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+   var occupied=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+   using var limit=new CancellationTokenSource(TimeSpan.FromSeconds(8));
+   int busy=0;
+   Response=async k=>{
+    if(hits.AddOrUpdate(k,1,(_,n)=>n+1)==1)throw new IOException();
+    if(k.EndsWith(".png")){
+     if(Interlocked.Increment(ref busy)==2)occupied.TrySetResult();
+     await release.Task.WaitAsync(limit.Token);
+    }
+   };
+   Task<byte[]> Get(string p){Source[p]=Png1;return Download(p,Sha(Png1),limit.Token);}
+   var bulk=Task.WhenAll(Get("img1.png"),Get("img2.png"));
+   try{
+    await occupied.Task.WaitAsync(limit.Token);
+    var story=Get("translations/ko/scenarios/scene.json");
+    var dict=Get(UiRel);
+    await Task.WhenAll(story,dict).WaitAsync(TimeSpan.FromSeconds(2));
+    Check("story-and-core-bypass-busy-images",ImageRetries.CurrentCount==0&&hits.Values.All(n=>n==2));
+   } finally {release.TrySetResult();await bulk;Response=null;}
+   Check("all-slots-released",StoryRetries.CurrentCount==2&&ImageRetries.CurrentCount==2);
   }
   public static async Task<int> Main(string[] args){
    try {
     PrivacyAndConfig();await PlateAndObjectChecks(args[1]);
-    await Startup();await Generations();await Damage();await Interruptions();await Retry();
-    await Boundaries();await Withdraw(args[1]);
+    await Startup();await Generations();await Damage();await Interruptions();await Transfers();await Retry();
+    await Boundaries();await Withdraw(args[1]);await Stability();await ReleaseChecks();
     if(args.Length>2) {
       Start("live");var path=Path.Combine(args[2],Catalog);
       var e=CheckedImages(File.ReadAllText(path));

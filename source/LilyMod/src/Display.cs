@@ -105,9 +105,10 @@ public static partial class LilytransStore
         plateStamps=verified;
         return repaired;
     }
-    static async Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) {
+    static async Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token,Action<Exception> recordFailure) {
         var issue="";
         foreach(var name in Features) {
+            token.ThrowIfCancellationRequested();
             if(!files.TryGetValue(Rel(name),out var hash))continue;
             try {
                 if(!ValidHash(hash))throw new InvalidDataException();
@@ -143,7 +144,7 @@ public static partial class LilytransStore
                     }
                 });
                 await change.WaitAsync().ConfigureAwait(false);
-            }catch(Exception e){issue+=" "+name+":"+e.GetType().Name;}
+            }catch(Exception e) when(!token.IsCancellationRequested){recordFailure(e);issue+=" "+name+":"+e.GetType().Name;}
         }
         return issue;
     }
@@ -177,7 +178,7 @@ internal static partial class Display
     internal static JsonElement Read(string name,byte[] bytes) {
         using var doc=JsonDocument.Parse(bytes,new JsonDocumentOptions{AllowDuplicateProperties=false});
         var d=doc.RootElement;
-        if(d.GetProperty("schema").GetInt32()!=(name=="gacha"?2:1))throw new InvalidDataException();
+        LilytransStore.RequireSchema(d,name=="gacha"?2:1);
         if(On(d))switch(name){
             case "fortune":
                 var meta=d.GetProperty("pages");

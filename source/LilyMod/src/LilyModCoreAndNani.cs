@@ -11,7 +11,7 @@ namespace LilyMod
 {
     public class LilyModCore : MelonMod
     {
-        internal const string ModVersion="0.7.5";
+        internal const string ModVersion="0.7.6";
         internal static MelonLogger.Instance Log;
         private int _frameCounter;
         private int _configPollCounter;

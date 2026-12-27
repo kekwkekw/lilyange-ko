@@ -185,7 +185,7 @@ namespace LilyMod {
     private static string Rel(string name)=>"translations/ko/display/"+name+".json";
     private static bool EnabledDisplay(JsonElement data)=>false;
     private static void RestoreDisplay(bool local) {}
-    private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token) => Task.FromResult("");
+    private static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token,Action<Exception> recordFailure) => Task.FromResult("");
  }
 }
 
