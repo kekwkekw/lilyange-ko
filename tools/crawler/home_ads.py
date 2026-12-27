@@ -121,6 +121,12 @@ def audit(root, out, snapshot, inventory=(), *, now=None, png_dir=None):
         issues.append("no_home_index")
     elif not timedelta(minutes=-5) <= now - timestamp(stamp) <= timedelta(hours=24):
         issues.append("renew_home_index")
+    else:
+        local = now.astimezone(timezone(timedelta(hours=9)))
+        for hour in (0, 5, 12):
+            boundary = local.replace(hour=hour, minute=0, second=0, microsecond=0)
+            if timestamp(stamp) < boundary <= local:
+                issues.append(f"home_predates_{hour:02d}_kst")
     if snapshot["invalid"] or snapshot["missing_fields"] or (stamp and not snapshot["slots"]):
         issues.append("incomplete_home_input")
     bindings = {}

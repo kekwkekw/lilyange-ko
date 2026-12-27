@@ -18,7 +18,8 @@ DETAIL = "/total_war_detail"
 SPECIAL = "/event_quest_special"
 MISSIONS = "/mission_index"
 EXCHANGE = "/exchange_index"
-ROUTES = {LOBBY, MAIN, WAR, DETAIL, SPECIAL, MISSIONS, EXCHANGE}
+QUEST_DETAIL = "/quest_detail"
+ROUTES = {LOBBY, MAIN, WAR, DETAIL, QUEST_DETAIL, SPECIAL, MISSIONS, EXCHANGE}
 STATIC = "https://lilyange.webaccel.saikyo.biz/img/"
 
 
@@ -92,7 +93,7 @@ def _project(cap):
         stages = records(x.get("quest_list"))
         event_ids = {num(y.get("quest_id")) for y in stages if num(y.get("quest_id"))}
         q = num(sel.get("quest_id")) or (next(iter(event_ids)) if len(event_ids) == 1 else 0)
-        if not q or (ep == WAR and event_ids - {q}):
+        if not q or event_ids - {q}:
             raise ValueError("Unbound event index")
         help_list = p.get("help") or []
         if isinstance(help_list, str):
@@ -107,6 +108,18 @@ def _project(cap):
         if ep == WAR:
             r["stages"] = [dict(stage=num(y.get("stage_id")), difficulty=num(y.get("difficulty_id")),
                                 waves=num(y.get("battle_max_wave"))) for y in stages]
+        else:
+            r["stages"] = [dict(stage=num(y.get("stage_id")), difficulty=num(y.get("difficulty_id")),
+                                banner=image_url(y.get("banner_image_url"))) for y in stages]
+    elif ep == QUEST_DETAIL:
+        x = p["quest_detail_canvas"]["quest_detail"]
+        q, stage = num(x.get("quest_id")), num(x.get("stage_id"))
+        if not q or not stage or num(sel.get("quest_stage_id")) not in (0, stage):
+            raise ValueError("Unbound quest detail")
+        stars = records(x.get("star_mission"))
+        r.update(quest=q, stage=stage, stars=len(stars),
+                 descriptions=sum(bool(str(m.get("description") or "").strip()) for m in stars),
+                 enemies=len(records(x.get("enemy_list"))))
     elif ep == DETAIL:
         x = p["total_war_detail"]
         bosses = records(x.get("now_wave_boss"))
@@ -194,6 +207,55 @@ def _notices(files):
     return latest, items
 
 
+def route_times(obs):
+    path = obs / "inventory.json"
+    return {ep: stamp(t) for ep,t in read(path).get("latest_public_routes", {}).items()} if path.is_file() else {}
+
+
+def campaign_check(obs, files, as_of):
+    # Article dates are rescan hints, never evidence of a particular asset.
+    times = route_times(obs)
+    bonus_art = ""
+    paths = obs / "urls.jsonl"
+    if paths.is_file():
+        with paths.open("rb") as stream:
+            for line in stream:
+                item = json.loads(line)
+                if item.get("endpoint") == "/logbo_index" and "/mloginbonus/" in item.get("url", ""):
+                    bonus_art = max(bonus_art, stamp(item.get("last_seen")))
+    latest = {}
+    for path in files:
+        for detail in read(path).get("details", []):
+            a = detail.get("content") or {}
+            title = a.get("title") or ""
+            start, ident = stamp(a.get("start_date")), num(a.get("id"))
+            if not start or not ident or start > as_of:
+                continue
+            routes = set()
+            if "ログインボーナス" in title:
+                routes.add("/logbo_index")
+            if "日課パス" in title:
+                routes.add("/loginpass_index")
+            if "ガチャ" in title:
+                routes.update(("/gacha_index", "/gacha_rate"))
+            if num(a.get("type")) == 2:
+                routes.add(LOBBY)
+            if "パック" in title or "ショップ" in title:
+                routes.add("/shop_index")
+            if routes - {"/logbo_index"}:
+                routes.add("/home_index")
+            for ep in routes:
+                latest[ep] = max(latest.get(ep, ("", 0)), (start, ident))
+    checks = []
+    for ep, (start, ident) in sorted(latest.items()):
+        observed = times.get(ep, "")
+        state = "unobserved" if not observed else "predates_notice" if observed < start else "observed_after_notice"
+        if ep == "/logbo_index" and observed >= start and bonus_art < start:
+            state = "no_bonus_art_observed"
+        checks.append(dict(endpoint=ep, article=ident, published=start, last_seen=observed, state=state))
+    return checks
+
+
 def _archives(obs, prior):
     found, missing = set(), set()
     for file in [obs.parent / "images/index.json", *(f for path in map(Path, prior)
@@ -262,7 +324,9 @@ def _event(event, snapshots, seeds, seen, archived, missing):
     war = main.get("endpoint") == WAR
     if war and (not main["stages"] or not main["help"]):
         gaps.append("missing_stages_or_help")
-    if war:
+    if main and not war and not main.get("stages"):
+        gaps.append("regular_stages_unobserved")
+    if main.get("stages"):
         ids = {x["stage"] for x in main["stages"]}
         if 0 in ids or len(ids) != len(main["stages"]):
             gaps.append("ambiguous_stage_identity")
@@ -290,9 +354,16 @@ def _event(event, snapshots, seeds, seen, archived, missing):
         if not raw:
             gaps.append("mission_category_unobserved_" + str(ident))
     for stage in main.get("stages", []):
-        detail = next((r for r in reversed(after) if r["endpoint"] == DETAIL
+        detail = next((r for r in reversed(after) if r["endpoint"] == (DETAIL if war else QUEST_DETAIL)
                        and r["quest"] == q and r["stage"] == stage["stage"]), None)
-        problems = _issues_for_stage(stage, detail)
+        if war:
+            problems = _issues_for_stage(stage, detail)
+        elif not detail:
+            problems = ["quest_detail_unobserved"]
+        elif not detail["stars"] or detail["descriptions"] != detail["stars"]:
+            problems = ["star_conditions_unverified"]
+        else:
+            problems = []
         if problems:
             gaps.append("stage_" + str(stage["stage"]))
         stages.append(dict(**stage, evidence=detail, gaps=problems))
@@ -303,6 +374,7 @@ def _event(event, snapshots, seeds, seen, archived, missing):
             labels.append(dict(kind="activation_timing", phases=sorted(phases), status="inspect_composed_label"))
     for kind, url in [("banner", event["banner"]), ("lobby", event["image"]),
                       ("main", main.get("image")), ("logo", main.get("logo")),
+                      *(("stage", s.get("banner")) for s in stages),
                       *(("help", h) for h in main.get("help", []))]:
         if not url:
             if kind == "help":
@@ -327,13 +399,15 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
     if projection.get("schema") != 1:
         raise ValueError("Unsupported event projection")
     snapshots = sorted(projection["snapshots"], key=lambda r: r["at"])
-    latest, articles = _notices([*(official / "news/manifests").glob("*.json"), *map(Path, extra_news)])
+    files = [*(official / "news/manifests").glob("*.json"), *map(Path, extra_news)]
+    latest, articles = _notices(files)
     fallback = _fallback(obs) if not snapshots else {}
-    now = stamp(as_of) if as_of else max(latest, fallback.get("last_seen", ""),
-                                        max((r["at"] for r in snapshots), default=""))
+    observed = max(latest, fallback.get("last_seen", ""), max(route_times(obs).values(), default=""),
+                   max((r["at"] for r in snapshots), default=""))
+    now = stamp(as_of) if as_of else observed
     if as_of and not now:
         raise ValueError("Invalid as_of time")
-    if as_of and max(latest, max((r["at"] for r in snapshots), default="")) > now:
+    if as_of and observed > now:
         raise ValueError("Use snapshots collected on or before as_of")
     lobby = next((r for r in reversed(snapshots) if r["endpoint"] == LOBBY), {})
     lobby_at = lobby.get("at", "")
@@ -376,8 +450,11 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
         warnings.append("notice_after_lobby")
     if projection["issues"]:
         warnings.append("projection_incomplete")
+    checks = campaign_check(obs, files, now)
+    if any(c["state"] != "observed_after_notice" for c in checks):
+        warnings.append("campaign_routes_need_review")
     refs = [x for e in events for x in e["images"]]
-    summary = dict(as_of=now, latest_news=latest, latest_lobby=lobby_at, warnings=warnings,
+    summary = dict(as_of=now, latest_news=latest, latest_lobby=lobby_at, warnings=warnings, campaign_checks=checks,
                    active_events=len(events), upcoming_events=len(upcoming),
                    seed_gaps=[x["quest"] for x in events if not x["public_seed"]],
                    route_gaps=sum(len(x["route_gaps"]) for x in events),
@@ -398,6 +475,8 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
              "등록된 URL도 실제 파일 변경과 화면 표시는 별도 확인한다.", ""]
     if fallback:
         lines.append("이전 수집본은 경로 요약이 없어 관측된 API와 이미지 주소만 별도 기록했다.")
+    for item in checks:
+        lines.append(f"- 공지 {item['article']} · {item['published']} · {item['endpoint']} · {item['state']} · {item['last_seen'] or '미관측'}")
     for n in notices:
         if n["status"] != "lobby_after_publication":
             lines.append(f"- 공지 {n['article']} · {n['published']} · {n['status']}")
@@ -407,7 +486,9 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
         lines += ["", f"## 이벤트 {e['quest']} · 그림 {e['art_id']}", "",
                   f"관측한 화면 {e['index'] or '미확인'} · 누락 의심 {e['route_gaps'] or '없음'}"]
         lines += [f"- 미션 {x['id']} · {x['count']}건" for x in e["categories"]]
-        lines += [f"- 난이도 {s['difficulty']} · 스테이지 {s['stage']} · {s['waves']}웨이브 · {s['gaps'] or '관측됨'}" for s in e["stages"]]
+        for s in e["stages"]:
+            scope = f"{s['waves']}웨이브" if "waves" in s else f"별 조건 {(s['evidence'] or {}).get('descriptions', 0)}개 확인"
+            lines.append(f"- 난이도 {s['difficulty']} · 스테이지 {s['stage']} · {scope} · {s['gaps'] or '관측됨'}")
         for row in e["composed_labels"]:
             if row["kind"] == "bonus":
                 lines.append(f"- 특효 표시 검토 · 유형 {row['bonus_type']} · 값 {row['value']} · {row['characters']}명")

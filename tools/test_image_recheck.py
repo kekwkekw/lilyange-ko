@@ -13,6 +13,18 @@ def row(**overrides):
 
 
 class RecheckTests(unittest.TestCase):
+    def test_zero_ocr_campaign_art(self):
+        for name in ("mgacha/4324/logo", "mgacha/4324/banner_logo", "mshop/shopset355.png",
+                     "mloginpass/19", "chapter/stage2191_banner"):
+            _, checks = ir.review([row(source="capture", state="check", name=name)], {})
+            self.assertIn("observed_display_reference", checks[0]["reasons"])
+        device = row(source="device", state="check", name="mloginbonus/189_001", url="")
+        _, checks = ir.review([device], {})
+        self.assertEqual(checks[0]["reasons"], ["device_display_without_url"])
+        self.assertEqual(checks[0]["urls"], [])
+        self.assertFalse(ir.review([device], {"key":"no_japanese_seen"})[1])
+        self.assertFalse(ir.review([dict(device, original_sha256="x")], {}, excluded={"x":"user"})[1])
+
     def test_approved_identity_needs_source_author_and_deployed_bytes(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

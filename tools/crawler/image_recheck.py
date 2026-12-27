@@ -12,7 +12,9 @@ import re
 
 JP = re.compile("[ぁ-ゖァ-ヺ一-鿿]")
 DISPLAY = re.compile(
-    r"^(?:help/|chapter/(?:event)?chapter[^/]*(?:mainvisual|banner|logo)|(?:landing|banner|mexchange)/)",
+    r"^(?:help/|chapter/(?:(?:event)?chapter|stage)[^/]*(?:mainvisual|banner|logo)|"
+    r"(?:landing|banner|mexchange|mloginbonus|mloginpass|news)/|mshop/shopset|"
+    r"mgacha/\d+/(?:banner(?:_logo)?|logo)(?:[._]|$))",
     re.I,
 )
 SHA = re.compile("[0-9a-f]{64}")
@@ -208,6 +210,10 @@ def review(rows, decisions, observations=(), *, excluded=None, layers=None):
             if (row.get("observed_urls") and DISPLAY.search(row["name"])
                     and decision is None and row["state"] in {"check", "archive"}):
                 reasons.append("observed_display_reference")
+            if (row["source"] == "device" and row["state"] == "check"
+                    and not decision and not row.get("approved_route")
+                    and DISPLAY.search(row["name"]) and not urls and not mapped):
+                reasons.append("device_display_without_url")
             if reasons:
                 if row.get("sprite_key_collision"):
                     reasons.append("sprite_key_collision")

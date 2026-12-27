@@ -457724,6 +457724,765 @@
       "kind": "ui",
       "entry_id": "06e6f46ccd9c0011898fbdeadc77790c8e5892bc123fc94cbd9994f175a5746a",
       "authoring_file": "authoring/ko/ui/static_ui/shared.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "88241f0ec739c9db8a0c3b4357d7d988c51c8d0ff3bc88d737f5ad1444983859",
+      "authoring_file": "authoring/ko/master/gacha/countdown_20261227.json",
+      "endpoint": "/gacha_rate",
+      "path": "m_gacha.name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "88241f0ec739c9db8a0c3b4357d7d988c51c8d0ff3bc88d737f5ad1444983859",
+      "authoring_file": "authoring/ko/master/gacha/countdown_20261227.json",
+      "endpoint": "/gacha_index",
+      "path": "gacha_canvas.gacha_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "88241f0ec739c9db8a0c3b4357d7d988c51c8d0ff3bc88d737f5ad1444983859",
+      "authoring_file": "authoring/ko/master/gacha/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fe61e7b77c892eb42db365282cf70090bef19a60ce1c831ae5da8c2c75204d8b",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json",
+      "endpoint": "/event_quest_lobby_index",
+      "path": "event_quest_lobby_canvas.chapter_list[*].chapter_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "fe61e7b77c892eb42db365282cf70090bef19a60ce1c831ae5da8c2c75204d8b",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "aff07d986744f6c2774f6ce51be70908946f0d441cc4315abbc30d452992cee1",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "aff07d986744f6c2774f6ce51be70908946f0d441cc4315abbc30d452992cee1",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "aff07d986744f6c2774f6ce51be70908946f0d441cc4315abbc30d452992cee1",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "34d8a9904dcf9625c80d1fab691304a1dd2eed2c536a93561ee828e7f017bf8b",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "34d8a9904dcf9625c80d1fab691304a1dd2eed2c536a93561ee828e7f017bf8b",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8f0489d524503eb172a83ca932bfb13d4194ce264dc04af42854deeb69c47379",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.m_shop_item_set[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "8f0489d524503eb172a83ca932bfb13d4194ce264dc04af42854deeb69c47379",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e70047524b7b7dadd85729323951901da6d216e2a246cb9fe265595b144d2093",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].shop_data.m_shop_item_set[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "e70047524b7b7dadd85729323951901da6d216e2a246cb9fe265595b144d2093",
+      "authoring_file": "authoring/ko/master/shop/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "583d2ee3bdba41ebf54f5da4712b7a04d32d1a980eee3eed3994a9a4b99fb330",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.star_mission[*].description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "583d2ee3bdba41ebf54f5da4712b7a04d32d1a980eee3eed3994a9a4b99fb330",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "16bd03903a3d5f6bf97178e2403686cc9551cc5d137a1402397eee3065d9f32e",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "16bd03903a3d5f6bf97178e2403686cc9551cc5d137a1402397eee3065d9f32e",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d0df4c5ce3edae29866b60a7f41bbba798ba65301d18006ebbf23d4aa8416412",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "046b44de3ede96eb39fdfb65b95b8bc304e812fac8fc0e7bd437a084a64bb218",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5a1d08e20fca55407a986ed99713ccdaefea1d5f5e98d7460a261b8d8d6a1a07",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e204a7175938043a41f778e5b6ed6e15738b25f4affb8daba767b6795574e18f",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "294378c64dfff2b6617299532ce3113d919972d43a847289e5fc5f325c10c358",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e1cbaff2f8a43cc1cf5ceb0c47590485f8f78d69ed0a8147af0e46c452e10407",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cbdcd6cfe3dfad55ade95cb28fcd7cb6715540e3237b5b88d3b6be75fa17d1cf",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cb3832d43619025e201bb675e059483ff4d6787fc9fb90c316b57f162d2ae79c",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "93145a1480ae39c5775c85ca3d086df326d99a3e407128b30c7215c5e109a712",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "50f3fd71894ed90475c498ecf5f14718998df2132f9f1d3d22bb84d9ff64fff0",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8ae8ecb6c443c1455782c242691979d01e02f1bc9cb3b17e1d4efe3cd7996836",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "69871820eb2df54af849d2e781c562c232933a8a8388baf3c7c025f565f06902",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "eefa3c2232488ed77bf6a74dc0b2f1248c4342a073cbf48242dbc77702a52e43",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "df4e00a721144da631bd232286cc0fb0f4731a65a234a33ac0c3034c2c1c4587",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ff7dfbc8c4857cd550a10ce35bdc08d75ce1d3ec536aaa02d62e3602ca4a1651",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ec033c20914885b3b16dff2a5a7d03ab272ac1849d5ad5adfac537136bd3ab99",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "340c60760635f4288dfaeab183901a243ab55692edcb71589b0617e91d08723a",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "577c365080081dcd717875558852c85a0ded7dceebea812286beaede89bf1993",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "56b8b5c121a24a410e14fcb49edfba19eed1241263c2cd98d1672254d0832705",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8522e139b2e411bde0c8b37b0b11f84b4f75b4f1b8546039e8e1ae7229b7a67d",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8be15c19f7fae24019fbacd1dcc2ec7e58c24ab48ed849ab5a664f57ce67c1c2",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "16d85d8635bdc5730d3ecda00640a0fca7862defbcac0dac18f2750cd834bde5",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set2.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8ad434a476823cb672ad7d03707b3bb2e1c408b350b37af54c64c8c6ba65ed3e",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "8ad434a476823cb672ad7d03707b3bb2e1c408b350b37af54c64c8c6ba65ed3e",
+      "authoring_file": "authoring/ko/master/quests/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "61ccb24660e5a1ebfa8481548bf43a9e54c05fb9b9dd60c682b7e10372f78ed9",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7b87ccde883cc629fecce8e0b45dba3386e7a8f560e5fc2417e57aad5bfe258a",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b04bcba28709147eed59d5c6d050e27d19b0539b123043d699053bdbae977705",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0e9fc81a3496a8c3dc2ddad0c5ab14a9b9ae6f693f8919bcb7dcf276b846035c",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "908edf1362524c06aa792ac0f371e26416ece4e4cf1ca3ba203cd30b6b7ce8bc",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7bcfe4fcad34f08aaa446a90e83aff4493e3e42e25e5df093ec1085674d038a4",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a4fc05cc7d647442dd5dc7aaf73d1746412e90d53e880db6085633c3fc71a0f5",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "26a7bdb1c5c00794caec96c337a6e423c9ffa936e409fb600e16ab273cb1eb6b",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8b09f1c53ef43f50d1854062c4bac28c63cf21fdd8e9ce87d5fac924b930777c",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5336f0630427b2f36c27b4ba86f108f05a073f1926eaee32a6228681571614a9",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4a16abbeed37e39f94578ce1b38c005e1b35a1295836235f4f65bed859f3da00",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d61e8367ae240a627a0f32a7f618453b2459c96e0af9b4196eebc6f05ccb0cb7",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "78babd6cd319e8dcfc278e31c33d2da18d379a90b4c7039a18a96a3148afd437",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "964ff8d25c79dc2e97c8ca9dd57d0bf856396716d319dd88284ea74a43d42476",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c6acc75d3f3ae93bf43d0c0cb1878273aecfac6d4e2311fe88c5299884a9e48f",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3f7f1bc9da275157bddf32ce469bc2f06d7348a6d01dd8e97cfd51c63db572ef",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5894ef7c45fee680fc891c18ae965fff545f3ae130b1af057e31dffcf8df3504",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e7f5be383a891db1e40a2fa926985b0b5d04680e7ba5779e55f89b7aa2a706f2",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a51f5b787639ecf61bb73fdde101395c80eb218be0a64c04e42c35024b2ee13a",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8d563e7526cfb67f341eebec3996ab885115b503b8bfba8ff55fe890a578ac37",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fe754eef4e5fc33a839afcb4a40d16c2ea3c51eb5d1e0d27a73b7e72b6a2909e",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2f27fc789056f696a32754b742d8fd40756a256e1ca7fe0bc159aa091d13c54c",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6d3c66f90f2b5e132c7be1078a16136411ba5796bf649dd576da1a8dae45a9e6",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "003d8e26aaeccc2a39ddb7b2a78f70bfdfaa1cfc489337dbab97dd455dc76af0",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8da566dfd16743726279117eae59854f5de10d62796bbfab0fe4457ba4ba0d38",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "df576ffd49a3eeac8eb019429d1b3d9385c585d21fcfa2f57c48a46fca5b79ec",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "40d725fc10af1040bb0c9a8a2c6c6050747b6367c4b4e8bef4b9fb5fea4cac77",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ae1f4a2a86f7fca38ddb6b7bc92a14ffa48932e04ddae143814c6791c55e52e6",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f698df3902f7897e5b52bcce609319a549133d89f39e1ee0fd247da013da7aa1",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2278a9c2c475056789894d82a68c42c1519f775e82f76666f6b1d4c76ed1b973",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "08c6dd3bf75c26bc1d61b1bfe0ecf577bee7ed6f7429fb880b5e98f55e5644cc",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3ff24deb782c01cde4bf3efb98ca4f7aad78b99adc6ee3c6dc5376240a7ee0ae",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "ult_list[*].ability_set1.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "95f8e06861e9928755894b945dc8ed027b1ec7b47f3ceda0f8ed7f7abe169d04",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b8f935bac0b92de7f100938fc47922c67280f62ba27ca15e6b8ce1169f8f2679",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "775e305939865fbc9c2dc3a0a727487c26a2e320d31687e5572fb6f015a5a7d2",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "864fccced37721542dd559a2cd87bead7abfeb0878425f6737497d7d2935c591",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a926de40ab566c5bd53209df9c26e9a9124db94cdfcb1640e933b1591e88c084",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "91ecf15115553c10447e4fe939bc469a02eae3d513f7a4ff38df2769d5e60821",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1ddf9e5d2392199af4bc8328d6fc429bc1156b875f9c0302f8345cc7aee6808a",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5edb967a3cb4d8c4ce2697cdc724b68036a9b665e31fb5280e1f4b5344f73940",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "39de66528cc0c4fa24b9b2e0695f76a8da36d45d7abe0e39e650940ec164f02d",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5fc18ae85dd386461b97c602a3f31be48160dd59218e387e70a3455743e6df38",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a2e1257a24e768e6e93df2a7ab7aaced516c67b1eda85ecc139dab57d9b53def",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "657a66ade6dbfea39e481b4b22f72071d3cb308ba319f29f85935602aaa2ef22",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b5abf5c932c623a8d74dccd8a0a649f4523dc9e092f6e5a5e4b190024c0201e4",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.name",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "03572c45a4f199f8d89d3d680db404b3803f049d1262739cdf6980ba9be6c20e",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fc27b756f7e53a048403bbbd75047a9f2172e4830ced0cdd72dbb43eb2a5dd9c",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f3f71a0312133d017c3f9868332ea793ce51a90e947a63a3bec7151715daaf84",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ef7e456b89415b25b83bc1e1b862a3589c4ecf05680cb18abb67e0d8fbbac48b",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "bdb9f2da2879de96213a2a3b868992c76ee270d1224fb25b65dc82d46df9aae1",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e55f42f2db3eef065c9c821d28e674d9f9f9754cbd29f35c87060731bd2d924a",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5a645f0e395e18f48bd9236f5592b26d1457f12666b681f3f76d47ce276107e4",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f1969f0813b0154f6a8ef69bb6533f4fd9a4f7fde38f53b1ab02ebd466895887",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f62353fd40a64d856e55b7b64aefae0948078e884410af98a0d94d273834d4ea",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5e4c6d06a7a612e98c7bf60a13be7bee20a6ebf2066e2e94454dd0a5ab4de911",
+      "authoring_file": "authoring/ko/master/abilities/countdown_20261227.json",
+      "endpoint": "/character_ability_info",
+      "path": "passive_list[*].ability_set3.description",
+      "evidence_level": "observed"
+    },
+    {
+      "kind": "name",
+      "entry_id": "9bcc45e9b55a867849ab4c49a5a5f8024de1bbb5de3f8cbb71f994bb5769a1d2",
+      "authoring_file": "authoring/ko/names/countdown_20261227.json"
+    },
+    {
+      "kind": "name",
+      "entry_id": "221bbb9a6ead63bd632e57ddcbd023b5ff4b6d3f82fb14938841b819863e2e2c",
+      "authoring_file": "authoring/ko/names/countdown_20261227.json"
     }
   ]
 }

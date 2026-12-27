@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "fe61e7b77c892eb42db365282cf70090bef19a60ce1c831ae5da8c2c75204d8b",
+      "source_jp": "年越しカウントダウンクエスト",
+      "source_sha256": "0791a7f3bf02464dc953a0dc73e18be3da8705005770793da998a0bfaadc75ff",
+      "field_role": "chapter_name",
+      "entity_refs": [
+        "/event_quest_lobby_index/event_quest_lobby_canvas.chapter_list[*].chapter_name"
+      ],
+      "translation_ko": "연말 카운트다운 퀘스트",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "4f7dad4d55fba009087a4375b72f3de8b437c425a79cf65ac9216391f8e09fa1"
+      ],
+      "observation_refs": [
+        "0b4dfc905afc9c20a092f93d08adf1ffa24528f0f22d5de0b698b78766424514"
+      ]
+    },
+    {
+      "entry_id": "583d2ee3bdba41ebf54f5da4712b7a04d32d1a980eee3eed3994a9a4b99fb330",
+      "source_jp": "倒れた味方の数が7人以下でクリアする。",
+      "source_sha256": "69d0bb4c1afd15eab874a1fcf4b16dcb1a19568224749aae37a23bd73c807e6a",
+      "field_role": "description",
+      "entity_refs": [
+        "/quest_detail/quest_detail_canvas.quest_detail.star_mission[*].description"
+      ],
+      "translation_ko": "쓰러진 아군이 7명 이하인 상태로 클리어한다.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "7"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "db689c8b820fd312ae9bbf7aad9c223570b59b07d929213eba67392c628855f5"
+      ],
+      "observation_refs": [
+        "e41667e885c84d328da8216e83d43b510c520a5c0be747c370118187ae2042ec"
+      ]
+    },
+    {
+      "entry_id": "16bd03903a3d5f6bf97178e2403686cc9551cc5d137a1402397eee3065d9f32e",
+      "source_jp": "平和の白い鳩",
+      "source_sha256": "543a57689be127d8149a1eed199eed18cea528e549fbe39ffe21c700e88f92b8",
+      "field_role": "name",
+      "entity_refs": [
+        "/quest_detail/quest_detail_canvas.quest_detail.enemy_list[*].name"
+      ],
+      "translation_ko": "평화의 흰 비둘기",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "080926441d1702f63097564c2e6c7fad95be3f3452ac02beff96391a63e4b541"
+      ],
+      "observation_refs": [
+        "499a48ddda5f36e334e9554d0acbb083cfe880d1fa9160a95e6623224add47f5"
+      ]
+    },
+    {
+      "entry_id": "8ad434a476823cb672ad7d03707b3bb2e1c408b350b37af54c64c8c6ba65ed3e",
+      "source_jp": "平和のたいあたり",
+      "source_sha256": "bb7683f71420c81854e54d5d5e1243474dd5a813580bc4be67d3c5f84e83e2ee",
+      "field_role": "ability_name",
+      "entity_refs": [
+        "ability:19500100:1"
+      ],
+      "translation_ko": "평화의 몸통박치기",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "45c05a22798700fbe5beb9ac88f10b0c0eb3e448bccff490c56c1b9009ef2028"
+      ],
+      "observation_refs": [
+        "2556e31e0ef59852dfba783ca0248b17a1c0c33fb5872f2ed20cef6e9e45a587"
+      ]
+    }
+  ]
+}

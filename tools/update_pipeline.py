@@ -89,7 +89,7 @@ def queue(root, delta, out):
             'scenario_dispositions':dict(Counter(x['disposition'] for x in scenarios)),
             'pending_route_reasons':dict(counts)}
 
-def prepare(root, out, master=None, captures=None, gacha_captures=None):
+def prepare(root, out, master=None, captures=None, gacha_captures=None, shop_before=None, shop_after=None):
     root=root.resolve();out=out.resolve()
     if out==root or out.is_relative_to(root): raise ValueError('Run directory must be outside the checkout')
     if out.exists(): raise ValueError('Use a new run directory')
@@ -118,6 +118,8 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None):
     summary['gacha_layers'] = audit(candidate, out, dirs)
     from crawler import home_ads
     summary['home_ads'] = home_ads.audit(candidate, out, home_ads.project(dirs))
+    from crawler import shop_tiles
+    summary['shop_tiles'] = shop_tiles.audit(candidate, out, shop_tiles.project(dirs, shop_before, shop_after))
     # Generated output wins over the candidate's old runtime files.
     desired=inventory(candidate);paths={rel:candidate/rel for rel in desired}
     for p in build.rglob('*'):
@@ -172,7 +174,10 @@ def main():
     p=sub.add_parser('prepare');p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1]);p.add_argument('--out',type=Path,required=True)
     src=p.add_mutually_exclusive_group();src.add_argument('--master',type=Path);src.add_argument('--capture-dir',type=Path)
     p.add_argument('--gacha-captures',type=Path,action='append',help='Additional GPU-only capture or ready/Images directory')
+    p.add_argument('--shop-before',type=Path,help='mshop directory before visiting the limited-time tab')
+    p.add_argument('--shop-after',type=Path,help='mshop directory after the tiles load')
     p=sub.add_parser('apply');p.add_argument('--run',type=Path,required=True)
-    a=parser.parse_args();print(prepare(a.root,a.out,a.master,a.capture_dir,a.gacha_captures) if a.command=='prepare' else apply(a.run))
+    a=parser.parse_args();print(prepare(a.root,a.out,a.master,a.capture_dir,a.gacha_captures,
+                                       a.shop_before,a.shop_after) if a.command=='prepare' else apply(a.run))
 
 if __name__=='__main__':main()

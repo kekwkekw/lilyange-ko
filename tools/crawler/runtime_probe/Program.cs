@@ -25,14 +25,21 @@ namespace LilyMod {
  // The offline probe calls LoadCoreFromDir only. Fail closed if a future
  // version starts restoring Unity display assets or staging downloads here.
  public static partial class LilytransStore {
+    static readonly Dictionary<string,(string dir,JsonElement data)> DisplayRoots=new();
+    static string Rel(string name)=>throw new NotSupportedException("No display storage");
+    static bool EnabledDisplay(JsonElement data)=>throw new NotSupportedException("No display storage");
     static void RestoreDisplay(bool local)=>throw new NotSupportedException("Core probe only");
     static Task<string> StageDisplay(Dictionary<string,string> files,CancellationToken token)=>throw new NotSupportedException("Core probe only");
  }
- public class ImageEntry { public string File,Sha256; }
+ internal static class Display {
+    internal static JsonElement Read(string name,byte[] bytes)=>throw new NotSupportedException("No display storage");
+ }
+ public class ImageEntry { public string File,Sha256; public int Width,Height,Bytes; }
  public static class NativeUiPatch { public static void SyncState(string status)=>throw new NotSupportedException("No device sync"); }
  public static class LilyModCore { public const string ModVersion="offline-core-probe"; }
  public static class ImagePatch {
-    public static bool LoadFromDisk(string s)=>false;
-    public static List<ImageEntry> ParseCatalog(string json)=>throw new NotSupportedException();
+    public static bool LoadFromDisk(string s)=>throw new NotSupportedException("No Unity images");
+    public static bool LoadFromDisk(string dir,string hash,List<ImageEntry> entries)=>throw new NotSupportedException("No Unity images");
+    public static ImageEntry ParseEntry(string key,JsonElement row)=>throw new NotSupportedException("No Unity images");
  }
 }

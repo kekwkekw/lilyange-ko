@@ -60,6 +60,35 @@ class EventCoverageTests(unittest.TestCase):
         self.assertIn("lobby_predates_noon", after["summary"]["warnings"])
         self.assertIn("total_war_index_unobserved", after["active"][0]["route_gaps"])
 
+    def test_regular_stage_and_detail_are_distinct(self):
+        self.lobby([dict(self.event,chapter_sub_type=1)])
+        self.capture(ec.MAIN, {"event_quest_canvas": dict(**self.window, quest_list=[
+            dict(self.slot,banner_image_url=ec.STATIC+"chapter/stage99_banner")])})
+        event = self.audit()["active"][0]
+        self.assertIn("stage_111", event["route_gaps"])
+        self.assertIn("stage", [x["role"] for x in event["images"]])
+        self.capture(ec.QUEST_DETAIL, {"quest_detail_canvas":{"quest_detail":dict(self.slot,
+                     star_mission=[{"description":"example"}])}},selector={"quest_stage_id":111})
+        event = self.audit()["active"][0]
+        self.assertFalse(event["route_gaps"])
+        self.assertEqual(event["stages"][0]["evidence"]["descriptions"],1)
+        self.assertNotIn("example",str(event))
+
+    def test_campaign_timing_is_per_screen(self):
+        f = self.root/"news/manifests/test.json"
+        ec.store(f, {"details":[{"content":dict(id=i,title=t,start_date="2026-02-01 05:00:00")}
+                    for i,t in enumerate(["ガチャ","ログインボーナス","日課パス"],1)]})
+        ec.store(self.obs/"inventory.json", {"latest_public_routes":{
+            "/home_index":"2026-01-31T15:23:00Z", "/gacha_index":"2026-02-01T01:00:00Z",
+            "/logbo_index":"2026-02-01T01:00:00Z"}})
+        checks = {r["endpoint"]:r["state"] for r in ec.campaign_check(
+                  self.obs,[f],ec.stamp("2026-02-01 12:00:00"))}
+        self.assertEqual(checks["/home_index"],"predates_notice")
+        self.assertEqual(checks["/gacha_index"],"observed_after_notice")
+        self.assertEqual(checks["/gacha_rate"],"unobserved")
+        self.assertEqual(checks["/logbo_index"],"no_bonus_art_observed")
+        self.assertEqual(checks["/loginpass_index"],"unobserved")
+
     def test_reused_art_and_no_payload_leak(self):
         self.lobby()
         ec.store(self.root / "all.json", [{"source": "archive", "file": "img.png", "url": self.banner}])

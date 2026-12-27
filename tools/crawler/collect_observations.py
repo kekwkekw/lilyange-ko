@@ -7,6 +7,7 @@ from auth_assets import contract as c, pipeline as pipe
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from crawler.field_policy import private_path
+from crawler.event_coverage import stamp
 
 
 def private(ep, path):
@@ -36,6 +37,7 @@ def run(dirs, out):
     urls = {}
     stats = Counter()
     ep = Counter()
+    latest = {}
     schema = {}
     dates = Counter()
     seen = set()
@@ -78,6 +80,10 @@ def run(dirs, out):
             if private(endpoint, ""):
                 stats["private_endpoints"] += 1
                 continue
+            if endpoint in {"/home_index", "/gacha_index", "/gacha_rate", "/loginpass_index",
+                            "/logbo_index", "/shop_index", "/event_quest_lobby_index"}:
+                if when := stamp(ts):
+                    latest[endpoint] = max(when, latest.get(endpoint, ""))
             records, assets = pipe.normalize_capture(cap, schema_acc=schema)
             for a in assets:
                 path = re.sub(r"\[\d+\]", "[*]", a["json_path"]).removeprefix("$.")
@@ -149,7 +155,7 @@ def run(dirs, out):
                 fp.write(json.dumps(val, ensure_ascii=False) + "\n")
     (out / "inventory.json").write_text(
         json.dumps(
-            dict(stats=stats, dates=dates, endpoints=ep, rejected=rejected), indent=2
+            dict(stats=stats, dates=dates, endpoints=ep, latest_public_routes=latest, rejected=rejected), indent=2
         ),
         encoding="utf-8",
     )

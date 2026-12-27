@@ -1,5 +1,29 @@
 # Authenticated collection → authoring reuse
 
+## 시간차가 있는 행사
+
+1. 새 공지와 수집 시각을 KST로 대조한다. 홈 수집이 하루 이내여도 자정, 05시, 정오를 넘겼으면 `home_predates_*_kst`를 확인한다. 정기 시각은 재점검 신호다. 실제 행사별 일정은 공지 본문을 우선한다.
+2. `event_coverage.json`의 `campaign_checks`는 공지 종류와 제목에 따라 필요한 화면별 마지막 수집을 비교한다. `observed_after_notice`는 시각만 확인한다. 동일 ID나 실제 표시 일치까지 보증하지 않는다. 예전 자료에 시각이 없으면 미확인으로 둔다.
+3. 당일 최초 접속 전에 수집을 준비한다. 로그인 보너스가 다시 나오지 않으면 이미 저장된 게임 이미지 캐시의 `mloginbonus`도 `--device-images`에 포함한다. `device_display_without_url`은 원본 후보로만 보존하고 캐시명에서 배포 URL을 만들지 않는다.
+4. 홈, 일일 패스, 상점, 이벤트 목록과 각 개방 스테이지의 상세를 확인한다. 일반 퀘스트도 `/quest_detail`의 별 조건과 적 정보를 따로 본다. 개방 예정 스테이지는 다음 개방일에 다시 수집한다.
+5. 가챠 목록과 상세는 둘 다 필요하다. `banner`가 빈 바탕일 수 있다. `logo`, `banner_logo`, `gacha_img`는 별도 확인한다. 동일한 픽셀의 홈 광고가 있어도 두 경로를 유지한다. OCR 결과가 비어도 `06_review`, `08_gacha_layers`, `missing_references.jsonl`을 확인한다. 원본 미확보, 글자 없음, 기존 제외는 구분한다.
+
+## 기간 한정 상점 이미지
+
+1. 매 갱신 때 상점 진입 전 게임의 `assets/res/img/mshop`을 별도 폴더에 복사한다. 기간 한정 탭에서 아래까지 스크롤해 타일이 로드된 뒤 다시 복사한다. 상품 구매·무료 수령은 하지 않는다. 일일 패스의 `/loginpass_index`만 있으면 상점은 미확인이다.
+2. PC 전체 수집은 `refresh_translation.py collect`에 `--shop-before <진입 전 mshop> --device-images <진입 후 img>`를 준다. `obs/shop_input.json`에 공개 경로와 대조용 해시를 고정한다. 수집 단계는 최신 유효 `/shop_index`의 상품 이미지와 캐시 신규·변경 후보를 함께 받아 일반 이미지 파이프라인으로 보낸다. replay는 저장한 자료만 읽는다. 이전 자료에 스냅샷이 없으면 미확인 경고를 유지한다.
+3. `ready/COVERAGE.json` 및 `ready/Images/SUMMARY.json`의 `shop_tiles.requires_followup`, `shop_tiles.json`과 `shop_pending.jsonl`을 함께 본다. 캐시명에서 파생한 주소는 수집 후보로만 사용한다. 파일명 뒤 숫자는 캐시 변형이며 상품 ID에 합치지 않는다. 동일 URL도 다시 받고 원본 교체 여부를 비교한다. 제외 이력을 적용하며 자동 게시하지 않는다.
+4. 별도 조사나 빠른 차분 수집에도 아래 절차를 포함한다. `update_pipeline.py prepare`는 `--shop-before`와 `--shop-after`에 각각 mshop 폴더를 받으며 다운로드 없이 목록만 만든다. 아래 명령의 `observed_images.py`는 PC 전용이다. 기존 전체 인벤토리를 덮어쓰지 않도록 별도 출력 폴더를 쓴다.
+
+```powershell
+$probe = @('--root', $cdn, '--capture-dir', $captures, '--before', $before, '--after', $after, '--out', $out)
+python tools/crawler/shop_tiles.py @probe
+python tools/crawler/observed_images.py "$out/shop_images" "$out/shop_urls.jsonl" --online --workers 2
+python tools/crawler/shop_tiles.py @probe --inventory "$out/shop_images/index.json" --cache-png "$run/local/extra/shop_cache_png.json"
+```
+
+PC 전용 `extra_images.py`는 상점 캐시 파일 해시와 추출한 PNG 해시를 연결한 `shop_cache_png.json`을 만든다. 같은 수집 회차의 자료가 없으면 `--cache-png`를 생략한다. 기기 파일과 원본이 직접 일치하지 않아 대조 자료가 필요한 `cache_unverified`와 양쪽 PNG가 다른 `cache_mismatch`를 구분한다.
+
 ## 홈 광고는 매 갱신 때 따로 확인
 
 홈에 정상 접속한 뒤 새 `/home_index` 수집 시각을 확인한다. 단말에서 같은 응답 본문은 이전 파일을 재사용할 수 있다. 기기 파일을 오늘 복사해도 새 응답을 확보했다고 볼 수 없다. 홈 방문이나 공개 카탈로그만으로는 최신 광고를 보장하지 않는다.

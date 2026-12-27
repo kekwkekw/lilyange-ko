@@ -54,6 +54,15 @@ class HomeTest(unittest.TestCase):
         self.capture(day=23)
         self.assertIn("renew_home_index",self.audit()["input_issues"])
 
+    def test_same_day_rollover_without_24h_gap(self):
+        self.capture()
+        snapshot = h.project([self.root])
+        snapshot["captured_at_utc"] = "2026-12-26T15:23:10Z"
+        issues = h.audit(self.root,self.out,snapshot,now=NOW)["input_issues"]
+        self.assertEqual(issues, ["home_predates_05_kst", "home_predates_12_kst"])
+        snapshot["captured_at_utc"] = NOW.isoformat()
+        self.assertFalse(h.audit(self.root,self.out,snapshot,now=NOW)["input_issues"])
+
     def test_selection_hash_mismatch(self):
         file=self.capture()
         (self.root/"latest_input.json").write_text(json.dumps({"sha256":{file.name:"bad"}}))
