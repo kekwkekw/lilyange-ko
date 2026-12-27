@@ -7,9 +7,10 @@
 번역 데이터만 갱신하는 경우에는 아래 모드 출시 절차를 생략한다. 모드 정식 출시 때는 **소스 공개와 설치용 ZIP 공개를 각각 확인**한다.
 
 1. `lilyange-ko`의 검증된 소스 커밋과 `LilyMod-Android-ko-v<버전>` 태그의 실제 커밋을 대조한다. 기존 태그를 다른 커밋으로 옮기지 않는다. 배포 이력의 `sourceBase`, `sourceFile`, `sourceSha256`을 확인하고 소스 ZIP이 의도한 공개 파일로만 구성됐는지 검사한다.
-2. 이 저장소에 `gh release create <태그> <소스-ZIP> --repo kekwkekw/lilyange-ko --verify-tag --latest --notes-file <릴리스-노트>`로 정식 소스 릴리스를 만든다. Git 태그만으로 완료 처리하지 않는다. 노트에는 소스 범위, 설치 안내와 패치기 링크를 넣는다. GitHub 자동 압축본과 직접 첨부한 `LilyMod-<버전>-source.zip`을 구분한다.
-3. 현재 KoPatcher가 사용하는 설치용 ZIP은 [패치기 배포 절차](https://github.com/kekwkekw/kopatcher/blob/main/RELEASES_KO.md)에 따라 `kekwkekw/kopatcher`에 같은 태그명으로 **`--latest=false`** 를 명시해 게시한다. 게시 전후 패치기 Latest가 정식 APK를 제공하는지 확인한다. 기존 태그나 자산이 있으면 버전과 해시부터 대조하고 덮어쓰지 않는다.
-4. 게임 저장소의 정식 소스 릴리스, 패치기 저장소의 모드 릴리스, 패치기 최신 APK를 각각 조회한다. 공개 상태·실제 파일명·크기·SHA-256을 확인한 뒤 서명된 게임별 목록과 배포 이력을 갱신한다. 게시 후 두 저장소의 Latest 대상, 목록의 버전·순번, 두 릴리스 주소와 해시를 기록한다. 기존 릴리스의 소스 첨부나 Latest 표시만 복구할 때는 앱·모드·목록·CDN을 다시 배포하지 않는다.
+2. B안 전환 승인을 받은 뒤에는 이 저장소의 같은 태그에 소스 ZIP과 설치용 `LilyMod-Android-ko-v<버전>.zip`을 함께 둔다. 정식 릴리스 생성 시 `gh release create <태그> <소스-ZIP> <설치-ZIP> --repo kekwkekw/lilyange-ko --verify-tag --latest --notes-file <릴리스-노트>`를 사용한다. 시험판은 Latest에 지정하지 않는다. GitHub 자동 압축본과 `LilyMod-<버전>-source.zip`은 설치 파일로 사용할 수 없다.
+3. 최초 전환 시 0.7.5 소스 릴리스에는 기존 KoPatcher 설치 ZIP만 `gh release upload LilyMod-Android-ko-v0.7.5 <설치-ZIP> --repo kekwkekw/lilyange-ko`로 추가한다. 이미 있으면 같은 서명 목록으로 대조하고 덮어쓰지 않는다. 소스 파일과 기존 양쪽 태그는 유지한다.
+4. [패치기 배포 절차](https://github.com/kekwkekw/kopatcher/blob/main/RELEASES_KO.md)에 따라 **새 버전도 같은 설치용 ZIP**을 KoPatcher에 동일 태그명으로 병행 게시한다. KoPatcher 쪽은 항상 `--latest=false`를 지정한다. 2.2.1까지는 새 목록을 받아도 이 경로만 사용한다. 변경판은 0.7.5부터 이 저장소에서 먼저 받고, 404일 때만 같은 파일을 KoPatcher에서 받는다. 이전 버전은 기존 경로를 유지한다.
+5. 게임 저장소의 소스 ZIP과 양쪽 설치 ZIP을 구분해 확인한다. 두 설치 ZIP은 패치기의 같은 서명 목록과 크기·SHA-256이 일치해야 한다. 한쪽이 누락되면 새 목록 공개를 보류한다. 양쪽 공개 확인 후 서명 목록과 이력은 KoPatcher에서만 갱신한다. KoPatcher Latest가 정식 APK인지 확인하고 게임 저장소의 릴리스와 양쪽 설치 경로·해시·목록 순번을 기록한다. 기존 자산의 누락분이나 Latest만 복구할 때는 목록 순번·앱·모드·CDN을 갱신하지 않는다.
 
 ## 번역 후보와 경로 승인
 
