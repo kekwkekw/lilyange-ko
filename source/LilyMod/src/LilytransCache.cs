@@ -436,8 +436,19 @@ namespace LilyMod
             // Asset-backed UI labels can bypass the translated API response. Reuse only
             // complete registered leaf rules, with the same ambiguity/withheld guards.
             if ((trimmed.Length <= 8192 && ContainsJapanese(trimmed) && TryTranslateUiLabel(trimmed, out ko)) ||
-                TryTranslateUiRules(trimmed, out ko) || TryTranslateUiPattern(trimmed, out ko))
+                TryTranslateUiRules(trimmed, out ko))
+            {
+                // Some approved fragments carry an edge newline. A split span
+                // no longer owns that separator, but a complete fragment does.
+                if (ko.StartsWith('\n') || ko.EndsWith('\n'))
+                {
+                    int start = jp.Length - jp.AsSpan().TrimStart().Length;
+                    int end = jp.AsSpan().TrimEnd().Length;
+                    ko = jp[..start] + ko.Trim('\n') + jp[end..];
+                }
                 return true;
+            }
+            if (TryTranslateUiPattern(trimmed, out ko)) return true;
 
             // Serialized rich text may wrap independently translated labels in formatting tags.
             // Preserve tags, numeric spans and whitespace; never replace arbitrary substrings.
@@ -466,25 +477,29 @@ namespace LilyMod
         {
             ko = null;
             if (source.Length > 8192 || !_apiTemplates.TryGetValue("/__ui", out var rules)) return false;
+            string normalized = NormalizeFullWidthDigits(source);
             foreach (var rule in rules)
             {
                 if (rule.Method != "UI" || rule.CompiledRegex == null) continue;
                 try
                 {
-                    var match = rule.CompiledRegex.Match(source);
+                    var match = rule.CompiledRegex.Match(normalized);
                     if (!match.Success || match.Index != 0 || match.Length != source.Length) continue;
                     Dictionary<int, string> captures = null;
                     bool unresolved = false;
                     foreach (int index in rule.TranslateCaptures)
                     {
                         if (index < 0 || index >= match.Groups.Count - 1) { unresolved = true; break; }
-                        string label = match.Groups[index + 1].Value;
-                        if (!ContainsJapanese(label)) continue;
-                        if (!TryTranslateUiLabel(label, out string labelKo)) { unresolved = true; break; }
+                        // Folding digits is length-preserving. Use the original spelling
+                        // for label keys, including names with full-width digits.
+                        var group = match.Groups[index + 1];
+                        string labelKo = source.Substring(group.Index, group.Length);
+                        if (ContainsJapanese(labelKo) && !TryTranslateUiLabel(labelKo, out labelKo))
+                        { unresolved = true; break; }
                         captures ??= new Dictionary<int, string>();
                         captures[index] = labelKo;
                     }
-                    // Unknown or withheld titles retain the original whole message.
+                    // Reject the composite rule if a required label is unresolved.
                     if (unresolved) continue;
                     ko = FormatRegexTemplate(match, rule.KoFormat, captures);
                     if (ko != source) return true;

@@ -1519,5 +1519,652 @@
     "translate_captures": [
       0
     ]
+  },
+  {
+    "id": "ui_android_018_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{4})年[ 　]*([0-9０-９]{1,2})月[ 　]*([0-9０-９]{1,2})日[ 　]*([0-9０-９]{1,2}:[0-9０-９]{2})$",
+    "ko_format": "{0}년 {1}월 {2}일　{3}"
+  },
+  {
+    "id": "ui_android_021_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９][0-9０-９,]{0,12})[〜～]([0-9０-９][0-9０-９,]{0,12})位$",
+    "ko_format": "{0}~{1}위"
+  },
+  {
+    "id": "ui_android_022_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,7})枚目をクリアすると挑戦することができます$",
+    "ko_format": "{0}번째를 클리어하면 도전할 수 있습니다"
+  },
+  {
+    "id": "ui_android_025_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,7}) */ *([0-9０-９]{1,7})[ 　]+報酬：([^<>\\r\\n「」]{1,100})×([0-9０-９][0-9０-９,]{0,12})[ 　]+挑戦中$",
+    "ko_format": "{0} / {1}　　보상: {2}×{3}　　도전 중",
+    "translate_captures": [
+      2
+    ]
+  },
+  {
+    "id": "ui_android_025_2",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,7}) */ *([0-9０-９]{1,7})[ 　]+報酬：([^<>\\r\\n「」]{1,100})×([0-9０-９][0-9０-９,]{0,12})[ 　]+<color=\\#E0662A><b>達成！</b></color>$",
+    "ko_format": "{0} / {1}　　보상: {2}×{3}　　<color=#E0662A><b>달성!</b></color>",
+    "translate_captures": [
+      2
+    ]
+  },
+  {
+    "id": "ui_android_025_3",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,7}) */ *([0-9０-９]{1,7})[ 　]+報酬：([^<>\\r\\n「」]{1,100})×([0-9０-９][0-9０-９,]{0,12})$",
+    "ko_format": "{0} / {1}　　보상: {2}×{3}",
+    "translate_captures": [
+      2
+    ]
+  },
+  {
+    "id": "ui_android_026_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^あと +([0-9０-９]{1,7}) m$",
+    "ko_format": "{0} m 남음"
+  },
+  {
+    "id": "ui_android_027_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^イージー：([0-9０-９]{1,7}) m 先のゴールを目指そう。$",
+    "ko_format": "EASY: {0} m 앞의 골인을 노리자."
+  },
+  {
+    "id": "ui_android_029_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ノーマル：([0-9０-９]{1,7}) m 先のゴールを目指そう。障害物や雪玉が増えます。$",
+    "ko_format": "NORMAL: {0} m 앞의 골인을 노리자. 장애물과 눈덩이가 늘어납니다."
+  },
+  {
+    "id": "ui_android_028_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ゴールまで +あと +([0-9０-９]{1,7}) m$",
+    "ko_format": "골인까지 {0} m"
+  },
+  {
+    "id": "ui_android_035_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^現在の順位：([0-9０-９][0-9０-９,]{0,12}) *位$",
+    "ko_format": "현재 순위: {0}위"
+  },
+  {
+    "id": "ui_android_036_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^結果発表[:：] *([0-9０-９]{4})年[ 　]*([0-9０-９]{1,2})月[ 　]*([0-9０-９]{1,2})日[ 　]*([0-9０-９]{1,2}:[0-9０-９]{2})$",
+    "ko_format": "결과 발표: {0}년 {1}월 {2}일 {3}"
+  },
+  {
+    "id": "ui_android_037_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^結果発表[:：] *([0-9０-９]{4})年[ 　]*([0-9０-９]{1,2})月[ 　]*([0-9０-９]{1,2})日[ 　]*([0-9０-９]{1,2}:[0-9０-９]{2})まで$",
+    "ko_format": "결과 발표: {0}년 {1}월 {2}일 {3}까지"
+  },
+  {
+    "id": "ui_android_040_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^距離：([0-9]{1,7}\\.[0-9]) m$",
+    "ko_format": "거리: {0} m"
+  },
+  {
+    "id": "ui_android_060_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9]{4}/[0-9]{1,2}/[0-9]{1,2} [0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?)から、\n「([^<>\\r\\n「」]{1,100})」を消費して解放できます。$",
+    "ko_format": "{0}부터,\n「{1}」 소비 시 개방할 수 있습니다.",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_android_060_2",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^イベント期間終了後、\n「([^<>\\r\\n「」]{1,100})」を消費して解放できます。$",
+    "ko_format": "이벤트 기간 종료 후,\n「{0}」 소비 시 개방할 수 있습니다.",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_android_062_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9]{4}/[0-9]{1,2}/[0-9]{1,2} [0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?)から解放できます。$",
+    "ko_format": "{0}부터 개방할 수 있습니다."
+  },
+  {
+    "id": "ui_android_068_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])派の勝利！$",
+    "ko_format": "{0}파 승리!"
+  },
+  {
+    "id": "ui_android_068_2",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])の勝利！$",
+    "ko_format": "{0} 승리!"
+  },
+  {
+    "id": "ui_android_069_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])派の報酬$",
+    "ko_format": "{0}파의 보상"
+  },
+  {
+    "id": "ui_android_069_2",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])の報酬$",
+    "ko_format": "{0}의 보상"
+  },
+  {
+    "id": "ui_android_070_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^シーズン([0-9０-９]{1,7})の結果から今回の開始ランクが決定されます。$",
+    "ko_format": "시즌 {0}의 결과에 따라 이번 시작 순위가 결정됩니다."
+  },
+  {
+    "id": "ui_android_070_2",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n「」]{1,100})の結果から今回の開始ランクが決定されます。$",
+    "ko_format": "{0}의 결과에 따라 이번 시작 순위가 결정됩니다.",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_android_071_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^第([0-9０-９]{1,7})部はまだ解放されていません$",
+    "ko_format": "제{0}부는 아직 개방되지 않았습니다"
+  },
+  {
+    "id": "ui_android_072_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^シーズン([0-9０-９]{1,7})は終了しました$",
+    "ko_format": "시즌 {0}이 종료되었습니다"
+  },
+  {
+    "id": "ui_android_074_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n「」]{1,100})への累計応援数$",
+    "ko_format": "{0} 누적 응원 수",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_android_079_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n「」]{1,100})を応援しますか？$",
+    "ko_format": "{0}에게 응원을 보낼까요?",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_android_081_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n「」]{1,100})を選択中$",
+    "ko_format": "{0} 선택 중",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_android_099_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,7})件まで表示されます$",
+    "ko_format": "{0}건까지 표시됩니다"
+  },
+  {
+    "id": "ui_android_107_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,7})票応援を贈りました！$",
+    "ko_format": "{0}표 응원을 보냈습니다!"
+  },
+  {
+    "id": "ui_android_080_1",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９][0-9０-９,]{0,12})ゴールドを消費して\n([^<>\\r\\n「」]{1,100})を購入しますか？$",
+    "ko_format": "{0}골드를 소비하여\n「{1}」 구매할까요?",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_android_080_2",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９][0-9０-９,]{0,12})有償 虹星石を消費して\n([^<>\\r\\n「」]{1,100})を購入しますか？$",
+    "ko_format": "유상 무지개 별석 {0}개를 소비하여\n「{1}」 구매할까요?",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_android_080_3",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９][0-9０-９,]{0,12})虹星石を消費して\n([^<>\\r\\n「」]{1,100})を購入しますか？$",
+    "ko_format": "무지개 별석 {0}개를 소비하여\n「{1}」 구매할까요?",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_android_080_4",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９][0-9０-９,]{0,12})DMMポイントを消費して\n([^<>\\r\\n「」]{1,100})を購入しますか？$",
+    "ko_format": "DMM 포인트 {0}점을 소비하여\n「{1}」 구매할까요?",
+    "translate_captures": [
+      1
+    ]
+  },
+  {
+    "id": "ui_exp_16_label",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n]{1,128})\n([0-9０-９]{1,8})個消費して1枚射ちます$",
+    "ko_format": "{0}\n{1}개를 소모해 표적 1장을 쏩니다",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_exp_16",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,8})個消費して1枚射ちます$",
+    "ko_format": "\n{0}개를 소모해 표적 1장을 쏩니다"
+  },
+  {
+    "id": "ui_exp_19",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n]{1,128})　ミッション達成 ([0-9０-９]{1,8})件$",
+    "ko_format": "{0}　미션 {1}건 달성",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_exp_20",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([^<>\\r\\n]{1,128})　記録期間：[～〜]((?:[0-9]{4}/)?[0-9]{1,2}/[0-9]{1,2} [0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?)　（上位([0-9０-９][0-9０-９,]{0,12})位まで表示）$",
+    "ko_format": "{0}　기록 기간: ~{1}　(상위 {2}위까지 표시)",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_exp_31",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ミッション達成：([^<>\\r\\n]{1,128})\nほか([0-9０-９]{1,8})件のミッションを達成$",
+    "ko_format": "미션 달성: {0}\n외 {1}건의 미션 달성",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_exp_32",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^投票ありがとうございました！\n([0-9０-９]{4})年[ 　]*([0-9０-９]{1,2})月[ 　]*([0-9０-９]{1,2})日[ 　]*([0-9０-９]{1,2}:[0-9０-９]{2}) *の結果発表までお待ち下さい$",
+    "ko_format": "투표해 주셔서 감사합니다!\n{0}년 {1}월 {2}일 {3} 결과 발표까지 기다려 주세요"
+  },
+  {
+    "id": "ui_exp_33",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^投票期間：([0-9０-９]{4})年[ 　]*([0-9０-９]{1,2})月[ 　]*([0-9０-９]{1,2})日[ 　]*([0-9０-９]{1,2}:[0-9０-９]{2})まで$",
+    "ko_format": "투표 기간: {0}년 {1}월 {2}일 {3}까지"
+  },
+  {
+    "id": "ui_exp_38",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^自己ベスト：([0-9０-９]{1,8}\\.[0-9０-９]) m（あと ([0-9０-９]{1,8}\\.[0-9０-９]) m で更新）$",
+    "ko_format": "개인 최고 기록: {0} m ({1} m 더 가면 갱신)\n"
+  },
+  {
+    "id": "ui_exp_55",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^BOXガチャは([0-9]{4}/[0-9]{1,2}/[0-9]{1,2} [0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?)まで交換できます$",
+    "ko_format": "BOX 가챠는 {0}까지 교환할 수 있습니다"
+  },
+  {
+    "id": "ui_exp_65vote",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])に投票しました。$",
+    "ko_format": "{0}에 투표했습니다."
+  },
+  {
+    "id": "ui_exp_65team",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])派に投票しました。$",
+    "ko_format": "{0}파에 투표했습니다."
+  },
+  {
+    "id": "ui_exp_66vote",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])に投票します$",
+    "ko_format": "{0}에 투표합니다"
+  },
+  {
+    "id": "ui_exp_66team",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])派に投票します$",
+    "ko_format": "{0}파에 투표합니다"
+  },
+  {
+    "id": "ui_exp_67vote",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])を選択中です。\\\n\\1に投票しますか？\\\n<color=\"\\#FF3B45\">開催期間中の再選択はできません。\\\n選択した陣営により貰える報酬が異なります。</color>$",
+    "ko_format": "{0} 선택 중입니다.\n{0}에 투표할까요?\n<color=\"#FF3B45\">개최 기간 중에는 다시 선택할 수 없습니다.\n선택한 진영에 따라 받을 수 있는 보상이 달라집니다.</color>"
+  },
+  {
+    "id": "ui_exp_67team",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([AB])派を選択中です。\\\n\\1派に投票しますか？\\\n<color=\"\\#FF3B45\">開催期間中の再選択はできません。\\\n選択した陣営により貰える報酬が異なります。</color>$",
+    "ko_format": "{0}파 선택 중입니다.\n{0}파에 투표할까요?\n<color=\"#FF3B45\">개최 기간 중에는 다시 선택할 수 없습니다.\n선택한 진영에 따라 받을 수 있는 보상이 달라집니다.</color>"
+  },
+  {
+    "id": "ui_exp_89",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ゴール！（(イージー|ノーマル|ハード)）$",
+    "ko_format": "골인! ({0})",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_exp_95",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ミッション達成：([^<>\\r\\n]{1,128})$",
+    "ko_format": "미션 달성: {0}",
+    "translate_captures": [
+      0
+    ]
+  },
+  {
+    "id": "ui_exp_96",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ランキングの確定：((?:[0-9]{4}/)?[0-9]{1,2}/[0-9]{1,2} [0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?)$",
+    "ko_format": "순위 확정: {0}"
+  },
+  {
+    "id": "ui_exp_record_rank",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^<size=([0-9０-９]{1,8})>あなたの記録</size>　([0-9０-９][0-9０-９,]{0,12})位　([0-9０-９]{1,8}\\.[0-9０-９]) m$",
+    "ko_format": "<size={0}>내 기록</size>　{1}위　{2} m"
+  },
+  {
+    "id": "ui_exp_record_empty",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^<size=([0-9０-９]{1,8})>あなたの記録</size>　まだありません$",
+    "ko_format": "<size={0}>내 기록</size>　아직 기록이 없습니다"
+  },
+  {
+    "id": "ui_exp_pass_end",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^パス購入で解放！\n販売期間：([0-9]{4}/[0-9]{1,2}/[0-9]{1,2} [0-9]{1,2}:[0-9]{2}(?::[0-9]{2})?)$",
+    "ko_format": "패스 구매로 개방!\n판매 기간: {0}"
+  },
+  {
+    "id": "ui_a90_1228_stamina_campaign",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^スタミナ[ 　]*[:：][ 　]*([0-9０-９]{1,5})[ 　]*軽減キャンペーン中[!！]$",
+    "ko_format": "스태미나：{0} 소비 감소 캠페인 중!"
+  },
+  {
+    "id": "ui_a90_1228_main_part",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^第([0-9０-９]{1,2})部$",
+    "ko_format": "제{0}부"
+  },
+  {
+    "id": "ui_a90_1228_main_chapter",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^第([0-9０-９]{1,3})章$",
+    "ko_format": "제{0}장"
+  },
+  {
+    "id": "ui_a90_1228_main_star",
+    "endpoint": "/__ui",
+    "method": "UI",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^メインクエスト[ 　]*第([0-9０-９]{1,2})部[ 　]*([0-9０-９]{1,3})章$",
+    "ko_format": "메인 퀘스트 제{0}부 {1}장"
   }
 ]

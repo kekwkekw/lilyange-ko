@@ -8,6 +8,8 @@ The device-local receipt records the build job, module ID, version, initializati
 
 ## Runtime notes
 
+Version 0.7.7 displays Korean main quest chapter titles without clipping in the legacy QuestNamber label.
+The supported baseline is 0.7.7. Chapter titles use the standard UI dictionary and UI rules.
 Version 0.7.6 retries interrupted transfers once per file, keeps scenario retries independent of image retries
 and reports sync issues in the translation tab. Cached translations stay available during network changes.
 Version 0.7.5 added sprite geometry matching and separately cached gacha plates.

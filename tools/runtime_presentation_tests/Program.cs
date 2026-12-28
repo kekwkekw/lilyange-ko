@@ -33,6 +33,11 @@ if(args.Length==4) {
 }
 var testRoot=MelonLoader.Utils.MelonEnvironment.UserDataDirectory;
 try {
+ if (args.Length==2 && args[1]=="--chapter-only") {
+    ChapterTests.Run(Check);
+    Console.WriteLine(JsonSerializer.Serialize(new{count=log.Count,checks=log}));
+    return;
+ }
  var dir=Directory.CreateDirectory(Path.Combine(LilytransStore.RootDir,"fonts")).FullName;
  Check(new[]{"ButtonLabel icon","ButtonLabel info_button","ButtonLabel CommonButton","CommonOutlineWhiteText PopupWindowBase"}
     .All(n=>PresentationRules.Select("auto","MPLUSRounded1c-Bold",n,"짧은 제목",20,false)==TextFace.Bold),"label role takes priority over parent decoration");
@@ -194,6 +199,7 @@ try {
  RuntimeModules.Stop();
  Check(UiTextPatch.Active==0,"clear tracking on stop");
  Check(LegacyTypography.Active==0,"font leases released on stop");
+ ChapterTests.Run(Check);
  Console.WriteLine(JsonSerializer.Serialize(new{count=log.Count,checks=log}));
 } finally {
  if (Path.GetDirectoryName(testRoot)==Path.TrimEndingDirectorySeparator(Path.GetTempPath()) &&

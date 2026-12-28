@@ -6,7 +6,7 @@ namespace LilyMod;
 // Only borrowed fonts/styles that still belong to us may be restored.
 internal static class LegacyTypography
 {
-    sealed record Lease(Text Label, Font Original, FontStyle Style, Font Applied, FontStyle AppliedStyle);
+    sealed record Lease(Text Label, Font Original, FontStyle Style, Font Applied, FontStyle AppliedStyle, bool Raised);
     static readonly Dictionary<int,Lease> Leases = new();
     static readonly Dictionary<TextFace,Font> Fonts = new();
     internal static readonly Dictionary<TextFace,string> Status = new();
@@ -101,6 +101,21 @@ internal static class LegacyTypography
         Leases.TryGetValue(id,out var old);
         bool hangul=fallbackOnly ? protectedHangul : LilytransStore.ContainsHangul(value);
         if (old==null && !hangul) return;
+        // QuestNamber is the game's spelling. Its 500 x 50 label truncates
+        // even the first line with Korean font metrics at 35 px.
+        bool raised=old!=null && old.Label==label && old.Raised &&
+            label.verticalOverflow==VerticalWrapMode.Overflow;
+        bool chapter=hangul && !fallbackOnly && value!=null &&
+            value.StartsWith("메인 퀘스트 제",StringComparison.Ordinal) &&
+            value.EndsWith("장",StringComparison.Ordinal) && !value.Contains('\n') &&
+            label.name=="QuestNamber" && label.transform.parent?.name=="Title";
+        if (chapter && label.verticalOverflow==VerticalWrapMode.Truncate) {
+            label.verticalOverflow=VerticalWrapMode.Overflow;
+            raised=true;
+        } else if (!chapter && raised) {
+            label.verticalOverflow=VerticalWrapMode.Truncate;
+            raised=false;
+        }
         Font current=label.font;
         FontStyle style=label.fontStyle;
         if (old!=null && (old.Label==null || old.Label!=label || old.Applied!=current)) {
@@ -128,9 +143,9 @@ internal static class LegacyTypography
         }
         if (target!=current) label.font=target;
         if (targetStyle!=style) label.fontStyle=targetStyle;
-        if (target==original && targetStyle==baseStyle) Leases.Remove(id);
-        else if (old==null || old.Applied!=target || old.Style!=baseStyle || old.AppliedStyle!=targetStyle)
-            Leases[id]=new(label,original,baseStyle,target,targetStyle);
+        if (target==original && targetStyle==baseStyle && !raised) Leases.Remove(id);
+        else if (old==null || old.Applied!=target || old.Style!=baseStyle || old.AppliedStyle!=targetStyle || old.Raised!=raised)
+            Leases[id]=new(label,original,baseStyle,target,targetStyle,raised);
     }
 
     internal static void Restore()

@@ -23,5 +23,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: dotnet run --project tools/runtime_ui_tests/RuntimeUiTests.csproj -- .
+      - run: dotnet run --project tools/runtime_presentation_tests/RuntimePresentationTests.csproj -- . --chapter-only
       - run: dotnet run --project tools/runtime_settings_tests/SettingsTests.csproj
       - run: python tools/runtime_storage_tests/run.py "${{ runner.temp }}/storage-report.json" --images .

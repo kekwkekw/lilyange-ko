@@ -11,6 +11,29 @@ void Check(string input,string expected) {
  results.Add(new{input,expected,actual,matched,pass});if(!pass)failures++;
 }
 Load(args[0]);
+Check("メインクエスト 第1部 1章","메인 퀘스트 제1부 1장");
+Check("メインクエスト 第1部 8章","메인 퀘스트 제1부 8장");
+Check("メインクエスト　第２部 １１章","메인 퀘스트 제2부 11장");
+Check("メインクエスト 第1部 8章外伝",null);
+Check("メインクエスト 第１部 １章","메인 퀘스트 제1부 1장");
+const string cost="11個消費して1枚射ちます", costKo="11개를 소모해 표적 1장을 쏩니다";
+const string best="自己ベスト：0.0 m（あと 0.1 m で更新）", bestKo="개인 최고 기록: 0.0 m (0.1 m 더 가면 갱신)";
+Check(cost,costKo);
+Check("\n"+cost,"\n"+costKo);
+Check(" \r\n\r\n"+cost+" "," \r\n\r\n"+costKo+" ");
+Check("ゴールド\n"+cost,"골드\n"+costKo);
+Check("未知のアイテム\n"+cost,"未知のアイテム\n"+costKo);
+Check("<color=#fff>ゴールド</color>\n"+cost,"<color=#fff>골드</color>\n"+costKo);
+Check(best,bestKo);
+Check(best+"\n",bestKo+"\n");
+Check(best+"\r\n",bestKo+"\r\n");
+Check("<color=#fff>"+best+"</color>","<color=#fff>"+bestKo+"</color>");
+Check(best+"\r\n次へ",bestKo+"\r\n다음");
+Check("１００ゴールドを消費して\nガチャチケットを購入しますか？","100골드를 소비하여\n「가챠 티켓」 구매할까요?");
+Check("２０２６/１２/３１ ２３:５９:００から、\n「ビブリオ・キーリング」を消費して解放できます。","2026/12/31 23:59:00부터,\n「비블리오 키링」 소비 시 개방할 수 있습니다.");
+Check("ノーマル　記録期間：～２０２７/１/８ ４:５９　（上位１００位まで表示）","노멀　기록 기간: ~2027/1/8 4:59　(상위 100위까지 표시)");
+Check("한글１２\n１１個消費して1枚射ちます","한글１２\n"+costKo);
+Check("スタミナ：16 軽減キャンペーン中!","스태미나：16 소비 감소 캠페인 중!");
 Check("必要なファイルをダウンロードしますか？\n合計サイズ：11.68 MB\n\nWi-Fi環境でのダウンロードを推奨します。\n通信環境によっては時間がかかる場合があります。","필요한 파일을 다운로드할까요?\n전체 크기 11.68 MB\n\nWi-Fi 환경에서 다운로드하는 것을 권장합니다.\n통신 환경에 따라 시간이 걸릴 수 있습니다.");
 Check("必要なファイルをダウンロードしますか？\n合計サイズ：1.19 GB\n\nWi-Fi環境でのダウンロードを推奨します。\n通信環境によっては時間がかかる場合があります。","필요한 파일을 다운로드할까요?\n전체 크기 1.19 GB\n\nWi-Fi 환경에서 다운로드하는 것을 권장합니다.\n통신 환경에 따라 시간이 걸릴 수 있습니다.");
 Check("親愛度：レベル15達成【シュー】","친밀도 레벨 15 달성【슈】");
@@ -143,7 +166,8 @@ if (args.Length > 3) {
 string fixture=Path.Combine(Path.GetTempPath(),"lily-ui-tests-"+Guid.NewGuid().ToString("N"));
 string core=Path.Combine(fixture,"translations","ko");Directory.CreateDirectory(core);
 void Save(string name,object value)=>File.WriteAllText(Path.Combine(core,name),JsonSerializer.Serialize(value));
-Save("ui.json",new { sentinel="ok" });Save("names.json",new { sentinel="ok" });
+Save("ui.json",new { sentinel="ok" });
+Save("names.json",new Dictionary<string,string> { ["sentinel"]="ok", ["試験１"]="전각 이름", ["試験1"]="반각 이름" });
 Save("api_dict.json",new { sentinel=new{label=new{sentinel="ok"}} });
 Save("scenario_index.json",new{sentinel=new{path="translations/ko/scenarios/test/sentinel.json",sha256=new string('0',64)}});
 var rules=new object[]{
@@ -155,6 +179,8 @@ var rules=new object[]{
 Save("api_templates.json",rules);
 try {
  Load(fixture);
+ Check("「試験１」を解放しますか？","「전각 이름」 개방할까요?");
+ Check("「試験1」を解放しますか？","「반각 이름」 개방할까요?");
  Check("「確認済の物語3」を解放しますか？","「검수한 이야기 3」 개방할까요?");
  Check("「確認済の物語2」を解放しますか？",null);
  Check("「文脈別の物語1」を解放しますか？",null);

@@ -458483,6 +458483,3610 @@
       "kind": "name",
       "entry_id": "221bbb9a6ead63bd632e57ddcbd023b5ff4b6d3f82fb14938841b819863e2e2c",
       "authoring_file": "authoring/ko/names/countdown_20261227.json"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2e5153c17d2fc9a10e1cb27866b58d9ed49cf981dc6c326f9751260052890275",
+      "authoring_file": "authoring/ko/master/missions/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2e5153c17d2fc9a10e1cb27866b58d9ed49cf981dc6c326f9751260052890275",
+      "authoring_file": "authoring/ko/master/missions/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].item_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "821bed44a9d1df9fe72e3ae0beafebe2e0e73c88eb07c1e9f8d1ec85606c619f",
+      "authoring_file": "authoring/ko/master/missions/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/mission_index",
+      "path": "chara_list[*].item_description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "821bed44a9d1df9fe72e3ae0beafebe2e0e73c88eb07c1e9f8d1ec85606c619f",
+      "authoring_file": "authoring/ko/master/missions/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[*][*].item_description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "522e8d9d03c4a93df741fffce24fd57abdcdc42b30b71f2fd02803ad806f6210",
+      "authoring_file": "authoring/ko/master/gacha/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_rate",
+      "path": "info_text[*].text"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6214baa9cfd202a85a1d8cd2db4dd4b83c219ca96ac8dc4d753ff27712b9f650",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "22abe9fe52710d0114b746bc19467d6e13910b024a56ce6aab60942253572d1c",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a3c4b0d0420dc9544adefd22f76e67fa6957859c23381fcc4d73555c76e451ea",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "712786f267f4c17366bca29757a400b79d5868604ec53ad314017d8e5683e9d4",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "09b3e6e80fae8858a6fd9ac5727cbce7f5b864430ca07bd6790710e587115449",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0004dd06cfb11fa2e2ca41da9df1cbd738119d0f7f60bb64e84cfb78f457ab1c",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0c4f72f81816ddd5d2674034c3f6ab2d594a96e9ddb40a281a1c21ee0aa505d0",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "abfeb25e85b37785a5b349f1699a56c8966b532f035e22717b64148aa2bb2a1c",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0cbbe9e658e6706f963bb6c15c1a033fe774140e6e722f2f1a3823a2bbbaefce",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8e06f1f2386e9ef31b719ab5a19da745edb9652d3c8e0db0a8ba50d6bda4d922",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a63ea7f919783238efee4af0c53dcd038fda2be2b1624f20306ca52c84f7523d",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "787d3f9c263f01a0e6788fcb13ab678a4a33a640a1cb5b116d226d13a4c320b9",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1d922ca08199b0a2fe519212847ef33d709c1b51546bbf6cb35cf80bdba4fe2b",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3b6453e44f575f19109e930ab5928abb1cbab478802fad5c3ee9893756d6d405",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e9c7827ac59a929a77cb3a91981e27d06aeea7e7e22978e7faa353916c9d967f",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c20090446fab772430a07b0ff7c8490889e8480af41cb711f131b85803ca1dc",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "253f5bef241890f9bef772e359aaccf07ffc29e21f5499764321ef2cd7b6dfb0",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "52f4927aaaf5c97737432a68ba5ae5b8656ba37be9a93f46f6f17901041f19f1",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "17c3828bd1c83cef14cc6d3f9e183ff7b4c471231dd5d2ae637ab7bc7418c16c",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.star_mission[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b8ec08f8dec0c53153c540f9ffd7abe6241f330c4cc7dfbe164300711e0f9fc9",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "56ebfe96d470bfd3e8819891da4b2772130ce4d7e977448b050445adc2623839",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "eb8249edb649f00c0e4f380481112abd405913ed008282304b4f078df27e0a18",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d17891d02396e024b2ebcb6524cd11ca5ba1d1fa9f4dca62b73637202c9c1e10",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8a2c8796b3f136830522fffd31633bc4c8038c36293d0104be8b196338739732",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cab7a52bdd99da52103f9a08aa4f9be43de88f3facefcb0c95f55aff9ada6f2a",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5a611abb7352156b2102273b87a7beb0782f89349df3589b346b7ede04a2ebe9",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "bb4050869411c4d1beb129068cc58e6c7b7be02dccc1c86094071b76fdfbce17",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "288e4c2b3668d4470d98f71e876ef0bcadfca0fa29113a4d72e2af39fec433a1",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "969cafb1eb538056e890a31ef5a2ffee816f906c31b36aac198e5d131351e40f",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "89440787f874acccdd240db773abf52cdfb3df1a83ddb0f5bd2f7630d11fb3c6",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "19c8c3e8a46de45998702e6381180fe7e5988e579eeb1f78edd025e8049f0019",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f4cbee0a8cde3c9b139fa7fc61cd94f5c66f4b82b3104c785dc64442f7c49171",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a3ad2fccc5198e20e887509f38a148315e18ed6c07b79e7b596dc34e9a0794d0",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "37183e096e73fc2a3658ccbbce7d6155247b7a6af9910e825fdeffe7f790c8e6",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "11cbfa2df44153fae229da75210dd6784de11cb0609aff9968709ad3387bfd6c",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e7e005b171aeec198265c12e2d18b595e5164386ea54356ce978c4fea10ceceb",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1b6355505cb0334b1e33e0deb2c0d5f76e6bf643dd2fa72f1ba4c493ae86bedb",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "353fcb1d00fddcd946ac16f737ec3ec32e41bdf1097cde94f66796e18a254cd0",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4f76edf535bed229bb5314dd9ad88ed4ae18551ac6d0bad441054519707889a1",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d252b97089e411f486daed528fddea1c809d74d1ba3389c8c0feb10dd870e4d8",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "27616cd8a21befaa818f5ad490d74216dd6029561e5c9bd7ea4a059f797a42b6",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "903d3fd5896bef4310e7f0e5b6337d4362ce557071e040594784182769a68c4d",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.star_mission[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e26bd0455e0ee622b983e437b87b7eaf3d582461983d2f47b3a3942497646fd9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f653bf10ac7166f9749bce8d8445c421d279fa3a93e3c62e1eb204f6a3fd6eb3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cb4aad771c22d0a4db654a683d15a8fdb40eb8bd93526f977aab10ed72956cda",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "863d4a713f8602335f0e53bc40d7570ea9bffc4cb4ab8a7cd5a96838dfe2a22c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c44cffbc8c8dd277b8e08706397de4744b8303a9524bef1e8713a9a59b8ed176",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "82e8328ec526b45531eed97723392ce15c08c26479bf194ef5562459412c59bd",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "38eeba685acc65110c5a49cfc198ca93a3e0a6b3f5f3fb4bd14ae3b8efab0121",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e5d9d794668dfd869f077f9214c1bd7e8b2a421d01938c8e55996d117f8b766b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "685390dc9c7244c075bd4c50b910f961fab1facf452c913531bc64d6967ea9ce",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f58a8f2f0194212fd9f2d9b97120fdb09b30ddc08e8ff69ccf895208a56e9640",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c70ea525926f4429a67d60e79da553cda7d2d183cd97deca6ed634f30e13e161",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c6d1c46267f624b24b40c5de51133af27d2271f103d9c59ebcb583ea2da640ab",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fb6ea502b266a318bb54349559f2e09ca811ad2140bd1c322c1fafd2a7e0c17c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c7c26728eb94f9fedc3d1cacc3bb87cdf81d8ab9d5a3bedd8c729ce19701526a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3af1f9ab39a78c7b82ae60c207229a32da506a825eeb22be9a045ab883231a33",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3af1f9ab39a78c7b82ae60c207229a32da506a825eeb22be9a045ab883231a33",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0dddccd6150670a9a58dfb7062591c0912deb3d7995ba41769826ef9522f3b06",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d6303f19a207f275e00f69de4d6e7d48653613268ad67c2f343f82005ef6df9f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ba5eddf541bf52cb6a4b23814384eedeb35c2ef7b53681696ee621e6c7c9dc0c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "65889f03f8bc6e04ab592f516ef86d495f475ce4eafea70488c740366d8843e9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "76654b658a3ee072050ec6ca2e081f79b6d5475b08ec40bfc09f20598ae9e540",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "76654b658a3ee072050ec6ca2e081f79b6d5475b08ec40bfc09f20598ae9e540",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cafb79b10606fad11cda5456989b0953df0d62395f5f2b93351d47d8d5f4523c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d70d22e133f50ca4def92daa9c782136e8912e45b4d4582f24db9e4b5667e231",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4f69562a3f3571bb084f15571de70b51f502d0a1cc82e2c1101b8cb082eb5d21",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7b61e66a51c9d97dbae0e5d6655a0c617b1f276599af17f1d9bbaee75456b2c9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0fd67725982d41be17ef6d80cde823beac85b0d57e68e2a50bc162d0bb5d2bda",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2a164f91c6ebe7e09a89ef66e6c12352383338575f83684747f00baf803ace7e",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ca0bc8ed9b16efd522be0b0b92d6877fd13075b263e58d3afb22beedd5c0bc79",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2a5572113538bc70e4e443fe45e37fd480ba45852dee30ccd369fc18f8d72abc",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8bf2aec011a748389ef00ca7eddb060852c8cf2dac20918511915f68eaaffc22",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "483afa3c56300912b99af2169c51b32982dfc68dc3bfb6ad29bd186936ca7545",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5fc50a97f18cd618911935c3bac1e5b47345a683f0946c4a09f44f6f8249cb8f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "078936d7d7875892805cf953e6c6fe466bb72f8828935db53366173fe6318435",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6667edffd77b234f1fb31aff837c349b892b3ac17157d0c49b2415f24aba66d1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8d6be27c032acac930b8b542b38946f404738c146b9183c7dd6283778279599b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ec41f5e3f2e40822e8c54333dcccbba345894cbbb2c84a45363214194b723582",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7931977169415406b67178887947f29d8e5b026da6b0c999325a5ddfd23fdb34",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "141c4af105a0e100e5b06eedcc17fefc72872408108344dc906c556f16c7ec78",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ddcebb469395aa2624891bc560c1bef215ef9a773ee0ce6469d7debeccdd0245",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "45bffd97a16747f25c679f3de71a5269f7d0c52eace2b841e999538ca3d330b3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ac17529d8d8a614dd515b7ca143501906b9d4729f9ed168bf0400338a5e77dc8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ac17529d8d8a614dd515b7ca143501906b9d4729f9ed168bf0400338a5e77dc8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "de0ca3d983521b6a1730409e1cd92439af1e4d1a0f779bf524db7a22af1dcb7f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "106ecf296bc2d89eacc547790615b8e90e9db0b1608956ca83c7e71e27e2df4e",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "106ecf296bc2d89eacc547790615b8e90e9db0b1608956ca83c7e71e27e2df4e",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a26cbfc578b85153c3212093853ca0898808a97eaa385187c184001587dc1962",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2028ef943abe8eecac9b0817845d4a7f1ea0ed62916fd844c9385a8a0d92676b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6e2eff67d7686595b0bf3f39c7a92262eeca8c8b1a13a2a25d6257098bc21023",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2245537092b8650fdb12be3993d7efe38ade36ecf1be2325416b1f498800c738",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3fa63c6ed4be5892d2e79d86464274ca85e265d808bbda51ae01736ff1d8962b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4eee0e6174f265f77b55afb8a926a9f803a87a87c819fd00ba194bf511cba961",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7acd166f04267ebd9378101564c1ea2d57b81fd49e18564fa02875d5518eb63f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c8dc33255d7b000cc47bff94726b3acad4800306ed1b826c85ed6e6224181135",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4607755563414f878f98b7631325ea9deeb4bfee71c5a290164264114b7e4db3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "851dc4a9c1c88b40f5d3a74213438e4223474d8010b326e17b296662df072c70",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "875862a47e98fbb848a495e74c6c3d2fba90f6618c2d7f097deb51ee6c801df8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f4d4309f5c3d7c8fd0c86b5eebb9c5d3208a607605e28353c3f11914b49d9958",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8daba943485c1640a44fa0b84e17851a4bce351a3217abc425e8ba047113ec0f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5f7ceba207d8768c863bbd398483906099687d01d8c16d66194a1c1b56ee5aca",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e1f1dcbb3d3d901285680acdb1ea663cc1a351a5fab095fc041577702271b18d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e1f1dcbb3d3d901285680acdb1ea663cc1a351a5fab095fc041577702271b18d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7e18e577c3708f679302fa671ac41a03eca773688a9426ef8e7560e9d0264a53",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "65e0bc7ed179762b470693affd25ad40c1b3067d51c4b855e9cb8bd4773b6c04",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5acc5ff8db2071ac8fc5c508339cc3aef64fee09eeca859ef0899af372fecc4c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c5b7a42e88af89b4e76d6d20f157d342efef520b5fd930096c6d5d532d171fe6",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f2555d5f899875a29a14fb389dfe59dacc23cabb145624930c768ad06b9470b1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c7ea34307349dda8d0e3a6c5ac2962618e6ec5cc4e0df389a3341749439a41fc",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7a70126a5a2ea78a35a6daf22135bd13d8e69d46d9ce5b10158aafdb365eb3b1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5737d3141af5bc0054d16a9278b7cbedbe5a605d34bfb9997ec49869a6a05d11",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b11f62b59ce88eb0c958b50de4cc53656185e01d6ec7d46458f93ef89d0563fb",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cecdda6704fb0cbfc27ebf823422f5285c82b40a15edf9f49fffcca3a03eeb7c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9068eb62605b720af24649544fb3aba1e6f49c6a036c895b5bf265440bbadcf5",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4d313c88ac62ba55edea5850b329af40c8253af4a34ac366313efe06156d6cee",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8f6ad63d03dbc0b5deab169dcbe72dcd80ea2c4c485ccd582c2812f98de9448e",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "43e0605b20480a96ba2a1b3749159f0a026a467b4e4a1f67c33343f5e68e64cf",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "786d9f91f81b58c7be58498c568c090a51fa8f17a3ef4e1744e5c822b00cb7b9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6ca83dc48a373c4bc00b0d1b763be2585479d521368817cc75e30ae606aba559",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "676ea38f24aeae346347a236b366e8fde9e728cb32a6f465b1ce55760e71b3a7",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "764a1e14c588fabbd0eccbdaf51e53db01316c48c42e4ce550dba18149ee1633",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "31da7bdaf30a0348421fd64a378ad040acced7d18b3b79330193ec9d889512d8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "049fff7b97e126b79a126a06ac568adecf55c5a77d50434c558ae60aa3755393",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ae62907a1cf2304645997b8deb7e14a5fe843a8dcacff3fb71ec22fffb69facf",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e14188a1001cb867e53cd34fc1ed8f0f0eaf59d54037b60c005bd29f1949c603",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "65f7d8a11b125f7a7831440baa25faab072efb8b498e59abd3c3a1a0f6a2b483",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "65f7d8a11b125f7a7831440baa25faab072efb8b498e59abd3c3a1a0f6a2b483",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "003f0b91a37788cdba59da8bccf4614b59d10a878a955f2729f22652107ad0c3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fa038ee891628e17dc0c446f9e4818f2c299c4104323ba5711e9c64668ff60b1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "304ecb65eb3358e14e15481520aa9fa12f3a4e3a1426e7289f38450dc8a6f578",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "304ecb65eb3358e14e15481520aa9fa12f3a4e3a1426e7289f38450dc8a6f578",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9681cd04a0ccb43fc12d7a234df35ebcf53691052708e97a5440fa34f9ff5e62",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "170e21245d455d5b61cd988405d0730723e590a7ced67df52c3e9f3b4ed47e24",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "170e21245d455d5b61cd988405d0730723e590a7ced67df52c3e9f3b4ed47e24",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "49a466befef06c5209f6e178671a6458e3cf04c55dde43c71dab3ce831f90e06",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "49a466befef06c5209f6e178671a6458e3cf04c55dde43c71dab3ce831f90e06",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "253c3512cb8608e0f55c6ff9a8d90fe4e5b173a023c5f21db31d56b15d76e48b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ee55de08efad16cfc04b3b72bbb5e811496555e84002f8b45e71f85ffc4bd11a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7f85ea82dd67d087506700849cfc914986aef7d1a769a097f0fa268405a24ae8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "aac8290c7951ee50f9bb86d5d90e26c31c2d5bb85237fa159476559f2c7d98c1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "62217131a9e41e1e8f05805b4493c9a0a689da97412eaff4e0d48e0ff0665cd5",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d5a64b35296dfadadd58e3717dd7f891dffd3a1594a1f38a2af9513470ac48b3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e37edf8ba3b0143dee3e2667b34e9c03b5e40e41eae35b9348e927ce353f144b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b376f723775ccaa74616ddfe8a8f5efac962294eaf8613167e3a74662ab0d135",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "208cd17d66868ff684306fbb6885eb92e0e1c0f4e73e0a0f4ac85699984c9b88",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e4abbe687f22e76e3697d12e1d212a32ede02b1dcd3af2e529d373bb9439c88f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3227ec2c0b2769afe214ac9ef07f6bbfddfe990a3b89fb849d21483ff4de783b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5448d1f2606759abf79e2442e34c9209aa7bad31bce209eac27b5d26ffe3612b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9a7adb1f2cc0231aeed71e84f07394d41f2c7a4be926d491df5751c898ed2bc5",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "740969effffb6789c94cdadbc4dd9da9ec435e21b6f61390fb6917e86c6d978d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "afae39441c04530be137a09f12bb20bc530dc7695e324d7990e29e4d031b9316",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cf399fdf64a696da1cdfa4c3a0d7f0ad9494180734bf55130b55eec4d699af5d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "817ba0b0f4948b0d2c27b267f89b2ea3edd097e47bd9dc28ce42cc5f2fd254a0",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "db1046be97f33c90b79524f0476c2c206b192973e8175950a4cc09f79497cb94",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "df9b938ef377a858f5b24a747b197ef633ca0be2f999387955d75ff60fa7792c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ab26d26c4ae72d99fe36c3a54c67aa2291d50d1a5cb66927305ff9f90402c234",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "533c9d6f6f28998697a7dd65d59f135c8b4cf83bc861cacc1c9a9f27fafa02b1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2d85982103d7e559c78ca63f0c421034a5003556cdebf03df2dffa0bc577d5ce",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "04cedba4548ef6af4d958059183842170225ee93c355e1c48352536ffea5805b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "09edbc21caa5f96ead4b375ff7563d654292e2ed366de81cd2d0cd9028434f2c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1126955c5f2cc82e8186591d7b5bc88113f9bf814d48ea67c7c67c10f2a512d3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "28ee80880a269d78fb387e13202942fd8b81bdc9b0dbebf94e2f48ba45d94129",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2f829b3c2efc6a581e523fc8a2cac2c4131bbdcc489437eb8e3b434c3c73c5dd",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ec2c51bc5aa319b919693121a18fbab8d2541a59ebf3982900dea1fdd31a7940",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "41446c9912839c9f77f1a3bdaafb4a9e82bb2d8a2486b07d26d3d378a03e2f45",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1322cf414e3837a0d2bf810e42c80ce03c7bdd295a3056cedb4aa86e3d9d146d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5b0882cd8d3794e0f974e1949418b3274594cd4f9195406957e970dc6c8b2e76",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5b0882cd8d3794e0f974e1949418b3274594cd4f9195406957e970dc6c8b2e76",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "776e8f8f63592a153c3f7ca25163b11dc85e1ebbb38a7abf6dac5e3e9bf01c0c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "20c42d5d2c78a1f19cb30b82e07fc5ca018fee8113beaa02d6561bdac9a814be",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c1534b0a5c6890c90e2405e96f70edf0aad5ed9d91e919172bf11e9458a2e92c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7f257fc374da532ce0478543e637875a8cd50642a340e95a99f6218de47e9669",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1120d9ba4b13529b734b1c8802622e5f417eea79bfbbe792d89d7f9df74acfd0",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "43c0475190f756f08477411a9eec6c65c2b0b4e2e8d75c8f5e6bc03e999dfa4a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "151d6d5d5fc0359cc92eefb87d319498e5f00e61f49bf30579d597b42d92f03a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8256d9ff025708718d445f66b20dfda702e0d0c97cb1c8505bb942ad00625a7f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dad6c9937d2cafc5be1c08d95bfcbe3f1b430ed41f02671ada17e7cf22e79e29",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7a80dccfe66088774c33c66af33474e73fe66a98f061c981da1faecc553fe0f2",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "66b3177a337f6b76d98596f9bd4a668dd136e8e6e9646964397e1380ec093082",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c34ebc94a2761c1c4cee1a7e16c84ccd9a6ddb826b09a76e5cd0535ca09c6aa7",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e72280b34b49891f077d716d36deee0043eaac339859931599d941634b109d95",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7ac1662bd3188df7b7748b216fd19fe7eb1299ddfe376878962ecb26ae79ee38",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "90edd5702674419cf6fcaa794f98c92c41f88de6ccdb11bb4255abd5d579e1bb",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "61c1853f6f4a6fb1588cb316c34fc020c67f1ed9de600b42bc4e6426150fb7fd",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "af9f664399c049df6b99ff404d0af330ef74533e757189b0f1c1daf8bf118c77",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "af9f664399c049df6b99ff404d0af330ef74533e757189b0f1c1daf8bf118c77",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9e90da1db3c3a53150baa68a00441df8ab58e4374382852f17f05ddbc11d6774",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1d0c29c83c8cf6767c56a91053394cafd5b23863f558ecb967d53167af054d56",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "841668b109c8f09e4d27318b5fc11d7436949b60f14d2507ee5bb23f0ccafc2c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "113844e4e1f40141cce5e5653ff11fcb91a3858821468fb1c091c33c0dbf995d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1d47f983c37939091d9fc2179c97bcbb4c319d4fc5dfd9c2a7c4f289be388569",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dd8b13e79b7dd4bc0a3d88812bd9271a911ab89eff1b3c1a9b05410ce913039a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dd8b13e79b7dd4bc0a3d88812bd9271a911ab89eff1b3c1a9b05410ce913039a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cf6cfcc19e1ccdd7421a3f819e8a1c2a71476a53b60019f182acb1cd4d5dced2",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "424bf1e833d32b85253d50def4d309a0e708d886f0d3790ee49ee94c47038249",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "866799a68784bd7853f2dc4563daa679db38bcfb64a6fa68fa84b1b60af5ee6f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e8a38ea2622a9c8c6d4b97e6bba3ecc1fd57ca1abdc22fb23640d2eb45f9c5e3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f343d2c71f4f07eca400205ba1a7df8fedadf86bd7f28b24c8365debffb47ed9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f343d2c71f4f07eca400205ba1a7df8fedadf86bd7f28b24c8365debffb47ed9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dd2f76c2fe49ee0941c9317640c2abd8c26b746a880ba8512780e6d60de54f3c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c94814c54e7804fdfa449609443bc4a0c07243372e6b0acdd80b01edd182f2e9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "667378250404fe6aef19d0d07baa686afbfe0544c91cb92499d29cb2fae04c1a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "80affca02073b80903d3251fa9a3f74bf4acbbeec09ffd01a428b15d20912f93",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2fdda781eefd2bb85b0b2f184b6623392d6cd7129180e412f53cc9e1a3b149aa",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "83d88c8bf5e49976e9f5328331ab94d090fa44b433ef9d7ecc45ff3cae5e4613",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "27ba79a1d310f8b356ef2086b1b7bd317eeb147a31ca037f58fb11a69fa221d7",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cb700b67423ead388a2934b69d46cb694d3b3f0af58dca2103f1654d8c02f5ba",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fb6c501c08db58ff5c56ba563653fc04062f219e4303c20486b45f23a1a62565",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b0ef9f61bf98d702d68f78e184ec31c78c08f28bf96f05fb0fd75a57ccb25c2e",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a8ef0cfeb28eced1daac1b995eef98d81953e241d260ad8faeadc5a65cfe9388",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "80c5902292efa88b7c397e935cbfb0636618ed51143521ab8366c6a3c471eca0",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4264354360713453568876ec3b532683f9ecfea9b83be5130d8a4a0370ff6d76",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4264354360713453568876ec3b532683f9ecfea9b83be5130d8a4a0370ff6d76",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "622ef4aa6afd602e9864c650e05e1cfa7c04e5ec4e6520f08634376c5300cebf",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4628a4311bd580f52332e9a871f08ac4b486a4ee6fe75fae5c8fa706da8ef5ff",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d9ba129a06aa9d2cd60f1fd09455ad4311e512ba1a705622bf282ea4dbd6a65b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "babf1197e62d703eeea0196d96f579dbc6d63f5c53bdd27ce7e9cb7b9c8a52ff",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2bfa078fa52ed4c236d65d25e25335b0d16eb5c11590d1d97786888cf7d73371",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5305e44184612987cbae1d226e493f41ab8bf1bb1da5f703f726a0f14ae90932",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ceeeca6f7e7521666e305f3a6bb4495ea17b65aad0aa4652294c4876d21291c4",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5821ee2a9a6df01bdd174dcad7461cabfdc54e5321eb1e97da08e32a78312a37",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5821ee2a9a6df01bdd174dcad7461cabfdc54e5321eb1e97da08e32a78312a37",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a5e1e91a2c52080f2b677912890fa664a813059594de18e0dcb9a5ce7a6b921a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a5e1e91a2c52080f2b677912890fa664a813059594de18e0dcb9a5ce7a6b921a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4a3f5abf6c134073f95fea6cf360171f02a6961c1d9d0c9fd629555247b31257",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "887cebaabcce292b265b57dc94794928a5c0c8d073163cd5dffc0cf96291d70a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f36c56991ee66a2df243386c8307ec4cc9c81c91bfcf5934e9e5f0631a149103",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "71db2af29226c6531dbacb9cb49e28d50e24e76574b6a863f0eaac29da9ad600",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "42637ca1bec7924b5caa7f4f62251ee3d36408e4280e1b9a43f39113fbaf5323",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7aa47f97a3f726d7eee744c149d72930b13fb56e95cf613ecf5564345358ec13",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f95184872d5ab4cc170fd0f76756960fdec7e69dd7fd8a720846b3984191f89b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b7e99fbf8da55ccba7096dd928e852788fd90c1c34f48733787065606a548b28",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "34a719f3abac31c011836ded90566291da17103bee9eec4b288c48dc8cfe46d4",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "eeb3b0310c412686e4c2530bf91373c3592315774e4d5d2be811a59754ce91b2",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5e53a5bcaa411437e78a6baedad7be872c63f5b6ddcb8c3c1be0d08cf885d9fc",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8ca7cc33d9038d24eb2156372b66a4eb959cc7dda56d60f228226880e70ff8fc",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a9a2c7784a66ac182ad70df13ec5075994fdffa6f07bcd4d161ac3a97c10005f",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a8b314d52c238414f883b2c991fa7b5263eb738dffb1ddeb7d771144a517796b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5f32828e2800baf2c4195edae7787fc9cbfa1e80c4dba1f0696ce3ef8339fb6b",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "adeeb6efa8f8d607bdc685659b3e60952ca8e2540f140da5fe2e273799d6c4a0",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "39e92f53ffc65fc9f3ff88ebd7cacfb31979e28cf6f94b7ed919ebf06aa69106",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1a767fc41a3ca5830303bdd62c1235269d2472701e35ac37a0463de6f8ba7645",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9c93605ebf0514d84aaa0773b8718770419a1587d75e0831d004816eb9299d6e",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8f76098434372f6c40501c21355de807e8d58900c418ce8b768a2a6f0a556d80",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "047bef9c6ce5149e0825a9e947031fa4ee53165284a37d3280d4f70ac926afa4",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3dd8e5f3eeeca7f2922effaa39eb55a3e67c88f2e1fc86d540718223eccb6dcd",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ab2f09842c3dc6e9da5d2a34d616436a22a8f3067dd79896387b8eaec37fa5f5",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8d29aba5ef59ac82ff95ebb347d2fd38fa61e5e0251c4c4bc6caaa9532005e44",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7b57209c3f8b3f8cd09f55d972e5b1ebc59eebd5ea4a2d175a38f2029cb11663",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a2e834260b78c96367ec95482acdfc54a2212d1a6dd69947a32e3da2fcae0637",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "82f553df9e0900e1154016dfead03a08f5dbec6b041262c3f4a940834e0bfb7c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "912694a40bf6ab8782636940194b291da7c5ef7b479dca6ddb4c8451d796aaa8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fceacdf914b6c69ec020e5e7a2c172f4d0a210ded5223e67a8dc43e2b56e9fba",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c50f0d9c984ce296c8ccc533e2521a6871af44ee39ea9c7a85205ea992c088ec",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d6cddd2064a4462b1be9d6d935669bcc8d320f9b3e88754babb492027aa0edff",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6cac68bfa5d1767c66d9322db426ce75b5ba0d606d3a9d4921e6a877ecb6d050",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b6e124fc2223b40d4f1135a5658d708a8b246eccd0ca8d050aab37e93cd7f22c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d9e0737bf49b8927ead53ba5c145075ecfbebe7c2f56e1d8bead35e2dcf079c9",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "083bcdb73535e6d82cda3b20b7f36f3dd3913865c4fbf7a1a21a7ea0e70a3865",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1b910d8b27961aad6d39b93ce0b3000ab535eb0008c8f6797a1f3969569c2622",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ade0c555c2abbdd7eb3839cf1a599d77279f4b04fe170ef3e58853194cae0038",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f79ab510f1f203165cec7ca6c1a41aee9b844ee548f490531d4c29b655133047",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "da63c5b8431749bd6f94bafb5395ab30f08528077b380f5e37852ceb43fe4270",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1f5babae2318a112c4023e2b2875daf8d258d4c3d2c8d139459a45ca9468b1b2",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1ca4a78c102fa240d51471999f33e7be07b1bb551584060262249f5a6a4e9fbc",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "23b434b45a8eee7d20a11924e5e313d6abc128130a9a0e4e494a0b3c26d3cbec",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0801173f6cb9255fea1841a0acc108d58ecc8c3cfc101f98728bea9ee1db3d56",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "59f7fe5838f0bf974eb48f37544d84c8625f30193d6e507a3c2329222ede5207",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "646318ccbc2b1990972c125e677c0b99ba0d64a1d1f646bb9f1ed8d96f97ae05",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2269c56e2092c84cc51b8f9eaabafa7e6f19f9f52caeb89767404655ef2b70c3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2269c56e2092c84cc51b8f9eaabafa7e6f19f9f52caeb89767404655ef2b70c3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "087af1a399776b6b9f63739f2246070c489f81edb272b363a0aeb3a9133b4ea3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b58e80aa9be04cee9a49af17b96d9e5dfc66947405e04b9fb3e228d36820e5ab",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f921320487ab04b7ab263fbaf30f4b37bc0030b92d98f60749f36cac0bea57f1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0c088587dea02b956ad4d874b5fb4f1577329545d503a35a907b45f1bf8d6dd1",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a6c3caac22f7c937925125c57f48c6ad4426e93b626d126e6d73a2bcac5f5043",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d5a3d93b94278973c1a42cdbbad1e389590bb481a11be64f1daffb3f66049348",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7f3c5267323d44ca3cadf4a63c130512ea8fe981f43deaf335b7589c60e1cd04",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "945700c3f66a07d0ac201436ae8aaf6ac20781c755328e1622550935dcd9697c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1cb7440c06a825b4e3178d815b74813748aba2648dba9329cf9a22563384b9cc",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f7b734ea780adaee8eabd6c17c303b86c57b976c0df4c55fe746afe307d16ac2",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f24ad78270b58b6b7c65efa0fb016bc81831ff220d68a3c5757740ec9548f8d8",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set3.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f5ed50e0b908ce15ee35a614cb76323b33d44d457e9bd70fd11d3026a432924a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b72df233c6d8068748d0d939a5f99138da186303d9d41f7ab711636a8da9eb46",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c9bcd6f156451eb84271d8ee665f72e12838c4a9554c0b0bb14575ed5cf3b5b6",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b0cbf000c24886f4e4358439c01cd2f32064b51deba855b2ba47d41b9e1cb980",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "be8e96ef99b31ff75cbba502b209d28d220f7ab6a35fb30ba6afd960ac1e81cb",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5bc4fa05094c0181a640cdf1ad78ddb352bd52ad98da40969a0d1bcd2c55127c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e0f66ea9e9ccd82e234f0dcd2cd67327fc3881965465e6e4b69e4446f0959e89",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1d441e7605015488854e118c11473e9e0fe9abdc26b816d68b5f1bf6d3c9402c",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8af4bac221ade107ed1df035bdf7b6da3d4461355fd9a414b4a6fcc723df6439",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "646c4414dd4a4f7af79dfee9e8fe68307eddbaabbe58965e66844be37ebb3b01",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1645428a25953d4500f139d6637b5211c243e3745a6c2ebf81845ef98bcd5c76",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "66c097bd56bc485a685ec67be369bdc78bccaefa3f2b2c9c1165561c01a109fa",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "af0e43c3a0c953dc45bef4d4c58e083fbe87d034054f3b33a48e4c7aee48f0ba",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ffc344351b553abf71970daed7d40207f0aa6f059313953cb1b3c8fbc618580d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ffd4efb20318bb15659a5b7129cab2c212abc6de6e3aa8b38c0b636b911c096a",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c124dca6af5eda2481fb55b1c081696dcc5bcff64a67627193aa67fc74e2fb9d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2d7484cb8db8b9820f8cc1c3ca80035bc2119d101c63679998a87329b8025f0d",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4e8987458d2915a3ab4664a4148b11fe77543d477992c5df518ae24e85d880ca",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "81e920cc90b77716039d86133dc516b4a9deeb092462c05147a77049e6ac5d24",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ce63363cb7dcee3c76088c3ba2b343731de0ee877fac300ab2f793ae7d234178",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "339c393f71862e8bfd417faf5ebc507d56e014655e3e094ccf19e36aacf5e2e7",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ec79d5b23284ef48d15438a396d797d2a55fdf6ae4e798254633f93e011936b3",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d5f166ec8b20379716b17db81a724e3af6106d157359cb00dd6914296710d579",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cc0a10009d2bee929d7521014b397727ae09b333196fd0f7381df3c6165f3f36",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set2.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f827d67df9b6edd46036c85a455d8c1e99a2a30f50e37d6b3eebcb5038cb30d5",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].skill.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7216d16e5eeb7f3277c381c0694632806b9b01992b2e6092ade057c107d6a4ec",
+      "authoring_file": "authoring/ko/master/abilities/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.enemy_list[*].ultimate.ability_set1.name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "bedb18cb78043622e10d49be90d9a7b5300fd963f4a7df0b34f3ca2abf2363ce",
+      "authoring_file": "authoring/ko/master/gacha/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].prize_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "bedb18cb78043622e10d49be90d9a7b5300fd963f4a7df0b34f3ca2abf2363ce",
+      "authoring_file": "authoring/ko/master/gacha/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].day_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "bedb18cb78043622e10d49be90d9a7b5300fd963f4a7df0b34f3ca2abf2363ce",
+      "authoring_file": "authoring/ko/master/gacha/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.prize_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "db2ab7eafeaad8803243fa51d2719339ea89a10864364e7df7a9f77ffdd471eb",
+      "authoring_file": "authoring/ko/master/items/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "db2ab7eafeaad8803243fa51d2719339ea89a10864364e7df7a9f77ffdd471eb",
+      "authoring_file": "authoring/ko/master/items/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.prize_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dfe49e3a13e235e239ca92816978a500906d6a21c526862bc01e46b599d5f3ef",
+      "authoring_file": "authoring/ko/master/gacha/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_play",
+      "path": "next_gacha_info.m_gacha_ticket.description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dfe49e3a13e235e239ca92816978a500906d6a21c526862bc01e46b599d5f3ef",
+      "authoring_file": "authoring/ko/master/gacha/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_end",
+      "path": "time_product[*].m_shop_item_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1da4adc3b8489455bb43c6ee00d821af8f14569175ae863be0164fd377b374f2",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].soldout_info"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c6b65bc081c4f9ba96d077c71934b2345976237b6ff8c76ec03c61b71b96b83f",
+      "authoring_file": "authoring/ko/master/shop/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cd7482690e4d9da3e8baaf58557255ef4bbbe9ee7811e1caddb6610254c01b9c",
+      "authoring_file": "authoring/ko/master/items/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.use_item_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cd7482690e4d9da3e8baaf58557255ef4bbbe9ee7811e1caddb6610254c01b9c",
+      "authoring_file": "authoring/ko/master/items/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_preparation",
+      "path": "quest_preparation_canvas.chapter_quest[*].use_item_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9fe8432e9266cd76f82dbd25eebf33677c46b03103af1ff2d159f185c51e1833",
+      "authoring_file": "authoring/ko/master/items/stage_b_20261219.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9fe8432e9266cd76f82dbd25eebf33677c46b03103af1ff2d159f185c51e1833",
+      "authoring_file": "authoring/ko/master/items/stage_b_20261219.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.use_item_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9fe8432e9266cd76f82dbd25eebf33677c46b03103af1ff2d159f185c51e1833",
+      "authoring_file": "authoring/ko/master/items/stage_b_20261219.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/total_war_detail",
+      "path": "total_war_detail.drop_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "47d54eff08ceacb278893cb21ba06c9339d1521cab951db0b4956fd13b3ed025",
+      "authoring_file": "authoring/ko/master/missions/stage_b_20261219.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b0701ce154d1eeca710b050e46de54ea6733a846fdd889e34b1252b236153449",
+      "authoring_file": "authoring/ko/master/items/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8764e7c422cafe73aa6c6a949b15647a728c8bc02c21c8e2bd5a5fe1a0b3d429",
+      "authoring_file": "authoring/ko/master/items/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "56fb3f8500a9d60b70b0a0fee549bd5d6339d12b381d06c336b8a94e1e4e2bbb",
+      "authoring_file": "authoring/ko/master/equipment/43047.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/event_quest_main_index",
+      "path": "event_quest_canvas.quest_list[*].prize_list[*].equipment.description",
+      "composition": {
+        "separator": "\n\n",
+        "rule": "equipment_max_stats_note"
+      }
+    },
+    {
+      "kind": "api",
+      "entry_id": "56fb3f8500a9d60b70b0a0fee549bd5d6339d12b381d06c336b8a94e1e4e2bbb",
+      "authoring_file": "authoring/ko/master/equipment/43047.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.prize_set[*].equipment.description",
+      "composition": {
+        "separator": "\n\n",
+        "rule": "equipment_max_stats_note"
+      }
+    },
+    {
+      "kind": "api",
+      "entry_id": "c027ef845570ef6c3085ff96d9e62397c4a549c4b8b2e9e3e359d7a4f628ead9",
+      "authoring_file": "authoring/ko/master/equipment/43031.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].equipment.description",
+      "composition": {
+        "separator": "\n\n",
+        "rule": "equipment_max_stats_note"
+      }
+    },
+    {
+      "kind": "api",
+      "entry_id": "1363f6053ec6c1858404bb6f5b4ac0b6c9740944fe929d20ed327ee7848ce305",
+      "authoring_file": "authoring/ko/master/equipment/43046.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].equipment.description",
+      "composition": {
+        "separator": "\n\n",
+        "rule": "equipment_max_stats_note"
+      }
+    },
+    {
+      "kind": "api",
+      "entry_id": "2d23050862388ff3943edf01babcfaf756f301c0d240669baad40bcd328da45e",
+      "authoring_file": "authoring/ko/master/equipment/43045.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.drop_set[*].equipment.description",
+      "composition": {
+        "separator": "\n\n",
+        "rule": "equipment_max_stats_note"
+      }
+    },
+    {
+      "kind": "api",
+      "entry_id": "5b82832d513b22493042611d13012be4e1182f034d25235f11a593edff4d9c95",
+      "authoring_file": "authoring/ko/master/character_info/1210.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f43c7bd524314a4a317a0604b2210a8be02fe5bcb86becb4a4c1bc3521063022",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d021d3f0f8e6a378ce3ce4cf8433365e6b3392472e18961685febcb44b24220a",
+      "authoring_file": "authoring/ko/master/character_info/1302.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2595bef6cefea3edf11e5c8015756f1149dc6eaf9f1b7a163acd08c5cbf454a0",
+      "authoring_file": "authoring/ko/master/character_info/1228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0ae02a11e12bd18f9b61d7c56dc8b75ded06b2e5407aea2115767eb1b84a260d",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "301cd621fa6ef059004d3a2487534624a07729dd478215290b588e6a9e9d211d",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d52704da8c7a8ab5e1272fa6f73ba5e64bfe35f735badc5fe4e3e5bd44c97846",
+      "authoring_file": "authoring/ko/master/character_info/1028.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "91f6618b4be1d1d7140faaa304848ccfaaa4e38ecc57aced6dcb594e8b2fb79c",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c8ee7c45516836b39c07869adad4260f9f2f0c2b115c5c73d1a7781caa3b12fa",
+      "authoring_file": "authoring/ko/master/character_info/1502.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].birthday"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b31213753df90d98557a6c9f7e22704f2ef5f3f04aea5b242a9eb66934fe68d6",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c7e0af3ba31a54abffe09ec2e73fc1e75e0e1b9645f9aad488beaa357287163a",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a92eaf50e2d87e3beb8d0a81fd3740ea85279536870b49cd089c2633bf48d62e",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c495ab7b894bba9bc64e4d900dd95324420602257eaf76f5f415d46b460e9fe3",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ef9596af214f86fbe11ab19403532d460c339b796e30873b468d11d86ea512a9",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c4218c3ffe8d9c50e7dbf5d415bf15a94942b4ef0b658ec7d098d333d20a86b9",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7729d1e72940bdd5d78c13eac8f5310ed76a7fec9c9ec822056eed88e7a345cd",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "adcccd7117cb39dad9171aa4f1e478bd5ff42e703b4a3d10c292b2d55e1cf876",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv"
+    },
+    {
+      "kind": "api",
+      "entry_id": "dc1cd69c259119c7acc42f5a7dc9d868b320ad1390aa1a9644f57558e7dde548",
+      "authoring_file": "authoring/ko/master/character_info/1210.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "51808431f7b831e59b1a00a297f486253291807ffeb7d576116d09598dfe0d5a",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6c19b39eb3b02eb636b523f6752e87229a5778797af52cdba53b54b0949b2c33",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "24c9b10ee76042d8e673107323744620d6eeff8e745148c57575efa33aace022",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1a1a82b2080c5509a9f2bfe0cd5fbafc6eeae187cc924e639521e155cf3c1dd2",
+      "authoring_file": "authoring/ko/master/character_info/1123.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "fac5a458dfe30d1b73d6abdeff5da35c7c4e11e017c878ec1a7605087fc5695b",
+      "authoring_file": "authoring/ko/master/character_info/1228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "2890c9085ed25273356385d277b36f233fdbb564d5f2c21ced639c9b48c507e5",
+      "authoring_file": "authoring/ko/master/character_info/1125.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b2a315271ad2cc2a6bd557cd24d756fa4fde1b3e3ca70e0884f1c6b49437970b",
+      "authoring_file": "authoring/ko/master/character_info/1038.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1d978473c37964cd7136c4509c7926d4ce3f3091e4df311f9320e765f372c204",
+      "authoring_file": "authoring/ko/master/character_info/1411.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "52e9f353181a908b033ebf21c382db92f29ebddedc944906fecae01202261f1b",
+      "authoring_file": "authoring/ko/master/character_info/1302.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3c8594a02f02e3fcb79ee174b78463fe02a28e326641c4ba2d1a0b16a85fb357",
+      "authoring_file": "authoring/ko/master/character_info/1405.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d4226a8e091b09aad898b424057902ee1d6c3b83d56877ab33972648dd123969",
+      "authoring_file": "authoring/ko/master/character_info/1028.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4b63dd23207daeba3598c5a97f09cb28e6ed99da004ed80e60ec6cc5bb41f23e",
+      "authoring_file": "authoring/ko/master/character_info/1041.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "1533458a82d8c1cca4d00de78b3e65e771aa86d515368b5a294621a5185fdfe9",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust"
+    },
+    {
+      "kind": "api",
+      "entry_id": "e7534459b45c3b22e43593388641a25c7bdbfa760747bf2ecce762ce8ceb5993",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5987f51813dfb3f2466d42422b95b2781b20ff188b4bbaeb372dc6c4475efe57",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8d633e4b710207672ea4e46b30fa37decb9b18b07b686038e57c5e17cd003de8",
+      "authoring_file": "authoring/ko/master/character_info/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust"
+    },
+    {
+      "kind": "api",
+      "entry_id": "24a0a55787a528df617ad49f219115d0793f293fae39202045b9d588d240fc05",
+      "authoring_file": "authoring/ko/master/character_info/1302.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "b8a5a1652ab8c3f2ba95215028d0ae77b034aa04cf5c4dfa51c3c344568eb46e",
+      "authoring_file": "authoring/ko/master/character_info/1125.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "54d608ce5b16e2c33cf304038fdcb0bed65f01e0afe605d1a415bdc8236d5c72",
+      "authoring_file": "authoring/ko/master/character_info/1016.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c4f9b31e2f82c122d14c9bf0378ec5b01bafb508adc079457e47afb346fbd470",
+      "authoring_file": "authoring/ko/master/character_info/1041.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "c6f4f020777090be66d01e875e71a5fde8448209f45600e91748e8bf7bb963f2",
+      "authoring_file": "authoring/ko/master/character_info/1028.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "eef094d19e12da72efa35f0101120e71a0cadfb615bf6e606f8ea1891d675a2c",
+      "authoring_file": "authoring/ko/master/character_info/1405.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "5f088efa2b091bda4ddff584c340a84aebf06c4d4102b63751559883493ff809",
+      "authoring_file": "authoring/ko/master/character_info/1225.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "cab0247d32d2bb9ae13aec67b9c45c8325b9bc696ff3f48701883a3f5e53fec1",
+      "authoring_file": "authoring/ko/master/character_info/1210.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "34939ab0e8b0f2a96fcd79bc8e06767ccdea680a775a12887be6e9ec3b6dc26f",
+      "authoring_file": "authoring/ko/master/character_info/update_20261222.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "db349f3ff9297892e4d4493acf2993e3b5deb41ecf5af896cff3a11e03c31722",
+      "authoring_file": "authoring/ko/master/character_info/1123.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "32aab234100d3ed348f5a1b0d220815e4a697ba8c6366ac62ea354245b260d7c",
+      "authoring_file": "authoring/ko/master/character_info/1411.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "927c52880baf81e50b0c7c1a79683794df13e1388508c0a985bcbdd165b5a2d5",
+      "authoring_file": "authoring/ko/master/character_info/1228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "9a99ca04135bfc40382e790feca6b200d163990fa6845938fd5367e9f8ff3a9a",
+      "authoring_file": "authoring/ko/master/character_info/1038.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].word"
+    },
+    {
+      "kind": "api",
+      "entry_id": "03acbd501da564cc3c38745fcca5cb81e4e38a178de99d482559807a9f3033c6",
+      "authoring_file": "authoring/ko/master/character_info/1402.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/home_index",
+      "path": "home_canvas.home_chara[*].text[*]"
+    },
+    {
+      "kind": "api",
+      "entry_id": "108c6e3d7968c160dae517ce8ff24b1eab60ea539251b5f324af57071a47333a",
+      "authoring_file": "authoring/ko/master/items/stage_b_20261219.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/home_index",
+      "path": "profile_canvas.achievement_only_list[*].description"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ee1cf6c5d065db513f2089a23583d9560bf3b9356fb36116dfe1dedc60c8ea7e",
+      "authoring_file": "authoring/ko/master/quests/galaxy_2190.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/mission_index",
+      "path": "mission_categories_infolist[*].name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "12744f6b7890a849e6921381ec6189d43f2e2072728aca86af53bc4c5c2bb941",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "0ad03206919901d1c991cf0b13fffd820c78ed78cd0996e1410b634d039dca68",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "43181dbe7842801af02372951b8e36fcf8c8cae8eff4dd8a2ef6a7ef5eec1add",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "3afef14d96388fa2d82597e2cff7becb223785deabd77dfdfcb164625aee6b5a",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "537152af1514178f77fb6d26e9c844a76dc932f931eded81561293a0bff39f24",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d05e52610dfd360ab746b01793f838f279c453dd7165bb8efbcc60cc52e15a83",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "4ecec34f733e484ddeb54420e2b561131438fde2090315dec24d879610180a79",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "a5dd2513865183e0653afc9d2f9d167457ff4be40282614e2728e16112f70417",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6ac0a0d7cb72680b8f62d4ff665702bb1f9e48cba52b39558d9cc98a3777c966",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d55335c38747c09ce62efaa75d84c9db30544f437361b31ddd48f184b23ca9e4",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "998b98a0ea7e39d0bab58a3938da67acfe6598880c680b330164dc179f600784",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "050bba4903068984ab9223e0fd350f1c7aa21ad1b552e272a888a8b9ae6af367",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "826cc44dfd080c21c53385b22efd1d225981e02dff1bf0ee4d634ff8b6d33240",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "6eb328e77fba1d29c20c7a8045082f2dfa2b743ba16d824dde9f3db0dce97633",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "88f70306c85b6a5cdb680f4f2a1e940209ff38808a6be659f5097aad371d0719",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d9ec7e03c24a3cdb606dc4cbe31da2ee57a42c54cd21bd7ac43ddf1f24b7135e",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d753403222fa318a24b32379c5d86f48b392f5a974e322556513965bba04f0fe",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/quest_detail",
+      "path": "quest_detail_canvas.quest_detail.episode_desc"
+    },
+    {
+      "kind": "api",
+      "entry_id": "7cdc9a391585c4e5ccfc73eacf5ed5e95a3915e6a09ed21a033efd38b6272f0c",
+      "authoring_file": "authoring/ko/master/quests/update_20261222.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/story_index",
+      "path": "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "21b1462dfd808d72ebcb54a17a4d611909f836ddeb4b9349daacbedd2ad2c893",
+      "authoring_file": "authoring/ko/master/quests/update_20261222.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/story_index",
+      "path": "story_canvas.eventchapter_list[*].story_list[*].story_name"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ada0a6d110f3a1a5b2531e344b9998334c511346553cc4c6f922e1f073f337d8",
+      "authoring_file": "authoring/ko/master/quests/expand_20261228.json",
+      "evidence_level": "observed_api",
+      "endpoint": "/tower_quest_main_index",
+      "path": "tower_quest_canvas.chapter.chapter_name"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "f48d63c1024f4ff69c928a90580b241d1b02dafba0089373bbf319eeb776739e",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "b6e20c492b22613616f53c8554c0300f1fa9f50a01ba803e2c0e577829002894",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "9909b188a5e961257fedac15cef9609610fa8df175bf9d7fa0c7d109c0d12a8e",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "37b3c982ab8d0aa8b6680612125b2a0aaca3d76c937a94d514b9931e77218c93",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "7c529bc1007287fe99acab5462a1b0a9a0999cda1ed34be0490644f870f1839f",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "7e4a6db26d6ecaaf55ee9f148eee7c37dd18459692e2fec85cf34a10cad4129c",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "6f4031eaea52e3ccc53e5d324fff954e547b6dbded6926f34b9dfb3a2c1cbd48",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "ae8d7ad58f35776c1197c032528d71a820814284e8e2b945a3fe4c7b92009e44",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "e0de246ee0b98a6a6f26f8ad7885e0c74865851f2a8769aaba24451aee33e2e6",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "8adf2cf1f9a275b164bbbcbe58497bc3d3d4a18e4957e1cc0b52b5a6bb74403c",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "aa891eda36df116a2f4b882483dea0ec1230a1922f87e9f307a7313baeb9b712",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c51f60757e2bfc942f6d33ef7c2cd7aa6e985c9cabf11936df7685b0c89d08f2",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "e6e54f3904e2db58ea3542bd0b9975f2439b26f808e51e2c29af67d04f95d64f",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "7154a8bc6a6937a6b6e36161add7683a08fbe5f96d592e847bdf7dafe481f25b",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c0db88e54ce8153750d12f0e743d1dd645e02c3304c5797c5291c6f799103f04",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "4fe9c2c57784f3c5f36bf09bdd773998fdb5b1f7478fa20b743b949fe6df73d0",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "0dfaa99ba6475e9fb3e134621dc7af80b07d57670d8d155df2e98d7156e18b93",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "5b2020c0d32d5783593e0ffa1ebff82e1e0253791aa5297af1c19e52e761c23b",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "9881aeada44b38d25ac2bf41cf876cd5401949b2cbbb029e0752514d618566e3",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c45bcc16c2bd9b1747718a163e82d222c8b5ec65b1225f9c4e716933f10ceda6",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "2cf75986153e0285778a9a9dada215f23ccd72fbb1f0fff49a68b235b25399a2",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "f041130b956ce5dcba35ddd1a9bb847dfa319d42d7940fc78e92ce2befe289a6",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "5d2fc0607021d4dc4303e9b4cb06905282accdd0f4111755d4a3aa7ee57a2b6f",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c919c8c6bf80d176318830d77ed5b332953363778ed0195871532116fe6bc19d",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "434e6323a95d7c4e08869e1eae75fd290534f473c8f47ecac419a491eb7f06bb",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "347f3136b079d0fad1e75f1ce6557a009e687505a4a2a2f794659d888ee559c7",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "b1ba6e24a32ccd60419fcd383c54681d8ce235a4ba544b6c28ee96fd1eae3589",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "30f8834decc326480c31df12f5a156cf1660640b0d3e346946b83e76deec5cbd",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c9302b46112d4c340d88f927801de2a1e3b4aac101aab03916beaabce6c86c9b",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "3872059e0a82ef43398eecb4b31aaab4045f59ce07b43e61f0859b92a94f6d7c",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "cb075f22c5999fed33f03b3a78071764fbf17b4dbb26d7b4cac4dfc24a97eb5f",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "16f48cfb4b0e2d17723c67b98d47cd36a29f349ce87c5eb8af7f54c83edc1934",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "f59aa3d0f291311e0664606cbaaeac94075c8742e3fddad876c1778c3466024b",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "404ab7d46400bcf1672bd089c5207bf516a15a325d0447c0b669cbe96d774e12",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "1a1529e36d7f92996980dac8f2e5e17c213c3225402f6f1c7d36c550ff9fdda5",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "7b4e4e08b031fb702f6a2417631d8432a7d1ece2d6e536d730353c3e36fa9937",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "abf5d4f594acd3c798156cdb6d99d9db54ff89e95c8ed0d097c1a46f385491aa",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "550db5e05ba660ccf8167a42b421aaa3b5696cd40da65cc1be76135bab86bf8d",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "9ab1260fbc5ec561b90eebcb264f75dddc2ed8d9f56003eb297f0521bbf31f9f",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "27d76f3e4c21babbf5aaf9cbc65c7736681dc661bab366791390f75f9060644c",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "744ca0198ce72a0bf486c5455a9ea10592ae466f67851bea93ecfc25c58ba154",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "fd8477c5a3320bcaa146e033a0593e9f7fbb1f2fd7083b36527a5cce12426e35",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "5b5cda6fed374583369d757daeaea6cf2fe92f49b0feb41cbb207652b28bbd23",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "a58bc34d4d62d596c92eb14e6959045a5d273de3e2ae368ed023e3058e38ce52",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "0018314bc465c704e7d3c5d5e08a4d569e6b62f2e099e390b0049975edba570f",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "9cb72fd79e0b9abeb6d2f85d725c8213ebb1dfb0a88beb378648f81f6f1f4ba8",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "31349ea19d147885dabb3fd1e175c9c4719cb95efcb8ff5c39fa90d3a215a9bb",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "bd4d5539c87c3a213d4a6ee9df1064fc44ebba1cb90668533b8326a56161d4f6",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "4922a96a3a72665e2ad014e488a92dcaa5caa4197b2b7b317cfe227e29aa90c2",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "0d27e8d871b6ef010c6ff3f494d526a9a9b09ccf4d7ba436dbc51b1de31581e8",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "4d365d18b060ed933b40b69f13c8540e329ba672e763d3b30cb6bc131c57650e",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c3dd37eb440e577d2804859dea45405e4a0f4af4cff448a1818cea22172dc898",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "c886bb83d55668718b23ba88512823bbe3c8c5a37a876edc370c85f2e27b29b8",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "15b5362a3f714fa65adaec572bb62acf50b7f0cb017b449128e8ea9267fd3d65",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "0efddce8aff88bbbd3842b71e8e66642ed7b84ad05cab6a27afe69ad11c3ecad",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
+    },
+    {
+      "kind": "ui",
+      "entry_id": "0a09fe3649631b5028eb8bdd3eea0cf43e57b48f759d4f75006bd2f71f08a5c5",
+      "authoring_file": "authoring/ko/ui/static_ui/expand_20261228.json",
+      "evidence_level": "android_static_ui"
     }
   ]
 }

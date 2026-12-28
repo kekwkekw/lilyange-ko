@@ -37,6 +37,7 @@ namespace UnityEngine {
     public Type GetIl2CppType()=>GetType();
  }
  public class Transform { public Transform parent; public bool IsChildOf(Transform t)=>this==t || parent?.IsChildOf(t)==true;public string name="ButtonLabel"; }
+ public enum VerticalWrapMode { Truncate, Overflow }
  public enum FontStyle { Normal,Bold,Italic,BoldAndItalic }
  public enum HideFlags { HideAndDontSave }
  public class Font(string family,bool hangul) {
@@ -52,7 +53,7 @@ namespace UnityEngine {
  }
 }
 namespace UnityEngine.UI {
- public class Text:Component {public Font font=new("MPLUSRounded1c-Bold",false);public FontStyle fontStyle;public int fontSize=20; public string text{get;set;} public void OnEnable(){} }
+ public class Text:Component {public VerticalWrapMode verticalOverflow=VerticalWrapMode.Truncate;public Font font=new("MPLUSRounded1c-Bold",false);public FontStyle fontStyle;public int fontSize=20; public string text{get;set;} public void OnEnable(){} }
  public class InputField:Component {}
 }
 namespace MelonLoader { public class MelonLogger { public class Instance {public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
