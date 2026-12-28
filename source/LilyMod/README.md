@@ -22,7 +22,9 @@ translated fragments when the game rewrites a line to append a line break.
 LilyMod.dll embeds the Unity Android bundle with unmodified Resource Han Rounded KR 0.990
 Medium and Bold and Noto Sans KR Regular. It materializes the verified bundle, notice and
 rounded font OFL under UserData/LilyMod/cache/fontpacks/<bundle SHA-256>/ on demand.
-Keep Noto and its OFL at the two existing KoPatcher paths. No extra ZIP entries are required.
+For new releases after 0.7.6, use the [packaging tool](../../docs/PACKAGING_KO.md).
+The existing NotoSansKR-OFL.txt entry carries the combined license notices for LilyMod and both fonts.
+The source archive retains each notice separately. Keep the three KoPatcher paths unchanged.
 Loose files from earlier trials are left intact. Missing or invalid files use the Korean fallback.
 LegacyFontMode supports auto (default, by role), bold (700), medium (500) and regular
 (Noto Sans KR 400). The lightest option is labelled 얇게. Existing classic configs

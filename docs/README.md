@@ -4,7 +4,7 @@
 
 - [설치와 업데이트](../README.md) · [모드 빌드와 캐시 동작](../source/LilyMod/README.md)
 - [번역 정본과 앱 배포 구조](ARCHITECTURE_KO.md) · [수집 자료 반입](../tools/crawler/README_HYBRID.md)
-- [CDN 갱신과 정식 릴리스 절차](UPDATE_PIPELINE_KO.md) · [라이선스 적용 범위](LICENSING_KO.md)
+- [CDN 갱신과 정식 릴리스 절차](UPDATE_PIPELINE_KO.md) · [모드 패키징과 검사](PACKAGING_KO.md) · [라이선스 적용 범위](LICENSING_KO.md)
 - [동결 HOLD 정책](../policy/HOLD_POLICY_FROZEN.md) · [동결 시점의 입력 기록](translation-review/20261130/AUTHORITY_FREEZE.json)
 
 ## 작업 이력

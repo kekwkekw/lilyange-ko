@@ -22,7 +22,7 @@ Copyright © 2026 kekwkekw
 | Noto Sans KR Regular | [배포용 TTF](../fonts/NotoSansKR-Regular.ttf) 및 모드 내장 폰트 번들 | [Adobe 저작권 고지와 SIL OFL 1.1](../THIRD_PARTY_LICENSES/NotoSansKR-OFL.txt) |
 | Resource Han Rounded KR Medium · Bold 0.990 | 모드 내장 폰트 번들 | [Cyano Hao 및 Adobe 고지](../source/LilyMod/fontpack/NOTICE.txt) · [SIL OFL 1.1](../source/LilyMod/fontpack/ResourceHanRounded-OFL.txt) |
 
-폰트를 재배포할 때는 해당 저작권 고지와 라이선스 전문을 함께 유지하세요. 설치용 ZIP의 Noto Sans KR 고지와 모드에 내장된 Resource Han Rounded 고지의 위치는 [폰트 로딩 설명](../source/LilyMod/README.md)에 정리했습니다.
+폰트를 재배포할 때는 해당 저작권 고지와 라이선스 전문을 함께 유지하세요. 0.7.6 이후 신규 설치 ZIP은 기존 패치기와의 호환을 위해 `UserData/LilyMod/THIRD_PARTY_LICENSES/NotoSansKR-OFL.txt`에 LilyMod의 라이선스 전문과 두 폰트의 고지를 구분해 담습니다. 소스 ZIP에는 위의 개별 파일이 들어 있습니다. [패키징과 검사](PACKAGING_KO.md) 및 [폰트 로딩 설명](../source/LilyMod/README.md)을 참고하세요.
 
 ## 소스와 외부 의존성
 
