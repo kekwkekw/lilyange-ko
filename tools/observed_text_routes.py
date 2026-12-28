@@ -7,6 +7,7 @@ import re
 
 JP = re.compile(r'[\u3041-\u309f\u30a1-\u30ff\u3400-\u9fff]')
 NUM = re.compile(r'^(.*?)([0-9０-９]+)$')
+HALF_DIGITS = str.maketrans('０１２３４５６７８９','0123456789')
 TITLE_LEAVES = {'story_name','stage_name','conditions_name','chapter_name'}
 
 def private_record(r):
@@ -99,7 +100,7 @@ def expand(root,out,records,apply=False):
             if composition:b['composition']=composition
             additions.append(b);present.add(key);counts[mode]+=1
         if path.rsplit('.',1)[-1] not in TITLE_LEAVES:continue
-        half=jp.translate(str.maketrans('０１２３４５６７８９','0123456789'))
+        half=jp.translate(HALF_DIGITS)
         candidates=[]
         for rule in generic:
             if re.fullmatch(rule['source_regex'],half):candidates.append(dict(rule))
@@ -132,7 +133,8 @@ def compile_patterns(root,entries):
     blocked={e['source_jp'] for _,e in entries.values() if e['source_sha256'] in held}
     catalog=root/'catalog/observations.jsonl'
     if catalog.exists():blocked.update(r['source_jp'] for r in c.rows(catalog) if c.digest(r['source_jp'].encode()) in held)
-    blocked={s.translate(str.maketrans('０１２３４５６７８９','0123456789')) for s in blocked}
+    blocked={s.translate(HALF_DIGITS) for s in blocked}
+    title_formats={}
     result=[]
     for rule in c.read(root/'authoring/ko/ui/patterns.json'):
         rule=dict(rule)
@@ -146,7 +148,13 @@ def compile_patterns(root,entries):
                 jp=a[1];ko=b[1]
             else:ko+=' '
             if '{' in ko or '}' in ko:raise ValueError('Title base contains format placeholders')
-            rule.update(source_regex='^'+re.escape(jp)+'([0-9]+)$',ko_format=ko+'{0}')
+            # Runtime normalizes digits before matching both UI and API titles.
+            stem=jp.translate(HALF_DIGITS)
+            for path in rule['paths']:
+                key=(rule['endpoint'],rule.get('method'),c.norm(path),stem)
+                if title_formats.setdefault(key,ko)!=ko:
+                    raise ValueError(f"Conflicting normalized title: {rule['id']}")
+            rule.update(source_regex='^'+re.escape(stem)+'([0-9]+)$',ko_format=ko+'{0}')
         matches=sorted(s for s in blocked if re.fullmatch(rule['source_regex'],s))
         if matches:
             original=rule['source_regex'].removeprefix('^')

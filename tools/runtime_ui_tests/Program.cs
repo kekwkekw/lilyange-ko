@@ -29,6 +29,14 @@ Check(best+"\n",bestKo+"\n");
 Check(best+"\r\n",bestKo+"\r\n");
 Check("<color=#fff>"+best+"</color>","<color=#fff>"+bestKo+"</color>");
 Check(best+"\r\n次へ",bestKo+"\r\n다음");
+foreach(var (label,ko) in new[]{(cost,costKo),(best,bestKo)}) {
+ Check("ミッション達成："+label,"미션 달성: "+ko);
+ Check("「"+label+"」を解放しますか？","「"+ko+"」 개방할까요?");
+}
+const string choc="全星必見！？最高級素材で１からチョコ作ってみた！";
+const string chocKo="온 우주 필견!? 최고급 재료로 １부터 초콜릿을 만들어 봤다! ";
+Check(choc+"２",chocKo+"2");
+Check("「"+choc.Replace('１','1')+"99」を解放しますか？","「"+chocKo+"99」 개방할까요?");
 Check("１００ゴールドを消費して\nガチャチケットを購入しますか？","100골드를 소비하여\n「가챠 티켓」 구매할까요?");
 Check("２０２６/１２/３１ ２３:５９:００から、\n「ビブリオ・キーリング」を消費して解放できます。","2026/12/31 23:59:00부터,\n「비블리오 키링」 소비 시 개방할 수 있습니다.");
 Check("ノーマル　記録期間：～２０２７/１/８ ４:５９　（上位１００位まで表示）","노멀　기록 기간: ~2027/1/8 4:59　(상위 100위까지 표시)");

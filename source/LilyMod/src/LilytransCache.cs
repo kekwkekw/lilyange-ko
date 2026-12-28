@@ -435,7 +435,7 @@ namespace LilyMod
 
             // Asset-backed UI labels can bypass the translated API response. Reuse only
             // complete registered leaf rules, with the same ambiguity/withheld guards.
-            if ((trimmed.Length <= 8192 && ContainsJapanese(trimmed) && TryTranslateUiLabel(trimmed, out ko)) ||
+            if ((trimmed.Length <= 8192 && ContainsJapanese(trimmed) && TryTranslateUiLabel(trimmed, out ko, nested: false)) ||
                 TryTranslateUiRules(trimmed, out ko))
             {
                 // Some approved fragments carry an edge newline. A split span
@@ -510,7 +510,7 @@ namespace LilyMod
             return false;
         }
 
-        private static bool TryTranslateUiLabel(string source, out string ko)
+        private static bool TryTranslateUiLabel(string source, out string ko, bool nested = true)
         {
             ko = null;
             string label = source.Replace("\r\n", "\n").Trim();
@@ -547,6 +547,8 @@ namespace LilyMod
                         { numericLabel = false; break; }
                     if (!numericLabel) continue;
                     string translated = FormatRegexTemplate(match, rule.KoFormat);
+                    // An enclosing prompt owns the separators around an inserted label.
+                    if (nested) translated = translated.Trim('\r','\n');
                     if (ContainsJapanese(translated)) continue;
                     if (candidate != null && candidate != translated) return false;
                     candidate = translated;

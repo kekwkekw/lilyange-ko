@@ -615,6 +615,17 @@ namespace LilyMod {
    Check("receipt-while-rechecking",NativeUiPatch.Last=="current"&&SyncCaption=="번역 업데이트 확인 중"&&File.ReadAllText(file)==prior);
    Pause.SetResult();await check;Pause=null;Response=null;
    Check("offline-after-success",NativeUiPatch.Last=="current"&&Phase()=="cached"&&SyncCaption=="기존 번역 사용 중");
+   foreach(var code in new[]{HttpStatusCode.TooManyRequests,HttpStatusCode.InternalServerError}){
+    Requests=Delays=0;
+    Override=(k,b)=>k=="manifest.json"?new(code):null;
+    await SyncWithRetryAsync();
+    Check("server-recheck-"+code,Requests==4&&Delays==3&&Phase()=="cached"&&NativeUiPatch.Last=="current"&&
+          SyncCaption=="기존 번역 사용 중"&&JsonNode.Parse(File.ReadAllText(file))["reason"].ToString()=="network");
+    Host("A");Modify(UiRel,"{\"key\":\"not-applied\"}"u8.ToArray());
+    Override=(k,b)=>k==UiRel?new(code):null;
+    Check("server-known-update-"+code,!await Sync()&&Phase()=="cached"&&NativeUiPatch.Last!="current"&&_ui["key"]=="A");
+    Override=null;Host("A");await Sync();
+   }
    var core=CoreRoot;var images=ImageRoot;
    Host("A");Modify(UiRel,"{\"key\":\"B\"}"u8.ToArray());
    Override=(k,b)=>k==UiRel?new(HttpStatusCode.NotFound):null;

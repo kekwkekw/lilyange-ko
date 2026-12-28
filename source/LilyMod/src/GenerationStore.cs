@@ -683,7 +683,11 @@ public static partial class LilytransStore
                 if(cause.Data["LilyMod.Write"] is string write){Reason=write;return;}
             }
             if(Reason is "authentication" or "write" or "space")return;
-            if(e is InvalidDataException or JsonException || e is HttpRequestException {StatusCode:not null} && !Transient(e))
+            // Server pressure affects status only. Do not enable short file retries for 429/500.
+            if(e is HttpRequestException {StatusCode: System.Net.HttpStatusCode.TooManyRequests or System.Net.HttpStatusCode.InternalServerError}) {
+                if(Reason!="invalid")Reason="network";
+            }
+            else if(e is InvalidDataException or JsonException || e is HttpRequestException {StatusCode:not null} && !Transient(e))
                 Reason="invalid";
             else if(Reason!="invalid")Reason=Transient(e)?"network":"apply";
         }

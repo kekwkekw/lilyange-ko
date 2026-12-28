@@ -257,6 +257,28 @@ class AuthoringTest(unittest.TestCase):
   self.assertEqual(re.fullmatch(rule['source_regex'],'追撃3').group(1),'3')
   self.assertEqual(rule['ko_format'],'추격 {0}')
 
+ def test_numeric_template_normalized_stem_exclusion_and_conflict(self):
+  from observed_text_routes import compile_patterns
+  import re
+  rule={'id':'title','endpoint':'/story_index','paths':['titles[*]'],'base_entry_id':'one','strip_number':True}
+  path=self.root/'authoring/ko/ui/patterns.json'
+  c.write(path,[rule])
+  blocked='第１部！２'
+  c.jsonlines(self.root/'review/withheld_units.jsonl',[{'id':'held'}])
+  c.jsonlines(self.root/'review/source_decisions.jsonl',[{'source_sha256':c.digest(blocked.encode()),'unit_ids':['held']}])
+  c.jsonlines(self.root/'catalog/observations.jsonl',[{'source_jp':blocked}])
+  entry=dict(self.entry,source_jp='第１部！1',translation_ko='제１부! 1')
+  entry['source_sha256']=c.digest(entry['source_jp'].encode())
+  entries={'one':(self.rel,entry)}
+  compiled=compile_patterns(self.root,entries)[0]
+  self.assertIsNone(re.fullmatch(compiled['source_regex'],'第1部！2'))
+  self.assertEqual(re.fullmatch(compiled['source_regex'],'第1部！3').group(1),'3')
+  self.assertEqual(compiled['ko_format'],'제１부! {0}')
+  self.assertEqual(entry['source_jp'],'第１部！1')
+  c.write(path,[rule,dict(rule,id='other',base_entry_id='two')])
+  entries['two']=(self.rel,dict(entry,entry_id='two',source_jp='第1部！1',source_sha256=c.digest('第1部！1'.encode()),translation_ko='다른 제목 1'))
+  with self.assertRaisesRegex(ValueError,'Conflicting normalized title'):compile_patterns(self.root,entries)
+
  def test_scenario_guard_and_protected_format(self):
   doc={'fragments':{'1:0':{'g':'a'*64,'m':0,'lh':'x','t':'공격력 10% 상승'}}}
   rel='authoring/ko/scenarios/example.json';c.write(self.root/rel,doc)
