@@ -41,10 +41,17 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     subprocess.run([os.sys.executable,'-B','seed.py','seed.zip'],check=True,cwd=w)
     cache=replace(read('LilytransCache.cs'),'new HttpClient { Timeout','new HttpClient(new FakeHttp()) { Timeout')
     cache=replace(cache,'await Task.Delay(TimeSpan.FromSeconds(30), cancellationToken)','await FakeHttp.Delay(TimeSpan.FromSeconds(30), cancellationToken)')
+    cache=cache.replace('until>Environment.TickCount64','until>FakeHttp.Now')
     cache=replace(cache,'File.WriteAllBytes(tmp, bytes);','FakeHttp.BeforeWrite?.Invoke(path);File.WriteAllBytes(tmp, bytes);')
     cache=replace(cache,'File.Move(tmp, path, overwrite: true);','FakeHttp.BeforeMove?.Invoke(path);File.Move(tmp, path, overwrite: true);')
     write('LilytransCache.cs',cache)
     g=read('GenerationStore.cs')
+    # PC host uses synthetic revision tokens to exercise Android reuse separately
+    # from the portable full-verification path.
+    g=replace(g,'if(!statAvailable)return default;', '''if(FakeHttp.RevisionId>0 && File.Exists(path))
+            return new(1,2,new FileInfo(path).Length,3,4,5,FakeHttp.RevisionId);
+        if(!statAvailable)return default;''')
+    g=g.replace('LimitedUntil(cdn)<=Environment.TickCount64','LimitedUntil(cdn)<=FakeHttp.Now')
     g=replace(g,'stamp=ImageStamp(path);','Interlocked.Increment(ref FakeHttp.PngChecks);stamp=ImageStamp(path);')
     g=replace(g,"BodyIdle=TimeSpan.FromSeconds(30)","BodyIdle=TimeSpan.FromMilliseconds(200)")
     g=replace(g,"FileBackoff=TimeSpan.FromMilliseconds(1500)","FileBackoff=TimeSpan.FromMilliseconds(75)")

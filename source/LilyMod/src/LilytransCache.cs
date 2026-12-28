@@ -382,6 +382,12 @@ namespace LilyMod
                         Log?.Warning("[LilytransStore] Unsupported CDN schema. Keeping cache until next periodic check.");
                         return;
                     }
+                    var until=LimitedUntil(Config.CdnBaseUrl);
+                    if(until>Environment.TickCount64) {
+                        Volatile.Write(ref nextSync,until);
+                        Log?.Msg("[LilytransStore] CDN retry deferred by server.");
+                        return;
+                    }
                     if (attempt == 4) break;
                     Log?.Warning("[LilytransStore] CDN incomplete; retrying in 30 seconds.");
                     await Task.Delay(TimeSpan.FromSeconds(30), cancellationToken).ConfigureAwait(false);

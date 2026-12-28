@@ -1,5 +1,6 @@
 using System.Buffers.Binary;
 using System.IO.Compression;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
@@ -73,7 +74,9 @@ public static partial class LilytransStore
     }
     private sealed class NewSchemaException : Exception { }
     internal static void RequireSchema(JsonElement data,int supported) {
-        int schema=data.GetProperty("schema").GetInt32();
+        if(data.ValueKind!=JsonValueKind.Object || !data.TryGetProperty("schema",out var version) ||
+            version.ValueKind!=JsonValueKind.Number || !version.TryGetInt32(out int schema))
+            throw new InvalidDataException("schema");
         if(schema>supported)throw new NewSchemaException();
         if(schema!=supported)throw new InvalidDataException("schema");
     }
@@ -189,9 +192,33 @@ public static partial class LilytransStore
     }
     internal static void TickSync() {
         long now=Environment.TickCount64;
-        if(!Online || SyncLifetime.IsCancellationRequested || now<nextSync)return;
-        nextSync=now+20*60_000L;
+        if(!Online || SyncLifetime.IsCancellationRequested || now<Volatile.Read(ref nextSync)
+            || Volatile.Read(ref _syncRunning)!=0 || LimitedUntil(Config.CdnBaseUrl)>now)return;
+        Volatile.Write(ref nextSync,now+20*60_000L);
         _=Task.Run(SyncWithRetryAsync);
+    }
+    // Keep the deadline shared by background workers and interactive story loads.
+    // Do not park a retry slot or the Unity thread while waiting for the server.
+    private static readonly object LimitGate=new();
+    private static readonly Dictionary<string,long> Limits=new(StringComparer.Ordinal);
+    private static long LimitedUntil(string cdn) {
+        lock(LimitGate)return Limits.GetValueOrDefault(cdn.TrimEnd('/'),long.MinValue);
+    }
+    private static void CheckLimit(string cdn) {
+        if(LimitedUntil(cdn)>Environment.TickCount64)
+            throw new HttpRequestException("CDN cooldown",null,System.Net.HttpStatusCode.TooManyRequests);
+    }
+    private static void ObserveLimit(string cdn,HttpResponseMessage response) {
+        if((int)response.StatusCode is not (429 or 503))return;
+        var value=response.Headers.RetryAfter;
+        var wait=value?.Delta ?? (value?.Date-(response.Headers.Date??DateTimeOffset.UtcNow));
+        if(wait is not {TotalMilliseconds: >0})return;
+        var now=Environment.TickCount64;
+        var until=now+Math.Max(30_000L,(long)Math.Ceiling(wait.Value.TotalMilliseconds));
+        string key=cdn.TrimEnd('/');
+        lock(LimitGate) {
+            if(until>Limits.GetValueOrDefault(key,long.MinValue))Limits[key]=until;
+        }
     }
     // Story loads are interactive. Bulk image retries must never consume their slots.
     private static readonly SemaphoreSlim ImageRetries=new(2,2), StoryRetries=new(2,2);
@@ -234,20 +261,24 @@ public static partial class LilytransStore
         Log?.Warning($"[LILY-CDN] file={AssetLabel(path)} stage={stage} try={attempt} elapsed_ms={Environment.TickCount64-start} bytes={bytes} http={http} error={error.GetType().Name} cause={detail} retry={retry}");
     }
     private static async Task<byte[]> Download(string path,string hash,CancellationToken token) {
+        string cdn=Config.CdnBaseUrl.TrimEnd('/');
         var slots=path.StartsWith("translations/ko/scenarios/",StringComparison.Ordinal)?StoryRetries:
             path.EndsWith(".png",StringComparison.OrdinalIgnoreCase)?ImageRetries:null;
         for(int attempt=1; ;attempt++) {
             token.ThrowIfCancellationRequested();
+            CheckLimit(cdn);
             if(attempt>1 && slots!=null)await slots.WaitAsync(token).ConfigureAwait(false);
             long start=Environment.TickCount64,received=0;
             int http=0;
             string stage="headers";
             try {
                 var query=hash??DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString();
-                using var req=new HttpRequestMessage(HttpMethod.Get,Config.CdnBaseUrl.TrimEnd('/')+"/"+path+"?v="+query);
+                using var req=new HttpRequestMessage(HttpMethod.Get,cdn+"/"+path+"?v="+query);
                 req.Headers.CacheControl=new System.Net.Http.Headers.CacheControlHeaderValue{NoCache=true};
+                CheckLimit(cdn);
                 using var res=await Http.SendAsync(req,HttpCompletionOption.ResponseHeadersRead,token).ConfigureAwait(false);
                 http=(int)res.StatusCode;
+                ObserveLimit(cdn,res);
                 res.EnsureSuccessStatusCode();
                 stage="body";
                 int maximum=(hash==null?2:32)*1024*1024;
@@ -282,7 +313,7 @@ public static partial class LilytransStore
                 return data;
             } catch(Exception ex) {
                 token.ThrowIfCancellationRequested();
-                bool retry=attempt==1 && stage!="digest" && Transient(ex);
+                bool retry=attempt==1 && stage!="digest" && Transient(ex) && LimitedUntil(cdn)<=Environment.TickCount64;
                 TraceFailure(path,stage,attempt,start,received,ex,retry,http);
                 if(!retry)throw;
             } finally {
@@ -306,7 +337,7 @@ public static partial class LilytransStore
             string phase="cache-read";
             byte[] bytes=null;
             try {
-                if(Verified(dst,hash))continue;
+                if(old==dir ? VerifiedCore(dst,hash) : Verified(dst,hash))continue;
                 changed=true;
                 foreach(var root in new[]{old,CacheDir}) {
                     if(root==null)continue;
@@ -347,6 +378,10 @@ public static partial class LilytransStore
     internal static List<ImageEntry> CheckedImages(string json)=>CheckedImages(json,out _);
     private static List<ImageEntry> CheckedImages(string json,out Dictionary<string,(int w,int h,int size)> specs) {
         using var doc=JsonDocument.Parse(json,new JsonDocumentOptions{AllowDuplicateProperties=false});
+        RequireSchema(doc.RootElement,1);
+        if(!doc.RootElement.TryGetProperty("images",out var images) ||
+            images.ValueKind is not (JsonValueKind.Array or JsonValueKind.Object))
+            throw new InvalidDataException("image catalog");
         var list=new List<ImageEntry>();
         var metadata=new Dictionary<string,(int w,int h,int size)>();
         var paths=new Dictionary<string,string>(StringComparer.Ordinal);
@@ -364,7 +399,6 @@ public static partial class LilytransStore
             metadata[e.Sha256]=spec;
             list.Add(e);
         }
-        var images=doc.RootElement.GetProperty("images");
         if(images.ValueKind==JsonValueKind.Array)foreach(var row in images.EnumerateArray())Add(null,row);
         else foreach(var row in images.EnumerateObject())Add(row.Name,row.Value);
         if(list.Count==0)throw new InvalidDataException("image catalog");
@@ -401,9 +435,61 @@ public static partial class LilytransStore
         var len=new FileInfo(path).Length;
         return spec.size>0 ? len==spec.size : len is >=57 and <33554432;
     }
-    private static bool VerifiedImage(string path,string hash,(int w,int h,int size) spec,out FileStamp stamp) {
+    // Android arm64 bionic sys/stat.h. A last-write timestamp and length alone cannot
+    // detect a replacement whose timestamp was restored. Decline reuse on other ABIs.
+    [StructLayout(LayoutKind.Explicit,Size=256)]
+    private struct ArmStat {
+        [FieldOffset(0)] public ulong Device;
+        [FieldOffset(8)] public ulong Inode;
+        [FieldOffset(16)] public uint Mode;
+        [FieldOffset(48)] public long Size;
+        [FieldOffset(88)] public long Modified;
+        [FieldOffset(96)] public long ModifiedNs;
+        [FieldOffset(104)] public long Changed;
+        [FieldOffset(112)] public long ChangedNs;
+    }
+    [DllImport("libc.so",EntryPoint="lstat",ExactSpelling=true)]
+    private static extern int ReadStat([MarshalAs(UnmanagedType.LPUTF8Str)]string path,out ArmStat stat);
+    private readonly record struct Revision(ulong Device,ulong Inode,long Size,long Modified,long ModifiedNs,long Changed,long ChangedNs);
+    private static bool statAvailable=RuntimeInformation.ProcessArchitecture==Architecture.Arm64 &&
+        (OperatingSystem.IsAndroid() || OperatingSystem.IsLinux()) && Directory.Exists("/system/bin");
+    private static Revision RevisionOf(string path) {
+        if(!statAvailable)return default;
+        try {
+            if(ReadStat(path,out var s)!=0 || (s.Mode&0xf000)!=0x8000 || s.Inode==0 || s.Size<=0 ||
+               s.Modified<=0 || s.Changed<=0 || s.ChangedNs is <=0 or >=1000000000 ||
+               s.ModifiedNs is <0 or >=1000000000)return default;
+            return new(s.Device,s.Inode,s.Size,s.Modified,s.ModifiedNs,s.Changed,s.ChangedNs);
+        }catch(Exception e)when(e is DllNotFoundException or EntryPointNotFoundException or BadImageFormatException){
+            statAvailable=false;
+            return default;
+        }
+    }
+    private sealed record Proof(string Hash,Revision File,(int,int,int) Spec,long Time);
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string,Proof> Proofs=new();
+    private static bool Reusable(string path,string hash,Revision file,(int,int,int) spec=default) =>
+        file!=default && Proofs.TryGetValue(path,out var prior) && prior.File==file &&
+        prior.Hash==hash && prior.Spec==spec && Environment.TickCount64-prior.Time is >=0 and <3600000;
+    private static void Remember(string path,string hash,Revision file,(int,int,int) spec=default) {
+        if(file==default || RevisionOf(path)!=file)return;
+        if(Proofs.Count>=2048)Proofs.Clear();
+        Proofs[path]=new(hash,file,spec,Environment.TickCount64);
+    }
+    private static bool VerifiedCore(string path,string hash) {
+        var file=RevisionOf(path);
+        if(Reusable(path,hash,file))return true;
+        if(!Verified(path,hash))return false;
+        Remember(path,hash,file);
+        return true;
+    }
+    private static bool VerifiedImage(string path,string hash,(int w,int h,int size) spec,out FileStamp stamp,bool fresh=false) {
         stamp=default;
         if(!File.Exists(path))return false;
+        var file=RevisionOf(path);
+        if(!fresh && !ImageCorrupted && Reusable(path,hash,file,spec)) {
+            stamp=new(path,file.Size,default,file);
+            return true;
+        }
         // Capture identity at the start of this read, not after every other download has finished.
         stamp=ImageStamp(path);
         using var f=File.OpenRead(path);
@@ -414,13 +500,16 @@ public static partial class LilytransStore
             f.ReadExactly(bytes);
             if(Sha256SpanHex(bytes)!=hash)return false;
             CheckPng(bytes,spec);
+            Remember(path,hash,file,spec);
             return true;
         }finally{System.Buffers.ArrayPool<byte>.Shared.Return(buffer);}
     }
-    private readonly record struct FileStamp(string Path,long Length,DateTime Time);
+    private readonly record struct FileStamp(string Path,long Length,DateTime Time,Revision Revision);
     private static FileStamp ImageStamp(string path) {
+        var revision=RevisionOf(path);
+        if(revision!=default)return new(path,revision.Size,default,revision);
         var file=new FileInfo(path);
-        return new(path,file.Length,file.LastWriteTimeUtc);
+        return new(path,file.Length,file.LastWriteTimeUtc,default);
     }
     // Cancellation can withdraw queued work. Once Unity owns the switch, wait for it to commit or roll back.
     private sealed class MainSwitch(CancellationToken token) {
@@ -496,7 +585,7 @@ public static partial class LilytransStore
                 var bytes=ReadVerified(old,e.Sha256)??await Download(rel,e.Sha256,ct);
                 CheckPng(bytes,specs[e.Sha256]);
                 AtomicWriteBytes(target,bytes);
-                if(!VerifiedImage(target,e.Sha256,specs[e.Sha256],out stamps[i]))
+                if(!VerifiedImage(target,e.Sha256,specs[e.Sha256],out stamps[i],fresh:true))
                     throw new InvalidDataException("staged object");
                 Interlocked.Increment(ref repaired);
             });
@@ -544,9 +633,13 @@ public static partial class LilytransStore
     }
     private static void TrimCompletedSets() {
         if(IsLink(CacheDir) || IsLink(Sets))return;
+        // Check the rollback sets *before* retiring any older generation.
+        bool canPrune=ImageRoot!=null || !Config.EnableImageTranslation;
+        HashSet<string> objects=canPrune ? RetainedObjects() : null;
         var live=DisplayRoots.Values.Select(v=>v.dir).Append(CoreRoot).Append(ImageRoot)
             .ToHashSet(StringComparer.OrdinalIgnoreCase);
         foreach(string kind in new[]{"core","images","gacha","news","fortune"}) {
+            if(canPrune && objects==null && kind is "images" or "gacha")continue;
             var active=Resolve(kind,"active");
             var previous=Resolve(kind,"previous");
             if(active==null)continue;
@@ -575,11 +668,12 @@ public static partial class LilytransStore
                 }
             }
         }
-        if(ImageRoot!=null || !Config.EnableImageTranslation)PruneUnusedObjects();
+        if(objects!=null)PruneUnusedObjects(objects);
     }
-    private static void PruneUnusedObjects() {
-        var objects=Path.Combine(CacheDir,"objects");
-        if(!Directory.Exists(objects) || IsLink(objects))return;
+    // One small, verified rollback catalog per family, never a second copy of its PNGs.
+    // An unreadable file is not evidence of corruption. A repair must match the
+    // retained pointer and is followed by a separate cleanup pass on the next sync.
+    private static HashSet<string> RetainedObjects() {
         var keepShas=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         // Finish validating every retained catalog before considering any deletion.
         try {
@@ -587,21 +681,41 @@ public static partial class LilytransStore
                 var roots=new HashSet<string>();
                 var loaded=kind=="images"?ImageRoot:DisplayRoots.GetValueOrDefault("gacha").dir;
                 if(loaded!=null)roots.Add(loaded);
+                string previous=null;
                 foreach(var slot in new[]{"active","previous"}) {
-                    try {if(IsLink(Pointer(kind,slot)))return;}
+                    var pointer=Pointer(kind,slot);
+                    try {if(IsLink(pointer))return null;}
                     catch(FileNotFoundException){continue;}
-                    var dir=Resolve(kind,slot);
-                    if(dir==null)return;
+                    if(new FileInfo(pointer).Length>256)return null;
+                    var id=Encoding.ASCII.GetString(File.ReadAllBytes(pointer));
+                    if(!ValidHash(id)) {
+                        if(slot!="previous")return null;
+                        // No guessing a replacement pointer. Protect all readable candidates.
+                        foreach(var candidate in Directory.EnumerateDirectories(Sets,kind+"-*"))
+                            if(ValidHash(Path.GetFileName(candidate)[(kind.Length+1)..]))roots.Add(candidate);
+                        continue;
+                    }
+                    var dir=Path.Combine(Sets,kind+"-"+id);
+                    if(slot=="previous")previous=dir;
                     roots.Add(dir);
                 }
                 var rel=kind=="images"?Catalog:Rel(kind);
                 foreach(var dir in roots) {
-                    if(!ManagedPath(dir,rel))return;
+                    if(!ManagedPath(dir,rel))return null;
                     var hash=dir==CacheDir || dir==LocalCdnDir?
                         Manifest(File.ReadAllText(Path.Combine(dir,"manifest.json")))[rel]:
                         Path.GetFileName(dir)[(kind.Length+1)..];
-                    var bytes=ReadVerified(Path.Combine(dir,rel),hash);
-                    if(bytes==null)return;
+                    var file=Path.Combine(dir,rel);
+                    var copy=Pointer(kind,"rollback");
+                    bool reserve=dir==previous && dir!=loaded && dir!=Resolve(kind,"active")
+                        && ManagedPath(Sets,Path.GetFileName(copy));
+                    if(new FileInfo(file).Length>=33554432)return null;
+                    var bytes=File.ReadAllBytes(file);
+                    if(Sha256BytesHex(bytes)!=hash) {
+                        if(reserve && ReadVerified(copy,hash) is byte[] saved && Resolve(kind,"previous")==dir)
+                            AtomicWriteBytes(file,saved);
+                        return null;
+                    }
                     if(kind=="images") {
                         foreach(var entry in CheckedImages(Encoding.UTF8.GetString(bytes)))keepShas.Add(entry.Sha256);
                     } else {
@@ -609,9 +723,18 @@ public static partial class LilytransStore
                         if(EnabledDisplay(data))
                             foreach(var plate in data.GetProperty("plates").EnumerateObject())keepShas.Add(plate.Name);
                     }
+                    if(reserve && !Verified(copy,hash))AtomicWriteBytes(copy,bytes);
                 }
             }
-        } catch {return;}
+        } catch(Exception e) {
+            Log?.Warning("[LILY] object cleanup postponed: "+e.GetType().Name);
+            return null;
+        }
+        return keepShas;
+    }
+    private static void PruneUnusedObjects(HashSet<string> keepShas) {
+        var objects=Path.Combine(CacheDir,"objects");
+        if(!Directory.Exists(objects) || IsLink(objects))return;
         var cutoff=DateTime.UtcNow.AddMinutes(-10);
         foreach(var path in Directory.EnumerateFiles(objects,"*.png")) {
             var sha=Path.GetFileNameWithoutExtension(path);

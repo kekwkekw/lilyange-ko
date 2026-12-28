@@ -97,7 +97,7 @@ public static partial class LilytransStore
                 CheckPng(bytes,spec);
                 token.ThrowIfCancellationRequested();
                 AtomicWriteBytes(target,bytes);
-                if(!VerifiedImage(target,sha,spec,out stamp))throw new InvalidDataException("staged plate");
+                if(!VerifiedImage(target,sha,spec,out stamp,fresh:true))throw new InvalidDataException("staged plate");
                 repaired=true;
             }
             verified.Add(sha,stamp);

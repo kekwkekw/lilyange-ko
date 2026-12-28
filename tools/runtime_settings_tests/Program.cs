@@ -192,6 +192,29 @@ try {
     Check("leave old loose fonts alone",File.ReadAllText(Path.Combine(custom,"lilyfonts.bundle"))=="bad");
     var stamp=File.GetLastWriteTimeUtc(path);
     Check("reuse same bytes",FontPack.Resolve(root)==path && File.GetLastWriteTimeUtc(path)==stamp);
+    string Pack(string text,int days,bool custom=false) {
+        byte[] data=System.Text.Encoding.UTF8.GetBytes(text);
+        string key=Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data));
+        var dir=Path.Combine(root,"cache","fontpacks",key);
+        Directory.CreateDirectory(dir);
+        var bundle=Path.Combine(dir,"lilyfonts.bundle");
+        File.WriteAllBytes(bundle,data);
+        if(custom)File.WriteAllText(Path.Combine(dir,"my.txt"),"keep");
+        var when=DateTime.UtcNow.AddDays(-days);
+        File.SetLastWriteTimeUtc(bundle,when);
+        Directory.SetLastWriteTimeUtc(dir,when);
+        return bundle;
+    }
+    var rollback=Pack("previous",3);
+    var obsolete=Pack("older",7);
+    var unrelated=Pack("custom",8,true);
+    FontPack.Trim(root);
+    Check("trim verified old font bundle",!File.Exists(obsolete)&&File.Exists(rollback)&&File.Exists(path)&&File.Exists(unrelated));
+    var fresh=Pack("new",0);
+    FontPack.Trim(root);FontPack.Trim(root);
+    Check("keep newest previous pack and custom",File.Exists(fresh)&&File.Exists(unrelated)&&File.Exists(path));
+    var bad=File.ReadAllBytes(path);bad[bad.Length/2]^=1;File.WriteAllBytes(path,bad);
+    Check("repair same-size bundle",LilytransStore.Verified(FontPack.Resolve(root),FontPack.BundleHash));
     using var dex=Assembly.GetExecutingAssembly().GetManifestResourceStream("LilyMod.native_ui.dex");
     using var buffer=new MemoryStream();
     dex.CopyTo(buffer);

@@ -200,6 +200,7 @@ namespace LilyMod
                 var font=asset?.TryCast<Font>();
                 if(font==null || !font.HasCharacter('가') || !font.HasCharacter('힣'))
                     throw new InvalidDataException("No Korean glyphs in "+filename);
+                FontPack.AfterLoad(LilytransStore.RootDir);
                 LilytransStore.Log?.Msg("[LILY-FONT] Loaded pack font "+font.name);
                 return font;
             }catch(Exception e){
