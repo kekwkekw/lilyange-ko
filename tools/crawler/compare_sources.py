@@ -19,7 +19,13 @@ def compare(pc, checkout):
            and not {"bin","obj","__pycache__"}.intersection(p.relative_to(b).parts)
            and p.suffix.lower() in EXTENSIONS}
     files.update(Path(f+".py") for f in DEPENDENCIES)
-    files.update(p.relative_to(b) for p in b.glob("test_*.py"))
+    # Report related tests separately. The PC runner never imports release tests.
+    tests={p for p in files if p.match("test_*.py")}
+    files.difference_update(tests)
+    tests.update(p.relative_to(b) for p in b.glob("test_*.py")
+                 if (b/"crawler"/p.name[5:]).is_file() or p.stem[5:] in DEPENDENCIES)
+    test_differences={p.as_posix(): "missing_local" if not (a/p).is_file() else "different"
+                      for p in sorted(tests) if not (a/p).is_file() or digest(a/p)!=digest(b/p)}
     mismatches={}
     fingerprint=hashlib.sha256()
     for path in sorted(files):
@@ -33,6 +39,7 @@ def compare(pc, checkout):
         elif digest(a/path)!=expected:
             mismatches[path.as_posix()]="different"
     return dict(checked=len(files),checkout_fingerprint=fingerprint.hexdigest(),
+                tests_checked=len(tests),test_differences=test_differences,
                 differences=mismatches, aligned=not mismatches)
 
 if __name__=="__main__":

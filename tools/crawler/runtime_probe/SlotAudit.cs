@@ -94,11 +94,11 @@ public static partial class LilytransStore
                     bool seen = evidence.TryGetValue(key,out var ids);
                     if (seen) observed++;
                     bool matched = ResolveDisplay(source,slot,out var value,out _) &&
-                        !string.IsNullOrEmpty(value) && value != source;
+                        CompleteUi(source, value);
                     if (matched && value == approved) continue;
                     if (matched) differed++;
                     var digest = Digest(source);
-                    bool ui = TryTranslateUi(source, out var fallback) && !string.IsNullOrEmpty(fallback);
+                    bool ui = TryTranslateUi(source, out var fallback) && CompleteUi(source, fallback);
                     bool same = SameValues(source,approved);
                     string reason = matched ? "different_display_value"
                         : source.Contains('{') || source.Contains('}') ? "unformatted_placeholder"

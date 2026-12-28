@@ -1,4 +1,68 @@
-# Authenticated collection → authoring reuse
+# 리리안제 수집기와 번역 대기열
+
+이 저장소에는 수집·분류 공통 모듈과 오프라인 표시 검사가 있다. 전체 회차를 실행하는 `refresh_translation.py`와 기기 자료는 별도 PC 작업 폴더에 있다. 아래 명령은 별도 표시가 없으면 저장소 루트에서 실행한다.
+
+공통 도구는 Python 3.12 이상과 Pillow를 사용한다. Unity 번들 내부를 읽을 때는 UnityPy가 필요하다. 로컬 자료 검토에는 UnityPy 1.25.4를 사용했다. 표시 검사는 .NET 10 SDK로 실행하며, 모드 변경 시에도 GitHub Actions에서 같은 검사를 실행한다.
+
+```powershell
+python tools/crawler/compare_sources.py --pc $Pc --checkout $Checkout
+python -m unittest discover -s tools -p "test_*.py"
+python tools/crawler/runtime_probe/test_probe.py
+```
+
+## 출처별 수집과 누락 추적
+
+PC 실행기는 신뢰하는 로컬 `--cdn` 체크아웃의 공통 모듈과 검사 프로젝트를 사용한다. 수집 전에 공유 파일의 차이를 `preflight.json`에 기록하고 해당 모드와 빌드한다. 테스트 차이와 실행 파일 차이는 별도다. 원본·관측·외부 사이트의 자료와 출력은 Git 밖에 둔다.
+
+전체 실행과 별개로 아래 명령으로 관측 자료만 비교할 수 있다. `--download`만 인터넷을 사용한다. 출력은 각각 새 경로로 지정한다. 사이트는 [공개 캐릭터 도감](https://lilyange.future.moe/)과 그 페이지가 직접 연결하는 목록만 읽는다. 선택 자료를 생략한 경우 해당 범위는 미확인이다.
+
+```powershell
+python tools/crawler/community_roster.py --download $Snapshot
+python tools/crawler/source_inventory.py --run $Run --cdn $Checkout --dest $Output --future $Snapshot --reports $Reports --device $DeviceIndex --prior $KnownOriginals
+```
+
+- `--run`은 official/runs/refresh-01과 local을 함께 가진 회차다. `--previous`는 직전 ready/Sources를 지정한다. changes.jsonl은 신규 관측과 내용 차이만 담는다. 목록에서 사라진 ID를 삭제하지 않는다.
+- `--device`는 두 앱의 assets/res/img 파일에서 얻은 SHA-256과 절대 경로 목록이다. PC에 폴더 복사본 두 개가 있으면 대신 `--app-images <원본 img 폴더> <한글판 img 폴더>`를 쓴다. 원본 앱과 한글판 정보를 분리한다. `--device-png`에 로컬 PNG 폴더를 주면 파일 해시로 출처를 확인하고 크기와 RGBA로 대조한다. `device_variants`는 같은 파일명의 다른 바이트, `device_recheck`는 등록 원본과 일치가 확인되지 않은 파일이다. 둘 모두 실제 픽셀을 확인하기 전 교체하지 않는다.
+- `--reports`는 기존 조사 JSON이 있는 폴더다. a90_capture_urls, a90_cache_audit와 cdn_probe_results, cdn_followup_results, cdn_edge_results 중 있는 자료를 읽는다. 운영 경로로 한정한다. 이전 실패와 추가 조사 성공이 겹치면 recovery_review에 올린다. 확장자·캐시 접미사는 추정 연결로만 쓰고 별도 주소를 생성하거나 자동 등록하지 않는다. 빈 응답과 실패 기록 없는 미보유를 구분한다.
+- `official_roster`는 공식 ID 전체를 유지한다. `roster_gaps`는 미확인 ID, 이름 키, 스킬, 도감 프로필과 대사의 관측 공백을 담는다. `characters`는 사이트 번호와 스킬의 game_id를 연결한 뒤 도감명과 폴더명을 별도로 비교한다. `character_review`에는 표기 차이, 임시 프로필, 출처 충돌이 남는다. 사이트 자체 ID·번역·예정일·장비를 공식 자료로 승격하지 않는다.
+- `guard_changed`는 시나리오 원문 변경, `partial_routes`는 일반 UI 치환 후 일본어가 남고 해당 API 경로에서도 해소되지 않은 후보이다. 경로별 실제 화면 검토 전 확정하지 않는다. 기존 번역 대기열, HOLD, 참고 전용 및 사용자 제외 건수를 유지한다. 자료가 없는 회차에서 항목 수 0은 완전 수집을 뜻하지 않는다.
+- `image_decisions`는 기존 이미지 작업 목록의 원본 변경·미판정 행을 일반 바인딩과 가챠 레이어 양쪽에서 대조한 결과다. 단독 실행 시 `--inventory <ready/Images/inventory.jsonl>`을 지정한다. inspect와 ambiguous를 먼저 확인한다. 일치한 경우도 원본 자료가 등록된 근거일 뿐 실기 표시를 보증하지 않는다.
+
+## 전체 수집과 평소 갱신
+
+PC 작업 폴더의 `refresh_translation.py collect --online`에서 최초 정리와 누락 복구에는 `--scope full`, 평소에는 `--scope update`를 쓴다. 새 `--run`과 새 `--out`을 매번 지정한다. 두 방식 모두 이전 출처, 새 관측, 공지, 보조 자료를 원문·이미지 취합 전에 읽는다. `--community-online`으로 받은 외부 목록은 참고용으로 따로 둔다. 목록 ID를 공식 게임 ID로 해석하거나 임의 요청으로 바꾸지 않는다. `--news-archive`를 지정하면 과거 공지에서 장비 근거를 보존한다. 전체 모드도 현재 비공개인 화면까지 보장하지 않는다.
+
+1. `--history` 첫 경로에는 직전 회차의 local 폴더를 지정한다. 나머지 경로는 보관한 이미지 원본과 스테이지 관측 대조에 쓴다. `--previous-sources`에는 같은 기준으로 정리했던 ready/Sources를 넣는다. `--prior-official`은 공식 자료, `--prior`는 기존 원본 PNG 대조용이다. 보존한 입력을 다시 검사할 때는 `replay`를 사용한다.
+2. A90에서 실제로 열 수 있는 화면과 메뉴만 조사한다. 수집 시한은 해당 회차에 허용된 시간으로 한정한다. 설정 복구 시각, 이전 파일명 목록, 실행별 관측 시각을 구분한다. 18분은 과거 한 회차에서 정한 시간이다. 완료하면 즉시 복원하고 원문과 구별되는 비식별 관측 자료만 보존한다. 기기 원시 자료와 계정 관련 파일은 저장소·번역 인계본에 넣지 않는다.
+3. 앱 실행별로 `python tools/crawler/capture_receipts.py <해당 실행 로그> <실행 전 파일명 목록> <이미 필터링한 화면 폴더> <새 출력 폴더>`를 실행한다. 목록에는 경로를 제외한 파일명만 한 줄씩 쓴다. 생성한 폴더를 각각 `--captures`로 넘긴다. 같은 바이트를 재사용한 경우도 최근 화면 관측과 최초 보존 시각을 분리한다. 모호하거나 없는 기록은 관측으로 세지 않는다. 여러 실행의 로그를 날짜 없이 한 파일로 섞지 않는다.
+4. 실제 서버가 명시한 일반 PNG만 새로 확인한다. 보관 사진, 기기 캐시, 다른 확장자, URL이나 파일 바이트만 다른 경우와 픽셀 변경을 구분한다. `--device-index`는 같은 시점의 해시 목록, `--device-png`는 각 앱의 img 폴더다. `--shop-before`에는 상점에 들어가기 전의 mshop 폴더를 별도로 지정한다. 실패했던 주소는 새로운 성공 근거 없이는 반복하지 않는다.
+
+### 클라이언트 전수 조사와 진도별 수집
+
+`web_bootstrap_bundle_keys.jsonl`에서 WebGL 초기 목록과 현행 목록을 따로 비교한다. 같은 키에 여러 이벤트 타입이 달릴 수 있다. `game_objects`는 프리팹 키의 대응이고 `routes`는 이벤트 등 세부 타입을 포함한 결과다. `local_key_comparison`은 두 플랫폼의 기본 번들에 선언된 키와 타입을 비교한다. 파일을 받지 못한 경우 이 비교가 성공해도 원본 검사는 미완료다.
+
+공식 Addressables 목록의 파일 확보와 내부 문자열 조사는 각각 집계한다. 최초 `--scope full`은 Android·WebGL의 검증된 원격 번들을 모두 읽는다. 다음 `update`에도 직전 `--previous-sources`의 `remote_*.jsonl`을 제공하면 파일을 다시 해시한 뒤 내용·역할·검사기 버전이 같은 성공 기록만 재사용한다. 스냅샷에 파일이 없거나 검사에 실패하면 해당 범위를 미확인으로 남긴다. `catalog_links.json`과 `apk_bundle_keys.jsonl`은 내장 카탈로그와 현행 목록을 자산 키·타입·의존 번들로 비교한다. 경로 일치만으로 두 버전의 파일이 같다고 보지 않는다.
+
+현행 수집에서는 APK의 정적 일본어와 비식별 응답의 필요한 게임 필드를 `local/evidence`에 보존한다. `--history`로 지정한 각 local 폴더의 captures가 있으면 과거 근거로 사용한다. `--previous-sources`의 `quest_memory.jsonl`도 이어받는다. 과거에만 본 층·개방 여부를 현재 실적으로 집계하지 않는다. 이전 형식의 회차를 다시 읽을 때는 다음과 같이 별도 폴더를 만들 수 있다. 여러 입력은 `--captures` 또는 `--archive`를 반복한다. 기존 입력과의 일치 여부를 확인하며 이 단계에서 네트워크나 기기를 사용하지 않는다.
+
+```powershell
+python "$Checkout/tools/crawler/snapshot_evidence.py" --local "$Run/local" --captures $CurrentCaptures --archive $PastCaptures --apk $OriginalApk --out $Evidence
+python "$Pc/tools/crawler/refresh_translation.py" replay --scope full --cdn $Checkout --run $Run --evidence $Evidence --dotnet $Dotnet --previous-sources $PriorSources --out $NewOutput
+```
+
+- `ready/Sources/quest_access.csv`에서 장·난이도·스테이지가 같은 상세, 별 조건, 첫 보상, 드롭과 적 편성을 나눠 본다. 같은 난이도·드롭 번호에서 관찰된 아이템은 후보로만 쓴다. 서로 다른 구성은 충돌로 표시하고 수량·확률은 추정하지 않는다. 일반 퀘스트와 총력전도 섞지 않는다.
+- `quest_frontier.csv`는 진도상 열려 있는 선행 지점과 뒤에 연결된 전투·스토리 수를, `quest_towers.jsonl`은 로비와 공식 도움말의 요일을 보여 준다. 선행 조건명 불일치, 순환, 중복 ID 및 상세 부재는 `quest_links.jsonl`에서 확인한다. `quest_followup.csv`는 이미 잠금으로 확인한 항목을 뒤에 둔다. 자동 개방이나 요청 재생은 하지 않는다.
+- `client_text.jsonl`에는 APK·WebGL 기본 자산, 코드 문자열, 원격 UI와 필드의 원문 및 위치가 있다. 시나리오는 전용 위치 조사로 보낸다. `client_review.csv`는 우선 볼 문구와 서식이다. `client_short.csv`는 `client_other.csv` 중 짧은 안내와 조합 표현을 따로 뽑은 부분집합이다. 숫자·날짜 예시 조회는 실제 표시 증거가 아니다. 앱에 없는 WebGL 전용 문구와 로그·필터·개발용 문자열을 구별한다.
+- 이 결과는 로컬 조사 자료다. 정적 추출만으로 초벌 대기열이나 번역 사전에 넣지 않는다. 실기 또는 표시 코드에서 문맥과 조합 방식을 확인한 뒤 기존 경로를 우선 사용한다. 과거 원문과 입력 증거는 공개 저장소에 올리지 않는다.
+
+### 결과를 읽는 순서
+
+- `ready/INDEX_KO.html`에서 캐릭터 이름·ID·의상과 시나리오를 찾아본다. 이름 출처, 현재 관측, 사전 일치, 실기 확인은 서로 독립적이다. `field_changes.jsonl`은 개수가 같은 원문 교체와 CDN만 변경된 경우를 구분한다. 비교 자료의 범위를 넓혀 처음 보인 항목도 added에 포함된다.
+- `quest_coverage.jsonl`에서 퀘스트 ID·난이도·스테이지 ID별 목록과 상세 수신을 비교한다. 목록에 같은 제목이 있는 것만으로 적·드롭·별 조건 수집을 완료 처리하지 않는다. `quest_missions.jsonl`은 조건 ID별 원문과 실제 관측 스테이지, 목록의 잠재 적용 수를 나눈다. 과거 상세만 있는 행은 새 회차의 상세로 계산하지 않는다.
+- `quest_followup.csv`에서 다음 방문 후보를 목록 신규·이름과 별 조건 ID 및 적 편성·보상 참조 차이·상세 미확보·과거 표본 순으로 확인한다. `quest_history.jsonl`은 상세 응답을 받은 당시의 정보와 근거 해시를 보관한다. 방문을 건너뛰어도 이전 회차의 `ready/Sources`를 `--previous-sources`로 계속 전달하면 근거가 이어진다. 같은 참조 번호 안에서 적 정보와 드롭이 바뀌면 목록만으로는 알 수 없다. 목록에서 빠진 스테이지와 이번에 이미 상세를 수신한 곳은 방문 후보에서 뺀다. 개방 여부나 재화 사용 가능 여부는 화면에서 확인하며 자동으로 진입하지 않는다.
+- `logo_review.jsonl`에서 현재 로고의 표시 필드와 미션 ID, 실제 원본 경로, 원본 파일 일치 및 번역 연결을 먼저 확인한다. 미션 2190이 과거 2073 로고를 사용한 사례처럼 파일 번호는 미션 ID와 다를 수 있다. 작은 글자가 OCR에서 0자로 잡혀도 육안 확인 대상에 남긴다. 로고 파일을 찾았다는 이유만으로 실기 표시나 수정 필요 여부를 단정하지 않는다.
+- `item_components.jsonl`은 획득처와 사용처 항목, 개별 사전 키만 보존한다. 화면의 순서·생략·조합은 따로 확인한다. `album_routes.jsonl`에는 가챠 상세의 배열 대응과 도감 원문을 나란히 놓는다. `album_reuse_candidates.jsonl`은 양쪽에서 일치한 유형으로 찾은 검토 자료다. 자동 연결하거나 미관측 캐릭터를 노출됐다고 판정하지 않는다.
+- `Sources/stage_coverage.json`, `receipt_by_path.jsonl`, `image_delta.jsonl`, `alternate_checks.jsonl`에서 출처별 결과와 비교의 한계를 확인한다. OCR이 비어도 신규 배너·이벤트 로고와 글자가 들어갈 수 있는 아이콘을 확인한다. 일반·조립·가챠 레이어와 기존 제외 근거를 먼저 대조한다.
 
 ## 시간차가 있는 행사
 

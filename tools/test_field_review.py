@@ -14,6 +14,12 @@ from observed_text_routes import eligible_records
 
 
 class FieldReview(unittest.TestCase):
+    def test_template_checks_rendered_captures(self):
+        rule={"source_regex":r"報酬：(.+)","ko_format":"보상: {0}"}
+        self.assertTrue(q.complete_template("報酬：100",rule))
+        self.assertFalse(q.complete_template("報酬：金貨",rule))
+        self.assertFalse(q.complete_template("報酬：100",dict(rule,ko_format="보상: {2}")))
+
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -50,6 +56,13 @@ class FieldReview(unittest.TestCase):
              patch.object(q.ko_terms,"Terms",return_value=SimpleNamespace(issues=lambda *args:[])):
             q.run(self.root,self.src,self.official,self.out)
         return list(q.iterrows(self.out/"field_review.jsonl")),list(q.iterrows(self.out/"translation.jsonl"))
+
+    def test_partial_cached_ui_stays_in_translation(self):
+        source="100虹星石を消費して\nガチャチケットを購入しますか？"
+        (self.src/"ui-matches.json").write_text(json.dumps({source:"무지개 별석 100개를 소비하여\nガチャチケットを購入しますか？"}),encoding="utf8")
+        fields,units=self.ingest([("popup.description",source)])
+        self.assertEqual([x["source_jp"] for x in units],[source])
+        self.assertFalse(fields[0]["ui_runtime_hit"])
 
     def test_unknown_fields_are_parallel_to_text(self):
         fields,units=self.ingest([("enemy[].name","同一"),("boss.name","同一"),("other.name","기존名")])

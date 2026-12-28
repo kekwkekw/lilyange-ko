@@ -2,10 +2,13 @@ using System.Reflection;
 using System.Text.Json;
 using LilyMod;
 
-if (args.Length is < 3 or > 5)
-    throw new ArgumentException("Check <cdn> <ui-in.json> <ui-matches.json> [slot-audit.json [obs/texts.jsonl]]");
-if (args.Length >= 4 && args.Select(Path.GetFullPath).Distinct(StringComparer.OrdinalIgnoreCase).Count() != args.Length)
-    throw new ArgumentException("Probe inputs and outputs must be separate paths.");
+if (args.Length is < 3 or > 6)
+    throw new ArgumentException("Check <cdn> <ui-in.json> <ui-matches.json> [slot-audit.json [obs/texts.jsonl [partial.jsonl]]]");
+if (args.Select(Path.GetFullPath).Distinct(StringComparer.OrdinalIgnoreCase).Count() != args.Length)
+{
+    Console.Error.WriteLine("Probe inputs and outputs must be separate paths.");
+    return 2;
+}
 var load=typeof(LilytransStore).GetMethod("LoadCoreFromDir",BindingFlags.NonPublic|BindingFlags.Static)!;
 void Load(string root)=>load.Invoke(null,new object[]{root});
 
@@ -14,11 +17,17 @@ var seen=new Dictionary<string,string>();
 foreach(var jp in JsonSerializer.Deserialize<string[]>(File.ReadAllBytes(args[1]))!) {
  if (LilytransStore.TryTranslateUi(jp,out var ko))seen[jp]=ko;
 }
-File.WriteAllText(args[2],JsonSerializer.Serialize(seen));
-Console.WriteLine(seen.Count);
+// A translated span can make TryTranslateUi succeed while another line remains Japanese.
+// Retain the raw successes in memory for the independent API audit below.
+var complete=seen.Where(x=>LilytransStore.CompleteUi(x.Key,x.Value)).ToDictionary();
+File.WriteAllText(args[2],JsonSerializer.Serialize(complete));
+Console.WriteLine(complete.Count);
 // Keep the cold UI baseline unchanged. Slot diagnostics below simulate API observations.
 if(args.Length >= 4)
-    LilytransStore.AuditSlots(args[3], args.Length == 5 ? args[4] : null);
+    LilytransStore.AuditSlots(args[3], args.Length >= 5 ? args[4] : null);
+if(args.Length == 6)
+    LilytransStore.PartialRoutes(args[4], args[5], seen);
+return 0;
 namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
 namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
 namespace LilyMod {

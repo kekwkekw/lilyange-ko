@@ -9,6 +9,7 @@ import lily_cdn as cdn
 import ko_terms
 from crawler.field_policy import classify, quarantine, needs_source_check
 from crawler.field_review import project_fields, verify_split
+from crawler.ui_match import complete_ui, complete_template
 
 
 def read(p):
@@ -118,7 +119,7 @@ def run(root, local, official, dest):
     }
     for mapping in [ui, names] + [m for paths in api.values() for m in paths.values()]:
         for src, ko in mapping.items():
-            if isinstance(ko, str) and ko.strip() and src != ko:
+            if complete_ui(src, ko):
                 displayed[src].add(ko)
                 if trusted.get(src)==ko:
                     memory[src].add(ko)
@@ -129,6 +130,7 @@ def run(root, local, official, dest):
     matches = (
         read(local / "ui-matches.json") if (local / "ui-matches.json").exists() else {}
     )
+    matches = {k:v for k,v in matches.items() if complete_ui(k,v)}
     positions = local / "scenarios/positions.jsonl"
     pending = []
     speaker_locations = defaultdict(list)
@@ -139,7 +141,7 @@ def run(root, local, official, dest):
         speaker = (row.get("speaker") or "").strip()
         sn = row["script"]
         if (speaker and jp.search(speaker) and sn != "999999" and "test" not in sn.lower()
-                and not (names.get(speaker) or ui.get(speaker))):
+                and not (complete_ui(speaker,names.get(speaker)) or complete_ui(speaker,ui.get(speaker)))):
             speaker_locations[speaker].append(dict(scene_id=sn, position=row["position"],
                 source="scenario_speaker", line_sha256=row.get("source_sha256"), status=row["status"]))
             if row["status"] == "missing":
@@ -300,16 +302,12 @@ def run(root, local, official, dest):
                 return record("variable_receipt_components")
             if ep:
                 for e in (ep, "*"):
-                    if api.get(e, {}).get(path, {}).get(src):
+                    if complete_ui(src, api.get(e, {}).get(path, {}).get(src)):
                         return record("direct_api")
                     for rule in rules[e, path]:
-                        if (
-                            rule.get("ko_format")
-                            and re.fullmatch(rule["source_regex"], src)
-                            and not rule.get("translate_captures")
-                        ):
+                        if complete_template(src,rule):
                             return record("template_pattern")
-            elif src in matches or src in ui or src in names:
+            elif src in matches or complete_ui(src, ui.get(src)) or complete_ui(src, names.get(src)):
                 return record("ui_or_runtime")
         uid = sha(
             ("scenario:" + row["script"] + ":" + row["position"] if is_story else cat)
