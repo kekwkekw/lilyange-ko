@@ -1,0 +1,73 @@
+# 번역 정본과 앱 배포 구조
+
+[문서 목록](README.md) · [업데이트 절차](UPDATE_PIPELINE_KO.md) · [모드 빌드](../source/LilyMod/README.md)
+
+시나리오는 Naninovel의 재생 위치(`lineIndex:inlineIndex`)와 원문 해시로 대조합니다. 배포하는 시나리오에는 일본어 본문을 평문으로 싣지 않습니다. 위치나 해시가 달라져 번역을 확인할 수 없는 줄은 원문으로 표시합니다.
+
+## 편집 정본과 배포 파일
+
+번역은 **`authoring/ko/`에서 편집**합니다. 앱이 받는 `translations/ko/`는 빌드 결과입니다.
+
+| 경로 | 역할 |
+|---|---|
+| `authoring/ko/master/characters/` | 캐릭터 이름·변형 이름 |
+| `authoring/ko/master/character_info/` | 프로필·도감 대사, 원래 info ID 보존 |
+| `authoring/ko/master/abilities/` | 스킬명·효과명·레벨별 설명 |
+| `authoring/ko/master/equipment/` | 장비명·설명 |
+| `authoring/ko/master/{items,quests,missions,gacha,shop,home,guide,loginpass}/` | 확인된 API 콘텐츠 |
+| `authoring/ko/ui/` | 정적 UI와 동적 패턴 |
+| `authoring/ko/scenarios/` | Naninovel 위치·원문 해시·한국어 번역 |
+| `authoring/ko/names/` | 화자명과 이름 표기 |
+| `authoring/ko/images/` | 교체 이미지와 자산 목록 |
+| `authoring/ko/display/` | 가챠 표시 레이어, 공지와 운세 |
+| `authoring/ko/reference/` | 뉴스·커뮤니티 참고 번역 |
+| `authoring/ko/compatibility/` | 원본 소유자를 확정하지 못한 기존 게시 번역 |
+| `catalog/observations.jsonl` | 비시나리오 원문 관측·실제 ID·출처 |
+| `bindings/` | 정본과 API 경로·UI·화자명·시나리오의 연결 |
+| `policy/`, `review/` | 동결 HOLD 정책·검수·유보·잠정 결정·UI 문맥 증거 |
+| `translations/ko/`, `manifest.json` | 생성되는 기존 앱 호환 CDN |
+| `source/LilyMod/` | Android 모드 소스 |
+
+`master`는 관리상 이름입니다. 리리안제에서 확인한 ID·필드·API 경로를 보존합니다. 여러 소유자가 공유하는 번역은 `entity_refs`에 관계를 기록하며, 단일 ID로 묶을 수 없는 항목은 `shared.json`에 둡니다.
+
+## 작업 방법
+
+아래 명령은 저장소 루트에서 실행합니다. 꺾쇠괄호 부분은 작업 경로로 바꾸세요. 수집 결과와 기기 자료는 저장소 바깥에 둡니다.
+
+일상 업데이트는 [통합 업데이트 절차](UPDATE_PIPELINE_KO.md)의 `update_pipeline.py prepare` → `apply`를 권장합니다. 기존 번역 재사용·경로 연결·중복 없는 번역 대기 목록·CDN 빌드를 별도 폴더에서 준비하고, 변경 파일 백업 후 저장소에 반영합니다. Git 게시와 새 번역 승인은 자동으로 실행하지 않습니다. 아래 개별 도구는 조사·부분 작업용으로 계속 사용할 수 있습니다.
+
+2026년 12월 3일 당시의 보류 분류와 해소 내역은 [보류 최종 정리](HOLD_FINALIZATION_20261203_KO.md)에 있습니다.
+
+```powershell
+python tools/crawler/export_authoring_delta.py --root . --master <run>/hybrid/unified-master --out <delta>
+# 검수된 동일 문구를 알려진 필드에 재사용하고 관측 카탈로그에 반영
+python tools/crawler/export_authoring_delta.py --root . --master <run>/hybrid/unified-master --out <delta> --apply-reuse
+# 정본 편집 후, 존재하지 않는 출력 디렉터리에 빌드
+python tools/lily_cdn.py build --root . --out <new-build>
+python -m unittest discover -s tools -p test_lily_cdn.py -v
+```
+
+빌드 결과의 `manifest.json`, `translations/`, `fonts/`를 저장소의 대응 경로에 반영한 뒤 `python tools/check_authoring_build.py --root .`를 실행합니다. GitHub Actions도 정본과 배포 파일의 바이트 일치를 검사합니다.
+
+저장소의 `tools/crawler/export_authoring_delta.py`는 수집이 완료된 `unified-master`를 받습니다. `tools/build_lilytrans_cdn.py`는 과거 ZIP 복원용으로 남아 있으며, 현재 CDN 배포에는 사용하지 않습니다.
+
+인증 캡처를 반입할 때는 `export_authoring_delta.py --capture-dir <기기에서 회수한 폴더> --out <새 작업 폴더> --apply-reuse`로 반입부터 재사용 연결까지 실행할 수 있습니다. `policy/observed_text_fields.json`의 실제 표시 필드를 대상으로 연결하며 계정 정보·사용자 이름·채팅은 정본 입력에서 제외합니다. 상세 동선과 명령은 [인증 수집 안내](../tools/crawler/README_HYBRID.md)에 있습니다.
+
+숫자 제목의 `authoring/ko/ui/patterns.json` 항목은 승인된 제목의 `base_entry_id`를 참조할 수 있습니다. 빌더가 현재 제목 번역으로 런타임 정규식·포맷을 생성하며, 검수 보류 원문은 매칭에서 제외합니다. 장비 설명의 최대 강화 주석은 `authoring/ko/ui/compositions.json`에 한 번 정의하고, API binding의 `composition`이 본문 번역을 참조합니다. 본문 번역을 고치면 조합된 설명도 다음 빌드에 반영됩니다.
+
+새 원문·새 경로·문맥 충돌은 `pending.jsonl`, 시나리오 위치·해시 불일치는 `scenario_pending.jsonl`로 분리됩니다. `--apply-reuse`는 새 번역을 만들거나 유보 결정을 해제하지 않습니다. 일괄 번역·검수 결과를 정본에 반영하면 연결된 배포 경로가 함께 생성됩니다.
+
+홈 대사처럼 같은 문자열이 다른 데이터 모양으로 표시되는 경우는 `policy/display_routes.json`에 확인된 경로 관계를 기록합니다. 예를 들어 도감의 `info_type`을 홈 응답의 `text.<음성 코드>`에 연결합니다. 위 반입 도구는 이 규칙도 함께 적용하며 결과를 `display_routes/`와 최상위 `report.json`에 기록합니다. 전체 문구가 같고 게시 가능한 번역이 하나로 합의할 때만 연결하며, 유보 원문·문맥 충돌은 자동 확장하지 않습니다. 새 경로를 임의 추측하거나 홈 대사를 전역 UI 사전에 넣지 않습니다.
+
+수집 없이 기존 catalog만 다시 연결하려면 다음 명령을 사용합니다.
+
+```powershell
+python tools/connect_existing_translations.py --root . --out <route-review>
+python tools/connect_existing_translations.py --root . --out <route-apply> --apply
+```
+
+2026-12-01 홈 대사·이름 및 상점 등 3,484개 연결 보완 내용은 [텍스트 경로 보완 기록](text-routes/20261201/RESULT_KO.md)을 참고하세요.
+
+앱은 기존 `api_dict`, `api_templates`, `ui`, `names`, 시나리오 인덱스·샤드를 계속 읽습니다. `names`의 비캐릭터 471개는 해당 정본·UI·API에 보존했습니다. `ui_static_ko.json`의 740개는 UI와 같아 중복 파일을 제거했습니다. `ui_scoped.json`은 구버전 다운로드 호환용 빈 객체이며 문맥 증거는 `review/ui_variants.json`에 보존합니다. 기존 모드에도 scoped 문맥 선택 기능은 없었고, 0.5.2부터 다운로드도 생략합니다.
+
+상세 계약·한계·검증은 [구조 개편 기록](cdn-authoring/20261201/IMPLEMENTATION_KO.md)을 참고하세요.

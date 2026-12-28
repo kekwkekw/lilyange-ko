@@ -1,6 +1,16 @@
-# LilyMod Android 0.7.4
+# LilyMod for Android
 
-The [published 0.7.4 release](https://github.com/kekwkekw/kopatcher/releases/tag/LilyMod-Android-ko-v0.7.4) supports KoPatcher 2.1.1 or later and LilyAnge 1.6.131 (204) on arm64.
+[Installation and updates](../../README.md) · [Latest release](https://github.com/kekwkekw/lilyange-ko/releases/latest) · [License scope](../../docs/LICENSING_KO.md)
+
+LilyMod runs on Android arm64. KoPatcher selects the install bundle from the
+[signed stable channel](https://github.com/kekwkekw/kopatcher/blob/main/channels/stable/lilyange-r18.json).
+The device-local receipt records the build job, module ID, version, initialization result and translation sync state.
+
+## Runtime notes
+
+Version 0.7.6 retries interrupted transfers once per file, keeps scenario retries independent of image retries
+and reports sync issues in the translation tab. Cached translations stay available during network changes.
+Version 0.7.5 added sprite geometry matching and separately cached gacha plates.
 Version 0.7.4 guards reused portrait cells and improves contextual UI and image translation.
 Version 0.7.3 reloads released Korean fonts, retries translation tab creation,
 and skips retired character portrait requests. With a populated story model
@@ -75,14 +85,16 @@ The report contains aggregate counts and source paths. Never package the capture
 
 This source build adds time-limited gacha GPU measurement. Open the gacha list once during capture. The device replays cached PNGs through the same Unity GPU readback as the live display, including entries with no published translation. The crawler verifies the original files before import. See the [capture workflow](../../tools/crawler/README_HYBRID.md). The patcher channel is separately versioned.
 
-For a regular installation use [KoPatcher 2.1.4](https://github.com/kekwkekw/kopatcher/releases/tag/kopatcher-v2.1.4) with the single arm64 APK of LilyAnge 1.6.131 (204). The [signed stable channel](https://github.com/kekwkekw/kopatcher/blob/main/channels/stable/lilyange-r18.json) selects the mod bundle. After starting the game, return to the patcher to see the last initialization and sync status. The local receipt contains the build job, runtime module ID, version, initialization result and sync state. Version 0.6.5 includes the 0.6.4 scoped image and backlog fixes.
+Version 0.6.5 includes the 0.6.4 scoped image and backlog fixes.
 
-### Developer build
+## Developer build
 
 Requires the .NET 10 SDK, Python 3.10+ on PATH as `python`, LemonLoader v0.7.4 Android loader assemblies, and the game's generated IL2CPP interop assemblies. Game/loader binaries are not included.
 
 ```powershell
-dotnet build LilyMod.Android.csproj -c Release -p:LemonNet6=<loader-net6-directory> -p:InteropDir=<generated-interop-directory>
+# From the repository root, set LEMON_NET6 and INTEROP_DIR to your local directories.
+Set-Location source/LilyMod
+dotnet build LilyMod.Android.csproj -c Release "-p:LemonNet6=$env:LEMON_NET6" "-p:InteropDir=$env:INTEROP_DIR"
 ```
 
 The result is `bin/Release/net10.0/LilyMod.dll`. Back up the installed DLL/config before replacing `MelonLoader/Mods/LilyMod.dll` in the modded game's external files directory while the app is stopped.
@@ -91,7 +103,7 @@ For online updates, set `CdnBaseUrl` in `UserData/LilyMod/config.json` to `https
 
 From 0.7.0, offline preview requires `"UseLocalCdn": true` in the same config and a valid translation tree under `UserData/LilyMod/cdn/`. Restart the game to change this setting. A successful preview writes `local` to the status file and pauses CDN updates. Set `UseLocalCdn` to false or omit the option to resume online updates, even when old preview files remain. Debug logging alone never enables preview.
 
-### Data and update behavior
+## Data and update behavior
 
 Build from a full checkout. The build runs `src/build_seed.py` against the checked-out `manifest.json`, core dictionaries and scenario files. The DLL includes this verified offline snapshot. Rebuilding the same code with a newer CDN snapshot can change its hash. Preserve the original artifact when a particular binary hash is required.
 
@@ -99,13 +111,13 @@ The mod checks for updates at startup and every 20 minutes while running. It act
 
 The release handles `G_PlayerName` and updates the writable choice summary. Capture is off by default. Developer capture also requires a future `CaptureUntilUtc` time within eight hours of loading the configuration.
 
-### Presentation bundles
+## Presentation bundles
 
 Version 0.6.3 also reads the independently hashed gacha, news and fortune files in `manifest.files`. The client stores each approved file in its own active generation. These files arrive over the CDN on first sync. The offline snapshot supplies core text and scenarios, including the download confirmation with its dynamic file size.
 
 Edit the data under `authoring/ko/display/` and rebuild the CDN. Match gacha overlays to a known artwork revision. The WebView translator targets in-game notice pages and requires a matching article. Keep the fortune bundle disabled until its specific in-game animation has been checked. No executable script is distributed through the presentation files.
 
-### Earlier releases
+## Earlier releases
 
 0.5.11 separates newly published CDN files from stale shared-cache responses by adding a run nonce to the manifest request and the expected SHA-256 to catalog and payload requests. 0.5.13 also covers the game's `LoadTexture(GameObject, url, Action, dummyPath)` image path and falls back from revision-suffixed image URLs (for example `?2606161000`) to the canonical URL catalog key. Exact revision-specific entries still take precedence. Existing endpoint/path mappings, response hash checks, and scenario source guards remain in effect.
 

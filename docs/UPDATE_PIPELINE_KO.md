@@ -7,10 +7,9 @@
 번역 데이터만 갱신하는 경우에는 아래 모드 출시 절차를 생략한다. 모드 정식 출시 때는 **소스 공개와 설치용 ZIP 공개를 각각 확인**한다.
 
 1. `lilyange-ko`의 검증된 소스 커밋과 `LilyMod-Android-ko-v<버전>` 태그의 실제 커밋을 대조한다. 기존 태그를 다른 커밋으로 옮기지 않는다. 배포 이력의 `sourceBase`, `sourceFile`, `sourceSha256`을 확인하고 소스 ZIP이 의도한 공개 파일로만 구성됐는지 검사한다.
-2. B안 전환 승인을 받은 뒤에는 이 저장소의 같은 태그에 소스 ZIP과 설치용 `LilyMod-Android-ko-v<버전>.zip`을 함께 둔다. 정식 릴리스 생성 시 `gh release create <태그> <소스-ZIP> <설치-ZIP> --repo kekwkekw/lilyange-ko --verify-tag --latest --notes-file <릴리스-노트>`를 사용한다. 시험판은 Latest에 지정하지 않는다. GitHub 자동 압축본과 `LilyMod-<버전>-source.zip`은 설치 파일로 사용할 수 없다.
-3. 최초 전환 시 0.7.5 소스 릴리스에는 기존 KoPatcher 설치 ZIP만 `gh release upload LilyMod-Android-ko-v0.7.5 <설치-ZIP> --repo kekwkekw/lilyange-ko`로 추가한다. 이미 있으면 같은 서명 목록으로 대조하고 덮어쓰지 않는다. 소스 파일과 기존 양쪽 태그는 유지한다.
-4. [패치기 배포 절차](https://github.com/kekwkekw/kopatcher/blob/main/RELEASES_KO.md)에 따라 **새 버전도 같은 설치용 ZIP**을 KoPatcher에 동일 태그명으로 병행 게시한다. KoPatcher 쪽은 항상 `--latest=false`를 지정한다. 2.2.1까지는 새 목록을 받아도 이 경로만 사용한다. 변경판은 0.7.5부터 이 저장소에서 먼저 받고, 404일 때만 같은 파일을 KoPatcher에서 받는다. 이전 버전은 기존 경로를 유지한다.
-5. 게임 저장소의 소스 ZIP과 양쪽 설치 ZIP을 구분해 확인한다. 두 설치 ZIP은 패치기의 같은 서명 목록과 크기·SHA-256이 일치해야 한다. 한쪽이 누락되면 새 목록 공개를 보류한다. 양쪽 공개 확인 후 서명 목록과 이력은 KoPatcher에서만 갱신한다. KoPatcher Latest가 정식 APK인지 확인하고 게임 저장소의 릴리스와 양쪽 설치 경로·해시·목록 순번을 기록한다. 기존 자산의 누락분이나 Latest만 복구할 때는 목록 순번·앱·모드·CDN을 갱신하지 않는다.
+2. 이 저장소의 같은 태그에 소스 ZIP과 설치용 `LilyMod-Android-ko-v<버전>.zip`을 함께 둔다. 정식 릴리스 생성 시 `gh release create <태그> <소스-ZIP> <설치-ZIP> --repo kekwkekw/lilyange-ko --verify-tag --latest --notes-file <릴리스-노트>`를 사용한다. 시험판은 Latest에 지정하지 않는다. GitHub 자동 압축본과 `LilyMod-<버전>-source.zip`은 설치 파일로 사용할 수 없다.
+3. [패치기 배포 절차](https://github.com/kekwkekw/kopatcher/blob/main/RELEASES_KO.md)에 따라 **새 버전도 같은 설치용 ZIP**을 KoPatcher에 동일 태그명으로 병행 게시한다. KoPatcher 쪽은 항상 `--latest=false`를 지정한다. 2.2.1까지는 새 목록을 받아도 이 경로만 사용한다. 새 경로를 지원하는 패치기는 LilyMod 0.7.5부터 이 저장소에서 먼저 받고, 404일 때만 같은 파일을 KoPatcher에서 받는다. 이전 버전은 기존 경로를 유지한다.
+4. 게임 저장소의 소스 ZIP과 양쪽 설치 ZIP을 구분해 확인한다. 두 설치 ZIP은 패치기의 같은 서명 목록과 크기·SHA-256이 일치해야 한다. 한쪽이 누락되면 새 목록 공개를 보류한다. 양쪽 공개 확인 후 서명 목록과 이력은 KoPatcher에서만 갱신한다. KoPatcher Latest가 정식 APK인지 확인하고 게임 저장소의 릴리스와 양쪽 설치 경로·해시·목록 순번을 기록한다. 기존 자산의 누락분이나 Latest만 복구할 때는 목록 순번·앱·모드·CDN을 갱신하지 않는다.
 
 ## 번역 후보와 경로 승인
 
@@ -34,9 +33,9 @@ PC 전용 수집 명령과 저장소 공통 모듈의 구분은 [수집기 안�
 저장소 루트에서 실행한다. 출력은 저장소 밖의 새 디렉터리를 사용한다.
 
 ```powershell
-python tools/update_pipeline.py prepare --root . --master D:/runs/latest/hybrid/unified-master --out D:/runs/update-001
-# 실제 기기에서 이미 회수한 캡처를 입력할 때는 --master 대신:
-# --capture-dir D:/captures/latest
+python tools/update_pipeline.py prepare --root . --master ../runs/latest/hybrid/unified-master --out ../runs/update-001
+# 기기에서 회수한 캡처를 입력하려면 --master와 경로를 다음 옵션으로 교체한다.
+# --capture-dir ../captures/latest
 ```
 
 `report.json`은 전체 결과, `plan.json`은 변경 경로와 해시다. `candidate/`는 수정 후보 정본, `cdn/`은 생성된 배포 파일이다. 실제 저장소는 prepare로 변경하지 않는다.
@@ -114,7 +113,7 @@ python tools/review_ko_terms.py --text ../run/Text --out ../run/terms_current.js
 보고서는 ID와 충돌 내용만 기록한다. 보류와 미승인 검수 결과를 제외하며 표기 검사가 대사 감수나 이미지 대조를 대신하지 않는다. 경로 검토 자료의 review_only 및 display_reference_ko는 화면에 표시됐던 용례로만 취급한다. 새 번역이나 자동 연결의 승인 근거가 되지 않는다.
 
 ```powershell
-python tools/update_pipeline.py apply --run D:/runs/update-001
+python tools/update_pipeline.py apply --run ../runs/update-001
 ```
 
 apply는 준비 후 정본이 달라졌거나 산출물 해시가 달라졌으면 덮어쓰지 않는다. 변경 파일만 백업하고 파일별 교체 후 manifest를 마지막에 반영한다. 처리 중 쓰기 예외에는 이미 쓴 파일을 복구한다. 전원 차단을 포함한 파일시스템 전체 트랜잭션을 보장하지는 않는다. 이전 파일은 실행 폴더의 `backup/`에 남는다. 파일 삭제는 자동 처리하지 않는다.
