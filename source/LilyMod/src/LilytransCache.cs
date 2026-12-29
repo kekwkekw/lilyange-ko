@@ -1474,49 +1474,47 @@ namespace LilyMod
             using var doc=document;
             try
             {
+                static string Text(JsonElement item,string name)
+                {
+                    if(!item.TryGetProperty(name,out var field))return "";
+                    if(field.ValueKind!=JsonValueKind.String)throw new InvalidDataException("template "+name);
+                    return field.GetString();
+                }
+                if(doc.RootElement.ValueKind!=JsonValueKind.Array)throw new InvalidDataException("template list");
                 foreach (var el in doc.RootElement.EnumerateArray())
                 {
-                    if (el.ValueKind != JsonValueKind.Object) throw new InvalidDataException("template");
-                    var rule = new ApiTemplateRule
-                    {
-                        Id = el.TryGetProperty("id", out var id) ? id.GetString() : "",
-                        Endpoint = el.TryGetProperty("endpoint", out var ep) ? ep.GetString() : "",
-                        Method = el.TryGetProperty("method", out var m) ? m.GetString() : "",
-                        SourceRegex = el.TryGetProperty("source_regex", out var rx) ? rx.GetString() : "",
-                        KoFormat = el.TryGetProperty("ko_format", out var kf) ? kf.GetString() : "",
+                    if(el.ValueKind!=JsonValueKind.Object)throw new InvalidDataException("template");
+                    var rule=new ApiTemplateRule {
+                        Id=Text(el,"id"), Endpoint=Text(el,"endpoint"), Method=Text(el,"method"),
+                        SourceRegex=Text(el,"source_regex"), KoFormat=Text(el,"ko_format"),
+                        Paths=Array.Empty<string>()
                     };
-                    if (el.TryGetProperty("paths", out var ps) && ps.ValueKind == JsonValueKind.Array)
+                    if(string.IsNullOrEmpty(rule.SourceRegex)||string.IsNullOrEmpty(rule.KoFormat))
+                        throw new InvalidDataException("template rule");
+                    if(el.TryGetProperty("paths",out var paths))
                     {
-                        var pList = new List<string>();
-                        foreach (var pe in ps.EnumerateArray())
-                            if (pe.ValueKind == JsonValueKind.String) pList.Add(pe.GetString());
-                        rule.Paths = pList.ToArray();
+                        if(paths.ValueKind!=JsonValueKind.Array || paths.EnumerateArray().Any(v=>v.ValueKind!=JsonValueKind.String))
+                            throw new InvalidDataException("template paths");
+                        rule.Paths=paths.EnumerateArray().Select(v=>v.GetString()).ToArray();
                     }
-                    else
+                    try {rule.CompiledRegex=new Regex(rule.SourceRegex,RegexOptions.Compiled,TimeSpan.FromMilliseconds(100));}
+                    catch(RegexParseException e){throw new InvalidDataException("template regex",e);}
+                    if(rule.Method=="UI" && el.TryGetProperty("translate_captures",out var tc))
                     {
-                        rule.Paths = Array.Empty<string>();
-                    }
-                    if (rule.Method == "UI" && el.TryGetProperty("translate_captures", out var tc) && tc.ValueKind == JsonValueKind.Array)
-                    {
-                        var indexes = new List<int>();
-                        foreach (var value in tc.EnumerateArray())
-                            if (value.TryGetInt32(out int index)) indexes.Add(index);
-                        rule.TranslateCaptures = indexes.ToArray();
-                    }
-                    if (string.IsNullOrEmpty(rule.SourceRegex) || string.IsNullOrEmpty(rule.KoFormat))throw new InvalidDataException("template rule");
-                    if (!string.IsNullOrEmpty(rule.SourceRegex))
-                    {
-                        rule.CompiledRegex = rule.Method == "UI"
-                            ? new Regex(rule.SourceRegex, RegexOptions.Compiled, TimeSpan.FromMilliseconds(100))
-                            : new Regex(rule.SourceRegex, RegexOptions.Compiled, TimeSpan.FromMilliseconds(100));
-                        string epKey = NormalizeEndpoint(rule.Endpoint);
-                        if (!map.TryGetValue(epKey, out var bucket))
+                        if(tc.ValueKind!=JsonValueKind.Array)throw new InvalidDataException("template captures");
+                        var indexes=new List<int>();
+                        int count=rule.CompiledRegex.GetGroupNumbers().Length-1;
+                        foreach(var value in tc.EnumerateArray())
                         {
-                            bucket = new List<ApiTemplateRule>();
-                            map[epKey] = bucket;
+                            if(value.ValueKind!=JsonValueKind.Number || !value.TryGetInt32(out int index) || index<0 || index>=count)
+                                throw new InvalidDataException("template capture index");
+                            indexes.Add(index);
                         }
-                        bucket.Add(rule);
+                        rule.TranslateCaptures=indexes.ToArray();
                     }
+                    string epKey=NormalizeEndpoint(rule.Endpoint);
+                    if(!map.TryGetValue(epKey,out var bucket))map[epKey]=bucket=new List<ApiTemplateRule>();
+                    bucket.Add(rule);
                 }
             }
             catch (Exception ex)

@@ -65,20 +65,25 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     display=read('Display.cs')
     storage=splice(display,'public static partial class LilytransStore','internal static partial class Display')
     validation=splice(display,'static bool On(JsonElement','internal static void Set(')
-    validation+=splice(read('GachaDisplay.cs'),'static byte[] ReadPlate','static void Label(').replace('static byte[] ReadPlate','internal static byte[] ReadPlate')
+    write('TextureDecode.cs',read('TextureDecode.cs').replace('Environment.TickCount64','FakeHttp.Now'))
+    validation+='static readonly TextureDecode plateDecoder=new();'
+    validation+='internal static long PlateDelay(string k)=>plateDecoder.Deadline(k,k)-FakeHttp.Now;'
+    validation+=splice(read('GachaDisplay.cs'),'static byte[] ReadPlate','static bool Label(').replace(
+        'static byte[] ReadPlate','internal static byte[] ReadPlate').replace(
+        'static Texture2D PlateTexture','internal static Texture2D PlateTexture')
     queue=next(line for line in display.splitlines() if 'ConcurrentQueue<' in line and 'Queue=new();' in line)
     tick=splice(display,'while(Queue.TryDequeue','}catch')
-    write('Display.cs','using System.Text.Json;using System.Collections.Concurrent;namespace LilyMod;\n'+storage+
+    write('Display.cs','using UnityEngine;using System.Text.Json;using System.Collections.Concurrent;namespace LilyMod;\n'+storage+
           'internal static partial class Display {\n'+queue+'\ninternal static void Tick(){'+tick+'}\n'+validation+'}\n')
     img=read('ImagePatch.cs')
     image=splice(img,'public sealed class ImageEntry','[ThreadStatic]')
     image+=splice(img,'public static List<ImageEntry> ParseCatalog','public static void RefreshActiveImages')
-    image+=splice(img,'internal static byte[] VerifiedPayload','internal static Texture2D MatchedTexture')
+    image+=splice(img,'internal static byte[] VerifiedPayload','private static string UrlKey(')
     image=image.replace('private static bool shapeHook;', 'static readonly List<int> Waiting=new();')
     if 'bool catalogChanged' in image:
         image+='internal static void RefreshMock(){_=catalogChanged;catalogChanged=false;FakeHttp.Refresh();}'
-    image+='static void UndoPhrases(){} static readonly Dictionary<string,(int w,int h)> Sizes=new();static string UrlKey(string url)=>"url:"+url;internal static string Loaded => LoadedCatalogSha;internal static void Reset(){LoadedCatalogSha=null;} }'
-    write('ImagePatch.cs','using System.Text;using System.Text.Json;using Sprite=System.Object;using Texture2D=System.Object; namespace LilyMod;\n'+image)
+    image+='static void UndoPhrases(){} static readonly Dictionary<string,(int w,int h)> Sizes=new();static string UrlKey(string url)=>"url:"+url;internal static string Loaded => LoadedCatalogSha;internal static void Reset(){LoadedCatalogSha=null;Textures.Clear();Decoder.Reset();_=checkOwners;} }'
+    write('ImagePatch.cs','using System.Text;using System.Text.Json;using Sprite=System.Object;using UnityEngine; namespace LilyMod;\n'+image)
     main=splice(read('LilyModCoreAndNani.cs'),'if (LilytransStore.PendingImageReload)','if (++_pruneCounter')
     main=main.replace("ImagePatch.RefreshCatalogImages","ImagePatch.RefreshActiveImages")
     main=main.replace("ImagePatch.RefreshActiveImages","ImagePatch.RefreshMock" if 'bool catalogChanged' in image else "FakeHttp.Refresh")

@@ -15,6 +15,8 @@ internal static partial class Display
     static int selection;
     static int cacheMisses;
     static float retryCacheAt;
+    static long retryDecodeAt;
+    static readonly TextureDecode plateDecoder=new();
     static CanvasGroup alpha;
     static readonly Dictionary<int,(Texture2D tex,string hash)> fingerprints=new();
     static Image observed;
@@ -26,7 +28,7 @@ internal static partial class Display
     }
     static void View(GachaCanvasManager __instance){manager=__instance;}
     static void ClearArt(){
-        cacheMisses=0;retryCacheAt=0;
+        cacheMisses=0;retryCacheAt=0;retryDecodeAt=0;
         if(art!=null){art.SetActive(false);Object.Destroy(art);}
         if(overlay!=null){
             if(owner!=null&&owner.overrideSprite==overlay)owner.overrideSprite=priorOverride;
@@ -116,22 +118,25 @@ internal static partial class Display
             throw;
         }
     }
-    static void Label(Transform parent,JsonElement l){
+    static Texture2D PlateTexture(string key,int expectedBytes,int width,int height){
+        if(plateDecoder.Waiting(key,key))return null;
+        var bytes=ReadPlate(key,expectedBytes,width,height);
+        return plateDecoder.Load(key,key,bytes,width,height);
+    }
+    static bool Label(Transform parent,JsonElement l){
         float x=l[0].GetSingle(),y=l[1].GetSingle(),w=l[2].GetSingle(),h=l[3].GetSingle();
         var key=l[7].GetString();
         if(!tiles.TryGetValue(key,out var tile)||tile==null||tile.texture==null){
             int expectedBytes=gacha.GetProperty("plates").GetProperty(key).GetProperty("bytes").GetInt32();
-            var bytes=ReadPlate(key,expectedBytes,(int)w*2,(int)h*2);
-            var tex=new Texture2D(2,2,TextureFormat.RGBA32,false);
-            if(!ImageConversion.LoadImage(tex,bytes,true)||tex.width!=w*2||tex.height!=h*2){
-                Object.Destroy(tex);LilytransStore.FlagPlateCorrupted(key);throw new InvalidDataException("label size");
-            }
+            var tex=PlateTexture(key,expectedBytes,(int)w*2,(int)h*2);
+            if(tex==null)return false;
             tex.wrapMode=TextureWrapMode.Clamp;tex.filterMode=FilterMode.Bilinear;
             tile=Sprite.Create(tex,new Rect(0,0,tex.width,tex.height),new Vector2(.5f,.5f));
             tile.name="LilyMod:Caption";tiles[key]=tile;
         }
         var rt=Child(parent,"KO",new Vector2(x/2000f,1-(y+h)/720f),new Vector2((x+w)/2000f,1-y/720f));
         var plate=rt.gameObject.AddComponent<Image>();plate.raycastTarget=false;plate.sprite=tile;
+        return true;
     }
     static void Draw(){
         if(!ImagePatch.Korean){fingerprints.Clear();return;}
@@ -149,7 +154,8 @@ internal static partial class Display
         var id=manager!=null?manager.GetSelectGachaId():-1;var sprite=target.m_OverrideSprite!=null?target.m_OverrideSprite:target.sprite;
         if(sprite==overlay&&overlay!=null&&owner==target)sprite=original;
         bool same=owner==target&&selection==id&&sprite==original&&baseSprite==target.sprite;
-        if(same&&(retryCacheAt==0||Time.unscaledTime<retryCacheAt)){
+        if(same&&(retryCacheAt==0||Time.unscaledTime<retryCacheAt)&&
+           (retryDecodeAt==0||Environment.TickCount64<retryDecodeAt)){
             if(alpha!=null)alpha.alpha=target.color.a*target.canvasRenderer.GetAlpha();
             return;
         }
@@ -172,9 +178,19 @@ internal static partial class Display
         if(!known)return;
         if(LilytransStore.Config.EnableDebugLog)Info($"gacha {id} {key} readable={tex.isReadable}");
         if(!Match(key,id,out var r))return;
+        // Clear even a partially drawn label set. Retain only the original
+        // selection so a changed tab is still handled immediately.
+        void Retry(long until){
+            var prior=priorOverride;var basis=baseSprite;
+            ClearArt();
+            owner=target;selection=id;original=sprite;baseSprite=basis;priorOverride=prior;
+            retryDecodeAt=until;
+        }
         if(r.TryGetProperty("replacement",out var rep)){
-            var replacement=ImagePatch.MatchedTexture("url:"+r.GetProperty("url").GetString(),rep.GetString());
-            if(replacement==null||replacement.width!=tex.width||replacement.height!=tex.height)return;
+            string binding="url:"+r.GetProperty("url").GetString(),hash=rep.GetString();
+            var replacement=ImagePatch.MatchedTexture(binding,hash);
+            if(replacement==null){Retry(ImagePatch.Decoder.Deadline(binding,hash));return;}
+            if(replacement.width!=tex.width||replacement.height!=tex.height)return;
             var pivot=sprite.pivot;
             overlay=Sprite.Create(replacement,sprite.rect,new Vector2(pivot.x/sprite.rect.width,pivot.y/sprite.rect.height),sprite.pixelsPerUnit);
             overlay.name="LilyMod:Gacha";target.overrideSprite=overlay;Info("artwork "+id);
@@ -183,7 +199,12 @@ internal static partial class Display
         var layer=Child(target.rectTransform,"LilyModCaption",Vector2.zero,Vector2.one);art=layer.gameObject;
         alpha=art.AddComponent<CanvasGroup>();alpha.blocksRaycasts=false;alpha.interactable=false;
         alpha.alpha=target.color.a*target.canvasRenderer.GetAlpha();
-        foreach(var l in r.GetProperty("labels").EnumerateArray())Label(layer,l);
+        foreach(var l in r.GetProperty("labels").EnumerateArray()){
+            if(Label(layer,l))continue;
+            var hash=l[7].GetString();
+            Retry(plateDecoder.Deadline(hash,hash));
+            return;
+        }
         Info("gacha displayed "+id+" sub="+r.GetProperty("sub").GetBoolean());
     }
 }

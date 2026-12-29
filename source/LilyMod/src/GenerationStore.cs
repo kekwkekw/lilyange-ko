@@ -323,7 +323,9 @@ public static partial class LilytransStore
                 using var res=await Http.SendAsync(req,HttpCompletionOption.ResponseHeadersRead,token).ConfigureAwait(false);
                 http=(int)res.StatusCode;
                 ObserveLimit(cdn,res);
-                if(res.IsSuccessStatusCode) {
+                // The path can be missing on a responsive host. Release only
+                // our probe. EnsureSuccessStatusCode still rejects the 404.
+                if(res.IsSuccessStatusCode || http==404) {
                     EndProbe(cdn,probe,true);
                     probe=null;
                 }

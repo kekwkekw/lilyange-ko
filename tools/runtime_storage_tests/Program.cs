@@ -6,6 +6,27 @@ using System.Net;
 using static LilyMod.FakeHttp;
 using static MelonLoader.Utils.MelonEnvironment;
 
+namespace UnityEngine {
+ public enum TextureFormat {RGBA32}
+ public enum TextureWrapMode {Clamp}
+ public enum FilterMode {Bilinear}
+ public class Texture2D {
+  public int width,height; public string name; public FilterMode filterMode; public TextureWrapMode wrapMode;
+  public Texture2D(int w,int h,TextureFormat f,bool mip){width=w;height=h;}
+ }
+ public static class Object {public static int Destroyed;public static void Destroy(Texture2D t)=>Destroyed++;}
+ public static class ImageConversion {
+  public static int Calls;public static string Mode;
+  public static bool LoadImage(Texture2D tex,byte[] bytes,bool discard){
+   Calls++;
+   if(Mode=="throw")throw new InvalidOperationException("mock decode");
+   if(Mode=="false")return false;
+   (tex.width,tex.height)=LilyMod.LilytransStore.PngSize(bytes);
+   if(Mode=="dimensions")tex.width++;
+   return true;
+  }
+ }
+}
 namespace MelonLoader {
  public class MelonLogger {
   public class Instance {
@@ -905,6 +926,19 @@ namespace LilyMod {
     try{await Download(path,null,default);return false;}
     catch(HttpRequestException e) when((int?)e.StatusCode==429){return true;}
    }
+   foreach(int status in new[]{404,403,429,503}){
+    Limits.Clear();ObserveLimit(url,Busy("30"));Now+=30000;
+    Override=(k,b)=>new HttpResponseMessage((HttpStatusCode)status);
+    try{await Download(UiRel,null,default);Check("probe-error-"+status,false);}
+    catch(HttpRequestException ex){Check("probe-error-"+status,(int?)ex.StatusCode==status);}
+    finally{Override=null;}
+    Check("probe-scope-"+status,status==404?(await Download(ImageRel,null,default)).SequenceEqual(Png1):await Blocked(ImageRel));
+   }
+   Limits.Clear();ObserveLimit(url,Busy("30"));Now+=30000;
+   Override=(k,b)=>{ObserveLimit(url,Busy("120"));return new(HttpStatusCode.NotFound);};
+   try{await Download(UiRel,null,default);Check("late-404",false);}
+   catch(HttpRequestException ex){Check("late-404",ex.StatusCode==HttpStatusCode.NotFound&&LimitedUntil(url)==Now+120000);}
+   finally{Override=null;Limits.Clear();}
    var far=DateTimeOffset.UtcNow.AddDays(30);
    ObserveLimit(url,Busy(far.ToString("R"),503));
    Check("device-clock-only-cap",LimitedUntil(url)==Now+1800000);
@@ -971,10 +1005,82 @@ namespace LilyMod {
     finally{Response=null;}
    }
   }
+  static async Task Rc3(string root){
+   Start("decode");Host("decode");Now=10000;RevisionId=1;
+   var plate=Directory.GetFiles(Path.Combine(root,"translations/ko/display/gacha/plates"),"*.png").First();
+   var bytes=File.ReadAllBytes(plate);var sha=Sha(bytes);
+   var (w,h)=PngSize(bytes);
+   var key=CheckedImages(Encoding.UTF8.GetString(Source[Catalog])).Single().Key;
+   Check("decode-start",await Sync());
+   File.WriteAllBytes(Png(sha),bytes);
+   bool Image()=>ImagePatch.MatchedTexture(key,Sha(Png1))!=null;
+   bool Plate()=>Display.PlateTexture(sha,bytes.Length,w,h)!=null;
+   UnityEngine.ImageConversion.Mode="false";
+   Check("decode-false",!Image()&&!ImagePending&&!PlatePending);
+   Check("decode-changed-hash-independent",!ImagePatch.Decoder.Waiting(key,sha));
+   UnityEngine.ImageConversion.Mode="throw";
+   Check("plate-decode-exception",!Plate()&&!ImagePending&&!PlatePending);
+   int calls=UnityEngine.ImageConversion.Calls;
+   PngChecks=0;Now+=999;
+   Check("decode-throttle",!Image()&&!Plate()&&UnityEngine.ImageConversion.Calls==calls);
+   Check("decode-no-rehash",await Sync()&&PngChecks==0);
+   Now++;
+   UnityEngine.ImageConversion.Mode="dimensions";
+   Check("decode-size",!Plate()&&!PlatePending&&UnityEngine.Object.Destroyed==3);
+   UnityEngine.ImageConversion.Mode=null;
+   Check("decode-same-key-recovered",Image()&&ImagePatch.Decoder.Deadline(key,Sha(Png1))==0);
+   Now+=1999;Check("plate-second-backoff",!Plate());
+   Now++;Check("plate-same-key-recovered",Plate());
+   UnityEngine.ImageConversion.Mode="false";
+   for(int n=0;n<7;n++){
+    Check("plate-backoff-"+n,!Plate()&&Display.PlateDelay(sha)==Math.Min(30000,1000<<n));
+    Now+=Math.Min(30000,1000<<n);
+   }
+   UnityEngine.ImageConversion.Mode=null;
+   Check("plate-after-cap",Plate()&&!PlatePending);
+   File.WriteAllBytes(Png(sha),new byte[]{1});
+   try{Plate();Check("plate-file-damage",false);}
+   catch(InvalidDataException){Check("plate-file-damage",PlatePending&&!ImagePending);}
+   File.WriteAllBytes(Png(Sha(Png1)),new byte[]{1});
+   Check("disk-damage-still-signals",ImagePatch.VerifiedPayload(key,Sha(Png1))==null&&ImagePending);
+   Check("disk-repair-still-works",await Sync()&&Verified(Png(Sha(Png1)),Sha(Png1))&&!ImagePending);
+   RevisionId=0;
+   Start("rc3-fields");Host("fields");Check("fields-start",await Sync());
+   var core=CoreRoot;var gacha=DisplayRoots["gacha"].dir;
+   var data=File.ReadAllBytes(Path.Combine(root,Rel("gacha")));
+   string Reason()=>JsonNode.Parse(File.ReadAllBytes(Path.Combine(RootDir,"translation-status.json")))["reason"]?.ToString();
+   foreach(string fault in new[]{"short","url","revision","key","id","paths","method","capture","regex"}){
+    Host("fields");
+    var doc=JsonNode.Parse(data);
+    var r=doc["routes"].AsObject().Select(p=>p.Value).First(v=>v["observedGpu"]!=null&&v["labels"].AsArray().Count>0);
+    var ar=JsonNode.Parse(Source[CoreFiles[3]]);
+    switch(fault){
+     case "short":r["labels"][0]=new JsonArray(0,0,1,1);break;
+     case "url":r["url"]=null;break;
+     case "revision":r["revision"]=null;break;
+     case "key":r["labels"][0][7]=null;break;
+     case "id":ar[0]["id"]=123;break;
+     case "paths":ar[0]["paths"]=new JsonArray(1);break;
+     case "method":ar[0]["method"]=null;break;
+     case "capture":ar[0]["method"]="UI";ar[0]["translate_captures"]=new JsonArray(0);break;
+     case "regex":ar[0]["source_regex"]="[";break;
+    }
+    if(fault is "short" or "url" or "revision" or "key")Modify(Rel("gacha"),JsonSerializer.SerializeToUtf8Bytes(doc));
+    else Modify(CoreFiles[3],JsonSerializer.SerializeToUtf8Bytes(ar));
+    Check("invalid-field-"+fault,!await Sync()&&Reason()=="invalid"&&SyncCaption=="번역 자료 확인 필요"&&CoreRoot==core&&gacha==DisplayRoots["gacha"].dir);
+   }
+   Host("fields");Check("rc3-fields-recover",await Sync());
+   foreach(string game in new[]{"lilyange","different",""}){
+    var m=new JsonObject{["schema"]=2,["files"]=new JsonObject()};
+    if(game!="")m["game"]=game;
+    Source["manifest.json"]=JsonSerializer.SerializeToUtf8Bytes(m);
+    Check("manifest-identity-"+game,!await Sync()&&Reason()==(game=="lilyange"?"schema":"invalid")&&CoreRoot==core);
+   }
+  }
   public static async Task<int> Main(string[] args){
    try {
     PrivacyAndConfig();await PlateAndObjectChecks(args[1]);
-    await RepairChecks();await ProbeChecks();
+    await RepairChecks();await ProbeChecks();await Rc3(args[1]);
     await Startup();await Generations();await Damage();await Interruptions();await Transfers();await Retry();
     await Boundaries();await Withdraw(args[1]);await Stability();await ReleaseChecks();await UpdateChecks();await ReuseChecks();
     if(args.Length>2) {

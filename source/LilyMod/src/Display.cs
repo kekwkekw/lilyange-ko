@@ -186,6 +186,9 @@ internal static partial class Display
             throw new InvalidDataException("display fields",e);
         }
     }
+    static string RequiredString(JsonElement value) =>
+        value.ValueKind==JsonValueKind.String && !string.IsNullOrWhiteSpace(value.GetString())
+            ? value.GetString() : throw new InvalidDataException("display string");
     private static JsonElement ParseDisplay(string name,byte[] bytes) {
         using var doc=JsonDocument.Parse(bytes,new JsonDocumentOptions{AllowDuplicateProperties=false});
         var d=doc.RootElement;
@@ -214,20 +217,23 @@ internal static partial class Display
                 var referenced=new HashSet<string>();
                 foreach(var p in d.GetProperty("routes").EnumerateObject()) {
                     var r=p.Value;
-                    if(!Digest(p.Name)||!System.Text.RegularExpressions.Regex.IsMatch(r.GetProperty("url").GetString(),
+                    if(!Digest(p.Name)||!System.Text.RegularExpressions.Regex.IsMatch(RequiredString(r.GetProperty("url")),
                         @"\Ahttps://lilyange\.webaccel\.saikyo\.biz/img/mgacha/[0-9]{1,10}/gacha_img(?:_[0-9]{1,3})?\z")||
                        r.GetProperty("id").GetInt32()<1||!Dimensions(r,2000,720)||r.GetProperty("labels").GetArrayLength()>12||
                        r.TryGetProperty("replacement",out var rep)&&!Digest(rep.GetString())||
                        r.TryGetProperty("observedGpu",out var gpu)&&(!Digest(gpu.GetString())||!Digest(r.GetProperty("sourcePng").GetString())||
-                           !System.Text.RegularExpressions.Regex.IsMatch(r.GetProperty("revision").GetString(),@"\A[0-9]{8,14}\z")))
+                           !System.Text.RegularExpressions.Regex.IsMatch(RequiredString(r.GetProperty("revision")),@"\A[0-9]{8,14}\z")))
                         throw new InvalidDataException("gacha route");
                     _=r.GetProperty("sub").GetBoolean();
                     foreach(var label in r.GetProperty("labels").EnumerateArray()){
+                        if(label.ValueKind!=JsonValueKind.Array||label.GetArrayLength()<8)
+                            throw new InvalidDataException("short gacha label");
+                        string key=RequiredString(label[7]);
                         int x=label[0].GetInt32(),y=label[1].GetInt32(),w=label[2].GetInt32(),h=label[3].GetInt32();
                         if(x<0||y<0||w<=0||h<=0||x>2000-w||y>720-h||
-                           !plates.TryGetValue(label[7].GetString(),out var size)||size!=(2*w,2*h))
+                           !plates.TryGetValue(key,out var size)||size!=(2*w,2*h))
                             throw new InvalidDataException("gacha plate placement");
-                        referenced.Add(label[7].GetString());
+                        referenced.Add(key);
                     }
                 }
                 if(referenced.Count!=plates.Count)throw new InvalidDataException("orphan gacha plate");
@@ -255,7 +261,7 @@ internal static partial class Display
     }
     internal static void Set(string name,JsonElement data){
         if(name=="gacha"){
-            ClearArt();DropTiles();gacha=data;
+            ClearArt();DropTiles();plateDecoder.Reset();gacha=data;
             guarded=On(data)?data.GetProperty("routes").EnumerateObject().Select(e=>e.Value.GetProperty("url").GetString()).ToHashSet():new();
         } else if(name=="news"){news=data;sendNews=true;}
         else if(name=="fortune"){UndoFortune();fortune=data;}

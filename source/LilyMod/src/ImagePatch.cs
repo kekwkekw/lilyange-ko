@@ -46,6 +46,7 @@ namespace LilyMod
         private static readonly HashSet<string> AppliedKeys = new(StringComparer.Ordinal);
         private static readonly HashSet<string> UrlMisses = new(StringComparer.Ordinal);
         private static string LoadedCatalogSha;
+        internal static readonly TextureDecode Decoder=new();
         private static bool catalogChanged;
         private static readonly Dictionary<string, List<ImageEntry>> Scoped = new(StringComparer.Ordinal);
         private static readonly Dictionary<string, List<ImageEntry>> Sequences = new(StringComparer.Ordinal);
@@ -214,7 +215,7 @@ namespace LilyMod
 
         internal static void DropCatalog()
         {
-            Sizes.Clear();Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();Waiting.Clear();
+            Decoder.Reset();Sizes.Clear();Payloads.Clear();PhraseGroups.Clear();Scoped.Clear();Sequences.Clear();Waiting.Clear();
             GeometrySources.Clear();
             LoadedCatalogSha=null;
             catalogChanged=true;
@@ -274,17 +275,13 @@ namespace LilyMod
             if(!Payloads.TryGetValue(key,out var item))return null;
             string identity=key+"#"+item.sha;
             if(Textures.TryGetValue(identity,out var cached) && cached!=null)return cached;
+            if(Decoder.Waiting(key,item.sha))return null;
             var bytes=VerifiedPayload(key,item.sha);
             if(bytes==null)return null;
 
-            var tex = new Texture2D(2, 2, TextureFormat.RGBA32, false);
-            if (!ImageConversion.LoadImage(tex, bytes, true))
-            {
-                Object.Destroy(tex);
-                LilytransStore.FlagAssetCorrupted(item.sha);
-                Payloads.Remove(key);
-                return null;
-            }
+            var size=Sizes[key];
+            var tex=Decoder.Load(key,item.sha,bytes,size.w,size.h);
+            if(tex==null)return null;
             tex.name = "LilyMod:" + key;
             tex.filterMode = FilterMode.Bilinear;
             tex.wrapMode = TextureWrapMode.Clamp;
