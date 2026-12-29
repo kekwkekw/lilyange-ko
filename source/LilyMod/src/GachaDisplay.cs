@@ -112,7 +112,7 @@ internal static partial class Display
                 LilytransStore.PngSize(bytes)!=(width,height))throw new InvalidDataException("gacha plate");
             return bytes;
         } catch {
-            LilytransStore.FlagAssetCorrupted();
+            LilytransStore.FlagPlateCorrupted(key);
             throw;
         }
     }
@@ -124,7 +124,7 @@ internal static partial class Display
             var bytes=ReadPlate(key,expectedBytes,(int)w*2,(int)h*2);
             var tex=new Texture2D(2,2,TextureFormat.RGBA32,false);
             if(!ImageConversion.LoadImage(tex,bytes,true)||tex.width!=w*2||tex.height!=h*2){
-                Object.Destroy(tex);LilytransStore.FlagAssetCorrupted();throw new InvalidDataException("label size");
+                Object.Destroy(tex);LilytransStore.FlagPlateCorrupted(key);throw new InvalidDataException("label size");
             }
             tex.wrapMode=TextureWrapMode.Clamp;tex.filterMode=FilterMode.Bilinear;
             tile=Sprite.Create(tex,new Rect(0,0,tex.width,tex.height),new Vector2(.5f,.5f));

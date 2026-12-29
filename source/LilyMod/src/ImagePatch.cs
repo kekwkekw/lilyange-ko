@@ -263,7 +263,7 @@ namespace LilyMod
                 if(LilytransStore.Sha256BytesHex(bytes)==hash && Sizes.TryGetValue(key,out var size) &&
                     LilytransStore.PngSize(bytes)==size)return bytes;
             } catch(Exception ex) when(ex is IOException or UnauthorizedAccessException or InvalidDataException) { }
-            LilytransStore.FlagAssetCorrupted();
+            LilytransStore.FlagAssetCorrupted(hash);
             return null;
         }
         internal static Texture2D MatchedTexture(string key,string hash) =>
@@ -281,7 +281,7 @@ namespace LilyMod
             if (!ImageConversion.LoadImage(tex, bytes, true))
             {
                 Object.Destroy(tex);
-                LilytransStore.FlagAssetCorrupted();
+                LilytransStore.FlagAssetCorrupted(item.sha);
                 Payloads.Remove(key);
                 return null;
             }

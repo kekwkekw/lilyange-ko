@@ -59,6 +59,7 @@ namespace LilyMod {
   internal static Action<string> BeforeWrite,BeforeMove;
   internal static TaskCompletionSource Pause;
   internal static Action DuringRefresh;
+  internal static Action AfterSlot;
   internal static Action<string> VerifiedAsset,DuringSet;
   internal static Func<string,Task> Response;
   internal static void Refresh()=>DuringRefresh?.Invoke();
@@ -92,7 +93,8 @@ namespace LilyMod {
    ColdState();
   }
   static void ColdState(){
-   ImageCorrupted=false;plateStamps.Clear();DisplayRoots.Clear();
+   imageDamage.Complete(imageDamage.Snapshot());plateDamage.Complete(plateDamage.Snapshot());
+   imageHashes=new();plateStamps=new();DisplayRoots.Clear();
    ImageRoot=null;CoreRoot=null;CoreReady=false;PendingImageReload=false;lastGood="";confirmedThisRun=false;
    Display.Queue.Clear();Display.Visible.Clear();ImagePatch.Reset();NativeUiPatch.Last="";
   }
@@ -255,8 +257,8 @@ namespace LilyMod {
    Check("retry-after-cancel",await Sync()&&ImagePatch.Loaded==Sha(Source[Catalog]));
    var bytes=(byte[])Png1.Clone();bytes[43]^=8;
    File.WriteAllBytes(Png(Sha(Png1)),bytes);ColdState();Restore();
-   Check("same-size-boot-metadata",ImageRoot!=null && !ImageCorrupted);
-   Check("same-size-corruption",ImagePatch.VerifiedPayload("sprite:F:1x1",Sha(Png1))==null && ImageCorrupted);
+   Check("same-size-boot-metadata",ImageRoot!=null && !ImagePending);
+   Check("same-size-corruption",ImagePatch.VerifiedPayload("sprite:F:1x1",Sha(Png1))==null && ImagePending);
    Check("same-size-retry",await Sync()&&ImageRoot!=null&&Verified(Png(Sha(Png1)),Sha(Png1)));
    string obj=Png(Sha(Png1)),previous=ImageRoot;Host("G");
    bool pngFault=false;
@@ -448,8 +450,15 @@ namespace LilyMod {
    var size=PngSize(plates[0]);
    bool rejected=false;
    try {Display.ReadPlate(key,bad.Length,size.width,size.height);}catch(InvalidDataException){rejected=true;}
-   Check("tampered-plate",rejected&&ImageCorrupted);
-   Check("plate-repair",await Sync()&&Verified(path,key)&&!ImageCorrupted);
+   Check("tampered-plate",rejected&&PlatePending&&!ImagePending);
+   Check("plate-repair",await Sync()&&Verified(path,key)&&!PlatePending);
+   var timestamp=File.GetLastWriteTimeUtc(path);
+   File.WriteAllBytes(path,bad);File.SetLastWriteTimeUtc(path,timestamp);
+   FlagPlateCorrupted(key);Override=(k,b)=>k.Contains("/plates/")?new HttpResponseMessage(HttpStatusCode.BadGateway):null;
+   PngChecks=0;
+   Check("failed-plate-independent",!await Sync()&&PlatePending&&!ImagePending&&PngChecks==1);
+   Override=null;
+   Check("failed-plate-recovery-same-stamp",await Sync()&&Verified(path,key)&&!PlatePending);
    File.WriteAllBytes(path,bad[..30]);ColdState();Restore();
    Check("short-plate-rejected",StatusName("gacha")==null);
    Check("short-plate-repair",await Sync()&&Verified(path,key));
@@ -458,7 +467,7 @@ namespace LilyMod {
    var broken=(byte[])Png1.Clone();broken[43]^=1;
    File.WriteAllBytes(Png(Sha(Png1)),broken);
    FlagAssetCorrupted();
-   Check("flag-forces-repair",await Sync()&&PngChecks>0&&!ImageCorrupted&&Verified(Png(Sha(Png1)),Sha(Png1)));
+   Check("flag-forces-repair",await Sync()&&PngChecks>0&&!ImagePending&&Verified(Png(Sha(Png1)),Sha(Png1)));
    Offer("B",Png1,plates[1]);Check("objects-B",await Sync());
    Offer("C",png2,plates[2]);Check("objects-C",await Sync());
    Check("empty-sets-deleted",first.All(dir=>!Directory.Exists(dir)));
@@ -491,6 +500,76 @@ namespace LilyMod {
     Check("busy-previous-postpones",File.Exists(orphan)&&retained.All(File.Exists));
    }
    TrimCompletedSets();Check("gc-retry",!File.Exists(orphan)&&retained.All(File.Exists));
+   foreach(string family in new[]{"images","gacha"}) {
+    var dir=Resolve(family,"previous");
+    var file=Path.Combine(dir,family=="images"?Catalog:Rel(family));
+    var copy=Pointer(family,"rollback");var expected=File.ReadAllBytes(file);
+    foreach(var mode in new[]{"missing","oversize","folder","bad-copy"}) {
+     File.WriteAllBytes(orphan,Png1);File.SetLastWriteTimeUtc(orphan,DateTime.UtcNow.AddDays(-1));
+     if(mode=="oversize"){using var f=File.OpenWrite(file);f.SetLength(33554432);}
+     else if(mode=="folder")Directory.Move(dir,dir+".aside");
+     else File.Delete(file);
+     if(mode=="bad-copy") {
+      File.WriteAllText(copy,"bad");TrimCompletedSets();
+      Check("unverified-backup-"+family,!File.Exists(file)&&File.Exists(orphan));
+      File.WriteAllBytes(copy,expected);
+     }
+     TrimCompletedSets();
+     Check("restore-"+family+"-"+mode,File.Exists(orphan)&&Verified(file,Sha(expected))&&retained.All(File.Exists));
+     TrimCompletedSets();
+     Check("resume-"+family+"-"+mode,!File.Exists(orphan)&&retained.All(File.Exists));
+    }
+   }
+   FlagPlateCorrupted(Sha(plates[2]));
+   Host("inactive");Check("inactive-preserves-damage",await Sync()&&PlatePending);
+   Offer("enabled",plates[2],plates[2]);
+   var shared=JsonNode.Parse(Source[Catalog]);
+   var shape=PngSize(plates[2]);
+   shared["images"][0]["width"]=shape.width;
+   shared["images"][0]["height"]=shape.height;
+   Modify(Catalog,Encoding.UTF8.GetBytes(shared.ToJsonString()));
+   Check("reactivation-clears-damage",await Sync()&&!PlatePending);
+   var common=Sha(plates[2]);
+   FlagPlateCorrupted(common);Check("shared-hash-reports-image",ImagePending&&PlatePending);
+   Check("shared-clean",await Sync()&&!ImagePending&&!PlatePending);
+   FlagAssetCorrupted(common);Check("shared-hash-reports-plate",ImagePending&&PlatePending);
+   Check("shared-clean-reverse",await Sync()&&!ImagePending&&!PlatePending);
+  }
+  static bool ImagePending=>imageDamage.Pending(imageDamage.Snapshot());
+  static bool PlatePending=>plateDamage.Pending(plateDamage.Snapshot());
+  static async Task RepairChecks(){
+   Start("during-refresh");Host("A");RevisionId=1;
+   await Sync();Host("B");
+   var file=Png(Sha(Png1));var bad=Png1.ToArray();bad[^1]^=1;
+   void Report(){File.WriteAllBytes(file,bad);RevisionId++;FlagAssetCorrupted(Sha(Png1));}
+   DuringRefresh=Report;
+   try{Check("late-report-preserved",await Sync()&&ImagePending&&!Verified(file,Sha(Png1)));}
+   finally{DuringRefresh=null;}
+   Check("late-report-repaired",await Sync()&&!ImagePending&&Verified(file,Sha(Png1)));
+   Report();Config.EnableImageTranslation=false;
+   Check("images-off-retain-report",await Sync()&&ImagePending);
+   Config.EnableImageTranslation=true;
+   Check("images-on-repair",await Sync()&&!ImagePending&&Verified(file,Sha(Png1)));
+   RevisionId=0;FlagAssetCorrupted();
+   Modify(Rel("news"),"{\"schema\":1,\"enabled\":1}"u8.ToArray());
+   Check("repair-independent-of-news",!await Sync()&&!ImagePending);
+   PngChecks=0;
+   Check("news-failure-no-repeat-png",!await Sync()&&PngChecks==0);
+   string Reason()=>JsonNode.Parse(File.ReadAllBytes(Path.Combine(RootDir,"translation-status.json")))["reason"]?.ToString();
+   foreach(string type in new[]{"missing","string","width","path"}){
+    Host("B");
+    var image=ImageRoot;var gacha=DisplayRoots["gacha"].dir;
+    if(type is "width" or "path"){
+     var doc=JsonNode.Parse(Source[Catalog]);var item=doc["images"][0];
+     if(type=="width")item["width"]=1.5;else item["path"]=123;
+     Modify(Catalog,Encoding.UTF8.GetBytes(doc.ToJsonString()));
+    }else Modify(Rel("gacha"),Encoding.UTF8.GetBytes(type=="missing"?"{\"schema\":2}":"{\"schema\":2,\"enabled\":\"true\"}"));
+    Check("invalid-field-"+type,!await Sync()&&Reason()=="invalid"&&SyncCaption=="번역 자료 확인 필요"&&
+     ImageRoot==image&&DisplayRoots["gacha"].dir==gacha);
+   }
+   Host("C");Display.Fault="news";
+   Check("real-apply-still-apply",!await Sync()&&Reason()=="apply");
+   Check("clean-recovery",await Sync());
   }
   static bool PhaseIs(string value)=>JsonNode.Parse(File.ReadAllBytes(Path.Combine(RootDir,"translation-status.json")))["phase"].ToString()==value;
   static async Task Transfers(){
@@ -814,9 +893,88 @@ namespace LilyMod {
    } finally {release.TrySetResult();await bulk;Response=null;}
    Check("all-slots-released",StoryRetries.CurrentCount==2&&ImageRetries.CurrentCount==2);
   }
+  static async Task ProbeChecks(){
+   Start("bounded-probes");Host("A");Limits.Clear();Now=5000;
+   var url=Config.CdnBaseUrl;
+   HttpResponseMessage Busy(string header,int status=429) {
+    var msg=new HttpResponseMessage((HttpStatusCode)status);
+    msg.Headers.TryAddWithoutValidation("Retry-After",header);
+    return msg;
+   }
+   async Task<bool> Blocked(string path){
+    try{await Download(path,null,default);return false;}
+    catch(HttpRequestException e) when((int?)e.StatusCode==429){return true;}
+   }
+   var far=DateTimeOffset.UtcNow.AddDays(30);
+   ObserveLimit(url,Busy(far.ToString("R"),503));
+   Check("device-clock-only-cap",LimitedUntil(url)==Now+1800000);
+   Limits.Clear();
+   var server=Busy(far.ToString("R"));server.Headers.Date=far.AddDays(-3);
+   ObserveLimit(url,server);
+   Check("server-date-extreme-cap",LimitedUntil(url)==Now+86400000);
+   Limits.Clear();ObserveLimit(url,Busy("99999999"));
+   Check("delta-extreme-cap",LimitedUntil(url)==Now+86400000);
+   Limits.Clear();ObserveLimit(url,Busy("86400"));
+   Check("respect-full-day",LimitedUntil(url)==Now+86400000);
+   Now+=86400000;Requests=0;
+   Pause=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+   var first=Download("manifest.json",null,default);
+   try{
+    var denied=await Task.WhenAll(Blocked(UiRel),Blocked(ImageRel),Blocked("translations/ko/scenarios/t.json"));
+    Check("only-one-probe",denied.All(x=>x)&&Requests==1&&!first.IsCompleted);
+   }finally{Pause.TrySetResult();Pause=null;}
+   await first;
+   Check("probe-reopens",LimitedUntil(url)<Now&&(await Task.WhenAll(Enumerable.Range(0,4).Select(_=>Download(ImageRel,null,default)))).Length==4);
+   ObserveLimit(url,Busy("60"));Now+=60000;
+   Pause=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+   var slow=Download(UiRel,null,default);
+   ObserveLimit(url,Busy("300",503));Pause.TrySetResult();Pause=null;await slow;
+   Check("old-success-cannot-remove-new-limit",LimitedUntil(url)==Now+300000&&await Blocked(ImageRel));
+   Now+=300000;
+   using(var cancel=new CancellationTokenSource()){
+    Pause=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+    var aborted=Download(UiRel,null,cancel.Token);
+    cancel.Cancel();
+    try{await aborted;Check("abort-probe",false);}
+    catch(OperationCanceledException){Check("abort-probe",LimitedUntil(url)==Now+30000);}
+    finally{Pause.TrySetResult();Pause=null;}
+   }
+   Now+=30000;await Download(UiRel,null,default);
+   Check("cancelled-probe-released",LimitedUntil(url)<Now);
+   ObserveLimit(url,Busy("30"));Now+=30000;
+   Response=k=>throw new TimeoutException("failed probe");
+   try{await Download(UiRel,null,default);Check("probe-timeout",false);}
+   catch(TimeoutException){Check("probe-timeout",LimitedUntil(url)==Now+30000);}
+   finally{Response=null;}
+   Now+=30000;Override=(k,b)=>Busy("120",503);
+   try{await Download(UiRel,null,default);Check("probe-backoff-renewal",false);}
+   catch(HttpRequestException){Check("probe-backoff-renewal",LimitedUntil(url)==Now+120000);}
+   finally{Override=null;}
+   foreach(bool story in new[]{true,false}){
+    var slots=story?StoryRetries:ImageRetries;
+    var path=story?"translations/ko/scenarios/slot.json":ImageRel;
+    Source[path]=Png1;
+    Limits.Clear();int held=-1,hits=0;
+    Response=k=>{hits++;throw new IOException("first attempt");};
+    AfterSlot=()=>{held=slots.CurrentCount;ObserveLimit(url,Busy("120"));};
+    try{
+     Check("slot-cooldown-"+story,await Blocked(path)&&held==1&&slots.CurrentCount==2&&hits==1);
+     try{await Download(path,null,new CancellationToken(true));Check("slot-cancel-"+story,false);}
+     catch(OperationCanceledException){Check("slot-cancel-"+story,slots.CurrentCount==2&&hits==1);}
+    }finally{Response=null;AfterSlot=null;Limits.Clear();}
+    using var cancel=new CancellationTokenSource();
+    hits=0;
+    Response=k=>{if(++hits==1)throw new IOException("first attempt");
+     held=slots.CurrentCount;cancel.Cancel();cancel.Token.ThrowIfCancellationRequested();return Task.CompletedTask;};
+    try{await Download(path,null,cancel.Token);Check("held-cancel-"+story,false);}
+    catch(OperationCanceledException){Check("held-cancel-"+story,hits==2&&held==1&&slots.CurrentCount==2);}
+    finally{Response=null;}
+   }
+  }
   public static async Task<int> Main(string[] args){
    try {
     PrivacyAndConfig();await PlateAndObjectChecks(args[1]);
+    await RepairChecks();await ProbeChecks();
     await Startup();await Generations();await Damage();await Interruptions();await Transfers();await Retry();
     await Boundaries();await Withdraw(args[1]);await Stability();await ReleaseChecks();await UpdateChecks();await ReuseChecks();
     if(args.Length>2) {

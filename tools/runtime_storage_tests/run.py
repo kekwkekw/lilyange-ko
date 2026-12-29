@@ -46,6 +46,8 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     cache=replace(cache,'File.Move(tmp, path, overwrite: true);','FakeHttp.BeforeMove?.Invoke(path);File.Move(tmp, path, overwrite: true);')
     write('LilytransCache.cs',cache)
     g=read('GenerationStore.cs')
+    g=replace(g,'probe=CheckLimit(cdn,reserve:true);',
+              'if(attempt>1)FakeHttp.AfterSlot?.Invoke();probe=CheckLimit(cdn,reserve:true);')
     # PC host uses synthetic revision tokens to exercise Android reuse separately
     # from the portable full-verification path.
     g=replace(g,'if(!statAvailable)return default;', '''if(FakeHttp.RevisionId>0 && File.Exists(path))

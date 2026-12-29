@@ -78,8 +78,7 @@ public static partial class LilytransStore
         if(previewHash!=null&&previewHash!=next)RestoreDisplay(true);
         previewHash=next;
     }
-    private static Dictionary<string,FileStamp> plateStamps=new();
-    static async Task<bool> StagePlates(JsonElement data,bool active,CancellationToken token) {
+    static async Task<bool> StagePlates(JsonElement data,bool active,bool forceVerify,CancellationToken token) {
         bool repaired=false;
         var verified=new Dictionary<string,FileStamp>();
         foreach(var plate in data.GetProperty("plates").EnumerateObject()) {
@@ -87,12 +86,12 @@ public static partial class LilytransStore
             var sha=plate.Name;
             var spec=Display.PlateSpec(plate);
             var target=Png(sha);
-            if(active && !ImageCorrupted && plateStamps.TryGetValue(sha,out var stamp) &&
+            if(active && !forceVerify && plateStamps.TryGetValue(sha,out var stamp) &&
                 File.Exists(target) && ImageStamp(target)==stamp) {
                 verified.Add(sha,stamp);
                 continue;
             }
-            if(!VerifiedImage(target,sha,spec,out stamp)) {
+            if(!VerifiedImage(target,sha,spec,out stamp,forceVerify:forceVerify)) {
                 var bytes=await Download("translations/ko/display/gacha/plates/"+sha+".png",sha,token);
                 CheckPng(bytes,spec);
                 token.ThrowIfCancellationRequested();
@@ -120,9 +119,14 @@ public static partial class LilytransStore
                     Withdrawn(name)!=EnabledDisplay(loaded.data);
                 var bytes=cached??await Download(Rel(name),hash,token);
                 var data=active?loaded.data:Display.Read(name,bytes);
-                bool repaired=name=="gacha" && EnabledDisplay(data) && await StagePlates(data,active,token);
+                bool plates=name=="gacha" && EnabledDisplay(data);
+                var seen=plateDamage.Snapshot();
+                bool repaired=plates && await StagePlates(data,active,plateDamage.Pending(seen),token);
                 token.ThrowIfCancellationRequested();
-                if(active && !repaired)continue;
+                if(active && !repaired) {
+                    if(plates)plateDamage.Complete(seen);
+                    continue;
+                }
                 if(cached==null)AtomicWriteBytes(path,bytes);
                 var change=new MainSwitch(token);
                 Display.Queue.Enqueue(()=>{
@@ -144,6 +148,7 @@ public static partial class LilytransStore
                     }
                 });
                 await change.WaitAsync().ConfigureAwait(false);
+                if(plates)plateDamage.Complete(seen);
             }catch(Exception e) when(!token.IsCancellationRequested){recordFailure(e);issue+=" "+name+":"+e.GetType().Name;}
         }
         return issue;
@@ -176,6 +181,12 @@ internal static partial class Display
         return (w,h,size);
     }
     internal static JsonElement Read(string name,byte[] bytes) {
+        try {return ParseDisplay(name,bytes);}
+        catch(Exception e) when(e is KeyNotFoundException or InvalidOperationException or FormatException) {
+            throw new InvalidDataException("display fields",e);
+        }
+    }
+    private static JsonElement ParseDisplay(string name,byte[] bytes) {
         using var doc=JsonDocument.Parse(bytes,new JsonDocumentOptions{AllowDuplicateProperties=false});
         var d=doc.RootElement;
         LilytransStore.RequireSchema(d,name=="gacha"?2:1);
