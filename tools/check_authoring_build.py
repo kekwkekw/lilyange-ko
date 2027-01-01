@@ -23,6 +23,7 @@ def differences(root, out):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--exchange-check',type=Path,help="Replay current exchange_logos.json against rebuilt URL bindings")
+    p.add_argument('--badge-check',type=Path,action='append',default=[],help="Replay a mission_badges.json against rebuilt badge URLs (repeatable)")
     p.add_argument('--gacha-check',type=Path,action='append',default=[],
                    help="Replay fresh gacha_layers.json against compiled labels and GPU bindings")
     p.add_argument('--reuse-check',type=Path,help="Private reuse_gaps.jsonl from the initial crawl")
@@ -36,6 +37,9 @@ def main():
         if a.exchange_check:
             from crawler.screen_review import require_exchange
             print('Exchange logos:', require_exchange(root,out,a.exchange_check))
+        for snapshot in a.badge_check:
+            from crawler.screen_review import require_art
+            print('Mission badges:', require_art(root,out,snapshot,'badge'))
         if a.reuse_check:
             from crawler.reuse_routes import require
             from lily_cdn import rows, read

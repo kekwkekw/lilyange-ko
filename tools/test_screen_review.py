@@ -23,6 +23,51 @@ class ScreenReviewTests(unittest.TestCase):
     def result(self, **kwargs):
         return audit(self.root,self.root,self.out,**kwargs)
 
+    def test_mission_badges_exact_path_and_changed_source(self):
+        from crawler.screen_review import require_art
+        from PIL import Image
+        rel = 'namecard/badge161501'
+        url = BASE+rel
+        self.lines('urls', [dict(url=BASE+'namecard/badge161601')])
+        self.lines('current_urls', [dict(url=url+s, endpoint='/mission_index') for s in
+                                   ('?private', '#private', '.png', '/extra', '0')]
+                   + [dict(url=BASE+'namecard/badge167')])
+        report = self.result()
+        self.assertEqual(report['badge_review'], [rel,rel+'.png'])
+        self.assertEqual(report['badge_observed'], 2)
+        snapshot = self.out/'mission_badges.json'
+        (self.ko/'images.json').write_text('{"images":{}}')
+        self.assertNotIn('private',snapshot.read_text())
+        with self.assertRaisesRegex(ValueError,'missing_url'):
+            require_art(self.root,self.root,snapshot,'badge')
+        src = self.root/'original.png'
+        Image.new('RGBA',(2,2),'blue').save(src)
+        original = hashlib.sha256(src.read_bytes()).hexdigest()
+        target = self.ko/'images/b.png'
+        target.parent.mkdir()
+        Image.new('RGBA',(2,2),'green').save(target)
+        h = hashlib.sha256(target.read_bytes()).hexdigest()
+        for name, data in [
+            ('bindings/images.json',dict(bindings=[dict(kind='url',url=url,image_id='b')])),
+            ('authoring/ko/images/catalog.json',dict(images=[dict(id='b',publication='publish',
+                sha256=h,source_png_sha256=original,size=[2,2])])),
+            ('translations/ko/images.json',dict(images={'url:'+url:dict(kind='url',url=url,
+                width=2,height=2,file='images/b.png',sha256=h)}))]:
+            path = self.root/name
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_text(json.dumps(data))
+        self.assertEqual(self.result()['badge_review'], [rel+'.png'])
+        self.lines('current_urls',[dict(url=url)])
+        self.assertEqual(self.result()['badge_review'], [])
+        self.assertEqual(json.loads(snapshot.read_bytes())[0]['reason'],'binding_only')
+        for color, expected in [('blue','verified'), ('red','source_changed')]:
+            Image.new('RGBA',(2,2),color).save(src)
+            self.result(inventory=[dict(url=url,file=src.name,original_sha256=hashlib.sha256(src.read_bytes()).hexdigest())],
+                        png_dir=self.root)
+            self.assertEqual(json.loads(snapshot.read_bytes())[0]['reason'],expected)
+        with self.assertRaisesRegex(ValueError,'source_changed'):
+            require_art(self.root,self.root,snapshot,'badge')
+
     def test_previous_year_still_on_screen(self):
         routes=['banner/home_bnr_26122901','landing/popup_bnr_26122901','mloginpass/12','mshop/shopset334.png']
         self.lines('urls',[dict(url=BASE+'banner/not_active')])

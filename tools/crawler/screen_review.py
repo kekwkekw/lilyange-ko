@@ -8,6 +8,7 @@ import re
 BASE = 'https://lilyange.webaccel.saikyo.biz/img/'
 PROMO = re.compile(r'(?:banner|landing|mloginpass|mloginbonus|mshop|mexchange|help|chapter|carnival|mgacha)/[A-Za-z0-9_.+/-]+')
 ITEM = re.compile(r'carnival_canvas\.item[A-Z][0-9]+\.name')
+BADGE = re.compile(r'namecard/badge[0-9]{6}(?:\.png)?')
 
 
 def source(obs, name):
@@ -44,7 +45,8 @@ def current_art(obs, inventory=None, png_dir=None):
     checks = defaultdict(list)
     for row in inventory:
         url = (row.get('url') or '').partition('?')[0].partition('#')[0]
-        if not url.startswith((BASE+'landing/', BASE+'mexchange/')):
+        if not (url.startswith((BASE+'landing/', BASE+'mexchange/')) or
+                (url.startswith(BASE) and BADGE.fullmatch(url[len(BASE):]))):
             continue
         name = row.get('file')
         fresh = row.get('source') != 'archive' and row.get('mode') not in ('archive','missing')
@@ -57,10 +59,14 @@ def current_art(obs, inventory=None, png_dir=None):
             checks[url].append(set())
     common = {url: set.intersection(*hits) for url, hits in checks.items()}
     return ({u for u,h in common.items() if u.startswith(BASE+'landing/') and h & blocked},
-            {u: sorted(h) for u,h in common.items() if u.startswith(BASE+'mexchange/')})
+            {u: sorted(h) for u,h in common.items() if not u.startswith(BASE+'landing/')})
 
 
 def check_exchange(root, ko, compiled, observed):
+    return check_art(root, ko, compiled, observed, 'exchange')
+
+
+def check_art(root, ko, compiled, observed, kind):
     """Check the actual route even when multiple logos reuse one Korean file."""
     if not observed:
         return []
@@ -72,7 +78,11 @@ def check_exchange(root, ko, compiled, observed):
     results = []
     for item in observed:
         url = item['url']
-        if not url.startswith(BASE+'mexchange/') or not PROMO.fullmatch(url[len(BASE):]) or '..' in url:
+        path = url[len(BASE):]
+        if kind == 'badge':
+            if not url.startswith(BASE) or not BADGE.fullmatch(path):
+                raise ValueError('Invalid badge route')
+        elif kind != 'exchange' or not url.startswith(BASE+'mexchange/') or not PROMO.fullmatch(path) or '..' in path:
             raise ValueError('Invalid exchange route')
         hashes = item['source_hashes']
         entry = compiled.get('url:'+url) or {}
@@ -96,14 +106,19 @@ def check_exchange(root, ko, compiled, observed):
 
 
 def require_exchange(root, out, path):
+    return require_art(root, out, path, 'exchange')
+
+
+def require_art(root, out, path, kind):
     ko = out/'translations/ko'
     observed = json.loads(path.read_bytes())
     if not observed:
-        raise ValueError('No exchange observations')
-    rows = check_exchange(root, ko, json.loads((ko/'images.json').read_bytes())['images'], observed)
+        raise ValueError(f'No {kind} observations')
+    rows = check_art(root, ko, json.loads((ko/'images.json').read_bytes())['images'], observed, kind)
     errors = [r['url'][len(BASE):]+' '+r['reason'] for r in rows if r['state']=='review']
     if errors:
-        raise ValueError('Exchange logos need review: '+', '.join(errors))
+        label = 'Exchange logos' if kind == 'exchange' else 'Mission badges'
+        raise ValueError(label+' need review: '+', '.join(errors))
     return len(rows)
 
 
@@ -114,7 +129,7 @@ def image_routes(obs, bound, layers, skipped=()):
         if not isinstance(url, str) or not url.startswith(BASE):
             continue
         path = url[len(BASE):].partition('?')[0].partition('#')[0]
-        if not PROMO.fullmatch(path) or '..' in path or '//' in path or path.endswith('/'):
+        if not (PROMO.fullmatch(path) or BADGE.fullmatch(path)) or '..' in path or '//' in path or path.endswith('/'):
             continue
         # Only store the public asset identity. Do not copy query parameters or player data.
         endpoint = row.get('endpoint') or ''
@@ -212,6 +227,14 @@ def audit(obs, cdn, out, *, text_only=False, excluded=None, inventory=None, png_
             row.update(logo)
         (out/'exchange_logos.json').write_text(json.dumps(logos, indent=2)+'\n', encoding='utf8')
         result['exchange_review'] = [r['url'][len(BASE):] for r in logos if r['state']=='review']
+        badges = [r for r in images if BADGE.fullmatch(r['url'][len(BASE):])]
+        checks = check_art(cdn, ko, compiled,
+                           [dict(url=r['url'],source_hashes=originals.get(r['url'])) for r in badges], 'badge')
+        for row, check in zip(badges, checks):
+            row.update(check)
+        (out/'mission_badges.json').write_text(json.dumps(checks, indent=2)+'\n', encoding='utf8')
+        result['badge_review'] = [r['url'][len(BASE):] for r in checks if r['state']=='review']
+        result['badge_observed'] = len(checks)
         emit(out/'observed_promotions.jsonl', images)
         result.update(image_routes=len(images), image_review=sum(x['state']=='review' for x in images),
                       image_excluded=sum(x['state']=='excluded' for x in images),

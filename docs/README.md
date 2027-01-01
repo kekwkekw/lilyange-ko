@@ -2,6 +2,8 @@
 
 ## 운영 안내
 
+- [미션 보상 아이콘·캐릭터 배지 검사 및 이월 대조](../tools/crawler/README_HYBRID.md#미션-보상-이미지-확인)
+
 - [설치와 업데이트](../README.md) · [모드 빌드와 캐시 동작](../source/LilyMod/README.md)
 - [번역 정본과 앱 배포 구조](ARCHITECTURE_KO.md) · [수집 자료 반입](../tools/crawler/README_HYBRID.md)
 - [CDN 갱신과 정식 릴리스 절차](UPDATE_PIPELINE_KO.md) · [모드 패키징과 검사](PACKAGING_KO.md) · [라이선스 적용 범위](LICENSING_KO.md)

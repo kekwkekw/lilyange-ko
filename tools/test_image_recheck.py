@@ -13,6 +13,24 @@ def row(**overrides):
 
 
 class RecheckTests(unittest.TestCase):
+    def test_tiny_mission_icons_override_old_ocr_but_not_exclusions(self):
+        icon = row(source="apk", name="baseframe_defaulticon", state="check", url="",
+                   ocr=[dict(text="Wー2", confidence=.732)], original_sha256="f"*64)
+        prior = {"key": "no_japanese_seen"}
+        for state in ("check", "pixel_reuse", "changed", "mapped_unconfirmed"):
+            _, checks = ir.review([dict(icon, state=state)], prior)
+            self.assertIn("default_icon_needs_review", checks[0]["reasons"])
+        self.assertFalse(ir.review([icon], prior, excluded={"f"*64: "user"})[1])
+        self.assertFalse(ir.review([dict(icon, state="same_png")], prior)[1])
+        for name in ("namecard/badge161501", "namecard/badge161501_2606161000"):
+            badge = row(source="device", state="check", name=name, url="")
+            for state in ("check", "changed", "mapped_unconfirmed", "pixel_reuse"):
+                checks = ir.review([dict(badge,state=state)], prior)[1]
+                self.assertEqual(checks[0]["reasons"], ["character_badge_needs_review"])
+            self.assertFalse(ir.review([dict(badge,state="same_png")], {})[1])
+            self.assertFalse(ir.review([dict(badge,approved_route=True)], {})[1])
+        self.assertFalse(ir.review([dict(badge,name="namecard/badge167")], {})[1])
+
     def test_zero_ocr_campaign_art(self):
         for name in ("mgacha/4324/logo", "mgacha/4324/banner_logo", "mshop/shopset355.png",
                      "mloginpass/19", "chapter/stage2191_banner"):

@@ -11,6 +11,7 @@ import json
 import re
 
 JP = re.compile("[ぁ-ゖァ-ヺ一-鿿]")
+BADGE_NAME = re.compile(r"namecard/badge[0-9]{6}(?:_[0-9]+)?(?:\.png)?", re.I)
 DISPLAY = re.compile(
     r"^(?:help/|chapter/(?:(?:event)?chapter|stage)[^/]*(?:mainvisual|banner|logo)|"
     r"(?:landing|banner|mexchange|mloginbonus|mloginpass|news)/|mshop/shopset|"
@@ -35,7 +36,7 @@ def conflict(row, decision):
 
 def likely_display(row):
     """Low-OCR banners and guides are important. Portrait reuse alone is not text evidence."""
-    return DISPLAY.search(row["name"]) or any(
+    return BADGE_NAME.fullmatch(row["name"]) or DISPLAY.search(row["name"]) or any(
         line["confidence"] >= 0.65 and len(JP.findall(line["text"])) >= 2
         for line in row.get("ocr", ())
     )
@@ -201,6 +202,14 @@ def review(rows, decisions, observations=(), *, excluded=None, layers=None):
             decision = decisions.get(row["asset_id"])
             if conflict(row, decision):
                 reasons.append("ocr_conflicts_with_no_japanese")
+            # Tiny lettering is often misread. Matching pixels elsewhere do not
+            # establish that this specific sprite key works in the mission list.
+            if (row["source"] == "apk" and re.search(r"_defaulticon[0-9]*$", row["name"], re.I)
+                    and row["state"] not in CURRENT):
+                reasons.append("default_icon_needs_review")
+            if (BADGE_NAME.fullmatch(row["name"]) and not row.get("approved_route")
+                    and row["state"] not in CURRENT):
+                reasons.append("character_badge_needs_review")
             if row["source"] == "reactivated" or (
                 row.get("mode") == "archive" and row.get("observed_urls") and likely_display(row)
             ):
