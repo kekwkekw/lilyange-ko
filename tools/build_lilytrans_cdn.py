@@ -24,12 +24,15 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
-DEFAULT_FRIDA_ZIP = r"D:\lily_workspace\android_research\refs\FRIDA_STAGE50_1_FULL_RUNTIME_REGISTRY_20261019.zip"
-DEFAULT_BRIDGE_ZIP = r"D:\lily_workspace\android_research\refs\LILYANGE_UI_PUBLIC_PATCH_BRIDGE_20261027.zip"
-DEFAULT_FINAL_R2_ZIP = r"D:\Downloads\LILYANGE_DELETE_SAFE_FRIDA_TRANSFER_20261115_R2.zip"
-DEFAULT_CRAWLER_EXTRACTED_DIR = r"D:\lily_workspace\crawler_work\extracted"
-DEFAULT_R2_HANDOFF_DIR = r"D:\lily_workspace\handoff_r2_20261126\FRIDA_AG_INTEGRATED_TRANSLATION_HANDOFF_20261126_R2"
-DEFAULT_OUT_DIR = r"D:\lily_workspace\lilytrans"
+# Historical import only. Use check_authoring_build.py for the current CDN.
+WORKSPACE = Path(os.environ.get("LILY_LEGACY_WORKSPACE", Path.home() / "lily_workspace"))
+REFS = WORKSPACE / "android_research" / "refs"
+DEFAULT_FRIDA_ZIP = str(REFS / "FRIDA_STAGE50_1_FULL_RUNTIME_REGISTRY_20261019.zip")
+DEFAULT_BRIDGE_ZIP = str(REFS / "LILYANGE_UI_PUBLIC_PATCH_BRIDGE_20261027.zip")
+DEFAULT_FINAL_R2_ZIP = str(Path.home() / "Downloads" / "LILYANGE_DELETE_SAFE_FRIDA_TRANSFER_20261115_R2.zip")
+DEFAULT_CRAWLER_EXTRACTED_DIR = str(WORKSPACE / "crawler_work" / "extracted")
+DEFAULT_R2_HANDOFF_DIR = str(WORKSPACE / "handoff_r2_20261126" / "FRIDA_AG_INTEGRATED_TRANSLATION_HANDOFF_20261126_R2")
+DEFAULT_OUT_DIR = str(WORKSPACE / "lilytrans")
 
 FORBIDDEN_EXTENSIONS = {".unityweb", ".bundle", ".assets", ".apk", ".so", ".dll"}
 MIN_EXPECTED_SCENARIO_FRAGMENTS = 86123

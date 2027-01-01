@@ -33,7 +33,7 @@ SM-A908N의 LilyMod 0.5.2 실행과 CDN 자동 동기화를 확인했다.
 
 ## 백업과 작업 폴더
 
-로컬 조사·백업 루트: `D:/A90_ROOT/cdn_restructure_20261201/`.
+로컬 조사·백업 루트: `<작업루트>/cdn_restructure_20261201/`.
 
 - 이전 DLL: `device_LilyMod_before.dll`
 - 이전 설정: `device_config_before.json`
@@ -42,7 +42,7 @@ SM-A908N의 LilyMod 0.5.2 실행과 CDN 자동 동기화를 확인했다.
 - ZIP SHA-256: `f3c29131779be791ec63261fa7950d1e5837391a4487c35a39bd662f4abb575e`
 - 화면·원 로그는 로컬 증거로 보관하고 공개 저장소에는 추가하지 않았다.
 
-원래 `D:/lily_workspace/lilytrans` 작업 폴더도 fast-forward했고, 기존 미커밋 변경 6개는 파일 해시로 보존을 확인했다. 기존 `D:/lily_workspace/LilyMod`에는 변경된 소스 2개와 프로젝트 파일을 백업 후 반영했다.
+원래 `<이전작업루트>/lilytrans` 작업 폴더도 fast-forward했고, 기존 미커밋 변경 6개는 파일 해시로 보존을 확인했다. 기존 `<이전작업루트>/LilyMod`에는 변경된 소스 2개와 프로젝트 파일을 백업 후 반영했다.
 
 ## 이후 운영
 

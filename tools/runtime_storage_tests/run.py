@@ -66,7 +66,13 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     storage=splice(display,'public static partial class LilytransStore','internal static partial class Display')
     validation=splice(display,'static bool On(JsonElement','internal static void Set(')
     write('TextureDecode.cs',read('TextureDecode.cs').replace('Environment.TickCount64','FakeHttp.Now'))
-    validation+='static readonly TextureDecode plateDecoder=new();'
+    gacha=read('GachaDisplay.cs')
+    draw=splice(gacha,'static GachaCanvasManager manager;', 'internal static void Observe(')
+    draw+=splice(gacha,'static void ClearArt()', 'static string Fingerprint(')
+    draw+=splice(gacha,'static bool Match(', 'static RectTransform Child(')
+    draw+=gacha[gacha.index('static void Draw(){'):gacha.rindex('}')]
+    write('GachaDraw.cs',replace((tool/'GachaDraw.cs').read_text('utf8'),'// REAL_DRAW',
+                                 draw.replace('Environment.TickCount64','FakeHttp.Now')))
     validation+='internal static long PlateDelay(string k)=>plateDecoder.Deadline(k,k)-FakeHttp.Now;'
     validation+=splice(read('GachaDisplay.cs'),'static byte[] ReadPlate','static bool Label(').replace(
         'static byte[] ReadPlate','internal static byte[] ReadPlate').replace(
@@ -80,6 +86,7 @@ with tempfile.TemporaryDirectory(prefix="lily-storage-") as folder:
     image+=splice(img,'public static List<ImageEntry> ParseCatalog','public static void RefreshActiveImages')
     image+=splice(img,'internal static byte[] VerifiedPayload','private static string UrlKey(')
     image=image.replace('private static bool shapeHook;', 'static readonly List<int> Waiting=new();')
+    image+='internal static bool Korean=>true;'
     if 'bool catalogChanged' in image:
         image+='internal static void RefreshMock(){_=catalogChanged;catalogChanged=false;FakeHttp.Refresh();}'
     image+='static void UndoPhrases(){} static readonly Dictionary<string,(int w,int h)> Sizes=new();static string UrlKey(string url)=>"url:"+url;internal static string Loaded => LoadedCatalogSha;internal static void Reset(){LoadedCatalogSha=null;Textures.Clear();Decoder.Reset();_=checkOwners;} }'

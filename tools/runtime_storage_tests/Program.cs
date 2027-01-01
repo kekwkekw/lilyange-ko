@@ -11,10 +11,16 @@ namespace UnityEngine {
  public enum TextureWrapMode {Clamp}
  public enum FilterMode {Bilinear}
  public class Texture2D {
+  public bool isReadable=>true;
   public int width,height; public string name; public FilterMode filterMode; public TextureWrapMode wrapMode;
   public Texture2D(int w,int h,TextureFormat f,bool mip){width=w;height=h;}
  }
- public static class Object {public static int Destroyed;public static void Destroy(Texture2D t)=>Destroyed++;}
+ public static class Object {
+  public static int Destroyed;
+  public static void Destroy(Texture2D t)=>Destroyed++;
+  public static void Destroy(object item){}
+  public static T FindObjectOfType<T>()=>default;
+ }
  public static class ImageConversion {
   public static int Calls;public static string Mode;
   public static bool LoadImage(Texture2D tex,byte[] bytes,bool discard){
@@ -54,7 +60,6 @@ namespace LilyMod {
    Visible[name]=d;
    DuringSet?.Invoke(name);
   }
-  static void ClearArt(){}
   internal static void ImagesChanged(){}
   static void DropTiles(){}
   static void UndoFortune(){}
@@ -1005,6 +1010,26 @@ namespace LilyMod {
     finally{Response=null;}
    }
   }
+  static async Task DrawRetry(string root){
+   Start("draw");Host("draw");Now=10000;
+   var ko=Path.Combine(root,"translations/ko");
+   var catalog=Display.Read("gacha",File.ReadAllBytes(Path.Combine(ko,"display/gacha.json")));
+   var route=catalog.GetProperty("routes").EnumerateObject().First(p=>
+       p.Value.TryGetProperty("replacement",out _) && p.Value.GetProperty("labels").GetArrayLength()>0);
+   var url=route.Value.GetProperty("url").GetString();
+   using var images=JsonDocument.Parse(File.ReadAllBytes(Path.Combine(ko,"images.json")));
+   var entry=images.RootElement.GetProperty("images").EnumerateObject().First(p=>
+       p.Value.GetProperty("sha256").GetString()==route.Value.GetProperty("replacement").GetString());
+   var bytes=File.ReadAllBytes(Path.Combine(ko,entry.Value.GetProperty("file").GetString()));
+   Modify(ImageRel,bytes);
+   Modify(Catalog,JsonSerializer.SerializeToUtf8Bytes(new{schema=1,images=new[]{new{
+       kind="url",url,width=2000,height=720,file="images/test.png",sha256=Sha(bytes),bytes=bytes.Length}}}));
+   Check("draw-start",await Sync());
+   var before=Now;
+   try {Display.Exercise(catalog,route,(label,pass)=>Check(label,pass));}
+   finally {Now=before;}
+   Check("draw-no-damage",!ImagePending&&!PlatePending);
+  }
   static async Task Rc3(string root){
    Start("decode");Host("decode");Now=10000;RevisionId=1;
    var plate=Directory.GetFiles(Path.Combine(root,"translations/ko/display/gacha/plates"),"*.png").First();
@@ -1080,7 +1105,7 @@ namespace LilyMod {
   public static async Task<int> Main(string[] args){
    try {
     PrivacyAndConfig();await PlateAndObjectChecks(args[1]);
-    await RepairChecks();await ProbeChecks();await Rc3(args[1]);
+    await RepairChecks();await ProbeChecks();await Rc3(args[1]);await DrawRetry(args[1]);
     await Startup();await Generations();await Damage();await Interruptions();await Transfers();await Retry();
     await Boundaries();await Withdraw(args[1]);await Stability();await ReleaseChecks();await UpdateChecks();await ReuseChecks();
     if(args.Length>2) {

@@ -1,6 +1,9 @@
 from pathlib import Path
 import json,hashlib
-B=Path(__file__).parent;R=Path('D:/A90_ROOT/lilytrans_hold_release');C=B/'publish/cdn'
+import argparse
+parser=argparse.ArgumentParser(description="Compare this historical build with the archived baseline.")
+parser.add_argument("baseline",type=Path,help="Path to the original lilytrans_hold_release snapshot")
+B=Path(__file__).parent;R=parser.parse_args().baseline;C=B/'publish/cdn'
 P=json.loads((B/'results.json').read_text('utf-8'));ids={a['id'] for a in P}
 plan=json.loads((B/'publish/plan.json').read_text('utf-8'))
 expected={'manifest.json','translations/ko/images.json'}|{f'translations/ko/images/{i}.png' for i in ids}

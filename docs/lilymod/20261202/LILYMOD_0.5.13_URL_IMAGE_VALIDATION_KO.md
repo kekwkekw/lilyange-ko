@@ -31,7 +31,7 @@
 
 실제 표시가 확인된 5개는 2400×1080 화면에서 잘림·비율 왜곡·레이어 위치 이탈이 없었다. 나머지 3개도 카탈로그와 A90 캐시의 키·파일·SHA-256 일치는 앞선 356개 연결/352개 PNG 검증에서 확인됐다. 단, 그 정적 무결성을 실제 표시 PASS로 확대하지 않았다. 도움말·로그인 팝업을 다시 띄우기 위한 앱 데이터나 열람 상태 초기화는 검증 위험에 비해 필요성이 낮아 수행하지 않았다.
 
-로컬 화면 근거는 `D:\A90_ROOT\a90_lilymod_validation_20261202`의 `129_0513_gacha_4315.png`, `130_0513_gacha_4316.png`, `159_termfix_story.png`, `story_root_ui_inspection.json`에 보존한다.
+로컬 화면 근거는 `<작업루트>/a90_lilymod_validation_20261202`의 `129_0513_gacha_4315.png`, `130_0513_gacha_4316.png`, `159_termfix_story.png`, `story_root_ui_inspection.json`에 보존한다.
 
 ## 스토리 버튼 용어 교정
 

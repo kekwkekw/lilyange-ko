@@ -12,7 +12,7 @@
 
 ## 비교 자료
 
-`D:/A90_ROOT/image_compare_rework_20261203/LilyAnge_Menu_Logo_Comparison_20261203.zip`에 메뉴 32개와 로고 3개의 비교 HTML·PNG·원본 파일·출처 및 해시 대응표를 제공했다.
+`<작업루트>/image_compare_rework_20261203/LilyAnge_Menu_Logo_Comparison_20261203.zip`에 메뉴 32개와 로고 3개의 비교 HTML·PNG·원본 파일·출처 및 해시 대응표를 제공했다.
 
 - 메뉴 원본: 보관된 공식 일본어 PNG.
 - 메뉴 v1: e2c0a54 시점의 실제 CDN 생성 번역본. 로컬 before 백업과 Git 바이트 일치 확인.

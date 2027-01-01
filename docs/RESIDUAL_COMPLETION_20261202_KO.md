@@ -60,13 +60,13 @@ UiInspection은 RawImage의 이름·크기도 출력하도록 보완했다. 이�
 
 ## 증거 위치
 
-작업 폴더 `D:/A90_ROOT/residual_completion_20261202`:
+작업 폴더 `<작업루트>/residual_completion_20261202`:
 - text_changes.json, image_changes.json, image_prompts.json, image_prompts_extra.json, image_normalization.json
 - runtime_test_results.json, hold_preservation.json, device_cdn_check.json
 - installation_initial.json, installation.json, before.dll, LilyMod-0.5.15.dll
 - current_images/, final_images/, build_jni_fix.txt
 
-실기 스크린샷 `D:/A90_ROOT/a90_lilymod_validation_20261202`:
+실기 스크린샷 `<작업루트>/a90_lilymod_validation_20261202`:
 - 271_gacha_ready / 272_gacha_details / 273_stepup
 - 275_exit_prompt / 277_snow_rank
 - 289_fixed_support.png 및 _native.xml: 공식 문의 안내 12문구
