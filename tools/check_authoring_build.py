@@ -22,10 +22,16 @@ def differences(root, out):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--reuse-check',type=Path,help="Private reuse_gaps.jsonl from the initial crawl")
     p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
     a=p.parse_args();root=a.root.resolve()
     with tempfile.TemporaryDirectory() as d:
         out=Path(d)/'cdn';report=compile_cdn(root,out)
+        if a.reuse_check:
+            from crawler.reuse_routes import require
+            from lily_cdn import rows, read
+            core=out/'translations/ko'
+            require(rows(a.reuse_check),read(core/'api_dict.json'),read(core/'api_templates.json'))
         count,mismatches=differences(root,out)
         if mismatches:raise SystemExit('Generated CDN differs from authoring: '+', '.join(mismatches[:20]))
         print(f'PASS: {count} generated files match; {report["entries"]} authoring entries')

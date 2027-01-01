@@ -12,6 +12,7 @@ from crawler.field_review import project_fields, verify_split
 from crawler.ui_match import complete_ui, complete_template
 from crawler import home_routes as home
 from crawler import screen_review
+from crawler.reuse_routes import pending as pending_reuse
 
 
 def read(p):
@@ -567,6 +568,8 @@ def run(root, local, official, dest, catalog=None):
     emit(dest / "review.jsonl", review)
     emit(dest / "reference_only.jsonl", references)
     emit(dest / "reuse_path.jsonl", routing)
+    gaps_to_check = list(pending_reuse(routing))
+    emit(dest / "reuse_gaps.jsonl", gaps_to_check)
     field_stats=project_fields(dest,unseen,isolated)
     verify_split(unseen,queue["translation"].values(),registry.excluded)
     emit(dest / "field_review.jsonl", unseen)
@@ -574,6 +577,7 @@ def run(root, local, official, dest, catalog=None):
     screens = screen_review.audit(local/'obs', root, dest, text_only=True, excluded=registry.excluded)
     report = dict(
         screen_review=screens,
+        reuse_gaps=len(gaps_to_check),
         review=registry.counts,
         home_gaps=len(gaps), catalog_available=catalog.is_file(),
         official_names=Counter(x["state"] for x in proposals),

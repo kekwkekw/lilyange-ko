@@ -2411,5 +2411,16 @@
     ],
     "source_regex": "^・([^<>\\r\\n]{1,40})がうすほそ羽子板を([0-9０-９,]{1,13})個獲得しました！$",
     "ko_format": "・{0}님이 여리여리 하고이타 {1}개 획득!"
+  },
+  {
+    "id": "mission_login_adventure_days",
+    "endpoint": "/mission_index",
+    "method": "POST",
+    "paths": [
+      "achievement_list[].name",
+      "mission_category_list[][].name"
+    ],
+    "source_regex": "^【ログイン】冒険([0-9０-９]{1,8})日目$",
+    "ko_format": "【로그인】모험 {0}일째"
   }
 ]

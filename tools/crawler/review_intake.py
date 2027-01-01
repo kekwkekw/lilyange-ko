@@ -53,7 +53,13 @@ def audit(ready, cdn, official, slots, prior=()):
           ("channel","category","source_jp","contexts","notice_reference","requires_route_review",
            "source_sha256","unit_id","auto_publish"),ticket)
     unresolved = defaultdict(list)
-    for row in rows(review/"path_reuse.jsonl"):
+    from crawler.reuse_routes import pending
+    reuse = list(rows(review/"path_reuse.jsonl"))
+    gaps = list(pending(reuse))
+    with (review/"reuse_gaps.jsonl").open("w", encoding="utf8", newline="\n") as fp:
+        for row in gaps:
+            fp.write(json.dumps(row, ensure_ascii=False) + "\n")
+    for row in reuse:
         if not row["ui_runtime_hit"]:
             unresolved[row["source_jp"]].append(row)
     sheet(review/"route_checks.csv", ("source_jp","contexts","routes","approved_suggestion","auto_publish"),
@@ -68,6 +74,7 @@ def audit(ready, cdn, official, slots, prior=()):
     report = dict(game=len(units), news=news, unique_sources=len({r[6] for r in ticket}),
                   field_review=read(review/"field_summary.json"),
                   game_news_matches=Counter(x["notice_match"] for x in units if x.get("notice_match")),
+                  reuse_gaps=len(gaps),
                   reuse_without_ui_hit=dict(sources=len(unresolved),contexts=sum(map(len,unresolved.values()))),
                   display=audit["summary"], review=registry.counts, auto_publish=False,
                   all_game_assets_verified=False)

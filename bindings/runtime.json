@@ -465810,6 +465810,30 @@
       "observation_ref": "f4a767104d329b961bc4aa5de95d0ff4ee9d8761532f209ea17566c329cc359c",
       "endpoint": "/home_index",
       "path": "home_canvas.random_candidate_list[*].text.10019"
+    },
+    {
+      "kind": "api",
+      "entry_id": "ad43cb2e815b1ce7694f42aa19b32eb5c0ff09a07fe937f8b47c31cd986aa13a",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "f18f8d0f8b2ed3db3f05d1f0064a7a3cdb6304d666eb2912786490cb27ab0eae",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "8b23ab2acf6f5626d0cd2650e983ce18f8d5557f2e6a00efbe3017d691d2585d",
+      "authoring_file": "authoring/ko/master/character_info/shared.json",
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust",
+      "evidence_level": "reviewed_display_route"
     }
   ]
 }

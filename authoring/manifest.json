@@ -1188,11 +1188,38 @@
     "authoring/ko/ui/static_ui/stage_b_20261212.json"
   ],
   "scenario_count": 1180,
-  "binding_count": 61219,
+  "binding_count": 61222,
   "source_decisions": 20533,
   "provisional_units": 204,
   "withheld_units": 0,
   "entry_count": 21874,
   "reference_units": 45,
-  "home_roster_sha256": "652970c4a345633afb573929db84de6581d2e2f5c1e912a091ec7f056e07dd70"
+  "home_roster_sha256": "652970c4a345633afb573929db84de6581d2e2f5c1e912a091ec7f056e07dd70",
+  "required_text_routes": [
+    {
+      "endpoint": "/shop_index",
+      "path": "shop_canvas.shop_list2[*].m_shop_item[*].m_shop_item_set[*].description",
+      "source_jp": "リリアンとの親愛度を、さらに先へ深めるマカロン\n親愛度20から使える"
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].cv",
+      "source_jp": "白坂うさぎ"
+    },
+    {
+      "endpoint": "/gacha_charainfo",
+      "path": "album_list[*].illust",
+      "source_jp": "ひなた睦月"
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "achievement_list[].name",
+      "source_jp": "【ログイン】冒険444日目"
+    },
+    {
+      "endpoint": "/mission_index",
+      "path": "mission_category_list[][].name",
+      "source_jp": "【ログイン】冒険444日目"
+    }
+  ]
 }
