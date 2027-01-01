@@ -116,8 +116,18 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None, shop_bef
     else:
         preview=c.compile_cdn(candidate,build,allow_pending_home=True)
     summary['home_gaps']=preview.get('home_gaps',[])
-    from crawler.gacha_layers import audit
-    summary['gacha_layers'] = audit(candidate, out, dirs)
+    from crawler import gacha_layers
+    # A ready/Images handoff may include alternates absent from the GPU file.
+    evidence = [c.read(d/'gacha_layers.json') for d in (gacha_captures or [])
+                if (d/'gacha_layers.json').is_file()]
+    summary['gacha_layers'] = gacha_layers.audit(candidate, out, dirs)
+    if summary['gacha_layers']['slots'] or gacha_captures:
+        evidence.append(c.read(out/'gacha_layers.json'))
+    c.write(out/'gacha_inputs.json',evidence)
+    try:
+        summary['gacha_reviewed']=gacha_layers.require(candidate,build,evidence)
+    except ValueError as error:
+        summary['gacha_blocker']=str(error)
     from crawler import home_ads
     summary['home_ads'] = home_ads.audit(candidate, out, home_ads.project(dirs))
     from crawler import shop_tiles
@@ -132,6 +142,7 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None, shop_bef
     # Detect concurrent edits during the potentially long import/build.
     if inventory(root)!=baseline:raise ValueError('Checkout changed during preparation; prepare again')
     plan={'schema':1,'root':str(root),'baseline':baseline,'changes':changes,'summary':summary,
+          'gacha_inputs':c.digest((out/'gacha_inputs.json').read_bytes()),
           'network_actions':False,'git_push':False}
     c.write(out/'plan.json',plan)
     c.write(out/'report.json',{'status':'PREPARED','changed_files':len(changes),**summary})
@@ -140,6 +151,12 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None, shop_bef
 def apply(run):
     run=run.resolve();plan=c.read(run/'plan.json');root=Path(plan['root']).resolve()
     if inventory(root)!=plan['baseline']:raise ValueError('Checkout changed since preparation; prepare again')
+    if 'gacha_inputs' in plan or 'review/gacha_labels.json' in plan['baseline']:
+        from crawler import gacha_layers
+        inputs=run/'gacha_inputs.json'
+        if not inputs.is_file() or c.digest(inputs.read_bytes())!=plan.get('gacha_inputs'):
+            raise ValueError('Gacha evidence missing or changed; prepare again')
+        gacha_layers.require(root,run/'cdn',c.read(inputs))
     changes=sorted(plan['changes'],key=lambda x:(x['path']=='manifest.json',x['path']))
     for item in changes:
         target=c.safe(root,item['path']);source=c.safe(run,item['artifact'])

@@ -20849,6 +20849,34 @@
       "runtime_review": "NOT_CHECKED",
       "review_basis": "A90 홈 배너 이월 누락 · 동일 일일 패스 4종 원본 대조",
       "production_date_kst": "2027-01-01"
+    },
+    {
+      "id": "b6ecd79c95220930",
+      "file": "authoring/ko/images/png/21ac4cbc4746.png",
+      "size": [
+        150,
+        70
+      ],
+      "name": "mexchange/70",
+      "source_png_sha256": "b6ecd79c9522093059f32030bfea7da45597b563245d73c2b898e1b9aee16349",
+      "source_group": "server",
+      "source_provenance": {
+        "type": "device_cache",
+        "url": "https://lilyange.webaccel.saikyo.biz/img/mexchange/70",
+        "reused_image_id": "21ac4cbc4746"
+      },
+      "source_observations": [
+        {
+          "endpoint": "/exchange_index",
+          "json_path": "$.exchange_canvas.exchange_list[2].logo_url"
+        }
+      ],
+      "translation_ko": "가챠\n메달",
+      "publication": "publish",
+      "review_status": "accepted",
+      "sha256": "b6f715f35cda94aeed770dfbf9b21b356a9071ef82c564856820933c3a287720",
+      "runtime_review": "A90_VERIFIED",
+      "review_basis": "1월 교환소의 가챠 메달 문구와 크기를 대조해 기존 90번 한글 로고 재사용"
     }
   ]
 }

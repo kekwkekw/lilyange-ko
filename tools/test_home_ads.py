@@ -40,6 +40,8 @@ class HomeTest(unittest.TestCase):
         self.capture()
         report=self.audit()
         self.assertEqual(report["states"],dict(bound_unverified=1,collect=1))
+        popup=h.read(self.out/"popup_followup.json")["tasks"]
+        self.assertEqual([(r["url"],r["banner_bound"]) for r in popup],[(BIG,True)])
         self.assertNotIn("ignored",(self.out/"home_ads.json").read_text())
         self.assertEqual(len((self.out/"home_ads_urls.jsonl").read_text().splitlines()),2)
 
@@ -79,6 +81,9 @@ class HomeTest(unittest.TestCase):
         excluded=next(iter(h.exclusions()))
         rows=[dict(url=SMALL,original_sha256="abc"),dict(url=BIG,original_sha256=excluded)]
         self.assertEqual(self.audit(rows)["states"],dict(matched=1,excluded=1))
+        self.assertEqual(h.read(self.out/"popup_followup.json")["tasks"],[])
+        self.assertEqual(self.audit([rows[0],dict(rows[1],mode="archive")])["popup_checks"],1)
+        self.assertEqual(self.audit([rows[0],dict(rows[1],original_sha256="f"*64)])["popup_checks"],1)
         rows[0]["original_sha256"]="changed"
         self.assertEqual(self.audit(rows)["states"]["source_changed"],1)
         rows[0]["mode"]="archive"

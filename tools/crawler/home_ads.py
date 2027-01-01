@@ -152,10 +152,10 @@ def audit(root, out, snapshot, inventory=(), *, now=None, png_dir=None):
         record = bindings.get(url)
         digest = asset.get("original_sha256")
         hashes = original_hashes(asset, png_dir)
-        if hashes.intersection(exclude):
-            state = "excluded"
-        elif asset.get("mode") in ("archive", "missing") or (digest and not hashes):
+        if asset.get("mode") in ("archive", "missing") or asset.get("source") == "archive" or (digest and not hashes):
             state = "refetch"
+        elif hashes.intersection(exclude):
+            state = "excluded"
         elif not record:
             state = "review" if digest else "collect"
         elif not digest:
@@ -171,12 +171,21 @@ def audit(root, out, snapshot, inventory=(), *, now=None, png_dir=None):
     if unpaired:
         issues.append("check_unpaired_campaigns")
     pending = [r for r in work.values() if r["state"] not in ("matched", "bound_unverified", "excluded")]
+    popups = []
+    for row in work.values():
+        if "/img/landing/" not in row["url"] or row["state"] in ("matched", "excluded"):
+            continue
+        pair = PAIR.fullmatch(row["url"].rsplit("/", 1)[-1])
+        banner = BASE + "img/banner/home_bnr_" + pair[1] if pair else None
+        popups.append(dict(row, banner_bound=banner in bindings, action="verify_popup_binding"))
     summary = dict(captured_at_utc=stamp, input_issues=issues, observed=len(work),
                    states=dict(Counter(r["state"] for r in work.values())), pending=len(pending),
-                   unpaired=unpaired, auto_publish=False)
+                   unpaired=unpaired, popup_checks=len(popups), auto_publish=False)
     out.mkdir(parents=True, exist_ok=True)
     report = dict(summary=summary, input_sha256=snapshot["input_sha256"], rows=list(work.values()))
     (out/"home_ads.json").write_text(json.dumps(report, indent=2, ensure_ascii=False)+"\n", encoding="utf8")
+    (out/"popup_followup.json").write_text(json.dumps(dict(schema=1, tasks=popups),
+        indent=2, ensure_ascii=False)+"\n", encoding="utf8")
     # Include already bound routes too, to detect content replaced at the same URL.
     (out/"home_ads_urls.jsonl").write_text("".join(json.dumps(r)+"\n" for r in observations(snapshot)), encoding="utf8")
     if issues or pending:

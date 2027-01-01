@@ -1,4 +1,5 @@
 import json
+import hashlib
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -27,6 +28,75 @@ class LayerQueueTests(unittest.TestCase):
 
     def test_no_data_does_not_assert_success(self):
         self.assertEqual(self.run_check()["summary"]["scope"], "not_observed")
+
+    def compiled(self):
+        ko = self.root/"translations/ko"
+        sha = hashlib.sha256(b"plate").hexdigest()
+        self.route["labels"][0][7] = sha
+        file = f"display/gacha/plates/{sha}.png"
+        (ko/file).parent.mkdir(parents=True)
+        (ko/file).write_bytes(b"plate")
+        layers.write(ko/"images.json", dict(images={}))
+        layers.write(ko/"display/gacha.json", dict(enabled=True, routes={"x":self.route},
+                     plates={sha:dict(file=file)}))
+        layers.write(self.root/"review/gacha_labels.json",
+                     dict(schema=1, slots=[dict(self.slot, required_labels=["한정!!"])]))
+        layers.write(self.root/"review/gacha_no_text.json", dict(schema=1, slots=[]))
+        return ko, ko/file
+
+    def test_unedited_art_keeps_main_and_alternate_tasks(self):
+        alt = dict(self.slot, sub=True, url=self.url+"_1")
+        gpu.store(self.root,[self.slot,alt])
+        layers.write(self.route_path, dict(routes={"old":dict(self.route,id=1)}, plates=self.plates))
+        result=self.run_check([dict(url=self.url, action="skip", ocr="")])
+        self.assertEqual(result["summary"]["pending"],2)
+        tasks=layers.read(self.root/"gacha_label_tasks.json")["tasks"]
+        self.assertEqual([t["slot"]["sub"] for t in tasks],[False,True])
+        self.assertEqual(tasks[0]["reuse_candidates"][0]["text"],"한정!!")
+        self.assertEqual(tasks[0]["slot"]["probeGpu"],self.slot["probeGpu"])
+
+    def test_review_replays_binding_not_old_status(self):
+        ko, plate = self.compiled()
+        def check(row):
+            return layers.require(self.root,self.root,[dict(schema=1,slots=[row])])
+        self.assertEqual(check(dict(self.slot,status="review_layer")),1)
+        for change in (dict(sub=True,url=self.url+"_1"),dict(id=495),dict(revision="27010101"),
+                       dict(sourcePng="1"*64),dict(probeGpu="2"*64),dict(status="source_conflict")):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                check(dict(self.slot,**change))
+        plate.write_bytes(b"wrong")
+        with self.assertRaisesRegex(ValueError,"plate"):
+            check(self.slot)
+
+    def test_review_counts_repeated_labels_and_preserves_art(self):
+        ko, _ = self.compiled()
+        path=ko/"display/gacha.json"
+        data=layers.read(path)
+        for change in (dict(labels=[]),dict(labels=self.route["labels"]*2),
+                       dict(replacement="e"*64),dict(observedGpu="f"*64)):
+            data["routes"]["x"]=dict(self.route,**change)
+            layers.write(path,data)
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                layers.require(self.root,self.root)
+
+    def test_new_logo_without_main_and_unmeasured_alternate(self):
+        ko,_=self.compiled()
+        logo=dict(url=self.url.replace("4321/gacha_img","4322/banner_logo"),sha256="e"*64)
+        layers.write(ko/"images.json",dict(images={"logo":logo}))
+        with self.assertRaisesRegex(ValueError,"unreviewed main"):
+            layers.require(self.root,self.root)
+        with self.assertRaisesRegex(ValueError,"measurement"):
+            layers.require(self.root,self.root,[dict(schema=1,slots=[dict(self.slot,measurement="absent")])])
+
+    def test_no_text_only_if_exact_and_reviewed(self):
+        ko,_=self.compiled()
+        layers.write(ko/"display/gacha.json",dict(enabled=True,routes={}))
+        layers.write(self.root/"review/gacha_no_text.json",dict(schema=1,slots=[self.slot]))
+        with self.assertRaises(ValueError):
+            layers.require(self.root,self.root)
+        layers.write(self.root/"review/gacha_labels.json",
+                     dict(schema=1,slots=[dict(self.slot,required_labels=[])]))
+        self.assertEqual(layers.require(self.root,self.root),1)
 
     def write_index(self, folder, stamp, sub=None):
         row = dict(id=self.slot["id"], gacha_image_url=self.url, gacha_image_sub_url=sub)

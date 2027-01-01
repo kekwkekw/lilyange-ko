@@ -516,6 +516,8 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
         warnings.append("observed_promotions_need_review")
     if screens["promotion_review"]:
         warnings.append("active_ads_pass_shop_unbound")
+    if screens["exchange_review"]:
+        warnings.append("exchange_logo_review")
     if screens["news_review"]:
         warnings.append("composed_news_need_review")
     if any(x["endpoint"] == CARNIVAL for x in snapshots) and not screens["news_items"]:
@@ -536,9 +538,10 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
              "등록된 URL도 실제 파일 변경과 화면 표시는 별도 확인한다.", ""]
     if fallback:
         lines.append("이전 수집본은 경로 요약이 없어 관측된 API와 이미지 주소만 별도 기록했다.")
-    lines.extend([f"- [이번 회차 관측 소재](observed_promotions.jsonl) {screens['image_routes']}개 중 연결 확인 필요 {screens['image_review']}개",
+    lines.extend([f"- [이번 회차 관측 소재](observed_promotions.jsonl) {screens['image_routes']}개 중 연결 확인 필요 {screens['image_review']}개, 번역 제외 {screens['image_excluded']}개",
                   f"- [카니발 NEWS 합성 예문](composed_news.jsonl) {screens['news_items']}종 중 규칙 확인 필요 {screens['news_review']}종", ""])
     lines.extend(f"- 우선 확인 · {path}" for path in screens["promotion_review"])
+    lines.append(f"- [교환소 로고](exchange_logos.json) 확인 필요 {len(screens['exchange_review'])}건")
     for item in checks:
         lines.append(f"- 공지 {item['article']} · {item['published']} · {item['endpoint']} · {item['state']} · {item['last_seen'] or '미관측'}")
     for n in notices:

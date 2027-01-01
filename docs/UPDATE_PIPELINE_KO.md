@@ -76,7 +76,31 @@ python tools/update_pipeline.py prepare --root . --master ../runs/latest/hybrid/
 | `scenario_review.jsonl` | 정확한 스크립트·위치·원문 해시의 확인 대기 |
 | `delta/` | 기존 importer의 상세 재사용·경로 연결 결과 |
 
+## 교환소 로고 확인
+
+1. 교환소 목록을 열고 이번 회차의 `/exchange_index` 응답에서 `exchange_list[*].logo_url`을 확인한다. 교환소 ID와 로고 번호는 다를 수 있다. 캐시 적중, 과거 원본 수집, 다른 번호의 한글 PNG 보유와 무관하게 `mexchange/` URL을 각각 검사한다.
+2. `exchange_logos.json`에서 `missing_url`은 연결 누락, `source_changed`는 원본 변경이다. `source_unverified`는 원본을 다시 확보한다. `binding_only`는 이번 회차에 원본이 없어 연결과 한글 파일만 확인했다는 뜻이다. 관측이 비었다면 교환소 확인 완료로 집계하지 않는다.
+3. 문구·규격이 같으면 기존 한글 PNG를 재사용한다. 원본이 다르면 별도 원본 해시와 검수 근거를 남긴다. 가챠 메달 70번과 90번처럼 한글 파일이 같아도 URL 연결은 각각 필요하다. 원본 일치만으로 자동 게시하지 않는다.
+4. 수집 직후의 목록을 보존하고 후보에서 `python tools/check_authoring_build.py --exchange-check D:/runs/current/ready/exchange_logos.json`을 실행한다. 변경된 로고는 실기에서 탭 선택 전후를 확인한다.
+
 ## 가챠 표시 레이어 인계
+
+### 원화 보존과 배포 전 필수 확인
+
+신년 픽업 499·500은 로고와 한국어 문구가 준비됐지만 기본·교대 4경로가 배포 목록에 빠졌다. **원화 편집 가능 여부, 라벨 제작, 실제 연결, 실기 확인**을 각각 기록한다. 원화 편집이 어렵다면 일러스트를 재해석하거나 가리지 말고 기존 한국어 글자 라벨과 투명 판을 먼저 찾는다. HOLD_POLICY와 사용자 제외 범위를 우선한다. 제외·보류 대상은 사유와 원본 식별자만 따로 보고하며 이 방식으로 우회하지 않는다.
+
+1. 최신 가챠 목록과 GPU 측정, 원본 목록을 함께 사용한다. `gacha_label_tasks.json`은 기본·교대별 작업표다. `reuse_candidates`는 같은 화면 유형에서 사용한 문구·스타일·판 해시다. 원문과 뜻, 위치를 확인한 후에만 재사용한다. 새 라벨이 필요하면 글자만 제작한다. 원화 좌표에 맞춰 각 판을 배치하고 버튼과 일러스트를 가리지 않는지 확인한다.
+2. 원문을 보고 **필요한 문구를 먼저** 센다. `review/gacha_labels.json`의 `slots`에 측정한 `id, url, sub, revision, sourcePng, probeGpu`와 `required_labels` 배열을 기록한다. 기존 항목의 원본이 바뀌면 다시 검수한다. 한정 표기가 두 번이면 두 번 기록한다. 완료된 출력에서 기계적으로 정답을 복사하지 않는다. 별도 라벨 방식에서는 `replacement`를 넣지 않는다. 종전 직접 교체 경로를 재검수한 경우에만 `required_replacement`로 URL 교체본의 해시를 명시한다. 무문자만 빈 배열과 별도 무문자 정본을 함께 사용한다.
+3. 최신 전체 회차의 자료로 아래 검사를 실행한다. `--gacha-check`에는 측정값을 포함한 새 수집기 출력을 넣는다. 여러 회차에서 서로 다른 대상이 있으면 옵션을 반복한다. 후보를 만들 때 `prepare`는 미해결 건을 `gacha_blocker`로 알리고, `apply`는 쓰기 전에 중단한다. 보완 후 다시 준비한다. `review_required`는 측정과 검수 기록의 불일치 또는 기록 누락, `review_mismatch`는 문구 수·내용 또는 교체 방식 불일치다.
+
+```powershell
+python tools/check_authoring_build.py --gacha-check D:/runs/current/ready/Images/gacha_layers.json
+```
+
+4. CI는 외부 수집 자료 없이도 검수 목록과 빌드된 경로, GPU, 문구별 횟수, 판 파일을 대조한다. 신규 로고만 있고 기본 화면 검토가 없으면 중단한다. `legacy_logos`는 최초 도입 당시 관측 범위 밖의 기존 로고 URL과 파일 해시다. 새 누락을 허용하기 위해 추가하지 않는다. **로고도 없는 신규 가챠나 새 교대 경로는 최신 목록 없이는 알 수 없으므로** 로컬 회차 검사를 생략하지 않는다. 실기에서는 재화를 사용하지 않고 기본과 실제 교대 각각의 이름·한정·효과·기간·잘림을 확인한다.
+5. `landing/popup_bnr_*`는 홈 팝업이다. 가챠 안내라도 가챠 표시 레이어에 넣지 않는다. `popup_followup.json`의 `banner_bound`는 같은 캠페인 배너 연결 여부만 뜻한다. 팝업 자체의 URL·원본·교체본을 확인하고 문구만 제작한 건은 미적용으로 명시한다. 공지 캡션도 원본 이미지 교체와 별도 집계한다.
+
+### 수집 범위와 판정
 
 원본 전체를 확인해 문자가 없는 경우에만 `review/gacha_no_text.json`에 선택 ID, URL, 메인·교대 구분, 리비전, 원본 PNG의 SHA-256을 기록한다. 측정값이 모두 일치하면 `no_text`로 별도 집계한다. 원본이 달라지거나 측정이 빠지면 다시 확인한다. OCR 미검출이나 작업 제외는 무문자 판정 근거가 될 수 없다.
 

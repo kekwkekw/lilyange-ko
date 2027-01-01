@@ -22,11 +22,20 @@ def differences(root, out):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--exchange-check',type=Path,help="Replay current exchange_logos.json against rebuilt URL bindings")
+    p.add_argument('--gacha-check',type=Path,action='append',default=[],
+                   help="Replay fresh gacha_layers.json against compiled labels and GPU bindings")
     p.add_argument('--reuse-check',type=Path,help="Private reuse_gaps.jsonl from the initial crawl")
     p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
     a=p.parse_args();root=a.root.resolve()
     with tempfile.TemporaryDirectory() as d:
         out=Path(d)/'cdn';report=compile_cdn(root,out)
+        from crawler import gacha_layers
+        checked=gacha_layers.require(root,out,[gacha_layers.read(f) for f in a.gacha_check])
+        print(f'Gacha review: {checked} slots, {len(a.gacha_check)} fresh inventories')
+        if a.exchange_check:
+            from crawler.screen_review import require_exchange
+            print('Exchange logos:', require_exchange(root,out,a.exchange_check))
         if a.reuse_check:
             from crawler.reuse_routes import require
             from lily_cdn import rows, read

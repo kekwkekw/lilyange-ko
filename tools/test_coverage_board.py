@@ -13,6 +13,12 @@ class CoverageTests(unittest.TestCase):
         self.addCleanup(work.cleanup)
         self.r=Path(work.name)
 
+    def test_unobserved_is_not_zero_display_work(self):
+        self.assertIsNone(board.display_checks(self.r)["gacha"])
+        (self.r/"gacha_layers.json").write_text(json.dumps(dict(summary=dict(slots=10,pending=4))))
+        (self.r/"home_ads.json").write_text(json.dumps(dict(summary=dict(observed=16,popup_checks=2))))
+        self.assertEqual(board.display_checks(self.r),dict(gacha=4,popup=2,home_issues=[]))
+
     def test_identity_without_redating(self):
         log="[10:44:30] [LILY-CAPTURE] Saved broad /character_book_index ("+"a"*12+", 2)"
         name="character_book_index__"+"1"*64+"__"+"a"*64+".sanitized.json"

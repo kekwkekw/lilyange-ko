@@ -16,6 +16,13 @@ class UpdateTest(unittest.TestCase):
                  for p,a in [('manifest.json','cdn/manifest.json'),('authoring/a.json','candidate/authoring/a.json')]]
         c.write(self.run/'plan.json',{'root':str(self.root),'baseline':baseline,'changes':changes})
     def tearDown(self):self.tmp.cleanup()
+    def test_omitted_layer_handoff_stops_before_any_write(self):
+        plan=c.read(self.run/'plan.json')
+        c.write(self.run/'plan.json',dict(plan,gacha_inputs='missing'))
+        with self.assertRaisesRegex(ValueError,'Gacha evidence'):
+            u.apply(self.run)
+        self.assertFalse((self.run/'backup').exists())
+        self.assertEqual(u.inventory(self.root),plan['baseline'])
     def test_stale_checkout_is_not_overwritten(self):
         c.write(self.root/'authoring/a.json',{'user_edit':1})
         with self.assertRaisesRegex(ValueError,'changed since'):u.apply(self.run)

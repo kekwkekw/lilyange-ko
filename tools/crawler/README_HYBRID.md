@@ -14,6 +14,8 @@ python tools/crawler/runtime_probe/test_probe.py
 
 `event_coverage.py`는 전체 실행과 재생에서 `current_urls.jsonl`과 `current_texts.jsonl`을 우선한다. 별도 회차 파일이 없는 구 자료만 `urls.jsonl`과 `texts.jsonl`로 대조한다. 경로 수는 번역 필요 이미지 수와 구분한다. `observed_promotions.jsonl`은 경로 단위 대조표이며 홈·패스·상품의 미연결 주소는 요약에도 표시한다. `composed_news.jsonl`은 카니발의 정적 아이템명만으로 구성한 문장 검사표다. 텍스트 단독 실행에서도 `Text/02_review`의 같은 이름 파일과 `SUMMARY.json`을 확인한다. 카니발이 열려도 아이템 필드가 수집되지 않았다면 재관측이 필요하다.
 
+홈 팝업은 `image_exclusions.json`의 원본 해시를 해당 회차의 `images/index.json`과 `images/png`에서 확인한 경우에만 이벤트 집계에서 `excluded`로 분리한다. 신년 팝업 28·30번의 제외 결정은 같은 캠페인의 배너, 가챠 본체, 다른 팝업으로 확대하지 않는다. URL만 있거나 보관본뿐인 경우, 같은 URL에서 그림이 바뀐 경우에는 다시 확인한다.
+
 실행 예시는 `python tools/crawler/event_coverage.py --obs OBS --official OFFICIAL --cdn . --out REVIEW`다. [확정 전 대조 방법](../../docs/UPDATE_PIPELINE_KO.md)을 따른다.
 
 ## 출처별 수집과 누락 추적
@@ -158,6 +160,8 @@ python tools/crawler/gacha_layers.py --root . --capture-dir D:/runs/current/capt
 
 `review_layer`는 라벨 검토, `check_direct_png`는 일반 교체 사전 대조, `measurement_required`는 기기 측정 확인, `source_conflict`와 `changed_source`는 원본 대조가 필요합니다. `gpu_unbound`와 `empty_layer`는 기존 경로를 확인합니다. `registered`도 실기 검증 완료를 의미하지 않습니다. `--gpu-only`를 쓰면 API 경로 중 아예 측정되지 않은 URL은 알 수 없으니 일반 수집 목록도 함께 사용합니다.
 
+원화 편집이 어려워도 기본·교대별 `gacha_label_tasks.json`을 유지합니다. 같은 유형의 `reuse_candidates`에서 문구·스타일·판을 찾고, 원화는 보존한 채 검수한 글자만 표시 레이어로 연결합니다. HOLD와 사용자 제외를 지킵니다. `review/gacha_labels.json`에 원문에서 확인한 필요 문구를 위치별로 중복 포함 기록합니다. `review_required`와 `review_mismatch`를 해소하고 최신 수집본으로 `python tools/check_authoring_build.py --gacha-check D:/runs/current/layer-review/gacha_layers.json`을 실행합니다. 새 수집본 없이 기존 파일만 검사하면 미등록 교대를 발견할 수 없습니다. 홈 팝업은 `popup_followup.json`에서 따로 확인합니다. 배너나 라벨 파일만 있는 경우는 미적용입니다.
+
 API 본문을 추가로 수집하지 않고 가챠만 측정할 때는 다음 절차를 사용합니다. 기존에 별도로 켠 API 수집 설정은 그대로 유지됩니다.
 
 ```powershell
@@ -202,6 +206,10 @@ user_data.*, account endpoints, chat messages, and user-name fields are excluded
 Identity recovery handles m_character_id, equipment_id, nested info/effect IDs, and ability levels. The reviewed-schema overlay projects known fields so ability_lock cannot cancel identity recovery; original broad fields remain captured. default_iconFrame is not an ult_ skill.
 
 The adapter reuses exact sources when publishable authoring translations agree. Existing withheld decisions take priority. Numbered titles derive patterns from approved stems/numbered translations. Equipment descriptions can reuse a body plus the common maximum-upgrade annotation.
+
+## 교환소 로고
+
+회차의 `mexchange/` URL은 이전 캐시 여부와 관계없이 우선 검사한다. PC 온라인 수집에서는 관측한 교환소 로고를 다시 확인한다. `exchange_logo_review` 경고가 있으면 `exchange_logos.json`에서 원본 변경과 연결 누락을 구분한다. `binding_only`는 원본 대조 없이 URL과 번역 파일만 확인한 상태다. 후보 빌더의 `--exchange-check`에 해당 파일을 전달해 배포용 연결을 다시 검사한다.
 
 ## Outputs
 

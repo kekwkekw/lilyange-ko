@@ -3,8 +3,9 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
-from crawler.screen_review import audit, BASE
+from crawler.screen_review import audit, BASE, require_exchange
 
 
 class ScreenReviewTests(unittest.TestCase):
@@ -38,6 +39,100 @@ class ScreenReviewTests(unittest.TestCase):
         self.assertIn('/shop_index',lines)
         self.lines('current_urls',[])
         self.assertEqual(self.result()['image_routes'],0)
+
+    def test_exchange_reuse_needs_own_route_and_compiled_png(self):
+        from PIL import Image
+        url=BASE+'mexchange/70'
+        prior=BASE+'mexchange/90'
+        self.lines('current_urls',[dict(url=url+'?private',endpoint='/exchange_index'),
+                                   dict(url=url,endpoint='/exchange_index')])
+        source=self.root/'original.png'
+        Image.new('RGBA',(2,2),'blue').save(source)
+        original=hashlib.sha256(source.read_bytes()).hexdigest()
+        inventory=[dict(url=url,original_sha256=original,file=source.name,existing=True)]
+        translated=self.ko/'images/old.png'
+        translated.parent.mkdir()
+        Image.new('RGBA',(2,2),'green').save(translated)
+        digest=hashlib.sha256(translated.read_bytes()).hexdigest()
+        def write(path,obj):
+            path.parent.mkdir(parents=True,exist_ok=True)
+            path.write_text(json.dumps(obj))
+        def bind(routes):
+            write(self.root/'bindings/images.json',dict(bindings=[
+                dict(kind='url',url=u,image_id=u[-2:]) for u in routes]))
+            write(self.ko/'images.json',dict(images={'url:'+u:dict(kind='url',url=u,width=2,height=2,
+                  file='images/old.png',sha256=digest) for u in routes}))
+        write(self.root/'authoring/ko/images/catalog.json',dict(images=[
+            dict(id=id,size=[2,2],publication='publish',sha256=digest,source_png_sha256=h)
+            for id,h in [('90','a'*64),('70',original)]]))
+        def run():
+            return self.result(inventory=inventory,png_dir=self.root)
+        bind([prior])
+        self.assertEqual(run()['promotion_review'],['mexchange/70'])
+        snapshot=self.out/'exchange_logos.json'
+        self.assertNotIn('private',snapshot.read_text())
+        with self.assertRaisesRegex(ValueError,'missing_url'):
+            require_exchange(self.root,self.root,snapshot)
+        bind([prior,url])
+        self.assertEqual(require_exchange(self.root,self.root,snapshot),1)
+        self.assertEqual(run()['exchange_review'],[])
+        self.assertEqual(json.loads(snapshot.read_bytes())[0]['reason'],'verified')
+        translated.write_bytes(b'broken')
+        self.assertEqual(run()['exchange_review'],['mexchange/70'])
+        with self.assertRaisesRegex(ValueError,'invalid_png'):
+            require_exchange(self.root,self.root,snapshot)
+
+    def test_exchange_art_changes_and_failed_observations(self):
+        from crawler.screen_review import check_exchange
+        from PIL import Image
+        url=BASE+'mexchange/70'
+        self.lines('current_urls',[dict(url=url)])
+        name=self.ko/'images/old.png'
+        name.parent.mkdir()
+        Image.new('RGBA',(2,2),'green').save(name)
+        digest=hashlib.sha256(name.read_bytes()).hexdigest()
+        for path,obj in [('bindings/images.json',dict(bindings=[dict(kind='url',url=url,image_id='70')])),
+                         ('authoring/ko/images/catalog.json',dict(images=[dict(id='70',size=[2,2],
+                          publication='publish',sha256=digest,source_png_sha256='a'*64)]))]:
+            dest=self.root/path
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            dest.write_text(json.dumps(obj))
+        compiled={'url:'+url:dict(kind='url',url=url,width=2,height=2,file='images/old.png',sha256=digest)}
+        (self.ko/'images.json').write_text(json.dumps(dict(images=compiled)))
+        for mode,reason in [('live','source_changed'),('archive','source_unverified')]:
+            row=dict(url=url,file=name.name,mode=mode,original_sha256=digest)
+            report=self.result(inventory=[row],png_dir=name.parent)
+            self.assertEqual(report['exchange_review'],['mexchange/70'])
+            self.assertEqual(json.loads((self.out/'exchange_logos.json').read_bytes())[0]['reason'],reason)
+        self.assertEqual(check_exchange(self.root,self.ko,compiled,[dict(url=url,source_hashes=None)])[0]['reason'],'binding_only')
+        self.lines('current_urls',[])
+        self.assertEqual(self.result()['exchange_review'],[])
+        with self.assertRaisesRegex(ValueError,'No exchange'):
+            require_exchange(self.root,self.root,self.out/'exchange_logos.json')
+
+    def test_popup_exclusion_requires_current_bytes(self):
+        from PIL import Image
+        name='landing/popup_bnr_27010102'
+        self.lines('urls',[dict(url=BASE+name)])
+        folder=self.root/'images'
+        (folder/'png').mkdir(parents=True)
+        png=folder/'png/popup.png'
+        Image.new('RGBA',(2,2),'white').save(png)
+        digest=hashlib.sha256(png.read_bytes()).hexdigest()
+        row=dict(url=BASE+name,mode='live',file=png.name,original_sha256=digest)
+        def check(rows):
+            (folder/'index.json').write_text(json.dumps(rows))
+            return audit(self.root/'obs',self.root,self.out)
+        (self.root/'obs').mkdir()
+        (self.root/'urls.jsonl').rename(self.root/'obs/urls.jsonl')
+        with patch('crawler.home_ads.exclusions',return_value={digest:'approved'}):
+            self.assertEqual(check([row])['image_excluded'],1)
+            self.assertEqual(check([row])['promotion_review'],[])
+            for rows in ([],[dict(row,mode='archive')],[row,dict(row,mode='missing')]):
+                self.assertEqual(check(rows)['promotion_review'],[name])
+            Image.new('RGBA',(2,2),'blue').save(png)
+            self.assertEqual(check([row])['promotion_review'],[name])
+            self.assertEqual(check([dict(row,original_sha256=hashlib.sha256(png.read_bytes()).hexdigest())])['promotion_review'],[name])
 
     def test_item_alone_not_enough(self):
         item='鏡餅'

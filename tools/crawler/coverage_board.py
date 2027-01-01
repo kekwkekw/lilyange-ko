@@ -178,6 +178,16 @@ def highlights(rows, previous, changes):
     return dict(compared_ids=bool(known), counts=dict(Counter(f for r in rows for f in r["flags"])))
 
 
+def display_checks(folder):
+    layers=folder/"gacha_layers.json"
+    ads=folder/"home_ads.json"
+    g=inv.read(layers)["summary"] if layers.is_file() else {}
+    h=inv.read(ads)["summary"] if ads.is_file() else {}
+    return dict(gacha=g.get("pending") if g.get("slots") else None,
+                popup=h.get("popup_checks") if h.get("observed") else None,
+                home_issues=h.get("input_issues",[]))
+
+
 def build(run,cdn,ready,previous=None):
     dest=ready/"Sources"
     official=run/"official/runs/refresh-01"
@@ -403,6 +413,7 @@ def build(run,cdn,ready,previous=None):
     else:
         from source_delta import coverage
     meta.update(coverage(run,ready,cdn,previous))
+    meta["display_checks"]=display_checks(ready/"Images")
     meta["relations"]=inv.read(dest/"quest_relations.json")
     meta["client"]=inv.read(dest/"client_summary.json")
     intake=ready/"Text/INTAKE.json"
@@ -428,6 +439,7 @@ small{display:block;color:#56617a}article{padding:12px 28px;white-space:pre-wrap
 #tags{margin:12px 0}#tags [aria-pressed=true]{background:#384789;color:white}button:disabled{opacity:.6}
 </style><nav><a href="Images/GALLERY.html">이미지 비교</a><a href="Sources/roster.csv">전체 CSV</a><a href="Sources/album_routes.jsonl">가챠 경로</a><a href="Sources/album_reuse_candidates.jsonl">도감 재사용 후보</a><a href="Sources/item_components.jsonl">아이템 구성 문구</a><a href="Sources/quest_coverage.jsonl">스테이지별 상세</a><a href="Sources/quest_missions.jsonl">별 획득 조건</a><a href="Sources/field_changes.jsonl">변경 필드</a><a href="Sources/stage_coverage.json">수집 단계</a></nav>
 <h1>리리안제 · 캐릭터별 수집 현황</h1><header id="intro"></header>
+<p id="checks"></p>
 <div id="tags"></div>
 <small>표시한 범주는 서로 겹칩니다. 선제 번역은 도감 미관측 중 스킬·개인 스토리가 모두 일치한 ID입니다. 도감 관측은 이번 응답에 있는 이름이며 출시일이나 보유 여부를 뜻하지 않습니다. 원문 변경은 직전 수집과 비교하고 기존 시나리오의 원문 불일치는 경로 검토에 남깁니다. 미확보는 도감·스킬·개인 스토리 중 하나 이상이 없는 경우입니다.</small>
 <div id="bar"><input id="q" placeholder="게임 ID · 한국어 · 일본어 · 스크립트"><select id="filter"><option>전체</option><option>도감 미관측</option><option>스킬 미확보</option><option>이름 재확인</option><option>시나리오 확인</option><option>실기 기록</option></select>
@@ -435,6 +447,14 @@ small{display:block;color:#56617a}article{padding:12px 28px;white-space:pre-wrap
 <div id="rows"><div class="cols"><span>ID</span><span>이름과 근거</span><span>스킬</span><span>개인 시나리오</span><span>프로필</span><span>도감 대사</span><span>그림 경로</span><span>실기</span></div><section id="list"></section></div>
 <script>
 const [m,data]=/*DATA*/, $=id=>document.getElementById(id);
+for(const [kind,title,file] of [['gacha','가챠 기본·교대','gacha_label_tasks.json'],['popup','홈 팝업','popup_followup.json']]){
+ const n=m.display_checks[kind], link=document.createElement('a');
+ link.textContent=title+' '+(n==null?'관측 자료 확인 필요':'확인 대기 '+n+'건');
+ if(n!=null)link.href='Images/'+file;
+ if(n!==0)link.style.color='#a43614';
+ $('checks').append(link,'  ');
+}
+if(m.display_checks.home_issues.length)$('checks').append('홈 자료의 수집 시각과 범위를 확인하세요.');
 $('intro').textContent=m.characters+' ID  ·  스킬 '+m.totals.skills+'행  ·  도감과 가챠는 개별 경로로 확인합니다. 스킬·프로필·대사는 사전 경로 일치/수집, 시나리오는 위치·원문 일치/명령, 그림은 ID가 명시된 경로의 파일 근거/관측 수입니다. 이름 옆 기본·특효·도감은 이름 선택을 보완한 출처입니다. 행을 눌러 실제 근거를 확인하세요. 비교 manifest '+m.manifest.slice(0,12);
 const groups={'/quest_index':'메인','/event_quest_main_index':'이벤트','/daily_quest_index':'일일','/tower_quest_main_index':'타워'};
 if(m.book_review){

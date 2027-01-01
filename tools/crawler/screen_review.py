@@ -28,7 +28,86 @@ def emit(path, rows):
     path.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rows), encoding='utf8')
 
 
-def image_routes(obs, bound, layers):
+def current_art(obs, inventory=None, png_dir=None):
+    """Keep per-URL evidence, including failures. A cached name is not a binding."""
+    if __package__:
+        from .home_ads import exclusions, original_hashes
+    else:
+        from home_ads import exclusions, original_hashes
+    if inventory is None:
+        index = obs.parent/'images/index.json'
+        if not index.is_file():
+            return set(), {}
+        inventory = json.loads(index.read_bytes())
+        png_dir = index.parent/'png'
+    blocked = set(exclusions())
+    checks = defaultdict(list)
+    for row in inventory:
+        url = (row.get('url') or '').partition('?')[0].partition('#')[0]
+        if not url.startswith((BASE+'landing/', BASE+'mexchange/')):
+            continue
+        name = row.get('file')
+        fresh = row.get('source') != 'archive' and row.get('mode') not in ('archive','missing')
+        if not (fresh and png_dir and name and name == Path(name).name):
+            checks[url].append(set())
+            continue
+        try:
+            checks[url].append(original_hashes(row, png_dir))
+        except (OSError, ValueError):
+            checks[url].append(set())
+    common = {url: set.intersection(*hits) for url, hits in checks.items()}
+    return ({u for u,h in common.items() if u.startswith(BASE+'landing/') and h & blocked},
+            {u: sorted(h) for u,h in common.items() if u.startswith(BASE+'mexchange/')})
+
+
+def check_exchange(root, ko, compiled, observed):
+    """Check the actual route even when multiple logos reuse one Korean file."""
+    if not observed:
+        return []
+    def load(rel, key):
+        path = root/rel
+        return json.loads(path.read_bytes())[key] if path.is_file() else []
+    ids = {r['url']:r['image_id'] for r in load('bindings/images.json','bindings') if r.get('kind')=='url'}
+    catalog = {r['id']:r for r in load('authoring/ko/images/catalog.json','images')}
+    results = []
+    for item in observed:
+        url = item['url']
+        if not url.startswith(BASE+'mexchange/') or not PROMO.fullmatch(url[len(BASE):]) or '..' in url:
+            raise ValueError('Invalid exchange route')
+        hashes = item['source_hashes']
+        entry = compiled.get('url:'+url) or {}
+        asset = catalog.get(ids.get(url)) or {}
+        name = entry.get('file','')
+        if not entry or entry.get('url') != url or entry.get('kind') != 'url':
+            reason = 'missing_url'
+        elif (not asset or asset.get('publication') != 'publish' or asset.get('sha256') != entry.get('sha256')
+              or asset.get('size') != [entry.get('width'),entry.get('height')]):
+            reason = 'binding_mismatch'
+        elif (not re.fullmatch(r'images/[A-Za-z0-9_.-]+\.png',name) or not (ko/name).is_file()
+              or hashlib.sha256((ko/name).read_bytes()).hexdigest() != entry['sha256']):
+            reason = 'invalid_png'
+        elif hashes is not None and asset.get('source_png_sha256') not in hashes:
+            reason = 'source_changed' if hashes else 'source_unverified'
+        else:
+            reason = 'verified' if hashes else 'binding_only'
+        results.append(dict(url=url, source_hashes=hashes, reason=reason,
+                            state='url_bound' if reason in ('verified','binding_only') else 'review'))
+    return results
+
+
+def require_exchange(root, out, path):
+    ko = out/'translations/ko'
+    observed = json.loads(path.read_bytes())
+    if not observed:
+        raise ValueError('No exchange observations')
+    rows = check_exchange(root, ko, json.loads((ko/'images.json').read_bytes())['images'], observed)
+    errors = [r['url'][len(BASE):]+' '+r['reason'] for r in rows if r['state']=='review']
+    if errors:
+        raise ValueError('Exchange logos need review: '+', '.join(errors))
+    return len(rows)
+
+
+def image_routes(obs, bound, layers, skipped=()):
     routes = defaultdict(set)
     for row in records(source(obs, 'urls')):
         url = row.get('url')
@@ -42,7 +121,9 @@ def image_routes(obs, bound, layers):
         routes[BASE+path].add(endpoint if re.fullmatch(r'/[a-z0-9_]+', endpoint) else 'unknown')
     for url, endpoints in sorted(routes.items()):
         state = 'url_bound' if url in bound else 'layer_bound' if url in layers else 'review'
-        priority = url[len(BASE):].startswith(('banner/', 'landing/', 'mloginpass/', 'mshop/shopset', 'mshop/shop_popup'))
+        if state == 'review' and url in skipped:
+            state = 'excluded'
+        priority = url[len(BASE):].startswith(('banner/', 'landing/', 'mloginpass/', 'mshop/shopset', 'mshop/shop_popup', 'mexchange/'))
         yield dict(url=url, endpoints=sorted(endpoints), state=state, promotion=priority, auto_publish=False)
 
 
@@ -96,7 +177,7 @@ def news(obs, rules, excluded):
                    state=state, auto_publish=False)
 
 
-def audit(obs, cdn, out, *, text_only=False, excluded=None):
+def audit(obs, cdn, out, *, text_only=False, excluded=None, inventory=None, png_dir=None):
     obs, cdn, out = map(Path, (obs, cdn, out))
     out.mkdir(parents=True, exist_ok=True)
     ko = cdn/'translations/ko'
@@ -118,12 +199,22 @@ def audit(obs, cdn, out, *, text_only=False, excluded=None):
     result = dict(news_items=len(lines), news_review=sum(x['state']=='review' for x in lines),
                   text_input=source(obs,'texts').is_file())
     if not text_only:
-        bound = {k[4:] for k in read('images.json', {}).get('images', {}) if k.startswith('url:')}
+        compiled = read('images.json', {}).get('images', {})
+        bound = {k[4:] for k in compiled if k.startswith('url:')}
         g = read('display/gacha.json', {})
         layers = {s.get('url') for s in g.get('routes', {}).values()} if g.get('enabled') else set()
-        images = list(image_routes(obs, bound, layers))
+        skipped, originals = current_art(obs, inventory, png_dir)
+        images = list(image_routes(obs, bound, layers, skipped))
+        exchange = [r for r in images if r['url'].startswith(BASE+'mexchange/')]
+        logos = check_exchange(cdn, ko, compiled,
+                               [dict(url=r['url'],source_hashes=originals.get(r['url'])) for r in exchange])
+        for row, logo in zip(exchange, logos):
+            row.update(logo)
+        (out/'exchange_logos.json').write_text(json.dumps(logos, indent=2)+'\n', encoding='utf8')
+        result['exchange_review'] = [r['url'][len(BASE):] for r in logos if r['state']=='review']
         emit(out/'observed_promotions.jsonl', images)
         result.update(image_routes=len(images), image_review=sum(x['state']=='review' for x in images),
+                      image_excluded=sum(x['state']=='excluded' for x in images),
                       promotion_review=[x['url'][len(BASE):] for x in images if x['promotion'] and x['state']=='review'],
                       image_input=source(obs,'urls').is_file())
     return result

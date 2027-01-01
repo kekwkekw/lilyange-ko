@@ -1,7 +1,9 @@
 """Project the display-layer worklist independently of OCR and ordinary PNG decisions."""
 from collections import Counter, defaultdict
 import argparse
+import hashlib
 import json
+import re
 from pathlib import Path
 
 if __package__:
@@ -24,6 +26,73 @@ def normalized(value):
         return None
     url, query, revision = value.partition("?")
     return url if gpu.URL.fullmatch(url) and (not query or gpu.REV.fullmatch(revision)) else None
+
+
+def _slots(data):
+    if data.get("schema") != 1 or not isinstance(data.get("slots"), list) or not data["slots"]:
+        raise ValueError("Missing gacha slot evidence")
+    seen = set()
+    for row in data["slots"]:
+        key = gpu.identity(row)
+        if key in seen:
+            raise ValueError(f"Duplicate gacha slot: {key}")
+        seen.add(key)
+        if (row.get("status") in ("revision_conflict", "source_conflict", "measurement_required")
+                or row.get("measurement", "measured") != "measured"
+                or not gpu.HASH.fullmatch(str(row.get("probeGpu", "")))):
+            raise ValueError(f"Refresh gacha measurement: {key}")
+        yield gpu.source(row), row
+
+
+def require(root, build, observations=()):
+    """Replay reviews and fresh measurements against compiled routes, never a status count."""
+    root, ko = Path(root), Path(build)/"translations/ko"
+    if not (root/"review/gacha_labels.json").is_file():
+        raise ValueError("Missing review/gacha_labels.json")
+    review = read(root/"review/gacha_labels.json")
+    reviewed = dict(_slots(review))
+    no_text = {gpu.source(s) for s in read(root/"review/gacha_no_text.json")["slots"]}
+    compiled = read(ko/"display/gacha.json")
+    routes = {gpu.source(r): r for r in compiled["routes"].values()}
+    images = read(ko/"images.json")["images"]
+    errors = []
+    mains = {key[1].rsplit("/", 1)[0] for key in reviewed if not key[2]}
+    for entry in images.values():
+        url = entry.get("url", "")
+        if (re.search(r"/mgacha/[0-9]+/(?:banner_)?logo$", url)
+                and url.rsplit("/", 1)[0] not in mains
+                and review.get("legacy_logos", {}).get(url) != entry["sha256"]):
+            errors.append("unreviewed main for " + url)
+    for evidence in observations:
+        for key, row in _slots(evidence):
+            if key not in reviewed or reviewed[key]["probeGpu"] != row["probeGpu"]:
+                errors.append("unreviewed measurement " + key[1])
+    for key, row in reviewed.items():
+        route = routes.get(key)
+        texts = row.get("required_labels")
+        if key in no_text and route is None and texts == []:
+            continue
+        if not route or not compiled.get("enabled") or route.get("observedGpu") != row["probeGpu"]:
+            errors.append("missing route/GPU " + key[1])
+            continue
+        labels = route.get("labels", [])
+        replacement = row.get("required_replacement")
+        if route.get("replacement") != replacement or (replacement and
+                images.get("url:"+key[1], {}).get("sha256") != replacement):
+            errors.append("unexpected artwork replacement " + key[1])
+        if (not isinstance(texts, list) or (not texts and not replacement) or key in no_text
+                or any(not isinstance(t, str) or not t.strip() for t in texts)
+                or Counter(texts) != Counter(label[5] for label in labels)):
+            errors.append("label occurrences " + key[1])
+        for label in labels:
+            sha = label[7]
+            name = f"display/gacha/plates/{sha}.png"
+            if (not gpu.HASH.fullmatch(sha) or compiled["plates"].get(sha, {}).get("file") != name
+                    or not (ko/name).is_file() or hashlib.sha256((ko/name).read_bytes()).hexdigest() != sha):
+                errors.append("missing/changed plate " + key[1])
+    if errors:
+        raise ValueError("Gacha review incomplete: " + ", ".join(errors))
+    return len(reviewed)
 
 
 def project(dirs):
@@ -105,6 +174,8 @@ def audit(root, out, dirs=(), inventory=(), slots=None):
         if digest and gpu.HASH.fullmatch(digest):
             hashes[url].add(digest)
     rows = []
+    ledger = root/"review/gacha_labels.json"
+    reviewed = dict(_slots(read(ledger))) if ledger.is_file() else {}
     for url, keys in sorted(targets.items()):
         for key in sorted(keys):
             hit = measurements.get(key)
@@ -133,7 +204,15 @@ def audit(root, out, dirs=(), inventory=(), slots=None):
                 status = "missing_plate"
             else:
                 status = "registered"
+            if ledger.is_file() and status in ("registered", "no_text"):
+                record = reviewed.get(gpu.source(hit))
+                if not record or record["probeGpu"] != hit["probeGpu"]:
+                    status = "review_required"
+                elif (Counter(record["required_labels"]) != Counter(x[5] for x in (match or {}).get("labels", []))
+                      or (match or {}).get("replacement") != record.get("required_replacement")):
+                    status = "review_mismatch"
             rows.append(dict(id=key[0], url=url, sub=key[2], sourcePng=png,
+                             probeGpu=hit["probeGpu"] if measured else None,
                              revision=hit["revision"] if hit else None,
                              expected_revisions=sorted(expected),
                              measurement=hit["state"] if hit else "absent",
@@ -143,6 +222,22 @@ def audit(root, out, dirs=(), inventory=(), slots=None):
                    pending=sum(r["status"] not in ("registered", "no_text") for r in rows),
                    states=dict(Counter(r["status"] for r in rows)))
     write(out / "gacha_layers.json", dict(schema=1, summary=summary, slots=rows))
+    # Keep the work item even when OCR, direct PNG editing or the logo pass skipped the art.
+    tasks = []
+    for row in rows:
+        if row["status"] in ("no_text", "registered"):
+            continue
+        hints = {}
+        for route in obj["routes"].values():
+            if route["sub"] != row["sub"]:
+                continue
+            for label in route.get("labels", []):
+                if label[7] in obj.get("plates", {}):
+                    hints[label[7]] = dict(text=label[5], style=label[6], sha256=label[7])
+        tasks.append(dict(slot=row, action="review_labels" if row["status"] in
+                          ("review_layer", "changed_source", "check_direct_png", "empty_layer")
+                          else row["status"], reuse_candidates=list(hints.values())))
+    write(out / "gacha_label_tasks.json", dict(schema=1, auto_publish=False, tasks=tasks))
     note = [
         "# 가챠 표시 레이어 검토", "",
         f"관측 경로 {len(rows)}개 중 사전 대조가 더 필요한 경로는 {summary['pending']}개입니다."
@@ -152,6 +247,8 @@ def audit(root, out, dirs=(), inventory=(), slots=None):
         "no_text는 선택 ID·URL·메인/교대·리비전·원본 해시가 모두 일치하는 무문자 검토 기록입니다.",
         "revision_conflict는 목록이나 원본 URL의 리비전과 측정값이 충돌한 경우입니다. 최신 자료로 다시 측정하세요.",
         "동일 문구도 모든 출현 위치를 확인합니다. 기존 라벨을 우선하고 원화는 그대로 둡니다.",
+        "gacha_label_tasks.json에서 기본·교대별 재사용 후보를 확인하세요. 자동 적용하지 않습니다.",
+        "로고·라벨 파일만으로 완료 처리하지 않습니다. review/gacha_labels.json에 위치별 문구를 중복 포함 기록하고 --gacha-check로 대조합니다.",
         "개별 원본의 편집 제외와 무문자 판정을 혼동하지 않습니다. 동결 HOLD와 사용자 제외는 유지합니다.",
         "원본 변경이나 측정 누락은 별도 확인합니다. 일반 PNG 경로와 기존 예외를 신규 미번역으로 합산하지 않습니다.",
         "", "| 선택 ID | 원본 | 상태 | 등록 라벨 |", "|---|---|---|---:|",
