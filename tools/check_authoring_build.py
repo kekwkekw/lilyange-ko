@@ -1,5 +1,6 @@
 """Rebuild in a temporary directory and require exact published byte equality."""
 import argparse
+import json
 from pathlib import Path
 import tempfile
 from lily_cdn import compile_cdn
@@ -34,6 +35,16 @@ def main():
         from crawler import gacha_layers
         checked=gacha_layers.require(root,out,[gacha_layers.read(f) for f in a.gacha_check])
         print(f'Gacha review: {checked} slots, {len(a.gacha_check)} fresh inventories')
+        from crawler import affinity_badges, screen_review
+        ko = out/'translations/ko'
+        compiled = json.loads((ko/'images.json').read_bytes())['images']
+        registry = json.loads((root/'tools/crawler/affinity_badges.json').read_bytes())
+        badges = affinity_badges.review([], [],
+            lambda routes: screen_review.check_art(root, ko, compiled, routes, 'badge'),
+            screen_review.BASE, registry)
+        if not badges['routes'] or badges['review']:
+            raise ValueError(f"Check registered affinity rewards: {badges['review']}")
+        print('Registered affinity routes:', len(badges['routes']))
         if a.exchange_check:
             from crawler.screen_review import require_exchange
             print('Exchange logos:', require_exchange(root,out,a.exchange_check))
@@ -44,7 +55,7 @@ def main():
             from crawler.reuse_routes import require
             from lily_cdn import rows, read
             core=out/'translations/ko'
-            require(rows(a.reuse_check),read(core/'api_dict.json'),read(core/'api_templates.json'))
+            require(rows(a.reuse_check),read(core/'api_dict.json'),read(core/'api_templates.json'),ui=read(core/'ui.json'))
         count,mismatches=differences(root,out)
         if mismatches:raise SystemExit('Generated CDN differs from authoring: '+', '.join(mismatches[:20]))
         print(f'PASS: {count} generated files match; {report["entries"]} authoring entries')

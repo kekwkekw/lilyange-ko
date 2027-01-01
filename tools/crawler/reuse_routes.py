@@ -41,8 +41,16 @@ def missing(routes, api, patterns):
             yield row
 
 
-def require(routes, api, patterns):
+def require(routes, api, patterns, *, ui=None):
+    routes = list(routes)
     gaps = list(missing(routes, api, patterns))
+    # Item popups can resolve without an API owner. Protect both lookup paths.
+    for row in routes:
+        if row.get("detail_ui"):
+            jp = row["source_jp"]
+            detail = api.get(row["endpoint"], {}).get(normalized(row["path"]), {}).get(jp)
+            if not detail or ui is None or ui.get(jp) != detail or detail.count("\n") < jp.count("\n"):
+                raise ValueError(f"Detail mismatch: {row['endpoint']} {row['path']}")
     if gaps:
         paths = sorted({(r["endpoint"], r["path"]) for r in gaps})
         raise ValueError(f"Incomplete text routes ({len(gaps)}): {paths[:8]}")

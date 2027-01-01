@@ -520,8 +520,14 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
         warnings.append("exchange_logo_review")
     if screens["badge_review"]:
         warnings.append("mission_badge_review")
+    if screens["affinity_review"]:
+        warnings.append("affinity_reward_review")
+    if not screens["book_observed"] or screens["book_missing"] or screens["book_invalid"]:
+        warnings.append("character_book_incomplete")
     if screens["news_review"]:
         warnings.append("composed_news_need_review")
+    if screens["reward_review"]:
+        warnings.append("composed_rewards_need_review")
     if any(x["endpoint"] == CARNIVAL for x in snapshots) and not screens["news_items"]:
         warnings.append("carnival_item_names_unobserved")
     if not screens["image_input"] or not screens["text_input"]:
@@ -546,6 +552,11 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
     lines.append(f"- [교환소 로고](exchange_logos.json) 확인 필요 {len(screens['exchange_review'])}건")
     lines.append(f"- [캐릭터 배지](mission_badges.json) 관측 {screens['badge_observed']}경로, 확인 필요 {len(screens['badge_review'])}건")
     lines.extend(f"- 배지 확인 · {path}" for path in screens["badge_review"])
+    lines.append(f"- [카니발 보상 합성 예문](composed_rewards.jsonl) {screens['reward_labels']}종, 확인 필요 {screens['reward_review']}종")
+    lines.append(f"- [친밀도 18 보상](affinity_badges.json) 도감 ID 관측 {screens['book_observed']}종, "
+                 f"기존 ID 미관측 {screens['book_missing']}종, 식별 불가 {screens['book_invalid']}건, "
+                 f"보상 재확인 {len(screens['affinity_review'])}종")
+    lines.extend(f"- 친밀도 보상 확인 · ID {ident}" for ident in screens['affinity_review'])
     for item in checks:
         lines.append(f"- 공지 {item['article']} · {item['published']} · {item['endpoint']} · {item['state']} · {item['last_seen'] or '미관측'}")
     for n in notices:

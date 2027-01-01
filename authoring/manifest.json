@@ -1188,7 +1188,7 @@
     "authoring/ko/ui/static_ui/stage_b_20261212.json"
   ],
   "scenario_count": 1180,
-  "binding_count": 61222,
+  "binding_count": 61228,
   "source_decisions": 20533,
   "provisional_units": 204,
   "withheld_units": 0,
@@ -1220,6 +1220,42 @@
       "endpoint": "/mission_index",
       "path": "mission_category_list[][].name",
       "source_jp": "【ログイン】冒険444日目"
+    },
+    {
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].day_list[*].description",
+      "source_jp": "開催されているピックアップガチャで\n使用できる特別なガチャチケット",
+      "detail_ui": true
+    },
+    {
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "source_jp": "消費するとスタミナを\n1回復するアイテム\n甘酸っぱい辺境の星の名産品",
+      "detail_ui": true
+    },
+    {
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "source_jp": "開催されているピックアップガチャで\n使用できる特別なガチャチケット",
+      "detail_ui": true
+    },
+    {
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "source_jp": "「UR確定チケットガチャ」で\n使用できる特別なガチャチケット",
+      "detail_ui": true
+    },
+    {
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "source_jp": "リリアンの経験値が\nとても上昇するクッキー\n瓶の中で星が瞬く姿は宇宙のよう",
+      "detail_ui": true
+    },
+    {
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_ranking[*].item_list[*].description",
+      "source_jp": "開催されているピックアップガチャで\n使用できる特別なガチャチケット",
+      "detail_ui": true
     }
   ]
 }

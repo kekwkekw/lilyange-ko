@@ -5,6 +5,11 @@ import hashlib
 import json
 import re
 
+if __package__:
+    from . import affinity_badges
+else:
+    import affinity_badges
+
 BASE = 'https://lilyange.webaccel.saikyo.biz/img/'
 PROMO = re.compile(r'(?:banner|landing|mloginpass|mloginbonus|mshop|mexchange|help|chapter|carnival|mgacha)/[A-Za-z0-9_.+/-]+')
 ITEM = re.compile(r'carnival_canvas\.item[A-Z][0-9]+\.name')
@@ -192,6 +197,41 @@ def news(obs, rules, excluded):
                    state=state, auto_publish=False)
 
 
+def reward_labels(obs, rules, ui, excluded):
+    if __package__:
+        from .ui_match import complete_template, complete_ui
+    else:
+        from ui_match import complete_template, complete_ui
+    samples = {}
+    for row in records(source(obs, 'texts')):
+        ep, path = row.get('endpoint'), row.get('path_pattern') or ''
+        if ep not in ('/carnival_index', '/carnival_reward'):
+            continue
+        for qty in ('100', '10,000'):
+            samples[qty+'以上'] = qty
+        if not re.fullmatch(r'carnival_canvas\.name[AB]|carnival_reward\.reward_[AB]\[\*\]\.name', path):
+            continue
+        name = row.get('source_jp')
+        if isinstance(name, str) and re.fullmatch(r'[^<>\r\n]{1,64}', name):
+            samples[name+'の報酬'] = name
+    for text, part in sorted(samples.items()):
+        held = any(hashlib.sha256(s.encode()).hexdigest() in excluded for s in (part, text))
+        hit = complete_ui(text, ui.get(text))
+        if not held and not hit:
+            for rule in rules:
+                if rule.get('method') != 'UI' or rule.get('endpoint') != '/__ui' or not rule.get('source_regex'):
+                    continue
+                try:
+                    if complete_template(text, rule) and (not part[0].isdigit() or
+                            part in rule['ko_format'] or '{0}' in rule['ko_format']):
+                        hit = True
+                        break
+                except re.error:
+                    continue
+        yield dict(sample=None if held else text, auto_publish=False,
+                   state='excluded' if held else 'matched' if hit else 'review')
+
+
 def audit(obs, cdn, out, *, text_only=False, excluded=None, inventory=None, png_dir=None):
     obs, cdn, out = map(Path, (obs, cdn, out))
     out.mkdir(parents=True, exist_ok=True)
@@ -209,9 +249,13 @@ def audit(obs, cdn, out, *, text_only=False, excluded=None, inventory=None, png_
         decisions = cdn/'review/asset_dispositions.json'
         excluded.update(h for row in json.loads(decisions.read_bytes())['units']
                         for h in row['source_sha256s'])
-    lines = list(news(obs, read('api_templates.json', []), excluded))
+    rules = read('api_templates.json', [])
+    lines = list(news(obs, rules, excluded))
+    rewards = list(reward_labels(obs, rules, read('ui.json', {}), excluded))
+    emit(out/'composed_rewards.jsonl', rewards)
     emit(out/'composed_news.jsonl', lines)
     result = dict(news_items=len(lines), news_review=sum(x['state']=='review' for x in lines),
+                  reward_labels=len(rewards), reward_review=sum(x['state']=='review' for x in rewards),
                   text_input=source(obs,'texts').is_file())
     if not text_only:
         compiled = read('images.json', {}).get('images', {})
@@ -235,6 +279,12 @@ def audit(obs, cdn, out, *, text_only=False, excluded=None, inventory=None, png_
         (out/'mission_badges.json').write_text(json.dumps(checks, indent=2)+'\n', encoding='utf8')
         result['badge_review'] = [r['url'][len(BASE):] for r in checks if r['state']=='review']
         result['badge_observed'] = len(checks)
+        book = affinity_badges.review(records(source(obs, 'texts')), checks,
+                                      lambda rows: check_art(cdn, ko, compiled, rows, 'badge'), BASE)
+        (out/'affinity_badges.json').write_text(json.dumps(book, indent=2)+'\n', encoding='utf8')
+        (out/'affinity_routes.json').write_text(json.dumps(book['routes'], indent=2)+'\n', encoding='utf8')
+        result.update(book_observed=book['observed'], book_missing=len(book['unobserved']),
+                      book_invalid=book['invalid'], affinity_review=book['review'])
         emit(out/'observed_promotions.jsonl', images)
         result.update(image_routes=len(images), image_review=sum(x['state']=='review' for x in images),
                       image_excluded=sum(x['state']=='excluded' for x in images),

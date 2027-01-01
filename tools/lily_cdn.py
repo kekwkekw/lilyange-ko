@@ -307,7 +307,7 @@ def compile_cdn(root,out,*,allow_pending_home=False):
     from observed_text_routes import compile_patterns
     patterns=compile_patterns(root,entries)
     from crawler.reuse_routes import require
-    require(config.get('required_text_routes', []), api, patterns)
+    require(config.get('required_text_routes', []), api, patterns, ui=ui)
     ko_terms.check(root,entries,scenarios,patterns)
     # Preserve intentional dictionary order: current client cross fallback has order semantics.
     out.mkdir(parents=True)

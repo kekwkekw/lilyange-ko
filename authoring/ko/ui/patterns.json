@@ -2577,5 +2577,38 @@
     ],
     "source_regex": "^【ログイン】冒険([0-9０-９]{1,8})日目$",
     "ko_format": "【로그인】모험 {0}일째"
+  },
+  {
+    "id": "ui_carnival2192_reward_a",
+    "method": "UI",
+    "endpoint": "/__ui",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^ぷにぷにの報酬$",
+    "ko_format": "말랑말랑 보상",
+    "basis": "A90 carnival reward tabs, composed team titles and numeric thresholds."
+  },
+  {
+    "id": "ui_carnival2192_reward_b",
+    "method": "UI",
+    "endpoint": "/__ui",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^うすほその報酬$",
+    "ko_format": "여리여리 보상",
+    "basis": "A90 carnival reward tabs, composed team titles and numeric thresholds."
+  },
+  {
+    "id": "ui_carnival2192_reward_count",
+    "method": "UI",
+    "endpoint": "/__ui",
+    "paths": [
+      "*"
+    ],
+    "source_regex": "^([0-9０-９]{1,9}|[0-9０-９]{1,3}(?:,[0-9０-９]{3}){1,2})以上$",
+    "ko_format": "{0} 이상",
+    "basis": "A90 carnival reward tabs, composed team titles and numeric thresholds."
   }
 ]

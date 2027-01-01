@@ -310444,8 +310444,8 @@
     },
     {
       "kind": "ui",
-      "entry_id": "e657349cab41cfcae2cf53b737753cfcc7d18a84dd9f9e48a5410c6a9c95fda4",
-      "authoring_file": "authoring/ko/master/items/shared.json"
+      "entry_id": "156cbd856e3298cf44cdac542c60d5d797dfe4830ee9015c6daa7dbcd8da32a7",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json"
     },
     {
       "kind": "ui",
@@ -315834,8 +315834,8 @@
     },
     {
       "kind": "ui",
-      "entry_id": "42ded153934f2fa75211a230d73824b75395f1edcbb152f2c882f582598f87d2",
-      "authoring_file": "authoring/ko/master/items/shared.json"
+      "entry_id": "d9d0314b2e8ee299f6bd7afcf0080b348eb99409a0e8c6c035ccd88334affb73",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json"
     },
     {
       "kind": "ui",
@@ -319889,8 +319889,8 @@
     },
     {
       "kind": "ui",
-      "entry_id": "7ca6bba63586293ec4333bdcc53e7f98a2da09a9d4ba2169585f5ca60711694d",
-      "authoring_file": "authoring/ko/master/items/shared.json"
+      "entry_id": "31cda73fc5b17c14449e4d5a43508fe222cff335c97f42c8569047724282364f",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json"
     },
     {
       "kind": "ui",
@@ -321919,8 +321919,8 @@
     },
     {
       "kind": "ui",
-      "entry_id": "20315d858ef29ca936812df024cde94acd16cfc493793cdb899882ad1f04b559",
-      "authoring_file": "authoring/ko/master/items/shared.json"
+      "entry_id": "13fa380d186850a5f448433f8ba17330af1270b88809f28373b03de76931894e",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json"
     },
     {
       "kind": "ui",
@@ -465833,6 +465833,54 @@
       "authoring_file": "authoring/ko/master/character_info/shared.json",
       "endpoint": "/gacha_charainfo",
       "path": "album_list[*].illust",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "13fa380d186850a5f448433f8ba17330af1270b88809f28373b03de76931894e",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/loginpass_index",
+      "path": "loginpass_list[*].day_list[*].description",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "31cda73fc5b17c14449e4d5a43508fe222cff335c97f42c8569047724282364f",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "13fa380d186850a5f448433f8ba17330af1270b88809f28373b03de76931894e",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "156cbd856e3298cf44cdac542c60d5d797dfe4830ee9015c6daa7dbcd8da32a7",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "d9d0314b2e8ee299f6bd7afcf0080b348eb99409a0e8c6c035ccd88334affb73",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_item[*].item_list[*].description",
+      "evidence_level": "reviewed_display_route"
+    },
+    {
+      "kind": "api",
+      "entry_id": "13fa380d186850a5f448433f8ba17330af1270b88809f28373b03de76931894e",
+      "authoring_file": "authoring/ko/master/items/collected_20261201.json",
+      "endpoint": "/carnival_reward",
+      "path": "carnival_reward.reward_ranking[*].item_list[*].description",
       "evidence_level": "reviewed_display_route"
     }
   ]

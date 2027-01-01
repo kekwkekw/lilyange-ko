@@ -179,6 +179,19 @@ class ScreenReviewTests(unittest.TestCase):
             self.assertEqual(check([row])['promotion_review'],[name])
             self.assertEqual(check([dict(row,original_sha256=hashlib.sha256(png.read_bytes()).hexdigest())])['promotion_review'],[name])
 
+    def test_team_and_threshold_require_assembled_labels(self):
+        self.lines('texts', [dict(path_pattern='carnival_canvas.nameA',
+                                 endpoint='/carnival_index', source_jp='ぷにぷに')])
+        self.assertEqual(self.result()['reward_review'], 3)
+        rules=[dict(method='UI',endpoint='/__ui',source_regex=expr,ko_format=fmt)
+               for expr,fmt in [('^ぷにぷにの報酬$', '말랑말랑 보상'), ('^([0-9,]+)以上$', '{0} 이상')]]
+        (self.ko/'api_templates.json').write_text(json.dumps(rules))
+        self.assertEqual(self.result()['reward_review'], 0)
+        self.lines('current_texts', [])
+        report=self.result()
+        self.assertEqual(report['reward_labels'], 0)
+        self.assertEqual(report['book_observed'], 0)
+
     def test_item_alone_not_enough(self):
         item='鏡餅'
         self.lines('texts',[dict(path_pattern='carnival_canvas.item'+side+'1.name',source_jp=item,
