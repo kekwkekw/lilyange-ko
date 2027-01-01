@@ -7,6 +7,7 @@ from collections import defaultdict,Counter
 from pathlib import Path
 import json
 import lily_cdn as c
+from crawler import home_routes as home
 
 def connect(root,out,apply=False,extra_observations=None):
     root=Path(root);out=Path(out);config,entries=c.load_authoring(root)
@@ -23,8 +24,15 @@ def connect(root,out,apply=False,extra_observations=None):
     doc=c.read(root/'bindings/runtime.json');present=set()
     for b in doc['bindings']:
         if b['kind']=='api':present.add((b['endpoint'],c.norm(b['path']),c.digest(c.binding_source(root,b,entries[b['entry_id']][1]).encode())))
-    additions=[];pending=[];seen=set();counts=Counter()
+    codes=home.codes_for(root)
+    roster=root/home.ROSTER
+    slots=c.read(roster)['slots'] if roster.exists() else home.roster(observations,codes)
+    if extra_observations:
+        slots=home.roster(extra_observations,codes,slots)
+    additions,pending=home.plan(root,entries,doc['bindings'],observations,slots,review.excluded,codes)
+    seen=set();counts=Counter(b['route_id'] for b in additions)
     for rule in policy['routes']:
+        if rule['id'] in ('home_voice_by_info_type','home_character_names'):continue
         s=rule['source']
         for o in observations:
             if o['category'] not in s['categories']:continue
@@ -50,6 +58,13 @@ def connect(root,out,apply=False,extra_observations=None):
                 counts[rule['id']]+=1
     out.mkdir(parents=True,exist_ok=True);c.write(out/'bindings.json',additions);c.jsonlines(out/'pending.jsonl',pending)
     if apply:
+        if slots and codes:
+            if extra_observations:
+                persisted={o['record_id'] for o in c.rows(root/'catalog/observations.jsonl')}
+                if any(s['record_id'] not in persisted for s in slots):
+                    raise ValueError('Import book evidence before applying home links')
+            c.write(roster,dict(schema=1,slots=slots))
+            config['home_roster_sha256']=c.digest(roster.read_bytes())
         doc['bindings'].extend(additions);c.write(root/'bindings/runtime.json',doc)
         config['binding_count']=len(doc['bindings']);c.write(root/'authoring/manifest.json',config)
     report={'applied':apply,'new_bindings':len(additions),'by_route':dict(counts),'pending':len(pending),'pending_reasons':dict(Counter(x['reason'] for x in pending)),'translations_modified':0}

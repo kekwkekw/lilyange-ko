@@ -194,6 +194,8 @@ def run(root, loc, official, draft, out):
     emit(review / "path_reuse.jsonl", routes)
     for name in ["field_review.jsonl", "review.jsonl", "report.json"]:
         shutil.copy2(draft / name, review / name)
+    if (draft/"composed_news.jsonl").is_file():
+        shutil.copy2(draft/"composed_news.jsonl", review/"composed_news.jsonl")
     if (draft / "reference_only.jsonl").exists():
         shutil.copy2(draft / "reference_only.jsonl", memory / "reference_only.jsonl")
     for f in ["prior_speakers.jsonl","field_summary.csv","field_sources.csv","field_summary.json"]:
@@ -262,6 +264,7 @@ def run(root, loc, official, draft, out):
     report = dict(
         review=registry.counts,
         field_review=field_stats,
+        screen_review=read(draft/"report.json").get("screen_review", {}),
         units=len(ids),
         unique_sources=len(set(x["source_jp"] for x in allunits)),
         groups={k: len(v) for k, v in sorted(groups.items())},

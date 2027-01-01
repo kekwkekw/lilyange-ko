@@ -10,6 +10,8 @@ import ko_terms
 from crawler.field_policy import classify, quarantine, needs_source_check
 from crawler.field_review import project_fields, verify_split
 from crawler.ui_match import complete_ui, complete_template
+from crawler import home_routes as home
+from crawler import screen_review
 
 
 def read(p):
@@ -100,7 +102,7 @@ def pubrow(x, category):
     )
 
 
-def run(root, local, official, dest):
+def run(root, local, official, dest, catalog=None):
     dest.mkdir(exist_ok=True, parents=True)
     core = root / "translations/ko"
     ui = read(core / "ui.json")
@@ -307,7 +309,7 @@ def run(root, local, official, dest):
                     for rule in rules[e, path]:
                         if complete_template(src,rule):
                             return record("template_pattern")
-            elif src in matches or complete_ui(src, ui.get(src)) or complete_ui(src, names.get(src)):
+            elif origin != "official_variant" and (src in matches or complete_ui(src, ui.get(src)) or complete_ui(src, names.get(src))):
                 return record("ui_or_runtime")
         uid = sha(
             ("scenario:" + row["script"] + ":" + row["position"] if is_story else cat)
@@ -334,7 +336,7 @@ def run(root, local, official, dest):
                          in_memory=src in memory,ui_runtime_hit=bool(matches.get(src)),
                          route_status="unapproved",auto_publish=False)
             unseen.append(route)
-            if needs_source_check(path):
+            if needs_source_check(path, ep):
                 return record("source_type_review")
             route["source_jp"]=src
             loc["route_review"]="unapproved"
@@ -510,8 +512,30 @@ def run(root, local, official, dest):
             process(pubrow(x, cat), "public_api")
     for x in read(official / "event-special/strings.json"):
         process(pubrow(x, "character_names"), "public_event")
+    book_rows = []
     for x in iterrows(local / "obs/texts.jsonl"):
+        if home.book_slot(x):
+            book_rows.append(x)
         process(x, "capture")
+    catalog = catalog or official / "catalog_names.json"
+    labels = read(catalog)["items"] if catalog.is_file() else []
+    # Retain book evidence even on an official-only run with no current login.
+    known_book = list(book_rows)
+    latest_ids = {home.identity(r) for r in book_rows if r.get("path_pattern") == home.NAME}
+    history = root / "catalog/observations.jsonl"
+    if labels and history.exists():
+        known_book.extend(r for r in iterrows(history) if r.get("path_pattern") == home.NAME
+                          and home.identity(r) not in latest_ids)
+    proposals = [p for p in home.official_names(labels, known_book)
+                 if not any(sha(s) in registry.excluded for s in p["variants"]+p["book"])]
+    emit(dest / "character_name_evidence.jsonl", proposals)
+    for item in proposals:
+        if item["state"] == "candidate":
+            src = item["variants"][0]
+            if not complete_ui(src, names.get(src)):
+                process(home.variant_record(item["character_id"], src), "official_variant")
+    gaps = home.audit_crawl(book_rows, names, api, registry.excluded, home.codes_for(root))
+    emit(dest / "home_gaps.jsonl", gaps)
     for x in read(local / "apk/texts.json"):
         if x["kind"] == "MonoBehaviour":
             process(dict(x, category="static_ui"), "installed_apk")
@@ -547,8 +571,12 @@ def run(root, local, official, dest):
     verify_split(unseen,queue["translation"].values(),registry.excluded)
     emit(dest / "field_review.jsonl", unseen)
     emit(dest / "coverage.jsonl", sourceaudit)
+    screens = screen_review.audit(local/'obs', root, dest, text_only=True, excluded=registry.excluded)
     report = dict(
+        screen_review=screens,
         review=registry.counts,
+        home_gaps=len(gaps), catalog_available=catalog.is_file(),
+        official_names=Counter(x["state"] for x in proposals),
         counts=stats,
         field_review=field_stats,
         new_fields=[[*k, v] for k, v in fields.most_common()],
@@ -562,4 +590,12 @@ def run(root, local, official, dest):
 
 
 if __name__ == "__main__":
-    run(*map(Path, sys.argv[1:5]))
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    for arg in ("root", "local", "official", "dest"):
+        parser.add_argument(arg, type=Path)
+    parser.add_argument("--catalog", type=Path, help="Official catalog_names.json if stored separately")
+    args = parser.parse_args()
+    if args.catalog and not args.catalog.is_file():
+        parser.error("Missing official name catalog")
+    run(**vars(args))

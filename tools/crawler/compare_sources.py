@@ -40,7 +40,8 @@ def compare(pc, checkout):
             mismatches[path.as_posix()]="different"
     return dict(checked=len(files),checkout_fingerprint=fingerprint.hexdigest(),
                 tests_checked=len(tests),test_differences=test_differences,
-                differences=mismatches, aligned=not mismatches)
+                differences=mismatches, source_aligned=not mismatches, tests_aligned=not test_differences,
+                aligned=not (mismatches or test_differences))
 
 if __name__=="__main__":
     arg=argparse.ArgumentParser(description=__doc__)

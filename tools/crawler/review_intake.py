@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from crawler.field_review import verify_split, sheet
 from crawler.news_queue import audit_news
+from crawler.route_replay import export as export_replay
 from lily_cdn import ReviewIndex
 
 
@@ -70,6 +71,7 @@ def audit(ready, cdn, official, slots, prior=()):
                   reuse_without_ui_hit=dict(sources=len(unresolved),contexts=sum(map(len,unresolved.values()))),
                   display=audit["summary"], review=registry.counts, auto_publish=False,
                   all_game_assets_verified=False)
+    report["unbound_replay"] = export_replay(audit, slots.with_name("unbound.jsonl"), review)
     write(text/"INTAKE.json", report)
     return report
 

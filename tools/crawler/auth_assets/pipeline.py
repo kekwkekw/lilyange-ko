@@ -10,6 +10,7 @@ import re
 import tempfile
 from urllib.parse import urlsplit, parse_qsl
 from . import contract as c
+from . import carnival
 
 PUBLIC='official_public_anonymous'
 COMMUNITY='community_wiki_not_official_master'
@@ -81,6 +82,8 @@ def _infer_broad_category(endpoint, path_pattern, key, info_type=None):
 
 def normalize_broad_capture(capture, schema_acc=None):
     endpoint=capture['endpoint'];out=[];assets=[]
+    if endpoint in carnival.ROUTES:
+        capture = dict(capture, payload=carnival.project(endpoint, capture['payload']))
     def record_schema(pattern, kind):
         if schema_acc is None:return
         ep_map=schema_acc.setdefault(endpoint,{})
@@ -188,6 +191,24 @@ def normalize_broad_capture(capture, schema_acc=None):
     return out,assets
 
 def normalize_capture(capture, schema_acc=None):
+    records, assets = _normalize_capture(capture, schema_acc)
+    if capture['endpoint'] == '/home_index':
+        canvas = capture['payload'].get('home_canvas') or {}
+        for row in records:
+            m = re.fullmatch(r'\$\.home_canvas\.(home_chara|random_candidate_list)\[(\d+)\]\.text\.(\d{1,8})', row['json_path'])
+            if not m:
+                continue
+            items = canvas.get(m[1]) if isinstance(canvas, dict) else None
+            if not isinstance(items, list) or int(m[2]) >= len(items):
+                continue
+            item = items[int(m[2])]
+            cid = item.get('target_id') if isinstance(item, dict) else None
+            if type(cid) is int and cid > 0:
+                row.update(character_id=cid, info_type=int(m[3]),
+                           entity_id=f'character:{cid}/info_type:{int(m[3])}')
+    return records, assets
+
+def _normalize_capture(capture, schema_acc=None):
     if capture.get('broad') or capture['endpoint'] not in c.POLICY['endpoints']:
         return normalize_broad_capture(capture, schema_acc=schema_acc)
     endpoint=capture['endpoint'];spec=c.POLICY['endpoints'][endpoint];out=[];assets=[]

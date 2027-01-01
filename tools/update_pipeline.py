@@ -111,9 +111,11 @@ def prepare(root, out, master=None, captures=None, gacha_captures=None, shop_bef
             raise FileNotFoundError(folder/'gacha_gpu.json')
     if any((d/'gacha_gpu.json').is_file() for d in dirs):
         # The newest index may have no receipt yet. Binding and review need the same inputs.
-        summary['gpu_bound']=c.build_with_gacha(candidate,build,dirs)['gpu_bound']
+        preview=c.build_with_gacha(candidate,build,dirs,allow_pending_home=True)
+        summary['gpu_bound']=preview['gpu_bound']
     else:
-        c.compile_cdn(candidate,build)
+        preview=c.compile_cdn(candidate,build,allow_pending_home=True)
+    summary['home_gaps']=preview.get('home_gaps',[])
     from crawler.gacha_layers import audit
     summary['gacha_layers'] = audit(candidate, out, dirs)
     from crawler import home_ads

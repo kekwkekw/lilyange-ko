@@ -6,6 +6,10 @@ the associated announcement have separate identities and release cycles.
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+if __package__:
+    from . import screen_review
+else:
+    import screen_review
 import argparse
 import json
 import re
@@ -14,12 +18,14 @@ GAME = timezone(timedelta(hours=9))
 LOBBY = "/event_quest_lobby_index"
 MAIN = "/event_quest_main_index"
 WAR = "/total_war_index"
+CARNIVAL = "/carnival_index"
 DETAIL = "/total_war_detail"
 SPECIAL = "/event_quest_special"
 MISSIONS = "/mission_index"
 EXCHANGE = "/exchange_index"
 QUEST_DETAIL = "/quest_detail"
-ROUTES = {LOBBY, MAIN, WAR, DETAIL, QUEST_DETAIL, SPECIAL, MISSIONS, EXCHANGE}
+GACHA, RATE = "/gacha_index", "/gacha_rate"
+ROUTES = {LOBBY, MAIN, WAR, CARNIVAL, DETAIL, QUEST_DETAIL, SPECIAL, MISSIONS, EXCHANGE, GACHA, RATE}
 STATIC = "https://lilyange.webaccel.saikyo.biz/img/"
 
 
@@ -88,7 +94,7 @@ def _project(cap):
         ]
         if len(source) != len(r["events"]) or any(not x["quest"] for x in r["events"]):
             raise ValueError("Malformed event record")
-    elif ep in (MAIN, WAR):
+    elif ep in (MAIN, WAR, CARNIVAL):
         x = p["total_war_canvas" if ep == WAR else "event_quest_canvas"]
         stages = records(x.get("quest_list"))
         event_ids = {num(y.get("quest_id")) for y in stages if num(y.get("quest_id"))}
@@ -109,8 +115,14 @@ def _project(cap):
             r["stages"] = [dict(stage=num(y.get("stage_id")), difficulty=num(y.get("difficulty_id")),
                                 waves=num(y.get("battle_max_wave"))) for y in stages]
         else:
+            # A story-only node opens a script, not a battle detail window.
+            # Require explicit zeroes. Missing or ambiguous fields stay in the audit.
+            def story_only(y):
+                return (num(y.get("story_id")) > 0 and num(y.get("stage_id")) == num(y["story_id"])
+                        and str(y.get("quest_type")) == "0" and str(y.get("battle_max_wave")) == "0")
+            r["story_ids"] = [num(y["story_id"]) for y in stages if story_only(y)]
             r["stages"] = [dict(stage=num(y.get("stage_id")), difficulty=num(y.get("difficulty_id")),
-                                banner=image_url(y.get("banner_image_url"))) for y in stages]
+                                banner=image_url(y.get("banner_image_url"))) for y in stages if not story_only(y)]
     elif ep == QUEST_DETAIL:
         x = p["quest_detail_canvas"]["quest_detail"]
         q, stage = num(x.get("quest_id")), num(x.get("stage_id"))
@@ -138,6 +150,22 @@ def _project(cap):
                  enemy_count=len(records(x.get("enemy_list"))), graphic=image_url(x.get("boss_image_url")))
         if num(sel.get("quest_stage_id")) not in (0, r["stage"]):
             raise ValueError("Stage mismatch")
+    elif ep == GACHA:
+        items = p["gacha_canvas"]["gacha_list"]
+        r["offers"] = [dict(id=num(x["id"]), start=stamp(x.get("start_date")))
+                       for x in records(items)]
+        if (not isinstance(items, (dict, list)) or len(items) != len(r["offers"])
+                or not all(x["id"] for x in r["offers"])):
+            raise ValueError("Invalid gacha index")
+    elif ep == RATE:
+        item = p["m_gacha"]
+        ident = num(item["id"])
+        if not ident or ("gacha_id" in sel and num(sel["gacha_id"]) != ident):
+            raise ValueError("Gacha detail does not match selector")
+        banner = str(item.get("banner_url") or "").partition("?")[0]
+        valid = re.fullmatch(re.escape(STATIC) + r"mgacha/[0-9]+/banner_logo(?:\.png)?", banner)
+        r.update(id=ident, start=stamp(item.get("start_date")), banner=banner if valid else "",
+                 rate_body=bool(records(p.get("gacha_rate"))))
     elif ep == MISSIONS:
         categories = p.get("mission_category_list") or {}
         if categories and not isinstance(categories, dict):
@@ -309,7 +337,7 @@ def _event(event, snapshots, seeds, seen, archived, missing):
     q = event["quest"]
     after = [r for r in snapshots if event["start"] <= r["at"] and (
         not event["end"] or r["at"] <= event["end"])]
-    main = next((r for r in reversed(after) if r["endpoint"] in (WAR, MAIN) and r["quest"] == q), {})
+    main = next((r for r in reversed(after) if r["endpoint"] in (WAR, MAIN, CARNIVAL) and r["quest"] == q), {})
     special = next((r for r in reversed(after) if r["endpoint"] == SPECIAL and r["quest"] == q), {})
     gaps, requests, stages, categories = [], [], [], []
     labels = []
@@ -317,6 +345,8 @@ def _event(event, snapshots, seeds, seen, archived, missing):
         gaps.append("event_index_unobserved")
     if event["kind"] == 8 and main.get("endpoint") != WAR:
         gaps.append("total_war_index_unobserved")
+    if event["kind"] == 22 and main.get("endpoint") != CARNIVAL:
+        gaps.append("carnival_index_unobserved")
     if not event["start"] or not event["end"]:
         gaps.append("missing_event_dates")
     if main and (main.get("start") != event["start"] or main.get("end") != event["end"]):
@@ -324,7 +354,7 @@ def _event(event, snapshots, seeds, seen, archived, missing):
     war = main.get("endpoint") == WAR
     if war and (not main["stages"] or not main["help"]):
         gaps.append("missing_stages_or_help")
-    if main and not war and not main.get("stages"):
+    if main and not war and not main.get("stages") and not main.get("story_ids"):
         gaps.append("regular_stages_unobserved")
     if main.get("stages"):
         ids = {x["stage"] for x in main["stages"]}
@@ -383,11 +413,28 @@ def _event(event, snapshots, seeds, seen, archived, missing):
         requests.append(dict(role=kind, url=url, in_archive=url in archived, prior_fetch_missing=url in missing,
                              status="registered" if url in seen else "check_image"))
     return dict(quest=q, lobby_type=event["kind"], art_id=event["art_id"],
+                story_ids=main.get("story_ids", []),
                 reused_art_id=bool(event["art_id"] and event["art_id"] != q),
                 start=event["start"], end=event["end"], public_seed=q in seeds,
                 index=main.get("endpoint"), index_at=main.get("at"), stages=stages,
                 categories=categories, special_count=special.get("characters"), images=requests,
                 route_gaps=sorted(set(gaps)), composed_labels=labels)
+
+
+def gacha_details(snapshots):
+    """Only compare details within the same offer. An index alone never proves the detail banner."""
+    index = next((x for x in reversed(snapshots) if x["endpoint"] == GACHA), None)
+    if not index:
+        return []
+    result = []
+    for item in index["offers"]:
+        detail = next((x for x in reversed(snapshots) if x["endpoint"] == RATE
+                       and x["id"] == item["id"] and item["start"] and x["start"] == item["start"]
+                       and x["at"] >= item["start"]), {})
+        state = ("detail_unobserved" if not detail else "rate_body_unverified" if not detail["rate_body"]
+                 else "banner_unverified" if not detail["banner"] else "observed")
+        result.append(dict(**item, state=state, banner=detail.get("banner"), at=detail.get("at")))
+    return result
 
 
 def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_news=(), as_of=None):
@@ -463,7 +510,21 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
                    archive_urls_in_use=sorted({x["url"] for x in refs if x["in_archive"]}),
                    composed_candidates=sum(len(x["composed_labels"]) for x in events),
                    all_game_assets_verified=False)
-    store(out / "event_coverage.json", dict(schema=1, summary=summary, issues=projection["issues"],
+    screens = screen_review.audit(obs, cdn, out)
+    summary["screen_review"] = screens
+    if screens["image_review"]:
+        warnings.append("observed_promotions_need_review")
+    if screens["promotion_review"]:
+        warnings.append("active_ads_pass_shop_unbound")
+    if screens["news_review"]:
+        warnings.append("composed_news_need_review")
+    if any(x["endpoint"] == CARNIVAL for x in snapshots) and not screens["news_items"]:
+        warnings.append("carnival_item_names_unobserved")
+    if not screens["image_input"] or not screens["text_input"]:
+        warnings.append("screen_observations_missing")
+    offers = gacha_details(snapshots)
+    summary["gacha_detail_review"] = [o["id"] for o in offers if o["state"] != "observed"]
+    store(out / "event_coverage.json", dict(schema=1, summary=summary, issues=projection["issues"], gacha=offers,
                                            active=events, upcoming=upcoming, notices=notices,
                                            fallback=fallback))
     lines = ["# 이벤트 관측 범위", "", f"자료 기준 시각 {now or '미확인'}",
@@ -475,6 +536,9 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
              "등록된 URL도 실제 파일 변경과 화면 표시는 별도 확인한다.", ""]
     if fallback:
         lines.append("이전 수집본은 경로 요약이 없어 관측된 API와 이미지 주소만 별도 기록했다.")
+    lines.extend([f"- [이번 회차 관측 소재](observed_promotions.jsonl) {screens['image_routes']}개 중 연결 확인 필요 {screens['image_review']}개",
+                  f"- [카니발 NEWS 합성 예문](composed_news.jsonl) {screens['news_items']}종 중 규칙 확인 필요 {screens['news_review']}종", ""])
+    lines.extend(f"- 우선 확인 · {path}" for path in screens["promotion_review"])
     for item in checks:
         lines.append(f"- 공지 {item['article']} · {item['published']} · {item['endpoint']} · {item['state']} · {item['last_seen'] or '미관측'}")
     for n in notices:
@@ -485,6 +549,7 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
     for e in events:
         lines += ["", f"## 이벤트 {e['quest']} · 그림 {e['art_id']}", "",
                   f"관측한 화면 {e['index'] or '미확인'} · 누락 의심 {e['route_gaps'] or '없음'}"]
+        lines += [f"- 시나리오 원문 별도 대조 · {sid}" for sid in e["story_ids"]]
         lines += [f"- 미션 {x['id']} · {x['count']}건" for x in e["categories"]]
         for s in e["stages"]:
             scope = f"{s['waves']}웨이브" if "waves" in s else f"별 조건 {(s['evidence'] or {}).get('descriptions', 0)}개 확인"
@@ -497,6 +562,9 @@ def audit_events(obs, official, cdn, out, prior=(), *, projection=None, extra_ne
         lines += [f"- {x['role']} · {x['url']} · {x['status']}" + (" · 과거 자료 재등장" if x["in_archive"] else "")
                   + (" · 과거에 원본 확보 실패" if x["prior_fetch_missing"] else "")
                   for x in e["images"]]
+    if offers:
+        lines += ["", "## 가챠 목록과 별도 상세 화면", ""]
+        lines += [f"- {o['id']} · {o['state']} · {o['banner'] or '상세 배너 미확인'}" for o in offers]
     (out / "event_coverage.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     return summary
 

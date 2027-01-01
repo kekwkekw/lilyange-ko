@@ -1,0 +1,129 @@
+"""Reconcile on-screen promotions and synthetic news lines before date/delta filtering."""
+from collections import defaultdict
+from pathlib import Path
+import hashlib
+import json
+import re
+
+BASE = 'https://lilyange.webaccel.saikyo.biz/img/'
+PROMO = re.compile(r'(?:banner|landing|mloginpass|mloginbonus|mshop|mexchange|help|chapter|carnival|mgacha)/[A-Za-z0-9_.+/-]+')
+ITEM = re.compile(r'carnival_canvas\.item[A-Z][0-9]+\.name')
+
+
+def source(obs, name):
+    # On a merged replay an empty current slice is meaningful.
+    current = obs / ('current_' + name + '.jsonl')
+    return current if current.is_file() else obs / (name + '.jsonl')
+
+
+def records(path):
+    if path.is_file():
+        with path.open('rb') as f:
+            for line in f:
+                if line.strip():
+                    yield json.loads(line)
+
+
+def emit(path, rows):
+    path.write_text(''.join(json.dumps(x, ensure_ascii=False) + '\n' for x in rows), encoding='utf8')
+
+
+def image_routes(obs, bound, layers):
+    routes = defaultdict(set)
+    for row in records(source(obs, 'urls')):
+        url = row.get('url')
+        if not isinstance(url, str) or not url.startswith(BASE):
+            continue
+        path = url[len(BASE):].partition('?')[0].partition('#')[0]
+        if not PROMO.fullmatch(path) or '..' in path or '//' in path or path.endswith('/'):
+            continue
+        # Only store the public asset identity. Do not copy query parameters or player data.
+        endpoint = row.get('endpoint') or ''
+        routes[BASE+path].add(endpoint if re.fullmatch(r'/[a-z0-9_]+', endpoint) else 'unknown')
+    for url, endpoints in sorted(routes.items()):
+        state = 'url_bound' if url in bound else 'layer_bound' if url in layers else 'review'
+        priority = url[len(BASE):].startswith(('banner/', 'landing/', 'mloginpass/', 'mshop/shopset', 'mshop/shop_popup'))
+        yield dict(url=url, endpoints=sorted(endpoints), state=state, promotion=priority, auto_publish=False)
+
+
+def covers(rules, item):
+    # A bare item match or a partial translation is not evidence for the assembled label.
+    for qty in ('1', '10000', '12,345'):
+        source_line = f'・QA07が{item}を{qty}個獲得しました！'
+        for rule in rules:
+            if rule.get('endpoint') != '/__ui' or rule.get('method') != 'UI' or not rule.get('source_regex'):
+                continue
+            try:
+                match = re.fullmatch(rule['source_regex'], source_line)
+            except re.error:
+                continue
+            if not match:
+                continue
+            if rule.get('translate_captures'):
+                return False
+            fmt = rule.get('ko_format', '')
+            def substitute(token):
+                if len(token[1]) > 4 or int(token[1]) >= len(match.groups()):
+                    return token[0]
+                return match[int(token[1])+1] or ''
+            rendered = re.sub(r'\{([0-9]+)\}', substitute, fmt)
+            if (rendered.count('QA07') != 1 or qty not in rendered.replace('QA07','')
+                    or not re.search('[가-힣]', rendered)
+                    or re.search(r'[ぁ-ヺ一-鿿々ｦ-ﾝ]|\{[0-9]+\}', rendered)):
+                return False
+            break
+        else:
+            return False
+    return True
+
+
+def news(obs, rules, excluded):
+    fields = defaultdict(set)
+    for row in records(source(obs, 'texts')):
+        key = row.get('path_pattern') or ''
+        if row.get('endpoint') != '/carnival_index' or not ITEM.fullmatch(key):
+            continue
+        item = row.get('source_jp')
+        if not isinstance(item, str) or not item.strip() or len(item)>128 or re.search(r'[<>\r\n]',item):
+            continue
+        fields[item].add(key)
+    for item, paths in sorted(fields.items()):
+        h = hashlib.sha256(item.encode()).hexdigest()
+        example = f'・QA07が{item}を10000個獲得しました！'
+        held = h in excluded or hashlib.sha256(example.encode()).hexdigest() in excluded
+        state = 'excluded' if held else 'template_match' if covers(rules, item) else 'review'
+        yield dict(source_sha256=h, fields=sorted(paths), sample=None if held else example,
+                   state=state, auto_publish=False)
+
+
+def audit(obs, cdn, out, *, text_only=False, excluded=None):
+    obs, cdn, out = map(Path, (obs, cdn, out))
+    out.mkdir(parents=True, exist_ok=True)
+    ko = cdn/'translations/ko'
+    def read(file, default):
+        p=ko/file
+        return json.loads(p.read_bytes()) if p.is_file() else default
+    if excluded is None:
+        import sys
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from lily_cdn import ReviewIndex
+        excluded = ReviewIndex(cdn).excluded
+    excluded = set(excluded)
+    if (cdn/'review/asset_dispositions.json').exists():
+        decisions = cdn/'review/asset_dispositions.json'
+        excluded.update(h for row in json.loads(decisions.read_bytes())['units']
+                        for h in row['source_sha256s'])
+    lines = list(news(obs, read('api_templates.json', []), excluded))
+    emit(out/'composed_news.jsonl', lines)
+    result = dict(news_items=len(lines), news_review=sum(x['state']=='review' for x in lines),
+                  text_input=source(obs,'texts').is_file())
+    if not text_only:
+        bound = {k[4:] for k in read('images.json', {}).get('images', {}) if k.startswith('url:')}
+        g = read('display/gacha.json', {})
+        layers = {s.get('url') for s in g.get('routes', {}).values()} if g.get('enabled') else set()
+        images = list(image_routes(obs, bound, layers))
+        emit(out/'observed_promotions.jsonl', images)
+        result.update(image_routes=len(images), image_review=sum(x['state']=='review' for x in images),
+                      promotion_review=[x['url'][len(BASE):] for x in images if x['promotion'] and x['state']=='review'],
+                      image_input=source(obs,'urls').is_file())
+    return result

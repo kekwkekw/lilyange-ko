@@ -53,11 +53,17 @@ public static partial class LilytransStore
         PrepareDisplayJson(endpoint, payload.ToJsonString());
     }
 
-    internal static void AuditSlots(string output, string observations)
+    internal static void AuditSlots(string output, string observations, string routes)
     {
         PresentationAreas = Area.Gacha | Area.Profile | Area.Rates | Area.Book |
                             Area.Character | Area.Skill | Area.Equipment;
         var evidence = ReadEvidence(observations);
+        var pending = new List<(Key key, string expected)>();
+        void Unbound(string endpoint, string path, Dictionary<string,string> table) {
+            if (routes == null) return;
+            foreach (var pair in table.OrderBy(p => p.Key, StringComparer.Ordinal))
+                pending.Add((new Key(endpoint,path,pair.Key),pair.Value));
+        }
         var issues = new List<object>();
         var failures = new HashSet<string>();
         var byField = new SortedDictionary<string,int>(StringComparer.Ordinal);
@@ -72,13 +78,14 @@ public static partial class LilytransStore
                         slot = new Slot(Area.Equipment,Field.GearBody);
                     else if (path.EndsWith(".equipment.name",StringComparison.Ordinal))
                         slot = new Slot(Area.Equipment,Field.GearName);
-                    else { unbound += table.Count; continue; }
+                    else { unbound += table.Count; Unbound(endpoint,path,table); continue; }
                 }
                 // FieldHooks.Gear uses a pathless slot, including in the book.
                 if (slot.Field is Field.GearBody or Field.GearName) slot = new Slot(Area.Equipment,slot.Field);
                 // Use a concrete endpoint only for the known wildcard quest detail schema.
                 if (endpoint == "*" && !path.StartsWith("quest_detail_canvas.", StringComparison.Ordinal)) {
                     unbound += table.Count;
+                    Unbound(endpoint,path,table);
                     continue;
                 }
                 string ep = endpoint == "*" ? "/quest_detail" : endpoint;
@@ -113,6 +120,7 @@ public static partial class LilytransStore
                 }
             }
         }
+        var replay = routes == null ? null : AuditUnbound(routes,pending,evidence);
         var result = new {
             schema = "lily-slot-audit-v1",
             scope = "CDN scoped fields and nested equipment, offline display resolver only",
@@ -121,7 +129,7 @@ public static partial class LilytransStore
                 rejected = issues.Count - differed, unique_rejected = failures.Count,
                 different = differed, by_field = byField
             },
-            issues
+            issues, replay
         };
         File.WriteAllText(output, JsonSerializer.Serialize(result,new JsonSerializerOptions { WriteIndented = true }));
     }

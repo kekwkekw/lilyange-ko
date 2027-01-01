@@ -249,7 +249,7 @@ def binding_source(root,b,e):
         source+=spec['separator']+rules[spec['rule']]['source_suffix']
     return source
 
-def compile_cdn(root,out):
+def compile_cdn(root,out,*,allow_pending_home=False):
     root=Path(root).resolve();out=Path(out).resolve()
     if out.exists():raise ValueError('Output must be a new directory')
     config,entries=load_authoring(root);layout=read(root/'bindings/runtime_layout.json');manifest=copy.deepcopy(layout['base_manifest'])
@@ -261,7 +261,21 @@ def compile_cdn(root,out):
     def insert(mapping,jp,ko):
         if jp in mapping and mapping[jp]!=ko:raise ValueError('Unrepresentable context collision: '+jp[:70])
         mapping[jp]=ko
-    for b in read(root/'bindings/runtime.json')['bindings']:
+    from crawler import home_routes as home
+    roster=root/home.ROSTER
+    runtime=read(root/'bindings/runtime.json')['bindings']
+    extra=[];gaps=[]
+    if config.get('home_roster_sha256') and (not roster.exists() or digest(roster.read_bytes())!=config['home_roster_sha256']):
+        raise ValueError('Missing or changed home roster')
+    if roster.exists():
+        roster_data=read(roster)
+        slots=roster_data['slots']
+        codes=home.codes_for(root)
+        if roster_data['schema']!=1 or not slots or not codes:raise ValueError('Invalid home contract')
+        evidence=list(rows(root/'catalog/observations.jsonl'))
+        selected=home.sources(evidence,slots,codes)
+        extra,_=home.plan(root,entries,runtime,evidence,slots,held,codes)
+    for b in runtime+extra:
         rel,e=entries[b['entry_id']]
         if rel!=b['authoring_file']:raise ValueError('Binding owner mismatch')
         if e['publication']!='publish':continue
@@ -275,6 +289,10 @@ def compile_cdn(root,out):
         target=api.setdefault(b['endpoint'],{}).setdefault(norm(b['path']),{}) if b['kind']=='api' else ui if b['kind']=='ui' else names if b['kind']=='name' else None
         if target is None:raise ValueError('Unknown binding kind')
         insert(target,jp,ko);used.add(e['entry_id'])
+    if roster.exists():
+        gaps=home.validate(selected,codes,names,api,held)
+        if gaps and not allow_pending_home:
+            raise ValueError(f'Incomplete home routes ({len(gaps)}): {gaps[:8]}')
     # Validate every scenario before creating output.
     scenarios={};index={}
     for sc,b in read(root/'bindings/scenarios.json').items():
@@ -312,9 +330,10 @@ def compile_cdn(root,out):
     inputs.extend(compile_display(root,out,manifest,held))
     inputs.extend(p for p in (root/'policy').rglob('*') if p.is_file() and p not in inputs)
     inputs.extend(root/p for p in ('authoring/ko/ui/compositions.json','catalog/observations.jsonl','review/source_decisions.jsonl','review/withheld_units.jsonl','review/reference_units.jsonl') if (root/p).exists())
-    manifest['authoring']={'schema':1,'input_digest':fingerprint_inputs(root,inputs),'entries':len(entries),'bindings':len(read(root/'bindings/runtime.json')['bindings']),'runtime_contract':1}
+    if roster.exists():inputs.append(roster)
+    manifest['authoring']={'schema':1,'input_digest':fingerprint_inputs(root,inputs),'entries':len(entries),'bindings':len(runtime)+len(extra),'runtime_contract':1}
     write(out/'manifest.json',manifest)
-    return {'ok':True,'entries':len(entries),'used_entries':len(used),'scenario_scripts':len(index),'review':review.counts,'manifest_sha256':digest((out/'manifest.json').read_bytes())}
+    return {'ok':True,'entries':len(entries),'used_entries':len(used),'scenario_scripts':len(index),'review':review.counts,'manifest_sha256':digest((out/'manifest.json').read_bytes()),'derived_home_bindings':len(extra),'home_gaps':gaps}
 
 def ingest(root,master,out,apply_reuse=False):
     """Crawler adapter. Stage new/revised sources; attach exact reuse only to known schemas."""
@@ -356,7 +375,12 @@ def ingest(root,master,out,apply_reuse=False):
         catalog=root/'catalog/observations.jsonl'
         observations=list(rows(catalog)) if catalog.exists() else []
         known={r['record_id'] for r in observations}
-        for r in eligible_records(root,records):
+        incoming=eligible_records(root,records)
+        from crawler import home_routes
+        home_routes.remember(root,incoming)
+        if (root/home_routes.ROSTER).exists():
+            config['home_roster_sha256']=digest((root/home_routes.ROSTER).read_bytes())
+        for r in incoming:
             if r['category']!='scenarios' and r['record_id'] not in known:
                 observations.append(recover_record(r,None,{},{}));known.add(r['record_id'])
         jsonlines(catalog,observations)
@@ -364,7 +388,7 @@ def ingest(root,master,out,apply_reuse=False):
         config['binding_count']=len(bindings['bindings']);write(root/'authoring/manifest.json',config)
     report={'review':review.counts,'reusable_bindings':len(additions),'pending_sources':len(pending),'scenario_pending':len(scenario_pending),'excluded_private_rows':private_count,'applied':apply_reuse,'master_manifest_sha256':digest((Path(master)/'manifest.json').read_bytes())};write(out/'report.json',report);return report
 
-def build_with_gacha(root,out,captures):
+def build_with_gacha(root,out,captures,*,allow_pending_home=False):
     """Resolve matching A90 receipts once and keep the reviewed tree independently rebuildable."""
     from lily_display import bind_gacha
     path=Path(root)/'authoring/ko/display/gacha.json'
@@ -372,14 +396,14 @@ def build_with_gacha(root,out,captures):
     data=json.loads(original)
     n=bind_gacha(data,captures)
     if not n:
-        return {**compile_cdn(root,out),'gpu_bound':0}
+        return {**compile_cdn(root,out,allow_pending_home=allow_pending_home),'gpu_bound':0}
     temp=path.with_suffix('.gpu.tmp')
     write(temp,data)
     prepared=temp.read_bytes()
     if original!=path.read_bytes():raise ValueError('Gacha authoring changed during import')
     temp.replace(path)
     try:
-        return {**compile_cdn(root,out),'gpu_bound':n}
+        return {**compile_cdn(root,out,allow_pending_home=allow_pending_home),'gpu_bound':n}
     except BaseException:
         if path.read_bytes()==prepared:
             temp.write_bytes(original)

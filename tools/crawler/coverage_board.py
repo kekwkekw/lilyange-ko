@@ -405,6 +405,9 @@ def build(run,cdn,ready,previous=None):
     meta.update(coverage(run,ready,cdn,previous))
     meta["relations"]=inv.read(dest/"quest_relations.json")
     meta["client"]=inv.read(dest/"client_summary.json")
+    intake=ready/"Text/INTAKE.json"
+    if intake.is_file() and (ready/"Text/02_review/route_replay.csv").is_file():
+        meta["route_replay"]=inv.read(intake).get("unbound_replay")
     (dest/"board.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding="utf8")
     html=PAGE.replace("/*DATA*/",json.dumps([meta,rows],ensure_ascii=False).replace("<",r"\u003c"))
     (ready/"INDEX_KO.html").write_text(html,encoding="utf8")
@@ -454,6 +457,12 @@ if(Object.keys(m.quests).length){
  a.href='Sources/quest_followup.csv';a.textContent='상세 재방문 후보 CSV · 잠긴 항목은 뒤에 별도 표시';
  $('intro').append(a);
 }
+if(m.route_replay){
+ const r=m.route_replay,a=document.createElement('a');
+ a.href='Text/02_review/route_replay.csv';
+ a.textContent='API 표시 모의 검토 '+r.review_pairs+'쌍 / '+r.total+'쌍 · 실제 노출 미확정';
+ $('intro').append(document.createElement('br'),a);
+}
 if(m.relations || m.client) {
  const p=document.createElement('p');
  if(m.relations) {
@@ -463,7 +472,7 @@ if(m.relations || m.client) {
  }
  for(const [file,label] of [['quest_access.csv','스테이지·별·드롭·선행 ID'],['quest_towers.jsonl','타워 요일 근거'],
   ['quest_frontier.csv','진도별 조사 범위'],['client_review.csv','정적 UI 문구·서식 확인'],['client_short.csv','짧은 표현 추가 확인'],
-  ['client_other.csv','기타 문자열 확인'],['client_summary.json','클라이언트 조사 범위'],['catalog_links.json','카탈로그·번들 대조']]){
+  ['client_consumers.csv','짧은 문구와 표시 함수'],['client_other.csv','기타 문자열 확인'],['client_summary.json','클라이언트 조사 범위'],['catalog_links.json','카탈로그·번들 대조']]){
   if(file.startsWith('quest')?!m.relations:!m.client)continue;
   const a=document.createElement('a');a.href='Sources/'+file;a.textContent=label;p.append(' · ',a);
  }

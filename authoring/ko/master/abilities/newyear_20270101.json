@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "entry_id": "50b9eb0550cc06958b6019aa6be8a9ee782704399c1a1fbf7c445674731d82d0",
+      "source_jp": "被ダメージ後、攻撃してきた相手の攻撃と会心率-50％、20ターン継続",
+      "source_sha256": "94690654629389268d538c85bf9074d04dd41667b6f544e3bc23f4bc62357f7b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "c581b6ddb325692ac196a397e41c072fd339530ccc5e13bedec29510d3c8f89f"
+      ],
+      "translation_ko": "피해를 받은 후, 공격한 상대의 공격력과 치명률 -50%, 20턴 지속",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50",
+          "20"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "c581b6ddb325692ac196a397e41c072fd339530ccc5e13bedec29510d3c8f89f"
+      ],
+      "observation_refs": [
+        "f22a91466a9dc0becdf6077046f8a87ddad84bbe29cc61f4fbb517108406c0c6"
+      ]
+    },
+    {
+      "entry_id": "3b276279b0ed8d4c1d3de6b61ce6e966ad30d8439905c54e7ded9eabdc111b32",
+      "source_jp": "通常行動後、相手に自身の攻撃30％分の通常追加ダメージ×2回",
+      "source_sha256": "e74a2f28b151161ab905c8ffb4d2fdf32d24f4bfa2cef868ffc2821ec989500d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "0624f20c30dfb3b3a56b91a34d609b7ef3af4cd1fb1c26eeadeb6c9f1dbaf092"
+      ],
+      "translation_ko": "일반 행동 후, 상대에게 자신의 공격력 30%만큼 일반 추가 피해×2회",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "30",
+          "2"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "0624f20c30dfb3b3a56b91a34d609b7ef3af4cd1fb1c26eeadeb6c9f1dbaf092"
+      ],
+      "observation_refs": [
+        "e779a93c064de4d3f0a0575772bbe05e83c0844bdb75600aeb650e8e2b67ed8b"
+      ]
+    },
+    {
+      "entry_id": "38af5938cda8d112a3a12274003f7a09b5858b6faf35ddfd1323993a24c091e5",
+      "source_jp": "対象に自身の攻撃10％分の火傷を付与、30ターン継続",
+      "source_sha256": "93e532303bbd06fa959aba329d82662d097eb80231ca6223068858f9b874241d",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "61d69f9bba27381458b4902599a31108f8dfa2e9dd3ac813e528f06d4f373938"
+      ],
+      "translation_ko": "대상에게 자신의 공격력 10%만큼 화상 부여, 30턴 지속",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "10",
+          "30"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "61d69f9bba27381458b4902599a31108f8dfa2e9dd3ac813e528f06d4f373938"
+      ],
+      "observation_refs": [
+        "f819582d8e20a2b3b1324f4abe04f92a3cedf2e862d1a67d2cbe73c2286830a5"
+      ]
+    },
+    {
+      "entry_id": "66dcbae7362e2df3a26a4b77be73dc42c2c0042ca9a949941243a9106319abea",
+      "source_jp": "ラウンド開始前、自身に挑発を付与。14ターン継続",
+      "source_sha256": "1c7d7b13eaf3e4fc8545158e4f6f7202b38621b18fa6a162cb5dfd01678429f0",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "1aa7c37716d99928d521af053b02c10e5c281abf5edbbcde9d36b145caad995e"
+      ],
+      "translation_ko": "라운드 시작 전, 자신에게 도발 부여. 14턴 지속",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "14"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "1aa7c37716d99928d521af053b02c10e5c281abf5edbbcde9d36b145caad995e"
+      ],
+      "observation_refs": [
+        "67b658012f70d0428ee360b6b20dfadd64b70b1d8619af332010d6a08ca3c42d"
+      ]
+    },
+    {
+      "entry_id": "d151bfc4dcdf3ff14240f437ae288cf085c581a8ba89edbbb625baf202bc3c83",
+      "source_jp": "通常行動後、会心発生時、敵全体に自身の攻撃50％分の追加ダメージ。",
+      "source_sha256": "60f058e555353524372651281ec350af7fbaa82db19ac077da8bda130849808b",
+      "field_role": "effect_description",
+      "entity_refs": [
+        "ec9d802003bd528d820b59a1d248952a2d491ef49a2fa3f025337634cd2504a1"
+      ],
+      "translation_ko": "일반 행동 후, 치명타 발생 시 적 전체에게 자신의 공격력 50%만큼 추가 피해.",
+      "protected_format": {
+        "variables": [],
+        "tags": [],
+        "numbers": [
+          "50"
+        ],
+        "newlines": []
+      },
+      "publication": "publish",
+      "review_status": "accepted",
+      "decision_refs": [
+        "ec9d802003bd528d820b59a1d248952a2d491ef49a2fa3f025337634cd2504a1"
+      ],
+      "observation_refs": [
+        "d403fac54165dd928b38bfe2d07ee05ad79b0b4cbcf350f6a15ffc0b193eb103"
+      ]
+    }
+  ]
+}

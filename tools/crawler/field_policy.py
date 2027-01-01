@@ -61,7 +61,9 @@ def classify(ep, path, fallback):
         return "skills"
     return fallback
 
-def needs_source_check(path):
+def needs_source_check(path, ep=None):
+    if ep == "/carnival_index" and path in ("carnival_canvas.nameA", "carnival_canvas.nameB"):
+        return False  # Team labels in the static projection, never player names.
     # Unknown data shapes may contain free input. Keep only their fingerprint
     # in the handoff; the private operator can inspect the original observation.
     leaf = re.sub(r"\[.*?\]", "",path.split(".")[-1])

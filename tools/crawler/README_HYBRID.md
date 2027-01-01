@@ -10,6 +10,12 @@ python -m unittest discover -s tools -p "test_*.py"
 python tools/crawler/runtime_probe/test_probe.py
 ```
 
+## 이번 회차의 이월 소재 및 조합 확인
+
+`event_coverage.py`는 전체 실행과 재생에서 `current_urls.jsonl`과 `current_texts.jsonl`을 우선한다. 별도 회차 파일이 없는 구 자료만 `urls.jsonl`과 `texts.jsonl`로 대조한다. 경로 수는 번역 필요 이미지 수와 구분한다. `observed_promotions.jsonl`은 경로 단위 대조표이며 홈·패스·상품의 미연결 주소는 요약에도 표시한다. `composed_news.jsonl`은 카니발의 정적 아이템명만으로 구성한 문장 검사표다. 텍스트 단독 실행에서도 `Text/02_review`의 같은 이름 파일과 `SUMMARY.json`을 확인한다. 카니발이 열려도 아이템 필드가 수집되지 않았다면 재관측이 필요하다.
+
+실행 예시는 `python tools/crawler/event_coverage.py --obs OBS --official OFFICIAL --cdn . --out REVIEW`다. [확정 전 대조 방법](../../docs/UPDATE_PIPELINE_KO.md)을 따른다.
+
 ## 출처별 수집과 누락 추적
 
 PC 실행기는 신뢰하는 로컬 `--cdn` 체크아웃의 공통 모듈과 검사 프로젝트를 사용한다. 수집 전에 공유 파일의 차이를 `preflight.json`에 기록하고 해당 모드와 빌드한다. 테스트 차이와 실행 파일 차이는 별도다. 원본·관측·외부 사이트의 자료와 출력은 Git 밖에 둔다.
@@ -72,6 +78,15 @@ python "$Pc/tools/crawler/refresh_translation.py" replay --scope full --cdn $Che
 4. 홈, 일일 패스, 상점, 이벤트 목록과 각 개방 스테이지의 상세를 확인한다. 일반 퀘스트도 `/quest_detail`의 별 조건과 적 정보를 따로 본다. 개방 예정 스테이지는 다음 개방일에 다시 수집한다.
 5. 가챠 목록과 상세는 둘 다 필요하다. `banner`가 빈 바탕일 수 있다. `logo`, `banner_logo`, `gacha_img`는 별도 확인한다. 동일한 픽셀의 홈 광고가 있어도 두 경로를 유지한다. OCR 결과가 비어도 `06_review`, `08_gacha_layers`, `missing_references.jsonl`을 확인한다. 원본 미확보, 글자 없음, 기존 제외는 구분한다.
 
+### 시나리오가 없는 이벤트와 카니발
+
+가챠는 `event_coverage.json`의 `gacha`에서 상품 ID와 시작일별로 `/gacha_rate`의 본문 및 상세 배너를 대조한다. `gacha_detail_review`에 과거 상시 상품이 포함될 수 있다. 공지 기준일과 비교해 이번 작업과 분리한다. 목록의 `banner`와 상세의 `banner_logo`는 다른 파일이다. 홈 배너와 원본이 같으면 작업본을 재사용하되 두 URL을 모두 기록한다.
+
+- 새 회차의 PC 수집기 `refresh_translation.py`에 현재 허용된 관측 폴더(`--captures`, 반복 가능)와 게임 이미지 SHA-256 목록(`--device-index`)을 전달한다. 직접 `lily_full.py run`을 쓰면 각각 `--event-captures`, `--event-device-index`다. `--event-seeds` 수동 목록과 섞지 않는다.
+- `event-special/observed_ids.json`은 이벤트 목록·상세·특효 화면의 퀘스트 ID 및 정규 게임 폴더의 이벤트 배너 번호만 기록한다. 카탈로그 범위 밖은 근거가 있는 ID만 추가한다. 결과의 `observed_additions`와 `evidence_issues`를 확인하고 근거가 달라지면 새 회차로 실행한다. 그림 번호와 퀘스트 번호가 다를 수 있어 특효 응답을 다시 대조한다.
+- 유형 22는 `/carnival_index`를 대조하고 보상 화면은 `/carnival_reward`를 따로 확인한다. 로컬 자료 준비 시 `auth_assets.carnival.project`로 고정 문구만 추린다. 개인 순위, 선택 상태, 다른 이용자의 소식은 제외한다. 팀명 두 필드는 번역 검토 대상이며 자동 등록하지 않는다. 팀 선택이 필요한 항목은 미관측으로 기록한다.
+- `stage_id == story_id > 0`, `quest_type == 0`, `battle_max_wave == 0`이 모두 명시된 경우에만 전투 상세 요청에서 제외한다. 해당 `story_ids`의 대사·선택지는 시나리오 원문 검사에서 대조한다.
+
 ## 기간 한정 상점 이미지
 
 1. 매 갱신 때 상점 진입 전 게임의 `assets/res/img/mshop`을 별도 폴더에 복사한다. 기간 한정 탭에서 아래까지 스크롤해 타일이 로드된 뒤 다시 복사한다. 상품 구매·무료 수령은 하지 않는다. 일일 패스의 `/loginpass_index`만 있으면 상점은 미확인이다.
@@ -111,7 +126,11 @@ Public collection remains anonymous. Android response collection requires a norm
 
 ## PC와 저장소의 역할
 
-저장소는 공통 수집·정규화·분류·검사 모듈의 비교 기준이다. 전체 실행 명령 `refresh_translation.py`, APK·원격 이미지 수집과 OCR 조립기는 로컬 PC에서 관리한다. 개인 캡처, 스냅샷, 작업 중인 초벌 파일은 저장소 밖에 보관한다. `compare_sources.py --pc <PC 프로젝트 루트> --checkout <저장소 루트>`는 공통 소스와 정책 파일·테스트의 줄바꿈을 통일해 해시를 비교한다. PC 전용 파일은 비교 대상에 넣지 않는다.
+저장소는 공통 수집·정규화·분류·검사 모듈의 비교 기준이다. 전체 실행 명령 `refresh_translation.py`, APK·원격 이미지 수집과 OCR 조립기는 로컬 PC에서 관리한다. 개인 캡처, 스냅샷, 작업 중인 초벌 파일은 저장소 밖에 보관한다. `compare_sources.py --pc <PC 프로젝트 루트> --checkout <저장소 루트>`는 줄바꿈을 통일하고 공통 소스·정책과 테스트를 따로 비교한다. 어느 한쪽이라도 다르면 종료 코드 1이다. PC 전용 파일은 비교 대상에 넣지 않는다.
+
+PC 수집기의 `--ui-consumers`는 로컬 Android 참조 함수 목록이다. JSONL 각 행의 `source_file`(메타데이터 SHA-256), `index`(문구 번호), `source_sha256`(원문 SHA-256)이 모두 일치할 때만 `methods` 배열을 쓴다. 버전 변경 시 이전 목록의 `unmatched`를 확인하고 현재 클라이언트의 참조 목록을 다시 만든다. 목록이 없거나 불일치해도 표현 자체를 이용한 선별은 계속된다.
+
+`Sources/client_consumers.csv`는 버튼·표시 행·오류·설정·로딩과 조합형·문맥 확인 대상을 구별한다. `client_short.csv`와 중복될 수 있다. 참조 함수만으로 실제 표시를 확정하지 않는다. `Text/02_review/route_replay.csv`는 API 관측 후의 표시 선택을 검토하는 별도 자료다. 두 결과 모두 검토 전용이며 기존 보류·참고·표시 제외를 유지한다.
 
 수집기 출력에서 가장 먼저 `ready/Text/INTAKE.json`과 `ready/event_coverage.md`를 확인한다. `field_review`에 경로가 남아 있어도 번역할 수 있다. 현행 CDN 적용 여부를 결정할 때는 경로와 스킬 효과 ID를 별도로 점검한다. 번역 재사용, 표시 거절, 본문 유형 확인, 이미지 제외를 서로 다른 항목으로 관리한다.
 

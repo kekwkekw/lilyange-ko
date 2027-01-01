@@ -1,6 +1,7 @@
 """Standalone regression test. No app, downloads, secret data, or repository writes."""
 from hashlib import sha256
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -14,6 +15,10 @@ class ProbeTest(unittest.TestCase):
         source = here.parents[2] / "source/LilyMod/src"
         if not (source / "DisplayCatalog.cs").is_file():
             source = here.parents[3] / "repo/source/LilyMod/src"
+        owner = (source/"UiTextPatch.cs").read_text(encoding="utf-8-sig").split(
+            "static string OwnerEndpoint(")[1].split("return null;")[0]
+        modeled = (here/"Unbound.cs").read_text(encoding="utf-8").split("Owners = new() {")[1].split("};")[0]
+        self.assertEqual(set(re.findall(r'return "(/[^"]+)"',owner)),set(re.findall(r'"(/[^"]+)"',modeled)))
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             project = root / "probe"
@@ -76,6 +81,23 @@ class ProbeTest(unittest.TestCase):
             rows = [json.loads(x) for x in partial.read_bytes().splitlines()]
             self.assertEqual([x["state"] for x in rows], ["resolved_api","original_api"])
             self.assertNotIn(extra, json.dumps(rows, ensure_ascii=False))
+            unbound = root / "unbound.jsonl"
+            mapping = {"/mission_index": {"weekly_list[*].item_description": {extra:"A"},
+                                          "mission_category_list[*][*].item_description": {extra:"B"}},
+                       "/quest_detail": {"reward.name": {extra:"C"}, "user.nickname": {extra:"X"}},
+                       "*": {"unknown[*].name": {extra:"D"}}}
+            (ko/"api_dict.json").write_text(json.dumps(mapping),encoding="utf-8")
+            obs.write_text(json.dumps(dict(endpoint="/mission_index",path_pattern="weekly_list[*].item_description",
+                                           source_jp=extra))+"\n",encoding="utf-8")
+            subprocess.run([*cmd, report, obs, partial, unbound], check=True)
+            rows=[json.loads(x) for x in unbound.read_bytes().splitlines()]
+            self.assertEqual(len(rows),4)
+            self.assertEqual(sum(x["observed"] for x in rows),1)
+            self.assertEqual(json.loads(report.read_bytes())["replay"]["states"],
+                             {"owner_required":2, "partial":1, "unsupported":1})
+            self.assertNotIn(extra,unbound.read_text(encoding="utf-8"))
+            self.assertNotIn("nickname",unbound.read_text(encoding="utf-8"))
+            self.assertNotEqual(subprocess.run([*cmd,report,obs,partial,obs]).returncode,0)
 
 
 if __name__ == "__main__":

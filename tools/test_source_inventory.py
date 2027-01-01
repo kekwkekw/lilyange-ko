@@ -133,3 +133,5 @@ class SourceTests(unittest.TestCase):
         self.assertEqual(parity["test_differences"],{"test_translation_queue.py":"missing_local",
                                                     "crawler/runtime_probe/test_probe.py":"missing_local"})
         self.assertNotIn("crawler/runtime_probe/test_probe.py", parity["differences"])
+        self.assertFalse(parity["tests_aligned"])
+        self.assertFalse(parity["aligned"])

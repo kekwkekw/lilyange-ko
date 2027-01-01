@@ -7,9 +7,11 @@ import re
 import subprocess
 
 if __package__:
+    from . import ui_consumers
     from .ui_match import complete_ui
     from . import static_unity as unity, source_inventory as inv, quest_links as quest, catalog_links
 else:
+    import ui_consumers
     from ui_match import complete_ui
     import static_unity as unity, source_inventory as inv, quest_links as quest, catalog_links
 
@@ -217,12 +219,14 @@ def short_signal(row):
     # strings split across variables that have no complete sentence or format.
     if row["review"]!="unclassified" or not {"apk_code","web_code"}.intersection(row["origins"]):
         return False
+    if row.get("consumer_class") in ("button","row","error","setting","loading","wording"):
+        return True
     return bool(re.search(r"\d+(?:分|秒|日|時間|回)(?:未満|以上|以下)|(?:不足|設定する|選択中|の勝利！|体力切れ！|難易度)$|"
                           r"応援(?:し|を|数)|(?:イージー|ノーマル|ハード)：|解放しますか|"
                           r"画面をドラッグ|距離：\d|クリック・タップした高さ",row["source_jp"]))
 
 
-def build(run, live, local, supplement, ready, cdn, previous, dotnet, probe, full=False):
+def build(run, live, local, supplement, ready, cdn, previous, dotnet, probe, full=False, consumers=None):
     dest=ready/"Sources"
     report=Counter(spine_ignored=0,streaming_scanned=0,streaming_failed=0,streaming_unverified=0)
     entries=defaultdict(list)
@@ -243,6 +247,7 @@ def build(run, live, local, supplement, ready, cdn, previous, dotnet, probe, ful
     subprocess.run([str(dotnet),str(probe),str(cdn),str(inp),str(out)],check=True)
     hits=inv.read(out)
     data=list(cases(entries,hits,cdn,ready,previous))
+    consumers_report=ui_consumers.report(data,consumers,dest)
     inv.dump(dest/"client_text.jsonl",data)
     todo=[x for x in data if x["status"]=="review"]
     shown={"message","format","serialized"}
@@ -256,7 +261,7 @@ def build(run, live, local, supplement, ready, cdn, previous, dotnet, probe, ful
               " | ".join(f"{s['example']} ({s['hit']})"for s in x["format_samples"]),x["source_sha256"],
               pattern_result(x),any(o.startswith(("apk_","Android_"))for o in x["origins"])]
              for x in sorted(group,key=lambda x:(x["review"],x["source_jp"]))))
-    totals=dict(unique=len(entries),status=dict(Counter(i["status"] for i in data)),occurrences=dict(origins),
+    totals=dict(unique=len(entries),consumers=consumers_report,status=dict(Counter(i["status"] for i in data)),occurrences=dict(origins),
                 unique_by_origin={k:sum(k in i["origins"]for i in data)for k in origins},
                 review=dict(Counter(x["review"]for x in todo)),short_subset=len(short),
                 format_tests=dict(Counter(pattern_result(x)for x in todo if x["review"]=="format")),

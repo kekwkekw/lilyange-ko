@@ -2,8 +2,8 @@ using System.Reflection;
 using System.Text.Json;
 using LilyMod;
 
-if (args.Length is < 3 or > 6)
-    throw new ArgumentException("Check <cdn> <ui-in.json> <ui-matches.json> [slot-audit.json [obs/texts.jsonl [partial.jsonl]]]");
+if (args.Length is < 3 or > 7)
+    throw new ArgumentException("Check <cdn> <ui-in.json> <ui-matches.json> [slot-audit.json [obs/texts.jsonl [partial.jsonl [unbound.jsonl]]]]");
 if (args.Select(Path.GetFullPath).Distinct(StringComparer.OrdinalIgnoreCase).Count() != args.Length)
 {
     Console.Error.WriteLine("Probe inputs and outputs must be separate paths.");
@@ -23,10 +23,10 @@ var complete=seen.Where(x=>LilytransStore.CompleteUi(x.Key,x.Value)).ToDictionar
 File.WriteAllText(args[2],JsonSerializer.Serialize(complete));
 Console.WriteLine(complete.Count);
 // Keep the cold UI baseline unchanged. Slot diagnostics below simulate API observations.
-if(args.Length >= 4)
-    LilytransStore.AuditSlots(args[3], args.Length >= 5 ? args[4] : null);
-if(args.Length == 6)
+if(args.Length >= 6)
     LilytransStore.PartialRoutes(args[4], args[5], seen);
+if(args.Length >= 4)
+    LilytransStore.AuditSlots(args[3], args.Length >= 5 ? args[4] : null, args.Length == 7 ? args[6] : null);
 return 0;
 namespace MelonLoader { public class MelonLogger { public class Instance { public void Msg(string s){} public void Warning(string s){} public void Error(string s){} } } }
 namespace MelonLoader.Utils { public static class MelonEnvironment { public static string UserDataDirectory=>Path.GetTempPath(); } }
